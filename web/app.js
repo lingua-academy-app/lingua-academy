@@ -130,9 +130,9 @@ async function pAuth(mode = 'login') {
   applyUi();
   app.innerHTML = `<div style="padding-top:8vh"><div class="hero"><h1>Lingua Academy</h1><p>English · Deutsch · CEFR A1 → C1</p></div><div class="card"><div class="seg"><button class="${mode === 'login' ? 'on' : ''}" id="m1">${t('login')}</button><button class="${mode === 'register' ? 'on' : ''}" id="m2">${t('register')}</button></div>
   <form id="f">${mode === 'register' ? `<label>${t('name')}</label><input name="name" autocomplete="name">` : ''}<label>${t('email')}</label><input name="email" type="email" required autocomplete="email" class="ltr"><label>${t('password')}</label><input name="password" type="password" required minlength="8" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}" class="ltr"><div class="err" id="e"></div><button style="width:100%;margin-top:8px">${mode === 'login' ? t('login') : t('register')}</button></form>
-  ${mode === 'register' ? `<p class="mut" style="font-size:.82rem">🔒 بالتسجيل، اسمك وبريدك وتاريخ التسجيل ومستواك ونقاطك وآخر نشاط ليك بتكون ظاهرة لمالك التطبيق. كلمة المرور مش بتظهر لحد. <a href="#/privacy">سياسة الخصوصية</a><br><span class="ltr">By registering, your name, email, sign-up date, level, XP and last activity are visible to the app owner. Your password is never visible.</span></p>` : ''}<p><a href="#/forgot">${t('forgot')}</a> · <a href="#/privacy">الخصوصية · Privacy</a></p><button type="button" class="ghost" id="gst" style="width:100%;margin-bottom:10px">${g('guest')}</button><p class="mut" style="font-size:.85rem">${g('guestIntro')}. ${g('guestWarn')}</p><div class="seg">${['ar', 'en', 'de'].map(l => `<button type="button" class="${S.ui === l ? 'on' : ''}" data-ui="${l}">${{ ar: 'العربية', en: 'English', de: 'Deutsch' }[l]}</button>`).join('')}</div></div></div>`;
+  ${mode === 'register' ? `<p class="mut" style="font-size:.82rem">🔒 بالتسجيل، اسمك وبريدك وتاريخ التسجيل ومستواك ونقاطك وآخر نشاط ليك بتكون ظاهرة لمالك التطبيق. كلمة المرور مش بتظهر لحد. <a href="#/privacy">سياسة الخصوصية</a><br><span class="ltr">By registering, your name, email, sign-up date, level, XP and last activity are visible to the app owner. Your password is never visible.</span></p>` : ''}<p><a href="#/forgot">${t('forgot')}</a> · <a href="#/privacy">الخصوصية · Privacy</a></p><input id="gname" maxlength="60" autocomplete="name" placeholder="اسمك (مطلوب للدخول كضيف) · Your name (required for guest)" style="width:100%;margin-bottom:8px"><button type="button" class="ghost" id="gst" style="width:100%;margin-bottom:10px">${g('guest')}</button><p class="mut" style="font-size:.85rem">${g('guestIntro')}. ${g('guestWarn')}</p><div class="seg">${['ar', 'en', 'de'].map(l => `<button type="button" class="${S.ui === l ? 'on' : ''}" data-ui="${l}">${{ ar: 'العربية', en: 'English', de: 'Deutsch' }[l]}</button>`).join('')}</div></div></div>`;
   if (!localStorage.getItem('theme')) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<b>${g('themeAsk')}</b><div class="seg" style="margin-top:8px"><button type="button" data-th2="light">${g('light')}</button><button type="button" data-th2="dark">${g('dark')}</button></div>`; app.firstElementChild.insertBefore(c, app.querySelector('.card')); c.querySelectorAll('[data-th2]').forEach(b => b.onclick = () => { setTheme(b.dataset.th2); c.remove(); }); }
-  $('#gst').onclick = async () => { try { const r = await api('/auth/guest', { method: 'POST', body: {} }); S.token = r.token; localStorage.setItem('tok', r.token); S.user = r.user; location.hash = '#/'; route(); } catch (e) { toast(e.message); } };
+  $('#gst').onclick = async () => { const gn = ($('#gname').value || '').trim(); if (gn.length < 2) { toast('اكتب اسمك الأول عشان تدخل كضيف · Enter your name first'); $('#gname').focus(); return; } try { const r = await api('/auth/guest', { method: 'POST', body: { name: gn } }); S.token = r.token; localStorage.setItem('tok', r.token); S.user = r.user; location.hash = '#/'; route(); } catch (e) { toast(e.message); } };
   $('#m1').onclick = () => pAuth('login'); $('#m2').onclick = () => pAuth('register');
   app.querySelectorAll('[data-ui]').forEach(b => b.onclick = () => { S.ui = b.dataset.ui; localStorage.setItem('ui', S.ui); pAuth(mode); });
   $('#f').onsubmit = async e => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); const btn = e.target.querySelector('button'); btn.disabled = true;
@@ -181,11 +181,13 @@ async function pHome() {
   loading(); await loadMe(); const s = S.stats, st = S.user.settings; const lang = st.learning;
   const goal = Math.min(100, Math.round(s.todayXp / (st.dailyGoalMin || 30) * 100 * 3));
   let cards = ''; try { cards = await langCards(); } catch { }
+  let mistN = 0; try { mistN = (await api('/vocab?mistakes=1&lang=' + lang)).words.length; } catch { }
   shell(`<div class="hero"><div class="row"><div><h2>${esc(S.user.name || '')} 👋</h2><div>${LANGN[lang]} · Lv ${s.level}</div></div><div class="sp"></div><div class="mascot wave" style="margin:0">${OWL('wave')}</div></div>
   <div class="row" style="margin-top:12px"><div class="stat sp">${ic('fire',22)}<b>${s.streak}</b>${t('streak')}</div><div class="stat sp">${ic('star',22)}<b>${s.xp}</b>${t('xp')}</div><div class="stat sp">${ic('book',22)}<b>${s.lessonsDone}/${s.lessonsTotal}</b>${t('lessons')}</div></div></div>
   ${cards}
   <div class="card"><b>${t('daily')}</b><div class="bar" style="margin:8px 0"><i style="width:${goal}%"></i></div></div>
   <div class="card row"><div class="sp"><b>${s.dueWords}</b> ${t('due')}</div><a class="btn" href="#/review">${t('start')}</a></div>
+  ${mistN ? `<div class="card row"><div class="sp"><b>${mistN}</b> ${TX({ ar: 'كلمة من غلطاتك للمراجعة', en: 'words from your mistakes', de: 'Wörter aus deinen Fehlern' })}</div><a class="btn" href="#/mistakes">${TX({ ar: 'راجع غلطاتي', en: 'Review my mistakes', de: 'Meine Fehler wiederholen' })}</a></div>` : ''}
   <div class="card row"><div class="sp"><b>${t('learning')}</b></div><div class="seg" style="min-width:200px">${LANGS.map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   <div class="card row"><a class="btn sp" style="text-align:center;text-decoration:none" href="#/placement">${t('placement')}</a><a class="btn ghost sp" style="text-align:center;text-decoration:none;background:transparent;color:var(--pri);border:1.5px solid var(--pri)" href="#/plan">${t('plan')}</a></div><a class="btn" style="display:block;text-align:center;text-decoration:none" href="#/learn">${t('continue')}</a>`, 'home');
   app.querySelectorAll('[data-l]').forEach(b => b.onclick = async () => { await api('/me', { method: 'PUT', body: { settings: { learning: b.dataset.l } } }); pHome(); });
@@ -211,12 +213,14 @@ document.addEventListener('click', e => {
   if (!S.leaveGuard()) return; if (a.getAttribute('href') === location.hash) return;
   e.preventDefault(); e.stopPropagation(); leaveSheet(() => { location.hash = a.getAttribute('href'); });
 }, true);
-addEventListener('hashchange', () => { if (!/^#\/lesson\//.test(location.hash)) S.leaveGuard = null; });
 addEventListener('beforeunload', e => { if (S.leaveGuard && S.leaveGuard() && /^#\/lesson\//.test(location.hash)) { e.preventDefault(); e.returnValue = ''; } });
 async function pLesson(id) {
   loading(); const { lesson: L } = await api('/lessons/' + id); await loadMe(); const lang = L.lang;
   const steps = [{ k: 'explain' }, { k: 'vocab' }, ...(L.grammar ? [{ k: 'grammar' }] : []), ...(L.dialogue ? [{ k: 'dialogue' }] : []), ...L.exercises.map((e, i) => ({ k: 'ex', e, quiz: false })), ...(L.quiz || []).map(e => ({ k: 'ex', e, quiz: true })), { k: 'result' }];
-  let i = 0, right = 0, total = 0, showAr = true; const wrong = [];
+  let i = 0, right = 0, total = 0, showAr = true; const wrong = []; const missed = new Map();
+  const baseW = w => String(w).split('（')[0].trim();
+  // Which lesson word did this exercise test? (used to put mistakes into the word review)
+  const matchVocab = e => { const ca = e.type === 'mcq' ? e.options[e.answer] : (e.answers ? e.answers[0] : e.answer); const q = String(e.q || e.prompt || ''); return L.vocab.find(v => { const b = baseW(v.w); return ca === v.ar || ca === v.w || ca === b || (b.length >= 3 && q.includes(b)); }); };
   // Ammar's rule (2:30 PM): leaving a lesson midway discards it. Nothing is saved mid-lesson; any old saved step is cleared on entry.
   api('/lessons/' + id + '/state', { method: 'DELETE' }).catch(() => { });
   const midLesson = () => i > 0 && steps[i].k !== 'result';
@@ -229,7 +233,7 @@ async function pLesson(id) {
     if (s.k === 'vocab') h = `<div class="card"><h3>${t('vocab')}</h3>${L.vocab.map((v, n) => `<div class="vw">${playBtn(v.w, lang)}<div class="sp"><div class="t ltr">${esc(v.w)} <span class="mut" style="font-weight:400;font-size:.8em">${esc(v.pos)}</span></div><div>${esc(v.ar)} · <span class="mut">${esc(v.pron)}</span></div><div class="ltr mut">${wordsSpan(v.ex, lang)}${showAr ? `<br><span class="mut">${esc(v.ex_ar)}</span>` : ''}</div></div><button class="sm ghost" data-add="${n}">${ic('plus',16)}</button><button class="sm ghost" data-say="${esc(v.w)}" data-lang="${lang}" data-speed="slow">${ic('slow')}</button></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
     if (s.k === 'grammar') h = `<div class="card"><h3>${t('grammar')}: <span class="ltr">${esc(L.grammar.title)}</span></h3><p style="line-height:1.9">${esc(L.grammar.ar)}</p>${L.grammar.examples.map(([a, b]) => `<div class="vw">${playBtn(a, lang)}<div><div class="ltr"><b>${wordsSpan(a, lang)}</b></div><div class="mut">${esc(b)}</div></div></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
     if (s.k === 'dialogue') h = `<div class="card"><div class="row"><h3 class="sp">${t('dialogue')}</h3><button class="sm ghost" id="tg">${showAr ? t('hide') : t('show')}</button></div>${L.dialogue.map(d => `<div class="bubble ${d.spk === 'B' ? 'b' : ''}"><div class="row"><button class="play sm" data-say="${esc(d.text)}" data-lang="${lang}" data-voice="${d.spk === 'B' ? 'male' : 'female'}">${ic('sound')}</button><div class="ltr">${wordsSpan(d.text, lang)}</div></div>${showAr ? `<div class="mut" style="margin-top:4px">${esc(d.ar)}</div>` : ''}</div>`).join('')}<p class="mut">A = ${t('female')} · B = ${t('male')}</p><button id="nx">${t('next')}</button></div>`;
-    if (s.k === 'ex') h = exHtml(s.e, s.quiz);
+    if (s.k === 'ex') h = exHtml(s.e, s.quiz, s.retry);
     if (s.k === 'result') { const sc = total ? Math.round(right / total * 100) : 100; h = `<div class="card" id="res"><span class="spin"></span></div>`; finish(sc); }
     app.innerHTML = head() + h + `<div style="height:20px"></div>`;
     if (s.k === 'ex') bindEx(s);
@@ -237,8 +241,8 @@ async function pLesson(id) {
     $('#tg') && ($('#tg').onclick = () => { showAr = !showAr; render(); });
     app.querySelectorAll('[data-add]').forEach(b => b.onclick = async () => { const v = L.vocab[+b.dataset.add]; try { await api('/vocab/add', { method: 'POST', body: { lang, word: v.w, ar: v.ar, pron: v.pron, pos: v.pos, ex: v.ex, ex_ar: v.ex_ar } }); b.textContent = '✓'; b.disabled = true; toast(t('saved')); } catch (e) { toast(e.message); } });
   }
-  function exHtml(e, quiz) {
-    const tag = `<span class="chip">${quiz ? t('quiz') : t('practice')}</span>`;
+  function exHtml(e, quiz, retryNow) {
+    const tag = `<span class="chip">${quiz ? t('quiz') : t('practice')}</span>` + (retryNow ? ` <span class="chip">🔁 ${S.ui === 'ar' ? 'محاولة تانية' : S.ui === 'de' ? 'Nochmal' : 'Try again'}</span>` : '');
     if (e.type === 'mcq') return `<div class="card">${tag}<h3 class="ltr" style="direction:auto">${esc(e.q)}</h3>${e.options.map((o, n) => `<button class="opt" data-o="${n}">${esc(o)}</button>`).join('')}<div id="fb"></div></div>`;
     if (e.type === 'tf') return `<div class="card">${tag}<h3>${esc(e.q)}</h3><button class="opt" data-o="1">✔ True / صح</button><button class="opt" data-o="0">✘ False / خطأ</button><div id="fb"></div></div>`;
     if (e.type === 'fill') return `<div class="card">${tag}<h3 class="ltr">${esc(e.q)}</h3><input id="in" class="ltr" autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button><div id="fb"></div></div>`;
@@ -248,7 +252,11 @@ async function pLesson(id) {
   function bindEx(s) {
     const e = s.e; let done = false;
     const grade = (ok, ans) => {
-      if (done) return; done = true; total++; if (ok) right++; else wrong.push(e.q || e.prompt || e.answer); try { LinguaFX.play(ok ? 'ok' : 'bad'); } catch { }
+      if (done) return; done = true;
+      // First try decides the score. A wrong item comes back a few steps later (and again) until it is answered right; retries never change the score.
+      if (!s.retry) { total++; if (ok) right++; else { wrong.push(e.q || e.prompt || e.answer); const mv = matchVocab(e); if (mv) missed.set(mv.w, mv); } }
+      if (!ok) { const at = Math.min(i + 4, steps.length - 1); steps.splice(at, 0, { k: 'ex', e, quiz: s.quiz, retry: true }); }
+      try { LinguaFX.play(ok ? 'ok' : 'bad'); } catch { }
       $('#fb').innerHTML = mascot(ok ? 'happy' : 'sad', pick((ok ? CHEER : OOPS)[S.ui === 'ar' ? 'ar' : 'en'])) + `<div class="fb ${ok ? 'ok' : 'bad'}"><b>${ok ? t('correct') : t('wrong')}</b>${ok ? '' : `<div>${t('answer')}: <span class="ltr">${esc(ans)}</span></div>`}<div>${esc(e.why || '')}</div></div><button id="nx2" style="margin-top:10px">${t('next')}</button>`;
       $('#nx2').onclick = () => { i++; render(); window.scrollTo(0, 0); }; $('#nx2').focus();
       if (lang && (e.type === 'order' || e.type === 'fill' || e.type === 'mcq') && ok) { /* audio of full correct sentence on demand via word taps */ }
@@ -267,6 +275,7 @@ async function pLesson(id) {
   async function finish(sc) {
     try {
       const r = await api('/lessons/' + id + '/complete', { method: 'POST', body: { score: sc, wrong } });
+      if (missed.size) { try { await api('/vocab/mistake', { method: 'POST', body: { lang, words: [...missed.values()].map(v => ({ word: v.w, ar: v.ar, pron: v.pron, pos: v.pos, ex: v.ex, ex_ar: v.ex_ar })) } }); } catch { } }
       if (r.passed) { confetti(); if (r.xp) xpPop(r.xp); }
       $('#res').innerHTML = mascot(r.passed ? 'celebrate' : 'sad', r.passed ? pick(CHEER[S.ui === 'ar' ? 'ar' : 'en']) : pick(OOPS[S.ui === 'ar' ? 'ar' : 'en'])) + `<h2>${t('score')}: ${sc}%</h2><div class="bar"><i style="width:${sc}%"></i></div><p>${r.passed ? '🎉 ' + t('passed') : '😕 ' + t('failed')}</p>${r.xp ? `<p>⭐ +${r.xp} ${t('xp')}</p>` : ''}<div class="row"><a class="btn" href="#/learn">${t('continue')}</a>${r.passed ? '' : `<button class="ghost" onclick="location.reload()">${t('retry')}</button>`}</div>`;
     } catch (e) { $('#res').innerHTML = `<p class="err">${esc(e.message)}</p><button onclick="location.reload()">${t('retry')}</button>`; }
@@ -278,10 +287,10 @@ async function pWords() {
   shell(`<div class="row"><h2 class="sp">${t('words')}</h2><a class="btn" href="#/review">${t('start')}</a></div>` + (words.length ? `<div class="card">${words.map(w => `<div class="vw">${playBtn(w.word, lang)}<div class="sp"><div class="t ltr">${esc(w.word)}</div><div>${esc(w.data.ar)} · <span class="mut">${esc(w.data.pron)}</span></div></div><button class="sm ghost" data-fav="${w.id}" data-f="${w.favorite}">${w.favorite ? '★' : '☆'}</button></div>`).join('')}</div>` : `<div class="card">${t('noDue')}</div>`), 'words');
   app.querySelectorAll('[data-fav]').forEach(b => b.onclick = async () => { const f = b.dataset.f === '1' ? 0 : 1; await api('/vocab/' + b.dataset.fav + '/favorite', { method: 'POST', body: { favorite: !!f } }); b.dataset.f = f; b.textContent = f ? '★' : '☆'; });
 }
-async function pReview() {
-  loading(); const lang = S.user.settings.learning; const { words } = await api('/vocab?due=1&lang=' + lang); let n = 0, flipped = false;
+async function pReview(mist) {
+  loading(); const lang = S.user.settings.learning; const { words } = await api((mist ? '/vocab?mistakes=1&lang=' : '/vocab?due=1&lang=') + lang); let n = 0, flipped = false;
   const draw = () => {
-    if (n >= words.length) return shell(`<div class="card"><h2>${words.length ? '🎉' : ''}</h2><p>${t('noDue')}</p><a class="btn" href="#/">${t('home')}</a></div>`, 'words');
+    if (n >= words.length) return shell(`<div class="card"><h2>${words.length ? '🎉' : ''}</h2><p>${mist ? TX({ ar: words.length ? 'خلصت مراجعة غلطاتك 🎉' : 'مفيش غلطات للمراجعة دلوقتي 👏', en: words.length ? 'Mistake review done 🎉' : 'No mistakes to review right now 👏', de: words.length ? 'Fehler-Wiederholung fertig 🎉' : 'Keine Fehler zu wiederholen 👏' }) : t('noDue')}</p><a class="btn" href="#/">${t('home')}</a></div>`, 'words');
     const w = words[n]; const d = w.data;
     shell(`<div class="card flash" id="fc"><div>${!flipped ? `<div class="ltr">${esc(w.word)}</div><div style="margin-top:12px">${playBtn(w.word, lang)}</div>` : `<div class="ltr">${esc(w.word)}</div><div>${esc(d.ar)}</div><div class="mut" style="font-size:.6em">${esc(d.pron)}</div><div class="ltr mut" style="font-size:.55em">${esc(d.ex)}</div>`}</div></div>${flipped ? `<div class="row"><button class="bad sp" data-q="0">${t('again')}</button><button class="ghost sp" data-q="1">${t('hard')}</button><button class="ok sp" data-q="2">${t('good')}</button><button class="sp" data-q="3">${t('easy')}</button></div>` : ''}<p class="mut">${n + 1}/${words.length}</p>`, 'words');
     $('#fc').onclick = e => { if (e.target.closest('button')) return; flipped = true; draw(); };
@@ -541,10 +550,40 @@ async function route() {
     if (a === 'forgot') return pForgot();
     if (!S.token) return location.hash.startsWith('#/privacy') ? pPrivacy() : pAuth();
     if (!S.user) await loadMe(); applyUi();
-    ({ '': pHome, placement: pPlacement, privacy: pPrivacy, plan: pPlan, chat: pChat, learn: pLearn, lesson: () => pLesson(b), words: pWords, review: pReview, me: pMe, progress: () => pProgress(b), exam: () => pExam(b, c2), grammar: () => pGrammar(b), stories: () => pStories(b), play: pPlay, friends: pPlay, story: () => pStory(b), cert: () => pCerts(), upgrade: pUpgrade, admin: () => pAdmin(b), auth: pHome }[a || ''] || pHome)();
+    ({ '': pHome, placement: pPlacement, privacy: pPrivacy, plan: pPlan, chat: pChat, learn: pLearn, lesson: () => pLesson(b), words: pWords, review: () => pReview(false), mistakes: () => pReview(true), me: pMe, progress: () => pProgress(b), exam: () => pExam(b, c2), grammar: () => pGrammar(b), stories: () => pStories(b), play: pPlay, friends: pPlay, story: () => pStory(b), cert: () => pCerts(), upgrade: pUpgrade, admin: () => pAdmin(b), auth: pHome }[a || ''] || pHome)();
   } catch (e) { app.innerHTML = `<div class="card"><p class="err">${esc(e.message)}</p><button onclick="location.reload()">↻</button></div>`; }
 }
-addEventListener('hashchange', route); addEventListener('online', route); addEventListener('offline', () => toast(t('offline')));
+// ---- Back button on every screen, and sensible Android hardware back ----
+// In-app history index: 0 = first screen of this session. Back goes one step back, or Home when there is nothing behind.
+S.idx = 0; try { history.replaceState({ i: 0 }, '', location.href); } catch { }
+const TX = (o) => o[S.ui] || o.en;
+function goBack() {
+  if (document.getElementById('leave')) { document.getElementById('leave').remove(); return; }
+  if (S.idx > 0) history.back(); else location.hash = '#/';
+}
+let skipRoute = 0;
+addEventListener('hashchange', e => {
+  const st = history.state;
+  if (st && typeof st.i === 'number') S.idx = st.i; else { S.idx++; try { history.replaceState({ i: S.idx }, '', location.href); } catch { } }
+  // Hardware/browser back while a lesson is in progress: stay in the lesson and ask first (a lesson left midway is discarded).
+  if (e.oldURL && /#\/lesson\//.test(e.oldURL) && !/^#\/lesson\//.test(location.hash) && S.leaveGuard && S.leaveGuard()) {
+    skipRoute = 2; const target = location.hash; history.forward();
+    if (!document.getElementById('leave')) leaveSheet(() => { location.hash = target; });
+    return;
+  }
+  if (!/^#\/lesson\//.test(location.hash)) S.leaveGuard = null;
+});
+addEventListener('hashchange', () => { if (skipRoute > 0) { skipRoute--; return; } route(); });
+addEventListener('offline', () => toast(t('offline')));
+
+// Adds a visible "رجوع / Back" button to every screen except the first one of a signed-in session (Home) and the sign-in page.
+new MutationObserver(() => {
+  const h = location.hash.replace(/^#/, '') || '/'; const isRoot = h === '/' || h === ''; const el = document.getElementById('app'); if (!el || isRoot) return;
+  if (el.querySelector('.backbtn')) return;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'backbtn'; b.id = 'bk'; const rtl = document.documentElement.dir === 'rtl';
+  b.setAttribute('aria-label', TX({ ar: 'رجوع', en: 'Back', de: 'Zurück' })); b.innerHTML = `<span aria-hidden="true">${rtl ? '→' : '←'}</span> ${TX({ ar: 'رجوع', en: 'Back', de: 'Zurück' })}`;
+  b.onclick = goBack; const lb = el.querySelector('.langbar'); if (lb) lb.after(b); else el.prepend(b);
+}).observe(document.getElementById('app'), { childList: true });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => { });
 applyUi();
 route();

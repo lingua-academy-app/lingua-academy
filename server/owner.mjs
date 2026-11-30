@@ -2,8 +2,9 @@
 // Mounted from server.mjs with mountOwner(ctx). Every route here is owner-only (opaque session token, idle timeout).
 import crypto from 'node:crypto';
 import { buildWorkbook } from './xlsx.mjs';
+import { LANGS } from './langs.mjs';
 
-const LV = ['A1', 'A2', 'B1', 'B2', 'C1'], CAP = { en: 5, de: 4 }, LANGS = ['en', 'de'], DAY = 86400e3;
+const LV = ['A1', 'A2', 'B1', 'B2', 'C1'], CAP = { en: 5, de: 4, ja: 3 }, DAY = 86400e3;
 const SKILLS = ['grammar_vocab', 'reading', 'listening', 'writing', 'speaking'];
 const IDX = "CASE level WHEN 'A1' THEN 1 WHEN 'A2' THEN 2 WHEN 'B1' THEN 3 WHEN 'B2' THEN 4 WHEN 'C1' THEN 5 END";
 const TZ = 'Africa/Cairo';
@@ -127,13 +128,13 @@ export function mountOwner(ctx) {
     return `SELECT u.id,u.email,u.name,u.plan,u.status,u.role,u.admin_note, COALESCE(u.registered_at,u.created_at) reg, u.last_login_at,
  COALESCE(x.xp,0) xp, COALESCE(pg.n,0) lessons, COALESCE(lr.n,0) exams, lr.av avg_exam,
  MAX(COALESCE(x.mx,0), COALESCE(pg.mx,0), COALESCE(u.last_login_at,0), COALESCE(u.registered_at,u.created_at)) last_at,
- ${idxE('en')} en_idx, ${idxE('de')} de_idx, COALESCE(pg.en_n,0) en_done, COALESCE(pg.de_n,0) de_done, ${onE('en')} en_on, ${onE('de')} de_on
+ ${LANGS.map(l => `${idxE(l)} ${l}_idx, COALESCE(pg.${l}_n,0) ${l}_done, ${onE(l)} ${l}_on`).join(', ')}
  FROM users u
  LEFT JOIN (SELECT user_id, SUM(amount) xp, MAX(at) mx FROM xp_log ${w('user_id')} GROUP BY user_id) x ON x.user_id=u.id
- LEFT JOIN (SELECT p.user_id, COUNT(*) n, SUM(l.lang='en') en_n, SUM(l.lang='de') de_n, MAX(p.completed_at) mx FROM progress p JOIN lessons l ON l.id=p.lesson_id ${w('p.user_id')} GROUP BY p.user_id) pg ON pg.user_id=u.id
- LEFT JOIN (SELECT user_id, COUNT(*) n, AVG(overall) av, MAX(CASE WHEN lang='en' AND passed=1 THEN i END) en_mp, MAX(CASE WHEN lang='de' AND passed=1 THEN i END) de_mp, MAX(lang='en') en_any, MAX(lang='de') de_any FROM (SELECT user_id,lang,passed,overall,${IDXS} i FROM level_results ${w('user_id')}) GROUP BY user_id) lr ON lr.user_id=u.id
- LEFT JOIN (SELECT user_id, MAX(CASE WHEN lang='en' THEN i END) en_pl, MAX(CASE WHEN lang='de' THEN i END) de_pl FROM (SELECT user_id,lang,${IDXS} i FROM placements WHERE id IN (SELECT MAX(id) FROM placements ${w('user_id')} GROUP BY user_id,lang)) GROUP BY user_id) pl ON pl.user_id=u.id
- LEFT JOIN (SELECT user_id, MAX(lang='en') en_a, MAX(lang='de') de_a FROM activity ${w('user_id')} GROUP BY user_id) ac ON ac.user_id=u.id
+ LEFT JOIN (SELECT p.user_id, COUNT(*) n, ${LANGS.map(l => `SUM(l.lang='${l}') ${l}_n`).join(', ')}, MAX(p.completed_at) mx FROM progress p JOIN lessons l ON l.id=p.lesson_id ${w('p.user_id')} GROUP BY p.user_id) pg ON pg.user_id=u.id
+ LEFT JOIN (SELECT user_id, COUNT(*) n, AVG(overall) av, ${LANGS.map(l => `MAX(CASE WHEN lang='${l}' AND passed=1 THEN i END) ${l}_mp, MAX(lang='${l}') ${l}_any`).join(', ')} FROM (SELECT user_id,lang,passed,overall,${IDXS} i FROM level_results ${w('user_id')}) GROUP BY user_id) lr ON lr.user_id=u.id
+ LEFT JOIN (SELECT user_id, ${LANGS.map(l => `MAX(CASE WHEN lang='${l}' THEN i END) ${l}_pl`).join(', ')} FROM (SELECT user_id,lang,${IDXS} i FROM placements WHERE id IN (SELECT MAX(id) FROM placements ${w('user_id')} GROUP BY user_id,lang)) GROUP BY user_id) pl ON pl.user_id=u.id
+ LEFT JOIN (SELECT user_id, ${LANGS.map(l => `MAX(lang='${l}') ${l}_a`).join(', ')} FROM activity ${w('user_id')} GROUP BY user_id) ac ON ac.user_id=u.id
  WHERE u.role!='guest'${U ? ' AND u.id=' + U : ''}`; };
   const BASE = base();
   const totals = () => Object.fromEntries(LANGS.map(l => [l, db.prepare('SELECT COUNT(*) c FROM lessons WHERE lang=? AND published=1').get(l).c]));
@@ -143,13 +144,13 @@ export function mountOwner(ctx) {
     if (s) {
       const parts = []; parts.push('LOWER(email) LIKE ?'); p.push('%' + s + '%'); parts.push('LOWER(name) LIKE ?'); p.push('%' + s + '%');
       if (/^#?\d+$/.test(s)) { parts.push('id=?'); p.push(+s.replace('#', '')); }
-      if (/^(a1|a2|b1|b2|c1)$/.test(s)) { const i = LV.indexOf(s.toUpperCase()) + 1; parts.push('en_idx=? OR de_idx=?'); p.push(i, i); }
-      if (/^(en|english|الانجليزية|الإنجليزية|انجليزي)$/.test(s)) parts.push('en_on=1'); if (/^(de|german|deutsch|الالمانية|الألمانية|المانى|ألماني)$/.test(s)) parts.push('de_on=1');
+      if (/^(a1|a2|b1|b2|c1)$/.test(s)) { const i = LV.indexOf(s.toUpperCase()) + 1; parts.push(LANGS.map(l => l + '_idx=?').join(' OR ')); LANGS.forEach(() => p.push(i)); }
+      if (/^(en|english|الانجليزية|الإنجليزية|انجليزي)$/.test(s)) parts.push('en_on=1'); if (/^(de|german|deutsch|الالمانية|الألمانية|المانى|ألماني)$/.test(s)) parts.push('de_on=1'); if (/^(ja|japanese|japan|nihongo|اليابانية|ياباني|يابانى|日本語)$/.test(s)) parts.push('ja_on=1');
       if (/^\d{4}-\d{2}(-\d{2})?$/.test(s)) { const a = cairoStart(s.length === 7 ? s + '-01' : s); const nx = s.length === 7 ? (() => { const [y, m] = s.split('-').map(Number); return cairoStart(`${m === 12 ? y + 1 : y}-${String(m === 12 ? 1 : m + 1).padStart(2, '0')}-01`); })() : a + DAY; parts.push('(reg>=? AND reg<?)'); p.push(a, nx); }
       w.push('(' + parts.join(' OR ') + ')');
     }
-    const lang = q.get('lang'); if (lang === 'en') w.push('en_on=1'); else if (lang === 'de') w.push('de_on=1'); else if (lang === 'both') w.push('en_on=1 AND de_on=1');
-    const lv = (q.get('level') || '').toUpperCase(); if (LV.includes(lv)) { const i = LV.indexOf(lv) + 1; if (lang === 'de') { w.push('de_idx=?'); p.push(i); } else if (lang === 'en') { w.push('en_idx=?'); p.push(i); } else { w.push('(en_idx=? OR de_idx=?)'); p.push(i, i); } }
+    const lang = q.get('lang'); if (LANGS.includes(lang)) w.push(lang + '_on=1'); else if (lang === 'both') w.push('(' + LANGS.map(l => l + '_on').join('+') + ')>=2');
+    const lv = (q.get('level') || '').toUpperCase(); if (LV.includes(lv)) { const i = LV.indexOf(lv) + 1; if (LANGS.includes(lang)) { w.push(lang + '_idx=?'); p.push(i); } else { w.push('(' + LANGS.map(l => l + '_idx=?').join(' OR ') + ')'); LANGS.forEach(() => p.push(i)); } }
     const st = q.get('status'); if (['active', 'suspended', 'archived'].includes(st)) { w.push('status=?'); p.push(st); }
     const pn = q.get('plan'); if (pn === 'free') w.push("plan='free'"); else if (pn === 'paid') w.push("plan!='free'");
     const f = q.get('filter');
@@ -159,7 +160,7 @@ export function mountOwner(ctx) {
     if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('to') || '')) { w.push('reg<?'); p.push(cairoStart(q.get('to')) + DAY); }
     return w.length ? ' WHERE ' + w.join(' AND ') : '';
   }
-  const SORT = { newest: 'reg DESC,id DESC', oldest: 'reg ASC,id ASC', xp_desc: 'xp DESC,id DESC', xp_asc: 'xp ASC,id ASC', progress: '(en_done+de_done) DESC,id DESC', activity: 'last_at DESC,id DESC', name: 'LOWER(name) ASC,id ASC', email: 'LOWER(email) ASC,id ASC' };
+  const SORT = { newest: 'reg DESC,id DESC', oldest: 'reg ASC,id ASC', xp_desc: 'xp DESC,id DESC', xp_asc: 'xp ASC,id ASC', progress: '(' + LANGS.map(l => l + '_done').join('+') + ') DESC,id DESC', activity: 'last_at DESC,id DESC', name: 'LOWER(name) ASC,id ASC', email: 'LOWER(email) ASC,id ASC' };
   function query(q, { page = 1, size = 25, all = false } = {}) {
     const p = []; const wh = where(q, p); const ord = SORT[q.get('sort')] || SORT.newest;
     const total = db.prepare(`SELECT COUNT(*) c FROM (${BASE})${wh}`).get(...p).c;
@@ -181,13 +182,17 @@ export function mountOwner(ctx) {
   O('GET', '/users', async (o, req, res, q) => { const size = Math.min(100, Math.max(1, +q.get('size') || 25)), page = Math.max(1, +q.get('page') || 1); const t = totals(); const { total, rows } = query(q, { page, size }); json(res, 200, { total, page, size, pages: Math.ceil(total / size), users: rows.map(r => shape(r, t)) }); });
 
   // ---------- summary / charts ----------
+  O('GET', '/guests', async (o, req, res) => {
+    const rows = db.prepare("SELECT u.id, u.name, u.created_at, (SELECT COUNT(*) FROM progress p WHERE p.user_id=u.id) lessons, (SELECT COALESCE(SUM(amount),0) FROM xp_log x WHERE x.user_id=u.id) xp, MAX(COALESCE((SELECT MAX(at) FROM xp_log x WHERE x.user_id=u.id),0), COALESCE((SELECT MAX(completed_at) FROM progress p WHERE p.user_id=u.id),0), u.created_at) last_at, (SELECT GROUP_CONCAT(DISTINCT l.lang) FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=u.id) langs FROM users u WHERE u.role='guest' ORDER BY u.id DESC LIMIT 50").all();
+    json(res, 200, { items: rows.map(r => ({ id: r.id, name: r.name || '', createdAt: r.created_at, lastAt: r.last_at, lessons: r.lessons, xp: r.xp, langs: r.langs ? r.langs.split(',') : [] })), total: db.prepare("SELECT COUNT(*) c FROM users WHERE role='guest'").get().c });
+  });
   O('GET', '/summary', async (o, req, res) => {
     const now = Date.now(), today = dayOf(now), T = totals(), inact = settings().inactiveDays * DAY;
     const regs = db.prepare("SELECT COALESCE(registered_at,created_at) t FROM users WHERE role!='guest'").all().map(r => r.t);
     const memo = new Map(), dOf = t => { const k = Math.floor(t / 3600e3); let v = memo.get(k); if (!v) memo.set(k, v = dayOf(k * 3600e3 + 1800e3)); return v; }; const rdays = regs.map(dOf); // hour-bucket: day lookups are cached
     const ago = n => cairoStart(dayOf(now - n * DAY)); const cnt = a => regs.filter(t => t >= a).length;
     const total = regs.length, tod = cnt(cairoStart(today)), wk = cnt(ago(6)), mo = cnt(cairoStart(today.slice(0, 8) + '01'));
-    const rows = db.prepare(`SELECT status,plan,last_at,en_on,de_on,en_idx,de_idx FROM (${BASE})`).all();
+    const rows = db.prepare(`SELECT status,plan,last_at,${LANGS.map(l => `${l}_on,${l}_idx`).join(',')} FROM (${BASE})`).all();
     const act = rows.filter(r => r.last_at >= now - inact).length;
     const lv = l => LV.map((x, i) => ({ level: x, n: rows.filter(r => r[l + '_idx'] === i + 1).length }));
     const days = [...Array(30)].map((_, i) => dayOf(now - (29 - i) * DAY)), per = Object.fromEntries(days.map(d => [d, 0])); for (const d of rdays) { if (d in per) per[d]++; }
@@ -195,8 +200,11 @@ export function mountOwner(ctx) {
     const weeks = [...Array(12)].map((_, i) => { const a = cairoStart(dayOf(now - (11 - i) * 7 * DAY - 6 * DAY)), b = i === 11 ? now + 1 : cairoStart(dayOf(now - (10 - i) * 7 * DAY - 6 * DAY)); return { label: dayOf(a), a, b }; }); let cw = 0; for (const w of weeks) { w.n = regs.filter(t => t >= w.a && t < w.b).length; } cw = total - weeks.reduce((s, w) => s + w.n, 0); for (const w of weeks) { cw += w.n; w.total = cw; delete w.a; delete w.b; }
     const mons = []; { const d = new Date(Date.parse(today.slice(0, 7) + '-01T00:00:00Z')); for (let i = 11; i >= 0; i--) { const x = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - i, 1)); mons.push(x.toISOString().slice(0, 7)); } } let cm = 0; const monthly = mons.map(m => ({ label: m, n: rdays.filter(d => d.slice(0, 7) === m).length })); cm = total - monthly.reduce((s, m) => s + m.n, 0); for (const m of monthly) { cm += m.n; m.total = cm; }
     const a0 = days[0]; const actRows = db.prepare("SELECT day, COUNT(DISTINCT user_id) users, SUM(CASE WHEN amount>0 THEN amount ELSE 0 END) xp FROM xp_log WHERE day>=? AND user_id IN (SELECT id FROM users WHERE role!='guest') GROUP BY day").all(a0); const am = Object.fromEntries(actRows.map(r => [r.day, r]));
-    json(res, 200, { total, today: tod, week: wk, month: mo, active: act, inactive: total - act, en: rows.filter(r => r.en_on).length, de: rows.filter(r => r.de_on).length, both: rows.filter(r => r.en_on && r.de_on).length, free: rows.filter(r => r.plan === 'free').length, paid: rows.filter(r => r.plan !== 'free').length, suspended: rows.filter(r => r.status === 'suspended').length, archived: rows.filter(r => r.status === 'archived').length, guests: db.prepare("SELECT COUNT(*) c FROM users WHERE role='guest'").get().c, subscriptionsEnabled: false,
-      levelsEn: lv('en'), levelsDe: lv('de'), langDist: [{ k: 'en', n: rows.filter(r => r.en_on && !r.de_on).length }, { k: 'de', n: rows.filter(r => r.de_on && !r.en_on).length }, { k: 'both', n: rows.filter(r => r.en_on && r.de_on).length }, { k: 'none', n: rows.filter(r => !r.en_on && !r.de_on).length }],
+    const G = "FROM users WHERE role='guest'", gr = db.prepare('SELECT created_at t ' + G).all().map(r => r.t), c0 = cairoStart(today), c7 = ago(6);
+    const guests = { total: gr.length, today: gr.filter(t => t >= c0).length, week: gr.filter(t => t >= c7).length, withProgress: db.prepare("SELECT COUNT(DISTINCT p.user_id) c FROM progress p JOIN users u ON u.id=p.user_id WHERE u.role='guest'").get().c };
+    const lg = { since: db.prepare("SELECT MIN(at) m FROM login_log").get().m || null, today: db.prepare("SELECT COUNT(*) c FROM login_log WHERE kind='login' AND at>=?").get(c0).c, todayUsers: db.prepare("SELECT COUNT(DISTINCT user_id) c FROM login_log WHERE kind='login' AND at>=?").get(c0).c, weekUsers: db.prepare("SELECT COUNT(DISTINCT user_id) c FROM login_log WHERE kind='login' AND at>=?").get(c7).c, activeToday: db.prepare("SELECT COUNT(DISTINCT user_id) c FROM (SELECT user_id FROM xp_log WHERE day=? UNION SELECT user_id FROM activity WHERE day=? AND seconds>0) WHERE user_id IN (SELECT id FROM users WHERE role!='guest')").get(today, today).c };
+    json(res, 200, { guestStats: guests, logins: lg, total, today: tod, week: wk, month: mo, active: act, inactive: total - act, en: rows.filter(r => r.en_on).length, de: rows.filter(r => r.de_on).length, ja: rows.filter(r => r.ja_on).length, both: rows.filter(r => LANGS.filter(l => r[l + '_on']).length >= 2).length, free: rows.filter(r => r.plan === 'free').length, paid: rows.filter(r => r.plan !== 'free').length, suspended: rows.filter(r => r.status === 'suspended').length, archived: rows.filter(r => r.status === 'archived').length, guests: db.prepare("SELECT COUNT(*) c FROM users WHERE role='guest'").get().c, subscriptionsEnabled: false,
+      levelsEn: lv('en'), levelsDe: lv('de'), levelsJa: lv('ja'), langDist: [...LANGS.map(l => ({ k: l, n: rows.filter(r => r[l + '_on'] && LANGS.filter(x => r[x + '_on']).length === 1).length })), { k: 'both', n: rows.filter(r => LANGS.filter(l => r[l + '_on']).length >= 2).length }, { k: 'none', n: rows.filter(r => !LANGS.some(l => r[l + '_on'])).length }],
       growth: { daily, weekly: weeks, monthly }, activity: days.map(d => ({ label: d, users: am[d]?.users || 0, xp: am[d]?.xp || 0 })), unread: unread(), serverTime: now, inactiveDays: settings().inactiveDays });
   });
 
@@ -222,6 +230,7 @@ export function mountOwner(ctx) {
     const ach = []; for (const e of exams.filter(e => e.passed)) ach.push({ at: e.at, kind: 'certificate', text: `${e.lang.toUpperCase()} ${e.level}`, code: e.code }); for (const m of [100, 500, 1000, 5000, 10000]) if (row.xp >= m) ach.push({ kind: 'xp', text: m + ' XP' }); for (const m of [1, 10, 25, 50, 100]) if (row.lessons >= m) ach.push({ kind: 'lessons', text: m + ' lessons' });
     out.activity = { lastActive: fmt(row.last_at), lastActiveAt: row.last_at, learningDays: learnDays, learningSeconds: secs, lessons: row.lessons, xp: row.xp, xpByDay: [...Array(30)].map((_, i) => { const d = dayOf(Date.now() - (29 - i) * DAY); return { label: d, xp: dm[d] || 0 }; }), events, achievements: ach, streakNote: 'Achievements are derived from certificates, XP and lesson counts (the learner app has no separate badges table).' };
     out.audit = db.prepare('SELECT id,at,actor,action,detail FROM audit_log WHERE user_id=? ORDER BY id DESC LIMIT 50').all(id).map(a => ({ ...a, when: fmt(a.at), detail: a.detail ? JSON.parse(a.detail) : null }));
+    out.logins = { count: db.prepare("SELECT COUNT(*) c FROM login_log WHERE user_id=? AND kind='login'").get(id).c, recent: db.prepare("SELECT at FROM login_log WHERE user_id=? AND kind='login' ORDER BY at DESC LIMIT 10").all(id).map(r => r.at), since: db.prepare('SELECT MIN(at) m FROM login_log').get().m || null };
     json(res, 200, out);
   });
   const target = pr => { const u = db.prepare("SELECT id,email,name,plan,status,role,admin_note FROM users WHERE id=? AND role!='guest'").get(+pr.id); if (!u) throw new HttpErr(404, 'No such user'); return u; };
@@ -264,18 +273,18 @@ export function mountOwner(ctx) {
   // ---------- Excel (real .xlsx; same filters as the list; audited) ----------
   O('GET', '/export.xlsx', async (o, req, res, q) => {
     const T = totals(); const { total, rows } = query(q, { all: true }); const ar = q.get('ui') === 'ar'; const H = (a, e) => `${a} / ${e}`;
-    const head = [H('رقم المستخدم', 'User ID'), H('الاسم', 'Name'), H('البريد الإلكتروني', 'Email'), H('تاريخ التسجيل', 'Registered date'), H('وقت التسجيل', 'Registered time'), H('آخر نشاط', 'Last activity'), H('اللغة', 'Language'), H('المستوى الإنجليزي', 'English level'), H('المستوى الألماني', 'German level'), H('الوحدة الحالية', 'Current unit'), H('الدرس الحالي', 'Current lesson'), H('نسبة التقدم', 'Progress'), H('النقاط XP', 'XP'), H('الدروس المكتملة', 'Lessons completed'), H('نتائج الاختبارات', 'Exam results'), H('حالة الحساب', 'Account status'), H('الاشتراك', 'Plan')];
+    const head = [H('رقم المستخدم', 'User ID'), H('الاسم', 'Name'), H('البريد الإلكتروني', 'Email'), H('تاريخ التسجيل', 'Registered date'), H('وقت التسجيل', 'Registered time'), H('آخر نشاط', 'Last activity'), H('اللغة', 'Language'), H('المستوى الإنجليزي', 'English level'), H('المستوى الألماني', 'German level'), H('المستوى الياباني', 'Japanese level'), H('الوحدة الحالية', 'Current unit'), H('الدرس الحالي', 'Current lesson'), H('نسبة التقدم', 'Progress'), H('النقاط XP', 'XP'), H('الدروس المكتملة', 'Lessons completed'), H('نتائج الاختبارات', 'Exam results'), H('حالة الحساب', 'Account status'), H('الاشتراك', 'Plan')];
     const exQ = db.prepare('SELECT lang,level,passed,overall FROM level_results WHERE user_id=? ORDER BY at'); const off = tzOff(Date.now()) / 60000; const out = [head];
     for (const r of rows) {
       const langs = LANGS.filter(l => r[l + '_on']); const curs = langs.map(l => ({ l, c: current(r.id, l, r[l + '_idx']) })); const done = langs.reduce((s, l) => s + r[l + '_done'], 0), tot = langs.reduce((s, l) => s + T[l], 0);
       const midnight = cairoStart(dayOf(r.reg)); const st = (r.status || 'active');
-      out.push([{ v: r.id, t: 'int' }, r.name || '', r.email, { v: midnight, t: 'date' }, new Date(r.reg).toLocaleTimeString('en-GB', { timeZone: TZ }), { v: r.last_at, t: 'date' }, langs.map(l => l === 'en' ? 'English' : 'Deutsch').join(' + ') || 'غير محدد / Not set', levelName(r.en_idx) || (r.en_on ? '-' : 'غير محدد / Not set'), levelName(r.de_idx) || (r.de_on ? '-' : 'غير محدد / Not set'),
+      out.push([{ v: r.id, t: 'int' }, r.name || '', r.email, { v: midnight, t: 'date' }, new Date(r.reg).toLocaleTimeString('en-GB', { timeZone: TZ }), { v: r.last_at, t: 'date' }, langs.map(l => l === 'en' ? 'English' : l === 'de' ? 'Deutsch' : '日本語 Japanese').join(' + ') || 'غير محدد / Not set', levelName(r.en_idx) || (r.en_on ? '-' : 'غير محدد / Not set'), levelName(r.de_idx) || (r.de_on ? '-' : 'غير محدد / Not set'), levelName(r.ja_idx) || (r.ja_on ? '-' : 'غير محدد / Not set'),
         curs.map(x => x.c?.unit != null ? `${x.l.toUpperCase()}: ${x.c.unit}${x.c.unitTitle ? ' ' + x.c.unitTitle : ''}` : x.c?.levelComplete ? `${x.l.toUpperCase()}: level done` : '').filter(Boolean).join(' | '), curs.map(x => x.c?.lesson ? `${x.l.toUpperCase()}: ${x.c.lesson}` : '').filter(Boolean).join(' | '),
         { v: tot ? done / tot : null, t: 'pct' }, { v: r.xp, t: 'int' }, { v: r.lessons, t: 'int' }, exQ.all(r.id).map(e => `${e.lang.toUpperCase()} ${e.level} ${e.overall}% ${e.passed ? 'passed' : 'not passed'}`).join('; ') || '-', st === 'active' ? 'نشط / Active' : st === 'suspended' ? 'موقوف / Suspended' : 'مؤرشف / Archived', r.plan]);
     }
     const desc = [...['q', 'filter', 'lang', 'level', 'status', 'plan', 'from', 'to'].filter(k => q.get(k)).map(k => `${k}=${q.get(k)}`)].join(', ') || 'all users';
     const info = [['', ''], ['Export / التصدير', 'Lingua Academy users'], ['Rows / الصفوف', total], ['Filters / الفلاتر', desc], ['Exported at (Cairo) / وقت التصدير', fmt(Date.now())], ['Note / ملاحظة', 'No passwords or tokens are included. Progress = lessons done / all published lessons in the learned languages.']]; info[0] = ['Field / الحقل', 'Value / القيمة'];
-    const buf = buildWorkbook([{ name: 'Users', rows: out, widths: [10, 22, 30, 17, 14, 18, 16, 14, 14, 26, 34, 12, 10, 12, 44, 16, 10], rtl: ar, filter: true }, { name: 'Info', rows: info, widths: [32, 70] }], { offsetMin: off });
+    const buf = buildWorkbook([{ name: 'Users', rows: out, widths: [10, 22, 30, 17, 14, 18, 16, 14, 14, 14, 26, 34, 12, 10, 12, 44, 16, 10], rtl: ar, filter: true }, { name: 'Info', rows: info, widths: [32, 70] }], { offsetMin: off });
     audit(o, 'export_users', null, { rows: total, filters: desc }); res.writeHead(200, { 'content-type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'content-disposition': `attachment; filename="lingua-users-${dayOf()}.xlsx"`, 'content-length': buf.length, 'cache-control': 'no-store' }); res.end(buf);
   });
 }

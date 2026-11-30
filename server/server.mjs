@@ -60,11 +60,14 @@ CREATE TABLE IF NOT EXISTS push_subs(id INTEGER PRIMARY KEY, user_id INTEGER NOT
 CREATE TABLE IF NOT EXISTS notif_log(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, kind TEXT NOT NULL, day TEXT NOT NULL, at INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS review_log(user_id INTEGER NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id, day));
 CREATE TABLE IF NOT EXISTS lesson_state(user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, state TEXT NOT NULL, updated_at INTEGER NOT NULL, PRIMARY KEY(user_id, lesson_id));
+CREATE TABLE IF NOT EXISTS login_log(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, at INTEGER NOT NULL, kind TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_login_log ON login_log(user_id, at);
 CREATE TABLE IF NOT EXISTS activity(user_id INTEGER NOT NULL, lang TEXT NOT NULL, day TEXT NOT NULL, seconds INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id, lang, day));
 CREATE INDEX IF NOT EXISTS idx_vocab_due ON vocab(user_id, lang, due);
 CREATE INDEX IF NOT EXISTS idx_xp ON xp_log(user_id, day);
 `);
 try { db.exec('ALTER TABLE xp_log ADD COLUMN lang TEXT'); } catch { }
+try { db.exec('ALTER TABLE vocab ADD COLUMN miss INTEGER NOT NULL DEFAULT 0'); } catch { } // lesson mistakes still to be mastered (0 = none)
 // One-time backfill: points earned before per-language tracking go to the language the user was learning (their saved setting; en if none).
 // One-time migration of old points to per-language points. A lesson's points follow the language of the lesson attempt saved at the same moment; anything else (reviews, chat, stories) goes to the language the user was studying. Nothing is deleted.
 for (const r of db.prepare('SELECT DISTINCT user_id FROM xp_log WHERE lang IS NULL').all()) {
@@ -215,8 +218,8 @@ R('POST', '/api/auth/register', async (req, res) => {
 R('POST', '/api/auth/guest', async (req, res) => {
   if (limited('guest' + req.socket.remoteAddress, 10, 3600e3)) throw new HttpErr(429, 'Too many guest sessions, try later');
   const email = 'guest-' + crypto.randomBytes(8).toString('hex') + '@guest.invalid';
-  const r = db.prepare('INSERT INTO users(email,name,pw_hash,role,settings,created_at) VALUES(?,?,?,?,?,?)').run(email, '', hashPw(crypto.randomBytes(24).toString('hex')), 'guest', JSON.stringify(DEFAULT_SETTINGS), Date.now());
-  const u = db.prepare('SELECT * FROM users WHERE id=?').get(r.lastInsertRowid);
+  const gb = await body(req).catch(() => ({})), gname = String((gb && gb.name) || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 60); const r = db.prepare('INSERT INTO users(email,name,pw_hash,role,settings,created_at) VALUES(?,?,?,?,?,?)').run(email, gname, hashPw(crypto.randomBytes(24).toString('hex')), 'guest', JSON.stringify(DEFAULT_SETTINGS), Date.now());
+  const u = db.prepare('SELECT * FROM users WHERE id=?').get(r.lastInsertRowid); db.prepare('INSERT INTO login_log(user_id,at,kind) VALUES(?,?,?)').run(u.id, Date.now(), 'guest');
   json(res, 200, { token: sign({ uid: u.id, exp: Date.now() + 30 * 864e5 }), user: pub(u) });
 });
 R('POST', '/api/auth/upgrade', async (req, res) => {
@@ -236,7 +239,7 @@ R('POST', '/api/auth/login', async (req, res) => {
   const u = db.prepare('SELECT * FROM users WHERE email=?').get(email);
   if (!u || !checkPw(String(b.password), u.pw_hash)) throw new HttpErr(401, 'Wrong email or password');
   if (u.status && u.status !== 'active') throw new HttpErr(403, 'This account is not active. Contact the academy.');
-  db.prepare('UPDATE users SET last_login_at=? WHERE id=?').run(Date.now(), u.id);
+  db.prepare('UPDATE users SET last_login_at=? WHERE id=?').run(Date.now(), u.id); db.prepare('INSERT INTO login_log(user_id,at,kind) VALUES(?,?,?)').run(u.id, Date.now(), 'login');
   json(res, 200, { token: sign({ uid: u.id, exp: Date.now() + 30 * 864e5 }), user: pub(u) });
 });
 R('POST', '/api/auth/forgot', async (req, res) => {
@@ -345,9 +348,19 @@ R('POST', '/api/vocab/add', async (req, res) => {
   db.prepare('INSERT INTO vocab(user_id,lang,word,data,due) VALUES(?,?,?,?,?) ON CONFLICT(user_id,lang,word) DO NOTHING').run(u.id, b.lang, String(b.word).slice(0, 100), JSON.stringify(data), Date.now());
   json(res, 200, { ok: true });
 });
+R('POST', '/api/vocab/mistake', async (req, res) => {
+  // Words the learner got wrong in a lesson: added to that language's spaced repetition (or pulled back to due now) and flagged for "Review my mistakes".
+  const u = authUser(req); const b = await body(req); if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang'); const items = Array.isArray(b.words) ? b.words.slice(0, 12) : [];
+  let n = 0; for (const w of items) {
+    if (!w || typeof w.word !== 'string' || !w.word) continue; const word = w.word.slice(0, 100); const data = { w: word, ar: String(w.ar || '').slice(0, 200), pron: String(w.pron || '').slice(0, 200), pos: String(w.pos || '').slice(0, 40), ex: String(w.ex || '').slice(0, 300), ex_ar: String(w.ex_ar || '').slice(0, 300) };
+    db.prepare('INSERT INTO vocab(user_id,lang,word,data,due,miss) VALUES(?,?,?,?,?,1) ON CONFLICT(user_id,lang,word) DO UPDATE SET miss=MIN(miss+1,3), due=excluded.due, interval_days=0').run(u.id, b.lang, word, JSON.stringify(data), Date.now()); n++;
+  }
+  json(res, 200, { ok: true, n });
+});
 R('GET', '/api/vocab', async (req, res, q) => {
   const u = authUser(req); const lang = q.get('lang') || 'en'; const mode = q.get('due') === '1';
-  const rows = db.prepare(`SELECT id,word,data,favorite,ease,interval_days,reps,lapses,due FROM vocab WHERE user_id=? AND lang=? ${mode ? 'AND due<=?' : ''} ORDER BY due LIMIT 200`).all(...(mode ? [u.id, lang, Date.now()] : [u.id, lang]));
+  const mis = q.get('mistakes') === '1';
+  const rows = db.prepare(`SELECT id,word,data,favorite,ease,interval_days,reps,lapses,due,miss FROM vocab WHERE user_id=? AND lang=? ${mode ? 'AND due<=?' : ''} ${mis ? 'AND miss>0' : ''} ORDER BY ${mis ? 'miss DESC, due' : 'due'} LIMIT 200`).all(...(mode ? [u.id, lang, Date.now()] : [u.id, lang]));
   json(res, 200, { words: rows.map(r => ({ ...r, data: JSON.parse(r.data) })) });
 });
 R('POST', '/api/vocab/:id/review', async (req, res, q, p) => {
@@ -355,6 +368,7 @@ R('POST', '/api/vocab/:id/review', async (req, res, q, p) => {
   const c = db.prepare('SELECT * FROM vocab WHERE id=? AND user_id=?').get(+p.id, u.id); if (!c) throw new HttpErr(404, 'Not found');
   db.prepare('INSERT INTO review_log(user_id,day,n) VALUES(?,?,1) ON CONFLICT(user_id,day) DO UPDATE SET n=n+1').run(u.id, dayStr());
   const n = sm2(c, b.quality); db.prepare('UPDATE vocab SET ease=?,interval_days=?,reps=?,lapses=?,due=? WHERE id=?').run(n.ease, n.interval_days, n.reps, n.lapses, n.due, c.id);
+  if (c.miss > 0) db.prepare('UPDATE vocab SET miss=? WHERE id=?').run(b.quality >= 2 ? c.miss - 1 : c.miss, c.id); // a good answer works one mistake off; still wrong keeps it in the mistakes list
   if (b.quality > 0) addXp(u.id, 1, 'review', c.lang); else db.prepare('INSERT INTO errors(user_id,lang,item,at) VALUES(?,?,?,?)').run(u.id, c.lang, 'vocab:' + c.word, Date.now());
   json(res, 200, { next_due: n.due, interval_days: n.interval_days });
 });
