@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import zlib from 'node:zlib';
+import { restoreIfMissing, startPersist } from './persist.mjs';
 const gzCache = new Map();
 import { sendMail, smtpConfigured } from './mailer.mjs';
 import { mountOwner } from './owner.mjs';
@@ -37,6 +38,7 @@ fs.mkdirSync(path.dirname(CFG.dbPath), { recursive: true });
 fs.mkdirSync(CFG.ttsCache, { recursive: true });
 
 // ---- database ----
+const persistRestore = await restoreIfMissing({ dbPath: CFG.dbPath, secret: CFG.secret, env });
 const db = new DatabaseSync(CFG.dbPath);
 db.exec(`
 PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;
@@ -680,7 +682,9 @@ R('GET', '/api/admin/backup.db', async (req, res) => { admin(req); const r = bac
 if (env.NOTIFIER !== 'off') { setInterval(() => flushSignups().catch(() => { }), 5 * 60e3).unref(); setInterval(() => { try { const dir = env.BACKUP_DIR || path.join(path.dirname(CFG.dbPath), 'backups'); const last = fs.existsSync(dir) ? fs.readdirSync(dir).filter(x => x.endsWith('.db')).sort().pop() : null; if (!last || Date.now() - fs.statSync(path.join(dir, last)).mtimeMs > 20 * 3600e3) backupNow(); } catch (e) { console.error('backup', e.message); } }, 30 * 60e3).unref(); setTimeout(() => { try { backupNow(); } catch (e) { console.error('backup', e.message); } }, 60e3).unref(); }
 
 // ---- Owner dashboard (separate app at /owner): own owner accounts and sessions, same database. See server/owner.mjs
-R('GET', '/api/health', async (req, res) => { db.prepare('SELECT 1').get(); json(res, 200, { ok: true }); });
+const persist = startPersist({ db, dbPath: CFG.dbPath, secret: CFG.secret, env });
+for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => { Promise.race([persist.flush(true), new Promise(r => setTimeout(r, 15000))]).finally(() => process.exit(0)); });
+R('GET', '/api/health', async (req, res) => { db.prepare('SELECT 1').get(); json(res, 200, { ok: true, persist: persist.enabled ? persist.backend : 'off' }); });
 const ownerHooks = {};
 mountOwner({ db, R, json, body, HttpErr, limited, env, backupNow: () => backupNow(), smtpOn: () => smtpConfigured(env), hooks: ownerHooks, deleteUser(id) { db.exec('BEGIN'); try { for (const t of USER_TABLES) db.prepare(`DELETE FROM ${t} WHERE user_id=?`).run(id); db.prepare('DELETE FROM signup_outbox WHERE user_id=?').run(id); db.prepare('DELETE FROM friends WHERE user_id=? OR friend_id=?').run(id, id); db.prepare("DELETE FROM users WHERE id=? AND role!='guest'").run(id); db.exec('COMMIT'); } catch (e) { db.exec('ROLLBACK'); throw e; } } });
 
