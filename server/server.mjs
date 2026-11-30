@@ -704,6 +704,9 @@ const server = http.createServer(async (req, res) => {
   res.setHeader('x-content-type-options', 'nosniff'); res.setHeader('referrer-policy', 'no-referrer');
   try {
     if (url.pathname.startsWith('/api/')) {
+      // native Android apps (Capacitor) call this API from https://localhost; token auth, no cookies
+      const og = req.headers.origin; if (og && /^(https?|capacitor):\/\/localhost(:\d+)?$/.test(og)) { res.setHeader('access-control-allow-origin', og); res.setHeader('vary', 'Origin'); res.setHeader('access-control-expose-headers', 'x-tts-provider'); }
+      if (req.method === 'OPTIONS') { res.writeHead(204, { 'access-control-allow-methods': 'GET,POST,PUT,PATCH,DELETE,OPTIONS', 'access-control-allow-headers': 'authorization,content-type', 'access-control-max-age': '86400' }); return res.end(); }
       for (const r of routes) { if (r.m !== req.method) continue; const m = r.re.exec(url.pathname); if (m) return await r.h(req, res, url.searchParams, m.groups || {}); }
       throw new HttpErr(404, 'No such endpoint');
     }
