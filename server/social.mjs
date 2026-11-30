@@ -1,5 +1,6 @@
 // Gamification: daily challenges, badges (computed from real data), friends by invite code, leaderboards (7-day XP).
 import crypto from 'node:crypto';
+import { LANGS } from './langs.mjs';
 export const BADGES = [
   { id: 'streak3', t: 'Streak 3 days', ar: 'سلسلة ٣ أيام', kind: 'streak', n: 3 }, { id: 'streak7', t: 'Streak 7 days', ar: 'سلسلة ٧ أيام', kind: 'streak', n: 7 }, { id: 'streak30', t: 'Streak 30 days', ar: 'سلسلة ٣٠ يوما', kind: 'streak', n: 30 },
   { id: 'lessons1', t: 'First lesson', ar: 'أول درس', kind: 'lessons', n: 1 }, { id: 'lessons10', t: '10 lessons', ar: '١٠ دروس', kind: 'lessons', n: 10 }, { id: 'lessons50', t: '50 lessons', ar: '٥٠ درسا', kind: 'lessons', n: 50 },
@@ -44,13 +45,13 @@ export function mountSocial(c) {
       chat: db.prepare("SELECT COUNT(*) c FROM chat_messages WHERE user_id=? AND role='user' AND at>=?").get(uid, from).c,
       reviews: db.prepare('SELECT COALESCE(n,0) n FROM review_log WHERE user_id=? AND day=?').get(uid, d)?.n || 0 };
   };
-  const earned = uid => {
-    const lang = 'en'; const st = stats(uid, lang);
-    const v = { streak: st.streak, xp: st.xp, lessons: db.prepare('SELECT COUNT(*) c FROM progress WHERE user_id=?').get(uid).c, perfect: db.prepare('SELECT COUNT(*) c FROM progress WHERE user_id=? AND best_score=100').get(uid).c,
-      stories: db.prepare('SELECT COUNT(*) c FROM story_progress WHERE user_id=? AND best_score>=60').get(uid).c, words: db.prepare('SELECT COUNT(*) c FROM vocab WHERE user_id=?').get(uid).c, levels: db.prepare('SELECT COUNT(DISTINCT lang||level) c FROM level_results WHERE user_id=? AND passed=1').get(uid).c };
+  const earned = (uid, lang = 'en') => {
+    const st = stats(uid, lang);
+    const v = { streak: st.streak, xp: st.xp, lessons: db.prepare('SELECT COUNT(*) c FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=? AND l.lang=?').get(uid, lang).c, perfect: db.prepare('SELECT COUNT(*) c FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=? AND l.lang=? AND p.best_score=100').get(uid, lang).c,
+      stories: db.prepare("SELECT COUNT(*) c FROM story_progress WHERE user_id=? AND best_score>=60 AND story_id LIKE ?").get(uid, lang + '-%').c, words: db.prepare('SELECT COUNT(*) c FROM vocab WHERE user_id=? AND lang=?').get(uid, lang).c, levels: db.prepare('SELECT COUNT(DISTINCT lang||level) c FROM level_results WHERE user_id=? AND lang=? AND passed=1').get(uid, lang).c };
     return BADGES.map(b => ({ id: b.id, title: b.t, title_ar: b.ar, target: b.n, value: Math.min(v[b.kind], b.n), earned: v[b.kind] >= b.n }));
   };
-  R('GET', '/api/badges', async (req, res) => { const u = authUser(req); const b = earned(u.id); json(res, 200, { badges: b, earned: b.filter(x => x.earned).length, total: b.length }); });
+  R('GET', '/api/badges', async (req, res, q) => { const u = authUser(req); let lg = q.get('lang'); if (!LANGS.includes(lg)) { try { lg = JSON.parse(u.settings).learning; } catch { } } if (!LANGS.includes(lg)) lg = 'en'; const b = earned(u.id, lg); json(res, 200, { badges: b, earned: b.filter(x => x.earned).length, total: b.length }); });
   R('GET', '/api/challenges', async (req, res) => {
     const u = authUser(req); const d = dayStr(), m = metrics(u.id); const claimed = new Set(db.prepare('SELECT key FROM challenge_claims WHERE user_id=? AND day=?').all(u.id, d).map(r => r.key));
     json(res, 200, { day: d, bonusXp: CHALLENGE_BONUS_XP, challenges: pickChallenges(d).map(c => ({ key: c.key, title: c.t, title_ar: c.ar, target: c.target, value: Math.min(m[c.metric], c.target), done: m[c.metric] >= c.target, claimed: claimed.has(c.key) })) });
@@ -77,7 +78,7 @@ export function mountSocial(c) {
     const u = authUser(req); real(u); const scope = q.get('scope') === 'global' ? 'global' : 'friends';
     let ids; if (scope === 'friends') ids = [u.id, ...db.prepare('SELECT friend_id FROM friends WHERE user_id=?').all(u.id).map(r => r.friend_id)];
     else ids = db.prepare('SELECT user_id FROM social_settings WHERE global_opt_in=1').all().map(r => r.user_id).filter(id => id !== u.id).concat(setting(u.id).global_opt_in ? [u.id] : []);
-    const rows = ids.map(id => { const usr = db.prepare('SELECT id,name FROM users WHERE id=?').get(id); return usr && { id, me: id === u.id, name: shownName(id, usr.name), weekXp: weekXp(id), streak: stats(id, 'en').streak }; }).filter(Boolean).sort((a, b) => b.weekXp - a.weekXp || a.name.localeCompare(b.name)).slice(0, 50).map((r, i) => ({ rank: i + 1, ...r, id: r.me ? r.id : undefined }));
+    const rows = ids.map(id => { const usr = db.prepare('SELECT id,name FROM users WHERE id=?').get(id); return usr && { id, me: id === u.id, name: shownName(id, usr.name), weekXp: weekXp(id), streak: stats(id, JSON.parse(db.prepare('SELECT settings FROM users WHERE id=?').get(id)?.settings || '{}').learning || 'en').streak }; }).filter(Boolean).sort((a, b) => b.weekXp - a.weekXp || a.name.localeCompare(b.name)).slice(0, 50).map((r, i) => ({ rank: i + 1, ...r, id: r.me ? r.id : undefined }));
     json(res, 200, { scope, window: 'last 7 days', optedIn: !!setting(u.id).global_opt_in, rows });
   });
   R('GET', '/api/social/friends', async (req, res) => { const u = authUser(req); real(u); json(res, 200, { friends: db.prepare('SELECT f.friend_id id, u.name FROM friends f JOIN users u ON u.id=f.friend_id WHERE f.user_id=?').all(u.id).map(r => ({ id: r.id, name: shownName(r.id, r.name), weekXp: weekXp(r.id), streak: stats(r.id, 'en').streak })) }); });

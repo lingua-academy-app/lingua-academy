@@ -1,29 +1,570 @@
-{"en":[
-{"id":"en-1","level":"A1","skill":"grammar","q":"She ___ a teacher.","options":["am","is","are","be"],"answer":1},
-{"id":"en-2","level":"A1","skill":"vocab","q":"What is the opposite of \"big\"?","options":["small","tall","long","old"],"answer":0},
-{"id":"en-3","level":"A1","skill":"reading","text":"Tom is 12. He has a dog. The dog's name is Max.","q":"What is the dog's name?","options":["Tom","Max","Dog","Ben"],"answer":1},
-{"id":"en-4","level":"A2","skill":"grammar","q":"Yesterday we ___ to the market.","options":["go","goes","went","going"],"answer":2},
-{"id":"en-5","level":"A2","skill":"vocab","q":"Choose the right word: I'm hungry. I want to ___ lunch.","options":["make a drink","have","do","say"],"answer":1},
-{"id":"en-6","level":"A2","skill":"listening","say":"I'm going to visit my grandmother on Sunday.","q":"When is the speaker visiting?","options":["On Saturday","On Sunday","Tomorrow","Next year"],"answer":1},
-{"id":"en-7","level":"B1","skill":"grammar","q":"If it rains tomorrow, we ___ at home.","options":["stay","will stay","stayed","would stayed"],"answer":1},
-{"id":"en-8","level":"B1","skill":"reading","text":"Although the hotel was cheap, the rooms were clean and the staff were very helpful. We would stay there again.","q":"What does the writer think of the hotel?","options":["It was dirty.","It was good value.","It was expensive.","The staff were rude."],"answer":1},
-{"id":"en-9","level":"B1","skill":"listening","say":"I've been waiting for the bus for twenty minutes.","q":"How long has the speaker been waiting?","options":["Two minutes","Twelve minutes","Twenty minutes","Two hours"],"answer":2},
-{"id":"en-10","level":"B2","skill":"grammar","q":"I wish I ___ more time to study last week.","options":["have","had","had had","would have"],"answer":2},
-{"id":"en-11","level":"B2","skill":"vocab","q":"The manager decided to ___ the meeting because several people were ill.","options":["put off","put on","put out","put up"],"answer":0},
-{"id":"en-12","level":"B2","skill":"reading","text":"Remote work has increased flexibility, but some employees report feeling isolated, and managers struggle to measure productivity without direct supervision.","q":"Which is a drawback mentioned?","options":["Higher salaries","Loneliness","Longer commutes","Fewer holidays"],"answer":1},
-{"id":"en-13","level":"C1","skill":"grammar","q":"Not only ___ late, but he also forgot the documents.","options":["he arrived","did he arrive","he did arrive","arrived he"],"answer":1},
-{"id":"en-14","level":"C1","skill":"vocab","q":"The new policy was met with widespread ___, and many employees signed a petition.","options":["acclaim","indifference","dissent","compliance"],"answer":2},
-{"id":"en-15","level":"C1","skill":"reading","text":"Far from resolving the crisis, the measures merely deferred it, shifting the burden onto future generations.","q":"What does the author imply about the measures?","options":["They solved the problem.","They postponed the problem.","They were never applied.","They reduced debt."],"answer":1}],
-"de":[
-{"id":"de-1","level":"A1","skill":"grammar","q":"Ich ___ Student.","options":["bin","bist","ist","sind"],"answer":0},
-{"id":"de-2","level":"A1","skill":"vocab","q":"Was bedeutet \"Danke\"?","options":["Bitte","Entschuldigung","Thank you","Tschüss"],"answer":2},
-{"id":"de-3","level":"A1","skill":"reading","text":"Anna wohnt in Berlin. Sie hat eine Katze. Die Katze heißt Luna.","q":"Wie heißt die Katze?","options":["Anna","Berlin","Luna","Max"],"answer":2},
-{"id":"de-4","level":"A2","skill":"grammar","q":"Gestern ___ ich ins Kino gegangen.","options":["habe","bin","war","wurde"],"answer":1},
-{"id":"de-5","level":"A2","skill":"grammar","q":"Ich sehe ___ Mann.","options":["der","den","dem","des"],"answer":1},
-{"id":"de-6","level":"A2","skill":"listening","say":"Ich fahre am Sonntag zu meiner Oma.","q":"Wann fährt der Sprecher zur Oma?","options":["Am Samstag","Am Sonntag","Morgen","Nächstes Jahr"],"answer":1},
-{"id":"de-7","level":"B1","skill":"grammar","q":"Ich weiß nicht, ob er morgen ___.","options":["kommt","kommen","kommt er","er kommt"],"answer":0},
-{"id":"de-8","level":"B1","skill":"grammar","q":"Das ist der Mann, ___ ich gestern gesehen habe.","options":["der","den","dem","dessen"],"answer":1},
-{"id":"de-9","level":"B1","skill":"reading","text":"Obwohl das Hotel günstig war, waren die Zimmer sauber und das Personal sehr freundlich.","q":"Wie findet der Autor das Hotel?","options":["Schmutzig","Gut für den Preis","Zu teuer","Unfreundlich"],"answer":1},
-{"id":"de-10","level":"B2","skill":"grammar","q":"Wenn ich mehr Zeit ___, würde ich öfter reisen.","options":["habe","hätte","hatte","haben würde"],"answer":1},
-{"id":"de-11","level":"B2","skill":"grammar","q":"Das Haus ___ letztes Jahr gebaut.","options":["wurde","wird","war","hat"],"answer":0},
-{"id":"de-12","level":"B2","skill":"reading","text":"Die Befragten gaben an, dass flexible Arbeitszeiten ihre Zufriedenheit steigern, auch wenn die Abgrenzung zwischen Beruf und Privatleben schwerer fällt.","q":"Was ist ein Nachteil?","options":["Weniger Gehalt","Schwierige Trennung von Arbeit und Freizeit","Längere Arbeitswege","Weniger Urlaub"],"answer":1}]}
+{
+ "en": [
+  {
+   "id": "en-1",
+   "level": "A1",
+   "skill": "grammar",
+   "q": "She ___ a teacher.",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-2",
+   "level": "A1",
+   "skill": "vocab",
+   "q": "What is the opposite of \"big\"?",
+   "options": [
+    "small",
+    "tall",
+    "long",
+    "old"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "en-3",
+   "level": "A1",
+   "skill": "reading",
+   "text": "Tom is 12. He has a dog. The dog's name is Max.",
+   "q": "What is the dog's name?",
+   "options": [
+    "Tom",
+    "Max",
+    "Dog",
+    "Ben"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-4",
+   "level": "A2",
+   "skill": "grammar",
+   "q": "Yesterday we ___ to the market.",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "going"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "en-5",
+   "level": "A2",
+   "skill": "vocab",
+   "q": "Choose the right word: I'm hungry. I want to ___ lunch.",
+   "options": [
+    "make a drink",
+    "have",
+    "do",
+    "say"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-6",
+   "level": "A2",
+   "skill": "listening",
+   "say": "I'm going to visit my grandmother on Sunday.",
+   "q": "When is the speaker visiting?",
+   "options": [
+    "On Saturday",
+    "On Sunday",
+    "Tomorrow",
+    "Next year"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-7",
+   "level": "B1",
+   "skill": "grammar",
+   "q": "If it rains tomorrow, we ___ at home.",
+   "options": [
+    "stay",
+    "will stay",
+    "stayed",
+    "would stayed"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-8",
+   "level": "B1",
+   "skill": "reading",
+   "text": "Although the hotel was cheap, the rooms were clean and the staff were very helpful. We would stay there again.",
+   "q": "What does the writer think of the hotel?",
+   "options": [
+    "It was dirty.",
+    "It was good value.",
+    "It was expensive.",
+    "The staff were rude."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-9",
+   "level": "B1",
+   "skill": "listening",
+   "say": "I've been waiting for the bus for twenty minutes.",
+   "q": "How long has the speaker been waiting?",
+   "options": [
+    "Two minutes",
+    "Twelve minutes",
+    "Twenty minutes",
+    "Two hours"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "en-10",
+   "level": "B2",
+   "skill": "grammar",
+   "q": "I wish I ___ more time to study last week.",
+   "options": [
+    "have",
+    "had",
+    "had had",
+    "would have"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "en-11",
+   "level": "B2",
+   "skill": "vocab",
+   "q": "The manager decided to ___ the meeting because several people were ill.",
+   "options": [
+    "put off",
+    "put on",
+    "put out",
+    "put up"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "en-12",
+   "level": "B2",
+   "skill": "reading",
+   "text": "Remote work has increased flexibility, but some employees report feeling isolated, and managers struggle to measure productivity without direct supervision.",
+   "q": "Which is a drawback mentioned?",
+   "options": [
+    "Higher salaries",
+    "Loneliness",
+    "Longer commutes",
+    "Fewer holidays"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-13",
+   "level": "C1",
+   "skill": "grammar",
+   "q": "Not only ___ late, but he also forgot the documents.",
+   "options": [
+    "he arrived",
+    "did he arrive",
+    "he did arrive",
+    "arrived he"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "en-14",
+   "level": "C1",
+   "skill": "vocab",
+   "q": "The new policy was met with widespread ___, and many employees signed a petition.",
+   "options": [
+    "acclaim",
+    "indifference",
+    "dissent",
+    "compliance"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "en-15",
+   "level": "C1",
+   "skill": "reading",
+   "text": "Far from resolving the crisis, the measures merely deferred it, shifting the burden onto future generations.",
+   "q": "What does the author imply about the measures?",
+   "options": [
+    "They solved the problem.",
+    "They postponed the problem.",
+    "They were never applied.",
+    "They reduced debt."
+   ],
+   "answer": 1
+  }
+ ],
+ "de": [
+  {
+   "id": "de-1",
+   "level": "A1",
+   "skill": "grammar",
+   "q": "Ich ___ Student.",
+   "options": [
+    "bin",
+    "bist",
+    "ist",
+    "sind"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "de-2",
+   "level": "A1",
+   "skill": "vocab",
+   "q": "Was bedeutet \"Danke\"?",
+   "options": [
+    "Bitte",
+    "Entschuldigung",
+    "Thank you",
+    "Tschüss"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "de-3",
+   "level": "A1",
+   "skill": "reading",
+   "text": "Anna wohnt in Berlin. Sie hat eine Katze. Die Katze heißt Luna.",
+   "q": "Wie heißt die Katze?",
+   "options": [
+    "Anna",
+    "Berlin",
+    "Luna",
+    "Max"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "de-4",
+   "level": "A2",
+   "skill": "grammar",
+   "q": "Gestern ___ ich ins Kino gegangen.",
+   "options": [
+    "habe",
+    "bin",
+    "war",
+    "wurde"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-5",
+   "level": "A2",
+   "skill": "grammar",
+   "q": "Ich sehe ___ Mann.",
+   "options": [
+    "der",
+    "den",
+    "dem",
+    "des"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-6",
+   "level": "A2",
+   "skill": "listening",
+   "say": "Ich fahre am Sonntag zu meiner Oma.",
+   "q": "Wann fährt der Sprecher zur Oma?",
+   "options": [
+    "Am Samstag",
+    "Am Sonntag",
+    "Morgen",
+    "Nächstes Jahr"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-7",
+   "level": "B1",
+   "skill": "grammar",
+   "q": "Ich weiß nicht, ob er morgen ___.",
+   "options": [
+    "kommt",
+    "kommen",
+    "kommt er",
+    "er kommt"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "de-8",
+   "level": "B1",
+   "skill": "grammar",
+   "q": "Das ist der Mann, ___ ich gestern gesehen habe.",
+   "options": [
+    "der",
+    "den",
+    "dem",
+    "dessen"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-9",
+   "level": "B1",
+   "skill": "reading",
+   "text": "Obwohl das Hotel günstig war, waren die Zimmer sauber und das Personal sehr freundlich.",
+   "q": "Wie findet der Autor das Hotel?",
+   "options": [
+    "Schmutzig",
+    "Gut für den Preis",
+    "Zu teuer",
+    "Unfreundlich"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-10",
+   "level": "B2",
+   "skill": "grammar",
+   "q": "Wenn ich mehr Zeit ___, würde ich öfter reisen.",
+   "options": [
+    "habe",
+    "hätte",
+    "hatte",
+    "haben würde"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "de-11",
+   "level": "B2",
+   "skill": "grammar",
+   "q": "Das Haus ___ letztes Jahr gebaut.",
+   "options": [
+    "wurde",
+    "wird",
+    "war",
+    "hat"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "de-12",
+   "level": "B2",
+   "skill": "reading",
+   "text": "Die Befragten gaben an, dass flexible Arbeitszeiten ihre Zufriedenheit steigern, auch wenn die Abgrenzung zwischen Beruf und Privatleben schwerer fällt.",
+   "q": "Was ist ein Nachteil?",
+   "options": [
+    "Weniger Gehalt",
+    "Schwierige Trennung von Arbeit und Freizeit",
+    "Längere Arbeitswege",
+    "Weniger Urlaub"
+   ],
+   "answer": 1
+  }
+ ],
+ "ja": [
+  {
+   "id": "ja-1",
+   "skill": "grammar",
+   "q": "わたしは がくせい ___。",
+   "level": "A1",
+   "options": [
+    "でした",
+    "ます",
+    "ですか",
+    "です"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ja-2",
+   "skill": "vocab",
+   "q": "「ありがとう」の いみは？",
+   "level": "A1",
+   "options": [
+    "Good morning",
+    "Thank you",
+    "Goodbye",
+    "Sorry"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-3",
+   "skill": "grammar",
+   "q": "これ ___ ほん です。",
+   "level": "A1",
+   "options": [
+    "に",
+    "で",
+    "を",
+    "は"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ja-4",
+   "skill": "reading",
+   "text": "さとうさんは にほんじん です。せんせい です。",
+   "q": "さとうさんの しごとは なに ですか。",
+   "level": "A1",
+   "options": [
+    "いしゃ",
+    "せんせい",
+    "がくせい",
+    "かいしゃいん"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-5",
+   "skill": "grammar",
+   "q": "まいあさ 七じ ___ おきます。",
+   "level": "A1",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "と"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "ja-6",
+   "skill": "grammar",
+   "q": "きのう えいがを ___。",
+   "level": "A2",
+   "options": [
+    "みます",
+    "みました",
+    "みません",
+    "みて"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-7",
+   "skill": "grammar",
+   "q": "にほんごを はなす ___ が できます。",
+   "level": "A2",
+   "options": [
+    "もの",
+    "ところ",
+    "とき",
+    "こと"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ja-8",
+   "skill": "grammar",
+   "q": "ここで しゃしんを とっても ___ ですか。",
+   "level": "A2",
+   "options": [
+    "ない",
+    "いい",
+    "よく",
+    "いく"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-9",
+   "skill": "reading",
+   "text": "わたしは あした ともだちと えいがを みに いきます。そのあと レストランで ばんごはんを たべます。",
+   "q": "あした なにを しますか。",
+   "level": "A2",
+   "options": [
+    "うちに いる",
+    "しごとを する",
+    "えいがを みて ごはんを たべる",
+    "かいものを する"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ja-10",
+   "skill": "listening",
+   "say": "でんしゃが おくれたので、かいぎに まにあいませんでした。",
+   "q": "どうして かいぎに まにあいませんでしたか。",
+   "level": "A2",
+   "options": [
+    "みちに まよったから",
+    "びょうきだから",
+    "ねぼうしたから",
+    "でんしゃが おくれたから"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ja-11",
+   "skill": "grammar",
+   "q": "あめが ふって いる ___、かさを もって いきます。",
+   "level": "B1",
+   "options": [
+    "ながら",
+    "ので",
+    "けど",
+    "のに"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-12",
+   "skill": "grammar",
+   "q": "もっと はやく おきれば ___ のに。",
+   "level": "B1",
+   "options": [
+    "よく",
+    "いい",
+    "いいです",
+    "よかった"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "ja-13",
+   "skill": "reading",
+   "text": "この みせは ねだんが やすい わりに、りょうりの あじが とても いいので、いつも こんで います。",
+   "q": "この みせは どうして こんで いますか。",
+   "level": "B1",
+   "options": [
+    "ひろいから",
+    "やすくて おいしいから",
+    "えきに ちかいから",
+    "ゆうめいな ひとが いるから"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "ja-14",
+   "skill": "listening",
+   "say": "しごとが いそがしくて、さいきん ぜんぜん やすめて いません。",
+   "q": "はなす ひとは どんな ようすですか。",
+   "level": "B1",
+   "options": [
+    "ひまだ",
+    "びょうきだ",
+    "ずっと いそがしい",
+    "やすみが おおい"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "ja-15",
+   "skill": "listening",
+   "say": "きょうは あめ です。さむい です。",
+   "q": "きょうの てんきは？",
+   "level": "A1",
+   "options": [
+    "あめ",
+    "くもり",
+    "ゆき",
+    "はれ"
+   ],
+   "answer": 0
+  }
+ ]
+}

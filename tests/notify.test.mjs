@@ -1,5 +1,5 @@
 process.env.CONTENT_DIR = new URL('./fixtures/content', import.meta.url).pathname; // small fixed content set so counts are stable
-import assert from 'node:assert/strict'; import { decide, POOLS } from '../server/notify.mjs';
+import assert from 'node:assert/strict'; import { decide, POOLS, LNAME } from '../server/notify.mjs';
 let p = 0, f = 0; const T = (n, fn) => { try { fn(); p++; console.log('PASS', n); } catch (e) { f++; console.log('FAIL', n, e.message); } };
 const at = (h, m = 0) => Date.parse(`2026-12-01T${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:00+02:00`); // Cairo is UTC+2 in December
 const base = { enabled: true, reminderTime: '19:00', tz: 'Africa/Cairo', uiLang: 'ar', practicedToday: false, streak: 0, dueWords: 0, daysInactive: 1, sentToday: [], now: at(19, 5) };
@@ -15,5 +15,5 @@ T('due words nudge after practice reminder', () => { const d = decide({ ...base,
 T('comeback after 3 inactive days', () => assert.equal(decide({ ...base, daysInactive: 3 }).kind, 'comeback'));
 T('comeback not every day (only odd inactive days)', () => assert.equal(decide({ ...base, daysInactive: 4 }), null));
 T('timezone respected (same instant, different local time)', () => { const now = at(19, 5); assert.equal(decide({ ...base, tz: 'America/New_York', now }), null); /* 12:05 local, before 19:00 */ });
-T('message language follows UI language, all pools filled', () => { for (const l of ['ar', 'en', 'de']) { const d = decide({ ...base, uiLang: l }); assert.ok(POOLS.practice[l].includes(d.body)); } for (const k of Object.keys(POOLS)) for (const l of ['ar', 'en', 'de']) assert.ok(POOLS[k][l].length >= 2, k + l); });
+T('message language follows UI language, all pools filled', () => { for (const l of ['ar', 'en', 'de']) { const d = decide({ ...base, uiLang: l }); assert.ok(POOLS.practice[l].map(x => x.replace(/\{L\}/g, LNAME[l].en)).includes(d.body)); } for (const k of Object.keys(POOLS)) for (const l of ['ar', 'en', 'de']) assert.ok(POOLS[k][l].length >= 2, k + l); });
 console.log(`${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

@@ -1,9 +1,9 @@
 // Notification decision logic + playful message pools. Pure functions, unit tested.
 export const POOLS = {
   practice: {
-    ar: ['وقت الإنجليزي/الألماني يا بطل! 10 دقايق بس وتكسب نقاط 💪', 'الدروس مستنياك. نص ساعة النهارده تفرق كتير!', 'كلمة النهارده بتقول: "ابدأ". يلا نتعلم؟', 'المدرس جاهز وأنت فين؟ 😄'],
-    en: ["Hey champ! 10 minutes today keeps your progress alive.", "Your lessons are waiting. Just one quick lesson?", "Knock knock! Time to practice 😄", "Small steps, big results. Ready?"],
-    de: ['Hallo! Heute 10 Minuten üben und Punkte sammeln 💪', 'Deine Lektion wartet auf dich.', 'Klopf, klopf! Zeit zum Lernen 😄', 'Kleine Schritte, große Wirkung. Bereit?']
+    ar: ['وقت {L} يا بطل! 10 دقايق بس وتكسب نقاط 💪', 'الدروس مستنياك. درس {L} واحد سريع؟', 'تق تق! وقت مذاكرة {L} 😄', 'خطوة صغيرة كل يوم = نتيجة كبيرة. نكمل {L}؟', 'عشر دقايق {L} النهارده تفرق معاك بكرة ✨', 'يلا نشوف جديد في {L} النهارده 🚀'],
+    en: ['Hey champ! 10 minutes of {L} today keeps your progress alive.', 'Your {L} lessons are waiting. Just one quick lesson?', 'Knock knock! Time for some {L} 😄', 'Small steps, big results. Ready for {L}?', 'A little {L} today makes tomorrow easier ✨', "Let's learn something new in {L} today 🚀"],
+    de: ['Hallo! Heute 10 Minuten {L} üben und Punkte sammeln 💪', 'Deine {L}-Lektion wartet auf dich.', 'Klopf, klopf! Zeit für {L} 😄', 'Kleine Schritte, große Wirkung. Bereit für {L}?', 'Ein bisschen {L} heute macht morgen leichter ✨', 'Lass uns heute etwas Neues in {L} lernen 🚀']
   },
   streak: {
     ar: ['سلسلتك ({n} يوم) في خطر! 🔥 درس صغير ينقذها.', '{n} يوم ورا بعض... متضيعهاش دلوقتي! 🔥', 'لسه مذاكرتش النهارده. سلسلة الـ{n} يوم محتاجاك!'],
@@ -22,7 +22,10 @@ export const POOLS = {
   }
 };
 const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
-const fill = (s, n) => s.replace('{n}', n);
+export const LNAME = { ar: { en: 'الإنجليزي', de: 'الألماني', ja: 'اليابانية' }, en: { en: 'English', de: 'German', ja: 'Japanese' }, de: { en: 'Englisch', de: 'Deutsch', ja: 'Japanisch' } };
+const fill = (s, n, L) => s.replace('{n}', n).replace(/\{L\}/g, L || '');
+// Reminder time is shifted a little every day (about -20..+25 minutes), so it never lands on the same minute two days in a row.
+export const jitter = seed => ((Math.abs(seed) * 7919 + 13) % 46) - 20;
 export function localParts(ts, tz) {
   const f = new Intl.DateTimeFormat('en-CA', { timeZone: tz, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(ts));
   const g = t => f.find(p => p.type === t).value; return { day: `${g('year')}-${g('month')}-${g('day')}`, hour: +g('hour') % 24, minute: +g('minute') };
@@ -34,9 +37,9 @@ export function decide(s) {
   const { day, hour, minute } = localParts(s.now, s.tz); const mins = hour * 60 + minute;
   if (mins < 8 * 60 || mins > 22 * 60 + 30) return null;
   if (s.sentToday.length >= 2) return null;
-  const [rh, rm] = (s.reminderTime || '19:00').split(':').map(Number); const rmin = rh * 60 + rm; const lang = POOLS.practice[s.uiLang] ? s.uiLang : 'ar';
+  const [rh, rm] = (s.reminderTime || '19:00').split(':').map(Number); const seed0 = Number(day.replace(/-/g, '')); const rmin = Math.min(21 * 60, Math.max(8 * 60, rh * 60 + rm + jitter(seed0))); const lang = POOLS.practice[s.uiLang] ? s.uiLang : 'ar';
   const seed = Number(day.replace(/-/g, '')); const has = k => s.sentToday.includes(k);
-  const msg = (kind, n) => ({ kind, title: 'Lingua Academy', body: fill(pick(POOLS[kind][lang], seed + n), n) });
+  const msg = (kind, n) => ({ kind, title: 'Lingua Academy', body: fill(pick(POOLS[kind][lang], seed + n), n, (LNAME[lang] || LNAME.ar)[s.learning || 'en']) });
   if (s.practicedToday) return null; // never nag someone who already practiced today
   if (s.daysInactive >= 3 && mins >= rmin && !has('comeback') && s.daysInactive % 2 === 1) return msg('comeback', s.daysInactive);
   if (s.daysInactive < 3 && mins >= rmin && !has('practice') && !has('comeback')) return msg('practice', 0);

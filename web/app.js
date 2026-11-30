@@ -80,6 +80,7 @@ async function api(path, opts = {}) {
 // ---------- audio ----------
 let curAudio = null; const audioCache = new Map();
 async function speak(text, lang, opts = {}, btn) {
+  if (lang === 'ja') text = String(text).replace(/[（(][^）)]*[）)]/g, '');
   const st = S.user.settings; const voice = opts.voice || st.teacher; const speed = opts.speed || st.speed;
   const q = new URLSearchParams({ text, lang, voice, speed }).toString();
   btn?.classList.add('busy');
@@ -100,16 +101,30 @@ const G = {
 };
 const g = k => (G[S.ui] || G.en)[k];
 const app = $('#app');
+function langBar() {
+  const cur = S.user?.settings?.learning || 'en';
+  return `<div class="langbar" role="tablist" aria-label="Language">${LANGS.map(l => `<button type="button" role="tab" aria-selected="${cur === l}" data-top="${l}" class="${cur === l ? 'on' : ''}"><span aria-hidden="true">${FLAG[l]}</span> ${LANGN[l]}</button>`).join('')}</div>`;
+}
+async function switchLang(l) {
+  if (!S.user || S.user.settings.learning === l) return;
+  try { await api('/me', { method: 'PUT', body: { settings: { learning: l } } }); } catch (e) { toast(e.message); return; }
+  S.user.settings.learning = l; try { LinguaFX.play('tap'); } catch { }
+  if (/^#\/(lesson|exam|progress|grammar|stories|story|plan|placement)/.test(location.hash)) location.hash = '#/'; else route();
+  try { window.__lnSync && window.__lnSync(false); } catch { }
+}
 function shell(inner, tab) {
   const a = S.user.role === 'admin' ? `<a href="#/admin" class="${tab === 'admin' ? 'on' : ''}"><b>${ic('admin',22)}</b>${t('admin')}</a>` : '';
-  app.innerHTML = `${navigator.onLine ? '' : `<div class="offline">${t('offline')}</div>`}${S.user.guest ? `<div class="banner"><div class="sp">${g('guestWarn')}</div><a class="btn" href="#/upgrade">${g('saveBtn')}</a></div>` : ''}${inner}<nav class="tabs"><a href="#/" class="${tab === 'home' ? 'on' : ''}"><b>${ic('home',22)}</b>${t('home')}</a><a href="#/learn" class="${tab === 'learn' ? 'on' : ''}"><b>${ic('learn',22)}</b>${t('learn')}</a><a href="#/chat" class="${tab === 'chat' ? 'on' : ''}"><b>${ic('chat',22)}</b>${t('chat')}</a><a href="#/words" class="${tab === 'words' ? 'on' : ''}"><b>${ic('words',22)}</b>${t('words')}</a><a href="#/me" class="${tab === 'me' ? 'on' : ''}"><b>${ic('me',22)}</b>${t('me')}</a>${a}</nav>`;
+  app.innerHTML = `${langBar()}${navigator.onLine ? '' : `<div class="offline">${t('offline')}</div>`}${S.user.guest ? `<div class="banner"><div class="sp">${g('guestWarn')}</div><a class="btn" href="#/upgrade">${g('saveBtn')}</a></div>` : ''}${inner}<nav class="tabs"><a href="#/" class="${tab === 'home' ? 'on' : ''}"><b>${ic('home',22)}</b>${t('home')}</a><a href="#/learn" class="${tab === 'learn' ? 'on' : ''}"><b>${ic('learn',22)}</b>${t('learn')}</a><a href="#/chat" class="${tab === 'chat' ? 'on' : ''}"><b>${ic('chat',22)}</b>${t('chat')}</a><a href="#/words" class="${tab === 'words' ? 'on' : ''}"><b>${ic('words',22)}</b>${t('words')}</a><a href="#/me" class="${tab === 'me' ? 'on' : ''}"><b>${ic('me',22)}</b>${t('me')}</a>${a}</nav>`;
+  app.querySelectorAll('[data-top]').forEach(b => b.onclick = () => switchLang(b.dataset.top));
+  app.querySelectorAll('[data-pl],[data-gl],[data-sl]').forEach(b => b.closest('.seg')?.remove());
 }
 
 // active study time: counts only while the tab is visible and the user touched the screen in the last 45 s
 let lastTouch = Date.now(); ['pointerdown', 'keydown', 'scroll'].forEach(ev => addEventListener(ev, () => { lastTouch = Date.now(); }, { passive: true }));
 setInterval(() => { if (!S.token || !S.user || document.hidden || Date.now() - lastTouch > 45000) return; if (!/^#\/(lesson|review|chat|words|placement|learn|progress)/.test(location.hash)) return; api('/time', { method: 'POST', body: { lang: S.user.settings.learning, seconds: 15 } }).catch(() => { }); }, 15000);
 const loading = () => app.innerHTML = '<div class="card row"><span class="spin"></span></div>';
-const LANGN = { en: 'English', de: 'Deutsch' };
+const LANGN = { en: 'English', de: 'Deutsch', ja: '日本語' };
+const LANGS = ['en', 'de', 'ja'], FLAG = { en: '🇬🇧', de: '🇩🇪', ja: '🇯🇵' };
 // ---------- pages ----------
 async function pAuth(mode = 'login') {
   applyUi();
@@ -139,21 +154,21 @@ const ST = { completed: ['cmp', '#2f8a5b'], in_progress: ['inp', '#e39a1c'], not
 const curLine = c => c ? `${t('levelWord')} ${c.level}${c.unit ? ` · ${t('unitL')} ${c.unit} · ${t('lessonL')} ${c.lessonOrder}` : ''}` : '';
 async function langCards() {
   const o = await api('/progress');
-  return o.languages.map(x => `<div class="card pcard"><div class="row"><h3 class="sp ltr">${LANGN[x.lang]}</h3><span class="chip">${x.current ? x.current.level : '-'}</span></div>
+  return o.languages.filter(x => x.lang === S.user.settings.learning).map(x => `<div class="card pcard"><div class="row"><h3 class="sp ltr">${LANGN[x.lang]}</h3><span class="chip">${x.current ? x.current.level : '-'}</span></div>
     <div class="mut">${x.totals.lessons ? (x.continue ? curLine(x.current) : t('allDone')) : ''}</div>
     <div class="bar" style="margin:10px 0"><i style="width:${x.current ? x.current.levelPct : 0}%"></i></div>
     <div class="row"><span class="mut sp">${t('levelPct')}: <b>${x.current ? x.current.levelPct : 0}%</b> · ${x.totals.done}/${x.totals.lessons}</span><a class="btn sm ghost" href="#/progress/${x.lang}">${t('progress')}</a></div>
     ${x.continue ? `<a class="btn" style="width:100%;margin-top:10px;text-decoration:none" href="#/lesson/${x.continue.id}" data-cont="${x.lang}">${t('contin')}</a>` : ''}</div>`).join('');
 }
 async function pProgress(langArg) {
-  loading(); await loadMe(); const lang = ['en', 'de'].includes(langArg) ? langArg : S.user.settings.learning; const p = await api('/progress/' + lang); const wk = await api('/report/weekly').catch(() => null);
+  loading(); await loadMe(); const lang = S.user.settings.learning; const p = await api('/progress/' + lang); const wk = await api('/report/weekly').catch(() => null);
   const wkCard = !wk ? '' : (() => { const T = wk.thisWeek, L = wk.lastWeek, d = (a, b) => a === b ? '' : ` <span style="color:var(--${a > b ? 'ok' : 'bad'})">(${a > b ? '+' : '-'}${Math.abs(a - b)})</span>`; const mx = Math.max(1, ...wk.daily.map(x => x.xp)); return `<div class="card"><h3>📅 التقرير الأسبوعي · Weekly report</h3><div class="mut" style="font-size:.8rem">${wk.from} → ${wk.to}</div><div style="display:flex;align-items:flex-end;gap:6px;height:64px;margin:10px 0">${wk.daily.map(x => `<div style="flex:1;text-align:center"><div style="height:${Math.max(3, Math.round(x.xp / mx * 52))}px;background:linear-gradient(var(--pri),#7c3aed);border-radius:6px"></div><div class="mut" style="font-size:.65rem">${x.day.slice(8)}</div></div>`).join('')}</div>${[['⭐ XP', T.xp, L.xp], ['📘 دروس · Lessons', T.lessons, L.lessons], ['⏱ دقائق · Minutes', T.minutes, L.minutes], ['🧠 مراجعات · Reviews', T.reviews, L.reviews], ['📆 أيام نشطة · Active days', T.activeDays, L.activeDays]].map(([k, a, b]) => `<div class="row" style="padding:5px 0;border-bottom:1px solid var(--line)"><span class="sp">${k}</span><b>${a}${d(a, b)}</b></div>`).join('')}${T.avgScore !== null ? `<div class="row" style="padding:5px 0"><span class="sp">متوسط الدرجات · Avg score</span><b>${T.avgScore}%</b></div>` : ''}${wk.topMistakes.length ? `<div class="mut" style="margin-top:6px">أكثر أخطائك: ${wk.topMistakes.map(m => esc(m.item)).join(' · ')}</div>` : ''}${wk.tips.map(x => `<p class="mut ltr">💡 ${esc(x)}</p>`).join('')}</div>`; })();
   const kv = (k, v) => `<div class="row" style="padding:6px 0;border-bottom:1px solid var(--line)"><span class="sp mut">${k}</span><b>${v}</b></div>`;
   const lv = p.levels.map(L => `<div class="card"><div class="row"><h3 class="sp">${t('levelWord')} ${L.level}</h3><span class="chip">${L.pct}%</span></div>${L.status === 'lessons_done_exam_pending' ? `<div class="mut" style="font-size:.85rem">${t('lvlExam')}</div><a class="btn" style="width:100%;text-decoration:none;margin-top:8px" href="#/exam/${lang}/${L.level}">📝 اختبار نهاية المستوى · Final exam ${L.level}</a>` : ''}${L.passed ? `<div class="row" style="margin-top:6px"><b style="color:var(--ok)">✔ ${L.certificate.overall}%</b><a href="/api/cert/${L.certificate.code}" target="_blank" rel="noopener">🎓 الشهادة · Certificate</a></div>` : ''}
     ${L.units.map(U => `<div style="margin-top:10px"><div class="row"><b class="sp">${t('unitWord')} ${U.unit}${U.title ? ` · <span class="ltr">${esc(U.title)}</span>` : ''}</b><span class="mut">${U.pct}%</span></div><div class="row" style="margin-top:6px">${U.lessons.map(l => `<a href="#/lesson/${l.id}" title="${esc(l.title)}" aria-label="${esc(l.title)}: ${t(ST[l.state][0])}" style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:700;background:${ST[l.state][1]}">${l.order}</a>`).join('')}</div></div>`).join('')}</div>`).join('');
   const legend = Object.entries(ST).map(([k, [n, c]]) => `<span class="row" style="gap:6px"><i style="width:12px;height:12px;border-radius:50%;background:${c};display:inline-block"></i>${t(n)}</span>`).join('');
   const sk = p.skills.available;
-  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">${t('progress')}</h2><div class="seg" style="min-width:180px">${['en', 'de'].map(l => `<button data-pl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
+  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">${t('progress')}</h2><div class="seg" style="min-width:180px">${LANGS.map(l => `<button data-pl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   ${p.continue ? `<a class="btn" style="width:100%;text-decoration:none" href="#/lesson/${p.continue.id}">${t('contin')}</a>` : ''}
   <div class="card">${kv(t('curLevel'), p.current ? p.current.level : '-')}${kv(t('unitL'), p.current && p.current.unit ? `${p.current.unit} · ${esc(p.current.unitTitle || '')}` : '-')}${kv(t('lessonL'), p.current && p.current.lessonOrder ? `${p.current.lessonOrder} · ${esc(p.current.lessonTitle || '')}` : '-')}${kv(t('lastDone'), p.lastCompleted ? `${esc(p.lastCompleted.title)} (${p.lastCompleted.score}%)` : '-')}${kv(t('left'), p.totals.remaining)}${kv(t('levelPct'), (p.current ? p.current.levelPct : 0) + '%')}${kv(t('wordsLearned'), p.words.learned)}${kv(t('wordsMastered'), p.words.mastered)}${kv(t('grammarStudied'), `${p.grammar.studied}/${p.grammar.total}`)}${kv(t('grammarNot'), p.grammar.notStudied)}${kv(t('studyTime'), fmtT(p.time.totalSeconds))}${kv(t('streak'), S.stats.streak)}
   <div class="mut" style="font-size:.8rem;margin-top:8px">${esc(p.words.masteredRule)}. ${esc(p.grammar.note)} ${esc(p.time.note)}</div></div>
@@ -171,7 +186,7 @@ async function pHome() {
   ${cards}
   <div class="card"><b>${t('daily')}</b><div class="bar" style="margin:8px 0"><i style="width:${goal}%"></i></div></div>
   <div class="card row"><div class="sp"><b>${s.dueWords}</b> ${t('due')}</div><a class="btn" href="#/review">${t('start')}</a></div>
-  <div class="card row"><div class="sp"><b>${t('learning')}</b></div><div class="seg" style="min-width:200px">${['en', 'de'].map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
+  <div class="card row"><div class="sp"><b>${t('learning')}</b></div><div class="seg" style="min-width:200px">${LANGS.map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   <div class="card row"><a class="btn sp" style="text-align:center;text-decoration:none" href="#/placement">${t('placement')}</a><a class="btn ghost sp" style="text-align:center;text-decoration:none;background:transparent;color:var(--pri);border:1.5px solid var(--pri)" href="#/plan">${t('plan')}</a></div><a class="btn" style="display:block;text-align:center;text-decoration:none" href="#/learn">${t('continue')}</a>`, 'home');
   app.querySelectorAll('[data-l]').forEach(b => b.onclick = async () => { await api('/me', { method: 'PUT', body: { settings: { learning: b.dataset.l } } }); pHome(); });
 }
@@ -180,7 +195,7 @@ async function pLearn() {
   shell(`<h2>${LANGN[c.lang]}</h2><a class="btn" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="#/grammar/${c.lang}">📘 القواعد · Grammar</a><a class="btn" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="#/stories/${c.lang}">📖 القصص · Stories</a><a class="btn" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="#/play">🎯 التحديات والمتصدرون · Challenges & leaderboard</a>` + (c.levels.length ? c.levels.map(l => `<div class="card"><h3><span class="chip">${l.level}</span></h3>${l.units[0]?.lessons[0]?.levelLocked ? `<p class="mut" style="background:var(--soft,#eef);border-radius:14px;padding:10px 12px">🔒 المستوى مقفول. انجح في اختبار نهاية المستوى السابق عشان يتفتح، أو اعمل <a href="#/placement">اختبار تحديد المستوى</a>.<br><span class="ltr">Locked: pass the previous level's final exam, or take the placement test.</span></p>` : ''}${l.units.map(u => `<h4 class="mut">${esc(u.title)}</h4>${u.lessons.map(x => `<a class="lesson ${x.locked ? 'locked' : ''}" href="#/lesson/${x.id}"><div class="dot ${x.done ? 'done' : ''}">${x.done ? '✓' : x.locked ? '🔒' : x.order}</div><div class="sp"><b class="ltr">${esc(x.title)}</b><div class="mut">${esc(x.goal)}</div></div>${x.score != null ? `<span class="chip">${x.score}%</span>` : ''}</a>`).join('')}`).join('')}</div>`).join('') : '<div class="card">—</div>'), 'learn');
 }
 // ---- lesson player ----
-const norm = s => String(s).toLowerCase().normalize('NFC').replace(/[.,!?;:"“”¿]/g, '').replace(/\s+/g, ' ').trim();
+const norm = s => { let t = String(s).toLowerCase().normalize('NFC').replace(/[.,!?;:"“”¿]/g, '').replace(/\s+/g, ' ').trim(); if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(t)) t = t.replace(/[。、！？「」・，．\s]/g, ''); return t; };
 
 // Duolingo-style leave sheet: shown when leaving a lesson midway. Quit = lesson discarded.
 function leaveSheet(go) {
@@ -283,7 +298,7 @@ async function pMe() {
   loading(); await loadMe(); const s = S.user.settings; let tts = null; try { tts = await api('/tts/status'); } catch { }
   const seg = (k, vals) => `<div class="seg">${vals.map(([v, l]) => `<button data-k="${k}" data-v="${v}" class="${s[k] === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   shell(`<h2>${esc(S.user.name || S.user.email)}</h2><div class="mut">${esc(S.user.email)}</div>
-  <div class="card"><label>${t('teacher')}</label>${seg('teacher', [['female', t('female')], ['male', t('male')]])}<label>${t('speed')}</label>${seg('speed', [['slow', t('slow')], ['normal', t('normal')], ['fast', t('fast')]])}<div style="margin-top:10px" class="row"><button class="ghost" id="tst">${ic('sound')} ${t('hear')} EN</button><button class="ghost" id="tsd">${ic('sound')} ${t('hear')} DE</button></div><p class="mut">${tts ? (tts.geminiKeyConfigured ? 'Voice engine: Gemini TTS (' + esc(tts.model) + ')' : 'Voice engine: fallback voices. Gemini key not configured on the server.') : ''}</p></div>
+  <div class="card"><label>${t('teacher')}</label>${seg('teacher', [['female', t('female')], ['male', t('male')]])}<label>${t('speed')}</label>${seg('speed', [['slow', t('slow')], ['normal', t('normal')], ['fast', t('fast')]])}<div style="margin-top:10px" class="row"><button class="ghost" id="tst">${ic('sound')} ${t('hear')} EN</button><button class="ghost" id="tsd">${ic('sound')} ${t('hear')} DE</button><button class="ghost" id="tsj">${ic('sound')} ${t('hear')} JA</button></div><p class="mut">${tts ? (tts.geminiKeyConfigured ? 'Voice engine: Gemini TTS (' + esc(tts.model) + ')' : 'Voice engine: fallback voices. Gemini key not configured on the server.') : ''}</p></div>
   <div class="card"><label>${t('theme')}</label>${seg('theme', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']])}<label>${t('uiLang')}</label>${seg('uiLang', [['ar', 'العربية'], ['en', 'English'], ['de', 'Deutsch']])}<label>${t('learning')}</label>${seg('learning', [['en', 'English'], ['de', 'Deutsch']])}</div>
   <div class="card"><label>${LinguaFX.label(S.ui).title}</label><label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="fxs" ${LinguaFX.isOn('fx_sound') ? 'checked' : ''}> ${LinguaFX.label(S.ui).snd}</label><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="fxv" ${LinguaFX.isOn('fx_vib') ? 'checked' : ''}> ${LinguaFX.label(S.ui).vib}</label></div>
   <div class="card"><label>بلاغ / Report a problem</label><textarea id="rpm" rows="3" maxlength="1000" placeholder="اكتب المشكلة / Describe the problem" style="width:100%"></textarea><div class="row" style="margin-top:8px"><select id="rpk"><option value="bug">Bug / مشكلة</option><option value="content">Content / محتوى</option><option value="other">Other / أخرى</option></select><button id="rps">Send / إرسال</button></div></div>
@@ -295,7 +310,7 @@ async function pMe() {
   $('#rps').onclick = async () => { const b = $('#rps'); b.disabled = true; try { await api('/reports', { method: 'POST', body: { message: $('#rpm').value, kind: $('#rpk').value } }); $('#rpm').value = ''; toast('تم الإرسال ✓ Sent'); } catch (e) { toast(e.message); } b.disabled = false; };
   $('#nf').onclick = async () => { await api('/push/settings', { method: 'PUT', body: { enabled: false } }); toast('OK'); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = async () => { await api('/me', { method: 'PUT', body: { settings: { [b.dataset.k]: b.dataset.v } } }); if (b.dataset.k === 'theme') { b.dataset.v === 'auto' ? localStorage.removeItem('theme') : localStorage.setItem('theme', b.dataset.v); } await loadMe(); pMe(); });
-  $('#tst').onclick = () => speak('Hello! I am your English teacher. Let us start.', 'en'); $('#tsd').onclick = () => speak('Hallo! Ich bin dein Deutschlehrer. Wir fangen an.', 'de');
+  $('#tst').onclick = () => speak('Hello! I am your English teacher. Let us start.', 'en'); $('#tsd').onclick = () => speak('Hallo! Ich bin dein Deutschlehrer. Wir fangen an.', 'de'); $('#tsj') && ($('#tsj').onclick = () => speak('こんにちは。わたしは あなたの にほんごの せんせい です。', 'ja'));
   $('#lo').onclick = () => { if (S.user.guest && !confirm(g('guestLogout'))) return; caches.keys().then(k => k.filter(x => x.startsWith('lingua-data')).forEach(x => caches.delete(x))); localStorage.removeItem('tok'); S.token = null; S.user = null; location.hash = '#/auth'; };
 }
 async function pAdmin(id) {
@@ -341,7 +356,7 @@ async function pPlacement() {
   }
   function showResult(r) {
     shell(`<div class="card"><h2>${t('yourLevel')}: <span class="chip" style="font-size:1.2em">${r.level}</span></h2>${r.belowA1 ? '<p class="mut">مستواك أقل من A1 تقريبا، هنبدأ من الأول.</p>' : ''}${Object.entries(r.skills).map(([k, v]) => `<div class="row"><span class="sp">${k}</span><b>${v.right}/${v.total}</b></div>`).join('')}<p class="mut">${esc(r.confidence)}</p><p class="mut">المستويات الأقل من مستواك مفتوحة للمراجعة. المستويات الأعلى بتتفتح باختبار نهاية المستوى فقط.</p></div>
-    <div class="card"><h3>✍️ ${lang === 'de' ? 'Schreibprobe' : 'Writing sample'} (${'اختياري'})</h3><p class="mut">اكتب 3-4 جمل عن نفسك. ده تقدير استشاري بس ومش بيغيّر مستواك.</p><textarea id="wr" class="ltr" rows="4" style="width:100%"></textarea><button class="btn" id="wrb" style="margin-top:8px">${t('submit')}</button><div id="wro"></div></div><a class="btn" href="#/plan">${t('make')}</a>`, 'learn');
+    <div class="card"><h3>✍️ ${lang === 'de' ? 'Schreibprobe' : lang === 'ja' ? '書く練習 Writing sample' : 'Writing sample'} (${'اختياري'})</h3><p class="mut">اكتب 3-4 جمل عن نفسك. ده تقدير استشاري بس ومش بيغيّر مستواك.</p><textarea id="wr" class="ltr" rows="4" style="width:100%"></textarea><button class="btn" id="wrb" style="margin-top:8px">${t('submit')}</button><div id="wro"></div></div><a class="btn" href="#/plan">${t('make')}</a>`, 'learn');
     $('#wrb').onclick = async () => { const text = $('#wr').value; $('#wrb').disabled = true; try { const w = await api('/placement/' + lang + '/session/' + sess.id + '/writing', { method: 'POST', body: { text } }); const a = w.writingAdvisory; $('#wro').innerHTML = `<p><span class="chip">${a.level || '?'}</span> ${esc(a.feedback_ar)}</p>${(a.errors || []).map(e => `<div class="ltr">✗ ${esc(e.original)} → ✓ ${esc(e.corrected)}</div>`).join('')}`; } catch (e) { toast(e.message); $('#wrb').disabled = false; } };
   }
   draw();
@@ -357,7 +372,7 @@ async function pPlan() {
 // Final level exam: five skills, graded on the server. Writing and speaking are AI-graded.
 const SKN = { grammar_vocab: 'القواعد والمفردات · Grammar & vocabulary', reading: 'القراءة · Reading', listening: 'الاستماع · Listening', writing: 'الكتابة · Writing (AI)', speaking: 'التحدث · Speaking (AI)' };
 async function pExam(lang, level) {
-  if (!['en', 'de'].includes(lang) || !level) { location.hash = '#/progress'; return; }
+  if (!LANGS.includes(lang) || !level) { location.hash = '#/progress'; return; }
   if (S.user.guest) { shell(`<div class="card"><h3>📝 ${level}</h3><p>أنشئ حساباً مجانياً أولاً لحفظ نتيجتك وشهادتك.<br><span class="mut">Create a free account first so your result and certificate are saved.</span></p><a class="btn" href="#/upgrade">${t('save') || 'Sign up'}</a></div>`, 'home'); return; }
   loading(); let ex; try { ex = (await api('/exam/status/' + lang)).levels.find(l => l.level === level); } catch (e) { toast(e.message); location.hash = '#/progress'; return; }
   if (!ex || !ex.ready) { shell(`<div class="card"><h3>📝 ${level}</h3><p>أكمل كل دروس المستوى أولاً (${ex ? ex.done + '/' + ex.total : '-'}).<br><span class="mut">Finish all lessons of this level first.</span></p><a class="btn" href="#/progress/${lang}">${t('progress')}</a></div>`, 'home'); return; }
@@ -412,15 +427,15 @@ function runExam(ex) {
 async function pCerts() { location.hash = '#/progress'; }
 
 async function pGrammar(langArg) {
-  loading(); await loadMe(); const lang = ['en', 'de'].includes(langArg) ? langArg : S.user.settings.learning; const d = await api('/grammar/' + lang);
-  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">القواعد · Grammar</h2><div class="seg" style="min-width:180px">${['en', 'de'].map(l => `<button data-gl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
+  loading(); await loadMe(); const lang = S.user.settings.learning; const d = await api('/grammar/' + lang);
+  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">القواعد · Grammar</h2><div class="seg" style="min-width:180px">${LANGS.map(l => `<button data-gl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   ${d.levels.map(L => `<div class="card"><div class="row"><h3 class="sp">${L.level}</h3><span class="chip">${L.studied}/${L.total}</span></div>${L.topics.map(tp => `<details style="padding:8px 0;border-top:1px solid var(--line)"><summary class="ltr" style="cursor:pointer"><b>${esc(tp.title)}</b> ${tp.studied ? '<span style="color:var(--ok)">✔</span>' : '<span class="mut">○</span>'}</summary><p style="line-height:1.9">${esc(tp.ar)}</p>${tp.examples.map(([a, b]) => `<div class="vw">${playBtn(a, lang)}<div><div class="ltr"><b>${esc(a)}</b></div><div class="mut">${esc(b)}</div></div></div>`).join('')}<a href="#/lesson/${tp.lessonId}" class="mut">${esc(tp.lessonTitle)} →</a></details>`).join('')}</div>`).join('')}`, 'learn');
   app.querySelectorAll('[data-gl]').forEach(b => b.onclick = () => pGrammar(b.dataset.gl));
 }
 
 async function pStories(langArg) {
-  loading(); await loadMe(); const lang = ['en', 'de'].includes(langArg) ? langArg : S.user.settings.learning; const d = await api('/stories/' + lang); const lv = [...new Set(d.stories.map(s => s.level))];
-  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">القصص · Stories</h2><div class="seg" style="min-width:180px">${['en', 'de'].map(l => `<button data-sl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
+  loading(); await loadMe(); const lang = S.user.settings.learning; const d = await api('/stories/' + lang); const lv = [...new Set(d.stories.map(s => s.level))];
+  shell(`<div class="row" style="padding-top:10px"><h2 class="sp">القصص · Stories</h2><div class="seg" style="min-width:180px">${LANGS.map(l => `<button data-sl="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   ${lv.map(L => `<div class="card"><h3>${L}</h3>${d.stories.filter(s => s.level === L).map(s => `<a class="lesson" href="#/story/${s.id}"><div class="sp"><b class="ltr">${esc(s.title)}</b><div class="mut">${esc(s.title_ar)} · ${s.words} words</div></div>${s.read ? `<span class="chip">${s.best}%</span>` : ''}</a>`).join('')}</div>`).join('')}`, 'learn');
   app.querySelectorAll('[data-sl]').forEach(b => b.onclick = () => pStories(b.dataset.sl));
 }

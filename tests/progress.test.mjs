@@ -48,7 +48,7 @@ await call('POST', '/time', { lang: 'en', seconds: 45 }, t); await call('POST', 
 p = (await call('GET', '/progress/en', null, t)).j; ok(p.time.totalSeconds === 165 && p.time.todaySeconds === 165, 'time adds and caps at 120 per call');
 ok((await call('POST', '/time', { lang: 'xx', seconds: 5 }, t)).s === 400, 'bad lang time 400');
 // overview
-const ov = (await call('GET', '/progress', null, t)).j; ok(ov.languages.length === 2 && ov.languages[0].totals.done === 3 && ov.languages[1].totals.done === 0, 'overview two languages');
+const ov = (await call('GET', '/progress', null, t)).j; ok(ov.languages.length === 3 && ov.languages[0].totals.done === 3 && ov.languages[1].totals.done === 0 && ov.languages[2].totals.done === 0, 'overview three languages (en, de, ja)');
 ok((await call('GET', '/progress/en')).s === 401, 'progress needs auth');
 // other user unaffected
 p = (await call('GET', '/progress/en', null, t2)).j; ok(p.totals.done === 0, 'other user unaffected');
