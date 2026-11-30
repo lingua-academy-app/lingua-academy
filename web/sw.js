@@ -1,5 +1,5 @@
-const SHELL='lingua-shell-v19',DATA='lingua-data-v13';
-self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(['/','/app.js','/net.js','/style.css','/icon.svg','/icon-192.png','/manifest.webmanifest'])));self.skipWaiting()});
+const SHELL='lingua-shell-v20',DATA='lingua-data-v13';
+self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(['/','/app.js','/net.js','/fx.js','/style.css','/icon.svg','/icon-192.png','/manifest.webmanifest'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==SHELL&&k!==DATA).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 self.addEventListener('push',e=>{let d={title:'Lingua Academy',body:''};try{d=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(d.title,{body:d.body,icon:'/icon-192.png',badge:'/icon.svg',data:{url:d.url||'/'}}))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(clients.matchAll({type:'window'}).then(cs=>{for(const c of cs){if('focus' in c)return c.focus()}return clients.openWindow(e.notification.data.url)}))});
