@@ -1,0 +1,2277 @@
+[
+ {
+  "id": "en-a1-u1-l1",
+  "lang": "en",
+  "level": "A1",
+  "unit": 1,
+  "unit_title": "First Contact",
+  "order": 1,
+  "title": "Greetings and introductions",
+  "goal": "Say hello, ask how someone is, and introduce yourself.",
+  "explain_ar": "في هذا الدرس هتتعلم تقول مرحبا وتعرّف بنفسك. Hello تقال في أي وقت. Good morning للصباح، Good afternoon بعد الظهر، Good evening للمساء. عشان تسأل حد عن حاله تقول How are you? والرد المعتاد I'm fine, thank you. And you? . وعشان تعرّف بنفسك تقول My name is ... أو I'm ... . وعند اللقاء الأول بنقول Nice to meet you.",
+  "vocab": [
+   {
+    "w": "hello",
+    "ar": "مرحبا",
+    "pron": "هيلو",
+    "pos": "interjection",
+    "ex": "Hello, Sara!",
+    "ex_ar": "مرحبا يا سارة!"
+   },
+   {
+    "w": "good morning",
+    "ar": "صباح الخير",
+    "pron": "جود مورنينج",
+    "pos": "phrase",
+    "ex": "Good morning, teacher.",
+    "ex_ar": "صباح الخير يا مدرس."
+   },
+   {
+    "w": "good evening",
+    "ar": "مساء الخير",
+    "pron": "جود إيفنينج",
+    "pos": "phrase",
+    "ex": "Good evening, everyone.",
+    "ex_ar": "مساء الخير للجميع."
+   },
+   {
+    "w": "goodbye",
+    "ar": "مع السلامة",
+    "pron": "جود باي",
+    "pos": "interjection",
+    "ex": "Goodbye, see you tomorrow.",
+    "ex_ar": "مع السلامة، أشوفك بكرة."
+   },
+   {
+    "w": "please",
+    "ar": "من فضلك",
+    "pron": "بليز",
+    "pos": "adverb",
+    "ex": "A coffee, please.",
+    "ex_ar": "قهوة من فضلك."
+   },
+   {
+    "w": "thank you",
+    "ar": "شكرا لك",
+    "pron": "ثانك يو",
+    "pos": "phrase",
+    "ex": "Thank you very much.",
+    "ex_ar": "شكرا جزيلا."
+   },
+   {
+    "w": "name",
+    "ar": "اسم",
+    "pron": "نيم",
+    "pos": "noun",
+    "ex": "My name is Omar.",
+    "ex_ar": "اسمي عمر."
+   },
+   {
+    "w": "nice to meet you",
+    "ar": "تشرفت بمعرفتك",
+    "pron": "نايس تو ميت يو",
+    "pos": "phrase",
+    "ex": "Nice to meet you, Anna.",
+    "ex_ar": "تشرفت بمعرفتك يا آنا."
+   }
+  ],
+  "grammar": {
+   "title": "My name is... / I'm...",
+   "ar": "نستخدم My name is + الاسم عشان نقول اسمنا بشكل رسمي شوية، و I'm + الاسم في الكلام العادي. I'm هي اختصار I am. نستخدم الشكلين مع أي اسم.",
+   "examples": [
+    [
+     "My name is Omar.",
+     "اسمي عمر."
+    ],
+    [
+     "I'm Omar.",
+     "أنا عمر."
+    ],
+    [
+     "What's your name?",
+     "ما اسمك؟"
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hello! My name is Sara. What's your name?",
+    "ar": "مرحبا! اسمي سارة. ما اسمك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Hi, Sara. I'm Omar. Nice to meet you.",
+    "ar": "أهلا يا سارة. أنا عمر. تشرفت بمعرفتك."
+   },
+   {
+    "spk": "A",
+    "text": "Nice to meet you too. How are you?",
+    "ar": "وأنا كمان. كيف حالك؟"
+   },
+   {
+    "spk": "B",
+    "text": "I'm fine, thank you. And you?",
+    "ar": "بخير، شكرا. وأنت؟"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "What do you say in the morning?",
+    "options": [
+     "Good evening",
+     "Good morning",
+     "Goodbye",
+     "Please"
+    ],
+    "answer": 1,
+    "why": "Good morning تقال في الصباح."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: Nice to meet you",
+    "options": [
+     "مع السلامة",
+     "من فضلك",
+     "تشرفت بمعرفتك",
+     "صباح الخير"
+    ],
+    "answer": 2,
+    "why": "تقال عند اللقاء الأول بشخص."
+   },
+   {
+    "type": "tf",
+    "q": "\"I'm\" means \"I am\".",
+    "answer": true,
+    "why": "I'm اختصار I am."
+   },
+   {
+    "type": "fill",
+    "q": "My ___ is Omar.",
+    "answers": [
+     "name"
+    ],
+    "why": "My name is... لتقول اسمك."
+   },
+   {
+    "type": "order",
+    "words": [
+     "My",
+     "name",
+     "is",
+     "Sara"
+    ],
+    "answer": "My name is Sara",
+    "hint": "اسمي سارة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شكرا لك",
+    "answers": [
+     "thank you",
+     "thanks"
+    ],
+    "why": "Thank you."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "goodbye",
+    "answers": [
+     "مع السلامة",
+     "وداعا",
+     "الوداع"
+    ],
+    "why": "goodbye = مع السلامة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which sentence introduces yourself?",
+    "options": [
+     "How are you?",
+     "I'm Omar.",
+     "Thank you.",
+     "Goodbye."
+    ],
+    "answer": 1,
+    "why": "I'm + الاسم للتعريف بنفسك."
+   },
+   {
+    "type": "mcq",
+    "q": "Answer: How are you?",
+    "options": [
+     "My name is Sara.",
+     "I'm fine, thank you.",
+     "Good morning.",
+     "Please."
+    ],
+    "answer": 1,
+    "why": "الرد الطبيعي على How are you؟ هو I'm fine, thank you."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Nice",
+     "to",
+     "meet",
+     "you"
+    ],
+    "answer": "Nice to meet you",
+    "hint": "تشرفت بمعرفتك"
+   }
+  ]
+ },
+ {
+  "id": "en-a1-u1-l2",
+  "lang": "en",
+  "level": "A1",
+  "unit": 1,
+  "unit_title": "First Contact",
+  "order": 2,
+  "title": "To be: am, is, are",
+  "goal": "Use the verb 'to be' with I, you, he, she, we, they.",
+  "explain_ar": "الفعل to be معناه يكون، وهو أهم فعل في الإنجليزية. في العربية بنقول (أنا طالب) من غير فعل، لكن في الإنجليزية لازم نحط am أو is أو are. I مع am. he وshe وit مع is. you وwe وthey مع are. مثال: I am a student. She is a teacher. They are friends. للنفي نضيف not بعد الفعل: He is not (isn't) here. وللسؤال نقدّم الفعل: Are you a student؟",
+  "vocab": [
+   {
+    "w": "student",
+    "ar": "طالب",
+    "pron": "ستيودنت",
+    "pos": "noun",
+    "ex": "I am a student.",
+    "ex_ar": "أنا طالب."
+   },
+   {
+    "w": "teacher",
+    "ar": "مدرس",
+    "pron": "تيتشر",
+    "pos": "noun",
+    "ex": "She is a teacher.",
+    "ex_ar": "هي مدرسة."
+   },
+   {
+    "w": "friend",
+    "ar": "صديق",
+    "pron": "فرِند",
+    "pos": "noun",
+    "ex": "He is my friend.",
+    "ex_ar": "هو صديقي."
+   },
+   {
+    "w": "doctor",
+    "ar": "طبيب",
+    "pron": "دوكتر",
+    "pos": "noun",
+    "ex": "My father is a doctor.",
+    "ex_ar": "أبي طبيب."
+   },
+   {
+    "w": "happy",
+    "ar": "سعيد",
+    "pron": "هابي",
+    "pos": "adjective",
+    "ex": "We are happy.",
+    "ex_ar": "نحن سعداء."
+   },
+   {
+    "w": "tired",
+    "ar": "متعب",
+    "pron": "تايرد",
+    "pos": "adjective",
+    "ex": "I am tired today.",
+    "ex_ar": "أنا متعب اليوم."
+   },
+   {
+    "w": "here",
+    "ar": "هنا",
+    "pron": "هير",
+    "pos": "adverb",
+    "ex": "They are here.",
+    "ex_ar": "هم هنا."
+   },
+   {
+    "w": "from",
+    "ar": "من (بلد)",
+    "pron": "فروم",
+    "pos": "preposition",
+    "ex": "I am from Egypt.",
+    "ex_ar": "أنا من مصر."
+   }
+  ],
+  "grammar": {
+   "title": "am / is / are",
+   "ar": "I am، you are، he is، she is، it is، we are، they are. الاختصارات: I'm, you're, he's, she's, it's, we're, they're. السؤال: Am I? Are you? Is he? والنفي: I am not، he isn't، they aren't. استخدم is مع المفرد الغائب، وare مع الجمع ومع you.",
+   "examples": [
+    [
+     "I am from Egypt.",
+     "أنا من مصر."
+    ],
+    [
+     "She is a doctor.",
+     "هي طبيبة."
+    ],
+    [
+     "Are you tired?",
+     "هل أنت متعب؟"
+    ],
+    [
+     "They aren't here.",
+     "هم ليسوا هنا."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Are you a student?",
+    "ar": "هل أنت طالب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, I am. Are you a student too?",
+    "ar": "نعم. وهل أنت طالب أيضا؟"
+   },
+   {
+    "spk": "A",
+    "text": "No, I'm not. I'm a teacher.",
+    "ar": "لا، أنا مدرس."
+   },
+   {
+    "spk": "B",
+    "text": "Where are you from?",
+    "ar": "من أين أنت؟"
+   },
+   {
+    "spk": "A",
+    "text": "I'm from Germany.",
+    "ar": "أنا من ألمانيا."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "I ___ a student.",
+    "answers": [
+     "am"
+    ],
+    "why": "I تأخذ am."
+   },
+   {
+    "type": "fill",
+    "q": "She ___ a doctor.",
+    "answers": [
+     "is"
+    ],
+    "why": "she تأخذ is."
+   },
+   {
+    "type": "fill",
+    "q": "They ___ my friends.",
+    "answers": [
+     "are"
+    ],
+    "why": "they تأخذ are."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "He are happy.",
+     "He is happy.",
+     "He am happy.",
+     "He be happy."
+    ],
+    "answer": 1,
+    "why": "he مع is."
+   },
+   {
+    "type": "tf",
+    "q": "\"You is a student\" is correct.",
+    "answer": false,
+    "why": "الصحيح: You are a student."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Are",
+     "you",
+     "from",
+     "Egypt"
+    ],
+    "answer": "Are you from Egypt",
+    "hint": "هل أنت من مصر؟"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا متعب",
+    "answers": [
+     "i am tired",
+     "i'm tired"
+    ],
+    "why": "I am tired."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "We ___ happy.",
+    "options": [
+     "is",
+     "am",
+     "are",
+     "be"
+    ],
+    "answer": 2,
+    "why": "we تأخذ are."
+   },
+   {
+    "type": "mcq",
+    "q": "Negative of: He is here.",
+    "options": [
+     "He not is here.",
+     "He isn't here.",
+     "He no here.",
+     "He don't here."
+    ],
+    "answer": 1,
+    "why": "النفي: is not = isn't."
+   },
+   {
+    "type": "fill",
+    "q": "___ you tired? (question)",
+    "answers": [
+     "are"
+    ],
+    "why": "في السؤال نقدّم الفعل: Are you...?"
+   }
+  ]
+ },
+ {
+  "id": "en-a1-u2-l1",
+  "lang": "en",
+  "level": "A1",
+  "unit": 2,
+  "unit_title": "Numbers and Age",
+  "order": 3,
+  "title": "Numbers 1 to 20 and age",
+  "goal": "Count to twenty and say how old you are.",
+  "explain_ar": "الأرقام من 1 إلى 20: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. عشان تقول عمرك تستخدم to be: I am twenty years old. ومعنى How old are you؟ كم عمرك. لاحظ إننا مابنقولش I have twenty، بنقول I am twenty.",
+  "vocab": [
+   {
+    "w": "one",
+    "ar": "واحد",
+    "pron": "وَن",
+    "pos": "number",
+    "ex": "I have one brother.",
+    "ex_ar": "عندي أخ واحد."
+   },
+   {
+    "w": "two",
+    "ar": "اثنان",
+    "pron": "تو",
+    "pos": "number",
+    "ex": "Two coffees, please.",
+    "ex_ar": "قهوتان من فضلك."
+   },
+   {
+    "w": "three",
+    "ar": "ثلاثة",
+    "pron": "ثري",
+    "pos": "number",
+    "ex": "We are three.",
+    "ex_ar": "نحن ثلاثة."
+   },
+   {
+    "w": "five",
+    "ar": "خمسة",
+    "pron": "فايف",
+    "pos": "number",
+    "ex": "I have five books.",
+    "ex_ar": "عندي خمسة كتب."
+   },
+   {
+    "w": "ten",
+    "ar": "عشرة",
+    "pron": "تن",
+    "pos": "number",
+    "ex": "Ten minutes.",
+    "ex_ar": "عشر دقائق."
+   },
+   {
+    "w": "twelve",
+    "ar": "اثنا عشر",
+    "pron": "تويلف",
+    "pos": "number",
+    "ex": "It is twelve o'clock.",
+    "ex_ar": "الساعة الثانية عشرة."
+   },
+   {
+    "w": "twenty",
+    "ar": "عشرون",
+    "pron": "توينتي",
+    "pos": "number",
+    "ex": "I am twenty years old.",
+    "ex_ar": "عمري عشرون سنة."
+   },
+   {
+    "w": "old",
+    "ar": "عمره / كبير",
+    "pron": "أولد",
+    "pos": "adjective",
+    "ex": "How old are you?",
+    "ex_ar": "كم عمرك؟"
+   }
+  ],
+  "grammar": {
+   "title": "How old are you? / I am ... years old",
+   "ar": "للسؤال عن العمر: How old are you؟ وللإجابة: I am + رقم + years old، ويمكن حذف years old في الكلام العادي: I'm twenty. نستخدم to be مع العمر ولا نستخدم have.",
+   "examples": [
+    [
+     "How old are you?",
+     "كم عمرك؟"
+    ],
+    [
+     "I'm twenty years old.",
+     "عمري عشرون سنة."
+    ],
+    [
+     "She is twelve.",
+     "هي عمرها اثنا عشر عاما."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "How old are you?",
+    "ar": "كم عمرك؟"
+   },
+   {
+    "spk": "B",
+    "text": "I'm twenty. And you?",
+    "ar": "عمري عشرون. وأنت؟"
+   },
+   {
+    "spk": "A",
+    "text": "I'm twelve years old.",
+    "ar": "عمري اثنا عشر عاما."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "ما معنى: twelve",
+    "options": [
+     "10",
+     "12",
+     "2",
+     "20"
+    ],
+    "answer": 1,
+    "why": "twelve = 12."
+   },
+   {
+    "type": "mcq",
+    "q": "Which number is 20?",
+    "options": [
+     "ten",
+     "two",
+     "twenty",
+     "twelve"
+    ],
+    "answer": 2,
+    "why": "twenty = 20."
+   },
+   {
+    "type": "tf",
+    "q": "\"I have twenty years\" is the correct way to say your age.",
+    "answer": false,
+    "why": "نقول I am twenty."
+   },
+   {
+    "type": "fill",
+    "q": "How ___ are you?",
+    "answers": [
+     "old"
+    ],
+    "why": "How old are you? للسؤال عن العمر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "I",
+     "am",
+     "twenty",
+     "years",
+     "old"
+    ],
+    "answer": "I am twenty years old",
+    "hint": "عمري عشرون سنة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "خمسة",
+    "answers": [
+     "five",
+     "5"
+    ],
+    "why": "five = 5."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "How old are you? (answer for 10 years)",
+    "options": [
+     "I have ten.",
+     "I am ten.",
+     "I ten.",
+     "Ten am I."
+    ],
+    "answer": 1,
+    "why": "I am ten."
+   },
+   {
+    "type": "fill",
+    "q": "I am twenty years ___.",
+    "answers": [
+     "old"
+    ],
+    "why": "years old."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "three",
+    "answers": [
+     "ثلاثة",
+     "ثلاث",
+     "3"
+    ],
+    "why": "three = ثلاثة."
+   }
+  ]
+ },
+ {
+  "id": "en-a1-u3-l1",
+  "lang": "en",
+  "level": "A1",
+  "unit": 3,
+  "unit_title": "Family and Friends",
+  "order": 1,
+  "title": "My family",
+  "goal": "Talk about immediate family members using possessive adjectives and simple verbs.",
+  "explain_ar": "أهلاً بيكم يا جماعة! النهاردة هنتكلم عن عيلتنا (my family). عشان نقول دي أمي أو ده أخي، بنستخدم صفات الملكية زي my (بتاعي)، your (بتاعك)، his (بتاعه)، و her (بتاعتها). مثلاً، لما تحب تقدم مامتك تقول: 'This is my mother, her name is Fatma'. وكمان بنستخدم فيرب to have عشان نقول عندنا إخوة أو أخوات، زي: 'I have one brother and two sisters'. الموضوع سهل خالص وبسيط، ركزوا معانا في الأمثلة عشان تبقوا بلبُلب في الإنجليزي!",
+  "vocab": [
+   {
+    "w": "family",
+    "ar": "عائلة",
+    "pron": "فاميلي",
+    "pos": "noun",
+    "ex": "I love my family very much.",
+    "ex_ar": "أنا بحب عيلتي قوي."
+   },
+   {
+    "w": "father",
+    "ar": "أب",
+    "pron": "فاذر",
+    "pos": "noun",
+    "ex": "My father is a teacher.",
+    "ex_ar": "أبويا مدرس."
+   },
+   {
+    "w": "mother",
+    "ar": "أم",
+    "pron": "ماذر",
+    "pos": "noun",
+    "ex": "Her mother is very kind.",
+    "ex_ar": "مامتها طيبة جداً."
+   },
+   {
+    "w": "brother",
+    "ar": "أخ",
+    "pron": "براذر",
+    "pos": "noun",
+    "ex": "I have an older brother.",
+    "ex_ar": "عندي أخ أكبر مني."
+   },
+   {
+    "w": "sister",
+    "ar": "أخت",
+    "pron": "سيستر",
+    "pos": "noun",
+    "ex": "His sister is ten years old.",
+    "ex_ar": "أخته عندها عشر سنين."
+   },
+   {
+    "w": "parents",
+    "ar": "الوالدين (الأم والأب)",
+    "pron": "بيرنتس",
+    "pos": "noun",
+    "ex": "My parents live in Cairo.",
+    "ex_ar": "والديّ عايشين في القاهرة."
+   },
+   {
+    "w": "husband",
+    "ar": "زوج",
+    "pron": "هازبند",
+    "pos": "noun",
+    "ex": "Her husband works in a bank.",
+    "ex_ar": "جوزها شغال في بنك."
+   },
+   {
+    "w": "wife",
+    "ar": "زوجة",
+    "pron": "وايف",
+    "pos": "noun",
+    "ex": "His wife is a doctor.",
+    "ex_ar": "مراته دكتورة."
+   }
+  ],
+  "grammar": {
+   "title": "Possessive Adjectives (صفات الملكية)",
+   "ar": "عشان نقول إن الحاجة دي تخص حد، بنستخدم صفات الملكية زي my (للمتكلم)، your (للمخاطب)، his (للمفرد المذكر)، و her (للمفرد المؤنث). بيجوا قبل الاسم دايماً ومش بيتلزقوا فيه.",
+   "examples": [
+    [
+     "This is my father.",
+     "هذا أبي."
+    ],
+    [
+     "What is your mother's name?",
+     "ما اسم والدتك؟"
+    ],
+    [
+     "His brother is tall.",
+     "أخوه طويل."
+    ],
+    [
+     "Her sister is smart.",
+     "أختها ذكية."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hello, Ali! Who is this?",
+    "ar": "أهلاً يا علي! مين ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Hello, John! This is my father, and this is my mother.",
+    "ar": "أهلاً يا جون! ده أبويا، ودي أمي."
+   },
+   {
+    "spk": "A",
+    "text": "Nice to meet them! Do you have any brothers?",
+    "ar": "تشرفت بيهم! عندك إخوات ولاد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, I have one brother and two sisters.",
+    "ar": "أه، عندي أخ واحد وأختين."
+   },
+   {
+    "spk": "A",
+    "text": "What is your brother's name?",
+    "ar": "اسم أخوك ايه؟"
+   },
+   {
+    "spk": "B",
+    "text": "His name is Omar.",
+    "ar": "اسمه عمر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct word: This is ___ mother. Her name is Mona.",
+    "options": [
+     "I",
+     "he",
+     "they",
+     "my"
+    ],
+    "answer": 3,
+    "why": "بنستخدم my عشان نعبر عن الملكية ونقول دي أمي أنا."
+   },
+   {
+    "type": "tf",
+    "q": "We use 'his' for a female and 'her' for a male.",
+    "answer": false,
+    "why": "العكس صحيح، his للمذكر و her للمؤنث."
+   },
+   {
+    "type": "fill",
+    "q": "I have one ___ and two sisters.",
+    "answers": [
+     "brother"
+    ],
+    "why": "الكلمة المناسبة هنا هي brother (أخ) عشان معها sister."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "This",
+     "father",
+     "my"
+    ],
+    "answer": "This is my father",
+    "hint": "ابدأ بـ This"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هذا أخي.",
+    "answers": [
+     "This is my brother",
+     "This is my brother."
+    ],
+    "why": "This يعني هذا، is يكون، my brother أخي."
+   },
+   {
+    "type": "mcq",
+    "q": "What is ___ name? (Addressing a man)",
+    "options": [
+     "my",
+     "her",
+     "your",
+     "she"
+    ],
+    "answer": 2,
+    "why": "لما بنسأل شخص عن اسمه بنقول your name."
+   },
+   {
+    "type": "tf",
+    "q": "'Parents' means father and mother.",
+    "answer": true,
+    "why": "صح، parents معناها الوالدين (الأب والأم مع بعض)."
+   },
+   {
+    "type": "fill",
+    "q": "She is married. ___ husband is a doctor.",
+    "answers": [
+     "Her"
+    ],
+    "why": "بما إننا بنتكلم عن مؤنث (She)، بنستخدم صفة الملكية her."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sister",
+     "smart",
+     "is",
+     "My"
+    ],
+    "answer": "My sister is smart",
+    "hint": "ابدأ بـ My"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence:",
+    "options": [
+     "This is mine mother.",
+     "This is me mother.",
+     "This is I mother.",
+     "This is my mother."
+    ],
+    "answer": 3,
+    "why": "الصح هي my mother عشان صفة الملكية بتيجي قبل الاسم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "name",
+     "His",
+     "Ali",
+     "is"
+    ],
+    "answer": "His name is Ali",
+    "hint": "ابدأ بـ His"
+   },
+   {
+    "type": "mcq",
+    "q": "I have two ___.",
+    "options": [
+     "brothers",
+     "brother",
+     "a brother",
+     "brother's"
+    ],
+    "answer": 0,
+    "why": "كلمة two بتاخد بعدها اسم جمع، فبنختار brothers."
+   },
+   {
+    "type": "mcq",
+    "q": "What do you call your mother's husband?",
+    "options": [
+     "son",
+     "uncle",
+     "brother",
+     "father"
+    ],
+    "answer": 3,
+    "why": "جوز مامتك بيبقى أبوك (father)."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ },
+ {
+  "id": "en-a1-u3-l2",
+  "lang": "en",
+  "level": "A1",
+  "unit": 3,
+  "unit_title": "Family and Friends",
+  "order": 2,
+  "title": "Describing people: adjectives",
+  "goal": "Learn how to describe people using physical and personality adjectives like tall, short, friendly, and kind.",
+  "explain_ar": "أهلاً بيك في درس جديد! النهاردة هنتكلم عن وصف الناس (Describing people). علشان تقول إن صاحبك طويل أو طيب، بنستخدم صفات (adjectives) زي tall (طويل) و short (قصير). الصفة في الإنجليزي بتيجي قبل الاسم زي (a tall boy) أو بعد فعل to be زي (He is tall). وفي الدرس ده هنتعلم كلمات جديدة وسهلة زي friendly (ودود) و kind (طيب) علشان تقدر توصف عيلتك وأصحابك بكل راحّة!",
+  "vocab": [
+   {
+    "w": "tall",
+    "ar": "طويل",
+    "pron": "طول",
+    "pos": "adjective",
+    "ex": "My brother is tall.",
+    "ex_ar": "أخويا طويل."
+   },
+   {
+    "w": "short",
+    "ar": "قصير",
+    "pron": "شورت",
+    "pos": "adjective",
+    "ex": "She is short.",
+    "ex_ar": "هي قصيرة."
+   },
+   {
+    "w": "friendly",
+    "ar": "ودود / بيقابل الناس بابتسامة",
+    "pron": "فريندلي",
+    "pos": "adjective",
+    "ex": "My friend is very friendly.",
+    "ex_ar": "صاحبي ودود جداً."
+   },
+   {
+    "w": "kind",
+    "ar": "طيب / عاطوف",
+    "pron": "كايند",
+    "pos": "adjective",
+    "ex": "Our teacher is kind.",
+    "ex_ar": "مدرسنا طيب."
+   },
+   {
+    "w": "old",
+    "ar": "كبير في السن / عجوز",
+    "pron": "أولد",
+    "pos": "adjective",
+    "ex": "My grandfather is old.",
+    "ex_ar": "جدي كبير في السن."
+   },
+   {
+    "w": "young",
+    "ar": "صغير في السن",
+    "pron": "يانج",
+    "pos": "adjective",
+    "ex": "The baby is young.",
+    "ex_ar": "البيبي صغنن."
+   },
+   {
+    "w": "smart",
+    "ar": "ذكي",
+    "pron": "سمارت",
+    "pos": "adjective",
+    "ex": "She is a smart student.",
+    "ex_ar": "هي طالبة ذكية."
+   },
+   {
+    "w": "funny",
+    "ar": "مضحك / دمه خفيف",
+    "pron": "فاني",
+    "pos": "adjective",
+    "ex": "My dad is funny.",
+    "ex_ar": "بابا دمه خفيف."
+   }
+  ],
+  "grammar": {
+   "title": "Verb To Be + Adjectives (صفات مع فعل يكون)",
+   "ar": "بنستخدم الضمير مع فعل to be (am, is, are) وبعدين الصفة علشان نوصف حد. مثلاً: He is tall (هو طويل). الصفة مش بتتجمع في الإنجليزي يعني شكلها ثابت مع المفرد والجمع.",
+   "examples": [
+    [
+     "I am tall.",
+     "أنا طويل."
+    ],
+    [
+     "She is friendly.",
+     "هي ودودة."
+    ],
+    [
+     "They are smart.",
+     "هم أذكياء."
+    ],
+    [
+     "You are kind.",
+     "أنت طيب."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Who is this in the photo?",
+    "ar": "مين ده في الصورة؟"
+   },
+   {
+    "spk": "B",
+    "text": "This is my brother, Ahmed.",
+    "ar": "ده أخويا أحمد."
+   },
+   {
+    "spk": "A",
+    "text": "He looks tall! Is he friendly?",
+    "ar": "هو شكله طويل! هو ودود؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, he is very friendly and kind.",
+    "ar": "أيوه، هو ودود جداً وطيب."
+   },
+   {
+    "spk": "A",
+    "text": "And who is the short woman?",
+    "ar": "ومين الست القصيرة دي؟"
+   },
+   {
+    "spk": "B",
+    "text": "That is my aunt. She is very funny.",
+    "ar": "دي عمتي. هي دمها خفيف جداً."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct adjective: My grandfather is 85 years old. He is ___.",
+    "options": [
+     "old",
+     "young",
+     "funny",
+     "short"
+    ],
+    "answer": 0,
+    "why": "لأن عمره 85 سنة، يبقى كبير في السن (old)."
+   },
+   {
+    "type": "tf",
+    "q": "The word 'tall' means قصير in Arabic.",
+    "answer": false,
+    "why": "خطأ، 'tall' معناها طويل، ومش قصير."
+   },
+   {
+    "type": "fill",
+    "q": "My sister is very smart. She ___ a good student.",
+    "answers": [
+     "is"
+    ],
+    "why": "بنستخدم (is) مع المفرد الغائب (She)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "brother",
+     "My",
+     "tall"
+    ],
+    "answer": "My brother is tall",
+    "hint": "ابدأ بكلمة My"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أخويا طيب وودود.",
+    "answers": [
+     "My brother is kind and friendly",
+     "My brother is friendly and kind"
+    ],
+    "why": "ترجمة أخويا (My brother)، يكون (is)، طيب (kind)، و (and)، ودود (friendly)."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct verb: We ___ friendly people.",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 1,
+    "why": "الضمير We بيجي معاها الفعل are."
+   },
+   {
+    "type": "tf",
+    "q": "We use adjectives to describe people.",
+    "answer": true,
+    "why": "صح، الصفات (Adjectives) بنستخدمها لوصف الأشخاص والأشياء."
+   },
+   {
+    "type": "fill",
+    "q": "She is not tall. She is ___.",
+    "answers": [
+     "short"
+    ],
+    "why": "عكس كلمة tall (طويل) هو short (قصير)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "funny",
+     "father",
+     "is",
+     "My"
+    ],
+    "answer": "My father is funny",
+    "hint": "رتب الجملة لتقول: أبدي مضحك"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct description: A baby is usually ___.",
+    "options": [
+     "tall",
+     "old",
+     "smart",
+     "young"
+    ],
+    "answer": 3,
+    "why": "البيبي بيكون صغير في السن (young)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "am",
+     "I",
+     "smart",
+     "student",
+     "a"
+    ],
+    "answer": "I am a smart student",
+    "hint": "ابدأ بـ I"
+   },
+   {
+    "type": "mcq",
+    "q": "What is the opposite of 'friendly'?",
+    "options": [
+     "unfriendly",
+     "old",
+     "kind",
+     "tall"
+    ],
+    "answer": 0,
+    "why": "عكس friendly (ودود) هو unfriendly (غير ودود)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "teacher",
+     "kind",
+     "The"
+    ],
+    "answer": "The teacher is kind",
+    "hint": "المدرس يكون طيب"
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ },
+ {
+  "id": "en-a1-u4-l1",
+  "lang": "en",
+  "level": "A1",
+  "unit": 4,
+  "unit_title": "Home and Food",
+  "order": 1,
+  "title": "Rooms and furniture",
+  "goal": "Learn how to talk about rooms in a house and use 'there is' and 'there are' to describe furniture.",
+  "explain_ar": "أهلاً بيكم يا شباب في درس النهاردة! هنتكلم عن البيت وأوض البيت (rooms) زي المطبخ ووضة النوم. ولما نعوز نقول إن فيه حاجة جوه الأوضة، بنستخدم قاعدة مهمة أوي: there is للمفرد (حاجة واحدة زي a bed) و there are للجمع (حاجة كتيرة زي two chairs). يعني مثلاً بنقول: There is a table in the kitchen, وفي الأوضة بنقول: There are two beds in the bedroom. يلا بينا نتعلم الكلمات الجديدة ونتدرب عليها سوا عشان نعرف نوصف بيوتنا بكل سهولة!",
+  "vocab": [
+   {
+    "w": "bedroom",
+    "ar": "غرفة نوم",
+    "pron": "بيدروم",
+    "pos": "noun",
+    "ex": "My bedroom is very big.",
+    "ex_ar": "غرفة نومي كبيرة جداً."
+   },
+   {
+    "w": "kitchen",
+    "ar": "مطبخ",
+    "pron": "كيتشن",
+    "pos": "noun",
+    "ex": "There is a table in the kitchen.",
+    "ex_ar": "فيه ترابيزة في المطبخ."
+   },
+   {
+    "w": "living room",
+    "ar": "غرفة المعيشة",
+    "pron": "ليفنج روم",
+    "pos": "noun",
+    "ex": "We sit in the living room.",
+    "ex_ar": "إحنا بنقعد في غرفة المعيشة."
+   },
+   {
+    "w": "bathroom",
+    "ar": "حمام",
+    "pron": "باثروم",
+    "pos": "noun",
+    "ex": "The bathroom is clean.",
+    "ex_ar": "الحمام نظيف."
+   },
+   {
+    "w": "bed",
+    "ar": "سرير",
+    "pron": "بيد",
+    "pos": "noun",
+    "ex": "There is a bed in my bedroom.",
+    "ex_ar": "فيه سرير في غرفة نومي."
+   },
+   {
+    "w": "chair",
+    "ar": "كرسي",
+    "pron": "شير",
+    "pos": "noun",
+    "ex": "There is a chair near the desk.",
+    "ex_ar": "فيه كرسي جنب المكتب."
+   },
+   {
+    "w": "table",
+    "ar": "ترابيزة",
+    "pron": "تيبل",
+    "pos": "noun",
+    "ex": "There are four chairs at the table.",
+    "ex_ar": "فيه أربع كراسي على الترابيزة."
+   },
+   {
+    "w": "sofa",
+    "ar": "كنبة",
+    "pron": "سوفا",
+    "pos": "noun",
+    "ex": "There is a red sofa in the living room.",
+    "ex_ar": "فيه كنبة حمراء في غرفة المعيشة."
+   }
+  ],
+  "grammar": {
+   "title": "There is / There are",
+   "ar": "بنستخدم There is مع الاسم المفرد (حاجة واحدة وقبلها a أو an)، وبنستخدم There are مع الاسم الجمع (حاجة كتيرة وآخرها s الجمع).",
+   "examples": [
+    [
+     "There is a bed in the bedroom.",
+     "فيه سرير في غرفة النوم."
+    ],
+    [
+     "There are two chairs in the kitchen.",
+     "فيه كرسيين في المطبخ."
+    ],
+    [
+     "There is a sofa in the living room.",
+     "فيه كنبة في غرفة المعيشة."
+    ],
+    [
+     "There are three windows in the room.",
+     "فيه تلات شبابيك في الغرفة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Welcome to my new house!",
+    "ar": "أهلاً بيك في بيتي الجديد!"
+   },
+   {
+    "spk": "B",
+    "text": "Thank you! It is very nice.",
+    "ar": "شكراً ليك! البيت جميل جداً."
+   },
+   {
+    "spk": "A",
+    "text": "This is the living room. There is a big sofa here.",
+    "ar": "دي غرفة المعيشة. فيه كنبة كبيرة هنا."
+   },
+   {
+    "spk": "B",
+    "text": "And is that the kitchen?",
+    "ar": "وهو ده المطبخ؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, there is a table and four chairs in the kitchen.",
+    "ar": "أيوه، فيه ترابيزة وأربع كراسي في المطبخ."
+   },
+   {
+    "spk": "B",
+    "text": "Great! Where is the bedroom?",
+    "ar": "عظيم! فين غرفة النوم؟"
+   },
+   {
+    "spk": "A",
+    "text": "There is one bedroom upstairs with a comfortable bed.",
+    "ar": "فيه غرفة نوم واحدة فوق السلم ومعاها سرير مريح."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct option: ___ a bed in my bedroom.",
+    "options": [
+     "There is",
+     "There are",
+     "Are there",
+     "Is there"
+    ],
+    "answer": 0,
+    "why": "لأن bed مفرد وبتاخد There is."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct option: ___ three chairs in the kitchen.",
+    "options": [
+     "There be",
+     "There am",
+     "There is",
+     "There are"
+    ],
+    "answer": 3,
+    "why": "لأن three chairs جمع وبتاخد There are."
+   },
+   {
+    "type": "tf",
+    "q": "We use 'There is' for singular nouns.",
+    "answer": true,
+    "why": "صح، بنستخدم There is مع المفرد زي a book أو a bed."
+   },
+   {
+    "type": "tf",
+    "q": "We use 'There are' for one chair.",
+    "answer": false,
+    "why": "غلط، كرسي واحد مفرد وبياخد There is مش There are."
+   },
+   {
+    "type": "fill",
+    "q": "___ is a red sofa in the living room.",
+    "answers": [
+     "There"
+    ],
+    "why": "بنكمل الجملة بقاعدة There is."
+   },
+   {
+    "type": "fill",
+    "q": "There ___ two beds in the bedroom.",
+    "answers": [
+     "are"
+    ],
+    "why": "عشان two beds جمع فلازم نستخدم are."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "There",
+     "kitchen",
+     "the",
+     "in",
+     "table",
+     "a"
+    ],
+    "answer": "There is a table in the kitchen",
+    "hint": "رتب الكلمات عشان تقول 'فيه ترابيزة في المطبخ'"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ترجم: فيه سرير في غرفة النوم.",
+    "answers": [
+     "There is a bed in the bedroom"
+    ],
+    "why": "الترجمة الصح بتبدأ بـ There is عشان سرير مفرد."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Translate: There are two chairs.",
+    "answers": [
+     "فيه كراسي اثنين",
+     "فيه كرسيين",
+     "يوجد كرسيان"
+    ],
+    "why": "Two chairs معناه كراسي اثنين أو كرسيين."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct phrase: ___ a big kitchen in my house.",
+    "options": [
+     "There am",
+     "There be",
+     "There is",
+     "There are"
+    ],
+    "answer": 2,
+    "why": "kitchen مفرد وبتاخد There is."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct phrase: ___ four windows in the living room.",
+    "options": [
+     "Are",
+     "There is",
+     "There are",
+     "Is there"
+    ],
+    "answer": 2,
+    "why": "four windows جمع وبتاخد There are."
+   },
+   {
+    "type": "order",
+    "words": [
+     "are",
+     "There",
+     "bedroom",
+     "the",
+     "in",
+     "beds",
+     "two"
+    ],
+    "answer": "There are two beds in the bedroom",
+    "hint": "رتب الكلمات عشان تقول 'فيه سريرين في غرفة النوم'"
+   },
+   {
+    "type": "mcq",
+    "q": "Which room do we usually cook food in?",
+    "options": [
+     "bathroom",
+     "bedroom",
+     "living room",
+     "kitchen"
+    ],
+    "answer": 3,
+    "why": "المطبخ (kitchen) هو المكان اللي بنطبخ فيه."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ },
+ {
+  "id": "en-a1-u4-l2",
+  "lang": "en",
+  "level": "A1",
+  "unit": 4,
+  "unit_title": "Home and Food",
+  "order": 2,
+  "title": "Food and drink: I like / I would like",
+  "goal": "Learn how to talk about food preferences using 'I like' and polite requests using 'I would like'.",
+  "explain_ar": "النهارده هنتعلم الفرق بين جملتين مهمين جداً في الأكل والشرب. الأولى هي (I like) ودي بنستخدمها عشان نقول الحاجات اللي بنحبها بشكل عام، زي مثلاً (I like apples). التانية هي (I would like) أو (I'd like) ودي بنستخدمها لما نكون في مطعم وعايزين نطلب حاجة بشكل مؤدب، زي لما تقول (I would like some water, please). ركز في الفرق: I like يعني بحب، و I would like يعني عايز أو أود.",
+  "vocab": [
+   {
+    "w": "apple",
+    "ar": "تفاحة",
+    "pron": "أَبْل",
+    "pos": "noun",
+    "ex": "I like an apple every day.",
+    "ex_ar": "أنا بحب تفاحة كل يوم."
+   },
+   {
+    "w": "water",
+    "ar": "مياه",
+    "pron": "وُوتر",
+    "pos": "noun",
+    "ex": "I would like some water, please.",
+    "ex_ar": "أنا عايز شوية مياه، لو سمحت."
+   },
+   {
+    "w": "tea",
+    "ar": "شاي",
+    "pron": "تِي",
+    "pos": "noun",
+    "ex": "Do you like tea?",
+    "ex_ar": "هل تحب الشاي؟"
+   },
+   {
+    "w": "coffee",
+    "ar": "قهوة",
+    "pron": "كُوفِي",
+    "pos": "noun",
+    "ex": "I would like a cup of coffee.",
+    "ex_ar": "أود كوباً من القهوة."
+   },
+   {
+    "w": "rice",
+    "ar": "أرز",
+    "pron": "رَايْس",
+    "pos": "noun",
+    "ex": "I like chicken and rice.",
+    "ex_ar": "أنا بحب الفراخ والرز."
+   },
+   {
+    "w": "chicken",
+    "ar": "دجاج",
+    "pron": "تشِيكِن",
+    "pos": "noun",
+    "ex": "I would like chicken for lunch.",
+    "ex_ar": "أنا عايز دجاج على الغداء."
+   },
+   {
+    "w": "bread",
+    "ar": "خبز",
+    "pron": "بْريد",
+    "pos": "noun",
+    "ex": "I like fresh bread.",
+    "ex_ar": "أنا بحب الخبز الطازج."
+   },
+   {
+    "w": "juice",
+    "ar": "عصير",
+    "pron": "جُوس",
+    "pos": "noun",
+    "ex": "I would like orange juice.",
+    "ex_ar": "أنا أود عصير برتقال."
+   }
+  ],
+  "grammar": {
+   "title": "I like vs. I would like",
+   "ar": "نستخدم (I like) للتعبير عن تفضيلاتنا العامة، ونستخدم (I would like / I'd like) لطلب شيء بشكل مؤدب في مطعم أو كافيه.",
+   "examples": [
+    [
+     "I like coffee.",
+     "أنا أحب القهوة."
+    ],
+    [
+     "I would like some coffee.",
+     "أود بعض القهوة."
+    ],
+    [
+     "I like apples.",
+     "أنا أحب التفاح."
+    ],
+    [
+     "I would like an apple.",
+     "أود تفاحة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Good evening. What would you like?",
+    "ar": "مساء الخير. ماذا تفضل أن تطلب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Good evening. I would like some chicken and rice, please.",
+    "ar": "مساء الخير. أريد بعض الدجاج والأرز، لو سمحت."
+   },
+   {
+    "spk": "A",
+    "text": "Sure. And to drink?",
+    "ar": "بالتأكيد. وللشراب؟"
+   },
+   {
+    "spk": "B",
+    "text": "I would like apple juice.",
+    "ar": "أود عصير تفاح."
+   },
+   {
+    "spk": "A",
+    "text": "Do you like tea too?",
+    "ar": "هل تحب الشاي أيضاً؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, I don't like tea. I like coffee.",
+    "ar": "لا، أنا لا أحب الشاي. أنا أحب القهوة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct polite request:",
+    "options": [
+     "I like water, please.",
+     "I would like some water, please.",
+     "I want water now.",
+     "Water I like."
+    ],
+    "answer": 1,
+    "why": "لطلب شيء بشكل مؤدب نستخدم I would like وليس I like."
+   },
+   {
+    "type": "tf",
+    "q": "We use 'I like' to talk about things we generally enjoy.",
+    "answer": true,
+    "why": "نعم، I like تستخدم للتعبير عن التفضيلات العامة."
+   },
+   {
+    "type": "fill",
+    "q": "I ___ like an apple, please.",
+    "answers": [
+     "would",
+     "'d"
+    ],
+    "why": "الجملة طلب مؤدب فنستخدم would like أو 'd like."
+   },
+   {
+    "type": "order",
+    "words": [
+     "like",
+     "I",
+     "coffee",
+     "don't"
+    ],
+    "answer": "I don't like coffee",
+    "hint": "رتب الجملة لنفي حب القهوة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا أود بعض الشاي، لو سمحت.",
+    "answers": [
+     "I would like some tea, please.",
+     "I'd like some tea, please."
+    ],
+    "why": "الترجمة الصحيحة للطلب المؤدب هي I would like some tea, please."
+   },
+   {
+    "type": "mcq",
+    "q": "Which sentence shows a general preference?",
+    "options": [
+     "I like tea.",
+     "Give me tea.",
+     "I would like tea now.",
+     "Tea I want."
+    ],
+    "answer": 0,
+    "why": "I like tea تعبر عن تفضيل عام."
+   },
+   {
+    "type": "fill",
+    "q": "Do you ___ chicken?",
+    "answers": [
+     "like"
+    ],
+    "why": "في السؤال عن التفضيل نستخدم الفعل like في المصدر."
+   },
+   {
+    "type": "tf",
+    "q": "'I'd like' is the short form of 'I would like'.",
+    "answer": true,
+    "why": "نعم، I'd like هي الاختصار الشائع لـ I would like."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence for ordering in a restaurant:",
+    "options": [
+     "Burger I like.",
+     "I would like a burger, please.",
+     "I want burger now.",
+     "I like a burger."
+    ],
+    "answer": 1,
+    "why": "I would like تستخدم للطلب المؤدب في المطاعم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "would",
+     "like",
+     "I",
+     "juice",
+     "orange"
+    ],
+    "answer": "I would like orange juice",
+    "hint": "رتب الكلمات لتكوين طلب عصير برتقال"
+   },
+   {
+    "type": "mcq",
+    "q": "What is the short form of 'I would like'?",
+    "options": [
+     "I like",
+     "I'm like",
+     "I'll like",
+     "I'd like"
+    ],
+    "answer": 3,
+    "why": "الاختصار الصحيح هو I'd like."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct general statement:",
+    "options": [
+     "I like apples.",
+     "I like would apples.",
+     "I would like apples right now in my hand.",
+     "I would like apples every day."
+    ],
+    "answer": 0,
+    "why": "للتعبير عن تفضيل عام للتفاح نستخدم I like apples."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [
+    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
+   ],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ },
+ {
+  "id": "en-a1-u5-l1",
+  "lang": "en",
+  "level": "A1",
+  "unit": 5,
+  "unit_title": "Daily Basics",
+  "order": 1,
+  "title": "Days, months and dates",
+  "goal": "Learn how to talk about days of the week, months, and dates in English.",
+  "explain_ar": "أهلاً بيك في درس جديد! النهاردة هنتكلم عن الأيام والشهور والتاريخ بالانجلش. عشان تقول اليوم مثلاً بنقول On Monday، وعشان تقول الشهر بنقول In January. يعني مثلاً بنقول My birthday is on Monday January 5th. الـ Days of the week هما سبعة، زي Sunday و Monday، والـ Months هما اثنا عشر شهراً زي January و February. لازم نركز في حروف الجر؛ بنستخدم on مع الأيام زي on Sunday، و in مع الشهور زي in March. يلا بينا نتعلم الكلمات ونشوف الأمثلة عشان نعرف نرد على حد بيسألنا عن التاريخ بكل سهولة.",
+  "vocab": [
+   {
+    "w": "Monday",
+    "ar": "الإثنين",
+    "pron": "ماندي",
+    "pos": "noun",
+    "ex": "My English class is on Monday.",
+    "ex_ar": "حصة الانجلش بتاعتي يوم الإثنين."
+   },
+   {
+    "w": "Friday",
+    "ar": "الجمعة",
+    "pron": "فرايدي",
+    "pos": "noun",
+    "ex": "We rest on Friday.",
+    "ex_ar": "إحنا بنستريح يوم الجمعة."
+   },
+   {
+    "w": "January",
+    "ar": "يناير",
+    "pron": "جانيوري",
+    "pos": "noun",
+    "ex": "January is the first month.",
+    "ex_ar": "يناير هو الشهر الأول."
+   },
+   {
+    "w": "March",
+    "ar": "مارس",
+    "pron": "مارش",
+    "pos": "noun",
+    "ex": "My birthday is in March.",
+    "ex_ar": "عيد ميلادي في مارس."
+   },
+   {
+    "w": "Week",
+    "ar": "أسبوع",
+    "pron": "ويك",
+    "pos": "noun",
+    "ex": "There are seven days in a week.",
+    "ex_ar": "فيه سبعة أيام في الأسبوع."
+   },
+   {
+    "w": "Month",
+    "ar": "شهر",
+    "pron": "مانث",
+    "pos": "noun",
+    "ex": "February is a short month.",
+    "ex_ar": "فبراير شهر قصير."
+   },
+   {
+    "w": "Today",
+    "ar": "اليوم / النهاردة",
+    "pron": "توداي",
+    "pos": "noun",
+    "ex": "Today is Sunday.",
+    "ex_ar": "النهاردة الأحد."
+   },
+   {
+    "w": "Date",
+    "ar": "التاريخ",
+    "pron": "ديت",
+    "pos": "noun",
+    "ex": "What is the date today?",
+    "ex_ar": "إيه التاريخ النهاردة؟"
+   }
+  ],
+  "grammar": {
+   "title": "Prepositions with Days and Months (حروف الجر مع الأيام والشهور)",
+   "ar": "لما نيجي نتكلم عن الأيام بنستخدم حرف الجر on، ولما نيجي نتكلم عن الشهور بنستخدم حرف الجر in.",
+   "examples": [
+    [
+     "My meeting is on Monday.",
+     "اجتماعي يوم الإثنين."
+    ],
+    [
+     "Her birthday is in March.",
+     "عيد ميلادها في مارس."
+    ],
+    [
+     "We have a holiday in July.",
+     "عندنا إجازة في يوليو."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Excuse me, what day is today?",
+    "ar": "لو سمحت، إيه اليوم النهاردة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Today is Monday.",
+    "ar": "النهاردة الإثنين."
+   },
+   {
+    "spk": "A",
+    "text": "And what is the date?",
+    "ar": "وإيه التاريخ؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is January 5th.",
+    "ar": "إنه 5 يناير."
+   },
+   {
+    "spk": "A",
+    "text": "Great! When is your birthday?",
+    "ar": "عظيم! إمتى عيد ميلادك؟"
+   },
+   {
+    "spk": "B",
+    "text": "My birthday is in March.",
+    "ar": "عيد ميلادي في مارس."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct preposition: My test is ___ Monday.",
+    "options": [
+     "to",
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": 1,
+    "why": "بنستخدم حرف الجر on قبل أيام الأسبوع."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct preposition: Her birthday is ___ January.",
+    "options": [
+     "in",
+     "on",
+     "to",
+     "at"
+    ],
+    "answer": 0,
+    "why": "بنستخدم حرف الجر in قبل الشهور."
+   },
+   {
+    "type": "tf",
+    "q": "We use 'on' before months.",
+    "answer": false,
+    "why": "غلط، بنستخدم 'in' قبل الشهور مش 'on'."
+   },
+   {
+    "type": "fill",
+    "q": "Today ___ Monday.",
+    "answers": [
+     "is"
+    ],
+    "why": "الفاعل المفرد Today بيأخذ فعل الكينونة 'is'."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "Today",
+     "Sunday"
+    ],
+    "answer": "Today is Sunday",
+    "hint": "رتب الجملة لتبدأ بكلمة Today."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "النهاردة يوم الأحد.",
+    "answers": [
+     "Today is Sunday"
+    ],
+    "why": "الترجمة الصحيحة هي Today is Sunday."
+   },
+   {
+    "type": "fill",
+    "q": "There are seven days in a ___.",
+    "answers": [
+     "week"
+    ],
+    "why": "الأسبوع فيه سبعة أيام، إذن الكلمة هي week."
+   },
+   {
+    "type": "tf",
+    "q": "Monday is a day of the week.",
+    "answer": true,
+    "why": "صح، Monday هو يوم من أيام الأسبوع."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What do we use before days of the week?",
+    "options": [
+     "on",
+     "in",
+     "to",
+     "at"
+    ],
+    "answer": 0,
+    "why": "بنستخدم on مع الأيام."
+   },
+   {
+    "type": "order",
+    "words": [
+     "birthday",
+     "is",
+     "My",
+     "in",
+     "March"
+    ],
+    "answer": "My birthday is in March",
+    "hint": "رتب الكلمات لتكون جملة عيد ميلادي في مارس."
+   },
+   {
+    "type": "mcq",
+    "q": "Which one is a month?",
+    "options": [
+     "Today",
+     "Monday",
+     "January",
+     "Week"
+    ],
+    "answer": 2,
+    "why": "January هو شهر، والباقي أيام أو كلمات زمنية أخرى."
+   },
+   {
+    "type": "order",
+    "words": [
+     "date",
+     "the",
+     "is",
+     "What"
+    ],
+    "answer": "What is the date",
+    "hint": "رتب السؤال الخاص بالسؤال عن التاريخ."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ },
+ {
+  "id": "en-a1-u5-l2",
+  "lang": "en",
+  "level": "A1",
+  "unit": 5,
+  "unit_title": "Daily Basics",
+  "order": 2,
+  "title": "Present simple: I work, he works",
+  "goal": "Learn how to talk about daily routines and jobs using the present simple tense for I, you, we, they and he, she, it.",
+  "explain_ar": "أهلاً بيك في درس النهارده! بنتعلم إزاي نتكلم عن شغلنا وروتيننا اليومي بـ Present Simple (المضارع البسيط). القاعدة سهلة خالص: مع الضمير 'I' أو 'You' أو 'We' أو 'They' بنحط الفعل زي ما هو من غير أي إضافات، زي: I work in Cairo (أنا بأشتغل في القاهرة). أما مع الضمير المفرد الغائب 'He' أو 'She' أو 'It'، فلازم نزود حرف 's' أو 'es' لآخر الفعل، زي ما بنقول: He works in a bank (هو بيشتغل في بنك). ركز في الـ s دي عشان مهمة جداً في الانجليزي!",
+  "vocab": [
+   {
+    "w": "work",
+    "ar": "يعمل",
+    "pron": "وِرك",
+    "pos": "verb",
+    "ex": "I work every day.",
+    "ex_ar": "أنا بأشتغل كل يوم."
+   },
+   {
+    "w": "live",
+    "ar": "يعيش",
+    "pron": "ليف",
+    "pos": "verb",
+    "ex": "She lives in Giza.",
+    "ex_ar": "هي عايشة في الجيزة."
+   },
+   {
+    "w": "study",
+    "ar": "يدرس",
+    "pron": "ستادي",
+    "pos": "verb",
+    "ex": "He studies English.",
+    "ex_ar": "هو بيدرس إنجليزي."
+   },
+   {
+    "w": "eat",
+    "ar": "يأكل",
+    "pron": "إيت",
+    "pos": "verb",
+    "ex": "We eat breakfast at 8.",
+    "ex_ar": "إحنا بنفطر الساعة 8."
+   },
+   {
+    "w": "drink",
+    "ar": "يشرب",
+    "pron": "درينك",
+    "pos": "verb",
+    "ex": "They drink tea.",
+    "ex_ar": "هم بيشربوا شاي."
+   },
+   {
+    "w": "read",
+    "ar": "يقرأ",
+    "pron": "ريد",
+    "pos": "verb",
+    "ex": "You read books.",
+    "ex_ar": "أنت بتقرأ كتب."
+   },
+   {
+    "w": "bank",
+    "ar": "بنك",
+    "pron": "بانك",
+    "pos": "noun",
+    "ex": "He works in a bank.",
+    "ex_ar": "هو شغال في بنك."
+   },
+   {
+    "w": "office",
+    "ar": "مكتب",
+    "pron": "أفيس",
+    "pos": "noun",
+    "ex": "I go to the office.",
+    "ex_ar": "أنا رايح المكتب."
+   }
+  ],
+  "grammar": {
+   "title": "Present Simple Tense (I work / He works)",
+   "ar": "في المضارع البسيط، بنستخدم الفعل الأساسي للتعبير عن حقائق وعادات. مع I, you, we, they الفعل بيفضل زي ما هو (مصدر). أما مع he, she, it، فلازم نضيف 's' أو 'es' لآخر الفعل.",
+   "examples": [
+    [
+     "I work in Cairo.",
+     "أنا بأشتغل في القاهرة."
+    ],
+    [
+     "He works in a bank.",
+     "هو بيشتغل في بنك."
+    ],
+    [
+     "They live in Alexandria.",
+     "هم عايشين في إسكندرية."
+    ],
+    [
+     "She lives in a nice apartment.",
+     "هي عايشة في شقة لطيفة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Where do you work?",
+    "ar": "بتشتغل فين؟"
+   },
+   {
+    "spk": "B",
+    "text": "I work in an office in Downtown.",
+    "ar": "بأشتغل في مكتب في وسط البلد."
+   },
+   {
+    "spk": "A",
+    "text": "Does your brother work with you?",
+    "ar": "أخوك بيشتغل معاك؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, he works in a hospital.",
+    "ar": "لا، هو بيشتغل في مستشفى."
+   },
+   {
+    "spk": "A",
+    "text": "What does he do?",
+    "ar": "شغال إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "He is a doctor. He helps people.",
+    "ar": "هو دكتور. بيساعد الناس."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct form: He ___ in Cairo.",
+    "options": [
+     "worked",
+     "work",
+     "working",
+     "works"
+    ],
+    "answer": 3,
+    "why": "مع الضمير المفرد (He) لازم نضيف s للفعل، فنقول works."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct form: I ___ English every day.",
+    "options": [
+     "study",
+     "studying",
+     "studied",
+     "studies"
+    ],
+    "answer": 0,
+    "why": "مع الضمير (I) بنستخدم الفعل في المصدر من غير s."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'She live in Giza' in correct English grammar.",
+    "answer": false,
+    "why": "غلط، الصح نقول She lives لأن المفرد بيحتاج s مع الفعل."
+   },
+   {
+    "type": "fill",
+    "q": "My father ___ in a bank. (work)",
+    "answers": [
+     "works"
+    ],
+    "why": "My father مفرد (يعني هو / He) فبناخد works."
+   },
+   {
+    "type": "order",
+    "words": [
+     "live",
+     "They",
+     "in",
+     "Cairo"
+    ],
+    "answer": "They live in Cairo",
+    "hint": "ابدأ بالفاعل (They) بعدين الفعل."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو بيشتغل في مكتب.",
+    "answers": [
+     "He works in an office.",
+     "He works in an office"
+    ],
+    "why": "هو يعني He، ويشتغل مع المفرد تبقى works، وفي مكتب یعنی in an office."
+   },
+   {
+    "type": "mcq",
+    "q": "They ___ coffee in the morning.",
+    "options": [
+     "drink",
+     "drinking",
+     "drinks",
+     "drank"
+    ],
+    "answer": 0,
+    "why": "They ضمير جمع، فبيجي معاه الفعل في المصدر (drink)."
+   },
+   {
+    "type": "fill",
+    "q": "She ___ Arabic at the university. (study)",
+    "answers": [
+     "studies"
+    ],
+    "why": "She مفرد غائب، والفعل study بينتهي بـ y وقبلها ساكن، فبنقلب الـ y إلى ies."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "My sister ___ in Alexandria.",
+    "options": [
+     "lives",
+     "living",
+     "lived",
+     "live"
+    ],
+    "answer": 0,
+    "why": "My sister مفرد (She) فبتاخد lives."
+   },
+   {
+    "type": "order",
+    "words": [
+     "works",
+     "He",
+     "bank",
+     "in",
+     "a"
+    ],
+    "answer": "He works in a bank",
+    "hint": "رتب الجملة العادية: الفاعل، الفعل، المكان."
+   },
+   {
+    "type": "mcq",
+    "q": "We ___ breakfast at seven o'clock.",
+    "options": [
+     "eat",
+     "ate",
+     "eating",
+     "eats"
+    ],
+    "answer": 0,
+    "why": "We ضمير جمع، فبنختار المصدر (eat)."
+   },
+   {
+    "type": "mcq",
+    "q": "Which sentence is correct?",
+    "options": [
+     "She works hard.",
+     "She work hard.",
+     "She working hard.",
+     "She worked hard now."
+    ],
+    "answer": 0,
+    "why": "She works hard هي الجملة الصح في المضارع البسيط مع المفرد."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [
+    "Fixed grammatical mismatch in Arabic explanation where He works was translated as بأشتغل instead of بيشتغل",
+    "Fixed Arabic translation in grammar examples for He works in a bank from أنا بأشتغل إلى هو بيشتغل"
+   ],
+   "at": "2026-11-30",
+   "humanReviewed": false
+  }
+ }
+]

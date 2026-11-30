@@ -1,0 +1,25 @@
+// Adaptive placement against the real bank (generated items), real server.
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import assert from 'node:assert/strict'; import http from 'node:http';
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ad-')); const PORT = 9400 + Math.floor(Math.random() * 100);
+const bank = JSON.parse(fs.readFileSync('data-src/placement-bank.json')); const key = {}; for (const l in bank) for (const x of bank[l]) key[x.id] = x;
+const mock = http.createServer((q, r) => { let b = ''; q.on('data', d => b += d); q.on('end', () => { r.setHeader('content-type', 'application/json'); r.end(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({ level: 'B1', feedback_ar: 'تمام', errors: [] }) }] } }] })); }); }).listen(0); await new Promise(r => mock.on('listening', r));
+const srv = spawn('node', ['--no-warnings', 'server/server.mjs'], { env: { ...process.env, PORT, DB_PATH: tmp + '/t.db', TTS_CACHE: tmp + '/tts', NOTIFIER: 'off', GEMINI_API_KEY: 'K', GEMINI_BASE: 'http://localhost:' + mock.address().port }, stdio: 'ignore' }); await new Promise(r => setTimeout(r, 2200));
+const B = `http://localhost:${PORT}/api`; const call = async (m, p, body, tok) => { const r = await fetch(B + p, { method: m, headers: { 'content-type': 'application/json', ...(tok ? { authorization: 'Bearer ' + tok } : {}) }, body: body ? JSON.stringify(body) : undefined }); return { s: r.status, j: await r.json().catch(() => null) }; };
+let pass = 0, fail = 0; const T = async (n, f) => { try { await f(); pass++; console.log('PASS', n); } catch (e) { fail++; console.log('FAIL', n, '-', e.message); } };
+const reg = async e => (await call('POST', '/auth/register', { email: e, password: 'password123', name: 'P' })).j;
+// strength: answers correct for levels up to `maxLvl`, wrong above
+async function run(tok, lang, maxLvl) { const order = ['A1', 'A2', 'B1', 'B2', 'C1']; let s = (await call('POST', `/placement/${lang}/session`, {}, tok)); const id = s.j.id; let r = s.j, rounds = 0, shown = 0; const seen = new Set();
+  while (true) { rounds++; assert.ok(rounds < 8); const ans = {}; for (const q of r.questions) { assert.ok(!('answer' in q), 'answer leaked'); assert.ok(!seen.has(q.id), 'repeat'); seen.add(q.id); shown++; const x = key[q.id]; ans[q.id] = order.indexOf(x.level) <= order.indexOf(maxLvl) ? x.answer : (x.answer + 1) % 4; }
+    const a = await call('POST', `/placement/${lang}/session/${id}/answers`, { answers: ans }, tok); assert.equal(a.s, 200); if (a.j.done) return { id, ...a.j, shown, rounds }; r = a.j; } }
+const u = await reg('p@t.co');
+await T('bank has 20+ items per level (en 5 levels, de 4)', () => { for (const [l, lv] of [['en', 5], ['de', 4]]) { const c = {}; bank[l].forEach(x => c[x.level] = (c[x.level] || 0) + 1); assert.equal(Object.keys(c).length, lv); for (const k in c) assert.ok(c[k] >= 20, l + k + c[k]); } });
+await T('strong learner reaches C1 (en), few rounds, no repeats', async () => { const r = await run(u.token, 'en', 'C1'); assert.equal(r.level, 'C1'); assert.ok(r.shown <= 24, r.shown); });
+await T('B1 learner gets B1', async () => { assert.equal((await run(u.token, 'en', 'B1')).level, 'B1'); });
+await T('beginner gets A1 and belowA1 flag when failing everything', async () => { const r = await run(u.token, 'en', 'A0'); assert.equal(r.level, 'A1'); assert.equal(r.belowA1, true); });
+await T('A2 learner gets A2', async () => { assert.equal((await run(u.token, 'en', 'A2')).level, 'A2'); });
+await T('German caps at B2', async () => { assert.equal((await run(u.token, 'de', 'C1')).level, 'B2'); });
+await T('result saved and unlocks levels (B1 placement opens B1 lesson)', async () => { await run(u.token, 'en', 'B1'); const l = (await call('GET', '/placement/en/latest', null, u.token)).j.placement; assert.equal(l.level, 'B1'); assert.equal(l.adaptive, true); });
+await T('other user cannot answer my session', async () => { const o = await reg('o@t.co'); const s = (await call('POST', '/placement/en/session', {}, u.token)).j; assert.equal((await call('POST', `/placement/en/session/${s.id}/answers`, { answers: {} }, o.token)).s, 404); });
+await T('writing sample is advisory only and does not change level', async () => { const r = await run(u.token, 'en', 'A2'); const w = await call('POST', `/placement/en/session/${r.id}/writing`, { text: 'I live in Cairo and I work in a small shop every day with my brother.' }, u.token); assert.equal(w.s, 200); assert.equal(w.j.writingAdvisory.level, 'B1'); assert.equal((await call('GET', '/placement/en/latest', null, u.token)).j.placement.level, 'A2'); assert.equal((await call('POST', `/placement/en/session/${r.id}/writing`, { text: 'hi' }, u.token)).s, 400); });
+await T('guests can take it', async () => { const g = (await call('POST', '/auth/guest', {})).j; assert.equal((await call('POST', '/placement/en/session', {}, g.token)).s, 200); });
+srv.kill(); mock.close(); console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

@@ -1,0 +1,19 @@
+# Render Blueprint for a FREE demo. Free web services sleep after ~15 min idle and have NO persistent disk:
+# the SQLite database is wiped on every restart/redeploy. Good for a demo, not for real students' data.
+services:
+  - type: web
+    name: lingua-academy
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: PUBLIC_URL
+        sync: false            # set to your https://....onrender.com URL after the first deploy
+      - key: OWNER_BOOTSTRAP_EMAIL
+        sync: false            # the owner's email (entered by the owner in the Render dashboard)
+      - key: OWNER_BOOTSTRAP_PASSWORD
+        sync: false            # secret: entered by the owner in the Render dashboard, never in chat or in git
+      - key: GEMINI_API_KEY
+        sync: false            # optional (free tier key). Without it the fallback voice is used

@@ -1,0 +1,26 @@
+process.env.CONTENT_DIR = new URL('./fixtures/content', import.meta.url).pathname; // small fixed content set so counts are stable
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'g-')); const PORT = 9600 + Math.floor(Math.random() * 300); const B = `http://localhost:${PORT}/api`;
+const srv = spawn('node', ['--no-warnings', 'server/server.mjs'], { env: { ...process.env, PORT, DB_PATH: tmp + '/t.db', TTS_CACHE: tmp + '/tts', NOTIFIER: 'off', GEMINI_API_KEY: '' }, stdio: 'ignore' });
+await new Promise(r => setTimeout(r, 1500));
+let pass = 0, fail = 0; const ok = (c, n) => { c ? pass++ : (fail++, console.log('FAIL', n)); };
+const call = async (m, p, body, tok) => { const r = await fetch(B + p, { method: m, headers: { 'content-type': 'application/json', ...(tok ? { authorization: 'Bearer ' + tok } : {}) }, body: body ? JSON.stringify(body) : undefined }); return { s: r.status, j: await r.json().catch(() => ({})) }; };
+const g = await call('POST', '/auth/guest', {}); ok(g.s === 200 && g.j.user.guest === true && g.j.token, 'guest created');
+const t = g.j.token;
+const me = await call('GET', '/me', null, t); ok(me.s === 200 && me.j.user.guest, 'guest /me');
+const c = await call('GET', '/curriculum?lang=en', null, t); ok(c.s === 200, 'guest curriculum');
+const l = await call('POST', '/lessons/en-a1-u1-l1/complete', { score: 90, wrong: [] }, t); ok(l.s === 200 && l.j.passed, 'guest completes lesson');
+const w = await call('POST', '/vocab/add', { lang: 'en', word: 'hello', ar: 'مرحبا' }, t); ok(w.s === 200, 'guest adds word');
+const adm = await call('GET', '/admin/users', null, t); ok(adm.s === 403 || adm.s === 401, 'guest not admin');
+const bad = await call('POST', '/auth/upgrade', { email: 'x@guest.invalid', password: 'password123' }, t); ok(bad.s === 400, 'reserved email rejected');
+const short = await call('POST', '/auth/upgrade', { email: 'a@b.co', password: '123' }, t); ok(short.s === 400, 'short pw rejected');
+const noauth = await call('POST', '/auth/upgrade', { email: 'a@b.co', password: 'password123' }); ok(noauth.s === 401, 'upgrade needs auth');
+const up = await call('POST', '/auth/upgrade', { email: 'real@t.co', password: 'password123', name: 'R' }, t); ok(up.s === 200 && !up.j.user.guest && up.j.user.email === 'real@t.co', 'upgrade ok');
+const st = await call('GET', '/stats?lang=en', null, up.j.token); ok(st.s === 200 && JSON.stringify(st.j).includes('"xp"'), 'stats after upgrade');
+const prog = await call('GET', '/curriculum?lang=en', null, up.j.token); ok(JSON.stringify(prog.j).includes('"done":true') || JSON.stringify(prog.j).includes('"completed"') || JSON.stringify(prog.j).includes('90'), 'progress kept after upgrade');
+const words = await call('GET', '/vocab?lang=en', null, up.j.token); ok((words.j.words || []).length === 1, 'vocab kept after upgrade');
+const login = await call('POST', '/auth/login', { email: 'real@t.co', password: 'password123' }); ok(login.s === 200, 'login with new account');
+const again = await call('POST', '/auth/upgrade', { email: 'r2@t.co', password: 'password123' }, up.j.token); ok(again.s === 400, 'non-guest cannot upgrade');
+const g2 = await call('POST', '/auth/guest', {}); const dup = await call('POST', '/auth/upgrade', { email: 'real@t.co', password: 'password123' }, g2.j.token); ok(dup.s === 409, 'duplicate email rejected');
+const gl = await call('POST', '/auth/login', { email: g.j.user.email, password: 'x' }); ok(gl.s === 401, 'guest account not loginable by password');
+console.log(`${pass} passed, ${fail} failed`); srv.kill(); process.exit(fail ? 1 : 0);
