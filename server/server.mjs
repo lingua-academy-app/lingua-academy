@@ -3,6 +3,8 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
+const gzCache = new Map();
 import { sendMail, smtpConfigured } from './mailer.mjs';
 import { mountOwner } from './owner.mjs';
 import { buildXlsx } from './xlsx.mjs';
@@ -603,6 +605,16 @@ R('POST', '/api/push/subscribe', async (req, res) => {
 });
 R('POST', '/api/push/unsubscribe', async (req, res) => { const u = authUser(req); const b = await body(req); db.prepare('DELETE FROM push_subs WHERE user_id=? AND endpoint=?').run(u.id, String(b.endpoint || '')); json(res, 200, { ok: true }); });
 R('PUT', '/api/push/settings', async (req, res) => { const u = authUser(req); const b = await body(req); const s = JSON.parse(u.settings); if (typeof b.enabled === 'boolean') s.notifications = b.enabled; if (/^([01]\d|2[0-3]):[0-5]\d$/.test(b.time || '')) s.reminderTime = b.time; db.prepare('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(s), u.id); json(res, 200, { enabled: s.notifications, time: s.reminderTime || '19:00' }); });
+// ---- Learner problem reports (البلاغات): stored, and shown to the owner as a notification (kind "report") in the owner app.
+db.exec('CREATE TABLE IF NOT EXISTS user_reports(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, kind TEXT NOT NULL, message TEXT NOT NULL, at INTEGER NOT NULL)');
+R('POST', '/api/reports', async (req, res) => {
+  const u = authUser(req); if (limited('rep' + u.id, 5, 3600e3)) throw new HttpErr(429, 'Too many reports, try again later');
+  const b = await body(req); const msg = String(b.message || '').trim().slice(0, 1000); if (msg.length < 5) throw new HttpErr(400, 'Please describe the problem (at least 5 characters)');
+  const kind = ['bug', 'content', 'other'].includes(b.kind) ? b.kind : 'other';
+  const r = db.prepare('INSERT INTO user_reports(user_id,kind,message,at) VALUES(?,?,?,?)').run(u.id, kind, msg, Date.now());
+  try { ownerHooks.notify?.('report', `Report (${kind}) from ${u.name || u.email}`, msg.slice(0, 300), u.id, 'report:' + r.lastInsertRowid); } catch { }
+  json(res, 200, { ok: true });
+});
 export async function runNotifier(now = Date.now(), send = (sub, payload) => webpush.sendNotification(sub, payload, { TTL: 3600 })) {
   const users = db.prepare('SELECT DISTINCT u.* FROM users u JOIN push_subs p ON p.user_id=u.id').all(); const sent = [];
   for (const u of users) {
@@ -714,7 +726,14 @@ const server = http.createServer(async (req, res) => {
     let f = path.normalize(path.join(ROOT, 'web', isOwner ? 'owner/index.html' : url.pathname === '/' ? 'index.html' : url.pathname));
     if (!f.startsWith(path.join(ROOT, 'web'))) throw new HttpErr(403, 'forbidden');
     if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) f = path.join(ROOT, url.pathname.startsWith('/owner') ? 'web/owner/index.html' : 'web/index.html');
-    res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-cache' }); fs.createReadStream(f).pipe(res);
+    const ext = path.extname(f), st = fs.statSync(f), etag = '"' + st.size.toString(36) + '-' + Math.floor(st.mtimeMs).toString(36) + '"';
+    const hd = { 'content-type': MIME[ext] || 'application/octet-stream', 'cache-control': /\.(png|svg|webmanifest)$/.test(ext) || /\.(png|svg)$/.test(f) ? 'public, max-age=86400' : 'no-cache', etag, vary: 'Accept-Encoding' };
+    if (req.headers['if-none-match'] === etag) { res.writeHead(304, hd); return res.end(); }
+    if (/\.(js|css|html|svg|webmanifest|json)$/.test(f) && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
+      let g = gzCache.get(f); if (!g || g.etag !== etag) { g = { etag, buf: zlib.gzipSync(fs.readFileSync(f), { level: 9 }) }; gzCache.set(f, g); }
+      res.writeHead(200, { ...hd, 'content-encoding': 'gzip', 'content-length': g.buf.length }); return res.end(g.buf);
+    }
+    res.writeHead(200, hd); fs.createReadStream(f).pipe(res);
   } catch (e) {
     if (!(e instanceof HttpErr)) console.error(e);
     if (!res.headersSent) json(res, e.status || 500, { error: e.status ? e.message : 'Server error' });
