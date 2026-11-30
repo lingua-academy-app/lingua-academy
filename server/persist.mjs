@@ -23,7 +23,8 @@ export function makeBackend(env) { if (!_be.has(env)) _be.set(env, build(env)); 
 function build(env) {
   if (env.PERSIST_DIR) {
     const f = path.join(env.PERSIST_DIR, 'lingua-db.enc'); fs.mkdirSync(env.PERSIST_DIR, { recursive: true });
-    return { name: 'dir', async get() { return fs.existsSync(f) ? fs.readFileSync(f) : null; }, async put(buf) { fs.writeFileSync(f + '.tmp', buf); fs.renameSync(f + '.tmp', f); return 'ok'; } };
+    let known = null; const sg = () => fs.existsSync(f) ? fs.statSync(f).mtimeMs + ':' + fs.statSync(f).size : null;
+    return { name: 'dir', async remoteSha() { return sg(); }, knownSha() { return known; }, async get() { known = sg(); return fs.existsSync(f) ? fs.readFileSync(f) : null; }, async put(buf) { fs.writeFileSync(f + '.tmp', buf); fs.renameSync(f + '.tmp', f); known = sg(); return 'ok'; } };
   }
   if (env.PERSIST_GITHUB_REPO && env.PERSIST_GITHUB_TOKEN) {
     const api = (env.PERSIST_GITHUB_API || 'https://api.github.com') + '/repos/' + env.PERSIST_GITHUB_REPO + '/contents/lingua-db.enc';
@@ -38,6 +39,8 @@ function build(env) {
         if (j.content) return Buffer.from(j.content, 'base64');
         const raw = await fetch(j.download_url || `${api}?ref=${branch}`, { headers: { ...H, accept: 'application/vnd.github.raw+json' } }); if (!raw.ok) throw new Error('github raw ' + raw.status); return Buffer.from(await raw.arrayBuffer());
       },
+      async remoteSha() { const r = await fetch(`${api}?ref=${branch}`, { headers: H }); if (r.status === 404) return null; if (!r.ok) throw new Error('github head ' + r.status); return (await r.json()).sha; },
+      knownSha() { return sha; },
       async put(buf) {
         const r = await fetch(api, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'db snapshot ' + new Date().toISOString(), content: buf.toString('base64'), branch, ...(sha ? { sha } : {}) }) });
         if (r.ok) { sha = (await r.json()).content.sha; return 'ok'; }
@@ -84,6 +87,11 @@ export function startPersist({ db, dbPath, secret, env, status = 'fresh', onConf
       lastSig = sig; lastOk = Date.now(); lastErr = ''; return 'pushed';
     } catch (e) { lastErr = e.message; log('persist: push failed: ' + e.message); return 'error'; } finally { busy = false; }
   }
+  // During a restart overlap the old instance may push its final data after this instance restored. Re-check the remote version a few times
+  // after boot; if it moved, exit so the platform restarts us and we restore the newest data (instead of serving stale data).
+  if (status === 'restored') for (const sec of [30, 75, 150]) setTimeout(async () => {
+    try { if (conflict) return; const r = await be.remoteSha(); if (r && be.knownSha() && r !== be.knownSha()) { conflict = true; log('persist: remote moved after restore (restart overlap); restarting to load the newest data'); setTimeout(onConflict, 200); } } catch { }
+  }, (+env.PERSIST_RECHECK_SEC || sec) * 1000).unref();
   const t = setInterval(() => flush().catch(() => { }), (+env.PERSIST_INTERVAL_SEC || 300) * 1000); t.unref();
   setTimeout(() => flush().catch(() => { }), 20000).unref();
   return { enabled: true, backend: be.name, flush, status: () => ({ backend: be.name, lastOk, lastErr, conflict }) };
