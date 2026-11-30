@@ -682,7 +682,7 @@ R('GET', '/api/admin/backup.db', async (req, res) => { admin(req); const r = bac
 if (env.NOTIFIER !== 'off') { setInterval(() => flushSignups().catch(() => { }), 5 * 60e3).unref(); setInterval(() => { try { const dir = env.BACKUP_DIR || path.join(path.dirname(CFG.dbPath), 'backups'); const last = fs.existsSync(dir) ? fs.readdirSync(dir).filter(x => x.endsWith('.db')).sort().pop() : null; if (!last || Date.now() - fs.statSync(path.join(dir, last)).mtimeMs > 20 * 3600e3) backupNow(); } catch (e) { console.error('backup', e.message); } }, 30 * 60e3).unref(); setTimeout(() => { try { backupNow(); } catch (e) { console.error('backup', e.message); } }, 60e3).unref(); }
 
 // ---- Owner dashboard (separate app at /owner): own owner accounts and sessions, same database. See server/owner.mjs
-const persist = startPersist({ db, dbPath: CFG.dbPath, secret: CFG.secret, env });
+const persist = startPersist({ db, dbPath: CFG.dbPath, secret: CFG.secret, env, status: persistRestore });
 for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => { Promise.race([persist.flush(true), new Promise(r => setTimeout(r, 15000))]).finally(() => process.exit(0)); });
 R('GET', '/api/health', async (req, res) => { db.prepare('SELECT 1').get(); json(res, 200, { ok: true, persist: persist.enabled ? persist.backend : 'off' }); });
 const ownerHooks = {};

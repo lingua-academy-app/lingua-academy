@@ -18,10 +18,12 @@ export function unseal(buf, secret) {
   return zlib.gunzipSync(Buffer.concat([d.update(buf.subarray(32)), d.final()]));
 }
 
-export function makeBackend(env) {
+const _be = new WeakMap();
+export function makeBackend(env) { if (!_be.has(env)) _be.set(env, build(env)); return _be.get(env); }
+function build(env) {
   if (env.PERSIST_DIR) {
     const f = path.join(env.PERSIST_DIR, 'lingua-db.enc'); fs.mkdirSync(env.PERSIST_DIR, { recursive: true });
-    return { name: 'dir', async get() { return fs.existsSync(f) ? fs.readFileSync(f) : null; }, async put(buf) { fs.writeFileSync(f + '.tmp', buf); fs.renameSync(f + '.tmp', f); } };
+    return { name: 'dir', async get() { return fs.existsSync(f) ? fs.readFileSync(f) : null; }, async put(buf) { fs.writeFileSync(f + '.tmp', buf); fs.renameSync(f + '.tmp', f); return 'ok'; } };
   }
   if (env.PERSIST_GITHUB_REPO && env.PERSIST_GITHUB_TOKEN) {
     const api = (env.PERSIST_GITHUB_API || 'https://api.github.com') + '/repos/' + env.PERSIST_GITHUB_REPO + '/contents/lingua-db.enc';
@@ -37,13 +39,10 @@ export function makeBackend(env) {
         const raw = await fetch(j.download_url || `${api}?ref=${branch}`, { headers: { ...H, accept: 'application/vnd.github.raw+json' } }); if (!raw.ok) throw new Error('github raw ' + raw.status); return Buffer.from(await raw.arrayBuffer());
       },
       async put(buf) {
-        for (let i = 0; i < 2; i++) {
-          const r = await fetch(api, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'db snapshot ' + new Date().toISOString(), content: buf.toString('base64'), branch, ...(sha ? { sha } : {}) }) });
-          if (r.ok) { sha = (await r.json()).content.sha; return; }
-          if (r.status === 409 || r.status === 422) { const g = await fetch(`${api}?ref=${branch}`, { headers: H }); sha = g.ok ? (await g.json()).sha : null; continue; }
-          throw new Error('github put ' + r.status);
-        }
-        throw new Error('github put conflict');
+        const r = await fetch(api, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'db snapshot ' + new Date().toISOString(), content: buf.toString('base64'), branch, ...(sha ? { sha } : {}) }) });
+        if (r.ok) { sha = (await r.json()).content.sha; return 'ok'; }
+        if (r.status === 409 || r.status === 422) return 'conflict'; // the remote changed since we last read/wrote it: another instance wrote newer data
+        throw new Error('github put ' + r.status);
       },
     };
   }
@@ -66,19 +65,26 @@ export async function restoreIfMissing({ dbPath, secret, env, log = console.log 
   throw new Error('persist: could not restore the remote snapshot (' + err.message + '); refusing to start with an empty database');
 }
 
-export function startPersist({ db, dbPath, secret, env, log = console.log }) {
+export function startPersist({ db, dbPath, secret, env, status = 'fresh', onConflict = () => process.exit(3), log = console.log }) {
   const be = makeBackend(env); if (!be) return { enabled: false, flush: async () => 'off' };
-  const tmp = dbPath + '.snap'; let lastSig = '', busy = false, lastOk = 0, lastErr = '';
+  const tmp = dbPath + '.snap'; let busy = false, lastOk = 0, lastErr = '', conflict = false;
   const sigOf = () => ['', '-wal'].map(s => { try { return fs.statSync(dbPath + s).mtimeMs; } catch { return 0; } }).join('|');
+  // After a restore nothing is pushed until data really changes (otherwise a new instance would overwrite newer data written by the old one during a restart overlap).
+  let lastSig = status === 'restored' ? null : '';
+  setTimeout(() => { if (lastSig === null) lastSig = baseSig; }, 0);
+  const baseSig = sigOf();
   async function flush(force = false) {
-    if (busy) return 'busy'; const sig = sigOf(); if (!force && sig === lastSig) return 'unchanged'; busy = true;
+    if (conflict) return 'conflict'; if (busy) return 'busy'; const sig = sigOf(); if (lastSig === null) lastSig = baseSig;
+    if (!force && sig === lastSig) return 'unchanged'; if (force && sig === lastSig && status === 'restored') return 'unchanged'; busy = true;
     try {
       try { fs.unlinkSync(tmp); } catch { }
       db.exec(`VACUUM INTO '${tmp.replace(/'/g, "''")}'`); const blob = seal(fs.readFileSync(tmp), secret); fs.unlinkSync(tmp);
-      await be.put(blob); lastSig = sig; lastOk = Date.now(); lastErr = ''; return 'pushed';
+      const r = await be.put(blob);
+      if (r === 'conflict') { conflict = true; log('persist: remote has newer data from another instance; not overwriting, restarting to re-restore'); setTimeout(onConflict, 200); return 'conflict'; }
+      lastSig = sig; lastOk = Date.now(); lastErr = ''; return 'pushed';
     } catch (e) { lastErr = e.message; log('persist: push failed: ' + e.message); return 'error'; } finally { busy = false; }
   }
   const t = setInterval(() => flush().catch(() => { }), (+env.PERSIST_INTERVAL_SEC || 300) * 1000); t.unref();
   setTimeout(() => flush().catch(() => { }), 20000).unref();
-  return { enabled: true, backend: be.name, flush, status: () => ({ backend: be.name, lastOk, lastErr }) };
+  return { enabled: true, backend: be.name, flush, status: () => ({ backend: be.name, lastOk, lastErr, conflict }) };
 }
