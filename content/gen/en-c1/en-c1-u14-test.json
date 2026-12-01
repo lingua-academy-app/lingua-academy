@@ -1,0 +1,443 @@
+{
+ "id": "en-c1-u14-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 14,
+ "unit_title": "Law, crime and justice",
+ "order": 4,
+ "title": "Unit 14 review test: Law, crime and justice",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 14: كلمات القانون والجريمة، وقواعد الوحدة (القلب مع should، وlest وfor fear that، وas regards وin terms of). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "robbery",
+   "ipa": "/ˈrɒbəri/",
+   "pron": "روبَري",
+   "pos": "noun",
+   "ar": "سطو",
+   "ex": "The robbery took thirty seconds.",
+   "ex_ar": "السطو خد تلاتين ثانية.",
+   "use": "robbery = سرقة بالقوة أو التهديد من شخص أو مكان.",
+   "ex2": "The bank robbery failed.",
+   "ex2_ar": "سطو البنك فشل.",
+   "rel": "hold-up (سطو مسلح) · heist (سرقة كبرى)"
+  },
+  {
+   "w": "ratification",
+   "ipa": "/ˌrætɪfɪˈkeɪʃn/",
+   "pron": "راتِفِكِشِن",
+   "pos": "noun",
+   "ar": "تصديق رسمي",
+   "ex": "Ratification took two years.",
+   "ex_ar": "التصديق خد سنتين.",
+   "use": "ratification = التصديق الرسمي النهائي على معاهدة أو تعديل.",
+   "ex2": "The treaty awaits ratification.",
+   "ex2_ar": "المعاهدة مستنية التصديق.",
+   "rel": "approval (موافقة) · endorsement (تأييد)"
+  },
+  {
+   "w": "solicitor",
+   "ipa": "/səˈlɪsɪtə/",
+   "pron": "سولِسِتَر",
+   "pos": "noun",
+   "ar": "محامي تحضير",
+   "ex": "The solicitor drafted the will.",
+   "ex_ar": "المحامي صاغ الوصية.",
+   "use": "solicitor = في بريطانيا: محامي بيحضّر الأوراق والقضايا قبل المرافعة.",
+   "ex2": "Consult a solicitor before signing.",
+   "ex2_ar": "استشر محامي قبل التوقيع.",
+   "rel": "lawyer (محامي) · legal adviser (مستشار قانوني)"
+  },
+  {
+   "w": "veto",
+   "ipa": "/ˈviːtəʊ/",
+   "pron": "ڤيتو",
+   "pos": "noun",
+   "ar": "حق النقض",
+   "ex": "The president used his veto.",
+   "ex_ar": "الرئيس استخدم حق النقض.",
+   "use": "veto = حق رفض قرار أو قانون ومنعه.",
+   "ex2": "The veto blocked the reform.",
+   "ex2_ar": "الفيتو عطّل الإصلاح.",
+   "rel": "rejection (رفض) · block (منع)",
+   "ant": "approval (موافقة)"
+  },
+  {
+   "w": "extradition",
+   "ipa": "/ˌekstrəˈdɪʃn/",
+   "pron": "إكسترادِشِن",
+   "pos": "noun",
+   "ar": "تسليم مطلوبين",
+   "ex": "Extradition took nine months.",
+   "ex_ar": "التسليم خد تسع شهور.",
+   "use": "extradition = تسليم دولة لشخص مطلوب لدولة تانية لمحاكمته.",
+   "ex2": "The court approved his extradition.",
+   "ex2_ar": "المحكمة وافقت على تسليمه.",
+   "rel": "handover (تسليم) · deportation (ترحيل)"
+  },
+  {
+   "w": "firearm",
+   "ipa": "/ˈfaɪərɑːm/",
+   "pron": "فايرأرم",
+   "pos": "noun",
+   "ar": "سلاح ناري",
+   "ex": "The firearm was unlicensed.",
+   "ex_ar": "السلاح الناري كان من غير ترخيص.",
+   "use": "firearm = أي سلاح ناري محمول: مسدس أو بندقية.",
+   "ex2": "Owning a firearm requires a permit.",
+   "ex2_ar": "امتلاك سلاح ناري محتاج تصريح.",
+   "rel": "gun (سلاح ناري) · weapon (سلاح)"
+  },
+  {
+   "w": "reprieve",
+   "ipa": "/rɪˈpriːv/",
+   "pron": "رِپريڤ",
+   "pos": "noun",
+   "ar": "إرجاء عقوبة",
+   "ex": "The prisoner won a reprieve.",
+   "ex_ar": "السجين كسب إرجاء العقوبة.",
+   "use": "reprieve = تأجيل أو تخفيف مؤقت لعقوبة، خصوصًا الإعدام.",
+   "ex2": "The reprieve came an hour before dawn.",
+   "ex2_ar": "الإرجاء جه قبل الفجر بساعة.",
+   "rel": "stay (إيقاف مؤقت) · postponement (تأجيل)",
+   "ant": "execution (إعدام)"
+  },
+  {
+   "w": "manslaughter",
+   "ipa": "/ˈmænslɔːtə/",
+   "pron": "مانسلوتَر",
+   "pos": "noun",
+   "ar": "قتل غير عمد",
+   "ex": "He was charged with manslaughter.",
+   "ex_ar": "اتتهم بالقتل غير العمد.",
+   "use": "manslaughter = قتل من غير سبق إصرار، زي حوادث الإهمال.",
+   "ex2": "Manslaughter carries a lighter sentence.",
+   "ex2_ar": "القتل غير العمد عقوبته أخف.",
+   "rel": "negligent killing (قتل إهمال)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 14 review",
+  "ar": "مراجعة: القلب مع should في الشروط، وlest وfor fear that، والتعبيرات الرسمية as regards وwith regard to وin terms of.",
+  "examples": [
+   [
+    "Should the defendant fail to appear, a warrant will be issued.",
+    "لو المتهم ماحضرش، هيصدر أمر قبض."
+   ],
+   [
+    "The witness changed her name lest the gang find her.",
+    "الشاهدة غيرت اسمها حتى العصابة ماتلاقيهاش."
+   ],
+   [
+    "As regards extradition, the treaty is silent.",
+    "فيما يخص التسليم، المعاهدة ساكتة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What happens if the defendant flees?",
+   "ar": "إيه اللي هيحصل لو المتهم هرب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Should he flee, a warrant will be issued.",
+   "ar": "لو هرب، هيصدر أمر قبض."
+  },
+  {
+   "spk": "A",
+   "text": "Why did the witness change her name?",
+   "ar": "الشاهدة غيرت اسمها ليه؟"
+  },
+  {
+   "spk": "B",
+   "text": "For fear that the gang might find her.",
+   "ar": "خشية إن العصابة تلاقيها."
+  },
+  {
+   "spk": "A",
+   "text": "With regard to the extradition, any news?",
+   "ar": "فيما يتعلق بالتسليم، في جديد؟"
+  },
+  {
+   "spk": "B",
+   "text": "The court approved it yesterday.",
+   "ar": "المحكمة وافقت عليه امبارح."
+  },
+  {
+   "spk": "A",
+   "text": "Is the new statute fair?",
+   "ar": "القانون الجديد عادل؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is strict in terms of sanctions.",
+   "ar": "صارم من حيث العقوبات."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ the court find him guilty, he will appeal.",
+   "options": [
+    "Should",
+    "Would",
+    "If should",
+    "Shall"
+   ],
+   "answer": 0,
+   "why": "Should + فاعل = لو (رسمي)."
+  },
+  {
+   "type": "mcq",
+   "q": "Should you ___ any questions, contact us.",
+   "options": [
+    "have",
+    "had",
+    "having",
+    "will have"
+   ],
+   "answer": 0,
+   "why": "Should you have = لو عندك."
+  },
+  {
+   "type": "mcq",
+   "q": "He hid the files lest they ___ found.",
+   "options": [
+    "be",
+    "are",
+    "were being",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "lest + be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "She fled for fear that she ___ be kidnapped.",
+   "options": [
+    "might",
+    "will",
+    "can",
+    "shall"
+   ],
+   "answer": 0,
+   "why": "for fear that + might."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the defendant's rights, they are fully protected.",
+   "options": [
+    "As regards",
+    "As regards to",
+    "In regard",
+    "Regarding to"
+   ],
+   "answer": 0,
+   "why": "as regards مفيش فيها to."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal written statement made under oath is an ___.",
+   "options": [
+    "affidavit",
+    "indictment",
+    "injunction",
+    "docket"
+   ],
+   "answer": 0,
+   "why": "affidavit = إفادة محلفة."
+  },
+  {
+   "type": "mcq",
+   "q": "Stealing money you were trusted with at work is ___.",
+   "options": [
+    "embezzlement",
+    "robbery",
+    "shoplifting",
+    "smuggling"
+   ],
+   "answer": 0,
+   "why": "embezzlement = اختلاس."
+  },
+  {
+   "type": "mcq",
+   "q": "A return to crime after release is ___.",
+   "options": [
+    "recidivism",
+    "retribution",
+    "restitution",
+    "rehabilitation"
+   ],
+   "answer": 0,
+   "why": "recidivism = العودة للجريمة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"robbery\" mean?",
+   "options": [
+    "محامي",
+    "مدعي",
+    "متهم",
+    "سطو"
+   ],
+   "answer": 3,
+   "why": "robbery = سطو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ratification\" mean?",
+   "options": [
+    "تصديق رسمي",
+    "أمر استدعاء",
+    "قرار اتهام",
+    "براءة"
+   ],
+   "answer": 0,
+   "why": "ratification = تصديق رسمي"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ drafted the will.",
+   "answers": [
+    "solicitor"
+   ],
+   "why": "الكلمة المناسبة هنا: solicitor (محامي تحضير)"
+  },
+  {
+   "type": "fill",
+   "q": "The president used his ___.",
+   "answers": [
+    "veto"
+   ],
+   "why": "الكلمة المناسبة هنا: veto (حق النقض)"
+  },
+  {
+   "type": "fill",
+   "q": "___ took nine months.",
+   "answers": [
+    "Extradition"
+   ],
+   "why": "الكلمة المناسبة هنا: extradition (تسليم مطلوبين)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was unlicensed.",
+   "answers": [
+    "firearm"
+   ],
+   "why": "الكلمة المناسبة هنا: firearm (سلاح ناري)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reprieve\" mean?",
+   "options": [
+    "إدانة",
+    "إرجاء عقوبة",
+    "عفو عام",
+    "عفو"
+   ],
+   "answer": 1,
+   "why": "reprieve = إرجاء عقوبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"manslaughter\" mean?",
+   "options": [
+    "الجاني",
+    "دعوى قضائية",
+    "احتجاز",
+    "قتل غير عمد"
+   ],
+   "answer": 3,
+   "why": "manslaughter = قتل غير عمد"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ took thirty seconds.",
+   "answers": [
+    "robbery"
+   ],
+   "why": "الكلمة المناسبة هنا: robbery (سطو)"
+  },
+  {
+   "type": "fill",
+   "q": "___ took two years.",
+   "answers": [
+    "Ratification"
+   ],
+   "why": "الكلمة المناسبة هنا: ratification (تصديق رسمي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ drafted the will.",
+   "answers": [
+    "solicitor"
+   ],
+   "why": "الكلمة المناسبة هنا: solicitor (محامي تحضير)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"robbery\" mean?",
+   "options": [
+    "سطو",
+    "الجاني",
+    "احتجاز",
+    "دعوى قضائية"
+   ],
+   "answer": 0,
+   "why": "robbery = سطو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ratification\" mean?",
+   "options": [
+    "المحامي الممثل",
+    "تصديق رسمي",
+    "محامي مرافعة",
+    "قاضي صلح"
+   ],
+   "answer": 1,
+   "why": "ratification = تصديق رسمي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"solicitor\" mean?",
+   "options": [
+    "شهادة تحت القسم",
+    "جدول قضايا",
+    "محامي تحضير",
+    "إفادة مكتوبة محلفة"
+   ],
+   "answer": 2,
+   "why": "solicitor = محامي تحضير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"veto\" mean?",
+   "options": [
+    "حق النقض",
+    "قتل",
+    "اختلاس",
+    "أمر قضائي مانع"
+   ],
+   "answer": 0,
+   "why": "veto = حق النقض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"extradition\" mean?",
+   "options": [
+    "تسليم مطلوبين",
+    "اتجار غير مشروع",
+    "اختطاف",
+    "تهريب"
+   ],
+   "answer": 0,
+   "why": "extradition = تسليم مطلوبين"
+  }
+ ]
+}

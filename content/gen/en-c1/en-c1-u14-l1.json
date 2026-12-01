@@ -1,0 +1,523 @@
+{
+ "id": "en-c1-u14-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 14,
+ "unit_title": "Law, crime and justice",
+ "order": 1,
+ "title": "In the courtroom: should-inversion in formal conditions",
+ "goal": "Talk about trials and legal roles, and use formal should-inversion instead of if.",
+ "explain_ar": "الدرس ده عن المحاكم: defendant, plaintiff, attorney, subpoena, indictment, acquittal, conviction, pardon, amnesty, detention, culprit, lawsuit, magistrate, barrister, solicitor, counsel, docket, affidavit, deposition, injunction. وفي القواعد: القلب مع should في الشروط الرسمية.",
+ "vocab": [
+  {
+   "w": "defendant",
+   "ipa": "/dɪˈfendənt/",
+   "pron": "ديفِندَنت",
+   "pos": "noun",
+   "ar": "متهم",
+   "ex": "The defendant denied everything.",
+   "ex_ar": "المتهم أنكر كل حاجة.",
+   "use": "defendant = الشخص المتهم في قضية أمام المحكمة.",
+   "ex2": "The defendant hired a new attorney.",
+   "ex2_ar": "المتهم وكّل محامي جديد.",
+   "rel": "accused (متهم) · respondent (مدعى عليه)",
+   "ant": "plaintiff (مدعي)"
+  },
+  {
+   "w": "plaintiff",
+   "ipa": "/ˈpleɪntɪf/",
+   "pron": "پلِينتِف",
+   "pos": "noun",
+   "ar": "مدعي",
+   "ex": "The plaintiff demanded damages.",
+   "ex_ar": "المدعي طالب بتعويضات.",
+   "use": "plaintiff = الشخص اللي بيرفع الدعوى في القضايا المدنية.",
+   "ex2": "The plaintiff presented the contract.",
+   "ex2_ar": "المدعي قدّم العقد.",
+   "rel": "claimant (مدعي) · complainant (شاكي)",
+   "ant": "defendant (متهم)"
+  },
+  {
+   "w": "attorney",
+   "ipa": "/əˈtɜːni/",
+   "pron": "أتِيرني",
+   "pos": "noun",
+   "ar": "محامي",
+   "ex": "Her attorney objected twice.",
+   "ex_ar": "محاميتها اعترضت مرتين.",
+   "use": "attorney = محامي مفوّض يمثّل موكله قانونيًا.",
+   "ex2": "The attorney filed an appeal.",
+   "ex2_ar": "المحامي قدّم استئناف.",
+   "rel": "lawyer (محامي) · counsel (مستشار قانوني)"
+  },
+  {
+   "w": "subpoena",
+   "ipa": "/səˈpiːnə/",
+   "pron": "سَبينا",
+   "pos": "noun",
+   "ar": "أمر استدعاء",
+   "ex": "The court issued a subpoena.",
+   "ex_ar": "المحكمة أصدرت أمر استدعاء.",
+   "use": "subpoena = أمر قضائي بيلزم الشخص يحضر أو يقدّم مستندات.",
+   "ex2": "He ignored the subpoena.",
+   "ex2_ar": "تجاهل أمر الاستدعاء.",
+   "rel": "summons (استدعاء) · court order (أمر قضائي)"
+  },
+  {
+   "w": "indictment",
+   "ipa": "/ɪnˈdaɪtmənt/",
+   "pron": "إندايتمِنت",
+   "pos": "noun",
+   "ar": "قرار اتهام",
+   "ex": "The indictment listed five charges.",
+   "ex_ar": "قرار الاتهام ذكر خمس تهم.",
+   "use": "indictment = قرار اتهام رسمي بجرائم جسيمة.",
+   "ex2": "The grand jury approved the indictment.",
+   "ex2_ar": "هيئة المحلفين الكبرى وافقت على قرار الاتهام.",
+   "rel": "charge (تهمة) · accusation (اتهام)"
+  },
+  {
+   "w": "acquittal",
+   "ipa": "/əˈkwɪtl/",
+   "pron": "أكوِتَل",
+   "pos": "noun",
+   "ar": "براءة",
+   "ex": "The acquittal ended the case.",
+   "ex_ar": "البراءة أنهت القضية.",
+   "use": "acquittal = حكم رسمي بإن المتهم غير مذنب.",
+   "ex2": "The acquittal surprised everyone.",
+   "ex2_ar": "البراءة فاجأت الكل.",
+   "rel": "exoneration (تبرئة) · clearance (براءة)",
+   "ant": "conviction (إدانة)"
+  },
+  {
+   "w": "conviction",
+   "ipa": "/kənˈvɪkʃn/",
+   "pron": "كونڤِكشِن",
+   "pos": "noun",
+   "ar": "إدانة",
+   "ex": "The conviction carried ten years.",
+   "ex_ar": "الإدانة عقوبتها عشر سنين.",
+   "use": "conviction = حكم رسمي بالإدانة، وليها معنى تاني: قناعة راسخة.",
+   "ex2": "His conviction was overturned.",
+   "ex2_ar": "إدانته اتلغت.",
+   "rel": "guilty verdict (حكم بالإدانة)",
+   "ant": "acquittal (براءة)"
+  },
+  {
+   "w": "pardon",
+   "ipa": "/ˈpɑːdn/",
+   "pron": "پاردِن",
+   "pos": "noun",
+   "ar": "عفو",
+   "ex": "The governor granted a pardon.",
+   "ex_ar": "المحافظ أصدر عفو.",
+   "use": "pardon = عفو رسمي بيلغي العقوبة أو الإدانة.",
+   "ex2": "She received a full pardon.",
+   "ex2_ar": "خدت عفو كامل.",
+   "rel": "clemency (رأفة) · amnesty (عفو عام)"
+  },
+  {
+   "w": "amnesty",
+   "ipa": "/ˈæmnəsti/",
+   "pron": "أمنِستي",
+   "pos": "noun",
+   "ar": "عفو عام",
+   "ex": "The amnesty freed hundreds.",
+   "ex_ar": "العفو العام حرّر المئات.",
+   "use": "amnesty = عفو جماعي عن فئة من المساجين أو المخالفين.",
+   "ex2": "The government declared an amnesty.",
+   "ex2_ar": "الحكومة أعلنت عفو عام.",
+   "rel": "pardon (عفو) · clemency (رأفة)"
+  },
+  {
+   "w": "detention",
+   "ipa": "/dɪˈtenʃn/",
+   "pron": "ديتِنشِن",
+   "pos": "noun",
+   "ar": "احتجاز",
+   "ex": "His detention lasted a week.",
+   "ex_ar": "احتجازه استمر أسبوع.",
+   "use": "detention = حبس أو احتجاز شخص رسميًا.",
+   "ex2": "The detention was ruled unlawful.",
+   "ex2_ar": "الاحتجاز اتحكم عليه إنه غير قانوني.",
+   "rel": "custody (حبس احتياطي) · confinement (حبس)",
+   "ant": "release (إفراج)"
+  },
+  {
+   "w": "culprit",
+   "ipa": "/ˈkʌlprɪt/",
+   "pron": "كَلپرِت",
+   "pos": "noun",
+   "ar": "الجاني",
+   "ex": "The culprit confessed.",
+   "ex_ar": "الجاني اعترف.",
+   "use": "culprit = الشخص المسؤول عن الجريمة أو المشكلة.",
+   "ex2": "The real culprit was never caught.",
+   "ex2_ar": "الجاني الحقيقي ماتمسكش أبد.",
+   "rel": "offender (مخالف) · perpetrator (مرتكب)"
+  },
+  {
+   "w": "lawsuit",
+   "ipa": "/ˈlɔːsuːt/",
+   "pron": "لوسوت",
+   "pos": "noun",
+   "ar": "دعوى قضائية",
+   "ex": "The lawsuit sought millions.",
+   "ex_ar": "الدعوى طلبت ملايين.",
+   "use": "lawsuit = قضية مرفوعة أمام المحكمة بين أطراف.",
+   "ex2": "They settled the lawsuit quietly.",
+   "ex2_ar": "سالموا الدعوى بهدوء.",
+   "rel": "case (قضية) · suit (دعوى)"
+  },
+  {
+   "w": "magistrate",
+   "ipa": "/ˈmædʒɪstreɪt/",
+   "pron": "ماجِسترِيت",
+   "pos": "noun",
+   "ar": "قاضي صلح",
+   "ex": "The magistrate set bail.",
+   "ex_ar": "قاضي الصلح حدد الكفالة.",
+   "use": "magistrate = قاضي محكمة جزئية للقضايا البسيطة.",
+   "ex2": "The magistrate dismissed the case.",
+   "ex2_ar": "القاضي رفض القضية.",
+   "rel": "judge (قاضي) · justice (قاضي)"
+  },
+  {
+   "w": "barrister",
+   "ipa": "/ˈbærɪstə/",
+   "pron": "بارِستَر",
+   "pos": "noun",
+   "ar": "محامي مرافعة",
+   "ex": "The barrister addressed the jury.",
+   "ex_ar": "محامي المرافعة خاطب المحلفين.",
+   "use": "barrister = في بريطانيا: محامي بيترافع في المحاكم العليا.",
+   "ex2": "She became a barrister at thirty.",
+   "ex2_ar": "بقت محامية مرافعة وهي عندها تلاتين.",
+   "rel": "advocate (محامي) · trial lawyer (محامي مرافعات)"
+  },
+  {
+   "w": "solicitor",
+   "ipa": "/səˈlɪsɪtə/",
+   "pron": "سولِسِتَر",
+   "pos": "noun",
+   "ar": "محامي تحضير",
+   "ex": "The solicitor drafted the will.",
+   "ex_ar": "المحامي صاغ الوصية.",
+   "use": "solicitor = في بريطانيا: محامي بيحضّر الأوراق والقضايا قبل المرافعة.",
+   "ex2": "Consult a solicitor before signing.",
+   "ex2_ar": "استشر محامي قبل التوقيع.",
+   "rel": "lawyer (محامي) · legal adviser (مستشار قانوني)"
+  },
+  {
+   "w": "counsel",
+   "ipa": "/ˈkaʊnsl/",
+   "pron": "كاونسِل",
+   "pos": "noun",
+   "ar": "المحامي الممثل",
+   "ex": "Counsel for the defense rose.",
+   "ex_ar": "محامي الدفاع وقف يتكلم.",
+   "use": "counsel = المحامي أو فريق المحامين الممثل لطرف في القضية.",
+   "ex2": "The judge warned counsel.",
+   "ex2_ar": "القاضي حذّر المحامي.",
+   "rel": "attorney (محامي) · advocate (محامي)"
+  },
+  {
+   "w": "docket",
+   "ipa": "/ˈdɒkɪt/",
+   "pron": "دوكِت",
+   "pos": "noun",
+   "ar": "جدول قضايا",
+   "ex": "The docket is full this month.",
+   "ex_ar": "جدول القضايا مليان الشهر ده.",
+   "use": "docket = سجل وجدول القضايا المنظورة أمام المحكمة.",
+   "ex2": "The case fell off the docket.",
+   "ex2_ar": "القضية اتشالت من الجدول.",
+   "rel": "case list (قائمة قضايا) · calendar (جدول)"
+  },
+  {
+   "w": "affidavit",
+   "ipa": "/ˌæfəˈdeɪvɪt/",
+   "pron": "أفِدِيڤِت",
+   "pos": "noun",
+   "ar": "إفادة مكتوبة محلفة",
+   "ex": "She signed an affidavit.",
+   "ex_ar": "وقّعت إفادة محلفة.",
+   "use": "affidavit = إقرار مكتوب بيتم تحت القسم ويُستخدم دليل.",
+   "ex2": "The affidavit contradicted his story.",
+   "ex2_ar": "الإفادة ناقضت روايته.",
+   "rel": "sworn statement (إقرار محلف) · declaration (إقرار)"
+  },
+  {
+   "w": "deposition",
+   "ipa": "/ˌdepəˈzɪʃn/",
+   "pron": "دِپوزِشِن",
+   "pos": "noun",
+   "ar": "شهادة تحت القسم",
+   "ex": "The deposition lasted six hours.",
+   "ex_ar": "الشهادة استمرت ست ساعات.",
+   "use": "deposition = شهادة مسجلة تحت القسم قبل المحاكمة.",
+   "ex2": "His deposition contradicted the affidavit.",
+   "ex2_ar": "شهادته ناقضت الإفادة.",
+   "rel": "testimony (شهادة) · statement (إفادة)"
+  },
+  {
+   "w": "injunction",
+   "ipa": "/ɪnˈdʒʌŋkʃn/",
+   "pron": "إنجَنكشِن",
+   "pos": "noun",
+   "ar": "أمر قضائي مانع",
+   "ex": "The court granted an injunction.",
+   "ex_ar": "المحكمة أصدرت أمر مانع.",
+   "use": "injunction = أمر قضائي بمنع أو إلزام فعل معين.",
+   "ex2": "The injunction stopped the demolition.",
+   "ex2_ar": "الأمر المانع أوقف الهدم.",
+   "rel": "court order (أمر قضائي) · restraint (منع)"
+  }
+ ],
+ "grammar": {
+  "title": "Should-inversion in formal conditions",
+  "ar": "في اللغة الرسمية والقانونية بنحذف if ونبدأ بـ Should: Should you have any questions, contact us = لو عندك أي أسئلة كلمنا. الترتيب الأصلي: If you should have... وبنستخدمها كمان في الماضي: Should the court find him guilty, he will appeal = لو المحكمة أدانته هايستأنف. الصيغة دي رسمية جدًا وشائعة في العقود والقوانين.",
+  "examples": [
+   [
+    "Should the defendant fail to appear, a warrant will be issued.",
+    "لو المتهم ماحضرش، هيصدر أمر قبض."
+   ],
+   [
+    "Should you require legal advice, consult a solicitor.",
+    "لو احتجت استشارة قانونية، اسأل محامي."
+   ],
+   [
+    "Should the verdict be overturned, a retrial will follow.",
+    "لو الحكم اتلغى، هتكون فيه إعادة محاكمة."
+   ],
+   [
+    "Should anyone violate the injunction, they will be fined.",
+    "لو حد خالف الأمر القضائي، هيتغرم."
+   ]
+  ],
+  "note": "متستخدمش should-inversion في الكلام اليومي؛ دي صيغة عقود وقوانين ورسميات. العادي: If you have questions."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What happens if the defendant flees?",
+   "ar": "إيه اللي هيحصل لو المتهم هرب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Should he flee, a warrant will be issued.",
+   "ar": "لو هرب، هيصدر أمر قبض."
+  },
+  {
+   "spk": "A",
+   "text": "Can the injunction be lifted?",
+   "ar": "الأمر المانع ممكن يتلغي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Should new evidence emerge, yes.",
+   "ar": "لو ظهر دليل جديد، أيوه."
+  },
+  {
+   "spk": "A",
+   "text": "Did the affidavit help?",
+   "ar": "الإفادة ساعدت؟"
+  },
+  {
+   "spk": "B",
+   "text": "It contradicted the deposition completely.",
+   "ar": "ناقضت الشهادة تمامًا."
+  },
+  {
+   "spk": "A",
+   "text": "Will there be an acquittal?",
+   "ar": "هتكون فيه براءة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Should the witness fail to appear, possibly.",
+   "ar": "لو الشاهد ماحضرش، ممكن."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ the court find him guilty, he will appeal.",
+   "options": [
+    "Should",
+    "Would",
+    "If should",
+    "Shall"
+   ],
+   "answer": 0,
+   "why": "Should + فاعل = لو (رسمي)."
+  },
+  {
+   "type": "mcq",
+   "q": "Should you ___ any questions, contact us.",
+   "options": [
+    "have",
+    "had",
+    "having",
+    "will have"
+   ],
+   "answer": 0,
+   "why": "Should you have = لو عندك."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal written statement made under oath is an ___.",
+   "options": [
+    "affidavit",
+    "indictment",
+    "injunction",
+    "docket"
+   ],
+   "answer": 0,
+   "why": "affidavit = إفادة مكتوبة محلفة."
+  },
+  {
+   "type": "mcq",
+   "q": "An official pardon for a whole group of offenders is an ___.",
+   "options": [
+    "amnesty",
+    "acquittal",
+    "reprieve",
+    "appeal"
+   ],
+   "answer": 0,
+   "why": "amnesty = عفو عام."
+  },
+  {
+   "type": "mcq",
+   "q": "A court order that stops an action is an ___.",
+   "options": [
+    "injunction",
+    "indictment",
+    "subpoena",
+    "verdict"
+   ],
+   "answer": 0,
+   "why": "injunction = أمر قضائي مانع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"attorney\" mean?",
+   "options": [
+    "براءة",
+    "محامي",
+    "قرار اتهام",
+    "أمر استدعاء"
+   ],
+   "answer": 1,
+   "why": "attorney = محامي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"detention\" mean?",
+   "options": [
+    "الجاني",
+    "دعوى قضائية",
+    "قاضي صلح",
+    "احتجاز"
+   ],
+   "answer": 3,
+   "why": "detention = احتجاز"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ denied everything.",
+   "answers": [
+    "defendant"
+   ],
+   "why": "الكلمة المناسبة هنا: defendant (متهم)"
+  },
+  {
+   "type": "fill",
+   "q": "The court issued a ___.",
+   "answers": [
+    "subpoena"
+   ],
+   "why": "الكلمة المناسبة هنا: subpoena (أمر استدعاء)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ carried ten years.",
+   "answers": [
+    "conviction"
+   ],
+   "why": "الكلمة المناسبة هنا: conviction (إدانة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ addressed the jury.",
+   "answers": [
+    "barrister"
+   ],
+   "why": "الكلمة المناسبة هنا: barrister (محامي مرافعة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"plaintiff\" mean?",
+   "options": [
+    "قاضي صلح",
+    "عفو عام",
+    "قرار اتهام",
+    "مدعي"
+   ],
+   "answer": 3,
+   "why": "plaintiff = مدعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"acquittal\" mean?",
+   "options": [
+    "جدول قضايا",
+    "قاضي صلح",
+    "عفو عام",
+    "براءة"
+   ],
+   "answer": 3,
+   "why": "acquittal = براءة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lawsuit\" mean?",
+   "options": [
+    "دعوى قضائية",
+    "محامي",
+    "محامي تحضير",
+    "شهادة تحت القسم"
+   ],
+   "answer": 0,
+   "why": "lawsuit = دعوى قضائية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"counsel\" mean?",
+   "options": [
+    "محامي",
+    "المحامي الممثل",
+    "إدانة",
+    "شهادة تحت القسم"
+   ],
+   "answer": 1,
+   "why": "counsel = المحامي الممثل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"injunction\" mean?",
+   "options": [
+    "محامي",
+    "أمر قضائي مانع",
+    "إدانة",
+    "الجاني"
+   ],
+   "answer": 1,
+   "why": "injunction = أمر قضائي مانع"
+  }
+ ]
+}

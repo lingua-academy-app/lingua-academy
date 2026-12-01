@@ -1,0 +1,521 @@
+{
+ "id": "en-c1-u14-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 14,
+ "unit_title": "Law, crime and justice",
+ "order": 2,
+ "title": "Crime and investigation: lest and for fear that",
+ "goal": "Describe crimes and investigations, and express (حتى لا / خشية أن) with lest and for fear that.",
+ "explain_ar": "الدرس ده عن الجريمة والتحقيق: homicide, manslaughter, robbery, embezzlement, smuggling, trafficking, kidnapping, hijacking, vandalism, shoplifting, firearm, extortion, perjury, libel, defamation, espionage, treason, sabotage, felony, misdemeanor. وفي القواعد: lest وfor fear that.",
+ "vocab": [
+  {
+   "w": "homicide",
+   "ipa": "/ˈhɒmɪsaɪd/",
+   "pron": "هومِسايد",
+   "pos": "noun",
+   "ar": "قتل",
+   "ex": "The homicide shocked the town.",
+   "ex_ar": "جريمة القتل صدمت المدينة.",
+   "use": "homicide = قتل إنسان لإنسان، سواء عمد أو خطأ.",
+   "ex2": "The detective solved the homicide.",
+   "ex2_ar": "المحقق حل جريمة القتل.",
+   "rel": "murder (قتل عمد) · killing (قتل)"
+  },
+  {
+   "w": "manslaughter",
+   "ipa": "/ˈmænslɔːtə/",
+   "pron": "مانسلوتَر",
+   "pos": "noun",
+   "ar": "قتل غير عمد",
+   "ex": "He was charged with manslaughter.",
+   "ex_ar": "اتتهم بالقتل غير العمد.",
+   "use": "manslaughter = قتل من غير سبق إصرار، زي حوادث الإهمال.",
+   "ex2": "Manslaughter carries a lighter sentence.",
+   "ex2_ar": "القتل غير العمد عقوبته أخف.",
+   "rel": "negligent killing (قتل إهمال)"
+  },
+  {
+   "w": "robbery",
+   "ipa": "/ˈrɒbəri/",
+   "pron": "روبَري",
+   "pos": "noun",
+   "ar": "سطو",
+   "ex": "The robbery took thirty seconds.",
+   "ex_ar": "السطو خد تلاتين ثانية.",
+   "use": "robbery = سرقة بالقوة أو التهديد من شخص أو مكان.",
+   "ex2": "The bank robbery failed.",
+   "ex2_ar": "سطو البنك فشل.",
+   "rel": "hold-up (سطو مسلح) · heist (سرقة كبرى)"
+  },
+  {
+   "w": "embezzlement",
+   "ipa": "/ɪmˈbezlmənt/",
+   "pron": "إمبِزِلمِنت",
+   "pos": "noun",
+   "ar": "اختلاس",
+   "ex": "The accountant faced embezzlement charges.",
+   "ex_ar": "المحاسب واجه تهم اختلاس.",
+   "use": "embezzlement = سرقة فلوس اتأمنت عليها من شغلك.",
+   "ex2": "The embezzlement lasted years.",
+   "ex2_ar": "الاختلاس استمر سنين.",
+   "rel": "misappropriation (اختلاس) · theft (سرقة)"
+  },
+  {
+   "w": "smuggling",
+   "ipa": "/ˈsmʌɡlɪŋ/",
+   "pron": "سْمَجلينج",
+   "pos": "noun",
+   "ar": "تهريب",
+   "ex": "Smuggling crosses the border nightly.",
+   "ex_ar": "التهريب بيعدي الحدود كل ليلة.",
+   "use": "smuggling = إدخال أو إخراج بضاعة أو أشخاص بطريقة غير قانونية.",
+   "ex2": "Customs stopped the smuggling ring.",
+   "ex2_ar": "الجمارك وقفت عصابة التهريب.",
+   "rel": "trafficking (اتجار غير مشروع) · contraband (مهربات)"
+  },
+  {
+   "w": "trafficking",
+   "ipa": "/ˈtræfɪkɪŋ/",
+   "pron": "ترافِكينج",
+   "pos": "noun",
+   "ar": "اتجار غير مشروع",
+   "ex": "Drug trafficking is a felony.",
+   "ex_ar": "الاتجار في المخدرات جناية.",
+   "use": "trafficking = الاتجار غير القانوني في مخدرات أو أسلحة أو بشر.",
+   "ex2": "Human trafficking is a global crime.",
+   "ex2_ar": "الاتجار بالبشر جريمة عالمية.",
+   "rel": "smuggling (تهريب) · dealing (اتجار)"
+  },
+  {
+   "w": "kidnapping",
+   "ipa": "/ˈkɪdnæpɪŋ/",
+   "pron": "كِدنَپينج",
+   "pos": "noun",
+   "ar": "اختطاف",
+   "ex": "The kidnapping was foiled.",
+   "ex_ar": "الاختطاف اتفشل.",
+   "use": "kidnapping = خطف شخص واحتجازه بالقوة.",
+   "ex2": "The kidnapping ended with a rescue.",
+   "ex2_ar": "الاختطاف انتهى بعملية إنقاذ.",
+   "rel": "abduction (اختطاف) · seizure (خطف)"
+  },
+  {
+   "w": "hijacking",
+   "ipa": "/ˈhaɪdʒækɪŋ/",
+   "pron": "هايجاكينج",
+   "pos": "noun",
+   "ar": "اختطاف مركبة",
+   "ex": "The hijacking lasted three hours.",
+   "ex_ar": "اختطاف الطيارة استمر تلات ساعات.",
+   "use": "hijacking = السيطرة بالقوة على طيارة أو سفينة أو عربية.",
+   "ex2": "The crew survived the hijacking.",
+   "ex2_ar": "الطاقم نجا من الاختطاف.",
+   "rel": "seizure (استيلاء) · takeover (سيطرة)"
+  },
+  {
+   "w": "vandalism",
+   "ipa": "/ˈvændəlɪzm/",
+   "pron": "ڤاندَلِزم",
+   "pos": "noun",
+   "ar": "تخريب ممتلكات",
+   "ex": "Vandalism ruined the statue.",
+   "ex_ar": "التخريب بوّظ التمثال.",
+   "use": "vandalism = تخريب متعمد للممتلكات العامة أو الخاصة.",
+   "ex2": "The school suffered vandalism.",
+   "ex2_ar": "المدرسة اتعرضت للتخريب.",
+   "rel": "destruction (تدمير) · damage (تلف)"
+  },
+  {
+   "w": "shoplifting",
+   "ipa": "/ˈʃɒplɪftɪŋ/",
+   "pron": "شوپلِفتينج",
+   "pos": "noun",
+   "ar": "سرقة المتاجر",
+   "ex": "Shoplifting costs stores billions.",
+   "ex_ar": "سرقة المتاجر بتكلف المحلات مليارات.",
+   "use": "shoplifting = سرقة بضاعة من محل مفتوح.",
+   "ex2": "Cameras caught the shoplifting.",
+   "ex2_ar": "الكاميرات صوّرت السرقة.",
+   "rel": "theft (سرقة) · stealing (سرقة)"
+  },
+  {
+   "w": "firearm",
+   "ipa": "/ˈfaɪərɑːm/",
+   "pron": "فايرأرم",
+   "pos": "noun",
+   "ar": "سلاح ناري",
+   "ex": "The firearm was unlicensed.",
+   "ex_ar": "السلاح الناري كان من غير ترخيص.",
+   "use": "firearm = أي سلاح ناري محمول: مسدس أو بندقية.",
+   "ex2": "Owning a firearm requires a permit.",
+   "ex2_ar": "امتلاك سلاح ناري محتاج تصريح.",
+   "rel": "gun (سلاح ناري) · weapon (سلاح)"
+  },
+  {
+   "w": "extortion",
+   "ipa": "/ɪkˈstɔːʃn/",
+   "pron": "إكستورشِن",
+   "pos": "noun",
+   "ar": "ابتزاز مالي",
+   "ex": "The gang ran an extortion ring.",
+   "ex_ar": "العصابة شغّلت شبكة ابتزاز.",
+   "use": "extortion = إجبار شخص على دفع فلوس بالتهديد.",
+   "ex2": "The shopkeeper reported the extortion.",
+   "ex2_ar": "صاحب المحل بلّغ عن الابتزاز.",
+   "rel": "blackmail (ابتزاز) · coercion (إكراه)"
+  },
+  {
+   "w": "perjury",
+   "ipa": "/ˈpɜːdʒəri/",
+   "pron": "پيرجَري",
+   "pos": "noun",
+   "ar": "شهادة زور",
+   "ex": "He was jailed for perjury.",
+   "ex_ar": "اتحبس بتهمة شهادة الزور.",
+   "use": "perjury = الكذب تحت القسم أمام المحكمة.",
+   "ex2": "The witness committed perjury.",
+   "ex2_ar": "الشاهد ارتكب شهادة زور.",
+   "rel": "false testimony (شهادة كاذبة) · lying under oath (كذب محلف)"
+  },
+  {
+   "w": "libel",
+   "ipa": "/ˈlaɪbl/",
+   "pron": "لايبَل",
+   "pos": "noun",
+   "ar": "تشهير مكتوب",
+   "ex": "The paper was sued for libel.",
+   "ex_ar": "الجورنال اتقاضى بالتشهير.",
+   "use": "libel = تشهير مكتوب أو منشور بيسيء لسمعة شخص.",
+   "ex2": "She won the libel case.",
+   "ex2_ar": "كسبت قضية التشهير.",
+   "rel": "defamation (تشهير) · slander (تشهير شفهي)"
+  },
+  {
+   "w": "defamation",
+   "ipa": "/ˌdefəˈmeɪʃn/",
+   "pron": "دِفَمِشِن",
+   "pos": "noun",
+   "ar": "تشهير",
+   "ex": "Defamation destroyed his career.",
+   "ex_ar": "التشهير دمّر مستقبله.",
+   "use": "defamation = الإساءة لسمعة شخص قولًا أو كتابة.",
+   "ex2": "The defamation suit settled.",
+   "ex2_ar": "قضية التشهير اتسالت.",
+   "rel": "libel (تشهير مكتوب) · slander (تشهير شفهي)"
+  },
+  {
+   "w": "espionage",
+   "ipa": "/ˈespiənɑːʒ/",
+   "pron": "إسبيَناج",
+   "pos": "noun",
+   "ar": "تجسس",
+   "ex": "He was convicted of espionage.",
+   "ex_ar": "اتدان بالتجسس.",
+   "use": "espionage = التجسس وسرقة أسرار دولة أو شركة.",
+   "ex2": "Industrial espionage hit the firm.",
+   "ex2_ar": "التجسس الصناعي ضرب الشركة.",
+   "rel": "spying (تجسس) · intelligence work (عمل استخباراتي)"
+  },
+  {
+   "w": "treason",
+   "ipa": "/ˈtriːzn/",
+   "pron": "تريزِن",
+   "pos": "noun",
+   "ar": "خيانة عظمى",
+   "ex": "Treason carries the heaviest penalty.",
+   "ex_ar": "الخيانة العظمى عقوبتها الأشد.",
+   "use": "treason = خيانة الوطن بالتعاون مع عدو.",
+   "ex2": "The general was accused of treason.",
+   "ex2_ar": "الجنرال اتتهم بالخيانة العظمى.",
+   "rel": "betrayal (خيانة) · sedition (فتنة)",
+   "ant": "loyalty (ولاء)"
+  },
+  {
+   "w": "sabotage",
+   "ipa": "/ˈsæbətɑːʒ/",
+   "pron": "سابوتاج",
+   "pos": "noun",
+   "ar": "تخريب متعمد",
+   "ex": "The sabotage halted production.",
+   "ex_ar": "التخريب وقّف الإنتاج.",
+   "use": "sabotage = تخريب متعمد لتعطيل عمل أو معدات أو مؤسسة.",
+   "ex2": "Investigators suspected sabotage.",
+   "ex2_ar": "المحققين شكوا في تخريب متعمد.",
+   "rel": "disruption (تعطيل) · subversion (تقويض)"
+  },
+  {
+   "w": "felony",
+   "ipa": "/ˈfeləni/",
+   "pron": "فِلَني",
+   "pos": "noun",
+   "ar": "جناية",
+   "ex": "Robbery is a felony.",
+   "ex_ar": "السطو جناية.",
+   "use": "felony = جريمة جسيمة عقوبتها سنة حبس أو أكتر.",
+   "ex2": "He has two felony convictions.",
+   "ex2_ar": "عنده سابقتين جناية.",
+   "rel": "serious crime (جريمة جسيمة)",
+   "ant": "misdemeanor (جنحة)"
+  },
+  {
+   "w": "misdemeanor",
+   "ipa": "/ˌmɪsdɪˈmiːnə/",
+   "pron": "مِسدِمينَر",
+   "pos": "noun",
+   "ar": "جنحة",
+   "ex": "Shoplifting is often a misdemeanor.",
+   "ex_ar": "سرقة المتاجر غالبًا جنحة.",
+   "use": "misdemeanor = جريمة أخف من الجناية، عقوبتها غرامة أو حبس قصير.",
+   "ex2": "The judge treated it as a misdemeanor.",
+   "ex2_ar": "القاضي اعتبرها جنحة.",
+   "rel": "minor offence (مخالفة بسيطة) · petty crime (جريمة صغيرة)",
+   "ant": "felony (جناية)"
+  }
+ ],
+ "grammar": {
+  "title": "lest and for fear that",
+  "ar": "في الرسمي بنقول (حتى لا / خشية أن) بطريقتين: lest + فاعل + مصدر أو should + مصدر: He hid the firearm lest it be found = خبّى السلاح حتى لا يُكتشف. الصيغة دي أدبية جدًا. والأشهر: for fear (that) + might/would: She fled for fear that she might be kidnapped = هربت خشية إنها تتخطف. أو for fear of + مصدر: for fear of being kidnapped.",
+  "examples": [
+   [
+    "The witness changed her name lest the gang find her.",
+    "الشاهدة غيرت اسمها حتى العصابة ماتلاقيهاش."
+   ],
+   [
+    "He stayed silent for fear that he might commit perjury.",
+    "سكت خشية إنه يرتكب شهادة زور."
+   ],
+   [
+    "The files were locked away for fear of sabotage.",
+    "الملفات اتقفلت عليها خشية التخريب."
+   ],
+   [
+    "They moved the evidence lest it be destroyed.",
+    "نقلوا الدليل حتى لا يتدمر."
+   ]
+  ],
+  "note": "lest قديمة ورسمية جدًا وبتتكتب في القانون والأدب؛ في الكلام بنقول so that ... not أو in case."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why did the witness change her name?",
+   "ar": "الشاهدة غيرت اسمها ليه؟"
+  },
+  {
+   "spk": "B",
+   "text": "For fear that the gang might find her.",
+   "ar": "خشية إن العصابة تلاقيها."
+  },
+  {
+   "spk": "A",
+   "text": "And the evidence?",
+   "ar": "والدليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "It was moved lest it be destroyed.",
+   "ar": "اتنقل حتى لا يتدمر."
+  },
+  {
+   "spk": "A",
+   "text": "Was it really embezzlement?",
+   "ar": "كان اختلاس فعلًا؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, over three years.",
+   "ar": "أيوه، على مدار تلات سنين."
+  },
+  {
+   "spk": "A",
+   "text": "What is he charged with?",
+   "ar": "متهم بإيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "A felony: trafficking and extortion.",
+   "ar": "جناية: اتجار غير مشروع وابتزاز."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He hid the files lest they ___ found.",
+   "options": [
+    "be",
+    "are",
+    "were being",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "lest + be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "She fled for fear that she ___ be kidnapped.",
+   "options": [
+    "might",
+    "will",
+    "can",
+    "shall"
+   ],
+   "answer": 0,
+   "why": "for fear that + might."
+  },
+  {
+   "type": "mcq",
+   "q": "Stealing money you were trusted with at work is ___.",
+   "options": [
+    "embezzlement",
+    "robbery",
+    "shoplifting",
+    "smuggling"
+   ],
+   "answer": 0,
+   "why": "embezzlement = اختلاس."
+  },
+  {
+   "type": "mcq",
+   "q": "Lying under oath in court is ___.",
+   "options": [
+    "perjury",
+    "libel",
+    "treason",
+    "sabotage"
+   ],
+   "answer": 0,
+   "why": "perjury = شهادة زور."
+  },
+  {
+   "type": "mcq",
+   "q": "A serious crime punishable by more than a year is a ___.",
+   "options": [
+    "felony",
+    "misdemeanor",
+    "tort",
+    "ordinance"
+   ],
+   "answer": 0,
+   "why": "felony = جناية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"robbery\" mean?",
+   "options": [
+    "اتجار غير مشروع",
+    "سطو",
+    "تهريب",
+    "اختلاس"
+   ],
+   "answer": 1,
+   "why": "robbery = سطو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shoplifting\" mean?",
+   "options": [
+    "سلاح ناري",
+    "ابتزاز مالي",
+    "شهادة زور",
+    "سرقة المتاجر"
+   ],
+   "answer": 3,
+   "why": "shoplifting = سرقة المتاجر"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ took thirty seconds.",
+   "answers": [
+    "robbery"
+   ],
+   "why": "الكلمة المناسبة هنا: robbery (سطو)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ lasted three hours.",
+   "answers": [
+    "hijacking"
+   ],
+   "why": "الكلمة المناسبة هنا: hijacking (اختطاف مركبة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was unlicensed.",
+   "answers": [
+    "firearm"
+   ],
+   "why": "الكلمة المناسبة هنا: firearm (سلاح ناري)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ halted production.",
+   "answers": [
+    "sabotage"
+   ],
+   "why": "الكلمة المناسبة هنا: sabotage (تخريب متعمد)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"homicide\" mean?",
+   "options": [
+    "قتل",
+    "اختلاس",
+    "ابتزاز مالي",
+    "اختطاف مركبة"
+   ],
+   "answer": 0,
+   "why": "homicide = قتل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"smuggling\" mean?",
+   "options": [
+    "تهريب",
+    "اختطاف مركبة",
+    "ابتزاز مالي",
+    "تجسس"
+   ],
+   "answer": 0,
+   "why": "smuggling = تهريب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"perjury\" mean?",
+   "options": [
+    "شهادة زور",
+    "جنحة",
+    "تجسس",
+    "اختلاس"
+   ],
+   "answer": 0,
+   "why": "perjury = شهادة زور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"espionage\" mean?",
+   "options": [
+    "سطو",
+    "تجسس",
+    "اختطاف",
+    "جناية"
+   ],
+   "answer": 1,
+   "why": "espionage = تجسس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"misdemeanor\" mean?",
+   "options": [
+    "سطو",
+    "جنحة",
+    "اختطاف",
+    "سلاح ناري"
+   ],
+   "answer": 1,
+   "why": "misdemeanor = جنحة"
+  }
+ ]
+}
