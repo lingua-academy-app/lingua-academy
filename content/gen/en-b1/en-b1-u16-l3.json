@@ -1,0 +1,602 @@
+{
+ "id": "en-b1-u16-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 16,
+ "unit_title": "Problems, things and comparisons",
+ "order": 3,
+ "title": "Comparing people and things: as ... as",
+ "goal": "Compare people, things and levels with as ... as, the same as and different from.",
+ "explain_ar": "الدرس ده بيعلمك تقارن بين الناس والحاجات: alcohol (كحول)، alcoholic (كحولي)، theirs (بتاعهم)، unlike (على عكس)، whenever (كل ما)، reliable (موثوق)، human (بشري)، individual (فرد)، particular (معين)، normal (عادي)، average (متوسط)، specific (محدد)، foreign (أجنبي)، independent (مستقل)، physical (جسدي)، active (نشيط)، simple (بسيط)، huge (ضخم)، wide (واسع)، deep (عميق)، direct (مباشر)، clear (واضح)، similar (مشابه) — وقاعدة as ... as.",
+ "vocab": [
+  {
+   "w": "similar",
+   "ipa": "/ˈsɪmələr/",
+   "pron": "سيمِلَر",
+   "pos": "adjective",
+   "ar": "مشابه",
+   "ex": "These two words have a similar meaning.",
+   "ex_ar": "الكلمتين دول معناها مشابه.",
+   "use": "similar = مشابه. similar to = مشابه لـ. similarity = تشابه.",
+   "ex2": "My answer was similar to hers.",
+   "ex2_ar": "إجابتي كانت مشابهة لإجابتها.",
+   "rel": "alike (متشابه) · close (قريب)",
+   "ant": "different (مختلف)"
+  },
+  {
+   "w": "human",
+   "ipa": "/ˈhjuːmən/",
+   "pron": "هيومَن",
+   "pos": "adjective / noun",
+   "ar": "بشري / إنسان",
+   "ex": "Every human makes mistakes.",
+   "ex_ar": "كل إنسان بيعمل غلط.",
+   "use": "human = بشري. human being = إنسان.",
+   "ex2": "The machine cannot do human work.",
+   "ex2_ar": "الماكينة ماتقدرش تعمل شغل بشري.",
+   "rel": "person (شخص) · people (ناس)",
+   "ant": "machine (ماكينة)"
+  },
+  {
+   "w": "individual",
+   "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+   "pron": "إنديڤيجوَل",
+   "pos": "adjective / noun",
+   "ar": "فردي / فرد",
+   "ex": "Each individual student gets feedback.",
+   "ex_ar": "كل طالب بياخد ملاحظات لوحده.",
+   "use": "individual = فرد أو فردي. individually = بشكل فردي.",
+   "ex2": "We need individual attention in class.",
+   "ex2_ar": "محتاجين اهتمام فردي في الفصل.",
+   "rel": "single (فردي) · separate (منفصل)",
+   "ant": "group (مجموعة)"
+  },
+  {
+   "w": "particular",
+   "ipa": "/pərˈtɪkjələr/",
+   "pron": "پَرتيكيولَر",
+   "pos": "adjective",
+   "ar": "معين / خاص",
+   "ex": "Is there a particular word you do not understand?",
+   "ex_ar": "في كلمة معينة مش فاهمها؟",
+   "use": "particular = معين أو خاص. in particular = بالتحديد.",
+   "ex2": "She has a particular way of teaching.",
+   "ex2_ar": "عندها طريقة معينة في التدريس.",
+   "rel": "specific (محدد) · special (خاص)",
+   "ant": "general (عام)"
+  },
+  {
+   "w": "normal",
+   "ipa": "/ˈnɔːrml/",
+   "pron": "نورمَل",
+   "pos": "adjective",
+   "ar": "عادي / طبيعي",
+   "ex": "It is normal to feel nervous before a test.",
+   "ex_ar": "عادي تحس بالتوتر قبل الاختبار.",
+   "use": "normal = عادي أو طبيعي. normally = عادةً.",
+   "ex2": "The train is running at normal speed.",
+   "ex2_ar": "القطار ماشي بسرعة عادية.",
+   "rel": "usual (معتاد) · ordinary (عادي)",
+   "ant": "strange (غريب)"
+  },
+  {
+   "w": "average",
+   "ipa": "/ˈævərɪdʒ/",
+   "pron": "آڤِريدج",
+   "pos": "adjective / noun",
+   "ar": "متوسط",
+   "ex": "The average score was seventy.",
+   "ex_ar": "متوسط الدرجات كان سبعين.",
+   "use": "average = متوسط. on average = في المتوسط.",
+   "ex2": "His level is above average.",
+   "ex2_ar": "مستواه فوق المتوسط.",
+   "rel": "medium (متوسط) · normal (عادي)",
+   "ant": "extreme (متطرف)"
+  },
+  {
+   "w": "specific",
+   "ipa": "/spəˈsɪfɪk/",
+   "pron": "سپِسيفِك",
+   "pos": "adjective",
+   "ar": "محدد",
+   "ex": "Can you give a specific example?",
+   "ex_ar": "تقدر تديني مثال محدد؟",
+   "use": "specific = محدد وواضح. specifically = بالتحديد.",
+   "ex2": "The instructions are specific about the date.",
+   "ex2_ar": "التعليمات محددة بخصوص التاريخ.",
+   "rel": "exact (بالظبط) · particular (معين)",
+   "ant": "general (عام)"
+  },
+  {
+   "w": "foreign",
+   "ipa": "/ˈfɔːrən/",
+   "pron": "فورِن",
+   "pos": "adjective",
+   "ar": "أجنبي",
+   "ex": "She speaks three foreign languages.",
+   "ex_ar": "هي بتتكلم ثلاث لغات أجنبية.",
+   "use": "foreign = أجنبي. foreigner = أجنبي (شخص).",
+   "ex2": "Learning a foreign language takes time.",
+   "ex2_ar": "تعلم لغة أجنبية بياخد وقت.",
+   "rel": "international (دولي)",
+   "ant": "local (محلي)"
+  },
+  {
+   "w": "independent",
+   "ipa": "/ˌɪndɪˈpendənt/",
+   "pron": "إنديپيندِنت",
+   "pos": "adjective",
+   "ar": "مستقل",
+   "ex": "She is an independent learner.",
+   "ex_ar": "هي متعلمة مستقلة.",
+   "use": "independent = مستقل. independence = استقلال.",
+   "ex2": "The two projects are independent of each other.",
+   "ex2_ar": "المشروعين مستقلين عن بعض.",
+   "rel": "free (حر) · separate (منفصل)",
+   "ant": "dependent (معتمد)"
+  },
+  {
+   "w": "physical",
+   "ipa": "/ˈfɪzɪkl/",
+   "pron": "فيزيكَل",
+   "pos": "adjective",
+   "ar": "جسدي / مادي",
+   "ex": "Physical exercise helps your memory.",
+   "ex_ar": "التمرين الجسدي بيساعد ذاكرتك.",
+   "use": "physical = جسدي أو مادي (مش معنوي).",
+   "ex2": "There is a physical copy of the book.",
+   "ex2_ar": "في نسخة ورقية من الكتاب.",
+   "rel": "bodily (جسدي) · material (مادي)",
+   "ant": "mental (ذهني)"
+  },
+  {
+   "w": "active",
+   "ipa": "/ˈæktɪv/",
+   "pron": "آكتيڤ",
+   "pos": "adjective",
+   "ar": "نشيط",
+   "ex": "He is very active in class.",
+   "ex_ar": "هو نشيط جدًا في الفصل.",
+   "use": "active = نشيط أو فعّال. activity = نشاط.",
+   "ex2": "The app has an active user base.",
+   "ex2_ar": "التطبيق عنده مستخدمين نشطين.",
+   "rel": "busy (مشغول) · lively (حيوي)",
+   "ant": "passive (سلبي)"
+  },
+  {
+   "w": "simple",
+   "ipa": "/ˈsɪmpl/",
+   "pron": "سيمپِل",
+   "pos": "adjective",
+   "ar": "بسيط",
+   "ex": "The rule is simple: practise every day.",
+   "ex_ar": "القاعدة بسيطة: اتدرب كل يوم.",
+   "use": "simple = بسيط. simply = ببساطة.",
+   "ex2": "He explained the idea in simple words.",
+   "ex2_ar": "شرح الفكرة بكلمات بسيطة.",
+   "rel": "easy (سهل) · plain (بسيط)",
+   "ant": "complicated (معقد)"
+  },
+  {
+   "w": "huge",
+   "ipa": "/hjuːdʒ/",
+   "pron": "هيوج",
+   "pos": "adjective",
+   "ar": "ضخم",
+   "ex": "The museum is huge.",
+   "ex_ar": "المتحف ضخم.",
+   "use": "huge = ضخم جدًا، أكبر من big.",
+   "ex2": "There is a huge difference between the two levels.",
+   "ex2_ar": "في فرق ضخم بين المستويين.",
+   "rel": "enormous (ضخم) · massive (هائل)",
+   "ant": "tiny (صغير جدًا)"
+  },
+  {
+   "w": "wide",
+   "ipa": "/waɪd/",
+   "pron": "وايد",
+   "pos": "adjective",
+   "ar": "واسع / عريض",
+   "ex": "The street is wide enough for two buses.",
+   "ex_ar": "الشارع واسع يكفي أتوبيسين.",
+   "use": "wide = واسع أو عريض. width = العرض.",
+   "ex2": "The course covers a wide range of topics.",
+   "ex2_ar": "الكورس بيغطي مجموعة واسعة من المواضيع.",
+   "rel": "broad (عريض) · large (كبير)",
+   "ant": "narrow (ضيق)"
+  },
+  {
+   "w": "deep",
+   "ipa": "/diːp/",
+   "pron": "ديپ",
+   "pos": "adjective",
+   "ar": "عميق",
+   "ex": "The lake is very deep.",
+   "ex_ar": "البحيرة عميقة جدًا.",
+   "use": "deep = عميق (مسافة أو إحساس). deeply = بعمق.",
+   "ex2": "He has a deep understanding of grammar.",
+   "ex2_ar": "عنده فهم عميق للقواعد.",
+   "rel": "profound (عميق)",
+   "ant": "shallow (ضحل)"
+  },
+  {
+   "w": "direct",
+   "ipa": "/dəˈrekt/",
+   "pron": "دِريكت",
+   "pos": "adjective / verb",
+   "ar": "مباشر / يوجه",
+   "ex": "There is a direct train to the airport.",
+   "ex_ar": "في قطار مباشر للمطار.",
+   "use": "direct = مباشر أو يوجه حد. directly = مباشرة.",
+   "ex2": "She directed me to the right office.",
+   "ex2_ar": "هي وجهتني للمكتب الصح.",
+   "rel": "straight (مباشر) · guide (يوجه)",
+   "ant": "indirect (غير مباشر)"
+  },
+  {
+   "w": "clear",
+   "ipa": "/klɪr/",
+   "pron": "كليـر",
+   "pos": "adjective",
+   "ar": "واضح",
+   "ex": "The instructions are clear.",
+   "ex_ar": "التعليمات واضحة.",
+   "use": "clear = واضح أو فاضي من الحاجات. clearly = بوضوح.",
+   "ex2": "The meaning of the word is clear now.",
+   "ex2_ar": "معنى الكلمة واضح دلوقتي.",
+   "rel": "obvious (واضح) · plain (واضح)",
+   "ant": "unclear (غير واضح)"
+  },
+  {
+   "w": "alcohol",
+   "ipa": "/ˈælkəhɔːl/",
+   "pron": "آلكَهول",
+   "pos": "noun",
+   "ar": "كحول",
+   "ex": "This drink contains no alcohol.",
+   "ex_ar": "المشروب ده مافيهوش كحول.",
+   "use": "alcohol = الكحول. alcoholic = كحولي (صفة) أو مدمن خمر (اسم).",
+   "ex2": "The restaurant does not serve alcohol.",
+   "ex2_ar": "المطعم مابيقدمش كحول.",
+   "rel": "drink (مشروب) · spirits (خمور)"
+  },
+  {
+   "w": "alcoholic",
+   "ipa": "/ˌælkəˈhɑːlɪk/",
+   "pron": "آلكَهولِك",
+   "pos": "adjective / noun",
+   "ar": "كحولي / مدمن خمر",
+   "ex": "They sell alcoholic drinks at the hotel.",
+   "ex_ar": "بيبيعوا مشروبات كحولية في الفندق.",
+   "use": "alcoholic = فيه كحول، أو شخص مدمن خمر.",
+   "ex2": "He stopped drinking and joined a group for alcoholics.",
+   "ex2_ar": "بطّل يشرب وانضم لمجموعة لمدمني الخمر.",
+   "rel": "strong (تقيل) · drinker (شريب)",
+   "ant": "soft (خفيف)"
+  },
+  {
+   "w": "theirs",
+   "ipa": "/ðerz/",
+   "pron": "ذيرز",
+   "pos": "pronoun",
+   "ar": "بتاعهم",
+   "ex": "This table is theirs, not ours.",
+   "ex_ar": "الترابيزة دي بتاعتهم، مش بتاعتنا.",
+   "use": "theirs = ملكهم، بنستغنى بيها عن اسم الملكية.",
+   "ex2": "My score was higher than theirs.",
+   "ex2_ar": "درجتي كانت أعلى من درجتهم.",
+   "rel": "their own (بتاعهم)",
+   "ant": "ours (بتاعنا)"
+  },
+  {
+   "w": "unlike",
+   "ipa": "/ʌnˈlaɪk/",
+   "pron": "أَنلايك",
+   "pos": "preposition",
+   "ar": "على عكس",
+   "ex": "Unlike his brother, he likes reading.",
+   "ex_ar": "على عكس أخوه، هو بيحب القراية.",
+   "use": "unlike = على عكس. عكسها like.",
+   "ex2": "Unlike last year, the test was easy.",
+   "ex2_ar": "على عكس السنة اللي فاتت، الاختبار كان سهل.",
+   "rel": "different from (مختلف عن)",
+   "ant": "like (زي)"
+  },
+  {
+   "w": "whenever",
+   "ipa": "/wenˈevər/",
+   "pron": "وينإڤَر",
+   "pos": "conjunction",
+   "ar": "كل ما / وقت ما",
+   "ex": "Call me whenever you need help.",
+   "ex_ar": "كلمني وقت ما تحتاج مساعدة.",
+   "use": "whenever = كل مرة أو أي وقت.",
+   "ex2": "Whenever I study at night, I feel tired.",
+   "ex2_ar": "كل ما أذاكر بالليل، أحس بتعب.",
+   "rel": "any time (أي وقت) · every time (كل مرة)"
+  },
+  {
+   "w": "reliable",
+   "ipa": "/rɪˈlaɪəbl/",
+   "pron": "ريلايَبِل",
+   "pos": "adjective",
+   "ar": "موثوق",
+   "ex": "She is a reliable friend.",
+   "ex_ar": "هي صديقة موثوقة.",
+   "use": "reliable = تعتمد عليه. rely on = يعتمد على.",
+   "ex2": "The bus is not reliable in the morning.",
+   "ex2_ar": "الأتوبيس مش موثوق الصبح.",
+   "rel": "trustworthy (موثوق) · dependable (يُعتمد عليه)",
+   "ant": "unreliable (غير موثوق)"
+  }
+ ],
+ "grammar": {
+  "title": "Comparisons with as ... as, the same as and different from",
+  "ar": "لما تقارن وتساوي بين حاجتين: as + صفة + as. مثال: She is as tall as her brother. النفي: not as ... as = مش زي: This test is not as hard as the last one. كمان: the same as = نفسه زي، different from = مختلف عن، similar to = مشابه لـ. مع الكميات: as much as / as many as.",
+  "examples": [
+   [
+    "This lesson is as easy as the last one.",
+    "الدرس ده سهل زي اللي فات."
+   ],
+   [
+    "My score is not as high as hers.",
+    "درجتي مش عالية زي درجتها."
+   ],
+   [
+    "His accent is the same as his teacher's.",
+    "لكنته نفسه لكنة مدرسه."
+   ],
+   [
+    "Japanese is very different from Arabic.",
+    "الياباني مختلف جدًا عن العربي."
+   ],
+   [
+    "The two words are similar to each other.",
+    "الكلمتين مشابهين لبعض."
+   ],
+   [
+    "I do not have as much free time as I had last year.",
+    "ماعنديش وقت فاضي زي السنة اللي فاتت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She is as tall than her brother.",
+    "She is as tall as her brother.",
+    "التساوي: as ... as."
+   ],
+   [
+    "This is more easy than that.",
+    "This is easier than that.",
+    "الصفة القصيرة: er + than."
+   ],
+   [
+    "My answer is the same like hers.",
+    "My answer is the same as hers.",
+    "the same as مش the same like."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is the new teacher as strict as the old one?",
+   "ar": "المدرس الجديد صارم زي القديم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not as strict, but his rules are clear.",
+   "ar": "مش صارم زي، لكن قواعده واضحة."
+  },
+  {
+   "spk": "A",
+   "text": "My level is similar to yours, I think.",
+   "ar": "مستواي مشابه لمستواك، على ما أظن."
+  },
+  {
+   "spk": "B",
+   "text": "The average score was the same for both groups.",
+   "ar": "متوسط الدرجات كان نفسه للمجموعتين."
+  },
+  {
+   "spk": "A",
+   "text": "Is the course suitable for an individual learner?",
+   "ar": "الكورس مناسب لمتعلم لوحده؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and it is independent of the class times.",
+   "ar": "أيوه، ومستقل عن مواعيد الفصل."
+  },
+  {
+   "spk": "A",
+   "text": "Do they serve alcoholic drinks at the café?",
+   "ar": "بيقدموا مشروبات كحولية في الكافيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "No alcohol at all, unlike the hotel.",
+   "ar": "مفيش كحول خالص، على عكس الفندق."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She is as tall ___ her brother.",
+   "options": [
+    "as",
+    "than",
+    "like",
+    "that"
+   ],
+   "answer": 0,
+   "why": "as ... as للتساوي."
+  },
+  {
+   "type": "mcq",
+   "q": "This test is not as hard ___ the last one.",
+   "options": [
+    "as",
+    "than",
+    "from",
+    "to"
+   ],
+   "answer": 0,
+   "why": "not as ... as."
+  },
+  {
+   "type": "mcq",
+   "q": "My answer is the same ___ hers.",
+   "options": [
+    "as",
+    "like",
+    "than",
+    "from"
+   ],
+   "answer": 0,
+   "why": "the same as."
+  },
+  {
+   "type": "mcq",
+   "q": "Japanese is very different ___ Arabic.",
+   "options": [
+    "from",
+    "than",
+    "as",
+    "of"
+   ],
+   "answer": 0,
+   "why": "different from."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reliable\" mean?",
+   "options": [
+    "معين / خاص",
+    "فردي / فرد",
+    "مباشر / يوجه",
+    "موثوق"
+   ],
+   "answer": 3,
+   "why": "reliable = موثوق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"wide\" mean?",
+   "options": [
+    "واسع / عريض",
+    "واضح",
+    "مباشر / يوجه",
+    "جسدي / مادي"
+   ],
+   "answer": 0,
+   "why": "wide = واسع / عريض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"huge\" mean?",
+   "options": [
+    "بسيط",
+    "ضخم",
+    "مباشر / يوجه",
+    "كل ما / وقت ما"
+   ],
+   "answer": 1,
+   "why": "huge = ضخم"
+  },
+  {
+   "type": "fill",
+   "q": "These two words have a ___ meaning.",
+   "answers": [
+    "similar"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: similar"
+  },
+  {
+   "type": "fill",
+   "q": "Every ___ makes mistakes.",
+   "answers": [
+    "human"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: human"
+  },
+  {
+   "type": "fill",
+   "q": "Each ___ student gets feedback.",
+   "answers": [
+    "individual"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: individual"
+  },
+  {
+   "type": "fill",
+   "q": "Is there a ___ word you do not understand?",
+   "answers": [
+    "particular"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: particular"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"easy to understand\"?",
+   "options": [
+    "clear",
+    "huge",
+    "wide",
+    "deep"
+   ],
+   "answer": 0,
+   "why": "clear = واضح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"specific\" mean?",
+   "options": [
+    "محدد",
+    "بتاعهم",
+    "موثوق",
+    "مستقل"
+   ],
+   "answer": 0,
+   "why": "specific = محدد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"direct\" mean?",
+   "options": [
+    "مشابه",
+    "محدد",
+    "مباشر / يوجه",
+    "أجنبي"
+   ],
+   "answer": 2,
+   "why": "direct = مباشر / يوجه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"whenever\" mean?",
+   "options": [
+    "كل ما / وقت ما",
+    "فردي / فرد",
+    "بشري / إنسان",
+    "كحولي / مدمن خمر"
+   ],
+   "answer": 0,
+   "why": "whenever = كل ما / وقت ما"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"human\" mean?",
+   "options": [
+    "بشري / إنسان",
+    "على عكس",
+    "كحول",
+    "كل ما / وقت ما"
+   ],
+   "answer": 0,
+   "why": "human = بشري / إنسان"
+  }
+ ]
+}

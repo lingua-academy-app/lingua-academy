@@ -1,0 +1,565 @@
+{
+ "id": "en-b1-u18-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 18,
+ "unit_title": "Food, money and people at work",
+ "order": 1,
+ "title": "Food and shopping: past continuous in stories",
+ "goal": "Tell stories about shopping and cooking, using the past continuous with when and while.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الأكل والسوق والحكايات: recipes (وصفات)، produce (ينتج/محاصيل)، sweet (حلو)، plastic (بلاستيك)، heavy (تقيل)، drop (يوقع)، heat (حرارة)، soft (طري)، pocket (جيب)، movement (حركة)، truck (شاحنة)، quantity (كمية)، sheet (ورقة)، bottom (أسفل)، fields (حقول)، fishing (صيد)، camp (معسكر)، wild (بري)، brain (مخ)، dream (حلم)، bear (يتحمل) — وقاعدة الماضي المستمر في الحكايات.",
+ "vocab": [
+  {
+   "w": "recipes",
+   "ipa": "/ˈresəpiz/",
+   "pron": "ريسِپيز",
+   "pos": "noun",
+   "ar": "وصفات",
+   "ex": "The book has simple recipes for students.",
+   "ex_ar": "الكتاب فيه وصفات بسيطة للطلبة.",
+   "use": "recipes = وصفات (جمع recipe).",
+   "ex2": "I found two recipes for lentil soup.",
+   "ex2_ar": "لقيت وصفتين لشوربة العدس.",
+   "rel": "instructions (تعليمات) · dishes (أطباق)"
+  },
+  {
+   "w": "produce",
+   "ipa": "/prəˈduːs/",
+   "pron": "پرِدوس",
+   "pos": "verb / noun",
+   "ar": "ينتج / محاصيل",
+   "ex": "The farm produces fresh vegetables.",
+   "ex_ar": "المزرعة بتنتج خضار طازة.",
+   "use": "produce = ينتج (فعل) أو محاصيل (اسم).",
+   "ex2": "Local produce is cheaper in summer.",
+   "ex2_ar": "المحاصيل المحلية أرخص في الصيف.",
+   "rel": "make (يصنع) · grow (يزرع)"
+  },
+  {
+   "w": "sweet",
+   "ipa": "/swiːt/",
+   "pron": "سويت",
+   "pos": "adjective",
+   "ar": "حلو",
+   "ex": "This tea is too sweet for me.",
+   "ex_ar": "الشاي ده حلو أوي عليّا.",
+   "use": "sweet = حلو الطعم أو شخص طيب.",
+   "ex2": "She has a sweet smile.",
+   "ex2_ar": "عندها ابتسامة حلوة.",
+   "rel": "sugary (سكري) · kind (طيب)",
+   "ant": "sour (حامض)"
+  },
+  {
+   "w": "plastic",
+   "ipa": "/ˈplæstɪk/",
+   "pron": "پلاستيك",
+   "pos": "noun / adjective",
+   "ar": "بلاستيك",
+   "ex": "Do not heat food in a plastic box.",
+   "ex_ar": "ماتسخّنش الأكل في علبة بلاستيك.",
+   "use": "plastic = بلاستيك (اسم أو صفة).",
+   "ex2": "The shop stopped using plastic bags.",
+   "ex2_ar": "المحل بطّل يستخدم أكياس بلاستيك.",
+   "rel": "material (مادة) · synthetic (صناعي)",
+   "ant": "natural (طبيعي)"
+  },
+  {
+   "w": "heavy",
+   "ipa": "/ˈhevi/",
+   "pron": "هيڤي",
+   "pos": "adjective",
+   "ar": "تقيل",
+   "ex": "The bag was too heavy to carry.",
+   "ex_ar": "الشنطة كانت تقيلة أوي على الشيل.",
+   "use": "heavy = تقيل (وزن أو كمية). heavily = بشدة.",
+   "ex2": "We had heavy rain last night.",
+   "ex2_ar": "كان في مطر غزير الليلة اللي فاتت.",
+   "rel": "weighty (ثقيل)",
+   "ant": "light (خفيف)"
+  },
+  {
+   "w": "drop",
+   "ipa": "/drɑːp/",
+   "pron": "دراپ",
+   "pos": "verb / noun",
+   "ar": "يوقع / نقطة",
+   "ex": "Do not drop the plate.",
+   "ex_ar": "ماتوقّعش الطبق.",
+   "use": "drop = يوقع أو ينزل، أو نقطة سايل.",
+   "ex2": "Prices dropped after the holiday.",
+   "ex2_ar": "الأسعار نزلت بعد العيد.",
+   "rel": "fall (ينزل) · decrease (يقل)",
+   "ant": "lift (يرفع)"
+  },
+  {
+   "w": "heat",
+   "ipa": "/hiːt/",
+   "pron": "هيت",
+   "pos": "noun / verb",
+   "ar": "حرارة / يسخن",
+   "ex": "Cook the rice on a low heat.",
+   "ex_ar": "اطبخ الرز على نار هادية.",
+   "use": "heat = حرارة أو يسخن. hot = سخن.",
+   "ex2": "Heat the water before you add the tea.",
+   "ex2_ar": "سخّن المية قبل ما تحط الشاي.",
+   "rel": "warmth (دفء) · temperature (حرارة)",
+   "ant": "cold (برد)"
+  },
+  {
+   "w": "soft",
+   "ipa": "/sɔːft/",
+   "pron": "سوفت",
+   "pos": "adjective",
+   "ar": "طري / ناعم",
+   "ex": "The bread is soft and fresh.",
+   "ex_ar": "العيش طري وطازة.",
+   "use": "soft = طري أو ناعم أو هادي (صوت).",
+   "ex2": "She spoke in a soft voice.",
+   "ex2_ar": "هي اتكلمت بصوت هادي.",
+   "rel": "gentle (ناعم) · tender (طري)",
+   "ant": "hard (ناشف)"
+  },
+  {
+   "w": "pocket",
+   "ipa": "/ˈpɑːkɪt/",
+   "pron": "پوكِت",
+   "pos": "noun",
+   "ar": "جيب",
+   "ex": "I keep my keys in my pocket.",
+   "ex_ar": "بحط مفاتيحي في جيبي.",
+   "use": "pocket = جيب. pocket money = مصروف.",
+   "ex2": "He pays for lunch from his pocket money.",
+   "ex2_ar": "بيدفع الغدا من مصروفه.",
+   "rel": "bag (شنطة) · pouch (كيس صغير)"
+  },
+  {
+   "w": "movement",
+   "ipa": "/ˈmuːvmənt/",
+   "pron": "موڤمِنت",
+   "pos": "noun",
+   "ar": "حركة",
+   "ex": "The movement of the train made me sleepy.",
+   "ex_ar": "حركة القطر خلتني أنعس.",
+   "use": "movement = حركة. move = يتحرك.",
+   "ex2": "There is a movement to reduce plastic.",
+   "ex2_ar": "في حركة لتقليل البلاستيك.",
+   "rel": "motion (حركة) · action (فعل)",
+   "ant": "stillness (سكون)"
+  },
+  {
+   "w": "truck",
+   "ipa": "/trʌk/",
+   "pron": "ترَك",
+   "pos": "noun",
+   "ar": "شاحنة",
+   "ex": "A truck delivers vegetables every morning.",
+   "ex_ar": "شاحنة بتوصل خضار كل صباح.",
+   "use": "truck = شاحنة نقل.",
+   "ex2": "The truck stopped outside the shop.",
+   "ex2_ar": "الشاحنة وقفت برا المحل.",
+   "rel": "lorry (شاحنة) · van (عربية نقل صغيرة)"
+  },
+  {
+   "w": "quantity",
+   "ipa": "/ˈkwɑːntəti/",
+   "pron": "كوانتِتي",
+   "pos": "noun",
+   "ar": "كمية",
+   "ex": "Use a small quantity of salt.",
+   "ex_ar": "استخدم كمية صغيرة من الملح.",
+   "use": "quantity = كمية. quality = جودة.",
+   "ex2": "We buy a large quantity of rice every month.",
+   "ex2_ar": "بنشتري كمية كبيرة رز كل شهر.",
+   "rel": "amount (كمية) · portion (حصة)"
+  },
+  {
+   "w": "sheet",
+   "ipa": "/ʃiːt/",
+   "pron": "شيت",
+   "pos": "noun",
+   "ar": "ورقة / ملاءة",
+   "ex": "Write your answers on the sheet.",
+   "ex_ar": "اكتب إجاباتك على الورقة.",
+   "use": "sheet = ورقة أو ملاءة سرير.",
+   "ex2": "Change the sheets on Friday.",
+   "ex2_ar": "غيّر الملاءات يوم الجمعة.",
+   "rel": "paper (ورق) · page (صفحة)"
+  },
+  {
+   "w": "bottom",
+   "ipa": "/ˈbɑːtəm/",
+   "pron": "بوتِم",
+   "pos": "noun",
+   "ar": "أسفل / قاع",
+   "ex": "The price is at the bottom of the page.",
+   "ex_ar": "السعر في أسفل الصفحة.",
+   "use": "bottom = أسفل أو قاع. at the bottom of.",
+   "ex2": "The keys were at the bottom of the bag.",
+   "ex2_ar": "المفاتيح كانت في قاع الشنطة.",
+   "rel": "base (قاعدة) · end (آخر)",
+   "ant": "top (أعلى)"
+  },
+  {
+   "w": "fields",
+   "ipa": "/fiːldz/",
+   "pron": "فيلدز",
+   "pos": "noun",
+   "ar": "حقول",
+   "ex": "The fields are full of wheat.",
+   "ex_ar": "الحقول مليانة قمح.",
+   "use": "fields = حقول (جمع field) أو مجالات.",
+   "ex2": "He works in the fields near the village.",
+   "ex2_ar": "بيشتغل في الحقول جنب القرية.",
+   "rel": "land (أرض) · areas (مناطق)"
+  },
+  {
+   "w": "fishing",
+   "ipa": "/ˈfɪʃɪŋ/",
+   "pron": "فيشينج",
+   "pos": "noun",
+   "ar": "صيد السمك",
+   "ex": "Fishing is popular on the river.",
+   "ex_ar": "صيد السمك منتشر على النهر.",
+   "use": "fishing = صيد السمك. fish = سمك أو يصطاد.",
+   "ex2": "We went fishing early in the morning.",
+   "ex2_ar": "رُحنا نصطاد بدري الصبح.",
+   "rel": "hunting (صيد) · angling (صيد بالسنارة)"
+  },
+  {
+   "w": "camp",
+   "ipa": "/kæmp/",
+   "pron": "كامپ",
+   "pos": "noun / verb",
+   "ar": "معسكر / يخيّم",
+   "ex": "They put up a camp near the lake.",
+   "ex_ar": "نصبوا معسكر جنب البحيرة.",
+   "use": "camp = معسكر أو يخيّم. camping = تخييم.",
+   "ex2": "We camped for two nights in the desert.",
+   "ex2_ar": "خيّمنا ليلتين في الصحرا.",
+   "rel": "tent (خيمة) · site (موقع)"
+  },
+  {
+   "w": "wild",
+   "ipa": "/waɪld/",
+   "pron": "وايلد",
+   "pos": "adjective",
+   "ar": "بري / جامح",
+   "ex": "Wild animals live in that forest.",
+   "ex_ar": "حيوانات برية بتعيش في الغابة دي.",
+   "use": "wild = بري أو جامح أو متوحش.",
+   "ex2": "The children were wild after the trip.",
+   "ex2_ar": "العيال كانوا هايجين بعد الرحلة.",
+   "rel": "natural (طبيعي) · untamed (غير مروض)",
+   "ant": "tame (أليف)"
+  },
+  {
+   "w": "brain",
+   "ipa": "/breɪn/",
+   "pron": "برين",
+   "pos": "noun",
+   "ar": "مخ",
+   "ex": "Sleep helps your brain remember words.",
+   "ex_ar": "النوم بيساعد مخك يفتكر الكلمات.",
+   "use": "brain = المخ. use your brain = فكر.",
+   "ex2": "The brain needs water and rest.",
+   "ex2_ar": "المخ محتاج مية وراحة.",
+   "rel": "mind (عقل) · head (راس)"
+  },
+  {
+   "w": "dream",
+   "ipa": "/driːm/",
+   "pron": "دريم",
+   "pos": "noun / verb",
+   "ar": "حلم / يحلم",
+   "ex": "My dream is to speak three languages.",
+   "ex_ar": "حلمي أتكلم ثلاث لغات.",
+   "use": "dream = حلم أو يحلم. dream of/about.",
+   "ex2": "He dreams of studying abroad.",
+   "ex2_ar": "بيحلم يدرس برا.",
+   "rel": "hope (أمل) · wish (أمنية)",
+   "ant": "reality (واقع)"
+  },
+  {
+   "w": "bear",
+   "ipa": "/ber/",
+   "pron": "بير",
+   "pos": "verb",
+   "ar": "يتحمل",
+   "ex": "I cannot bear this noise.",
+   "ex_ar": "مش قادر أتحمل الدوشة دي.",
+   "use": "bear = يتحمل (ماضي bore، تصريف تالت borne).",
+   "ex2": "She bore the pain without complaining.",
+   "ex2_ar": "تحملت الوجع من غير شكوى.",
+   "rel": "stand (يتحمل) · tolerate (يتحمل)"
+  }
+ ],
+ "grammar": {
+  "title": "Past continuous in stories: was doing, when and while",
+  "ar": "الماضي المستمر بيوصف حاجة كانت شغالة في وقت معين في الماضي: was/were + فعل + ing. في الحكايات بنستخدمه مع الماضي البسيط: while + ماضي مستمر = الحاجة المستمرة، when + ماضي بسيط = الحاجة اللي قطعتها. مثال: I was cooking when the phone rang. كمان: They were driving home when it started to rain. خد بالك: أفعال الحالة زي know و like مالهاش صيغة مستمرة.",
+  "examples": [
+   [
+    "I was cutting vegetables when the power went off.",
+    "كنت بقطع خضار لما الكهربا قطعت."
+   ],
+   [
+    "While she was paying, the card stopped working.",
+    "وهي بتدفع، الكارت وقف شغل."
+   ],
+   [
+    "We were walking to the market when we met him.",
+    "كنا ماشيين للسوق لما قابلناه."
+   ],
+   [
+    "He was not listening while the teacher was explaining.",
+    "ماكانش سامع والمدرس بيشرح."
+   ],
+   [
+    "What were you doing at eight last night?",
+    "كنت بتعمل إيه الساعة تمانية الليلة اللي فاتت؟"
+   ],
+   [
+    "They were waiting for the truck when it started to rain.",
+    "كانوا مستنيين الشاحنة لما المطر بدأ."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I was cook when he called.",
+    "I was cooking when he called.",
+    "was + فعل + ing."
+   ],
+   [
+    "While I cooked, he called.",
+    "While I was cooking, he called.",
+    "while + ماضي مستمر."
+   ],
+   [
+    "I was knowing the answer.",
+    "I knew the answer.",
+    "أفعال الحالة مالهاش مستمر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What were you doing when the truck arrived?",
+   "ar": "كنت بتعمل إيه لما الشاحنة وصلت؟"
+  },
+  {
+   "spk": "B",
+   "text": "I was cutting vegetables, and the box was too heavy to move.",
+   "ar": "كنت بقطع خضار، والكرتونة كانت تقيلة أوي تتحرك."
+  },
+  {
+   "spk": "A",
+   "text": "Do you follow the recipes in the book?",
+   "ar": "بتتبع الوصفات في الكتاب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Some of them. I use a small quantity of salt and a low heat.",
+   "ar": "بعضها. بستخدم كمية صغيرة ملح ونار هادية."
+  },
+  {
+   "spk": "A",
+   "text": "The bread here is soft and sweet.",
+   "ar": "العيش هنا طري وحلو."
+  },
+  {
+   "spk": "B",
+   "text": "It comes from the fields near the village every morning.",
+   "ar": "بييجي من الحقول جنب القرية كل صباح."
+  },
+  {
+   "spk": "A",
+   "text": "I cannot bear the smell of plastic in the kitchen.",
+   "ar": "مش قادر أتحمل ريحة البلاستيك في المطبخ."
+  },
+  {
+   "spk": "B",
+   "text": "My dream is a kitchen with glass boxes only.",
+   "ar": "حلمي مطبخ بعلب زجاج بس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I was cooking ___ the phone rang.",
+   "options": [
+    "when",
+    "while",
+    "during",
+    "that"
+   ],
+   "answer": 0,
+   "why": "when + ماضي بسيط يقطع المستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "While she ___ paying, the card stopped.",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "why": "while + was + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ waiting for the truck.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "why": "they → were."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"how much of something there is\"?",
+   "options": [
+    "quantity",
+    "sheet",
+    "heat",
+    "pocket"
+   ],
+   "answer": 0,
+   "why": "quantity = كمية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pocket\" mean?",
+   "options": [
+    "بري / جامح",
+    "جيب",
+    "حلو",
+    "يوقع / نقطة"
+   ],
+   "answer": 1,
+   "why": "pocket = جيب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sweet\" mean?",
+   "options": [
+    "وصفات",
+    "حلو",
+    "شاحنة",
+    "مخ"
+   ],
+   "answer": 1,
+   "why": "sweet = حلو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quantity\" mean?",
+   "options": [
+    "أسفل / قاع",
+    "كمية",
+    "حرارة / يسخن",
+    "حركة"
+   ],
+   "answer": 1,
+   "why": "quantity = كمية"
+  },
+  {
+   "type": "fill",
+   "q": "The book has simple ___ for students.",
+   "answers": [
+    "recipes"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: recipes"
+  },
+  {
+   "type": "fill",
+   "q": "The farm ___ fresh vegetables.",
+   "answers": [
+    "produces"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: produces"
+  },
+  {
+   "type": "fill",
+   "q": "This tea is too ___ for me.",
+   "answers": [
+    "sweet"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: sweet"
+  },
+  {
+   "type": "fill",
+   "q": "Do not heat food in a ___ box.",
+   "answers": [
+    "plastic"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: plastic"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"not hard; gentle to touch\"?",
+   "options": [
+    "soft",
+    "heavy",
+    "wild",
+    "sweet"
+   ],
+   "answer": 0,
+   "why": "soft = طري."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soft\" mean?",
+   "options": [
+    "شاحنة",
+    "ينتج / محاصيل",
+    "طري / ناعم",
+    "وصفات"
+   ],
+   "answer": 2,
+   "why": "soft = طري / ناعم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"brain\" mean?",
+   "options": [
+    "مخ",
+    "حلم / يحلم",
+    "حركة",
+    "معسكر / يخيّم"
+   ],
+   "answer": 0,
+   "why": "brain = مخ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sheet\" mean?",
+   "options": [
+    "ورقة / ملاءة",
+    "طري / ناعم",
+    "كمية",
+    "حلم / يحلم"
+   ],
+   "answer": 0,
+   "why": "sheet = ورقة / ملاءة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"heavy\" mean?",
+   "options": [
+    "حلو",
+    "تقيل",
+    "أسفل / قاع",
+    "حلم / يحلم"
+   ],
+   "answer": 1,
+   "why": "heavy = تقيل"
+  }
+ ]
+}

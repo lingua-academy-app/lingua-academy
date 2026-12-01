@@ -1,0 +1,562 @@
+{
+ "id": "en-b1-u18-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 18,
+ "unit_title": "Food, money and people at work",
+ "order": 2,
+ "title": "Money, rules and services: although, despite, however",
+ "goal": "Talk about payments, rules and problems, and link opposite ideas with although, despite and however.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الفلوس والقوانين والخدمات: payments (مدفوعات)، credits (أرصدة)، charges (رسوم)، clients (عملاء)، accounts (حسابات)، taxes (ضرايب)، criminal (مجرم)، laws (قوانين)، permission (إذن)، driving (سواقة)، competition (منافسة)، argument (جدال)، claims (مطالبات)، signed (موقّع)، entries (مدخلات)، separate (منفصل)، column (عمود)، identify (يحدد)، reach (يوصل)، attack (يهجم)، figure (رقم) — وقاعدة although / despite / however.",
+ "vocab": [
+  {
+   "w": "credits",
+   "ipa": "/ˈkredɪts/",
+   "pron": "كريدِتس",
+   "pos": "noun",
+   "ar": "أرصدة / نقاط",
+   "ex": "You get credits when you finish a unit.",
+   "ex_ar": "بتاخد أرصدة لما تخلص وحدة.",
+   "use": "credits = أرصدة أو نقاط أو ساعات دراسية.",
+   "ex2": "The course costs ten credits.",
+   "ex2_ar": "الكورس بيكلف عشرة أرصدة.",
+   "rel": "points (نقاط) · balance (رصيد)"
+  },
+  {
+   "w": "criminal",
+   "ipa": "/ˈkrɪmɪnl/",
+   "pron": "كريمِنَل",
+   "pos": "noun / adjective",
+   "ar": "مجرم / جنائي",
+   "ex": "The police caught the criminal quickly.",
+   "ex_ar": "الشرطة مسكت المجرم بسرعة.",
+   "use": "criminal = مجرم أو جنائي. crime = جريمة.",
+   "ex2": "Stealing is a criminal act.",
+   "ex2_ar": "السرقة عمل جنائي.",
+   "rel": "offender (مجرم) · guilty (مذنب)",
+   "ant": "innocent (بريء)"
+  },
+  {
+   "w": "laws",
+   "ipa": "/lɔːz/",
+   "pron": "لوز",
+   "pos": "noun",
+   "ar": "قوانين",
+   "ex": "The new laws protect workers.",
+   "ex_ar": "القوانين الجديدة بتحمي العمال.",
+   "use": "laws = قوانين (جمع law). legal = قانوني.",
+   "ex2": "Every country has different laws.",
+   "ex2_ar": "كل بلد عندها قوانين مختلفة.",
+   "rel": "rules (قواعد) · regulations (لوائح)"
+  },
+  {
+   "w": "permission",
+   "ipa": "/pərˈmɪʃn/",
+   "pron": "پِرميشِن",
+   "pos": "noun",
+   "ar": "إذن",
+   "ex": "You need permission to use the photos.",
+   "ex_ar": "محتاج إذن تستخدم الصور.",
+   "use": "permission = إذن. permit = يسمح.",
+   "ex2": "She asked for permission to leave early.",
+   "ex2_ar": "طلبت إذن تمشي بدري.",
+   "rel": "approval (موافقة) · consent (موافقة)",
+   "ant": "refusal (رفض)"
+  },
+  {
+   "w": "driving",
+   "ipa": "/ˈdraɪvɪŋ/",
+   "pron": "درايڤينج",
+   "pos": "noun",
+   "ar": "السواقة",
+   "ex": "Driving in the city takes time.",
+   "ex_ar": "السواقة في المدينة بتاخد وقت.",
+   "use": "driving = السواقة. drive = يسوق. driver = سواق.",
+   "ex2": "He passed his driving test.",
+   "ex2_ar": "نجح في اختبار السواقة.",
+   "rel": "travelling (تنقل) · motoring (قيادة)"
+  },
+  {
+   "w": "competition",
+   "ipa": "/ˌkɑːmpəˈtɪʃn/",
+   "pron": "كامپِتيشِن",
+   "pos": "noun",
+   "ar": "منافسة",
+   "ex": "There is strong competition for that job.",
+   "ex_ar": "في منافسة قوية على الوظيفة دي.",
+   "use": "competition = منافسة. compete = ينافس.",
+   "ex2": "The competition starts next week.",
+   "ex2_ar": "المنافسة بتبدأ الأسبوع الجاي.",
+   "rel": "contest (مسابقة) · rivalry (تنافس)",
+   "ant": "cooperation (تعاون)"
+  },
+  {
+   "w": "argument",
+   "ipa": "/ˈɑːrɡjumənt/",
+   "pron": "آرجيومِنت",
+   "pos": "noun",
+   "ar": "جدال / حجة",
+   "ex": "They had an argument about money.",
+   "ex_ar": "اتخانقوا في موضوع الفلوس.",
+   "use": "argument = جدال أو حجة. argue = يجادل.",
+   "ex2": "His argument was clear and simple.",
+   "ex2_ar": "حجته كانت واضحة وبسيطة.",
+   "rel": "disagreement (خلاف) · reason (سبب)",
+   "ant": "agreement (اتفاق)"
+  },
+  {
+   "w": "signed",
+   "ipa": "/saɪnd/",
+   "pron": "سايند",
+   "pos": "adjective / verb",
+   "ar": "موقّع",
+   "ex": "Send the signed form by email.",
+   "ex_ar": "ابعت الاستمارة الموقعة بالإيميل.",
+   "use": "signed = موقّع. sign = يوقّع.",
+   "ex2": "Both sides signed the agreement.",
+   "ex2_ar": "الطرفين وقّعوا الاتفاق.",
+   "rel": "agreed (متفق عليه) · approved (معتمد)",
+   "ant": "unsigned (غير موقّع)"
+  },
+  {
+   "w": "separate",
+   "ipa": "/ˈsepərət/",
+   "pron": "سيپِرَت",
+   "pos": "adjective / verb",
+   "ar": "منفصل / يفصل",
+   "ex": "Keep the two accounts separate.",
+   "ex_ar": "خلي الحسابين منفصلين.",
+   "use": "separate = منفصل (صفة) أو يفصل (فعل).",
+   "ex2": "Separate the files into two folders.",
+   "ex2_ar": "افصل الملفات في فولدرين.",
+   "rel": "different (مختلف) · apart (منفصل)",
+   "ant": "together (مع بعض)"
+  },
+  {
+   "w": "column",
+   "ipa": "/ˈkɑːləm/",
+   "pron": "كولِم",
+   "pos": "noun",
+   "ar": "عمود",
+   "ex": "Write the numbers in the second column.",
+   "ex_ar": "اكتب الأرقام في العمود التاني.",
+   "use": "column = عمود في جدول أو في جريدة.",
+   "ex2": "The price column is empty.",
+   "ex2_ar": "عمود السعر فاضي.",
+   "rel": "row (صف) · line (سطر)"
+  },
+  {
+   "w": "identify",
+   "ipa": "/aɪˈdentɪfaɪ/",
+   "pron": "آيدينتيفاي",
+   "pos": "verb",
+   "ar": "يتعرف على / يحدد",
+   "ex": "Can you identify the mistake in this line?",
+   "ex_ar": "تقدر تحدد الغلط في السطر ده؟",
+   "use": "identify = يتعرف على أو يحدد. identity = هوية.",
+   "ex2": "The app identifies your weak words.",
+   "ex2_ar": "التطبيق بيحدد كلماتك الضعيفة.",
+   "rel": "recognize (يتعرف) · find (يجد)"
+  },
+  {
+   "w": "reach",
+   "ipa": "/riːtʃ/",
+   "pron": "ريتش",
+   "pos": "verb",
+   "ar": "يوصل / يمد إيده",
+   "ex": "The message will reach him today.",
+   "ex_ar": "الرسالة هتوصل له النهاردة.",
+   "use": "reach = يوصل مكان أو يمد إيده.",
+   "ex2": "I cannot reach the top shelf.",
+   "ex2_ar": "مش قادر أوصل للرف الأعلى.",
+   "rel": "arrive (يوصل) · get to (يصل إلى)"
+  },
+  {
+   "w": "attack",
+   "ipa": "/əˈtæk/",
+   "pron": "أتاك",
+   "pos": "verb / noun",
+   "ar": "يهجم",
+   "ex": "The virus attacked the old files.",
+   "ex_ar": "الفيروس هجم على الملفات القديمة.",
+   "use": "attack = يهجم أو هجوم.",
+   "ex2": "There was an attack on the server last night.",
+   "ex2_ar": "كان في هجوم على السيرفر الليلة اللي فاتت.",
+   "rel": "hit (يضرب) · strike (يهجم)",
+   "ant": "protect (يحمي)"
+  },
+  {
+   "w": "figure",
+   "ipa": "/ˈfɪɡjər/",
+   "pron": "فيگيَر",
+   "pos": "noun / verb",
+   "ar": "رقم / يكتشف",
+   "ex": "The figures in the report are wrong.",
+   "ex_ar": "الأرقام في التقرير غلط.",
+   "use": "figure = رقم أو شكل. figure out = يكتشف/يفهم.",
+   "ex2": "I cannot figure out this rule.",
+   "ex2_ar": "مش قادر أفهم القاعدة دي.",
+   "rel": "number (رقم) · work out (يحل)"
+  },
+  {
+   "w": "payments",
+   "ipa": "/ˈpeɪmənts/",
+   "pron": "پيمِنتس",
+   "pos": "noun",
+   "ar": "مدفوعات",
+   "ex": "The app sends reminders for payments.",
+   "ex_ar": "التطبيق بيبعت تنبيهات للمدفوعات.",
+   "use": "payments = مدفوعات (جمع payment). pay = يدفع.",
+   "ex2": "Monthly payments are easier for students.",
+   "ex2_ar": "المدفوعات الشهرية أسهل للطلبة.",
+   "rel": "fees (رسوم) · charges (رسوم)"
+  },
+  {
+   "w": "charges",
+   "ipa": "/ˈtʃɑːrdʒɪz/",
+   "pron": "تشارجِز",
+   "pos": "noun / verb",
+   "ar": "رسوم / يتقاضى",
+   "ex": "There are no hidden charges.",
+   "ex_ar": "مفيش رسوم مخفية.",
+   "use": "charges = رسوم (اسم) أو يشحن/يتهم (فعل).",
+   "ex2": "The bank charges a small fee.",
+   "ex2_ar": "البنك بياخد رسوم صغيرة.",
+   "rel": "fees (رسوم) · costs (تكاليف)"
+  },
+  {
+   "w": "clients",
+   "ipa": "/ˈklaɪənts/",
+   "pron": "كلايِنتس",
+   "pos": "noun",
+   "ar": "عملاء",
+   "ex": "The company has clients in three countries.",
+   "ex_ar": "الشركة عندها عملاء في ثلاث بلاد.",
+   "use": "clients = عملاء (جمع client).",
+   "ex2": "He answers his clients within a day.",
+   "ex2_ar": "بيرد على عملائه خلال يوم.",
+   "rel": "customers (عملاء) · buyers (مشترين)"
+  },
+  {
+   "w": "accounts",
+   "ipa": "/əˈkaʊnts/",
+   "pron": "أكاونتس",
+   "pos": "noun",
+   "ar": "حسابات",
+   "ex": "The two accounts use the same email.",
+   "ex_ar": "الحسابين بيستخدموا نفس الإيميل.",
+   "use": "accounts = حسابات (جمع account). account for = يفسر.",
+   "ex2": "Do not share your account with anyone.",
+   "ex2_ar": "ماتشاركش حسابك مع حد.",
+   "rel": "profiles (ملفات) · records (سجلات)"
+  },
+  {
+   "w": "taxes",
+   "ipa": "/ˈtæksɪz/",
+   "pron": "تاكسِز",
+   "pos": "noun",
+   "ar": "ضرايب",
+   "ex": "The price includes all taxes.",
+   "ex_ar": "السعر شامل كل الضرايب.",
+   "use": "taxes = ضرايب (جمع tax).",
+   "ex2": "Small shops pay fewer taxes.",
+   "ex2_ar": "المحلات الصغيرة بتدفع ضرايب أقل.",
+   "rel": "fees (رسوم) · duties (رسوم جمركية)"
+  },
+  {
+   "w": "claims",
+   "ipa": "/kleɪmz/",
+   "pron": "كليمز",
+   "pos": "noun / verb",
+   "ar": "مطالبات / يدّعي",
+   "ex": "The insurance company received two claims.",
+   "ex_ar": "شركة التأمين استلمت مطالبتين.",
+   "use": "claims = مطالبات (اسم) أو يدّعي (فعل).",
+   "ex2": "He claims that the price was lower.",
+   "ex2_ar": "هو بيدّعي إن السعر كان أقل.",
+   "rel": "demands (مطالب) · says (يقول)"
+  },
+  {
+   "w": "entries",
+   "ipa": "/ˈentriz/",
+   "pron": "إنترِز",
+   "pos": "noun",
+   "ar": "مدخلات / مشاركات",
+   "ex": "The competition had over a hundred entries.",
+   "ex_ar": "المنافسة كان فيها أكتر من مية مشاركة.",
+   "use": "entries = مدخلات أو مشاركات (جمع entry).",
+   "ex2": "Check the entries in the list.",
+   "ex2_ar": "راجع المدخلات في القائمة.",
+   "rel": "records (سجلات) · submissions (مشاركات)"
+  }
+ ],
+ "grammar": {
+  "title": "Contrast linkers: although, despite, however",
+  "ar": "لما تربط فكرتين متعاكستين: although / though + جملة كاملة: Although the price is high, people buy it. despite / in spite of + اسم أو فعل بـ ing: Despite the high price, people buy it. however = لكن (في أول جملة جديدة وبعدها فاصلة): It is expensive. However, people buy it. خد بالك: مفيش despite of، و although مش بتيجي قبل اسم لوحدها.",
+  "examples": [
+   [
+    "Although the course is free, few people finish it.",
+    "برغم إن الكورس مجاني، ناس قليلة بتخلصه."
+   ],
+   [
+    "Despite the long test, she scored ninety.",
+    "برغم الاختبار الطويل، جابت تسعين."
+   ],
+   [
+    "In spite of the rain, the shop was full.",
+    "برغم المطر، المحل كان مليان."
+   ],
+   [
+    "The price is high. However, the quality is excellent.",
+    "السعر عالي. لكن الجودة ممتازة."
+   ],
+   [
+    "Although he signed the form, he did not read it.",
+    "برغم إنه وقّع الاستمارة، ماقراهاش."
+   ],
+   [
+    "Despite working all day, he finished his lesson.",
+    "برغم إنه اشتغل طول اليوم، خلص درسه."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Despite of the rain, we went out.",
+    "Despite the rain, we went out.",
+    "despite من غير of."
+   ],
+   [
+    "Although of the price, he bought it.",
+    "Although the price was high, he bought it.",
+    "although + جملة."
+   ],
+   [
+    "However the price is high, he bought it.",
+    "Although the price is high, he bought it.",
+    "however مش بتربط جملتين في جملة واحدة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The payments are late again.",
+   "ar": "المدفوعات متأخرة تاني."
+  },
+  {
+   "spk": "B",
+   "text": "Although we sent three reminders, the client did not answer.",
+   "ar": "برغم إننا بعتنا ثلاث تنبيهات، العميل ماردش."
+  },
+  {
+   "spk": "A",
+   "text": "There are extra charges on the account.",
+   "ar": "في رسوم زيادة على الحساب."
+  },
+  {
+   "spk": "B",
+   "text": "Despite the extra charges, the plan is still cheaper.",
+   "ar": "برغم الرسوم الزيادة، الخطة لسه أرخص."
+  },
+  {
+   "spk": "A",
+   "text": "Can you identify the wrong column?",
+   "ar": "تقدر تحدد العمود الغلط؟"
+  },
+  {
+   "spk": "B",
+   "text": "The figures in the last column are separate from the taxes.",
+   "ar": "الأرقام في العمود الأخير منفصلة عن الضرايب."
+  },
+  {
+   "spk": "A",
+   "text": "I signed the form, however I did not read the laws.",
+   "ar": "وقّعت الاستمارة، لكن ماقريتش القوانين."
+  },
+  {
+   "spk": "B",
+   "text": "Ask for permission before you use their photos, or they may make a claim.",
+   "ar": "اطلب إذن قبل ما تستخدم صورهم، وإلا ممكن يعملوا مطالبة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ the rain, the shop was full.",
+   "options": [
+    "Despite",
+    "Although",
+    "However",
+    "Because"
+   ],
+   "answer": 0,
+   "why": "despite + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the course is free, few people finish it.",
+   "options": [
+    "Although",
+    "Despite",
+    "However",
+    "In spite"
+   ],
+   "answer": 0,
+   "why": "although + جملة."
+  },
+  {
+   "type": "mcq",
+   "q": "It is expensive. ___, people buy it.",
+   "options": [
+    "However",
+    "Although",
+    "Despite",
+    "Because"
+   ],
+   "answer": 0,
+   "why": "however في أول جملة جديدة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money you must pay to the government\"?",
+   "options": [
+    "taxes",
+    "credits",
+    "entries",
+    "claims"
+   ],
+   "answer": 0,
+   "why": "taxes = ضرايب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"argument\" mean?",
+   "options": [
+    "جدال / حجة",
+    "يتعرف على / يحدد",
+    "موقّع",
+    "يهجم"
+   ],
+   "answer": 0,
+   "why": "argument = جدال / حجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"attack\" mean?",
+   "options": [
+    "حسابات",
+    "السواقة",
+    "يهجم",
+    "ضرايب"
+   ],
+   "answer": 2,
+   "why": "attack = يهجم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"permission\" mean?",
+   "options": [
+    "مجرم / جنائي",
+    "عمود",
+    "منافسة",
+    "إذن"
+   ],
+   "answer": 3,
+   "why": "permission = إذن"
+  },
+  {
+   "type": "fill",
+   "q": "You get ___ when you finish a unit.",
+   "answers": [
+    "credits"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: credits"
+  },
+  {
+   "type": "fill",
+   "q": "The police caught the ___ quickly.",
+   "answers": [
+    "criminal"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: criminal"
+  },
+  {
+   "type": "fill",
+   "q": "The new ___ protect workers.",
+   "answers": [
+    "laws"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: laws"
+  },
+  {
+   "type": "fill",
+   "q": "You need ___ to use the photos.",
+   "answers": [
+    "permission"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: permission"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"to say that something is true without proof\"?",
+   "options": [
+    "claims",
+    "charges",
+    "reaches",
+    "identifies"
+   ],
+   "answer": 0,
+   "why": "claims = يدّعي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"claims\" mean?",
+   "options": [
+    "ضرايب",
+    "مطالبات / يدّعي",
+    "قوانين",
+    "موقّع"
+   ],
+   "answer": 1,
+   "why": "claims = مطالبات / يدّعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"taxes\" mean?",
+   "options": [
+    "حسابات",
+    "عمود",
+    "ضرايب",
+    "مجرم / جنائي"
+   ],
+   "answer": 2,
+   "why": "taxes = ضرايب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"driving\" mean?",
+   "options": [
+    "يتعرف على / يحدد",
+    "السواقة",
+    "يهجم",
+    "مجرم / جنائي"
+   ],
+   "answer": 1,
+   "why": "driving = السواقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"payments\" mean?",
+   "options": [
+    "مدخلات / مشاركات",
+    "جدال / حجة",
+    "مدفوعات",
+    "حسابات"
+   ],
+   "answer": 2,
+   "why": "payments = مدفوعات"
+  }
+ ]
+}

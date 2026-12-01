@@ -1,0 +1,609 @@
+{
+ "id": "en-b1-u16-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 16,
+ "unit_title": "Problems, things and comparisons",
+ "order": 1,
+ "title": "Mistakes and regrets: third conditional",
+ "goal": "Talk about past mistakes and what would have been different, using the third conditional.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الأخطاء اللي حصلت واللي كان ممكن يحصل: confuse (يلخبط)، clue (دليل)، reject (يرفض)، immediate (فوري)، latest (الأحدث)، originally (في الأصل)، prepared (مستعد)، rare (نادر)، reality (الواقع)، odd (غريب)، stuff (حاجات)، various (مختلف)، ahead (قدام)، due (مستحق)، ought (يجب)، within (خلال)، though (برغم إن)، whether (إذا كان)، error (غلط)، sense (معنى)، cause (يسبب)، effect (تأثير)، matter (يهم)، evidence (دليل) — وقاعدة التالت الشرطي.",
+ "vocab": [
+  {
+   "w": "error",
+   "ipa": "/ˈerər/",
+   "pron": "إيرَر",
+   "pos": "noun",
+   "ar": "غلط / خطأ",
+   "ex": "There is an error in the third line.",
+   "ex_ar": "في غلط في السطر التالت.",
+   "use": "error = غلط، أكتر رسمي من mistake.",
+   "ex2": "The system reported an error message.",
+   "ex2_ar": "النظام طلع رسالة خطأ.",
+   "rel": "mistake (غلطة) · fault (عيب)",
+   "ant": "correction (تصحيح)"
+  },
+  {
+   "w": "sense",
+   "ipa": "/sens/",
+   "pron": "سينس",
+   "pos": "noun",
+   "ar": "معنى / إحساس",
+   "ex": "This sentence does not make sense.",
+   "ex_ar": "الجملة دي مالهاش معنى.",
+   "use": "sense = معنى أو إحساس. make sense = يكون مفهوم.",
+   "ex2": "She has a good sense of humour.",
+   "ex2_ar": "عندها حس فكاهة حلو.",
+   "rel": "meaning (معنى) · feeling (إحساس)"
+  },
+  {
+   "w": "cause",
+   "ipa": "/kɔːz/",
+   "pron": "كوز",
+   "pos": "verb / noun",
+   "ar": "يسبب / سبب",
+   "ex": "Loud noise can cause headaches.",
+   "ex_ar": "الدوشة العالية ممكن تسبب صداع.",
+   "use": "cause = يسبب أو السبب. cause of = سبب حاجة.",
+   "ex2": "The cause of the error was a missing file.",
+   "ex2_ar": "سبب الغلط كان ملف ناقص.",
+   "rel": "reason (سبب) · lead to (يؤدي لـ)",
+   "ant": "result (نتيجة)"
+  },
+  {
+   "w": "effect",
+   "ipa": "/ɪˈfekt/",
+   "pron": "إفيكت",
+   "pos": "noun",
+   "ar": "تأثير / أثر",
+   "ex": "Sleep has a big effect on memory.",
+   "ex_ar": "النوم له تأثير كبير على الذاكرة.",
+   "use": "effect = تأثير (اسم). affect = يأثر (فعل).",
+   "ex2": "The new rule had no effect on us.",
+   "ex2_ar": "القاعدة الجديدة مالهاش تأثير علينا.",
+   "rel": "result (نتيجة) · impact (تأثير)",
+   "ant": "cause (سبب)"
+  },
+  {
+   "w": "matter",
+   "ipa": "/ˈmætər/",
+   "pron": "ماتَر",
+   "pos": "verb / noun",
+   "ar": "يهم / مسألة",
+   "ex": "It does not matter if you are late.",
+   "ex_ar": "مش مهم لو اتأخرت.",
+   "use": "matter = يهم (فعل) أو مسألة (اسم).",
+   "ex2": "This is a private matter.",
+   "ex2_ar": "دي مسألة شخصية.",
+   "rel": "be important (يكون مهم) · issue (مسألة)"
+  },
+  {
+   "w": "evidence",
+   "ipa": "/ˈevɪdəns/",
+   "pron": "إڤيدِنس",
+   "pos": "noun",
+   "ar": "دليل",
+   "ex": "There is no evidence that the file was deleted.",
+   "ex_ar": "مفيش دليل إن الملف اتمسح.",
+   "use": "evidence = دليل يثبت حاجة (غير معدود).",
+   "ex2": "The teacher asked for evidence of practice.",
+   "ex2_ar": "المدرس طلب دليل على التدريب.",
+   "rel": "proof (دليل) · sign (علامة)"
+  },
+  {
+   "w": "confuse",
+   "ipa": "/kənˈfjuːz/",
+   "pron": "كَنفيوز",
+   "pos": "verb",
+   "ar": "يلخبط",
+   "ex": "Long instructions confuse new students.",
+   "ex_ar": "التعليمات الطويلة بتلخبط الطلبة الجداد.",
+   "use": "confuse = يلخبط حد. confused = متلخبط. confusing = ملخبط.",
+   "ex2": "Do not confuse \"effect\" with \"affect\".",
+   "ex2_ar": "ماتلخبطش بين effect و affect.",
+   "rel": "mix up (يلخبط) · puzzle (يحير)",
+   "ant": "clarify (يوضح)"
+  },
+  {
+   "w": "clue",
+   "ipa": "/kluː/",
+   "pron": "كلو",
+   "pos": "noun",
+   "ar": "دليل / خيط",
+   "ex": "The teacher gave us a clue about the answer.",
+   "ex_ar": "المدرس أدانا دليل عن الإجابة.",
+   "use": "clue = دليل صغير يساعدك تحل. have no clue = ماعنديش فكرة.",
+   "ex2": "I have no clue where my keys are.",
+   "ex2_ar": "ماعنديش فكرة مفاتيحي فين.",
+   "rel": "hint (تلميح) · sign (علامة)"
+  },
+  {
+   "w": "reject",
+   "ipa": "/rɪˈdʒekt/",
+   "pron": "ريجيكت",
+   "pos": "verb",
+   "ar": "يرفض",
+   "ex": "The company rejected my application.",
+   "ex_ar": "الشركة رفضت طلبي.",
+   "use": "reject = يرفض طلب أو فكرة. rejection = رفض.",
+   "ex2": "She rejected the offer politely.",
+   "ex2_ar": "رفضت العرض بأدب.",
+   "rel": "refuse (يرفض) · decline (يرفض)",
+   "ant": "accept (يقبل)"
+  },
+  {
+   "w": "immediate",
+   "ipa": "/ɪˈmiːdiət/",
+   "pron": "إميديّت",
+   "pos": "adjective",
+   "ar": "فوري",
+   "ex": "We need an immediate answer.",
+   "ex_ar": "محتاجين إجابة فورية.",
+   "use": "immediate = فوري، من غير تأخير. immediately = فورًا.",
+   "ex2": "The medicine had an immediate effect.",
+   "ex2_ar": "الدوا كان له تأثير فوري.",
+   "rel": "instant (فوري) · quick (سريع)",
+   "ant": "delayed (متأخر)"
+  },
+  {
+   "w": "latest",
+   "ipa": "/ˈleɪtɪst/",
+   "pron": "ليتِست",
+   "pos": "adjective",
+   "ar": "الأحدث",
+   "ex": "Have you seen the latest version of the file?",
+   "ex_ar": "شوفت أحدث نسخة من الملف؟",
+   "use": "latest = الأحدث. last = الأخير في الترتيب.",
+   "ex2": "The latest news surprised everyone.",
+   "ex2_ar": "أحدث الأخبار فاجأت الكل.",
+   "rel": "newest (الأجدد) · most recent (الأحدث)",
+   "ant": "oldest (الأقدم)"
+  },
+  {
+   "w": "originally",
+   "ipa": "/əˈrɪdʒənəli/",
+   "pron": "أوريجِنَلي",
+   "pos": "adverb",
+   "ar": "في الأصل",
+   "ex": "The word originally meant something different.",
+   "ex_ar": "الكلمة في الأصل كان معناها حاجة تانية.",
+   "use": "originally = في الأصل. original = أصلي.",
+   "ex2": "The building was originally a school.",
+   "ex2_ar": "المبنى كان في الأصل مدرسة.",
+   "rel": "at first (في الأول) · initially (في البداية)",
+   "ant": "finally (في الآخر)"
+  },
+  {
+   "w": "prepared",
+   "ipa": "/prɪˈperd/",
+   "pron": "پريپيرد",
+   "pos": "adjective",
+   "ar": "مستعد / مجهز",
+   "ex": "I was not prepared for such a hard test.",
+   "ex_ar": "ماكنتش مستعد لاختبار صعب كده.",
+   "use": "prepared = مستعد أو مجهز. prepare for = يستعد لـ.",
+   "ex2": "The meal was prepared in ten minutes.",
+   "ex2_ar": "الأكل اتجهز في عشر دقايق.",
+   "rel": "ready (جاهز) · set (مستعد)",
+   "ant": "unprepared (غير مستعد)"
+  },
+  {
+   "w": "rare",
+   "ipa": "/rer/",
+   "pron": "رير",
+   "pos": "adjective",
+   "ar": "نادر",
+   "ex": "It is rare to see snow in Cairo.",
+   "ex_ar": "من النادر تشوف تلج في القاهرة.",
+   "use": "rare = نادر. rarely = نادرًا.",
+   "ex2": "He has a rare copy of the book.",
+   "ex2_ar": "عنده نسخة نادرة من الكتاب.",
+   "rel": "unusual (غير عادي) · uncommon (نادر)",
+   "ant": "common (شائع)"
+  },
+  {
+   "w": "reality",
+   "ipa": "/riˈæləti/",
+   "pron": "ريالِتي",
+   "pos": "noun",
+   "ar": "الواقع",
+   "ex": "In reality, the exam was easier than we expected.",
+   "ex_ar": "في الواقع، الاختبار كان أسهل مما توقعنا.",
+   "use": "reality = الواقع. real = حقيقي. realize = يدرك.",
+   "ex2": "The plan looks good, but reality is different.",
+   "ex2_ar": "الخطة شكلها حلو، لكن الواقع مختلف.",
+   "rel": "fact (حقيقة) · truth (حقيقة)",
+   "ant": "dream (حلم)"
+  },
+  {
+   "w": "odd",
+   "ipa": "/ɑːd/",
+   "pron": "أود",
+   "pos": "adjective",
+   "ar": "غريب",
+   "ex": "That is an odd way to spell the word.",
+   "ex_ar": "دي طريقة غريبة في كتابة الكلمة.",
+   "use": "odd = غريب أو فردي (رقم).",
+   "ex2": "It is odd that he never answered.",
+   "ex2_ar": "غريب إنه ماردش أبدًا.",
+   "rel": "strange (غريب) · unusual (غير عادي)",
+   "ant": "normal (عادي)"
+  },
+  {
+   "w": "stuff",
+   "ipa": "/stʌf/",
+   "pron": "ستَف",
+   "pos": "noun",
+   "ar": "حاجات",
+   "ex": "Put your stuff on the desk, please.",
+   "ex_ar": "حط حاجاتك على المكتب، لو سمحت.",
+   "use": "stuff = حاجات (غير معدود، غير رسمي).",
+   "ex2": "I have a lot of stuff to finish today.",
+   "ex2_ar": "عندي حاجات كتير أخلصها النهاردة.",
+   "rel": "things (حاجات) · belongings (أغراض)"
+  },
+  {
+   "w": "various",
+   "ipa": "/ˈveriəs/",
+   "pron": "ڤيريَس",
+   "pos": "adjective",
+   "ar": "مختلف / متعدد",
+   "ex": "Students gave various answers to the question.",
+   "ex_ar": "الطلبة أدوا إجابات مختلفة للسؤال.",
+   "use": "various = كذا نوع مختلف. variety = تنوع.",
+   "ex2": "The shop sells various kinds of tea.",
+   "ex2_ar": "المحل بيبيع أنواع مختلفة من الشاي.",
+   "rel": "different (مختلف) · several (عدة)",
+   "ant": "identical (متطابق)"
+  },
+  {
+   "w": "ahead",
+   "ipa": "/əˈhed/",
+   "pron": "أهيد",
+   "pos": "adverb",
+   "ar": "قدام / للأمام",
+   "ex": "The road ahead is closed.",
+   "ex_ar": "الطريق اللي قدام مقفول.",
+   "use": "ahead = قدام أو قبل. ahead of = قبل (الموعد).",
+   "ex2": "We finished the work ahead of time.",
+   "ex2_ar": "خلصنا الشغل قبل الموعد.",
+   "rel": "forward (للأمام) · before (قبل)",
+   "ant": "behind (ورا)"
+  },
+  {
+   "w": "due",
+   "ipa": "/duː/",
+   "pron": "دو",
+   "pos": "adjective",
+   "ar": "مستحق / متوقع",
+   "ex": "The report is due on Monday.",
+   "ex_ar": "التقرير مطلوب يوم الاثنين.",
+   "use": "be due = مستحق في موعد. due to = بسبب.",
+   "ex2": "The train is due at six o'clock.",
+   "ex2_ar": "القطار متوقع الساعة ستة.",
+   "rel": "expected (متوقع) · payable (مستحق)"
+  },
+  {
+   "w": "ought",
+   "ipa": "/ɔːt/",
+   "pron": "أوت",
+   "pos": "verb",
+   "ar": "يجب / يُفترض",
+   "ex": "You ought to check your answers again.",
+   "ex_ar": "يجب تراجع إجاباتك تاني.",
+   "use": "ought to + مصدر = يجب أو يُفترض، زي should.",
+   "ex2": "We ought to leave before the traffic.",
+   "ex2_ar": "يجب نمشي قبل الزحمة.",
+   "rel": "should (يجب) · must (لازم)"
+  },
+  {
+   "w": "within",
+   "ipa": "/wɪˈðɪn/",
+   "pron": "وِذِن",
+   "pos": "preposition",
+   "ar": "خلال / في حدود",
+   "ex": "Please reply within two days.",
+   "ex_ar": "لو سمحت رد خلال يومين.",
+   "use": "within = خلال فترة أو في حدود مسافة.",
+   "ex2": "There are three shops within a kilometre.",
+   "ex2_ar": "في ثلاث محلات في حدود كيلومتر.",
+   "rel": "inside (جوه) · in (في)",
+   "ant": "outside (برا)"
+  },
+  {
+   "w": "though",
+   "ipa": "/ðoʊ/",
+   "pron": "ذو",
+   "pos": "conjunction / adverb",
+   "ar": "برغم إن / لكن",
+   "ex": "Though the test was long, I finished it.",
+   "ex_ar": "برغم إن الاختبار كان طويل، خلصته.",
+   "use": "though = برغم إن (في الأول) أو لكن (في الآخر، غير رسمي).",
+   "ex2": "It is expensive. It is good, though.",
+   "ex2_ar": "غالي. لكنه كويس.",
+   "rel": "although (برغم إن) · however (لكن)"
+  },
+  {
+   "w": "whether",
+   "ipa": "/ˈweðər/",
+   "pron": "ويذَر",
+   "pos": "conjunction",
+   "ar": "إذا كان",
+   "ex": "I do not know whether he will come.",
+   "ex_ar": "مش عارف إذا كان هيجي ولا لأ.",
+   "use": "whether = إذا كان... ولا. whether or not = في كل الحالات.",
+   "ex2": "Whether you like it or not, the rule is the rule.",
+   "ex2_ar": "سواء عجبك أو لأ، القاعدة هي القاعدة.",
+   "rel": "if (لو) · if not (أو لا)"
+  }
+ ],
+ "grammar": {
+  "title": "Third conditional: if I had known...",
+  "ar": "التالت الشرطي بيتكلم عن الماضي اللي مش ممكن يتغير: if + had + التصريف التالت , would have + التصريف التالت. مثال: If I had known, I would have come. يعني: ماكنتش أعرف، فمجيتش. النفي: If I had not seen it, I would not have believed it. تقدر تستخدم could have / might have بدل would have: If I had studied, I could have passed.",
+  "examples": [
+   [
+    "If I had checked the file, I would have seen the error.",
+    "لو كنت راجعت الملف، كنت شوفت الغلط."
+   ],
+   [
+    "If she had known about the test, she would have prepared.",
+    "لو كانت عرفت بالاختبار، كانت استعدت."
+   ],
+   [
+    "I would not have said that if I had understood the question.",
+    "ماكنتش قلت كده لو كنت فهمت السؤال."
+   ],
+   [
+    "If we had left earlier, we could have caught the train.",
+    "لو كنا مشينا بدري، كان ممكن نلحق القطار."
+   ],
+   [
+    "If he had read the instructions, he might not have made that mistake.",
+    "لو كان قرا التعليمات، ممكن ماكنش عمل الغلطة دي."
+   ],
+   [
+    "Nobody would have noticed the problem if you had not reported it.",
+    "محدش كان هيلاحظ المشكلة لو ماكنتش بلغت عنها."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If I would have known, I would have come.",
+    "If I had known, I would have come.",
+    "في الشرط بنستخدم had مش would have."
+   ],
+   [
+    "If I had known, I would come.",
+    "If I had known, I would have come.",
+    "النتيجة: would have + التصريف التالت."
+   ],
+   [
+    "If I had knew, I would have told you.",
+    "If I had known, I would have told you.",
+    "بعد had بنستخدم التصريف التالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you see the error in the report?",
+   "ar": "شوفت الغلط في التقرير؟"
+  },
+  {
+   "spk": "B",
+   "text": "No. If I had seen it, I would have told you immediately.",
+   "ar": "لأ. لو كنت شوفته، كنت قلتلك فورًا."
+  },
+  {
+   "spk": "A",
+   "text": "It does not matter now. The latest version is ready.",
+   "ar": "مش مهم دلوقتي. أحدث نسخة جاهزة."
+  },
+  {
+   "spk": "B",
+   "text": "I am not prepared to send it without evidence.",
+   "ar": "أنا مش مستعد أبعته من غير دليل."
+  },
+  {
+   "spk": "A",
+   "text": "That is an odd answer. What do you mean?",
+   "ar": "دي إجابة غريبة. تقصد إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I have no clue whether the numbers are right.",
+   "ar": "ماعنديش فكرة إذا كانت الأرقام صح ولا لأ."
+  },
+  {
+   "spk": "A",
+   "text": "If we had used the older file, the cause would have been clear.",
+   "ar": "لو كنا استخدمنا الملف الأقدم، السبب كان بان."
+  },
+  {
+   "spk": "B",
+   "text": "True. In reality, various small things caused the problem.",
+   "ar": "صح. في الواقع، حاجات صغيرة مختلفة سببت المشكلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If I ___ known, I would have come.",
+   "options": [
+    "had",
+    "have",
+    "would have",
+    "has"
+   ],
+   "answer": 0,
+   "why": "التالت الشرطي: if + had + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "If she had studied, she ___ passed.",
+   "options": [
+    "would have",
+    "would",
+    "will have",
+    "had"
+   ],
+   "answer": 0,
+   "why": "النتيجة: would have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a fact that shows something is true\"?",
+   "options": [
+    "evidence",
+    "error",
+    "stuff",
+    "clue"
+   ],
+   "answer": 0,
+   "why": "evidence = دليل."
+  },
+  {
+   "type": "mcq",
+   "q": "This sentence does not make ___.",
+   "options": [
+    "sense",
+    "matter",
+    "effect",
+    "cause"
+   ],
+   "answer": 0,
+   "why": "make sense = يكون مفهوم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"matter\" mean?",
+   "options": [
+    "في الأصل",
+    "يهم / مسألة",
+    "معنى / إحساس",
+    "يلخبط"
+   ],
+   "answer": 1,
+   "why": "matter = يهم / مسألة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reject\" mean?",
+   "options": [
+    "يرفض",
+    "في الأصل",
+    "نادر",
+    "خلال / في حدود"
+   ],
+   "answer": 0,
+   "why": "reject = يرفض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"effect\" mean?",
+   "options": [
+    "نادر",
+    "في الأصل",
+    "تأثير / أثر",
+    "الأحدث"
+   ],
+   "answer": 2,
+   "why": "effect = تأثير / أثر"
+  },
+  {
+   "type": "fill",
+   "q": "There is an ___ in the third line.",
+   "answers": [
+    "error"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: error"
+  },
+  {
+   "type": "fill",
+   "q": "This sentence does not make ___.",
+   "answers": [
+    "sense"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: sense"
+  },
+  {
+   "type": "fill",
+   "q": "Loud noise can ___ headaches.",
+   "answers": [
+    "cause"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: cause"
+  },
+  {
+   "type": "fill",
+   "q": "Sleep has a big ___ on memory.",
+   "answers": [
+    "effect"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: effect"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"not common\"?",
+   "options": [
+    "rare",
+    "odd",
+    "various",
+    "latest"
+   ],
+   "answer": 0,
+   "why": "rare = نادر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ahead\" mean?",
+   "options": [
+    "قدام / للأمام",
+    "غلط / خطأ",
+    "إذا كان",
+    "تأثير / أثر"
+   ],
+   "answer": 0,
+   "why": "ahead = قدام / للأمام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rare\" mean?",
+   "options": [
+    "نادر",
+    "مستحق / متوقع",
+    "مستعد / مجهز",
+    "مختلف / متعدد"
+   ],
+   "answer": 0,
+   "why": "rare = نادر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stuff\" mean?",
+   "options": [
+    "دليل / خيط",
+    "نادر",
+    "حاجات",
+    "برغم إن / لكن"
+   ],
+   "answer": 2,
+   "why": "stuff = حاجات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"various\" mean?",
+   "options": [
+    "يهم / مسألة",
+    "مختلف / متعدد",
+    "غلط / خطأ",
+    "في الأصل"
+   ],
+   "answer": 1,
+   "why": "various = مختلف / متعدد"
+  }
+ ]
+}

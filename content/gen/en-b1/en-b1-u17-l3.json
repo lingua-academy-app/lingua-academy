@@ -1,0 +1,578 @@
+{
+ "id": "en-b1-u17-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 17,
+ "unit_title": "Habits, choices and change",
+ "order": 3,
+ "title": "Everyday reactions: so do I and neither do I",
+ "goal": "React to other people and agree or disagree with short answers.",
+ "explain_ar": "الدرس ده بيعلمك تتفاعل وترد على الناس بجمل قصيرة: response (رد)، immediately (فورًا)، exactly (بالظبط)، nearly (تقريبًا)، clearly (بوضوح)، helpful (مفيد)، appear (يظهر)، seem (يبدو)، thinking (تفكير)، thoughts (أفكار)، suggestions (اقتراحات)، decisions (قرارات)، expression (تعبير)، speech (كلام/خطاب)، chance (فرصة)، goal (هدف)، attention (انتباه)، connect (يربط)، touch (يلمس)، protect (يحمي)، reduce (يقلل)، prevent (يمنع) — وقاعدة so do I / neither do I.",
+ "vocab": [
+  {
+   "w": "response",
+   "ipa": "/rɪˈspɑːns/",
+   "pron": "ريسبانس",
+   "pos": "noun",
+   "ar": "رد / استجابة",
+   "ex": "I sent a message and got no response.",
+   "ex_ar": "بعتت رسالة ومارجعش رد.",
+   "use": "response = رد. respond = يرد. in response to = ردًا على.",
+   "ex2": "Her response to the question was clear.",
+   "ex2_ar": "ردها على السؤال كان واضح.",
+   "rel": "reply (رد) · answer (إجابة)"
+  },
+  {
+   "w": "immediately",
+   "ipa": "/ɪˈmiːdiətli/",
+   "pron": "إميديّتلي",
+   "pos": "adverb",
+   "ar": "فورًا",
+   "ex": "He answered immediately.",
+   "ex_ar": "هو رد فورًا.",
+   "use": "immediately = فورًا، من غير انتظار.",
+   "ex2": "Call me immediately if the app stops.",
+   "ex2_ar": "كلمني فورًا لو التطبيق وقف.",
+   "rel": "at once (فورًا) · right away (حالًا)",
+   "ant": "later (بعدين)"
+  },
+  {
+   "w": "exactly",
+   "ipa": "/ɪɡˈzæktli/",
+   "pron": "إجزاكتلي",
+   "pos": "adverb",
+   "ar": "بالظبط",
+   "ex": "That is exactly what I meant.",
+   "ex_ar": "ده بالظبط اللي قصدته.",
+   "use": "exactly = بالظبط. exact = دقيق.",
+   "ex2": "The lesson starts at exactly eight.",
+   "ex2_ar": "الدرس بيبدأ الساعة تمانية بالظبط.",
+   "rel": "precisely (بالضبط)",
+   "ant": "roughly (تقريبًا)"
+  },
+  {
+   "w": "nearly",
+   "ipa": "/ˈnɪrli/",
+   "pron": "نيرلي",
+   "pos": "adverb",
+   "ar": "تقريبًا",
+   "ex": "I nearly forgot the test.",
+   "ex_ar": "تقريبًا نسيت الاختبار.",
+   "use": "nearly = تقريبًا. not nearly = مش قريب من.",
+   "ex2": "Nearly all the students passed.",
+   "ex2_ar": "تقريبًا كل الطلبة نجحوا.",
+   "rel": "almost (تقريبًا) · about (حوالي)",
+   "ant": "exactly (بالظبط)"
+  },
+  {
+   "w": "clearly",
+   "ipa": "/ˈklɪrli/",
+   "pron": "كليـرلي",
+   "pos": "adverb",
+   "ar": "بوضوح",
+   "ex": "Please speak clearly.",
+   "ex_ar": "اتكلم بوضوح لو سمحت.",
+   "use": "clearly = بوضوح. clear = واضح.",
+   "ex2": "The instructions clearly say \"no phones\".",
+   "ex2_ar": "التعليمات بتقول بوضوح \"ممنوع الموبايل\".",
+   "rel": "plainly (بوضوح)",
+   "ant": "vaguely (بغموض)"
+  },
+  {
+   "w": "helpful",
+   "ipa": "/ˈhelpfl/",
+   "pron": "هيلپفُل",
+   "pos": "adjective",
+   "ar": "مفيد",
+   "ex": "Your notes were very helpful.",
+   "ex_ar": "ملاحظاتك كانت مفيدة جدًا.",
+   "use": "helpful = مفيد أو بيساعد. help = يساعد.",
+   "ex2": "The teacher gave me helpful advice.",
+   "ex2_ar": "المدرس أداني نصيحة مفيدة.",
+   "rel": "useful (مفيد) · kind (طيب)",
+   "ant": "useless (غير مفيد)"
+  },
+  {
+   "w": "appear",
+   "ipa": "/əˈpɪr/",
+   "pron": "أپير",
+   "pos": "verb",
+   "ar": "يظهر / يبدو",
+   "ex": "A message appeared on the screen.",
+   "ex_ar": "رسالة ظهرت على الشاشة.",
+   "use": "appear = يظهر أو يبدو. appearance = مظهر.",
+   "ex2": "He appears to be tired today.",
+   "ex2_ar": "شكله تعبان النهاردة.",
+   "rel": "show up (يظهر) · seem (يبدو)",
+   "ant": "disappear (يختفي)"
+  },
+  {
+   "w": "seem",
+   "ipa": "/siːm/",
+   "pron": "سيم",
+   "pos": "verb",
+   "ar": "يبدو",
+   "ex": "The test seems easier than last time.",
+   "ex_ar": "الاختبار شكله أسهل من المرة اللي فاتت.",
+   "use": "seem = يبدو. seem to be = يبدو إنه.",
+   "ex2": "She seems happy with her score.",
+   "ex2_ar": "شكلها مبسوطة بدرجتها.",
+   "rel": "appear (يبدو) · look (يبدو)"
+  },
+  {
+   "w": "thinking",
+   "ipa": "/ˈθɪŋkɪŋ/",
+   "pron": "ثينكينج",
+   "pos": "noun",
+   "ar": "تفكير",
+   "ex": "Clear thinking needs a quiet place.",
+   "ex_ar": "التفكير الواضح محتاج مكان هادي.",
+   "use": "thinking = تفكير. think = يفكر.",
+   "ex2": "His thinking changed after the discussion.",
+   "ex2_ar": "تفكيره اتغير بعد المناقشة.",
+   "rel": "reasoning (تفكير) · thought (فكرة)"
+  },
+  {
+   "w": "thoughts",
+   "ipa": "/θɔːts/",
+   "pron": "ثوتس",
+   "pos": "noun",
+   "ar": "أفكار",
+   "ex": "Write your thoughts about the lesson.",
+   "ex_ar": "اكتب أفكارك عن الدرس.",
+   "use": "thoughts = أفكار (جمع thought).",
+   "ex2": "I shared my thoughts with the group.",
+   "ex2_ar": "شاركت أفكاري مع المجموعة.",
+   "rel": "ideas (أفكار) · opinions (آراء)"
+  },
+  {
+   "w": "suggestions",
+   "ipa": "/səɡˈdʒestʃənz/",
+   "pron": "سَجدجيشِنز",
+   "pos": "noun",
+   "ar": "اقتراحات",
+   "ex": "Send your suggestions to the teacher.",
+   "ex_ar": "ابعت اقتراحاتك للمدرس.",
+   "use": "suggestions = اقتراحات (جمع suggestion). suggest = يقترح.",
+   "ex2": "Her suggestions made the lesson better.",
+   "ex2_ar": "اقتراحاتها خلت الدرس أحسن.",
+   "rel": "ideas (أفكار) · advice (نصيحة)"
+  },
+  {
+   "w": "decisions",
+   "ipa": "/dɪˈsɪʒnz/",
+   "pron": "ديسيجِنز",
+   "pos": "noun",
+   "ar": "قرارات",
+   "ex": "Good decisions need good information.",
+   "ex_ar": "القرارات الحلوة محتاجة معلومات حلوة.",
+   "use": "decisions = قرارات (جمع decision). decide = يقرر.",
+   "ex2": "The team made two important decisions.",
+   "ex2_ar": "الفريق خد قرارين مهمين.",
+   "rel": "choices (اختيارات) · plans (خطط)"
+  },
+  {
+   "w": "expression",
+   "ipa": "/ɪkˈspreʃn/",
+   "pron": "إكسپريشِن",
+   "pos": "noun",
+   "ar": "تعبير",
+   "ex": "\"Break the ice\" is a common expression.",
+   "ex_ar": "\"Break the ice\" تعبير شائع.",
+   "use": "expression = تعبير أو تعبير الوش.",
+   "ex2": "His expression showed that he was surprised.",
+   "ex2_ar": "تعبير وشه بيّن إنه اتفاجئ.",
+   "rel": "phrase (عبارة) · look (نظرة)"
+  },
+  {
+   "w": "speech",
+   "ipa": "/spiːtʃ/",
+   "pron": "سپيتش",
+   "pos": "noun",
+   "ar": "كلام / خطاب",
+   "ex": "Her speech was short and clear.",
+   "ex_ar": "خطابها كان قصير وواضح.",
+   "use": "speech = كلام أو خطاب. part of speech = نوع الكلمة.",
+   "ex2": "Learning English speech sounds takes practice.",
+   "ex2_ar": "تعلم أصوات الإنجليزي محتاج تدريب.",
+   "rel": "talk (حديث) · address (خطاب)"
+  },
+  {
+   "w": "chance",
+   "ipa": "/tʃæns/",
+   "pron": "تشانس",
+   "pos": "noun",
+   "ar": "فرصة",
+   "ex": "This is your chance to practise speaking.",
+   "ex_ar": "دي فرصتك تتدرب على الكلام.",
+   "use": "chance = فرصة أو احتمال. by chance = بالصدفة.",
+   "ex2": "There is a chance the test will be cancelled.",
+   "ex2_ar": "في احتمال إن الاختبار يتلغي.",
+   "rel": "opportunity (فرصة) · possibility (احتمال)"
+  },
+  {
+   "w": "goal",
+   "ipa": "/ɡoʊl/",
+   "pron": "جول",
+   "pos": "noun",
+   "ar": "هدف",
+   "ex": "My goal is to finish B1 this month.",
+   "ex_ar": "هدفي أخلص B1 الشهر ده.",
+   "use": "goal = هدف أو جون في كورة.",
+   "ex2": "Set a small goal every week.",
+   "ex2_ar": "حدد هدف صغير كل أسبوع.",
+   "rel": "aim (هدف) · target (هدف)"
+  },
+  {
+   "w": "attention",
+   "ipa": "/əˈtenʃn/",
+   "pron": "أتِنشِن",
+   "pos": "noun",
+   "ar": "انتباه",
+   "ex": "Pay attention to the word order.",
+   "ex_ar": "خد بالك من ترتيب الكلمات.",
+   "use": "attention = انتباه. pay attention to = يهتم بـ.",
+   "ex2": "The lesson holds your attention for twenty minutes.",
+   "ex2_ar": "الدرس بيشد انتباهك عشرين دقيقة.",
+   "rel": "focus (تركيز) · care (اهتمام)"
+  },
+  {
+   "w": "connect",
+   "ipa": "/kəˈnekt/",
+   "pron": "كَنيكت",
+   "pos": "verb",
+   "ar": "يربط / يتصل",
+   "ex": "Connect the two ideas in one sentence.",
+   "ex_ar": "اربط الفكرتين في جملة واحدة.",
+   "use": "connect = يربط أو يتصل. connection = اتصال.",
+   "ex2": "The app connects to the internet.",
+   "ex2_ar": "التطبيق بيتصل بالإنترنت.",
+   "rel": "join (يصل) · link (يربط)",
+   "ant": "separate (يفصل)"
+  },
+  {
+   "w": "touch",
+   "ipa": "/tʌtʃ/",
+   "pron": "تَتش",
+   "pos": "verb / noun",
+   "ar": "يلمس",
+   "ex": "Do not touch the screen with wet hands.",
+   "ex_ar": "ماتلمسش الشاشة بإيد مبلولة.",
+   "use": "touch = يلمس أو يتواصل. get in touch = يتواصل.",
+   "ex2": "I will get in touch with you tomorrow.",
+   "ex2_ar": "هتواصل معاك بكرة.",
+   "rel": "feel (يحس) · contact (يتواصل)"
+  },
+  {
+   "w": "protect",
+   "ipa": "/prəˈtekt/",
+   "pron": "پرِتيكت",
+   "pos": "verb",
+   "ar": "يحمي",
+   "ex": "Save a copy to protect your work.",
+   "ex_ar": "احفظ نسخة تحمي شغلك.",
+   "use": "protect = يحمي. protection = حماية.",
+   "ex2": "The rule protects new students.",
+   "ex2_ar": "القاعدة بتحمي الطلبة الجداد.",
+   "rel": "defend (يدافع) · guard (يحرس)",
+   "ant": "attack (يهاجم)"
+  },
+  {
+   "w": "reduce",
+   "ipa": "/rɪˈduːs/",
+   "pron": "ريدوس",
+   "pos": "verb",
+   "ar": "يقلل",
+   "ex": "Reduce the noise while you study.",
+   "ex_ar": "قلل الدوشة وقت المذاكرة.",
+   "use": "reduce = يقلل. reduction = تقليل.",
+   "ex2": "The new method reduced my mistakes.",
+   "ex2_ar": "الطريقة الجديدة قللت أخطائي.",
+   "rel": "cut (يقلل) · lower (ينزل)",
+   "ant": "increase (يزيد)"
+  },
+  {
+   "w": "prevent",
+   "ipa": "/prɪˈvent/",
+   "pron": "پرِيڤينت",
+   "pos": "verb",
+   "ar": "يمنع",
+   "ex": "A short review prevents many mistakes.",
+   "ex_ar": "مراجعة قصيرة بتمنع أخطاء كتير.",
+   "use": "prevent = يمنع من حصول حاجة. prevent somebody from doing.",
+   "ex2": "The rain prevented us from going out.",
+   "ex2_ar": "المطر منعنا نخرج.",
+   "rel": "stop (يوقف) · block (يمنع)",
+   "ant": "allow (يسمح)"
+  }
+ ],
+ "grammar": {
+  "title": "Short agreements: so do I, neither do I",
+  "ar": "لما توافق حد بجملة قصيرة: لو الجملة مثبتة نستخدم so + الفعل المساعد + الفاعل: I like coffee. → So do I. لو منفية: neither + الفعل المساعد + الفاعل: I do not like tea. → Neither do I. الفعل المساعد بيتحدد من زمن الجملة: am/is/are, do/does/did, have/has, will, can. أمثلة: I am tired. → So am I. She cannot swim. → Neither can I. كمان: \"Me too\" و\"Me neither\" غير رسمي.",
+  "examples": [
+   [
+    "I enjoy listening to the audio. — So do I.",
+    "أنا بحب أسمع الصوت. — وأنا كمان."
+   ],
+   [
+    "I am not used to studying late. — Neither am I.",
+    "أنا مش متعود أذاكر متأخر. — وأنا كمان."
+   ],
+   [
+    "She has finished unit three. — So have I.",
+    "هي خلصت الوحدة تلاتة. — وأنا كمان."
+   ],
+   [
+    "I did not understand the rule. — Neither did I.",
+    "أنا مافهمتش القاعدة. — وأنا كمان."
+   ],
+   [
+    "We can study together. — So can I.",
+    "نقدر نذاكر مع بعض. — وأنا كمان أقدر."
+   ],
+   [
+    "He will not take the test today. — Neither will I.",
+    "هو مش هيدخل الاختبار النهاردة. — وأنا كمان."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I like it. — So I do.",
+    "I like it. — So do I.",
+    "الترتيب: so + مساعد + فاعل."
+   ],
+   [
+    "I am not tired. — So am not I.",
+    "I am not tired. — Neither am I.",
+    "النفي: neither."
+   ],
+   [
+    "She can swim. — So she can.",
+    "She can swim. — So can she.",
+    "المساعد قبل الفاعل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I sent a request and got no response.",
+   "ar": "بعتت طلب ومارجعش رد."
+  },
+  {
+   "spk": "B",
+   "text": "Neither did I. The support team seems slow.",
+   "ar": "وأنا كمان. فريق الدعم شكله بطيء."
+  },
+  {
+   "spk": "A",
+   "text": "Their suggestions were helpful, though.",
+   "ar": "اقتراحاتهم كانت مفيدة، برغم كده."
+  },
+  {
+   "spk": "B",
+   "text": "So were mine. They replied immediately to my second message.",
+   "ar": "وأنا كمان. ردوا فورًا على رسالتي التانية."
+  },
+  {
+   "spk": "A",
+   "text": "My goal is to reduce my mistakes in speech.",
+   "ar": "هدفي أقلل أخطائي في الكلام."
+  },
+  {
+   "spk": "B",
+   "text": "So is mine. Attention to word order prevents many of them.",
+   "ar": "وأنا كمان. الانتباه لترتيب الكلمات بيمنع كتير منها."
+  },
+  {
+   "spk": "A",
+   "text": "I am not used to this expression.",
+   "ar": "أنا مش متعود على التعبير ده."
+  },
+  {
+   "spk": "B",
+   "text": "Neither am I, but it appears in the dialogue. Let us connect it to the rule.",
+   "ar": "وأنا كمان، لكنه بيظهر في المحادثة. خلينا نربطه بالقاعدة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I like coffee. — ___ do I.",
+   "options": [
+    "So",
+    "Neither",
+    "Either",
+    "Too"
+   ],
+   "answer": 0,
+   "why": "جملة مثبتة: so do I."
+  },
+  {
+   "type": "mcq",
+   "q": "I am not tired. — ___ am I.",
+   "options": [
+    "Neither",
+    "So",
+    "Either",
+    "None"
+   ],
+   "answer": 0,
+   "why": "جملة منفية: neither am I."
+  },
+  {
+   "type": "mcq",
+   "q": "She has finished. — So ___ I.",
+   "options": [
+    "have",
+    "has",
+    "do",
+    "am"
+   ],
+   "answer": 0,
+   "why": "have مع I."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a chance to do something\"?",
+   "options": [
+    "chance",
+    "goal",
+    "response",
+    "speech"
+   ],
+   "answer": 0,
+   "why": "chance = فرصة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"thoughts\" mean?",
+   "options": [
+    "أفكار",
+    "فرصة",
+    "مفيد",
+    "يبدو"
+   ],
+   "answer": 0,
+   "why": "thoughts = أفكار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"thinking\" mean?",
+   "options": [
+    "تفكير",
+    "مفيد",
+    "كلام / خطاب",
+    "يقلل"
+   ],
+   "answer": 0,
+   "why": "thinking = تفكير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appear\" mean?",
+   "options": [
+    "تقريبًا",
+    "رد / استجابة",
+    "يظهر / يبدو",
+    "تعبير"
+   ],
+   "answer": 2,
+   "why": "appear = يظهر / يبدو"
+  },
+  {
+   "type": "fill",
+   "q": "I sent a message and got no ___.",
+   "answers": [
+    "response"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: response"
+  },
+  {
+   "type": "fill",
+   "q": "He answered ___.",
+   "answers": [
+    "immediately"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: immediately"
+  },
+  {
+   "type": "fill",
+   "q": "That is ___ what I meant.",
+   "answers": [
+    "exactly"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: exactly"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ forgot the test.",
+   "answers": [
+    "nearly"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: nearly"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which verb means \"to make something smaller in amount\"?",
+   "options": [
+    "reduce",
+    "prevent",
+    "protect",
+    "connect"
+   ],
+   "answer": 0,
+   "why": "reduce = يقلل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"seem\" mean?",
+   "options": [
+    "يبدو",
+    "كلام / خطاب",
+    "أفكار",
+    "انتباه"
+   ],
+   "answer": 0,
+   "why": "seem = يبدو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"suggestions\" mean?",
+   "options": [
+    "يقلل",
+    "اقتراحات",
+    "قرارات",
+    "يحمي"
+   ],
+   "answer": 1,
+   "why": "suggestions = اقتراحات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"expression\" mean?",
+   "options": [
+    "بوضوح",
+    "تعبير",
+    "يقلل",
+    "انتباه"
+   ],
+   "answer": 1,
+   "why": "expression = تعبير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chance\" mean?",
+   "options": [
+    "قرارات",
+    "يبدو",
+    "فرصة",
+    "يربط / يتصل"
+   ],
+   "answer": 2,
+   "why": "chance = فرصة"
+  }
+ ]
+}

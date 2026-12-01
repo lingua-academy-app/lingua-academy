@@ -1,0 +1,587 @@
+{
+ "id": "en-b1-u17-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 17,
+ "unit_title": "Habits, choices and change",
+ "order": 2,
+ "title": "Choices and options: both, either and neither",
+ "goal": "Talk about choices, offers and equipment, using both ... and, either ... or, neither ... nor.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الاختيارات والعروض: options (خيارات)، choice (اختيار)، either (أي واحد من الاتنين)، none (ولا واحد)، several (عدة)، methods (طرق)، strategy (استراتيجية)، structure (هيكل)، standards (معايير)، benefits (فوائد)، supplies (مستلزمات)، deals (عروض)، sellers (بائعين)، offers (عروض/يقدم)، request (طلب)، files (ملفات)، records (سجلات)، applications (تطبيقات/طلبات)، document (مستند)، printer (طابعة)، equipment (معدات)، button (زرار)، cart (سلة) — وقاعدة both / either / neither.",
+ "vocab": [
+  {
+   "w": "options",
+   "ipa": "/ˈɑːpʃnz/",
+   "pron": "أوپشِنز",
+   "pos": "noun",
+   "ar": "خيارات",
+   "ex": "The app gives you several options.",
+   "ex_ar": "التطبيق بيديك كذا خيار.",
+   "use": "options = خيارات (جمع option).",
+   "ex2": "What are my options if I fail the test?",
+   "ex2_ar": "إيه خياراتي لو رسبت في الاختبار؟",
+   "rel": "choices (اختيارات) · alternatives (بدائل)"
+  },
+  {
+   "w": "choice",
+   "ipa": "/tʃɔɪs/",
+   "pron": "تشويس",
+   "pos": "noun",
+   "ar": "اختيار",
+   "ex": "You have a choice between two levels.",
+   "ex_ar": "عندك اختيار بين مستويين.",
+   "use": "choice = اختيار. choose = يختار.",
+   "ex2": "Taking the test early was a good choice.",
+   "ex2_ar": "إنك تدخل الاختبار بدري كان اختيار حلو.",
+   "rel": "option (خيار) · decision (قرار)"
+  },
+  {
+   "w": "either",
+   "ipa": "/ˈiːðər/",
+   "pron": "إيذَر",
+   "pos": "conjunction / pronoun",
+   "ar": "أي واحد من الاتنين",
+   "ex": "You can study either in the morning or at night.",
+   "ex_ar": "تقدر تذاكر يا إما الصبح يا بالليل.",
+   "use": "either ... or = يا إما. either of = أي واحد من الاتنين.",
+   "ex2": "Either answer is correct.",
+   "ex2_ar": "أي إجابة من الاتنين صح.",
+   "rel": "one or the other (واحد من الاتنين)",
+   "ant": "neither (ولا واحد)"
+  },
+  {
+   "w": "none",
+   "ipa": "/nʌn/",
+   "pron": "نَن",
+   "pos": "pronoun",
+   "ar": "ولا واحد",
+   "ex": "None of the answers was correct.",
+   "ex_ar": "ولا إجابة كانت صح.",
+   "use": "none = ولا واحد (لأكثر من شيئين). none of + اسم.",
+   "ex2": "I asked three students, and none knew the word.",
+   "ex2_ar": "سألت ثلاث طلبة، ومحدش عرف الكلمة.",
+   "rel": "not any (مفيش ولا)",
+   "ant": "all (الكل)"
+  },
+  {
+   "w": "several",
+   "ipa": "/ˈsevrəl/",
+   "pron": "سيڤرَل",
+   "pos": "determiner",
+   "ar": "عدة",
+   "ex": "I have several grammar books.",
+   "ex_ar": "عندي عدة كتب قواعد.",
+   "use": "several = عدة (أكتر من اثنين، أقل من كتير).",
+   "ex2": "Several students asked the same question.",
+   "ex2_ar": "عدة طلبة سألوا نفس السؤال.",
+   "rel": "a few (بعض) · various (مختلف)",
+   "ant": "one (واحد)"
+  },
+  {
+   "w": "methods",
+   "ipa": "/ˈmeθədz/",
+   "pron": "ميثِدز",
+   "pos": "noun",
+   "ar": "طرق",
+   "ex": "These methods make learning faster.",
+   "ex_ar": "الطرق دي بتخلي التعلم أسرع.",
+   "use": "methods = طرق (جمع method).",
+   "ex2": "The teacher uses different methods in class.",
+   "ex2_ar": "المدرس بيستخدم طرق مختلفة في الفصل.",
+   "rel": "ways (طرق) · techniques (أساليب)"
+  },
+  {
+   "w": "strategy",
+   "ipa": "/ˈstrætədʒi/",
+   "pron": "ستراتِجي",
+   "pos": "noun",
+   "ar": "استراتيجية / خطة",
+   "ex": "My strategy is ten minutes of listening a day.",
+   "ex_ar": "استراتيجيتي عشر دقايق استماع في اليوم.",
+   "use": "strategy = خطة طويلة المدى. strategic = استراتيجي.",
+   "ex2": "The company changed its marketing strategy.",
+   "ex2_ar": "الشركة غيرت استراتيجية التسويق.",
+   "rel": "plan (خطة) · method (طريقة)"
+  },
+  {
+   "w": "structure",
+   "ipa": "/ˈstrʌktʃər/",
+   "pron": "سترَكچَر",
+   "pos": "noun",
+   "ar": "هيكل / بنية",
+   "ex": "The structure of the lesson is simple.",
+   "ex_ar": "بنية الدرس بسيطة.",
+   "use": "structure = هيكل أو بنية. structured = منظم.",
+   "ex2": "Every unit has the same structure.",
+   "ex2_ar": "كل وحدة ليها نفس الهيكل.",
+   "rel": "form (شكل) · design (تصميم)"
+  },
+  {
+   "w": "benefits",
+   "ipa": "/ˈbenɪfɪts/",
+   "pron": "بينِفيتس",
+   "pos": "noun",
+   "ar": "فوائد",
+   "ex": "The benefits of daily practice are clear.",
+   "ex_ar": "فوائد التدريب اليومي واضحة.",
+   "use": "benefits = فوائد (جمع benefit). benefit from = يستفيد من.",
+   "ex2": "You will benefit from reading every day.",
+   "ex2_ar": "هتستفيد من القراية كل يوم.",
+   "rel": "advantages (مزايا)",
+   "ant": "problems (مشاكل)"
+  },
+  {
+   "w": "deals",
+   "ipa": "/diːlz/",
+   "pron": "ديلز",
+   "pos": "noun",
+   "ar": "عروض / صفقات",
+   "ex": "The shop has good deals this week.",
+   "ex_ar": "المحل عنده عروض حلوة الأسبوع ده.",
+   "use": "deals = عروض أو صفقات (جمع deal). deal with = يتعامل مع.",
+   "ex2": "I found a deal on a yearly plan.",
+   "ex2_ar": "لقيت عرض على خطة سنوية.",
+   "rel": "offers (عروض) · bargains (صفقات)"
+  },
+  {
+   "w": "offers",
+   "ipa": "/ˈɔːfərz/",
+   "pron": "أوفَرز",
+   "pos": "noun / verb",
+   "ar": "عروض / يقدم",
+   "ex": "The course offers audio and tests.",
+   "ex_ar": "الكورس بيقدم صوت واختبارات.",
+   "use": "offers = عروض (اسم) أو يقدم (فعل).",
+   "ex2": "She offered to help me with grammar.",
+   "ex2_ar": "هي عرضت تساعدني في القواعد.",
+   "rel": "gives (يعطي) · proposes (يقترح)",
+   "ant": "refuses (يرفض)"
+  },
+  {
+   "w": "request",
+   "ipa": "/rɪˈkwest/",
+   "pron": "ريكويست",
+   "pos": "noun / verb",
+   "ar": "طلب",
+   "ex": "I sent a request for a new password.",
+   "ex_ar": "بعتت طلب لكلمة سر جديدة.",
+   "use": "request = طلب (أكثر رسمية من ask). request something.",
+   "ex2": "They requested more time for the test.",
+   "ex2_ar": "طلبوا وقت أكتر للاختبار.",
+   "rel": "ask (يطلب) · application (طلب)"
+  },
+  {
+   "w": "records",
+   "ipa": "/ˈrekərdz/",
+   "pron": "ريكَوردز",
+   "pos": "noun",
+   "ar": "سجلات",
+   "ex": "The app keeps records of your progress.",
+   "ex_ar": "التطبيق بيحفظ سجلات تقدمك.",
+   "use": "records = سجلات (جمع record). record = يسجل.",
+   "ex2": "School records show his improvement.",
+   "ex2_ar": "سجلات المدرسة بتبين تحسنه.",
+   "rel": "files (ملفات) · notes (ملاحظات)"
+  },
+  {
+   "w": "document",
+   "ipa": "/ˈdɑːkjumənt/",
+   "pron": "دوكيومِنت",
+   "pos": "noun",
+   "ar": "مستند",
+   "ex": "Save the document before you close it.",
+   "ex_ar": "احفظ المستند قبل ما تقفله.",
+   "use": "document = مستند. documentation = توثيق.",
+   "ex2": "The document explains the exam rules.",
+   "ex2_ar": "المستند بيشرح قواعد الاختبار.",
+   "rel": "file (ملف) · paper (ورقة)"
+  },
+  {
+   "w": "printer",
+   "ipa": "/ˈprɪntər/",
+   "pron": "پرينتَر",
+   "pos": "noun",
+   "ar": "طابعة",
+   "ex": "The printer is out of paper.",
+   "ex_ar": "الطابعة مافيهاش ورق.",
+   "use": "printer = طابعة. print = يطبع.",
+   "ex2": "I need a printer for the test papers.",
+   "ex2_ar": "محتاج طابعة لأوراق الاختبار.",
+   "rel": "machine (ماكينة) · copier (ناسخة)"
+  },
+  {
+   "w": "equipment",
+   "ipa": "/ɪˈkwɪpmənt/",
+   "pron": "إكوِپمِنت",
+   "pos": "noun",
+   "ar": "معدات",
+   "ex": "The classroom has new equipment.",
+   "ex_ar": "الفصل فيه معدات جديدة.",
+   "use": "equipment = معدات (غير معدود).",
+   "ex2": "You need good equipment for listening.",
+   "ex2_ar": "محتاج معدات كويسة للاستماع.",
+   "rel": "tools (أدوات) · supplies (مستلزمات)"
+  },
+  {
+   "w": "button",
+   "ipa": "/ˈbʌtn/",
+   "pron": "بَتِن",
+   "pos": "noun",
+   "ar": "زرار",
+   "ex": "Press the green button to start.",
+   "ex_ar": "اضغط الزرار الأخضر عشان تبدأ.",
+   "use": "button = زرار أو زر.",
+   "ex2": "Which button saves the file?",
+   "ex2_ar": "أنهي زرار بيحفظ الملف؟",
+   "rel": "switch (مفتاح) · control (زر تحكم)"
+  },
+  {
+   "w": "standards",
+   "ipa": "/ˈstændərdz/",
+   "pron": "ستاندَردز",
+   "pos": "noun",
+   "ar": "معايير",
+   "ex": "The school has high standards for teachers.",
+   "ex_ar": "المدرسة عندها معايير عالية للمدرسين.",
+   "use": "standards = معايير (جمع standard).",
+   "ex2": "The new lessons meet our standards.",
+   "ex2_ar": "الدروس الجديدة بتحقق معاييرنا.",
+   "rel": "levels (مستويات) · rules (قواعد)"
+  },
+  {
+   "w": "supplies",
+   "ipa": "/səˈplaɪz/",
+   "pron": "سَپلايز",
+   "pos": "noun",
+   "ar": "مستلزمات / إمدادات",
+   "ex": "We bought supplies for the classroom.",
+   "ex_ar": "اشترينا مستلزمات للفصل.",
+   "use": "supplies = مستلزمات أو إمدادات. supply = يمد.",
+   "ex2": "The office supplies arrived on Monday.",
+   "ex2_ar": "مستلزمات المكتب وصلت الاثنين.",
+   "rel": "materials (مواد) · stock (مخزون)"
+  },
+  {
+   "w": "sellers",
+   "ipa": "/ˈselərz/",
+   "pron": "سيلَرز",
+   "pos": "noun",
+   "ar": "بائعين",
+   "ex": "Several sellers offer the same book.",
+   "ex_ar": "عدة بائعين بيقدموا نفس الكتاب.",
+   "use": "sellers = بائعين (جمع seller). sell = يبيع.",
+   "ex2": "Check the seller before you pay.",
+   "ex2_ar": "اتأكد من البائع قبل ما تدفع.",
+   "rel": "shops (محلات) · traders (تجار)",
+   "ant": "buyers (مشترين)"
+  },
+  {
+   "w": "files",
+   "ipa": "/faɪlz/",
+   "pron": "فايلز",
+   "pos": "noun",
+   "ar": "ملفات",
+   "ex": "All the files are saved online.",
+   "ex_ar": "كل الملفات محفوظة أونلاين.",
+   "use": "files = ملفات (جمع file).",
+   "ex2": "Do not delete any of the old files.",
+   "ex2_ar": "ماتمسحش أي ملف قديم.",
+   "rel": "documents (مستندات) · records (سجلات)"
+  },
+  {
+   "w": "applications",
+   "ipa": "/ˌæplɪˈkeɪʃnz/",
+   "pron": "آپليكيشِنز",
+   "pos": "noun",
+   "ar": "تطبيقات / طلبات",
+   "ex": "Several applications help you learn words.",
+   "ex_ar": "عدة تطبيقات بتساعدك تتعلم كلمات.",
+   "use": "applications = تطبيقات أو طلبات (جمع application).",
+   "ex2": "He sent three applications for jobs.",
+   "ex2_ar": "بعت ثلاث طلبات لوظايف.",
+   "rel": "apps (تطبيقات) · requests (طلبات)"
+  },
+  {
+   "w": "cart",
+   "ipa": "/kɑːrt/",
+   "pron": "كارت",
+   "pos": "noun",
+   "ar": "عربة / سلة",
+   "ex": "The cart already has two books.",
+   "ex_ar": "السلة فيها كتابين خلاص.",
+   "use": "cart = عربة تسوق أو سلة الموقع.",
+   "ex2": "Add the course to your cart.",
+   "ex2_ar": "ضيف الكورس للسلة.",
+   "rel": "basket (سلة) · trolley (عربة)"
+  }
+ ],
+ "grammar": {
+  "title": "both ... and, either ... or, neither ... nor",
+  "ar": "both ... and = الاتنين مع بعض: Both English and Japanese are on the app. either ... or = واحد من الاتنين: You can take either the test or the review. neither ... nor = ولا ده ولا ده: Neither the book nor the notes helped. خد بالك: بعد neither ... nor الفعل بيبقى مفرد غالبًا: Neither he nor she was there. neither of + جمع: Neither of the answers is correct.",
+  "examples": [
+   [
+    "Both the lessons and the tests are free.",
+    "الدروس والاختبارات الاتنين مجانيين."
+   ],
+   [
+    "You can study either in the morning or in the evening.",
+    "تقدر تذاكر يا إما الصبح يا بالليل."
+   ],
+   [
+    "Neither the app nor the website was slow.",
+    "لا التطبيق ولا الموقع كان بطيء."
+   ],
+   [
+    "Both of my brothers study English.",
+    "أخويا الاتنين بيدرسوا إنجليزي."
+   ],
+   [
+    "Either choice is fine for me.",
+    "أي اختيار من الاتنين مناسب ليا."
+   ],
+   [
+    "Neither of the two methods worked.",
+    "ولا طريقة من الاتنين نفعت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Both English and Japanese are not easy.",
+    "Neither English nor Japanese is easy.",
+    "النفي: neither ... nor."
+   ],
+   [
+    "You can take either the test or the review or both.",
+    "You can take either the test or the review.",
+    "either ... or = واحد بس."
+   ],
+   [
+    "Neither he nor she were there.",
+    "Neither he nor she was there.",
+    "neither ... nor + فعل مفرد."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Which option do you prefer?",
+   "ar": "تفضل أنهي خيار؟"
+  },
+  {
+   "spk": "B",
+   "text": "Either the morning class or the evening one. Both are fine.",
+   "ar": "يا إما فصل الصبح يا المسائي. الاتنين مناسبين."
+  },
+  {
+   "spk": "A",
+   "text": "None of the files opened on my printer.",
+   "ar": "ولا ملف فتح على الطابعة عندي."
+  },
+  {
+   "spk": "B",
+   "text": "Send a request to support. Several people had the same problem.",
+   "ar": "ابعت طلب للدعم. عدة ناس عندهم نفس المشكلة."
+  },
+  {
+   "spk": "A",
+   "text": "The equipment in the lab is old.",
+   "ar": "المعدات في المعمل قديمة."
+  },
+  {
+   "spk": "B",
+   "text": "Neither the printer nor the speakers work well.",
+   "ar": "لا الطابعة ولا السماعات شغالة كويس."
+  },
+  {
+   "spk": "A",
+   "text": "Are there deals on the yearly plan?",
+   "ar": "في عروض على الخطة السنوية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the benefits are listed in the document.",
+   "ar": "أيوه، والفوائد مكتوبة في المستند."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ English nor Japanese is easy.",
+   "options": [
+    "Neither",
+    "Either",
+    "Both",
+    "None"
+   ],
+   "answer": 0,
+   "why": "neither ... nor."
+  },
+  {
+   "type": "mcq",
+   "q": "You can take ___ the test or the review.",
+   "options": [
+    "either",
+    "neither",
+    "both",
+    "none"
+   ],
+   "answer": 0,
+   "why": "either ... or."
+  },
+  {
+   "type": "mcq",
+   "q": "___ of the answers was correct.",
+   "options": [
+    "None",
+    "Neither",
+    "Both",
+    "Either"
+   ],
+   "answer": 0,
+   "why": "none of + جمع = ولا واحد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a plan for reaching a goal\"?",
+   "options": [
+    "strategy",
+    "supplies",
+    "cart",
+    "button"
+   ],
+   "answer": 0,
+   "why": "strategy = استراتيجية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"either\" mean?",
+   "options": [
+    "أي واحد من الاتنين",
+    "طرق",
+    "مستند",
+    "زرار"
+   ],
+   "answer": 0,
+   "why": "either = أي واحد من الاتنين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"methods\" mean?",
+   "options": [
+    "فوائد",
+    "عربة / سلة",
+    "استراتيجية / خطة",
+    "طرق"
+   ],
+   "answer": 3,
+   "why": "methods = طرق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"equipment\" mean?",
+   "options": [
+    "طابعة",
+    "معدات",
+    "عدة",
+    "اختيار"
+   ],
+   "answer": 1,
+   "why": "equipment = معدات"
+  },
+  {
+   "type": "fill",
+   "q": "The app gives you several ___.",
+   "answers": [
+    "options"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: options"
+  },
+  {
+   "type": "fill",
+   "q": "You have a ___ between two levels.",
+   "answers": [
+    "choice"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: choice"
+  },
+  {
+   "type": "fill",
+   "q": "You can study ___ in the morning or at night.",
+   "answers": [
+    "either"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: either"
+  },
+  {
+   "type": "fill",
+   "q": "___ of the answers was correct.",
+   "answers": [
+    "None"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: None"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"things you need for a task\"?",
+   "options": [
+    "equipment",
+    "standards",
+    "deals",
+    "records"
+   ],
+   "answer": 0,
+   "why": "equipment = معدات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"options\" mean?",
+   "options": [
+    "عروض / يقدم",
+    "فوائد",
+    "خيارات",
+    "طلب"
+   ],
+   "answer": 2,
+   "why": "options = خيارات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"offers\" mean?",
+   "options": [
+    "عروض / يقدم",
+    "خيارات",
+    "اختيار",
+    "طلب"
+   ],
+   "answer": 0,
+   "why": "offers = عروض / يقدم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"structure\" mean?",
+   "options": [
+    "هيكل / بنية",
+    "طابعة",
+    "اختيار",
+    "عربة / سلة"
+   ],
+   "answer": 0,
+   "why": "structure = هيكل / بنية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"files\" mean?",
+   "options": [
+    "فوائد",
+    "هيكل / بنية",
+    "بائعين",
+    "ملفات"
+   ],
+   "answer": 3,
+   "why": "files = ملفات"
+  }
+ ]
+}

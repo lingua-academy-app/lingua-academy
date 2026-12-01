@@ -1,0 +1,605 @@
+{
+ "id": "en-b1-u16-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 16,
+ "unit_title": "Problems, things and comparisons",
+ "order": 2,
+ "title": "Objects and tools: reflexive pronouns",
+ "goal": "Describe everyday objects and repairs, and say who did something using reflexive pronouns.",
+ "explain_ar": "الدرس ده بيعلمك أسماء حاجات وأدوات وإصلاحات: pipe (ماسورة)، string (خيط)، collection (مجموعة)، diamond (ماسة)، dirt (وسخ)، engineering (هندسة)، fence (سور)، flag (علم)، helicopter (هليكوبتر)، shiny (لامع)، medium (متوسط)، property (ملكية)، printing (طباعة)، operation (عملية)، ad (إعلان)، apart (منفصل)، backwards (لورا)، heavily (بشدة)، living (معيشة)، pray (يصلي)، primary (أساسي)، continuous (مستمر)، imaginary (خيالي)، ours (بتاعنا) — وقاعدة ضمائر الانعكاس.",
+ "vocab": [
+  {
+   "w": "pipe",
+   "ipa": "/paɪp/",
+   "pron": "پايپ",
+   "pos": "noun",
+   "ar": "ماسورة",
+   "ex": "The water pipe under the sink is broken.",
+   "ex_ar": "ماسورة المية تحت الحوض مكسورة.",
+   "use": "pipe = ماسورة أو أنبوب.",
+   "ex2": "They replaced the old pipes in the building.",
+   "ex2_ar": "غيروا المواسير القديمة في العمارة.",
+   "rel": "tube (أنبوب) · drain (مصرف)"
+  },
+  {
+   "w": "string",
+   "ipa": "/strɪŋ/",
+   "pron": "سترينج",
+   "pos": "noun",
+   "ar": "خيط / حبل رفيع",
+   "ex": "Tie the box with a piece of string.",
+   "ex_ar": "اربط الكرتونة بحتة خيط.",
+   "use": "string = خيط أو حبل رفيع. جمعها strings.",
+   "ex2": "The kite is held by a long string.",
+   "ex2_ar": "الطيّارة متمسكة بخيط طويل.",
+   "rel": "thread (خيط) · rope (حبل)"
+  },
+  {
+   "w": "collection",
+   "ipa": "/kəˈlekʃn/",
+   "pron": "كِليكشِن",
+   "pos": "noun",
+   "ar": "مجموعة",
+   "ex": "He has a collection of old coins.",
+   "ex_ar": "عنده مجموعة عملات قديمة.",
+   "use": "collection = مجموعة أشياء بتجمعها. collect = يجمع.",
+   "ex2": "The museum showed a collection of maps.",
+   "ex2_ar": "المتحف عرض مجموعة خرائط.",
+   "rel": "set (طقم) · group (مجموعة)"
+  },
+  {
+   "w": "diamond",
+   "ipa": "/ˈdaɪəmənd/",
+   "pron": "دايمَند",
+   "pos": "noun",
+   "ar": "ألماظة / ماسة",
+   "ex": "The ring has a small diamond.",
+   "ex_ar": "الخاتم فيه ماسة صغيرة.",
+   "use": "diamond = ماسة أو شكل ماسي.",
+   "ex2": "Diamond is one of the hardest materials.",
+   "ex2_ar": "الألماظ من أصلب المواد.",
+   "rel": "jewel (جوهرة) · gem (حجر كريم)"
+  },
+  {
+   "w": "dirt",
+   "ipa": "/dɜːrt/",
+   "pron": "ديرت",
+   "pos": "noun",
+   "ar": "وسخ / تراب",
+   "ex": "Wash the dirt off your shoes.",
+   "ex_ar": "اغسل الوسخ من على جزمك.",
+   "use": "dirt = وسخ أو تراب. dirty = وسخ.",
+   "ex2": "The children came home covered in dirt.",
+   "ex2_ar": "العيال رجعوا البيت مغطين بالتراب.",
+   "rel": "mud (طين) · dust (تراب)",
+   "ant": "cleanliness (نظافة)"
+  },
+  {
+   "w": "engineering",
+   "ipa": "/ˌendʒɪˈnɪrɪŋ/",
+   "pron": "إنجِنيرينج",
+   "pos": "noun",
+   "ar": "هندسة",
+   "ex": "She studies engineering at university.",
+   "ex_ar": "هي بتدرس هندسة في الجامعة.",
+   "use": "engineering = الهندسة. engineer = مهندس.",
+   "ex2": "The bridge is a work of engineering.",
+   "ex2_ar": "الكوبري شغل هندسي.",
+   "rel": "technology (تكنولوجيا) · design (تصميم)"
+  },
+  {
+   "w": "fence",
+   "ipa": "/fens/",
+   "pron": "فينس",
+   "pos": "noun",
+   "ar": "سور / سياج",
+   "ex": "The garden has a wooden fence.",
+   "ex_ar": "الجنينة فيها سور خشب.",
+   "use": "fence = سور خفيف حوالين مكان.",
+   "ex2": "He painted the fence last weekend.",
+   "ex2_ar": "دهن السور الويك إند اللي فات.",
+   "rel": "wall (حيطة) · barrier (حاجز)"
+  },
+  {
+   "w": "flag",
+   "ipa": "/flæɡ/",
+   "pron": "فلاگ",
+   "pos": "noun",
+   "ar": "علم / راية",
+   "ex": "The flag is red, white and black.",
+   "ex_ar": "العلم أحمر وأبيض وأسود.",
+   "use": "flag = علم بلد أو فريق.",
+   "ex2": "They raised the flag at the ceremony.",
+   "ex2_ar": "رفعوا العلم في الحفل.",
+   "rel": "banner (لافتة) · symbol (رمز)"
+  },
+  {
+   "w": "helicopter",
+   "ipa": "/ˈhelɪkɑːptər/",
+   "pron": "هيليكاپتَر",
+   "pos": "noun",
+   "ar": "هليكوبتر",
+   "ex": "A helicopter flew over the city.",
+   "ex_ar": "هليكوبتر طارت فوق المدينة.",
+   "use": "helicopter = هليكوبتر. طيرانها عمودي.",
+   "ex2": "The helicopter landed on the roof.",
+   "ex2_ar": "الهليكوبتر هبطت على السطح.",
+   "rel": "plane (طيارة) · aircraft (طايرة)"
+  },
+  {
+   "w": "shiny",
+   "ipa": "/ˈʃaɪni/",
+   "pron": "شايني",
+   "pos": "adjective",
+   "ar": "لامع",
+   "ex": "He wore shiny black shoes.",
+   "ex_ar": "لبس جزمة سودا لامعة.",
+   "use": "shiny = لامع من النضافة أو الضوء. shine = يلمع.",
+   "ex2": "The floor was clean and shiny.",
+   "ex2_ar": "الأرضية كانت نضيفة ولامعة.",
+   "rel": "bright (لامع) · polished (ملمّع)",
+   "ant": "dull (مطفي)"
+  },
+  {
+   "w": "medium",
+   "ipa": "/ˈmiːdiəm/",
+   "pron": "ميديَم",
+   "pos": "adjective / noun",
+   "ar": "متوسط",
+   "ex": "I take a medium size in shirts.",
+   "ex_ar": "بلبس مقاس متوسط في القمصان.",
+   "use": "medium = متوسط (حجم أو درجة).",
+   "ex2": "Cook it on a medium heat.",
+   "ex2_ar": "اطبخه على نار متوسطة.",
+   "rel": "average (متوسط) · middle (أوسط)",
+   "ant": "extreme (متطرف)"
+  },
+  {
+   "w": "property",
+   "ipa": "/ˈprɑːpərti/",
+   "pron": "پراپِرتي",
+   "pos": "noun",
+   "ar": "ملكية / عقار",
+   "ex": "He owns property in two cities.",
+   "ex_ar": "بيملك عقارات في مدينتين.",
+   "use": "property = ملكية أو عقار أو خاصية.",
+   "ex2": "The building is private property.",
+   "ex2_ar": "المبنى ملكية خاصة.",
+   "rel": "building (مبنى) · possession (ملكية)"
+  },
+  {
+   "w": "printing",
+   "ipa": "/ˈprɪntɪŋ/",
+   "pron": "پرينتينج",
+   "pos": "noun",
+   "ar": "طباعة",
+   "ex": "Printing the file took five minutes.",
+   "ex_ar": "طباعة الملف خدت خمس دقايق.",
+   "use": "printing = الطباعة. print = يطبع. printer = طابعة.",
+   "ex2": "The printing quality is very good.",
+   "ex2_ar": "جودة الطباعة كويسة جدًا.",
+   "rel": "publishing (نشر) · copy (نسخ)"
+  },
+  {
+   "w": "operation",
+   "ipa": "/ˌɑːpəˈreɪʃn/",
+   "pron": "أوپِريشِن",
+   "pos": "noun",
+   "ar": "عملية / تشغيل",
+   "ex": "The operation on his knee was successful.",
+   "ex_ar": "العملية في ركبته نجحت.",
+   "use": "operation = عملية جراحية أو تشغيل جهاز.",
+   "ex2": "The machine is in operation all day.",
+   "ex2_ar": "الماكينة شغالة طول اليوم.",
+   "rel": "surgery (جراحة) · process (عملية)"
+  },
+  {
+   "w": "ad",
+   "ipa": "/æd/",
+   "pron": "آد",
+   "pos": "noun",
+   "ar": "إعلان",
+   "ex": "I saw an ad for a cheap phone.",
+   "ex_ar": "شوفت إعلان عن موبايل رخيص.",
+   "use": "ad = إعلان (اختصار advertisement).",
+   "ex2": "The ad was too long and boring.",
+   "ex2_ar": "الإعلان كان طويل وممل.",
+   "rel": "advertisement (إعلان) · notice (إشعار)"
+  },
+  {
+   "w": "apart",
+   "ipa": "/əˈpɑːrt/",
+   "pron": "أپارت",
+   "pos": "adverb",
+   "ar": "منفصل / على جنب",
+   "ex": "The two houses stand a metre apart.",
+   "ex_ar": "البيتين بينهم متر.",
+   "use": "apart = منفصل أو بعيد عن بعض. apart from = غير كذا.",
+   "ex2": "Apart from the price, everything is fine.",
+   "ex2_ar": "غير السعر، كل حاجة تمام.",
+   "rel": "separately (بشكل منفصل)",
+   "ant": "together (مع بعض)"
+  },
+  {
+   "w": "backwards",
+   "ipa": "/ˈbækwərdz/",
+   "pron": "باكوُردز",
+   "pos": "adverb",
+   "ar": "لورا / بالمقلوب",
+   "ex": "He walked backwards to the door.",
+   "ex_ar": "مشي لورا لحد الباب.",
+   "use": "backwards = لورا أو بالمقلوب.",
+   "ex2": "You are reading the numbers backwards.",
+   "ex2_ar": "إنت بتقرا الأرقام بالمقلوب.",
+   "rel": "in reverse (بالمقلوب)",
+   "ant": "forwards (للأمام)"
+  },
+  {
+   "w": "heavily",
+   "ipa": "/ˈhevɪli/",
+   "pron": "هيڤِلي",
+   "pos": "adverb",
+   "ar": "بشدة / بغزارة",
+   "ex": "It rained heavily all night.",
+   "ex_ar": "نزل مطر بغزارة الليل كله.",
+   "use": "heavily = بشدة أو بكمية كبيرة. heavy = تقيل.",
+   "ex2": "He relies heavily on his notes.",
+   "ex2_ar": "بيعتمد بشدة على ملاحظاته.",
+   "rel": "strongly (بقوة) · a lot (كثيرًا)",
+   "ant": "lightly (بخفة)"
+  },
+  {
+   "w": "living",
+   "ipa": "/ˈlɪvɪŋ/",
+   "pron": "ليڤينج",
+   "pos": "noun / adjective",
+   "ar": "معيشة / حي",
+   "ex": "The cost of living is high here.",
+   "ex_ar": "تكلفة المعيشة عالية هنا.",
+   "use": "living = المعيشة أو حي (عكس dead). earn a living = يكسب قوت يومه.",
+   "ex2": "All living things need water.",
+   "ex2_ar": "كل الكائنات الحية محتاجة مية.",
+   "rel": "alive (حي) · income (دخل)",
+   "ant": "dead (ميت)"
+  },
+  {
+   "w": "pray",
+   "ipa": "/preɪ/",
+   "pron": "پري",
+   "pos": "verb",
+   "ar": "يصلي / يدعي",
+   "ex": "They pray five times a day.",
+   "ex_ar": "بيصلوا خمس مرات في اليوم.",
+   "use": "pray = يصلي أو يدعي. prayer = صلاة.",
+   "ex2": "She prayed for good results.",
+   "ex2_ar": "دعت إن النتايج تبقى حلوة.",
+   "rel": "worship (يعبد) · hope (يتمنى)"
+  },
+  {
+   "w": "primary",
+   "ipa": "/ˈpraɪmeri/",
+   "pron": "پرایمَري",
+   "pos": "adjective",
+   "ar": "أساسي / ابتدائي",
+   "ex": "Safety is our primary goal.",
+   "ex_ar": "الأمان هو هدفنا الأساسي.",
+   "use": "primary = أساسي أو ابتدائي (مدرسة).",
+   "ex2": "My primary school was near the river.",
+   "ex2_ar": "مدرستي الابتدائية كانت جنب النهر.",
+   "rel": "main (رئيسي) · basic (أساسي)",
+   "ant": "secondary (ثانوي)"
+  },
+  {
+   "w": "continuous",
+   "ipa": "/kənˈtɪnjuəs/",
+   "pron": "كِنتينيوَس",
+   "pos": "adjective",
+   "ar": "مستمر",
+   "ex": "The machine makes a continuous noise.",
+   "ex_ar": "الماكينة بتعمل صوت مستمر.",
+   "use": "continuous = مستمر من غير توقف. continue = يكمل.",
+   "ex2": "Learning a language is a continuous process.",
+   "ex2_ar": "تعلم اللغة عملية مستمرة.",
+   "rel": "constant (دائم) · steady (ثابت)",
+   "ant": "interrupted (متقطع)"
+  },
+  {
+   "w": "imaginary",
+   "ipa": "/ɪˈmædʒɪneri/",
+   "pron": "إماجِنيري",
+   "pos": "adjective",
+   "ar": "خيالي",
+   "ex": "The child has an imaginary friend.",
+   "ex_ar": "الطفل عنده صاحب خيالي.",
+   "use": "imaginary = خيالي مش حقيقي. imagine = يتخيل.",
+   "ex2": "The story happens in an imaginary city.",
+   "ex2_ar": "القصة بتحصل في مدينة خيالية.",
+   "rel": "invented (مختلق) · unreal (غير حقيقي)",
+   "ant": "real (حقيقي)"
+  },
+  {
+   "w": "ours",
+   "ipa": "/ˈaʊərz/",
+   "pron": "آوَرز",
+   "pos": "pronoun",
+   "ar": "بتاعنا",
+   "ex": "That car is ours.",
+   "ex_ar": "العربية دي بتاعتنا.",
+   "use": "ours = ملكنا، بنستغنى بيها عن اسم الملكية.",
+   "ex2": "Their flat is bigger than ours.",
+   "ex2_ar": "شقتهم أكبر من شقتنا.",
+   "rel": "our own (بتاعنا)",
+   "ant": "theirs (بتاعهم)"
+  }
+ ],
+ "grammar": {
+  "title": "Reflexive pronouns: myself, yourself, itself",
+  "ar": "ضمائر الانعكاس بترجع للفاعل نفسه: I → myself، you → yourself، he → himself، she → herself، it → itself، we → ourselves، they → themselves. بنستخدمها لما الفاعل والمفعول نفس الشخص: I hurt myself. وكمان للتأكيد: I made it myself. مع by بنعني \"لوحده\": She lives by herself. خد بالك: بعد feel, relax, concentrate بنستخدم صفة مش ضمير: I feel good (مش myself).",
+  "examples": [
+   [
+    "I cut myself while I was fixing the pipe.",
+    "جرحت نفسي وأنا بصلّح الماسورة."
+   ],
+   [
+    "He built the fence himself.",
+    "هو بنى السور بنفسه."
+   ],
+   [
+    "The machine turns itself off after an hour.",
+    "الماكينة بتطفي نفسها بعد ساعة."
+   ],
+   [
+    "We enjoyed ourselves at the exhibition.",
+    "انبسطنا في المعرض."
+   ],
+   [
+    "They painted the whole flat themselves.",
+    "هم دهنوا الشقة كلها بنفسهم."
+   ],
+   [
+    "She lives by herself in a small flat.",
+    "هي عايشة لوحدها في شقة صغيرة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I hurt me.",
+    "I hurt myself.",
+    "لما الفاعل والمفعول نفس الشخص: myself."
+   ],
+   [
+    "He built the fence by his self.",
+    "He built the fence himself.",
+    "himself كلمة واحدة."
+   ],
+   [
+    "We enjoyed ourself.",
+    "We enjoyed ourselves.",
+    "we → ourselves."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you fix the pipe yourself?",
+   "ar": "إنت صلّحت الماسورة بنفسك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I cut myself once, but it is fine now.",
+   "ar": "أيوه. جرحت نفسي مرة، لكن بقيت تمام."
+  },
+  {
+   "spk": "A",
+   "text": "The fence looks shiny and new.",
+   "ar": "السور شكله لامع وجديد."
+  },
+  {
+   "spk": "B",
+   "text": "I painted it with a medium brush.",
+   "ar": "دهنته بفرشة متوسطة."
+  },
+  {
+   "spk": "A",
+   "text": "Where did you get the diamond ring?",
+   "ar": "جبت الخاتم اللي فيه ماسة منين؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is my mother's collection. The ring is hers, not ours.",
+   "ar": "دي مجموعة أمي. الخاتم بتاعها، مش بتاعنا."
+  },
+  {
+   "spk": "A",
+   "text": "There is an ad for printing on the wall.",
+   "ar": "في إعلان عن الطباعة على الحيطة."
+  },
+  {
+   "spk": "B",
+   "text": "The owner put it there himself, apart from the others.",
+   "ar": "صاحب المكان حطّه بنفسه، منفصل عن الباقي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She made the dress ___.",
+   "options": [
+    "herself",
+    "hers",
+    "her",
+    "she"
+   ],
+   "answer": 0,
+   "why": "للتأكيد: herself."
+  },
+  {
+   "type": "mcq",
+   "q": "We enjoyed ___ at the party.",
+   "options": [
+    "ourselves",
+    "ourself",
+    "us",
+    "ours"
+   ],
+   "answer": 0,
+   "why": "we → ourselves."
+  },
+  {
+   "type": "mcq",
+   "q": "The door closed ___.",
+   "options": [
+    "itself",
+    "himself",
+    "themselves",
+    "myself"
+   ],
+   "answer": 0,
+   "why": "it → itself."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a structure around a garden\"?",
+   "options": [
+    "fence",
+    "pipe",
+    "flag",
+    "string"
+   ],
+   "answer": 0,
+   "why": "fence = سور."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"heavily\" mean?",
+   "options": [
+    "معيشة / حي",
+    "بشدة / بغزارة",
+    "طباعة",
+    "منفصل / على جنب"
+   ],
+   "answer": 1,
+   "why": "heavily = بشدة / بغزارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pray\" mean?",
+   "options": [
+    "يصلي / يدعي",
+    "خيط / حبل رفيع",
+    "بشدة / بغزارة",
+    "وسخ / تراب"
+   ],
+   "answer": 0,
+   "why": "pray = يصلي / يدعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"helicopter\" mean?",
+   "options": [
+    "هليكوبتر",
+    "ماسورة",
+    "متوسط",
+    "طباعة"
+   ],
+   "answer": 0,
+   "why": "helicopter = هليكوبتر"
+  },
+  {
+   "type": "fill",
+   "q": "The water ___ under the sink is broken.",
+   "answers": [
+    "pipe"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: pipe"
+  },
+  {
+   "type": "fill",
+   "q": "Tie the box with a piece of ___.",
+   "answers": [
+    "string"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: string"
+  },
+  {
+   "type": "fill",
+   "q": "He has a ___ of old coins.",
+   "answers": [
+    "collection"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: collection"
+  },
+  {
+   "type": "fill",
+   "q": "The ring has a small ___.",
+   "answers": [
+    "diamond"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: diamond"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"very clean and bright in appearance\"?",
+   "options": [
+    "shiny",
+    "medium",
+    "primary",
+    "imaginary"
+   ],
+   "answer": 0,
+   "why": "shiny = لامع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"operation\" mean?",
+   "options": [
+    "ألماظة / ماسة",
+    "طباعة",
+    "هليكوبتر",
+    "عملية / تشغيل"
+   ],
+   "answer": 3,
+   "why": "operation = عملية / تشغيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"engineering\" mean?",
+   "options": [
+    "منفصل / على جنب",
+    "هندسة",
+    "ماسورة",
+    "خيط / حبل رفيع"
+   ],
+   "answer": 1,
+   "why": "engineering = هندسة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pipe\" mean?",
+   "options": [
+    "مجموعة",
+    "لورا / بالمقلوب",
+    "ماسورة",
+    "طباعة"
+   ],
+   "answer": 2,
+   "why": "pipe = ماسورة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flag\" mean?",
+   "options": [
+    "علم / راية",
+    "لامع",
+    "لورا / بالمقلوب",
+    "إعلان"
+   ],
+   "answer": 0,
+   "why": "flag = علم / راية"
+  }
+ ]
+}
