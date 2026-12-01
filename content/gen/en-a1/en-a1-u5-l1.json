@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u5-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 5,
+ "unit_title": "Daily Routine",
+ "order": 1,
+ "title": "My day: the present simple (I wake up, he works)",
+ "goal": "Describe your daily routine with the present simple and say what other people do.",
+ "explain_ar": "الدرس ده عن يومك. الأفعال: wake up يصحى، get up يقوم، brush يفرش، leave يمشي، arrive يوصل، begin يبدأ، cook يطبخ، wash يغسل، go to bed ينام. الوجبات: breakfast فطار، lunch غدا، dinner عشا. وقول إنت بتعمل إيه في اليوم بالـ present simple: I wake up at six. he/she/it بنزود s: He works. She gets up early. النفي: I don't work on Friday / He doesn't work on Friday. مابنقولش He work ولا He don't.",
+ "vocab": [
+  {
+   "w": "wake up",
+   "ipa": "/weɪk ʌp/",
+   "ar": "يصحي (من النوم)",
+   "pron": "ويك أب",
+   "pos": "verb",
+   "ex": "I wake up at six every day.",
+   "ex_ar": "أنا بصحى الساعة ستة كل يوم.",
+   "rel": "get up · alarm (منبه)",
+   "use": "wake up = العين تفتح. get up = تقوم من السرير."
+  },
+  {
+   "w": "get up",
+   "ipa": "/ɡet ʌp/",
+   "ar": "يقوم من السرير",
+   "pron": "جيت أب",
+   "pos": "verb",
+   "ex": "He gets up late on Friday.",
+   "ex_ar": "هو بيقوم متأخر يوم الجمعة.",
+   "rel": "wake up · stand up",
+   "use": "بعد wake up بتيجي get up."
+  },
+  {
+   "w": "brush",
+   "ipa": "/brʌʃ/",
+   "ar": "يفرش (سنانه) / يسرّح",
+   "pron": "براش",
+   "pos": "verb",
+   "ex": "I brush my teeth after breakfast.",
+   "ex_ar": "أنا بفرش سناني بعد الفطار.",
+   "rel": "toothbrush (فرشاة) · hair",
+   "use": "brush my teeth · brush my hair."
+  },
+  {
+   "w": "shower",
+   "ipa": "/ˈʃaʊə(r)/",
+   "ar": "دش / يستحم",
+   "pron": "شاوَر",
+   "pos": "noun",
+   "ex": "I take a shower in the morning.",
+   "ex_ar": "باخد دش الصبح.",
+   "rel": "bath · soap",
+   "use": "take a shower أو have a shower."
+  },
+  {
+   "w": "breakfast",
+   "ipa": "/ˈbrekfəst/",
+   "ar": "فطار",
+   "pron": "بريكفست",
+   "pos": "noun",
+   "ex": "We have breakfast at seven.",
+   "ex_ar": "بنتفطر الساعة سبعة.",
+   "rel": "lunch · dinner · meal",
+   "use": "have breakfast مش eat breakfast في الكلام العادي."
+  },
+  {
+   "w": "lunch",
+   "ipa": "/lʌntʃ/",
+   "ar": "غدا",
+   "pron": "لانش",
+   "pos": "noun",
+   "ex": "I have lunch at work.",
+   "ex_ar": "بتغدى في الشغل.",
+   "rel": "breakfast · dinner",
+   "use": "have lunch = يتغدى."
+  },
+  {
+   "w": "dinner",
+   "ipa": "/ˈdɪnə(r)/",
+   "ar": "عشا",
+   "pron": "دينَر",
+   "pos": "noun",
+   "ex": "Dinner is at eight.",
+   "ex_ar": "العشا الساعة تمانية.",
+   "rel": "supper · meal",
+   "use": "dinner = الوجبة الرئيسية بالليل."
+  },
+  {
+   "w": "leave",
+   "ipa": "/liːv/",
+   "ar": "يسيب / يمشي",
+   "pron": "ليڤ",
+   "pos": "verb",
+   "ex": "I leave home at half past seven.",
+   "ex_ar": "بسيب البيت الساعة سبعة ونص.",
+   "rel": "arrive · go out",
+   "use": "leave home = يخرج من البيت."
+  },
+  {
+   "w": "arrive",
+   "ipa": "/əˈraɪv/",
+   "ar": "يوصل",
+   "pron": "أرايف",
+   "pos": "verb",
+   "ex": "She arrives at the office at nine.",
+   "ex_ar": "هي بتوصل المكتب الساعة تسعة.",
+   "rel": "reach · get to",
+   "use": "arrive at + مكان صغير، arrive in + مدينة."
+  },
+  {
+   "w": "begin",
+   "ipa": "/bɪˈɡɪn/",
+   "ar": "يبدأ",
+   "pron": "بِجِن",
+   "pos": "verb",
+   "ex": "My day begins at six.",
+   "ex_ar": "يومي بيبدأ الساعة ستة.",
+   "rel": "start · finish",
+   "use": "begin = start، والـ past بتاعها began."
+  },
+  {
+   "w": "homework",
+   "ipa": "/ˈhəʊmwɜːk/",
+   "ar": "واجب",
+   "pron": "هوم ويرك",
+   "pos": "noun",
+   "ex": "I do my homework after dinner.",
+   "ex_ar": "بعمل واجبي بعد العشا.",
+   "rel": "study · lesson",
+   "use": "do homework، مش make homework."
+  },
+  {
+   "w": "cook",
+   "ipa": "/kʊk/",
+   "ar": "يطبخ",
+   "pron": "كوك",
+   "pos": "verb",
+   "ex": "My mother cooks dinner every day.",
+   "ex_ar": "أمي بتطبخ العشا كل يوم.",
+   "rel": "kitchen · chef (شيف)",
+   "use": "cook (فعل) و cooker (بوتاجاز) حاجتين مختلفين."
+  },
+  {
+   "w": "wash",
+   "ipa": "/wɒʃ/",
+   "ar": "يغسل",
+   "pron": "واش",
+   "pos": "verb",
+   "ex": "I wash the dishes after lunch.",
+   "ex_ar": "بغسل المواعين بعد الغدا.",
+   "rel": "clean · dishes (مواعين)",
+   "use": "wash the dishes = يغسل المواعين."
+  },
+  {
+   "w": "tired",
+   "ipa": "/ˈtaɪəd/",
+   "ar": "تعبان",
+   "pron": "تايرد",
+   "pos": "adjective",
+   "ex": "I'm tired after work.",
+   "ex_ar": "أنا تعبان بعد الشغل.",
+   "rel": "sleepy · exhausted",
+   "use": "tired من المجهود، sleepy من النوم."
+  },
+  {
+   "w": "busy",
+   "ipa": "/ˈbɪzi/",
+   "ar": "مشغول",
+   "pron": "بيزي",
+   "pos": "adjective",
+   "ex": "He is busy in the morning.",
+   "ex_ar": "هو مشغول الصبح.",
+   "rel": "free · hard work",
+   "use": "busy = عنده شغل كتير."
+  },
+  {
+   "w": "free time",
+   "ipa": "/ˌfriː ˈtaɪm/",
+   "ar": "وقت فراغ",
+   "pron": "فري تايم",
+   "pos": "noun",
+   "ex": "I read in my free time.",
+   "ex_ar": "بقرأ في وقت فراغي.",
+   "rel": "relax · hobby (هواية)",
+   "use": "in my free time = في وقت فراغي."
+  },
+  {
+   "w": "go to bed",
+   "ipa": "/ˌɡəʊ tə ˈbed/",
+   "ar": "ينام",
+   "pron": "جو تو بيد",
+   "pos": "verb",
+   "ex": "I go to bed at eleven.",
+   "ex_ar": "بنام الساعة حداشر.",
+   "rel": "sleep · wake up",
+   "use": "go to bed = يروح ينام، مش ينام بالفعل (sleep)."
+  }
+ ],
+ "grammar": {
+  "title": "Present simple: I / you / we / they + verb, he / she / it + verb-s",
+  "ar": "الـ present simple للحاجات اللي بتعملها كل يوم أو دايماً. مع I / you / we / they الفعل بيبقى زي ما هو: I wake up at six. We have breakfast together. ومع he / she / it بنزود s أو es: He works. She watches TV. My brother goes to school. النفي: don't مع I/you/we/they، و doesn't مع he/she/it، والفعل بيرجع بدون s: He doesn't work. مش He doesn't works. السؤال: Do you work on Friday? Does she live here? أهم غلطة للمصريين: نسيان الـ s مع he/she/it، أو استخدام is مع الفعل: He is work غلط، الصح He works.",
+  "examples": [
+   [
+    "I wake up at six and get up at six fifteen.",
+    "بصحى الساعة ستة وبقوم ستة وربع."
+   ],
+   [
+    "She has breakfast with her family.",
+    "هي بتفطر مع عيلتها."
+   ],
+   [
+    "He doesn't work on Friday.",
+    "هو مش بيشتغل يوم الجمعة."
+   ],
+   [
+    "Do you study in the evening? — Yes, I do.",
+    "بتدرس بالليل؟ — أيوه."
+   ],
+   [
+    "My father cooks dinner on Sunday.",
+    "أبويا بيطبخ العشا يوم الحد."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He work in a bank.",
+    "He works in a bank.",
+    "he/she/it بتاخد s."
+   ],
+   [
+    "She don't like coffee.",
+    "She doesn't like coffee.",
+    "she بتاخد doesn't."
+   ],
+   [
+    "He doesn't works here.",
+    "He doesn't work here.",
+    "بعد doesn't الفعل بدون s."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What time do you wake up?",
+   "ar": "بتصحى الساعة كام؟"
+  },
+  {
+   "spk": "B",
+   "text": "I wake up at six, but I get up at six thirty.",
+   "ar": "بصحى ستة، بس بقوم ستة ونص."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have breakfast at home?",
+   "ar": "بتفطر في البيت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I do. I have bread and cheese.",
+   "ar": "أيوه. باخد عيش وجبنة."
+  },
+  {
+   "spk": "A",
+   "text": "And what does your brother do?",
+   "ar": "وأخوك بيعمل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "He works in a bank. He leaves home at eight.",
+   "ar": "بيشتغل في بنك. بيسيب البيت الساعة تمانية."
+  },
+  {
+   "spk": "A",
+   "text": "Does he cook dinner?",
+   "ar": "هو بيطبخ العشا؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, he doesn't. He's very tired in the evening.",
+   "ar": "لأ. بيكون تعبان جداً بالليل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My sister ___ up at seven.",
+   "options": [
+    "wake",
+    "wakes",
+    "waking",
+    "is wake"
+   ],
+   "answer": 1,
+   "why": "she = my sister، فالفعل ياخد s: wakes."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you have lunch at work?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": 0,
+   "why": "you بتاخد Do في السؤال."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ work on Friday.",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't",
+    "not"
+   ],
+   "answer": 1,
+   "why": "he = doesn't."
+  },
+  {
+   "type": "tf",
+   "q": "We say: He don't like tea.",
+   "answer": false,
+   "why": "الصح He doesn't like tea."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ the dishes after dinner. (أغسل)",
+   "answers": [
+    "wash"
+   ],
+   "why": "wash the dishes = يغسل المواعين."
+  },
+  {
+   "type": "fill",
+   "q": "She ___ dinner every evening. (بتطبخ)",
+   "answers": [
+    "cooks"
+   ],
+   "why": "she + cooks."
+  },
+  {
+   "type": "order",
+   "words": [
+    "up",
+    "I",
+    "at",
+    "wake",
+    "six"
+   ],
+   "answer": "I wake up at six",
+   "hint": "بصحى الساعة ستة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "He",
+    "goes",
+    "bed",
+    "late"
+   ],
+   "answer": "He goes to bed late",
+   "hint": "هو بينام متأخر"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بفطر الساعة سبعة وبمشي البيت تمانية",
+   "answers": [
+    "I have breakfast at seven and I leave home at eight",
+    "I have breakfast at seven and leave home at eight",
+    "I have breakfast at 7 and I leave home at 8"
+   ],
+   "why": "have breakfast + leave home في الـ present simple."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "She doesn't cook on Friday.",
+   "answers": [
+    "هي مش بتطبخ يوم الجمعة",
+    "هي ما بتطبخش يوم الجمعة",
+    "هي لا تطبخ يوم الجمعة"
+   ],
+   "why": "doesn't = مش / ما ... ش."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "My father ___ to work by bus.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "is go"
+   ],
+   "answer": 1,
+   "why": "he + goes."
+  },
+  {
+   "type": "mcq",
+   "q": "___ she study in the morning?",
+   "options": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": 1,
+   "why": "she بتاخد Does."
+  },
+  {
+   "type": "order",
+   "words": [
+    "tired",
+    "I'm",
+    "work",
+    "after"
+   ],
+   "answer": "I'm tired after work",
+   "hint": "أنا تعبان بعد الشغل"
+  },
+  {
+   "type": "order",
+   "words": [
+    "free",
+    "read",
+    "I",
+    "my",
+    "in",
+    "time"
+   ],
+   "answer": "I read in my free time",
+   "hint": "بقرأ في وقت فراغي"
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ breakfast at seven.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "is have"
+   ],
+   "answer": 1,
+   "why": "we + have."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

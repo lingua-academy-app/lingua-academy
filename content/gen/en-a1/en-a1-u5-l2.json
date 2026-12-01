@@ -1,0 +1,460 @@
+{
+ "id": "en-a1-u5-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 5,
+ "unit_title": "Daily Routine",
+ "order": 2,
+ "title": "Questions and how often: Do you...? always, usually, never",
+ "goal": "Ask and answer present simple questions and say how often you do things.",
+ "explain_ar": "الدرس ده عن السؤال وعن (كام مرة). السؤال في الـ present simple: Do you work on Friday? Does she live here? والرد القصير: Yes, I do / No, I don't / Yes, she does / No, she doesn't. وكلمات التكرار: always دايماً، usually عادةً، often غالباً، sometimes أحياناً، rarely نادراً، never أبداً. مكانها قبل الفعل الأساسي (I always drink tea) وبعد am/is/are (She is always late). وكلمات الوقت: before قبل، after بعد، until لغاية، at noon الظهر، at midnight نص الليل، once a week مرة في الأسبوع، twice a day مرتين في اليوم.",
+ "vocab": [
+  {
+   "w": "always",
+   "ipa": "/ˈɔːlweɪz/",
+   "ar": "دايماً",
+   "pron": "ألوِيز",
+   "pos": "adverb",
+   "ex": "I always drink tea in the morning.",
+   "ex_ar": "أنا دايماً بشرب شاي الصبح.",
+   "rel": "usually · never",
+   "use": "always قبل الفعل الأساسي، وبعد am/is/are."
+  },
+  {
+   "w": "usually",
+   "ipa": "/ˈjuːʒuəli/",
+   "ar": "عادةً",
+   "pron": "يوجوالي",
+   "pos": "adverb",
+   "ex": "She usually gets up at seven.",
+   "ex_ar": "هي عادةً بتقوم سبعة.",
+   "rel": "often · sometimes",
+   "use": "usually + الفعل الأساسي."
+  },
+  {
+   "w": "often",
+   "ipa": "/ˈɒfn/",
+   "ar": "كثيراً / غالباً",
+   "pron": "أوفن",
+   "pos": "adverb",
+   "ex": "We often eat fish on Friday.",
+   "ex_ar": "إحنا غالباً بناكل سمك يوم الجمعة.",
+   "rel": "sometimes · rarely",
+   "use": "often ممكن تيجي في آخر الجملة كمان."
+  },
+  {
+   "w": "sometimes",
+   "ipa": "/ˈsʌmtaɪmz/",
+   "ar": "أحياناً",
+   "pron": "سَمتايمز",
+   "pos": "adverb",
+   "ex": "Sometimes I study at night.",
+   "ex_ar": "أحياناً بدرس بالليل.",
+   "rel": "usually · never",
+   "use": "sometimes تقدر تبدأ بيها الجملة."
+  },
+  {
+   "w": "never",
+   "ipa": "/ˈnevə(r)/",
+   "ar": "أبداً / عمره ما",
+   "pron": "نيڤَر",
+   "pos": "adverb",
+   "ex": "He never drinks coffee.",
+   "ex_ar": "هو عمره ما شرب قهوة.",
+   "rel": "always · rarely",
+   "use": "never معناها نفي، فمابنحطش don't معاها."
+  },
+  {
+   "w": "rarely",
+   "ipa": "/ˈreəli/",
+   "ar": "نادراً",
+   "pron": "ريرلي",
+   "pos": "adverb",
+   "ex": "I rarely watch TV.",
+   "ex_ar": "أنا نادراً بتفرج على التلفزيون.",
+   "rel": "hardly ever · often",
+   "use": "rarely = مش كتير خالص."
+  },
+  {
+   "w": "before",
+   "ipa": "/bɪˈfɔː(r)/",
+   "ar": "قبل",
+   "pron": "بِفور",
+   "pos": "preposition",
+   "ex": "I brush my teeth before breakfast.",
+   "ex_ar": "بفرش سناني قبل الفطار.",
+   "rel": "after · until",
+   "use": "before + اسم أو فعل+ing."
+  },
+  {
+   "w": "after",
+   "ipa": "/ˈɑːftə(r)/",
+   "ar": "بعد",
+   "pron": "أفتر",
+   "pos": "preposition",
+   "ex": "We go for a walk after dinner.",
+   "ex_ar": "بنتمشى بعد العشا.",
+   "rel": "before · then",
+   "use": "after dinner = بعد العشا."
+  },
+  {
+   "w": "until",
+   "ipa": "/ənˈtɪl/",
+   "ar": "لغاية / لحد",
+   "pron": "أنتِل",
+   "pos": "preposition",
+   "ex": "I work until five.",
+   "ex_ar": "بشتغل لغاية خمسة.",
+   "rel": "till · from",
+   "use": "until و till نفس المعنى."
+  },
+  {
+   "w": "midnight",
+   "ipa": "/ˈmɪdnaɪt/",
+   "ar": "نص الليل",
+   "pron": "ميدنايت",
+   "pos": "noun",
+   "ex": "The party finishes at midnight.",
+   "ex_ar": "الحفلة بتخلص نص الليل.",
+   "rel": "noon · night",
+   "use": "at midnight = الساعة 12 بالليل."
+  },
+  {
+   "w": "noon",
+   "ipa": "/nuːn/",
+   "ar": "الظهر",
+   "pron": "نون",
+   "pos": "noun",
+   "ex": "We have lunch at noon.",
+   "ex_ar": "بنتغدى الساعة 12 الظهر.",
+   "rel": "midnight · midday",
+   "use": "at noon = الساعة 12 الضهر."
+  },
+  {
+   "w": "alarm",
+   "ipa": "/əˈlɑːm/",
+   "ar": "منبه",
+   "pron": "ألارم",
+   "pos": "noun",
+   "ex": "My alarm rings at six.",
+   "ex_ar": "المنبه بتاعي بيرن الساعة ستة.",
+   "rel": "clock · wake up",
+   "use": "set the alarm = يظبط المنبه."
+  },
+  {
+   "w": "on time",
+   "ipa": "/ɒn ˈtaɪm/",
+   "ar": "في الميعاد",
+   "pron": "أون تايم",
+   "pos": "phrase",
+   "ex": "The bus is on time today.",
+   "ex_ar": "الأتوبيس في الميعاد النهاردة.",
+   "rel": "late · early",
+   "use": "on time = في الميعاد بالظبط، in time = قبل الميعاد."
+  },
+  {
+   "w": "hurry",
+   "ipa": "/ˈhʌri/",
+   "ar": "يستعجل",
+   "pron": "هاري",
+   "pos": "verb",
+   "ex": "I hurry in the morning.",
+   "ex_ar": "بستعجل الصبح.",
+   "rel": "fast · late",
+   "use": "hurry up = استعجل."
+  },
+  {
+   "w": "once",
+   "ipa": "/wʌns/",
+   "ar": "مرة واحدة",
+   "pron": "وانس",
+   "pos": "adverb",
+   "ex": "I go to the gym once a week.",
+   "ex_ar": "بروح الجيم مرة في الأسبوع.",
+   "rel": "twice · times",
+   "use": "once a week = مرة كل أسبوع."
+  },
+  {
+   "w": "twice",
+   "ipa": "/twaɪs/",
+   "ar": "مرتين",
+   "pron": "توايس",
+   "pos": "adverb",
+   "ex": "She calls her mother twice a day.",
+   "ex_ar": "هي بتكلم أمها مرتين في اليوم.",
+   "rel": "once · three times",
+   "use": "twice a day = مرتين في اليوم."
+  },
+  {
+   "w": "every day",
+   "ipa": "/ˌevri ˈdeɪ/",
+   "ar": "كل يوم",
+   "pron": "إڤري داي",
+   "pos": "phrase",
+   "ex": "I read every day.",
+   "ex_ar": "بقرأ كل يوم.",
+   "rel": "always · daily",
+   "use": "every day (كل يوم) و everyday (عادي) مختلفين."
+  }
+ ],
+ "grammar": {
+  "title": "Present simple questions + adverbs of frequency",
+  "ar": "السؤال: Do/Does + الفاعل + الفعل الأساسي؟ Do you have breakfast at home? Does he work on Saturday? خد بالك: بعد Does الفعل بيرجع بدون s. الرد القصير: Yes, I do / No, I don't / Yes, he does / No, he doesn't. السؤال بـ What time: What time do you wake up? كلمات التكرار (always, usually, often, sometimes, rarely, never) مكانها قبل الفعل الأساسي: I usually cook at home. وبعد am/is/are: He is never late. أهم غلطتين: Never مع don't (Never I don't drink غلط)، و always بعد الفعل (I drink always tea غلط).",
+  "examples": [
+   [
+    "Do you work on Friday? — No, I don't.",
+    "بتشتغل يوم الجمعة؟ — لأ."
+   ],
+   [
+    "Does your sister study English? — Yes, she does.",
+    "أختك بتدرس إنجليزي؟ — أيوه."
+   ],
+   [
+    "I usually have lunch at two.",
+    "أنا عادةً بتغدى الساعة اتنين."
+   ],
+   [
+    "He is never late for work.",
+    "هو عمره ما بيتأخر عن الشغل."
+   ],
+   [
+    "I go to the gym twice a week.",
+    "بروح الجيم مرتين في الأسبوع."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Does he works here?",
+    "Does he work here?",
+    "بعد Does الفعل بدون s."
+   ],
+   [
+    "I drink always tea.",
+    "I always drink tea.",
+    "always قبل الفعل الأساسي."
+   ],
+   [
+    "I never don't drink coffee.",
+    "I never drink coffee.",
+    "never نفي لوحدها."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Do you always have breakfast?",
+   "ar": "إنت دايماً بتفطر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Usually, yes. Sometimes I'm late and I just drink coffee.",
+   "ar": "عادةً أيوه. أحياناً بتأخر وبشرب قهوة وبس."
+  },
+  {
+   "spk": "A",
+   "text": "What time does your day start?",
+   "ar": "يومك بيبدأ الساعة كام؟"
+  },
+  {
+   "spk": "B",
+   "text": "I leave home at eight and I work until five.",
+   "ar": "بمشي من البيت تمانية وبشتغل لغاية خمسة."
+  },
+  {
+   "spk": "A",
+   "text": "Do you study after work?",
+   "ar": "بتدرس بعد الشغل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Twice a week. I never study at midnight!",
+   "ar": "مرتين في الأسبوع. عمري ما بدرس نص الليل!"
+  },
+  {
+   "spk": "A",
+   "text": "Is the bus on time?",
+   "ar": "الأتوبيس في الميعاد؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's rarely on time, so I set my alarm early.",
+   "ar": "نادراً بيكون في الميعاد، فبظبط المنبه بدري."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ your brother work in Cairo?",
+   "options": [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": 1,
+   "why": "brother = he، فالسؤال بـ Does."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ drinks tea at night.",
+   "options": [
+    "never",
+    "doesn't never",
+    "not never",
+    "no"
+   ],
+   "answer": 0,
+   "why": "never لوحدها كافية للنفي."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ get up at six.",
+   "options": [
+    "usual",
+    "usually",
+    "usualy",
+    "used"
+   ],
+   "answer": 1,
+   "why": "usually هي الكلمة الصح."
+  },
+  {
+   "type": "tf",
+   "q": "After 'does' we add -s to the verb: Does he works?",
+   "answer": false,
+   "why": "بعد does الفعل بدون s: Does he work?"
+  },
+  {
+   "type": "fill",
+   "q": "I work ___ five every day. (لغاية)",
+   "answers": [
+    "until",
+    "till"
+   ],
+   "why": "until / till = لغاية."
+  },
+  {
+   "type": "fill",
+   "q": "My ___ rings at six. (منبه)",
+   "answers": [
+    "alarm"
+   ],
+   "why": "alarm = منبه."
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "Do",
+    "on",
+    "work",
+    "Friday"
+   ],
+   "answer": "Do you work on Friday",
+   "hint": "بتشتغل يوم الجمعة؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "always",
+    "is",
+    "She",
+    "busy"
+   ],
+   "answer": "She is always busy",
+   "hint": "هي دايماً مشغولة"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بروح الجيم مرتين في الأسبوع",
+   "answers": [
+    "I go to the gym twice a week",
+    "I go to the gym two times a week"
+   ],
+   "why": "twice a week = مرتين في الأسبوع."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Does he usually have lunch at noon?",
+   "answers": [
+    "هو عادةً بيتغدى الساعة 12 الضهر؟",
+    "هو عادة بيتغدى الظهر؟",
+    "هل هو عادة يتغدى عند الظهر؟"
+   ],
+   "why": "Does ... usually = عادةً + سؤال."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ she study in the evening?",
+   "options": [
+    "Do",
+    "Does",
+    "Is",
+    "Has"
+   ],
+   "answer": 1,
+   "why": "she + Does."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ eat meat.",
+   "options": [
+    "never",
+    "don't never",
+    "not",
+    "no never"
+   ],
+   "answer": 0,
+   "why": "never لوحدها."
+  },
+  {
+   "type": "order",
+   "words": [
+    "after",
+    "walk",
+    "We",
+    "dinner",
+    "a",
+    "for",
+    "go"
+   ],
+   "answer": "We go for a walk after dinner",
+   "hint": "بنتمشى بعد العشا"
+  },
+  {
+   "type": "order",
+   "words": [
+    "on",
+    "bus",
+    "The",
+    "is",
+    "time"
+   ],
+   "answer": "The bus is on time",
+   "hint": "الأتوبيس في الميعاد"
+  },
+  {
+   "type": "mcq",
+   "q": "I brush my teeth ___ breakfast.",
+   "options": [
+    "before",
+    "until",
+    "twice",
+    "noon"
+   ],
+   "answer": 0,
+   "why": "before = قبل."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

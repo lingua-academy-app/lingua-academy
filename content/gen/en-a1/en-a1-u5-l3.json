@@ -1,0 +1,458 @@
+{
+ "id": "en-a1-u5-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 5,
+ "unit_title": "Daily Routine",
+ "order": 3,
+ "title": "Days, months and dates: on Monday, in May",
+ "goal": "Say the days of the week, the months and the date of an appointment.",
+ "explain_ar": "أيام الأسبوع: Monday الاتنين، Tuesday الثلاث، Wednesday الأربع، Thursday الخميس، Friday الجمعة، Saturday السبت، Sunday الحد. والشهور: January لحد December. في القواعد: بنقول on مع اليوم والتاريخ (on Monday, on 5 May)، و in مع الشهر والسنة (in May, in 2026)، و at مع الساعة (at seven o'clock). والتاريخ: the fifth of May أو May the fifth. الأرقام في التاريخ بتبقى ordinal: first, second, third, fourth, fifth.",
+ "vocab": [
+  {
+   "w": "Tuesday",
+   "ipa": "/ˈtjuːzdeɪ/",
+   "ar": "الثلاث (يوم)",
+   "pron": "تيوزداي",
+   "pos": "noun",
+   "ex": "I have English class on Tuesday.",
+   "ex_ar": "عندي درس إنجليزي يوم الثلاث.",
+   "rel": "Wednesday · Thursday",
+   "use": "on Tuesday = يوم الثلاث."
+  },
+  {
+   "w": "Wednesday",
+   "ipa": "/ˈwenzdeɪ/",
+   "ar": "الأربع",
+   "pron": "ونزداي",
+   "pos": "noun",
+   "ex": "We meet on Wednesday.",
+   "ex_ar": "بنتقابل يوم الأربع.",
+   "rel": "Tuesday · Thursday",
+   "use": "نطقها وِنزداي، الـ d مش واضحة."
+  },
+  {
+   "w": "Thursday",
+   "ipa": "/ˈθɜːzdeɪ/",
+   "ar": "الخميس",
+   "pron": "ثيرزداي",
+   "pos": "noun",
+   "ex": "My weekend starts on Thursday.",
+   "ex_ar": "الويك إند بتاعي بيبدأ الخميس.",
+   "rel": "Wednesday · Friday",
+   "use": "خد بالك من نطق th."
+  },
+  {
+   "w": "Saturday",
+   "ipa": "/ˈsætədeɪ/",
+   "ar": "السبت",
+   "pron": "ساتَرداي",
+   "pos": "noun",
+   "ex": "I work on Saturday.",
+   "ex_ar": "بشتغل يوم السبت.",
+   "rel": "Sunday · weekend",
+   "use": "on Saturday / on Saturdays."
+  },
+  {
+   "w": "Sunday",
+   "ipa": "/ˈsʌndeɪ/",
+   "ar": "الحد",
+   "pron": "سَنداي",
+   "pos": "noun",
+   "ex": "Sunday is a family day for us.",
+   "ex_ar": "الحد يوم العيلة عندنا.",
+   "rel": "Saturday · weekend",
+   "use": "في مصر الأسبوع بيبدأ بالحد."
+  },
+  {
+   "w": "February",
+   "ipa": "/ˈfebruəri/",
+   "ar": "فبراير",
+   "pron": "فيبرواري",
+   "pos": "noun",
+   "ex": "My birthday is in February.",
+   "ex_ar": "عيد ميلادي في فبراير.",
+   "rel": "January · March",
+   "use": "بنكتبها February وننطقها فيبرواري."
+  },
+  {
+   "w": "April",
+   "ipa": "/ˈeɪprəl/",
+   "ar": "أبريل",
+   "pron": "إبريل",
+   "pos": "noun",
+   "ex": "The course starts in April.",
+   "ex_ar": "الكورس بيبدأ في أبريل.",
+   "rel": "March · May",
+   "use": "in April = في أبريل."
+  },
+  {
+   "w": "May",
+   "ipa": "/meɪ/",
+   "ar": "مايو",
+   "pron": "مي",
+   "pos": "noun",
+   "ex": "We travel in May.",
+   "ex_ar": "بنسافر في مايو.",
+   "rel": "April · June",
+   "use": "May كمان فعل مساعد: I may go."
+  },
+  {
+   "w": "June",
+   "ipa": "/dʒuːn/",
+   "ar": "يونيو",
+   "pron": "جون",
+   "pos": "noun",
+   "ex": "Exams are in June.",
+   "ex_ar": "الامتحانات في يونيو.",
+   "rel": "May · July",
+   "use": "in June."
+  },
+  {
+   "w": "July",
+   "ipa": "/dʒuˈlaɪ/",
+   "ar": "يوليو",
+   "pron": "جولاي",
+   "pos": "noun",
+   "ex": "It's very hot in July.",
+   "ex_ar": "الجو حر جداً في يوليو.",
+   "rel": "June · August",
+   "use": "in July."
+  },
+  {
+   "w": "August",
+   "ipa": "/ˈɔːɡəst/",
+   "ar": "أغسطس",
+   "pron": "أوجست",
+   "pos": "noun",
+   "ex": "The holiday is in August.",
+   "ex_ar": "الأجازة في أغسطس.",
+   "rel": "July · September",
+   "use": "in August."
+  },
+  {
+   "w": "September",
+   "ipa": "/sepˈtembə(r)/",
+   "ar": "سبتمبر",
+   "pron": "سبتمبر",
+   "pos": "noun",
+   "ex": "School starts in September.",
+   "ex_ar": "المدرسة بتبدأ في سبتمبر.",
+   "rel": "August · October",
+   "use": "in September."
+  },
+  {
+   "w": "October",
+   "ipa": "/ɒkˈtəʊbə(r)/",
+   "ar": "أكتوبر",
+   "pron": "أوكتوبر",
+   "pos": "noun",
+   "ex": "The weather is nice in October.",
+   "ex_ar": "الجو حلو في أكتوبر.",
+   "rel": "September · November",
+   "use": "in October."
+  },
+  {
+   "w": "November",
+   "ipa": "/nəʊˈvembə(r)/",
+   "ar": "نوفمبر",
+   "pron": "نوفمبر",
+   "pos": "noun",
+   "ex": "My exam is in November.",
+   "ex_ar": "امتحاني في نوفمبر.",
+   "rel": "October · December",
+   "use": "in November."
+  },
+  {
+   "w": "December",
+   "ipa": "/dɪˈsembə(r)/",
+   "ar": "ديسمبر",
+   "pron": "ديسمبر",
+   "pos": "noun",
+   "ex": "We finish the year in December.",
+   "ex_ar": "بنخلص السنة في ديسمبر.",
+   "rel": "November · January",
+   "use": "in December."
+  },
+  {
+   "w": "birthday",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "ar": "عيد ميلاد",
+   "pron": "بيرثداي",
+   "pos": "noun",
+   "ex": "My birthday is on 17 January.",
+   "ex_ar": "عيد ميلادي يوم 17 يناير.",
+   "rel": "party · date",
+   "use": "on + اليوم، in + الشهر."
+  },
+  {
+   "w": "appointment",
+   "ipa": "/əˈpɔɪntmənt/",
+   "ar": "ميعاد (مع دكتور أو في الشغل)",
+   "pron": "أبوينتمنت",
+   "pos": "noun",
+   "ex": "I have a dentist appointment on Thursday.",
+   "ex_ar": "عندي ميعاد عند دكتور الأسنان يوم الخميس.",
+   "rel": "meeting · booking",
+   "use": "appointment مش meeting: الميعاد المحجوز."
+  }
+ ],
+ "grammar": {
+  "title": "on / in / at with days, months and times",
+  "ar": "on + يوم أو تاريخ: on Monday, on Friday morning, on 17 January. in + شهر أو سنة أو جزء من اليوم: in May, in 2026, in the morning. at + ساعة أو نقطة محددة: at seven o'clock, at noon, at midnight, at night. التاريخ: بنقول the fifth of May أو May the fifth، والكتابة 5 May أو May 5. الأرقام الترتيبية: 1st first، 2nd second، 3rd third، 4th fourth، 5th fifth، 21st twenty-first. أهم غلطة: in Monday غلط، الصح on Monday؛ و in seven o'clock غلط، الصح at seven o'clock.",
+  "examples": [
+   [
+    "My birthday is on 17 January.",
+    "عيد ميلادي يوم 17 يناير."
+   ],
+   [
+    "The course starts in September.",
+    "الكورس بيبدأ في سبتمبر."
+   ],
+   [
+    "I have an appointment at ten o'clock.",
+    "عندي ميعاد الساعة عشرة."
+   ],
+   [
+    "We don't work on Friday.",
+    "إحنا مش بنشتغل يوم الجمعة."
+   ],
+   [
+    "The meeting is on Monday morning.",
+    "الاجتماع يوم الاتنين الصبح."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I have a meeting in Monday.",
+    "I have a meeting on Monday.",
+    "مع الأيام بنستخدم on."
+   ],
+   [
+    "The class is in seven o'clock.",
+    "The class is at seven o'clock.",
+    "مع الساعة بنستخدم at."
+   ],
+   [
+    "My birthday is on May.",
+    "My birthday is in May.",
+    "مع الشهور بنستخدم in."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "When is your birthday?",
+   "ar": "عيد ميلادك إمتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's on 17 January.",
+   "ar": "يوم 17 يناير."
+  },
+  {
+   "spk": "A",
+   "text": "Do you work on Saturday?",
+   "ar": "بتشتغل يوم السبت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Sometimes. I usually finish at noon.",
+   "ar": "أحياناً. عادةً بخلص الساعة 12 الضهر."
+  },
+  {
+   "spk": "A",
+   "text": "And when does your course start?",
+   "ar": "والكورس بتاعك بيبدأ إمتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "In September, on the third of September.",
+   "ar": "في سبتمبر، يوم 3 سبتمبر."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have time on Thursday morning?",
+   "ar": "عندك وقت يوم الخميس الصبح؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, I have a dentist appointment at ten.",
+   "ar": "لأ، عندي ميعاد عند دكتور الأسنان الساعة عشرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My exam is ___ 5 June.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 1,
+   "why": "تاريخ محدد = on."
+  },
+  {
+   "type": "mcq",
+   "q": "The weather is hot ___ July.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "answer": 2,
+   "why": "شهر = in."
+  },
+  {
+   "type": "mcq",
+   "q": "I get up ___ six o'clock.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "of"
+   ],
+   "answer": 2,
+   "why": "ساعة = at."
+  },
+  {
+   "type": "tf",
+   "q": "We say: in Monday.",
+   "answer": false,
+   "why": "الصح on Monday."
+  },
+  {
+   "type": "fill",
+   "q": "My birthday is ___ 17 January. (حرف جر)",
+   "answers": [
+    "on"
+   ],
+   "why": "تاريخ = on."
+  },
+  {
+   "type": "fill",
+   "q": "School starts ___ September. (حرف جر)",
+   "answers": [
+    "in"
+   ],
+   "why": "شهر = in."
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "birthday",
+    "My",
+    "February",
+    "in"
+   ],
+   "answer": "My birthday is in February",
+   "hint": "عيد ميلادي في فبراير"
+  },
+  {
+   "type": "order",
+   "words": [
+    "appointment",
+    "I",
+    "an",
+    "have",
+    "Thursday",
+    "on"
+   ],
+   "answer": "I have an appointment on Thursday",
+   "hint": "عندي ميعاد يوم الخميس"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عندي ميعاد الساعة عشرة يوم الثلاث",
+   "answers": [
+    "I have an appointment at ten on Tuesday",
+    "I have an appointment on Tuesday at ten"
+   ],
+   "why": "at + الساعة، on + اليوم."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "The course starts in October.",
+   "answers": [
+    "الكورس بيبدأ في أكتوبر",
+    "الكورس يبدأ في أكتوبر",
+    "الدورة تبدأ في أكتوبر"
+   ],
+   "why": "in + شهر."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "We meet ___ Wednesday.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "from"
+   ],
+   "answer": 1,
+   "why": "يوم = on."
+  },
+  {
+   "type": "mcq",
+   "q": "The film starts ___ midnight.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "until"
+   ],
+   "answer": 2,
+   "why": "at midnight."
+  },
+  {
+   "type": "order",
+   "words": [
+    "in",
+    "holiday",
+    "is",
+    "The",
+    "August"
+   ],
+   "answer": "The holiday is in August",
+   "hint": "الأجازة في أغسطس"
+  },
+  {
+   "type": "order",
+   "words": [
+    "on",
+    "works",
+    "He",
+    "Saturday"
+   ],
+   "answer": "He works on Saturday",
+   "hint": "هو بيشتغل يوم السبت"
+  },
+  {
+   "type": "mcq",
+   "q": "Which month comes after November?",
+   "options": [
+    "October",
+    "December",
+    "September",
+    "January"
+   ],
+   "answer": 1,
+   "why": "بعد نوفمبر = ديسمبر."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
