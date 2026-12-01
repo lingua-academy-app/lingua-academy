@@ -1,0 +1,457 @@
+{
+ "id": "en-a1-u6-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 6,
+ "unit_title": "Study and School",
+ "order": 2,
+ "title": "How to study: can / can't",
+ "goal": "Talk about what you can and can't do, and use the verbs of studying.",
+ "explain_ar": "الدرس ده عن الدراسة نفسها. الأفعال: remember يفتكر، forget ينسى، understand يفهم، explain يشرح، copy ينقل، attend يحضر، review يراجع، revise يراجع للامتحان، memorize يحفظ. والأسماء: note ملاحظة، mistake غلطة، result نتيجة، mark درجة، course كورس، term ترم، break فسحة. و can / can't يعني (يقدر / مش قادر): I can understand English. She can't remember names. السؤال: Can you explain this? — Yes, I can / No, I can't. can مش بتاخد s ولا to: He can swim، مش He cans swim.",
+ "vocab": [
+  {
+   "w": "remember",
+   "ipa": "/rɪˈmembə(r)/",
+   "ar": "يفتكر",
+   "pron": "رِمنبَر",
+   "pos": "verb",
+   "ex": "I remember new words easily.",
+   "ex_ar": "بفتكر الكلمات الجديدة بسهولة.",
+   "rel": "forget · memory",
+   "use": "remember = يفتكر، remind = يفكّر حد."
+  },
+  {
+   "w": "forget",
+   "ipa": "/fəˈɡet/",
+   "ar": "ينسى",
+   "pron": "فُورجيت",
+   "pos": "verb",
+   "ex": "I forget names quickly.",
+   "ex_ar": "بنسى الأسماء بسرعة.",
+   "rel": "remember · lost",
+   "use": "past: forgot."
+  },
+  {
+   "w": "understand",
+   "ipa": "/ˌʌndəˈstænd/",
+   "ar": "يفهم",
+   "pron": "أندرستاند",
+   "pos": "verb",
+   "ex": "I don't understand this question.",
+   "ex_ar": "مش فاهم السؤال ده.",
+   "rel": "explain · clear",
+   "use": "past: understood."
+  },
+  {
+   "w": "explain",
+   "ipa": "/ɪkˈspleɪn/",
+   "ar": "يشرح",
+   "pron": "إكسبلين",
+   "pos": "verb",
+   "ex": "Can you explain this rule?",
+   "ex_ar": "ممكن تشرح القاعدة دي؟",
+   "rel": "understand · describe",
+   "use": "explain something to someone."
+  },
+  {
+   "w": "note",
+   "ipa": "/nəʊt/",
+   "ar": "ملاحظة",
+   "pron": "نوت",
+   "pos": "noun",
+   "ex": "I take notes in class.",
+   "ex_ar": "باخد ملاحظات في الحصة.",
+   "rel": "notebook · write",
+   "use": "take notes = ياخد ملاحظات."
+  },
+  {
+   "w": "copy",
+   "ipa": "/ˈkɒpi/",
+   "ar": "ينقل / ينسخ",
+   "pron": "كوبي",
+   "pos": "verb",
+   "ex": "Copy the words in your notebook.",
+   "ex_ar": "انقل الكلمات في الكشكول.",
+   "rel": "write · repeat",
+   "use": "copy ≠ understand."
+  },
+  {
+   "w": "correct",
+   "ipa": "/kəˈrekt/",
+   "ar": "صح / يصحح",
+   "pron": "كورِكت",
+   "pos": "adjective",
+   "ex": "This answer is correct.",
+   "ex_ar": "الإجابة دي صح.",
+   "rel": "right · wrong",
+   "use": "correct (صفة وفعل)."
+  },
+  {
+   "w": "mistake",
+   "ipa": "/mɪˈsteɪk/",
+   "ar": "غلطة",
+   "pron": "مِستيك",
+   "pos": "noun",
+   "ex": "I make mistakes in spelling.",
+   "ex_ar": "بعمل غلطات في التهجئة.",
+   "rel": "error · correct",
+   "use": "make a mistake، مش do a mistake."
+  },
+  {
+   "w": "result",
+   "ipa": "/rɪˈzʌlt/",
+   "ar": "نتيجة",
+   "pron": "رِزَلت",
+   "pos": "noun",
+   "ex": "The result is very good.",
+   "ex_ar": "النتيجة حلوة جداً.",
+   "rel": "exam · mark",
+   "use": "result = النتيجة النهائية."
+  },
+  {
+   "w": "mark",
+   "ipa": "/mɑːk/",
+   "ar": "درجة",
+   "pron": "مارك",
+   "pos": "noun",
+   "ex": "I got a good mark in the test.",
+   "ex_ar": "أخدت درجة حلوة في الاختبار.",
+   "rel": "score · grade",
+   "use": "mark = درجة الاختبار."
+  },
+  {
+   "w": "course",
+   "ipa": "/kɔːs/",
+   "ar": "كورس / دورة",
+   "pron": "كورس",
+   "pos": "noun",
+   "ex": "I'm doing an English course.",
+   "ex_ar": "بعمل كورس إنجليزي.",
+   "rel": "lesson · class",
+   "use": "course = مجموعة دروس."
+  },
+  {
+   "w": "term",
+   "ipa": "/tɜːm/",
+   "ar": "ترم / فصل دراسي",
+   "pron": "تيرم",
+   "pos": "noun",
+   "ex": "The new term starts in September.",
+   "ex_ar": "الترم الجديد بيبدأ في سبتمبر.",
+   "rel": "semester · year",
+   "use": "term في بريطانيا، semester في أمريكا."
+  },
+  {
+   "w": "break",
+   "ipa": "/breɪk/",
+   "ar": "فسحة / استراحة",
+   "pron": "بريك",
+   "pos": "noun",
+   "ex": "We have a break at eleven.",
+   "ex_ar": "عندنا فسحة الساعة حداشر.",
+   "rel": "rest · pause",
+   "use": "take a break = ياخد بريك."
+  },
+  {
+   "w": "attend",
+   "ipa": "/əˈtend/",
+   "ar": "يحضر",
+   "pron": "أتِند",
+   "pos": "verb",
+   "ex": "I attend every lesson.",
+   "ex_ar": "بحضر كل درس.",
+   "rel": "go to · absent",
+   "use": "attend = يحضر (رسمي)."
+  },
+  {
+   "w": "review",
+   "ipa": "/rɪˈvjuː/",
+   "ar": "يراجع",
+   "pron": "رِڤيو",
+   "pos": "verb",
+   "ex": "I review my notes every evening.",
+   "ex_ar": "براجع ملاحظاتي كل ليلة.",
+   "rel": "revise · repeat",
+   "use": "review = يراجع."
+  },
+  {
+   "w": "revise",
+   "ipa": "/rɪˈvaɪz/",
+   "ar": "يراجع للامتحان",
+   "pron": "رِڤايز",
+   "pos": "verb",
+   "ex": "I revise before every exam.",
+   "ex_ar": "براجع قبل كل امتحان.",
+   "rel": "study · review",
+   "use": "revise في البريطاني = يراجع للامتحان."
+  },
+  {
+   "w": "memorize",
+   "ipa": "/ˈmeməraɪz/",
+   "ar": "يحفظ",
+   "pron": "ميمورايز",
+   "pos": "verb",
+   "ex": "Don't memorize words alone, use them.",
+   "ex_ar": "متحفظش الكلمات لوحدها، استخدمها.",
+   "rel": "remember · practice",
+   "use": "memorize = يحفظ عن ظهر قلب."
+  }
+ ],
+ "grammar": {
+  "title": "can / can't (ability and requests)",
+  "ar": "can معناها (يقدر) أو (ممكن) في الطلب. كل الفواعل بتاخد can زي ما هي: I can, you can, he can, they can. وبعد can الفعل بدون to وبدون s: She can explain. النفي can't: I can't remember. السؤال: Can you help me? والرد: Yes, I can / No, I can't. كمان بنستخدم can في الطلب المهذب: Can I borrow your pen? أهم غلطة: He cans swim غلط، و He can to swim غلط، و She can swims غلط.",
+  "examples": [
+   [
+    "I can understand English, but I can't speak fast.",
+    "أنا بفهم إنجليزي، بس مش بقدر أتكلم بسرعة."
+   ],
+   [
+    "Can you explain this rule? — Yes, I can.",
+    "ممكن تشرح القاعدة دي؟ — أيوه."
+   ],
+   [
+    "She can't remember new words.",
+    "هي مش بتقدر تفتكر الكلمات الجديدة."
+   ],
+   [
+    "Can I borrow your notebook?",
+    "ممكن أستلف كشكولك؟"
+   ],
+   [
+    "We can review together before the exam.",
+    "نقدر نراجع مع بعض قبل الامتحان."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He cans speak English.",
+    "He can speak English.",
+    "can مابتاخدش s."
+   ],
+   [
+    "I can to explain it.",
+    "I can explain it.",
+    "بعد can الفعل بدون to."
+   ],
+   [
+    "She can swims.",
+    "She can swim.",
+    "بعد can الفعل بدون s."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Can you help me with this question?",
+   "ar": "ممكن تساعدني في السؤال ده؟"
+  },
+  {
+   "spk": "B",
+   "text": "Of course. What don't you understand?",
+   "ar": "طبعاً. إيه اللي مش فاهمه؟"
+  },
+  {
+   "spk": "A",
+   "text": "I can't remember this word.",
+   "ar": "مش قادر أفتكر الكلمة دي."
+  },
+  {
+   "spk": "B",
+   "text": "Write it in your notebook and use it in a sentence.",
+   "ar": "اكتبها في الكشكول واستخدمها في جملة."
+  },
+  {
+   "spk": "A",
+   "text": "Can you explain the rule again?",
+   "ar": "ممكن تشرح القاعدة تاني؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I can. And we can review together before the exam.",
+   "ar": "أيوه. ونقدر نراجع مع بعض قبل الامتحان."
+  },
+  {
+   "spk": "A",
+   "text": "When is the exam?",
+   "ar": "الامتحان إمتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "At the end of the term, after the break.",
+   "ar": "آخر الترم، بعد الفسحة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She ___ speak three languages.",
+   "options": [
+    "can",
+    "cans",
+    "can to",
+    "is can"
+   ],
+   "answer": 0,
+   "why": "can مابتاخدش s."
+  },
+  {
+   "type": "mcq",
+   "q": "I can't ___ this word.",
+   "options": [
+    "remember",
+    "remembers",
+    "to remember",
+    "remembering"
+   ],
+   "answer": 0,
+   "why": "بعد can الفعل الأساسي."
+  },
+  {
+   "type": "mcq",
+   "q": "I got a good ___ in the test.",
+   "options": [
+    "mistake",
+    "mark",
+    "term",
+    "break"
+   ],
+   "answer": 1,
+   "why": "الدرجة = mark."
+  },
+  {
+   "type": "tf",
+   "q": "We say: He can to swim.",
+   "answer": false,
+   "why": "بعد can بدون to."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ mistakes when I write fast. (بعمل)",
+   "answers": [
+    "make"
+   ],
+   "why": "make a mistake = يعمل غلطة."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ my notes every evening. (براجع)",
+   "answers": [
+    "review",
+    "revise"
+   ],
+   "why": "review / revise = يراجع."
+  },
+  {
+   "type": "order",
+   "words": [
+    "explain",
+    "Can",
+    "the",
+    "rule",
+    "you"
+   ],
+   "answer": "Can you explain the rule",
+   "hint": "ممكن تشرح القاعدة؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "notes",
+    "take",
+    "I",
+    "class",
+    "in"
+   ],
+   "answer": "I take notes in class",
+   "hint": "باخد ملاحظات في الحصة"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مش قادر أفهم السؤال ده",
+   "answers": [
+    "I can't understand this question",
+    "I cannot understand this question"
+   ],
+   "why": "can't + الفعل الأساسي."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Can you explain it again, please?",
+   "answers": [
+    "ممكن تشرحها تاني، لو سمحت؟",
+    "ممكن تشرحه تاني من فضلك؟",
+    "تقدر تشرحها تاني؟"
+   ],
+   "why": "Can you...? = ممكن...؟"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ you remember my name?",
+   "options": [
+    "Can",
+    "Cans",
+    "Are",
+    "Do can"
+   ],
+   "answer": 0,
+   "why": "Can you...?"
+  },
+  {
+   "type": "mcq",
+   "q": "The course finishes at the end of the ___.",
+   "options": [
+    "term",
+    "mark",
+    "note",
+    "mistake"
+   ],
+   "answer": 0,
+   "why": "term = الترم."
+  },
+  {
+   "type": "order",
+   "words": [
+    "can",
+    "English",
+    "understand",
+    "I"
+   ],
+   "answer": "I can understand English",
+   "hint": "بقدر أفهم إنجليزي"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "Let's",
+    "break",
+    "take"
+   ],
+   "answer": "Let's take a break",
+   "hint": "خلينا ناخد بريك"
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ attend the lesson tomorrow.",
+   "options": [
+    "can",
+    "can to",
+    "cans",
+    "am can"
+   ],
+   "answer": 0,
+   "why": "can + الفعل."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

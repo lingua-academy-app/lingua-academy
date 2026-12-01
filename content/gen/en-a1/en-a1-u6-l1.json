@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u6-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 6,
+ "unit_title": "Study and School",
+ "order": 1,
+ "title": "In the classroom: have got / has got",
+ "goal": "Name things in the classroom and say what you have got.",
+ "explain_ar": "الدرس ده عن المدرسة والدراسة. classroom فصل، board سبورة، notebook كشكول، pen قلم جاف، pencil قلم رصاص، dictionary قاموس، library مكتبة، subject مادة، lesson درس، exam امتحان، question سؤال، answer إجابة. وعشان تقول عندك حاجة بنستخدم have got / has got: I have got a pen (I've got a pen) / She has got a dictionary (She's got a dictionary). النفي: I haven't got a pencil / He hasn't got a book. السؤال: Have you got a pen? Has she got a notebook?",
+ "vocab": [
+  {
+   "w": "subject",
+   "ipa": "/ˈsʌbdʒɪkt/",
+   "ar": "مادة دراسية",
+   "pron": "سَبجكت",
+   "pos": "noun",
+   "ex": "My favourite subject is English.",
+   "ex_ar": "مادتي المفضلة هي الإنجليزي.",
+   "rel": "lesson · course",
+   "use": "subject = المادة، وبنفس الكلمة معناها (موضوع)."
+  },
+  {
+   "w": "lesson",
+   "ipa": "/ˈlesn/",
+   "ar": "درس",
+   "pron": "ليسِن",
+   "pos": "noun",
+   "ex": "We have four lessons today.",
+   "ex_ar": "عندنا أربع دروس النهاردة.",
+   "rel": "class · unit",
+   "use": "lesson = الحصة/الدرس."
+  },
+  {
+   "w": "exam",
+   "ipa": "/ɪɡˈzæm/",
+   "ar": "امتحان",
+   "pron": "إجزام",
+   "pos": "noun",
+   "ex": "The exam is next week.",
+   "ex_ar": "الامتحان الأسبوع الجاي.",
+   "rel": "test · result",
+   "use": "exam رسمي، test أصغر."
+  },
+  {
+   "w": "notebook",
+   "ipa": "/ˈnəʊtbʊk/",
+   "ar": "كشكول / نوتة",
+   "pron": "نوتبوك",
+   "pos": "noun",
+   "ex": "Write it in your notebook.",
+   "ex_ar": "اكتبها في الكشكول.",
+   "rel": "book · pen",
+   "use": "notebook للكتابة، laptop للكمبيوتر."
+  },
+  {
+   "w": "pen",
+   "ipa": "/pen/",
+   "ar": "قلم جاف",
+   "pron": "بِن",
+   "pos": "noun",
+   "ex": "Can I borrow your pen?",
+   "ex_ar": "ممكن أستلف قلمك؟",
+   "rel": "pencil · write",
+   "use": "pen بالحبر، pencil بالرصاص."
+  },
+  {
+   "w": "pencil",
+   "ipa": "/ˈpensl/",
+   "ar": "قلم رصاص",
+   "pron": "بنسِل",
+   "pos": "noun",
+   "ex": "I draw with a pencil.",
+   "ex_ar": "برسم بقلم رصاص.",
+   "rel": "pen · draw",
+   "use": "pencil case = مقلمة."
+  },
+  {
+   "w": "book",
+   "ipa": "/bʊk/",
+   "ar": "كتاب",
+   "pron": "بوك",
+   "pos": "noun",
+   "ex": "This book is very easy.",
+   "ex_ar": "الكتاب ده سهل جداً.",
+   "rel": "library · read",
+   "use": "read a book = يقرأ كتاب."
+  },
+  {
+   "w": "library",
+   "ipa": "/ˈlaɪbrəri/",
+   "ar": "مكتبة",
+   "pron": "لايبراري",
+   "pos": "noun",
+   "ex": "I study in the library.",
+   "ex_ar": "بدرس في المكتبة.",
+   "rel": "book · quiet",
+   "use": "library = مكان، bookstore = محل بيع كتب."
+  },
+  {
+   "w": "classroom",
+   "ipa": "/ˈklɑːsruːm/",
+   "ar": "فصل",
+   "pron": "كلاسروم",
+   "pos": "noun",
+   "ex": "Our classroom is on the second floor.",
+   "ex_ar": "فصلنا في الدور التاني.",
+   "rel": "class · school",
+   "use": "class = الحصة أو المجموعة، classroom = المكان."
+  },
+  {
+   "w": "board",
+   "ipa": "/bɔːd/",
+   "ar": "سبورة",
+   "pron": "بورد",
+   "pos": "noun",
+   "ex": "The teacher writes on the board.",
+   "ex_ar": "المدرس بيكتب على السبورة.",
+   "rel": "write · teacher",
+   "use": "whiteboard = سبورة بيضاء."
+  },
+  {
+   "w": "question",
+   "ipa": "/ˈkwestʃən/",
+   "ar": "سؤال",
+   "pron": "كويستشن",
+   "pos": "noun",
+   "ex": "Do you have a question?",
+   "ex_ar": "عندك سؤال؟",
+   "rel": "ask · answer",
+   "use": "ask a question = يسأل سؤال."
+  },
+  {
+   "w": "answer",
+   "ipa": "/ˈɑːnsə(r)/",
+   "ar": "إجابة / يجاوب",
+   "pron": "أنسَر",
+   "pos": "noun",
+   "ex": "Your answer is correct.",
+   "ex_ar": "إجابتك صح.",
+   "rel": "question · reply",
+   "use": "answer (اسم وفعل)."
+  },
+  {
+   "w": "easy",
+   "ipa": "/ˈiːzi/",
+   "ar": "سهل",
+   "pron": "إيزي",
+   "pos": "adjective",
+   "ex": "The first lesson is easy.",
+   "ex_ar": "الدرس الأول سهل.",
+   "rel": "difficult · simple",
+   "use": "easy مقابلها difficult."
+  },
+  {
+   "w": "difficult",
+   "ipa": "/ˈdɪfɪkəlt/",
+   "ar": "صعب",
+   "pron": "دِفيكَلت",
+   "pos": "adjective",
+   "ex": "Grammar is difficult for me.",
+   "ex_ar": "القواعد صعبة عليّا.",
+   "rel": "hard · easy",
+   "use": "difficult و hard نفس المعنى هنا."
+  },
+  {
+   "w": "learn",
+   "ipa": "/lɜːn/",
+   "ar": "يتعلم",
+   "pron": "ليرن",
+   "pos": "verb",
+   "ex": "I learn ten words every day.",
+   "ex_ar": "بتعلم عشر كلمات كل يوم.",
+   "rel": "study · teach",
+   "use": "learn = يتعلم، teach = يعلّم."
+  },
+  {
+   "w": "practice",
+   "ipa": "/ˈpræktɪs/",
+   "ar": "تمرين / يتمرن",
+   "pron": "براكتِس",
+   "pos": "noun",
+   "ex": "Practice makes perfect.",
+   "ex_ar": "التمرين بيخليك محترف.",
+   "rel": "repeat · drill",
+   "use": "practice (اسم) و practise (فعل في البريطاني)."
+  },
+  {
+   "w": "dictionary",
+   "ipa": "/ˈdɪkʃənri/",
+   "ar": "قاموس",
+   "pron": "دِكشنري",
+   "pos": "noun",
+   "ex": "Look it up in the dictionary.",
+   "ex_ar": "دوّر عليها في القاموس.",
+   "rel": "word · meaning",
+   "use": "look up a word = يدور على كلمة."
+  }
+ ],
+ "grammar": {
+  "title": "have got / has got",
+  "ar": "have got معناها (عندي). مع I / you / we / they: have got، ومع he / she / it: has got. الاختصار: I've got، she's got. النفي: haven't got / hasn't got. السؤال: Have you got...? / Has he got...? والرد: Yes, I have / No, she hasn't. في الأمريكي بيستخدموا have / has بدون got: Do you have a pen? الاتنين صح. أهم غلطة: He have got غلط، الصح He has got؛ و I haven't a pen غلط في الكلام العادي، الصح I haven't got a pen أو I don't have a pen.",
+  "examples": [
+   [
+    "I've got a new notebook.",
+    "عندي كشكول جديد."
+   ],
+   [
+    "She has got two dictionaries.",
+    "عندها قاموسين."
+   ],
+   [
+    "Have you got a pencil? — No, I haven't.",
+    "عندك قلم رصاص؟ — لأ."
+   ],
+   [
+    "We haven't got an exam today.",
+    "مفيش عندنا امتحان النهاردة."
+   ],
+   [
+    "My brother has got a lot of books.",
+    "أخويا عنده كتب كتير."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He have got a pen.",
+    "He has got a pen.",
+    "he + has got."
+   ],
+   [
+    "I haven't got no pencil.",
+    "I haven't got a pencil.",
+    "نفي واحد بس."
+   ],
+   [
+    "Have you a book?",
+    "Have you got a book? / Do you have a book?",
+    "في الكلام العادي بنستخدم got أو do."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you got a pen?",
+   "ar": "عندك قلم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I have. Here you are.",
+   "ar": "أيوه. اتفضل."
+  },
+  {
+   "spk": "A",
+   "text": "Thanks. Is this your dictionary?",
+   "ar": "شكراً. ده قاموسك؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it isn't. It's the teacher's.",
+   "ar": "لأ. ده بتاع المدرس."
+  },
+  {
+   "spk": "A",
+   "text": "Is English a difficult subject for you?",
+   "ar": "الإنجليزي مادة صعبة عليك؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's easy now. I practice every day.",
+   "ar": "سهل دلوقتي. بتمرن كل يوم."
+  },
+  {
+   "spk": "A",
+   "text": "Have you got a question?",
+   "ar": "عندك سؤال؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. What does this word mean?",
+   "ar": "أيوه. الكلمة دي معناها إيه؟"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She ___ got a new notebook.",
+   "options": [
+    "have",
+    "has",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "why": "she + has got."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you got a pencil?",
+   "options": [
+    "Have",
+    "Has",
+    "Are",
+    "Do"
+   ],
+   "answer": 0,
+   "why": "you + Have you got...?"
+  },
+  {
+   "type": "mcq",
+   "q": "We write on the ___.",
+   "options": [
+    "board",
+    "library",
+    "exam",
+    "answer"
+   ],
+   "answer": 0,
+   "why": "الكتابة على السبورة."
+  },
+  {
+   "type": "tf",
+   "q": "We say: He have got a book.",
+   "answer": false,
+   "why": "الصح He has got a book."
+  },
+  {
+   "type": "fill",
+   "q": "I look up new words in my ___. (قاموس)",
+   "answers": [
+    "dictionary"
+   ],
+   "why": "dictionary = قاموس."
+  },
+  {
+   "type": "fill",
+   "q": "Our ___ is on the second floor. (فصل)",
+   "answers": [
+    "classroom"
+   ],
+   "why": "classroom = الفصل."
+  },
+  {
+   "type": "order",
+   "words": [
+    "got",
+    "I've",
+    "notebook",
+    "a",
+    "new"
+   ],
+   "answer": "I've got a new notebook",
+   "hint": "عندي كشكول جديد"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "you",
+    "Have",
+    "got",
+    "pen"
+   ],
+   "answer": "Have you got a pen",
+   "hint": "عندك قلم؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عندي سؤال عن الدرس",
+   "answers": [
+    "I have got a question about the lesson",
+    "I've got a question about the lesson",
+    "I have a question about the lesson"
+   ],
+   "why": "have got + question."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "This subject is easy for me.",
+   "answers": [
+    "المادة دي سهلة عليّا",
+    "هذه المادة سهلة بالنسبة لي",
+    "المادة دي سهلة لي"
+   ],
+   "why": "easy for me = سهلة عليّا."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "My sister ___ got a dictionary.",
+   "options": [
+    "have",
+    "has",
+    "have got",
+    "is"
+   ],
+   "answer": 1,
+   "why": "she + has."
+  },
+  {
+   "type": "mcq",
+   "q": "The exam is ___.",
+   "options": [
+    "easy",
+    "easily",
+    "ease",
+    "easyly"
+   ],
+   "answer": 0,
+   "why": "الصفة easy."
+  },
+  {
+   "type": "order",
+   "words": [
+    "in",
+    "study",
+    "I",
+    "the",
+    "library"
+   ],
+   "answer": "I study in the library",
+   "hint": "بدرس في المكتبة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "got",
+    "haven't",
+    "I",
+    "pencil",
+    "a"
+   ],
+   "answer": "I haven't got a pencil",
+   "hint": "معنديش قلم رصاص"
+  },
+  {
+   "type": "mcq",
+   "q": "___ answer is correct.",
+   "options": [
+    "You",
+    "Your",
+    "Yours",
+    "You're"
+   ],
+   "answer": 1,
+   "why": "Your + اسم."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
