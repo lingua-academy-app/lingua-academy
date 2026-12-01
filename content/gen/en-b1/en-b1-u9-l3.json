@@ -1,0 +1,561 @@
+{
+ "id": "en-b1-u9-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 9,
+ "unit_title": "Education and learning",
+ "order": 3,
+ "title": "Exams and rules: unless, though, whether",
+ "goal": "Talk about exams, rules and results, and connect ideas with unless, though and whether.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الامتحانات والقواعد والنتايج، وتربط الجمل بـ unless (إلا لو)، though (مع إن)، whether (إذا كان): punish (يعاقب)، punishment (عقاب)، unfair (ظالم)، illegal (غير قانوني)، legal (قانوني)، proper (مناسب)، properly (بشكل صحيح)، standard (مستوى)، effective (فعّال)، effectively (بشكل فعّال)، unnecessary (غير ضروري)، seriously (بجدية)، doubt (شك)، difficulty (صعوبة)، directly (مباشرة)، repeated (متكرر)، suitable (مناسب)، essential (أساسي)، go over (يراجع)، put off (يأجل).",
+ "vocab": [
+  {
+   "w": "go over",
+   "ipa": "/ɡəʊ ˈəʊvər/",
+   "pron": "جو أوفَر",
+   "pos": "phrasal verb",
+   "ar": "يراجع",
+   "ex": "Go over your notes the night before the exam.",
+   "ex_ar": "راجع نوتاتك ليلة الامتحان.",
+   "use": "go over = يراجع أو يقرا تاني بتركيز.",
+   "ex2": "We went over the difficult chapter together.",
+   "ex2_ar": "راجعنا الفصل الصعب مع بعض.",
+   "rel": "review (يراجع) · check (يتأكد)",
+   "ant": "skip (يتخطى)"
+  },
+  {
+   "w": "put off",
+   "ipa": "/pʊt ɒf/",
+   "pron": "پوت أوف",
+   "pos": "phrasal verb",
+   "ar": "يأجل",
+   "ex": "Do not put off studying until the last night.",
+   "ex_ar": "ماتأجلش المذاكرة لآخر ليلة.",
+   "use": "put off = يأجل حاجة لوقت تاني.",
+   "ex2": "They put off the test because of the holiday.",
+   "ex2_ar": "أجلوا الاختبار بسبب العطلة.",
+   "rel": "delay (يأجل) · postpone (يأجل)",
+   "ant": "start (يبدأ)"
+  },
+  {
+   "w": "punish",
+   "ipa": "/ˈpʌnɪʃ/",
+   "pron": "پَنِش",
+   "pos": "verb",
+   "ar": "يعاقب",
+   "ex": "The school punishes students who cheat.",
+   "ex_ar": "المدرسة بتعاقب الطلبة اللي بيغشوا.",
+   "use": "punish = يعاقب. punish somebody for something.",
+   "ex2": "He was punished for arriving late every day.",
+   "ex2_ar": "اتعاقب لأنه كان بييجي متأخر كل يوم.",
+   "rel": "discipline (يعاقب) · fine (يغرّم)",
+   "ant": "reward (يكافئ)"
+  },
+  {
+   "w": "punishment",
+   "ipa": "/ˈpʌnɪʃmənt/",
+   "pron": "پَنِشمِنت",
+   "pos": "noun",
+   "ar": "عقاب",
+   "ex": "The punishment was to write the chapter again.",
+   "ex_ar": "العقاب كان إنه يكتب الفصل تاني.",
+   "use": "punishment = العقاب نفسه. عكسها reward.",
+   "ex2": "A fair punishment teaches more than a hard one.",
+   "ex2_ar": "العقاب العادل بيعلم أكتر من القاسي.",
+   "rel": "penalty (عقوبة) · discipline (تأديب)",
+   "ant": "reward (مكافأة)"
+  },
+  {
+   "w": "unfair",
+   "ipa": "/ʌnˈfeər/",
+   "pron": "أنفِير",
+   "pos": "adjective",
+   "ar": "ظالم / غير عادل",
+   "ex": "It is unfair to give one student more time.",
+   "ex_ar": "ظلم إن طالب واحد ياخد وقت أكتر.",
+   "use": "unfair = غير عادل. عكسها fair.",
+   "ex2": "The test was unfair because we had no time.",
+   "ex2_ar": "الاختبار كان ظالم لأن ماعناش وقت.",
+   "rel": "unjust (ظالم) · wrong (غلط)",
+   "ant": "fair (عادل)"
+  },
+  {
+   "w": "illegal",
+   "ipa": "/ɪˈliːɡl/",
+   "pron": "إليجَل",
+   "pos": "adjective",
+   "ar": "غير قانوني",
+   "ex": "It is illegal to sell the exam papers.",
+   "ex_ar": "بيع أوراق الامتحان غير قانوني.",
+   "use": "illegal = ممنوع بالقانون. عكسها legal.",
+   "ex2": "The police stopped an illegal business.",
+   "ex2_ar": "الشرطة وقفت شغل غير قانوني.",
+   "rel": "forbidden (ممنوع) · criminal (جنائي)",
+   "ant": "legal (قانوني)"
+  },
+  {
+   "w": "legal",
+   "ipa": "/ˈliːɡl/",
+   "pron": "ليجَل",
+   "pos": "adjective",
+   "ar": "قانوني",
+   "ex": "You need legal permission to open a school.",
+   "ex_ar": "محتاج تصريح قانوني تفتح مدرسة.",
+   "use": "legal = قانوني ومسموح. legally = قانونيًا.",
+   "ex2": "The contract is legal and clear.",
+   "ex2_ar": "العقد قانوني وواضح.",
+   "rel": "official (رسمي) · allowed (مسموح)",
+   "ant": "illegal (غير قانوني)"
+  },
+  {
+   "w": "proper",
+   "ipa": "/ˈprɒpər/",
+   "pron": "پروپَر",
+   "pos": "adjective",
+   "ar": "مناسب / صحيح",
+   "ex": "You must write the proper answer, not a guess.",
+   "ex_ar": "لازم تكتب الإجابة الصحيحة، مش تخمين.",
+   "use": "proper = مناسب وصح. properly = بشكل صحيح.",
+   "ex2": "We need a proper plan before the exam.",
+   "ex2_ar": "محتاجين خطة مناسبة قبل الامتحان.",
+   "rel": "correct (صح) · suitable (مناسب)",
+   "ant": "wrong (غلط)"
+  },
+  {
+   "w": "properly",
+   "ipa": "/ˈprɒpəli/",
+   "pron": "پروپَرلي",
+   "pos": "adverb",
+   "ar": "بشكل صحيح",
+   "ex": "Read the question properly before you answer.",
+   "ex_ar": "اقرا السؤال بشكل صحيح قبل ما تجاوب.",
+   "use": "properly = بشكل صحيح وكامل.",
+   "ex2": "The laboratory must be cleaned properly.",
+   "ex2_ar": "المعمل لازم يتنضف بشكل صحيح.",
+   "rel": "correctly (بشكل صح) · carefully (بعناية)",
+   "ant": "carelessly (بإهمال)"
+  },
+  {
+   "w": "standard",
+   "ipa": "/ˈstændərd/",
+   "pron": "ستاندَرد",
+   "pos": "noun / adjective",
+   "ar": "مستوى / معيار",
+   "ex": "The standard of the class is very high.",
+   "ex_ar": "مستوى الفصل عالي جدًا.",
+   "use": "standard = المستوى المطلوب أو المعيار.",
+   "ex2": "Our school has a high standard for homework.",
+   "ex2_ar": "مدرستنا عندها معيار عالي للواجب.",
+   "rel": "level (مستوى) · quality (جودة)"
+  },
+  {
+   "w": "effective",
+   "ipa": "/ɪˈfektɪv/",
+   "pron": "إفيكتِف",
+   "pos": "adjective",
+   "ar": "فعّال",
+   "ex": "This is an effective way to learn new words.",
+   "ex_ar": "دي طريقة فعالة تتعلم كلمات جديدة.",
+   "use": "effective = بيجيب نتيجة. effectively = بشكل فعّال.",
+   "ex2": "Group study is effective for difficult chapters.",
+   "ex2_ar": "المذاكرة الجماعية فعالة للفصول الصعبة.",
+   "rel": "useful (مفيد) · successful (ناجح)",
+   "ant": "useless (غير مفيد)"
+  },
+  {
+   "w": "effectively",
+   "ipa": "/ɪˈfektɪvli/",
+   "pron": "إفيكتِفلي",
+   "pos": "adverb",
+   "ar": "بشكل فعّال",
+   "ex": "She studies effectively for two hours a day.",
+   "ex_ar": "بتذاكر بشكل فعال ساعتين في اليوم.",
+   "use": "effectively = بشكل فعّال أو في الحقيقة.",
+   "ex2": "The new timetable works effectively.",
+   "ex2_ar": "الجدول الجديد شغال بشكل فعال.",
+   "rel": "successfully (بنجاح) · well (كويس)",
+   "ant": "badly (بشكل وحش)"
+  },
+  {
+   "w": "unnecessary",
+   "ipa": "/ʌnˈnesəsəri/",
+   "pron": "أننيسَسَري",
+   "pos": "adjective",
+   "ar": "غير ضروري",
+   "ex": "Do not write unnecessary details in the answer.",
+   "ex_ar": "ماتكتبش تفاصيل غير ضرورية في الإجابة.",
+   "use": "unnecessary = مش محتاج. عكسها necessary.",
+   "ex2": "The extra test was unnecessary.",
+   "ex2_ar": "الاختبار الزيادة كان غير ضروري.",
+   "rel": "useless (غير مفيد) · extra (زيادة)",
+   "ant": "necessary (ضروري)"
+  },
+  {
+   "w": "seriously",
+   "ipa": "/ˈsɪəriəsli/",
+   "pron": "سيريَسلِي",
+   "pos": "adverb",
+   "ar": "بجدية",
+   "ex": "You must take the final exam seriously.",
+   "ex_ar": "لازم تاخد الامتحان النهائي بجدية.",
+   "use": "seriously = بجدية. take seriously = ياخد بجد.",
+   "ex2": "She seriously wants to study literature.",
+   "ex2_ar": "هي عايزة تدرس الأدب بجد.",
+   "rel": "carefully (بعناية) · really (بجد)",
+   "ant": "carelessly (بإهمال)"
+  },
+  {
+   "w": "doubt",
+   "ipa": "/daʊt/",
+   "pron": "داوت",
+   "pos": "noun / verb",
+   "ar": "شك",
+   "ex": "There is no doubt that she will pass.",
+   "ex_ar": "مافيش شك إنها هتنجح.",
+   "use": "doubt = شك. no doubt = من غير شك. I doubt it = أشك.",
+   "ex2": "I doubt he studied for the test.",
+   "ex2_ar": "أشك إنه ذاكر للاختبار.",
+   "rel": "uncertainty (عدم تأكد) · question (سؤال)",
+   "ant": "certainty (تأكد)"
+  },
+  {
+   "w": "difficulty",
+   "ipa": "/ˈdɪfɪkəlti/",
+   "pron": "ديفيكَلتي",
+   "pos": "noun",
+   "ar": "صعوبة",
+   "ex": "He had difficulty understanding the theory.",
+   "ex_ar": "كان عنده صعوبة يفهم النظرية.",
+   "use": "have difficulty doing = عنده صعوبة يعمل حاجة.",
+   "ex2": "The difficulty of the exam surprised everyone.",
+   "ex2_ar": "صعوبة الامتحان فاجأت الكل.",
+   "rel": "problem (مشكلة) · trouble (مشكلة)",
+   "ant": "ease (سهولة)"
+  },
+  {
+   "w": "directly",
+   "ipa": "/dəˈrektli/",
+   "pron": "ديريكتلي",
+   "pos": "adverb",
+   "ar": "مباشرة",
+   "ex": "Ask the teacher directly if you do not understand.",
+   "ex_ar": "اسأل المدرس مباشرة لو مفهمتش.",
+   "use": "directly = مباشرة أو على طول. direct = مباشر.",
+   "ex2": "The results go directly to the school.",
+   "ex2_ar": "النتايج بتروح للمدرسة على طول.",
+   "rel": "immediately (على طول) · straight (مباشرة)",
+   "ant": "indirectly (بشكل غير مباشر)"
+  },
+  {
+   "w": "repeated",
+   "ipa": "/rɪˈpiːtɪd/",
+   "pron": "ريبِيتِد",
+   "pos": "adjective",
+   "ar": "متكرر",
+   "ex": "Repeated mistakes show what you must review.",
+   "ex_ar": "الأغلاط المتكررة بتوريك إيه اللي لازم تراجعه.",
+   "use": "repeated = متكرر أكتر من مرة. repeatedly = بشكل متكرر.",
+   "ex2": "He ignored the repeated warnings.",
+   "ex2_ar": "تجاهل التحذيرات المتكررة.",
+   "rel": "frequent (متكرر) · regular (منتظم)",
+   "ant": "rare (نادر)"
+  },
+  {
+   "w": "suitable",
+   "ipa": "/ˈsuːtəbl/",
+   "pron": "سوتَبِل",
+   "pos": "adjective",
+   "ar": "مناسب",
+   "ex": "Choose a suitable course for your level.",
+   "ex_ar": "اختار كورس مناسب لمستواك.",
+   "use": "suitable = مناسب لحالة معينة. suitable for = مناسب لـ.",
+   "ex2": "This book is suitable for B1 students.",
+   "ex2_ar": "الكتاب ده مناسب لطلبة B1.",
+   "rel": "proper (مناسب) · right (صح)",
+   "ant": "unsuitable (غير مناسب)"
+  },
+  {
+   "w": "essential",
+   "ipa": "/ɪˈsenʃl/",
+   "pron": "إسينشَل",
+   "pos": "adjective",
+   "ar": "أساسي / ضروري",
+   "ex": "Vocabulary is essential for a good exam result.",
+   "ex_ar": "المفردات أساسية لنتيجة امتحان كويسة.",
+   "use": "essential = ضروري جدًا ومش اختياري.",
+   "ex2": "It is essential to arrive on time.",
+   "ex2_ar": "ضروري توصل في الوقت.",
+   "rel": "necessary (ضروري) · important (مهم)",
+   "ant": "unnecessary (غير ضروري)"
+  }
+ ],
+ "grammar": {
+  "title": "unless, though and whether",
+  "ar": "unless = إلا لو: You will fail unless you study. (معناها if not، ومش بنحط not بعدها). though = رغم إن / مع إن: Though the test was hard, I passed. though بتيجي في آخر الجملة كمان: It was hard. I passed, though. whether = إذا كان (بس في الاختيار): I do not know whether to study or to rest. whether + or not = سواء أو لا. مابنستخدمش if في السؤال غير المباشر اللي فيه or.",
+  "examples": [
+   [
+    "You will fail unless you study every day.",
+    "هتفشل إلا لو ذاكرت كل يوم."
+   ],
+   [
+    "I will not go unless she calls me.",
+    "مش هروح إلا لو كلمتني."
+   ],
+   [
+    "Though the test was hard, I passed.",
+    "مع إن الاختبار كان صعب، نجحت."
+   ],
+   [
+    "The lesson was useful, though it was long.",
+    "الدرس كان مفيد، مع إنه كان طويل."
+   ],
+   [
+    "I do not know whether to study or to rest.",
+    "مش عارف أذاكر ولا أرتاح."
+   ],
+   [
+    "Tell me whether you are coming or not.",
+    "قولي إذا كنت جاي ولا لأ."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Unless you do not study, you will fail.",
+    "Unless you study, you will fail.",
+    "unless معناها if not، فمفيش not بعدها."
+   ],
+   [
+    "Though it was hard, but I passed.",
+    "Though it was hard, I passed.",
+    "مفيش though وbut مع بعض."
+   ],
+   [
+    "I do not know if to go or stay.",
+    "I do not know whether to go or stay.",
+    "مع or بنستخدم whether."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you go over the last chapter?",
+   "ar": "راجعت الفصل الأخير؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, twice. Though it was long, it was useful.",
+   "ar": "أيوه، مرتين. مع إنه كان طويل، كان مفيد."
+  },
+  {
+   "spk": "A",
+   "text": "I put off studying until yesterday. Now I have difficulty with the theory.",
+   "ar": "أنا أجلت المذاكرة لآخر يوم. ودلوقتي عندي صعوبة في النظرية."
+  },
+  {
+   "spk": "B",
+   "text": "You will not pass unless you take it seriously.",
+   "ar": "مش هتنجح إلا لو خدتها بجدية."
+  },
+  {
+   "spk": "A",
+   "text": "I know. Is the punishment for late homework hard?",
+   "ar": "عارف. عقاب الواجب المتأخر صعب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not really, but repeated lateness is unfair on the teacher.",
+   "ar": "مش أوي، لكن التأخير المتكرر ظلم على المدرس."
+  },
+  {
+   "spk": "A",
+   "text": "I do not know whether to ask for more time or to finish tonight.",
+   "ar": "مش عارف أطلب وقت أكتر ولا أخلص النهاردة."
+  },
+  {
+   "spk": "B",
+   "text": "Finish tonight and ask directly if anything is unclear.",
+   "ar": "خلص النهاردة واسأل مباشرة لو فيه حاجة مش واضحة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "You will fail ___ you study every day.",
+   "options": [
+    "unless",
+    "if not",
+    "though",
+    "whether"
+   ],
+   "answer": 0,
+   "why": "unless = إلا لو."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the test was hard, I passed.",
+   "options": [
+    "Though",
+    "Unless",
+    "Whether",
+    "However"
+   ],
+   "answer": 0,
+   "why": "though = مع إن."
+  },
+  {
+   "type": "mcq",
+   "q": "I do not know ___ to study or to rest.",
+   "options": [
+    "whether",
+    "if",
+    "unless",
+    "though"
+   ],
+   "answer": 0,
+   "why": "مع or بنستخدم whether."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to delay something\"?",
+   "options": [
+    "put off",
+    "go over",
+    "hand in",
+    "give up"
+   ],
+   "answer": 0,
+   "why": "put off = يأجل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"proper\" mean?",
+   "options": [
+    "غير ضروري",
+    "بجدية",
+    "مناسب / صحيح",
+    "يعاقب"
+   ],
+   "answer": 2,
+   "why": "proper = مناسب / صحيح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"repeated\" mean?",
+   "options": [
+    "مستوى / معيار",
+    "عقاب",
+    "مباشرة",
+    "متكرر"
+   ],
+   "answer": 3,
+   "why": "repeated = متكرر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"properly\" mean?",
+   "options": [
+    "قانوني",
+    "بشكل صحيح",
+    "غير قانوني",
+    "غير ضروري"
+   ],
+   "answer": 1,
+   "why": "properly = بشكل صحيح"
+  },
+  {
+   "type": "fill",
+   "q": "___ over your notes the night before the exam.",
+   "answers": [
+    "Go"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Go"
+  },
+  {
+   "type": "fill",
+   "q": "Do not ___ off studying until the last night.",
+   "answers": [
+    "put"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: put"
+  },
+  {
+   "type": "fill",
+   "q": "The school ___ students who cheat.",
+   "answers": [
+    "punishes"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: punishes"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was to write the chapter again.",
+   "answers": [
+    "punishment"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: punishment"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"against the law\"?",
+   "options": [
+    "illegal",
+    "legal",
+    "proper",
+    "essential"
+   ],
+   "answer": 0,
+   "why": "illegal = غير قانوني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"doubt\" mean?",
+   "options": [
+    "غير قانوني",
+    "مناسب / صحيح",
+    "شك",
+    "مستوى / معيار"
+   ],
+   "answer": 2,
+   "why": "doubt = شك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"legal\" mean?",
+   "options": [
+    "بجدية",
+    "قانوني",
+    "بشكل فعّال",
+    "شك"
+   ],
+   "answer": 1,
+   "why": "legal = قانوني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"effective\" mean?",
+   "options": [
+    "بجدية",
+    "متكرر",
+    "غير ضروري",
+    "فعّال"
+   ],
+   "answer": 3,
+   "why": "effective = فعّال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"effectively\" mean?",
+   "options": [
+    "ظالم / غير عادل",
+    "صعوبة",
+    "بشكل فعّال",
+    "مناسب / صحيح"
+   ],
+   "answer": 2,
+   "why": "effectively = بشكل فعّال"
+  }
+ ]
+}

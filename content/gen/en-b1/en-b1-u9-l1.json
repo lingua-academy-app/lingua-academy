@@ -1,0 +1,551 @@
+{
+ "id": "en-b1-u9-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 9,
+ "unit_title": "Education and learning",
+ "order": 1,
+ "title": "Studying and learning: reported speech",
+ "goal": "Talk about study, exams and qualifications, and report what other people said.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الدراسة والتعلم وتنقل كلام الناس (reported speech): She said she was tired / He told me to study. وكلمات الدراسة: academic (أكاديمي)، analyse (يحلل)، analysis (تحليل)، chapter (فصل)، cheat (يغش)، examine (يفحص)، educate (يعلّم)، educated (متعلم)، educational (تعليمي)، laboratory (معمل)، literature (أدب)، qualification (مؤهل)، qualified (مؤهل)، qualify (يتأهل)، secondary (ثانوي)، summarize (يلخص)، theory (نظرية)، practical (عملي)، look up (يبحث عن معلومة)، hand in (يسلم واجب).",
+ "vocab": [
+  {
+   "w": "look up",
+   "ipa": "/lʊk ʌp/",
+   "pron": "لوك أب",
+   "pos": "phrasal verb",
+   "ar": "يبحث عن معلومة",
+   "ex": "Look up the word in the dictionary.",
+   "ex_ar": "دوّر على الكلمة في القاموس.",
+   "use": "look up = يبحث عن معلومة في قاموس أو على النت.",
+   "ex2": "I looked up the address online.",
+   "ex2_ar": "دورت على العنوان على النت.",
+   "rel": "check (يتأكد) · search (يبحث)"
+  },
+  {
+   "w": "hand in",
+   "ipa": "/hænd ɪn/",
+   "pron": "هاند إن",
+   "pos": "phrasal verb",
+   "ar": "يسلّم (واجب)",
+   "ex": "Hand in your homework on Sunday.",
+   "ex_ar": "سلّم الواجب يوم الحد.",
+   "use": "hand in = يسلم واجب أو ورقة للمدرس. hand out = يوزع.",
+   "ex2": "He handed in the report late.",
+   "ex2_ar": "سلّم التقرير متأخر.",
+   "rel": "give (يعطي) · submit (يسلم)",
+   "ant": "keep (يحتفظ)"
+  },
+  {
+   "w": "academic",
+   "ipa": "/ˌækəˈdemɪk/",
+   "pron": "أكَاديمِك",
+   "pos": "adjective",
+   "ar": "أكاديمي / دراسي",
+   "ex": "Her academic results are excellent.",
+   "ex_ar": "نتايجها الدراسية ممتازة.",
+   "use": "academic = مرتبط بالدراسة والجامعة. academics = الدراسة نفسها.",
+   "ex2": "He writes in an academic style.",
+   "ex2_ar": "هو بيكتب بأسلوب أكاديمي.",
+   "rel": "educational (تعليمي) · scholarly (علمي)"
+  },
+  {
+   "w": "analyse",
+   "ipa": "/ˈænəlaɪz/",
+   "pron": "أنَالايز",
+   "pos": "verb",
+   "ar": "يحلل",
+   "ex": "We analyse the results before we write the report.",
+   "ex_ar": "بنحلل النتايج قبل ما نكتب التقرير.",
+   "use": "analyse (بريطاني) / analyze (أمريكي) = يحلل. analysis الاسم.",
+   "ex2": "The teacher asked us to analyse the poem.",
+   "ex2_ar": "المدرس طلب مننا نحلل القصيدة.",
+   "rel": "examine (يفحص) · study (يدرس)",
+   "ant": "ignore (يتجاهل)"
+  },
+  {
+   "w": "analysis",
+   "ipa": "/əˈnæləsɪs/",
+   "pron": "أنَالِسِس",
+   "pos": "noun",
+   "ar": "تحليل",
+   "ex": "The analysis showed three clear problems.",
+   "ex_ar": "التحليل بيّن تلات مشاكل واضحة.",
+   "use": "analysis = التحليل. الجمع analyses بنفس النطق المتغير.",
+   "ex2": "His analysis of the data was very careful.",
+   "ex2_ar": "تحليله للبيانات كان دقيق جدًا.",
+   "rel": "study (دراسة) · examination (فحص)"
+  },
+  {
+   "w": "chapter",
+   "ipa": "/ˈtʃæptər/",
+   "pron": "تشاپتَر",
+   "pos": "noun",
+   "ar": "فصل (في كتاب)",
+   "ex": "Read the first chapter before Thursday.",
+   "ex_ar": "اقرا الفصل الأول قبل الخميس.",
+   "use": "chapter = فصل في كتاب. episode = حلقة مسلسل.",
+   "ex2": "This chapter is about the environment.",
+   "ex2_ar": "الفصل ده عن البيئة.",
+   "rel": "section (قسم) · part (جزء)"
+  },
+  {
+   "w": "cheat",
+   "ipa": "/tʃiːt/",
+   "pron": "تشيت",
+   "pos": "verb",
+   "ar": "يغش",
+   "ex": "Students who cheat lose their marks.",
+   "ex_ar": "الطلبة اللي بيغشوا بيخسروا درجاتهم.",
+   "use": "cheat = يغش في امتحان أو يخدع حد.",
+   "ex2": "He cheated in the test and the teacher saw him.",
+   "ex2_ar": "غش في الاختبار والمدرس شافه.",
+   "rel": "copy (ينقل) · deceive (يخدع)",
+   "ant": "be honest (يكون أمين)"
+  },
+  {
+   "w": "examine",
+   "ipa": "/ɪɡˈzæmɪn/",
+   "pron": "إجزَامين",
+   "pos": "verb",
+   "ar": "يفحص / يمتحن",
+   "ex": "The doctor examined my throat carefully.",
+   "ex_ar": "الدكتور فحص زوري بالراحة.",
+   "use": "examine = يفحص بدقة. exam = امتحان.",
+   "ex2": "The teacher examined the papers twice.",
+   "ex2_ar": "المدرس فحص الأوراق مرتين.",
+   "rel": "check (يفحص) · inspect (يفحص)"
+  },
+  {
+   "w": "educate",
+   "ipa": "/ˈedʒukeɪt/",
+   "pron": "إديوكيت",
+   "pos": "verb",
+   "ar": "يعلّم / يثقّف",
+   "ex": "Schools educate children and prepare them for work.",
+   "ex_ar": "المدارس بتعلم الأطفال وتجهزهم للشغل.",
+   "use": "educate = يعلّم بشكل عام. teach = يدرس مادة معينة.",
+   "ex2": "The campaign educates people about healthy food.",
+   "ex2_ar": "الحملة بتوعّي الناس بالأكل الصحي.",
+   "rel": "teach (يدرّس) · train (يدرب)"
+  },
+  {
+   "w": "educated",
+   "ipa": "/ˈedʒukeɪtɪd/",
+   "pron": "إديوكيتِد",
+   "pos": "adjective",
+   "ar": "متعلم",
+   "ex": "She is a well educated young woman.",
+   "ex_ar": "هي بنت متعلمة كويس.",
+   "use": "educated = متعلم. well educated = متعلم كويس.",
+   "ex2": "Most of the team are educated in public schools.",
+   "ex2_ar": "معظم الفريق اتعلموا في مدارس حكومية.",
+   "rel": "learned (متعلم) · trained (مدرب)",
+   "ant": "uneducated (غير متعلم)"
+  },
+  {
+   "w": "educational",
+   "ipa": "/ˌedʒuˈkeɪʃənl/",
+   "pron": "إديوكيشنَل",
+   "pos": "adjective",
+   "ar": "تعليمي",
+   "ex": "The museum has an educational programme for children.",
+   "ex_ar": "المتحف عنده برنامج تعليمي للأطفال.",
+   "use": "educational = تعليمي ومفيد للتعلم.",
+   "ex2": "This game is fun and educational.",
+   "ex2_ar": "اللعبة دي ممتعة وتعليمية.",
+   "rel": "academic (أكاديمي) · informative (مفيد بالمعلومات)"
+  },
+  {
+   "w": "laboratory",
+   "ipa": "/ˈlæbrətri/",
+   "pron": "لابراتري",
+   "pos": "noun",
+   "ar": "معمل",
+   "ex": "We did the test in the school laboratory.",
+   "ex_ar": "عملنا التجربة في معمل المدرسة.",
+   "use": "laboratory = معمل. lab اختصارها في الكلام.",
+   "ex2": "The laboratory is closed on Friday.",
+   "ex2_ar": "المعمل مقفول يوم الجمعة.",
+   "rel": "lab (معمل) · workshop (ورشة)"
+  },
+  {
+   "w": "literature",
+   "ipa": "/ˈlɪtrətʃər/",
+   "pron": "ليترِتشَر",
+   "pos": "noun",
+   "ar": "أدب",
+   "ex": "She studies English literature at university.",
+   "ex_ar": "هي بتدرس الأدب الإنجليزي في الجامعة.",
+   "use": "literature = الأدب (روايات وشعر). مش literature بمعنى \"مادة علمية\".",
+   "ex2": "Arabic literature has a long history.",
+   "ex2_ar": "الأدب العربي ليه تاريخ طويل.",
+   "rel": "poetry (شعر) · writing (كتابة)"
+  },
+  {
+   "w": "qualification",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+   "pron": "كواليفيكيشن",
+   "pos": "noun",
+   "ar": "مؤهل",
+   "ex": "You need a teaching qualification for this job.",
+   "ex_ar": "محتاج مؤهل تعليمي للشغل ده.",
+   "use": "qualification = شهادة أو مؤهل. qualifications الجمع.",
+   "ex2": "Her qualifications are excellent.",
+   "ex2_ar": "مؤهلاتها ممتازة.",
+   "rel": "certificate (شهادة) · degree (درجة علمية)"
+  },
+  {
+   "w": "qualified",
+   "ipa": "/ˈkwɒlɪfaɪd/",
+   "pron": "كواليفايد",
+   "pos": "adjective",
+   "ar": "مؤهل",
+   "ex": "We need a qualified engineer.",
+   "ex_ar": "إحنا محتاجين مهندس مؤهل.",
+   "use": "qualified = عنده المؤهل المطلوب. qualified to do = مؤهل لـ.",
+   "ex2": "She is qualified to teach physics.",
+   "ex2_ar": "هي مؤهلة تدرس الفيزيا.",
+   "rel": "trained (مدرب) · skilled (ماهر)",
+   "ant": "unqualified (غير مؤهل)"
+  },
+  {
+   "w": "qualify",
+   "ipa": "/ˈkwɒlɪfaɪ/",
+   "pron": "كواليفاي",
+   "pos": "verb",
+   "ar": "يتأهل",
+   "ex": "He qualified as a doctor last year.",
+   "ex_ar": "هو اتأهل كدكتور السنة اللي فاتت.",
+   "use": "qualify = يتأهل أو يجتاز شروط. qualify for = يتأهل لـ.",
+   "ex2": "Our team qualified for the final.",
+   "ex2_ar": "فريقنا اتأهل للنهائي.",
+   "rel": "pass (ينجح) · train (يتدرب)",
+   "ant": "fail (يفشل)"
+  },
+  {
+   "w": "secondary",
+   "ipa": "/ˈsekəndri/",
+   "pron": "سيكَندري",
+   "pos": "adjective",
+   "ar": "ثانوي",
+   "ex": "My sister is in secondary school.",
+   "ex_ar": "أختي في المدرسة الثانوية.",
+   "use": "secondary school = ثانوية. primary = ابتدائي.",
+   "ex2": "Secondary education is free here.",
+   "ex2_ar": "التعليم الثانوي مجاني هنا.",
+   "rel": "high school (ثانوي)",
+   "ant": "primary (ابتدائي)"
+  },
+  {
+   "w": "summarize",
+   "ipa": "/ˈsʌməraɪz/",
+   "pron": "سَمَرايز",
+   "pos": "verb",
+   "ar": "يلخص",
+   "ex": "Summarize the article in five lines.",
+   "ex_ar": "لخص المقال في خمس سطور.",
+   "use": "summarize / summarise = يلخص. summary = ملخص.",
+   "ex2": "She summarized the lesson for her friend.",
+   "ex2_ar": "لخصت الدرس لصاحبتها.",
+   "rel": "shorten (يقصر) · sum up (يلخص)"
+  },
+  {
+   "w": "theory",
+   "ipa": "/ˈθɪəri/",
+   "pron": "ثيوري",
+   "pos": "noun",
+   "ar": "نظرية",
+   "ex": "The theory is easy, but the practice is hard.",
+   "ex_ar": "النظرية سهلة، لكن التطبيق صعب.",
+   "use": "in theory = نظريًا. theory عكسها practice.",
+   "ex2": "This theory explains how the earth moves.",
+   "ex2_ar": "النظرية دي بتشرح الأرض بتتحرك إزاي.",
+   "rel": "idea (فكرة) · explanation (تفسير)",
+   "ant": "practice (تطبيق)"
+  },
+  {
+   "w": "practical",
+   "ipa": "/ˈpræktɪkl/",
+   "pron": "پراكتيكَل",
+   "pos": "adjective",
+   "ar": "عملي",
+   "ex": "The course has a practical part every week.",
+   "ex_ar": "الكورس فيه جزء عملي كل أسبوع.",
+   "use": "practical = عملي ومفيد في الواقع. عكسها theoretical.",
+   "ex2": "We need a practical solution, not a theory.",
+   "ex2_ar": "محتاجين حل عملي، مش نظرية.",
+   "rel": "useful (مفيد) · realistic (واقعي)",
+   "ant": "theoretical (نظري)"
+  }
+ ],
+ "grammar": {
+  "title": "Reported speech: say and tell",
+  "ar": "لما تنقل كلام حد بنغير الزمن خطوة لورا: \"I am tired\" → She said (that) she was tired. \"I studied\" → He said he had studied. will → would، can → could، must → had to. say + كلام: She said she was busy. tell + الشخص: She told me she was busy. الأوامر: He told me to study. النفي: He told me not to cheat. الطلب: She asked me to help.",
+  "examples": [
+   [
+    "\"I am tired,\" she said. → She said that she was tired.",
+    "«أنا تعبانة» قالت. → قالت إنها كانت تعبانة."
+   ],
+   [
+    "\"I finished the chapter,\" he said. → He said he had finished the chapter.",
+    "«خلصت الفصل» قال. → قال إنه كان خلص الفصل."
+   ],
+   [
+    "\"I will help you,\" she said. → She said she would help me.",
+    "«هساعدك» قالت. → قالت إنها هتساعدني."
+   ],
+   [
+    "\"Study the theory,\" the teacher said. → The teacher told us to study the theory.",
+    "«ذاكروا النظرية» المدرس قال. → المدرس قال لنا نذاكر النظرية."
+   ],
+   [
+    "\"Do not cheat in the exam,\" he said. → He told us not to cheat in the exam.",
+    "«ماتغشوش في الامتحان» قال. → قال لنا مانغشش في الامتحان."
+   ],
+   [
+    "\"Can you hand in the report today?\" she asked. → She asked me to hand in the report that day.",
+    "«تقدر تسلّم التقرير النهاردة؟» سألت. → سألتني أسلم التقرير في نفس اليوم."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She said me that she was tired.",
+    "She told me that she was tired.",
+    "tell + الشخص، say من غير شخص."
+   ],
+   [
+    "He said he is tired.",
+    "He said he was tired.",
+    "بنرجع الزمن خطوة لورا."
+   ],
+   [
+    "She told me study.",
+    "She told me to study.",
+    "الأوامر: tell + شخص + to + فعل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you finish the third chapter?",
+   "ar": "خلصت الفصل التالت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not yet. The theory is difficult, so I looked up two words.",
+   "ar": "لسه. النظرية صعبة، فدورت على كلمتين."
+  },
+  {
+   "spk": "A",
+   "text": "What did the teacher say about the report?",
+   "ar": "المدرس قال إيه عن التقرير؟"
+  },
+  {
+   "spk": "B",
+   "text": "She said we had to hand it in on Sunday.",
+   "ar": "قالت إننا لازم نسلمه يوم الحد."
+  },
+  {
+   "spk": "A",
+   "text": "And the practical part?",
+   "ar": "والجزء العملي؟"
+  },
+  {
+   "spk": "B",
+   "text": "She told us to summarize the analysis in five lines.",
+   "ar": "قالت لنا نلخص التحليل في خمس سطور."
+  },
+  {
+   "spk": "A",
+   "text": "I can help you in the laboratory tomorrow.",
+   "ar": "أقدر أساعدك في المعمل بكرة."
+  },
+  {
+   "spk": "B",
+   "text": "Great. My sister is in secondary school and she needs help too.",
+   "ar": "تمام. أختي في الثانوي ومحتاجة مساعدة كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "\"I am busy,\" she said. → She said she ___ busy.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "why": "بنرجع الزمن: am → was."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ me that he had finished the chapter.",
+   "options": [
+    "told",
+    "said",
+    "said to",
+    "tells"
+   ],
+   "answer": 0,
+   "why": "tell + الشخص."
+  },
+  {
+   "type": "mcq",
+   "q": "The teacher told us ___ cheat in the exam.",
+   "options": [
+    "not to",
+    "to not",
+    "don't",
+    "no"
+   ],
+   "answer": 0,
+   "why": "الأمر المنفي: told + not to + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to give your homework to the teacher\"?",
+   "options": [
+    "hand in",
+    "look up",
+    "hand out",
+    "take up"
+   ],
+   "answer": 0,
+   "why": "hand in = يسلم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"analyse\" mean?",
+   "options": [
+    "يحلل",
+    "يسلّم (واجب)",
+    "يبحث عن معلومة",
+    "ثانوي"
+   ],
+   "answer": 0,
+   "why": "analyse = يحلل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"look up\" mean?",
+   "options": [
+    "يبحث عن معلومة",
+    "أدب",
+    "يعلّم / يثقّف",
+    "مؤهل"
+   ],
+   "answer": 0,
+   "why": "look up = يبحث عن معلومة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"secondary\" mean?",
+   "options": [
+    "يحلل",
+    "يتأهل",
+    "ثانوي",
+    "يعلّم / يثقّف"
+   ],
+   "answer": 2,
+   "why": "secondary = ثانوي"
+  },
+  {
+   "type": "fill",
+   "q": "___ up the word in the dictionary.",
+   "answers": [
+    "Look"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Look"
+  },
+  {
+   "type": "fill",
+   "q": "___ in your homework on Sunday.",
+   "answers": [
+    "Hand"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Hand"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ results are excellent.",
+   "answers": [
+    "academic"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: academic"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ the results before we write the report.",
+   "answers": [
+    "analyse"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: analyse"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a chapter of a book is...\"?",
+   "options": [
+    "a part of a book",
+    "a kind of exam",
+    "a school subject",
+    "a library"
+   ],
+   "answer": 0,
+   "why": "chapter = فصل في كتاب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"academic\" mean?",
+   "options": [
+    "أكاديمي / دراسي",
+    "أدب",
+    "يتأهل",
+    "يغش"
+   ],
+   "answer": 0,
+   "why": "academic = أكاديمي / دراسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"qualified\" mean?",
+   "options": [
+    "مؤهل",
+    "أدب",
+    "يفحص / يمتحن",
+    "يلخص"
+   ],
+   "answer": 0,
+   "why": "qualified = مؤهل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"theory\" mean?",
+   "options": [
+    "نظرية",
+    "فصل (في كتاب)",
+    "يتأهل",
+    "مؤهل"
+   ],
+   "answer": 0,
+   "why": "theory = نظرية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"educated\" mean?",
+   "options": [
+    "مؤهل",
+    "عملي",
+    "يغش",
+    "متعلم"
+   ],
+   "answer": 3,
+   "why": "educated = متعلم"
+  }
+ ]
+}

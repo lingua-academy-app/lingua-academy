@@ -1,0 +1,560 @@
+{
+ "id": "en-b1-u9-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 9,
+ "unit_title": "Education and learning",
+ "order": 2,
+ "title": "Feelings about learning: verb patterns",
+ "goal": "Describe how you feel about studying and use the right verb pattern after common verbs.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن مشاعرك في الدراسة: annoyed (متضايق)، confused (لخبطان)، disappointed (مخدول)، embarrassed (محرج)، frightened (خايف)، keen (متحمس)، mad (غضبان)، pleasant (لطيف)، unpleasant (غير لطيف)، uncomfortable (غير مريح)، smart (ذكي)، careless (مهمل)، honest (أمين)، amazed (مندهش)، bother (يزعج)، give up (يستسلم)، keep up with (يلاحق) — وقاعدة الفعل بعد الفعل: enjoy doing / want to do / suggest doing.",
+ "vocab": [
+  {
+   "w": "give up",
+   "ipa": "/ɡɪv ʌp/",
+   "pron": "جيف أب",
+   "pos": "phrasal verb",
+   "ar": "يستسلم / يبطل",
+   "ex": "Do not give up when the chapter is difficult.",
+   "ex_ar": "ماتستسلمش لما الفصل يبقى صعب.",
+   "use": "give up = يستسلم أو يبطل عادة. give up smoking = يبطل سجاير.",
+   "ex2": "He gave up after two weeks of study.",
+   "ex2_ar": "استسلم بعد أسبوعين مذاكرة.",
+   "rel": "stop (يبطل) · quit (يبطل)",
+   "ant": "keep going (يكمل)"
+  },
+  {
+   "w": "keep up with",
+   "ipa": "/kiːp ʌp wɪð/",
+   "pron": "كيب أب وِذ",
+   "pos": "phrasal verb",
+   "ar": "يلاحق / يواكب",
+   "ex": "It is hard to keep up with the class when you are ill.",
+   "ex_ar": "صعب تلاحق الفصل وانت مريض.",
+   "use": "keep up with = يواكب سرعة حد أو حاجة. keep up = يكمل بنفس المستوى.",
+   "ex2": "She reads every day to keep up with the group.",
+   "ex2_ar": "بتقرا كل يوم عشان تواكب المجموعة.",
+   "rel": "follow (يتابع) · match (يساوي)",
+   "ant": "fall behind (يتأخر)"
+  },
+  {
+   "w": "amazed",
+   "ipa": "/əˈmeɪzd/",
+   "pron": "أميزد",
+   "pos": "adjective",
+   "ar": "مندهش",
+   "ex": "I was amazed when I passed the exam.",
+   "ex_ar": "كنت مندهش لما نجحت في الامتحان.",
+   "use": "amazed = مندهش بشدة. be amazed at/by something.",
+   "ex2": "She was amazed at how fast he learned.",
+   "ex2_ar": "كانت مندهشة من سرعة تعلمه.",
+   "rel": "surprised (متفاجئ) · shocked (مصدوم)",
+   "ant": "bored (زهقان)"
+  },
+  {
+   "w": "annoyed",
+   "ipa": "/əˈnɔɪd/",
+   "pron": "أنويد",
+   "pos": "adjective",
+   "ar": "متضايق",
+   "ex": "He was annoyed because the class started late.",
+   "ex_ar": "كان متضايق لأن الحصة بدأت متأخر.",
+   "use": "annoyed = متضايق. annoyed with a person / at a thing.",
+   "ex2": "The teacher was annoyed at the noise.",
+   "ex2_ar": "المدرس اتضايق من الدوشة.",
+   "rel": "angry (غضبان) · upset (متضايق)",
+   "ant": "pleased (مبسوط)"
+  },
+  {
+   "w": "annoying",
+   "ipa": "/əˈnɔɪɪŋ/",
+   "pron": "أنويينج",
+   "pos": "adjective",
+   "ar": "مضايق (للشيء)",
+   "ex": "The noise from the street is really annoying.",
+   "ex_ar": "الدوشة من الشارع مضايقة جدًا.",
+   "use": "annoying = الشيء نفسه بيضايق. annoyed = الشخص متضايق.",
+   "ex2": "It is annoying when the internet stops.",
+   "ex2_ar": "مضايق لما النت يقف.",
+   "rel": "irritating (مضايق) · boring (ممل)",
+   "ant": "pleasant (لطيف)"
+  },
+  {
+   "w": "bother",
+   "ipa": "/ˈbɒðər/",
+   "pron": "بوذَر",
+   "pos": "verb",
+   "ar": "يزعج / يتعب نفسه",
+   "ex": "Sorry to bother you, but I need help with this chapter.",
+   "ex_ar": "آسف أزعجك، لكن محتاج مساعدة في الفصل ده.",
+   "use": "bother = يزعج حد أو يتعب نفسه في حاجة. don't bother = ماتتعبش نفسك.",
+   "ex2": "Do not bother him while he is studying.",
+   "ex2_ar": "ماتزعجهوش وهو بيدرس.",
+   "rel": "disturb (يزعج) · trouble (يتعب)"
+  },
+  {
+   "w": "confused",
+   "ipa": "/kənˈfjuːzd/",
+   "pron": "كنفيوزد",
+   "pos": "adjective",
+   "ar": "مشوش / لخبطان",
+   "ex": "I was confused by the last part of the theory.",
+   "ex_ar": "كنت مشوش من الجزء الأخير من النظرية.",
+   "use": "confused = الشخص لخبطان. confusing = الحاجة نفسها بتلخبط.",
+   "ex2": "She looked confused when I asked about the exam.",
+   "ex2_ar": "بان عليها اللخبطة لما سألت عن الامتحان.",
+   "rel": "unsure (مش متأكد) · puzzled (محير)",
+   "ant": "clear (واضح)"
+  },
+  {
+   "w": "disappointed",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "pron": "ديسَبوينتِد",
+   "pos": "adjective",
+   "ar": "محبط / مخذول",
+   "ex": "He was disappointed with his marks.",
+   "ex_ar": "كان محبط من درجاته.",
+   "use": "disappointed = الشخص مخذول. disappointed with/in something.",
+   "ex2": "I was disappointed in my own work.",
+   "ex2_ar": "كنت مخذول من شغلي.",
+   "rel": "sad (زعلان) · unhappy (مش مبسوط)",
+   "ant": "pleased (مبسوط)"
+  },
+  {
+   "w": "disappointing",
+   "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+   "pron": "ديسَبوينتينج",
+   "pos": "adjective",
+   "ar": "مخيب للآمال",
+   "ex": "The result was disappointing for the whole class.",
+   "ex_ar": "النتيجة كانت مخيبة للفصل كله.",
+   "use": "disappointing = الحاجة نفسها مخيبة. disappointed = الشخص.",
+   "ex2": "It was a disappointing lesson.",
+   "ex2_ar": "كان درس مخيب.",
+   "rel": "poor (ضعيف) · bad (وحش)",
+   "ant": "impressive (مبهر)"
+  },
+  {
+   "w": "embarrassing",
+   "ipa": "/ɪmˈbærəsɪŋ/",
+   "pron": "إمبارَسِنج",
+   "pos": "adjective",
+   "ar": "محرج",
+   "ex": "It was embarrassing to forget my own name in class.",
+   "ex_ar": "كان محرج إني أنسى اسمي في الفصل.",
+   "use": "embarrassing = الحاجة محرجة. embarrassed = الشخص محرج.",
+   "ex2": "An embarrassing mistake appeared on the screen.",
+   "ex2_ar": "غلط محرج ظهر على الشاشة.",
+   "rel": "awkward (محرج) · uncomfortable (غير مريح)"
+  },
+  {
+   "w": "frightened",
+   "ipa": "/ˈfraɪtnd/",
+   "pron": "فرايتِند",
+   "pos": "adjective",
+   "ar": "خايف",
+   "ex": "She was frightened of the exam.",
+   "ex_ar": "كانت خايفة من الامتحان.",
+   "use": "frightened = خايف. frightened of something.",
+   "ex2": "The children were frightened by the noise.",
+   "ex2_ar": "الأطفال خافوا من الصوت.",
+   "rel": "scared (خايف) · afraid (خايف)",
+   "ant": "calm (هادي)"
+  },
+  {
+   "w": "frightening",
+   "ipa": "/ˈfraɪtnɪŋ/",
+   "pron": "فرايتِنينج",
+   "pos": "adjective",
+   "ar": "مخيف",
+   "ex": "The exam was frightening at first.",
+   "ex_ar": "الامتحان كان مخيف في الأول.",
+   "use": "frightening = الحاجة مخيفة. frightened = الشخص خايف.",
+   "ex2": "It is frightening how fast the year passed.",
+   "ex2_ar": "مخيف إزاي السنة عدت بسرعة.",
+   "rel": "scary (مخيف) · terrible (مرعب)",
+   "ant": "relaxing (مريح)"
+  },
+  {
+   "w": "keen",
+   "ipa": "/kiːn/",
+   "pron": "كين",
+   "pos": "adjective",
+   "ar": "متحمس / حريص",
+   "ex": "She is very keen to learn Japanese.",
+   "ex_ar": "هي متحمسة جدًا تتعلم ياباني.",
+   "use": "keen to do = متحمس يعمل. keen on = بيحب.",
+   "ex2": "He is keen on science.",
+   "ex2_ar": "هو بيحب العلم.",
+   "rel": "eager (متحمس) · interested (مهتم)",
+   "ant": "uninterested (غير مهتم)"
+  },
+  {
+   "w": "mad",
+   "ipa": "/mæd/",
+   "pron": "ماد",
+   "pos": "adjective",
+   "ar": "غضبان / مجنون",
+   "ex": "My father was mad when he saw my marks.",
+   "ex_ar": "بابا اتنرفز لما شاف درجاتي.",
+   "use": "mad = غضبان (في الكلام الأمريكي) أو مجنون. mad about = مولع بـ.",
+   "ex2": "She was mad about the change in the timetable.",
+   "ex2_ar": "كانت متضايقة جدًا من تغيير الجدول.",
+   "rel": "angry (غضبان) · crazy (مجنون)",
+   "ant": "calm (هادي)"
+  },
+  {
+   "w": "pleasant",
+   "ipa": "/ˈpleznt/",
+   "pron": "پليزِنت",
+   "pos": "adjective",
+   "ar": "لطيف / ممتع",
+   "ex": "We had a pleasant lesson about literature.",
+   "ex_ar": "كان عندنا درس لطيف عن الأدب.",
+   "use": "pleasant = لطيف ومريح. عكسها unpleasant.",
+   "ex2": "The laboratory is a pleasant place to work.",
+   "ex2_ar": "المعمل مكان لطيف للشغل.",
+   "rel": "nice (لطيف) · enjoyable (ممتع)",
+   "ant": "unpleasant (غير لطيف)"
+  },
+  {
+   "w": "unpleasant",
+   "ipa": "/ʌnˈpleznt/",
+   "pron": "أنپليزِنت",
+   "pos": "adjective",
+   "ar": "غير لطيف",
+   "ex": "There was an unpleasant smell in the laboratory.",
+   "ex_ar": "كان فيه ريحة غير لطيفة في المعمل.",
+   "use": "unpleasant = غير لطيف أو مزعج.",
+   "ex2": "He said something unpleasant to the new student.",
+   "ex2_ar": "قال حاجة غير لطيفة للطالب الجديد.",
+   "rel": "horrible (وحش) · rude (وقح)",
+   "ant": "pleasant (لطيف)"
+  },
+  {
+   "w": "uncomfortable",
+   "ipa": "/ʌnˈkʌmftəbl/",
+   "pron": "أنكَمفتَبِل",
+   "pos": "adjective",
+   "ar": "غير مريح",
+   "ex": "The chairs in the library are uncomfortable.",
+   "ex_ar": "كراسي المكتبة غير مريحة.",
+   "use": "uncomfortable = غير مريح جسديًا أو محرج اجتماعيًا.",
+   "ex2": "I felt uncomfortable asking that question.",
+   "ex2_ar": "حسيت إن السؤال ده محرج.",
+   "rel": "awkward (محرج) · painful (مؤلم)",
+   "ant": "comfortable (مريح)"
+  },
+  {
+   "w": "smart",
+   "ipa": "/smɑːrt/",
+   "pron": "سمارت",
+   "pos": "adjective",
+   "ar": "ذكي / أنيق",
+   "ex": "She is smart and studies quickly.",
+   "ex_ar": "هي ذكية وبتذاكر بسرعة.",
+   "use": "smart = ذكي أو أنيق في اللبس.",
+   "ex2": "He wore a smart shirt to the interview.",
+   "ex2_ar": "لبس قميص أنيق للمقابلة.",
+   "rel": "clever (ذكي) · intelligent (ذكي)",
+   "ant": "stupid (غبي)"
+  },
+  {
+   "w": "careless",
+   "ipa": "/ˈkeərləs/",
+   "pron": "كِيرلِس",
+   "pos": "adjective",
+   "ar": "مهمل",
+   "ex": "Careless mistakes cost me five marks.",
+   "ex_ar": "الأغلاط المهملة ضيعت مني خمس درجات.",
+   "use": "careless = مهمل ومش مركز. carelessly = بإهمال.",
+   "ex2": "He was careless with his notes.",
+   "ex2_ar": "كان مهمل في نوتاته.",
+   "rel": "sloppy (مهمل) · untidy (مبعثر)",
+   "ant": "careful (مركز)"
+  },
+  {
+   "w": "honest",
+   "ipa": "/ˈɒnɪst/",
+   "pron": "أونِست",
+   "pos": "adjective",
+   "ar": "أمين / صادق",
+   "ex": "Be honest with your teacher about the mistake.",
+   "ex_ar": "كن أمين مع مدرسك في الغلط.",
+   "use": "honest = صادق. honestly = بصراحة. to be honest = بصراحة.",
+   "ex2": "An honest answer is better than a nice one.",
+   "ex2_ar": "الإجابة الأمينة أحسن من الحلوة.",
+   "rel": "truthful (صادق) · fair (عادل)",
+   "ant": "dishonest (غير أمين)"
+  }
+ ],
+ "grammar": {
+  "title": "Verb patterns: enjoy doing, want to do, suggest doing",
+  "ar": "بعض الأفعال بعدها -ing: enjoy, finish, avoid, keep, mind, suggest, practise. وبعضها بعدها to + فعل: want, need, decide, hope, plan, learn, try, promise. بعض الأفعال تنفع الاتنين بمعنى مختلف: stop doing = يبطل، stop to do = يقف عشان يعمل حاجة. بعد حروف الجر دايمًا -ing: good at learning, interested in reading. after enjoy مفيش to.",
+  "examples": [
+   [
+    "I enjoy learning new words.",
+    "أنا بستمتع بتعلم كلمات جديدة."
+   ],
+   [
+    "She finished reading the chapter.",
+    "خلصت قراية الفصل."
+   ],
+   [
+    "We decided to study in the laboratory.",
+    "قررنا نذاكر في المعمل."
+   ],
+   [
+    "He suggested doing the practical part first.",
+    "اقترح نعمل الجزء العملي الأول."
+   ],
+   [
+    "I am interested in Japanese literature.",
+    "أنا مهتم بالأدب الياباني."
+   ],
+   [
+    "They kept asking questions until the teacher explained.",
+    "فضلوا يسألوا لحد ما المدرس شرح."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I enjoy to read.",
+    "I enjoy reading.",
+    "enjoy + -ing."
+   ],
+   [
+    "She suggested to go early.",
+    "She suggested going early.",
+    "suggest + -ing."
+   ],
+   [
+    "He wants learning Japanese.",
+    "He wants to learn Japanese.",
+    "want + to + فعل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look annoyed today.",
+   "ar": "شكلك متضايق النهاردة."
+  },
+  {
+   "spk": "B",
+   "text": "I am. The last chapter was really confusing.",
+   "ar": "أيوه. الفصل الأخير كان ملخبط جدًا."
+  },
+  {
+   "spk": "A",
+   "text": "Do not give up. I can explain the theory again.",
+   "ar": "ماتستسلمش. أقدر أشرح النظرية تاني."
+  },
+  {
+   "spk": "B",
+   "text": "Thanks. I enjoy learning with you, but I feel uncomfortable asking in class.",
+   "ar": "شكرًا. أنا بستمتع بالتعلم معاك، لكن بحس إن السؤال في الفصل محرج."
+  },
+  {
+   "spk": "A",
+   "text": "That is normal. I was frightened of asking too.",
+   "ar": "ده طبيعي. أنا كمان كنت خايف أسأل."
+  },
+  {
+   "spk": "B",
+   "text": "And I am keen to keep up with the group.",
+   "ar": "وأنا متحمس ألاحق المجموعة."
+  },
+  {
+   "spk": "A",
+   "text": "Then we should practise every evening.",
+   "ar": "يبقى لازم نتدرب كل ليلة."
+  },
+  {
+   "spk": "B",
+   "text": "Good idea. An honest mistake is better than a careless one.",
+   "ar": "فكرة كويسة. الغلط الأمين أحسن من الغلط المهمل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I enjoy ___ new words.",
+   "options": [
+    "learning",
+    "to learn",
+    "learn",
+    "learned"
+   ],
+   "answer": 0,
+   "why": "enjoy + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "We decided ___ in the laboratory.",
+   "options": [
+    "to study",
+    "studying",
+    "study",
+    "studied"
+   ],
+   "answer": 0,
+   "why": "decide + to + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "He suggested ___ the practical part first.",
+   "options": [
+    "doing",
+    "to do",
+    "do",
+    "did"
+   ],
+   "answer": 0,
+   "why": "suggest + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to stop trying\"?",
+   "options": [
+    "give up",
+    "keep up with",
+    "look up",
+    "hand in"
+   ],
+   "answer": 0,
+   "why": "give up = يستسلم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"unpleasant\" mean?",
+   "options": [
+    "مخيف",
+    "غير لطيف",
+    "مخيب للآمال",
+    "مهمل"
+   ],
+   "answer": 1,
+   "why": "unpleasant = غير لطيف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"honest\" mean?",
+   "options": [
+    "غضبان / مجنون",
+    "يزعج / يتعب نفسه",
+    "محبط / مخذول",
+    "أمين / صادق"
+   ],
+   "answer": 3,
+   "why": "honest = أمين / صادق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"frightening\" mean?",
+   "options": [
+    "أمين / صادق",
+    "مهمل",
+    "يستسلم / يبطل",
+    "مخيف"
+   ],
+   "answer": 3,
+   "why": "frightening = مخيف"
+  },
+  {
+   "type": "fill",
+   "q": "Do not ___ up when the chapter is difficult.",
+   "answers": [
+    "give"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: give"
+  },
+  {
+   "type": "fill",
+   "q": "It is hard to ___ up with the class when you are ill.",
+   "answers": [
+    "keep"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: keep"
+  },
+  {
+   "type": "fill",
+   "q": "I was ___ when I passed the exam.",
+   "answers": [
+    "amazed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: amazed"
+  },
+  {
+   "type": "fill",
+   "q": "He was ___ because the class started late.",
+   "answers": [
+    "annoyed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: annoyed"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which adjective describes a person who is very interested in something?",
+   "options": [
+    "keen",
+    "careless",
+    "unpleasant",
+    "mad"
+   ],
+   "answer": 0,
+   "why": "keen = متحمس."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"uncomfortable\" mean?",
+   "options": [
+    "غير مريح",
+    "ذكي / أنيق",
+    "يلاحق / يواكب",
+    "يزعج / يتعب نفسه"
+   ],
+   "answer": 0,
+   "why": "uncomfortable = غير مريح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"confused\" mean?",
+   "options": [
+    "مشوش / لخبطان",
+    "محبط / مخذول",
+    "ذكي / أنيق",
+    "مخيف"
+   ],
+   "answer": 0,
+   "why": "confused = مشوش / لخبطان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"embarrassing\" mean?",
+   "options": [
+    "محبط / مخذول",
+    "ذكي / أنيق",
+    "محرج",
+    "غضبان / مجنون"
+   ],
+   "answer": 2,
+   "why": "embarrassing = محرج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"careless\" mean?",
+   "options": [
+    "مهمل",
+    "غير لطيف",
+    "مخيب للآمال",
+    "مخيف"
+   ],
+   "answer": 0,
+   "why": "careless = مهمل"
+  }
+ ]
+}
