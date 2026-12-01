@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u24-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 24,
+ "unit_title": "Home and housework",
+ "order": 1,
+ "title": "Houses and furniture: have something done",
+ "goal": "Describe houses, rooms and furniture, and talk about jobs you pay others to do.",
+ "explain_ar": "الدرس ده عن البيوت والأثاث: mansion, bungalow, cellar, chimney, roof, staircase, corridor, hallway, doorstep, carpet, rug, cushion, mattress, pillow, duvet, drawer, armchair, stool, terrace, patio. وفي القواعد: have / get something done (حد تاني بيعمل الشغل ليك).",
+ "vocab": [
+  {
+   "w": "mansion",
+   "ipa": "/ˈmænʃn/",
+   "pron": "مانشن",
+   "pos": "noun",
+   "ar": "قصر",
+   "ex": "They live in a huge mansion.",
+   "ex_ar": "بيعيشوا في قصر ضخم.",
+   "use": "mansion = بيت كبير جداً وفخم.",
+   "ex2": "The mansion has twenty rooms.",
+   "ex2_ar": "القصر فيه عشرين أوضة.",
+   "rel": "palace (قصر) · villa (فيلا)",
+   "ant": "cottage (كوخ)"
+  },
+  {
+   "w": "bungalow",
+   "ipa": "/ˈbʌŋɡələʊ/",
+   "pron": "بانجلو",
+   "pos": "noun",
+   "ar": "بيت من دور واحد",
+   "ex": "My grandparents live in a bungalow.",
+   "ex_ar": "جدي وجدتي ساكنين في بيت دور واحد.",
+   "use": "bungalow = بيت من طابق واحد.",
+   "ex2": "A bungalow is easy for old people.",
+   "ex2_ar": "البيت ذو الدور الواحد سهل لكبار السن.",
+   "rel": "cottage (كوخ) · house (بيت)"
+  },
+  {
+   "w": "cellar",
+   "ipa": "/ˈselə/",
+   "pron": "سيلَر",
+   "pos": "noun",
+   "ar": "قبو",
+   "ex": "We store wine in the cellar.",
+   "ex_ar": "بنخزن النبيذ في القبو.",
+   "use": "cellar = غرفة تحت الأرض لتخزين الأشياء.",
+   "ex2": "The cellar was cold and dark.",
+   "ex2_ar": "القبو كان بارد ومظلم.",
+   "rel": "basement (بدروم) · vault (قبو)",
+   "ant": "attic (علية)"
+  },
+  {
+   "w": "chimney",
+   "ipa": "/ˈtʃɪmni/",
+   "pron": "تشيمني",
+   "pos": "noun",
+   "ar": "مدخنة",
+   "ex": "Smoke rose from the chimney.",
+   "ex_ar": "الدخان طلع من المدخنة.",
+   "use": "chimney = أنبوب بيخرج دخان النار من البيت.",
+   "ex2": "The chimney needs cleaning.",
+   "ex2_ar": "المدخنة محتاجة تنضيف.",
+   "rel": "flue (مدخنة) · stack (مدخنة)"
+  },
+  {
+   "w": "roof",
+   "ipa": "/ruːf/",
+   "pron": "روف",
+   "pos": "noun",
+   "ar": "سقف",
+   "ex": "The roof leaks when it rains.",
+   "ex_ar": "السقف بيسرب لما تمطر.",
+   "use": "roof = الجزء العلوي من البيت. وكمان: سقف الحلق.",
+   "ex2": "We sat on the roof to watch the stars.",
+   "ex2_ar": "قعدنا على السطح نتفرج على النجوم.",
+   "rel": "ceiling (سقف داخلي) · top (قمة)",
+   "ant": "floor (أرضية)"
+  },
+  {
+   "w": "staircase",
+   "ipa": "/ˈsteəkeɪs/",
+   "pron": "ستيَركيس",
+   "pos": "noun",
+   "ar": "سلم",
+   "ex": "A wide staircase led to the first floor.",
+   "ex_ar": "سلم عريض وصّل للدور الأول.",
+   "use": "staircase = السلم بكل درجاته.",
+   "ex2": "He ran down the staircase.",
+   "ex2_ar": "جري على السلم لتحت.",
+   "rel": "stairs (سلالم) · steps (درجات)"
+  },
+  {
+   "w": "corridor",
+   "ipa": "/ˈkɒrɪdɔː/",
+   "pron": "كوريدور",
+   "pos": "noun",
+   "ar": "ممر",
+   "ex": "The classrooms are along this corridor.",
+   "ex_ar": "الفصول على طول الممر ده.",
+   "use": "corridor = ممر ضيق جوه مبنى.",
+   "ex2": "The corridor was empty.",
+   "ex2_ar": "الممر كان فاضي.",
+   "rel": "hallway (ممر) · passage (ممر)"
+  },
+  {
+   "w": "hallway",
+   "ipa": "/ˈhɔːlweɪ/",
+   "pron": "هول واي",
+   "pos": "noun",
+   "ar": "ردهة",
+   "ex": "Leave your shoes in the hallway.",
+   "ex_ar": "سيب جزمتك في الردهة.",
+   "use": "hallway = المدخل أو الممر جوه البيت.",
+   "ex2": "The hallway smelled of coffee.",
+   "ex2_ar": "الردهة ريحتها قهوة.",
+   "rel": "corridor (ممر) · entrance (مدخل)"
+  },
+  {
+   "w": "doorstep",
+   "ipa": "/ˈdɔːstep/",
+   "pron": "دور ستيب",
+   "pos": "noun",
+   "ar": "عتبة الباب",
+   "ex": "The parcel was left on the doorstep.",
+   "ex_ar": "الطرد اتساب على عتبة الباب.",
+   "use": "doorstep = درجة قدام الباب من برا.",
+   "ex2": "Reporters waited on his doorstep.",
+   "ex2_ar": "صحفيين استنوا على عتبة بابه.",
+   "rel": "threshold (عتبة) · porch (شرفة)"
+  },
+  {
+   "w": "carpet",
+   "ipa": "/ˈkɑːpɪt/",
+   "pron": "كاربت",
+   "pos": "noun",
+   "ar": "سجاد مفروش",
+   "ex": "We need to replace the old carpet.",
+   "ex_ar": "لازم نبدل السجاد القديم.",
+   "use": "carpet = سجاد بيغطي الأرض كلها.",
+   "ex2": "The red carpet was rolled out for the star.",
+   "ex2_ar": "فردوا السجادة الحمرا للنجم.",
+   "rel": "rug (سجادة) · mat (دواسة)"
+  },
+  {
+   "w": "rug",
+   "ipa": "/rʌɡ/",
+   "pron": "راج",
+   "pos": "noun",
+   "ar": "سجادة صغيرة",
+   "ex": "A soft rug lay in front of the fire.",
+   "ex_ar": "سجادة ناعمة كانت قدام النار.",
+   "use": "rug = سجادة صغيرة بتتحط على الأرض.",
+   "ex2": "The cat sleeps on the rug.",
+   "ex2_ar": "القطة بتنام على السجادة.",
+   "rel": "carpet (سجاد) · mat (دواسة)"
+  },
+  {
+   "w": "cushion",
+   "ipa": "/ˈkʊʃn/",
+   "pron": "كوشن",
+   "pos": "noun",
+   "ar": "وسادة",
+   "ex": "She put a cushion behind her back.",
+   "ex_ar": "حطت وسادة ورا ضهرها.",
+   "use": "cushion = وسادة صغيرة للكنبة أو الكرسي.",
+   "ex2": "The sofa has bright cushions.",
+   "ex2_ar": "الكنبة عليها وسايد ملونة.",
+   "rel": "pillow (مخدة) · pad (وسادة)"
+  },
+  {
+   "w": "mattress",
+   "ipa": "/ˈmætrəs/",
+   "pron": "ماتريس",
+   "pos": "noun",
+   "ar": "مرتبة",
+   "ex": "This mattress is too hard.",
+   "ex_ar": "المرتبة دي قاسية أوي.",
+   "use": "mattress = الجزء اللي بتنام عليه فوق السرير.",
+   "ex2": "We bought a new mattress.",
+   "ex2_ar": "اشترينا مرتبة جديدة.",
+   "rel": "bed (سرير) · futon (مرتبة)"
+  },
+  {
+   "w": "pillow",
+   "ipa": "/ˈpɪləʊ/",
+   "pron": "بيلو",
+   "pos": "noun",
+   "ar": "مخدة",
+   "ex": "I can't sleep without my pillow.",
+   "ex_ar": "مقدرش أنام من غير مخدتي.",
+   "use": "pillow = مخدة للراس.",
+   "ex2": "He put a pillow under his head.",
+   "ex2_ar": "حط مخدة تحت راسه.",
+   "rel": "cushion (وسادة) · bolster (مخدة طويلة)"
+  },
+  {
+   "w": "duvet",
+   "ipa": "/ˈduːveɪ/",
+   "pron": "دوڤيه",
+   "pos": "noun",
+   "ar": "لحاف",
+   "ex": "A thick duvet kept us warm.",
+   "ex_ar": "لحاف سميك دفّانا.",
+   "use": "duvet = لحاف محشو بيتحط على السرير.",
+   "ex2": "Change the duvet cover weekly.",
+   "ex2_ar": "غيّر غطاء اللحاف كل أسبوع.",
+   "rel": "quilt (لحاف) · blanket (بطانية)"
+  },
+  {
+   "w": "drawer",
+   "ipa": "/drɔː/",
+   "pron": "دروّر",
+   "pos": "noun",
+   "ar": "درج",
+   "ex": "The keys are in the top drawer.",
+   "ex_ar": "المفاتيح في الدرج اللي فوق.",
+   "use": "drawer = صندوق بينزلق جوه ترابيزة أو دولاب.",
+   "ex2": "He opened the drawer slowly.",
+   "ex2_ar": "فتح الدرج بالراحة.",
+   "rel": "compartment (حجرة) · cabinet (خزانة)"
+  },
+  {
+   "w": "armchair",
+   "ipa": "/ˈɑːmtʃeə/",
+   "pron": "آرم تشير",
+   "pos": "noun",
+   "ar": "كرسي بذراعين",
+   "ex": "He sat in his favourite armchair.",
+   "ex_ar": "قعد على كرسيه المفضل.",
+   "use": "armchair = كرسي مريح بمساند للدراعين.",
+   "ex2": "She read a book in the armchair.",
+   "ex2_ar": "قرأت كتاب في الكرسي المريح.",
+   "rel": "chair (كرسي) · recliner (كرسي مائل)"
+  },
+  {
+   "w": "stool",
+   "ipa": "/stuːl/",
+   "pron": "ستول",
+   "pos": "noun",
+   "ar": "مقعد صغير",
+   "ex": "He sat on a bar stool.",
+   "ex_ar": "قعد على مقعد البار.",
+   "use": "stool = كرسي بدون ظهر ولا مساند.",
+   "ex2": "Stand on the stool to reach it.",
+   "ex2_ar": "قف على المقعد عشان توصله.",
+   "rel": "seat (مقعد) · bench (مقعد طويل)"
+  },
+  {
+   "w": "terrace",
+   "ipa": "/ˈterəs/",
+   "pron": "تيريس",
+   "pos": "noun",
+   "ar": "تراس",
+   "ex": "We had dinner on the terrace.",
+   "ex_ar": "اتعشينا على التراس.",
+   "use": "terrace = مساحة مفتوحة بجنب البيت.",
+   "ex2": "The flat has a sunny terrace.",
+   "ex2_ar": "الشقة فيها تراس مشمس.",
+   "rel": "patio (فناء) · balcony (بلكونة)"
+  },
+  {
+   "w": "patio",
+   "ipa": "/ˈpætiəʊ/",
+   "pron": "پاتيو",
+   "pos": "noun",
+   "ar": "فناء",
+   "ex": "We eat on the patio in summer.",
+   "ex_ar": "بناكل في الفناء في الصيف.",
+   "use": "patio = مكان مرصوف ورا البيت للقعدة.",
+   "ex2": "They laid a new patio.",
+   "ex2_ar": "رصفوا فناء جديد.",
+   "rel": "terrace (تراس) · yard (حوش)"
+  }
+ ],
+ "grammar": {
+  "title": "Causative: have / get something done",
+  "ar": "لما حد تاني بيعمل الشغل ليك بنستخدم have + object + past participle: I had my roof repaired. (دفعت لحد يصلحه). في الكلام اليومي نقول get بنفس المعنى: I got my carpet cleaned. وفي المستقبل: I'm going to have the staircase painted. وللسؤال: Where do you have your hair cut? وكمان have something + done قد تعني حاجة سيئة حصلت: He had his wallet stolen.",
+  "examples": [
+   [
+    "We had the roof repaired last month.",
+    "صلحنا السقف الشهر اللي فات (حد صلحه لنا)."
+   ],
+   [
+    "I'm getting my carpet cleaned tomorrow.",
+    "هنضف السجاد بكرة (حد هيضفه)."
+   ],
+   [
+    "She had her mattress delivered.",
+    "طلبت توصيل المرتبة."
+   ],
+   [
+    "He had his bag stolen on the corridor.",
+    "اتسرقت شنطته في الممر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "We're going to have the chimney cleaned next week.",
+   "ar": "هنخلّي حد ينضف المدخنة الأسبوع الجاي."
+  },
+  {
+   "spk": "B",
+   "text": "Did you have the roof repaired too?",
+   "ar": "وصلحتوا السقف كمان؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, we had it done before winter.",
+   "ar": "أيوه، خلينا حد يعمله قبل الشتا."
+  },
+  {
+   "spk": "B",
+   "text": "I'm getting a new carpet fitted in the hallway.",
+   "ar": "هركب سجادة جديدة في الردهة."
+  },
+  {
+   "spk": "A",
+   "text": "I had my old mattress taken away last week.",
+   "ar": "خليت حد ياخد المرتبة القديمة الأسبوع اللي فات."
+  },
+  {
+   "spk": "B",
+   "text": "Where did you get the cushions made?",
+   "ar": "عملتوا الوسايد فين؟"
+  },
+  {
+   "spk": "A",
+   "text": "I had them made for the armchair.",
+   "ar": "عملتهم للكرسي بالذراعين."
+  },
+  {
+   "spk": "B",
+   "text": "Let's have the terrace painted this summer.",
+   "ar": "يلا ندهن التراس الصيف ده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "We ___ the roof repaired last month.",
+   "options": [
+    "had",
+    "have",
+    "were",
+    "did"
+   ],
+   "answer": 0,
+   "why": "had + object + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm going to ___ my carpet cleaned.",
+   "options": [
+    "get",
+    "do",
+    "make",
+    "let"
+   ],
+   "answer": 0,
+   "why": "get + object + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "She had her wallet ___ on the bus.",
+   "options": [
+    "stolen",
+    "steal",
+    "stole",
+    "stealing"
+   ],
+   "answer": 0,
+   "why": "الحاجة اتعملت: past participle."
+  },
+  {
+   "type": "mcq",
+   "q": "Where do you ___ your hair cut?",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "give"
+   ],
+   "answer": 0,
+   "why": "have + hair + cut."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a thick bed cover filled with feathers?",
+   "options": [
+    "duvet",
+    "stool",
+    "drawer",
+    "chimney"
+   ],
+   "answer": 0,
+   "why": "duvet = لحاف."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cellar\" mean?",
+   "options": [
+    "سلم",
+    "قبو",
+    "سقف",
+    "مدخنة"
+   ],
+   "answer": 1,
+   "why": "cellar = قبو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"carpet\" mean?",
+   "options": [
+    "سجادة صغيرة",
+    "وسادة",
+    "مرتبة",
+    "سجاد مفروش"
+   ],
+   "answer": 3,
+   "why": "carpet = سجاد مفروش"
+  },
+  {
+   "type": "fill",
+   "q": "They live in a huge ___.",
+   "answers": [
+    "mansion"
+   ],
+   "why": "الكلمة المناسبة هنا: mansion (قصر)"
+  },
+  {
+   "type": "fill",
+   "q": "Smoke rose from the ___.",
+   "answers": [
+    "chimney"
+   ],
+   "why": "الكلمة المناسبة هنا: chimney (مدخنة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ leaks when it rains.",
+   "answers": [
+    "roof"
+   ],
+   "why": "الكلمة المناسبة هنا: roof (سقف)"
+  },
+  {
+   "type": "fill",
+   "q": "I can't sleep without my ___.",
+   "answers": [
+    "pillow"
+   ],
+   "why": "الكلمة المناسبة هنا: pillow (مخدة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"bungalow\" mean?",
+   "options": [
+    "مرتبة",
+    "عتبة الباب",
+    "سقف",
+    "بيت من دور واحد"
+   ],
+   "answer": 3,
+   "why": "bungalow = بيت من دور واحد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"corridor\" mean?",
+   "options": [
+    "ممر",
+    "سجاد مفروش",
+    "مخدة",
+    "مقعد صغير"
+   ],
+   "answer": 0,
+   "why": "corridor = ممر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cushion\" mean?",
+   "options": [
+    "وسادة",
+    "قبو",
+    "لحاف",
+    "تراس"
+   ],
+   "answer": 0,
+   "why": "cushion = وسادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"drawer\" mean?",
+   "options": [
+    "قبو",
+    "درج",
+    "ممر",
+    "تراس"
+   ],
+   "answer": 1,
+   "why": "drawer = درج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"patio\" mean?",
+   "options": [
+    "قبو",
+    "فناء",
+    "ممر",
+    "سجادة صغيرة"
+   ],
+   "answer": 1,
+   "why": "patio = فناء"
+  }
+ ]
+}

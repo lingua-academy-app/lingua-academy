@@ -1,0 +1,518 @@
+{
+ "id": "en-b2-u24-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 24,
+ "unit_title": "Home and housework",
+ "order": 3,
+ "title": "DIY and repairs: third and mixed conditionals",
+ "goal": "Talk about repairs, tools and building materials, and imagine different pasts.",
+ "explain_ar": "الدرس ده عن الإصلاحات والعدة ومواد البناء: plumber, electrician, carpenter, hammer, screwdriver, drill, ladder, wallpaper, tiles, plaster, brick, concrete, timber, insulate, hinge, latch, bolt, fuse, bulb, shutter. وفي القواعد: الشرط الثالث والمختلط.",
+ "vocab": [
+  {
+   "w": "plumber",
+   "ipa": "/ˈplʌmə/",
+   "pron": "پلامر",
+   "pos": "noun",
+   "ar": "سباك",
+   "ex": "We called a plumber to fix the leak.",
+   "ex_ar": "نادينا سباك يصلح التسريب.",
+   "use": "plumber = بيصلح مواسير المية. الـ b صامتة.",
+   "ex2": "The plumber arrived at nine.",
+   "ex2_ar": "السباك وصل الساعة تسعة.",
+   "rel": "pipe fitter (مركب مواسير)"
+  },
+  {
+   "w": "electrician",
+   "ipa": "/ɪˌlekˈtrɪʃn/",
+   "pron": "إلكتريشن",
+   "pos": "noun",
+   "ar": "كهربائي",
+   "ex": "An electrician checked the wiring.",
+   "ex_ar": "كهربائي فحص الأسلاك.",
+   "use": "electrician = بيصلح الكهربا.",
+   "ex2": "Only an electrician should touch it.",
+   "ex2_ar": "كهربائي بس هو اللي يلمسه.",
+   "rel": "engineer (مهندس) · technician (فني)"
+  },
+  {
+   "w": "carpenter",
+   "ipa": "/ˈkɑːpəntə/",
+   "pron": "كاربنتر",
+   "pos": "noun",
+   "ar": "نجار",
+   "ex": "The carpenter built the shelves.",
+   "ex_ar": "النجار عمل الرفوف.",
+   "use": "carpenter = بيشتغل في الخشب.",
+   "ex2": "My uncle is a carpenter.",
+   "ex2_ar": "عمي نجار.",
+   "rel": "joiner (نجار) · woodworker (نجار)"
+  },
+  {
+   "w": "hammer",
+   "ipa": "/ˈhæmə/",
+   "pron": "هامر",
+   "pos": "noun",
+   "ar": "مطرقة",
+   "ex": "He hit the nail with a hammer.",
+   "ex_ar": "ضرب المسمار بمطرقة.",
+   "use": "hammer = مطرقة. وكفعل: يدق.",
+   "ex2": "She hammered the nail into the wall.",
+   "ex2_ar": "دقت المسمار في الحيطة.",
+   "rel": "mallet (مطرقة خشب)"
+  },
+  {
+   "w": "screwdriver",
+   "ipa": "/ˈskruːdraɪvə/",
+   "pron": "سكرو درايڤر",
+   "pos": "noun",
+   "ar": "مفك",
+   "ex": "Pass me the screwdriver.",
+   "ex_ar": "ناولني المفك.",
+   "use": "screwdriver = مفك لتركيب وفك البراغي.",
+   "ex2": "I need a small screwdriver.",
+   "ex2_ar": "محتاج مفك صغير.",
+   "rel": "spanner (مفتاح ربط) · wrench (مفتاح)"
+  },
+  {
+   "w": "drill",
+   "ipa": "/drɪl/",
+   "pron": "دريل",
+   "pos": "noun",
+   "ar": "مثقاب",
+   "ex": "He used a drill to make a hole.",
+   "ex_ar": "استخدم مثقاب يعمل ثقب.",
+   "use": "drill = مثقاب. وكمان تمرين.",
+   "ex2": "We did a fire drill at school.",
+   "ex2_ar": "عملنا تدريب حريق في المدرسة.",
+   "rel": "borer (مثقاب) · exercise (تمرين)"
+  },
+  {
+   "w": "ladder",
+   "ipa": "/ˈlædə/",
+   "pron": "لادر",
+   "pos": "noun",
+   "ar": "سلم متحرك",
+   "ex": "Hold the ladder while I climb.",
+   "ex_ar": "امسك السلم وانا بطلع.",
+   "use": "ladder = سلم متحرك. وكمان: سلم النجاح.",
+   "ex2": "She climbed up the career ladder.",
+   "ex2_ar": "طلعت سلم الترقي المهني.",
+   "rel": "steps (درجات)"
+  },
+  {
+   "w": "wallpaper",
+   "ipa": "/ˈwɔːlpeɪpə/",
+   "pron": "وول بيپر",
+   "pos": "noun",
+   "ar": "ورق حائط",
+   "ex": "They chose blue wallpaper.",
+   "ex_ar": "اختاروا ورق حيطان أزرق.",
+   "use": "wallpaper = ورق بيتلصق على الحيطة. وكمان خلفية الشاشة.",
+   "ex2": "Change the wallpaper on your phone.",
+   "ex2_ar": "غيّر خلفية موبايلك.",
+   "rel": "paint (دهان) · mural (جدارية)"
+  },
+  {
+   "w": "tiles",
+   "ipa": "/taɪlz/",
+   "pron": "تايلز",
+   "pos": "noun",
+   "ar": "بلاط",
+   "ex": "The bathroom has white tiles.",
+   "ex_ar": "الحمام فيه بلاط أبيض.",
+   "use": "tile = بلاطة. غالباً tiles بالجمع.",
+   "ex2": "We laid new tiles in the kitchen.",
+   "ex2_ar": "ركبنا بلاط جديد في المطبخ.",
+   "rel": "slab (لوح) · paving (رصف)"
+  },
+  {
+   "w": "plaster",
+   "ipa": "/ˈplɑːstə/",
+   "pron": "بلاستر",
+   "pos": "noun",
+   "ar": "جبس ومحارة",
+   "ex": "The plaster is cracking on the ceiling.",
+   "ex_ar": "المحارة بتتشقق في السقف.",
+   "use": "plaster = خليط بيتحط على الحيطة. وكمان لاصق جروح.",
+   "ex2": "He put a plaster on the cut.",
+   "ex2_ar": "حط لاصق على الجرح.",
+   "rel": "cement (أسمنت) · stucco (جص)"
+  },
+  {
+   "w": "brick",
+   "ipa": "/brɪk/",
+   "pron": "بريك",
+   "pos": "noun",
+   "ar": "طوب",
+   "ex": "The house is built of red brick.",
+   "ex_ar": "البيت مبني من طوب أحمر.",
+   "use": "brick = طوبة. وكمان: brick wall.",
+   "ex2": "He laid the first brick.",
+   "ex2_ar": "حط أول طوبة.",
+   "rel": "block (طوبة) · stone (حجر)"
+  },
+  {
+   "w": "concrete",
+   "ipa": "/ˈkɒŋkriːt/",
+   "pron": "كونكريت",
+   "pos": "noun",
+   "ar": "خرسانة",
+   "ex": "The path was made of concrete.",
+   "ex_ar": "الطريق كان من خرسانة.",
+   "use": "concrete = خرسانة. وكصفة: ملموس.",
+   "ex2": "We need concrete evidence.",
+   "ex2_ar": "محتاجين دليل ملموس.",
+   "rel": "cement (أسمنت)",
+   "ant": "abstract (مجرد)"
+  },
+  {
+   "w": "timber",
+   "ipa": "/ˈtɪmbə/",
+   "pron": "تيمبر",
+   "pos": "noun",
+   "ar": "خشب بناء",
+   "ex": "The roof is held up by timber beams.",
+   "ex_ar": "السقف ماسكه عوارض خشب.",
+   "use": "timber = خشب للبناء.",
+   "ex2": "They cut down timber for the house.",
+   "ex2_ar": "قطعوا خشب لبناء البيت.",
+   "rel": "wood (خشب) · lumber (خشب)"
+  },
+  {
+   "w": "insulate",
+   "ipa": "/ˈɪnsjuleɪt/",
+   "pron": "إنسوليت",
+   "pos": "verb",
+   "ar": "يعزل",
+   "ex": "We insulated the attic to save energy.",
+   "ex_ar": "عزلنا العلية عشان نوفر طاقة.",
+   "use": "insulate = يعزل حرارة أو صوت أو كهربا.",
+   "ex2": "The wires are insulated.",
+   "ex2_ar": "الأسلاك معزولة.",
+   "rel": "cover (يغطي) · protect (يحمي)"
+  },
+  {
+   "w": "hinge",
+   "ipa": "/hɪndʒ/",
+   "pron": "هينج",
+   "pos": "noun",
+   "ar": "مفصلة",
+   "ex": "The door hinge is squeaking.",
+   "ex_ar": "مفصلة الباب بتزيّ.",
+   "use": "hinge = مفصلة الباب.",
+   "ex2": "He oiled the hinges.",
+   "ex2_ar": "زيّت المفصلات.",
+   "rel": "joint (مفصل) · pivot (محور)"
+  },
+  {
+   "w": "latch",
+   "ipa": "/lætʃ/",
+   "pron": "لاتش",
+   "pos": "noun",
+   "ar": "مزلاج",
+   "ex": "Lift the latch to open the gate.",
+   "ex_ar": "ارفع المزلاج عشان تفتح البوابة.",
+   "use": "latch = مزلاج بسيط للبوابة.",
+   "ex2": "The latch on the window broke.",
+   "ex2_ar": "مزلاج الشباك اتكسر.",
+   "rel": "catch (مزلاج) · bolt (ترباس)"
+  },
+  {
+   "w": "bolt",
+   "ipa": "/bəʊlt/",
+   "pron": "بولت",
+   "pos": "noun",
+   "ar": "مسمار لولبي وترباس",
+   "ex": "He locked the door with a bolt.",
+   "ex_ar": "قفل الباب بترباس.",
+   "use": "bolt = ترباس أو مسمار. وكفعل: يهرب بسرعة.",
+   "ex2": "The horse bolted from the stable.",
+   "ex2_ar": "الحصان هرب من الإسطبل.",
+   "rel": "screw (مسمار) · bar (قضيب)"
+  },
+  {
+   "w": "fuse",
+   "ipa": "/fjuːz/",
+   "pron": "فيوز",
+   "pos": "noun",
+   "ar": "فيوز",
+   "ex": "The fuse blew and the lights went out.",
+   "ex_ar": "الفيوز احترق والنور قطع.",
+   "use": "fuse = قطعة بتحمي الدايرة. وكفعل: يندمج.",
+   "ex2": "Replace the fuse before you switch it on.",
+   "ex2_ar": "بدّل الفيوز قبل ما تشغله.",
+   "rel": "circuit breaker (قاطع) · wire (سلك)"
+  },
+  {
+   "w": "bulb",
+   "ipa": "/bʌlb/",
+   "pron": "بالب",
+   "pos": "noun",
+   "ar": "لمبة",
+   "ex": "The bulb in the hall has burnt out.",
+   "ex_ar": "اللمبة في الردهة احترقت.",
+   "use": "bulb = لمبة. وكمان بصلة زرع.",
+   "ex2": "She planted tulip bulbs.",
+   "ex2_ar": "زرعت بصلات زنبق.",
+   "rel": "lamp (مصباح) · light (ضوء)"
+  },
+  {
+   "w": "shutter",
+   "ipa": "/ˈʃʌtə/",
+   "pron": "شاتر",
+   "pos": "noun",
+   "ar": "مصراع",
+   "ex": "He closed the shutters against the sun.",
+   "ex_ar": "قفل المصاريع ضد الشمس.",
+   "use": "shutter = غطاء للشباك. وكمان شاتر الكاميرا.",
+   "ex2": "The camera shutter clicked.",
+   "ex2_ar": "شاتر الكاميرا ضغط.",
+   "rel": "blind (ستارة) · screen (حاجز)"
+  }
+ ],
+ "grammar": {
+  "title": "Third and mixed conditionals",
+  "ar": "Third conditional للماضي المستحيل: if + past perfect، would have + past participle: If I had called a plumber, the cellar wouldn't have flooded. Mixed conditional: سبب في الماضي ونتيجة في الحاضر: If we had insulated the roof, the house would be warmer now. أو سبب دائم ونتيجة في الماضي: If he were more careful, he wouldn't have broken the hinge.",
+  "examples": [
+   [
+    "If I had called a plumber, the cellar wouldn't have flooded.",
+    "لو كنت اتصلت بسباك، القبو ماكانش غرق."
+   ],
+   [
+    "If we had insulated the roof, the house would be warmer now.",
+    "لو كنا عزلنا السقف، البيت كان هيبقى أدفى دلوقتي."
+   ],
+   [
+    "She would have fixed it if she had had a screwdriver.",
+    "كانت هتصلحه لو كان معاها مفك."
+   ],
+   [
+    "If he were more careful, he wouldn't have broken the hinge.",
+    "لو كان أحرص، ماكانش كسر المفصلة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "If I had bought a drill, I would have finished already.",
+   "ar": "لو كنت اشتريت مثقاب، كنت خلصت دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "If you had asked the carpenter, he would have helped.",
+   "ar": "لو كنت سألت النجار، كان ساعدك."
+  },
+  {
+   "spk": "A",
+   "text": "The fuse blew. If I had checked it, the bulb wouldn't have gone out.",
+   "ar": "الفيوز احترق. لو كنت فحصته، اللمبة ماكانتش هتطفي."
+  },
+  {
+   "spk": "B",
+   "text": "If we had called an electrician, we wouldn't be in the dark now.",
+   "ar": "لو كنا نادينا كهربائي، ماكناش هنبقى في الضلمة دلوقتي."
+  },
+  {
+   "spk": "A",
+   "text": "If the tiles had been cheaper, I would have bought more.",
+   "ar": "لو كان البلاط أرخص، كنت اشتريت أكتر."
+  },
+  {
+   "spk": "B",
+   "text": "If you had insulated the attic, the house would be warmer.",
+   "ar": "لو كنت عزلت العلية، البيت كان هيبقى أدفى."
+  },
+  {
+   "spk": "A",
+   "text": "If I were handier, I wouldn't have broken the hinge.",
+   "ar": "لو كنت أمهر بإيدي، ماكنتش كسرت المفصلة."
+  },
+  {
+   "spk": "B",
+   "text": "Let's just call a plumber next time.",
+   "ar": "يلا ننادي سباك المرة الجاية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If I ___ a plumber, the cellar wouldn't have flooded.",
+   "options": [
+    "had called",
+    "called",
+    "would call",
+    "have called"
+   ],
+   "answer": 0,
+   "why": "if + past perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "If we had insulated the roof, the house ___ warmer now.",
+   "options": [
+    "would be",
+    "would have been",
+    "will be",
+    "is"
+   ],
+   "answer": 0,
+   "why": "mixed: سبب ماضي ونتيجة حاضرة."
+  },
+  {
+   "type": "mcq",
+   "q": "She would have fixed it if she ___ a screwdriver.",
+   "options": [
+    "had had",
+    "has",
+    "would have",
+    "have had"
+   ],
+   "answer": 0,
+   "why": "if + past perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "If he were more careful, he ___ the hinge.",
+   "options": [
+    "wouldn't have broken",
+    "won't break",
+    "didn't break",
+    "hadn't broken"
+   ],
+   "answer": 0,
+   "why": "mixed: سبب دائم ونتيجة ماضية."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who repairs water pipes?",
+   "options": [
+    "plumber",
+    "carpenter",
+    "electrician",
+    "bolt"
+   ],
+   "answer": 0,
+   "why": "plumber = سباك."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"carpenter\" mean?",
+   "options": [
+    "مثقاب",
+    "نجار",
+    "مفك",
+    "مطرقة"
+   ],
+   "answer": 1,
+   "why": "carpenter = نجار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plaster\" mean?",
+   "options": [
+    "طوب",
+    "خرسانة",
+    "خشب بناء",
+    "جبس ومحارة"
+   ],
+   "answer": 3,
+   "why": "plaster = جبس ومحارة"
+  },
+  {
+   "type": "fill",
+   "q": "We called a ___ to fix the leak.",
+   "answers": [
+    "plumber"
+   ],
+   "why": "الكلمة المناسبة هنا: plumber (سباك)"
+  },
+  {
+   "type": "fill",
+   "q": "He hit the nail with a ___.",
+   "answers": [
+    "hammer"
+   ],
+   "why": "الكلمة المناسبة هنا: hammer (مطرقة)"
+  },
+  {
+   "type": "fill",
+   "q": "Pass me the ___.",
+   "answers": [
+    "screwdriver"
+   ],
+   "why": "الكلمة المناسبة هنا: screwdriver (مفك)"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ the attic to save energy.",
+   "answers": [
+    "insulated"
+   ],
+   "why": "الكلمة المناسبة هنا: insulate (يعزل)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"electrician\" mean?",
+   "options": [
+    "خشب بناء",
+    "بلاط",
+    "مفك",
+    "كهربائي"
+   ],
+   "answer": 3,
+   "why": "electrician = كهربائي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ladder\" mean?",
+   "options": [
+    "سلم متحرك",
+    "جبس ومحارة",
+    "يعزل",
+    "فيوز"
+   ],
+   "answer": 0,
+   "why": "ladder = سلم متحرك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"concrete\" mean?",
+   "options": [
+    "خرسانة",
+    "نجار",
+    "مفصلة",
+    "لمبة"
+   ],
+   "answer": 0,
+   "why": "concrete = خرسانة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"latch\" mean?",
+   "options": [
+    "نجار",
+    "مزلاج",
+    "سلم متحرك",
+    "لمبة"
+   ],
+   "answer": 1,
+   "why": "latch = مزلاج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shutter\" mean?",
+   "options": [
+    "نجار",
+    "مصراع",
+    "سلم متحرك",
+    "طوب"
+   ],
+   "answer": 1,
+   "why": "shutter = مصراع"
+  }
+ ]
+}

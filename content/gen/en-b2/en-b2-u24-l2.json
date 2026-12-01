@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u24-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 24,
+ "unit_title": "Home and housework",
+ "order": 2,
+ "title": "Chores and appliances: used to, be used to, get used to",
+ "goal": "Talk about housework, appliances and cleaning, and compare past habits with what you're used to.",
+ "explain_ar": "الدرس ده عن الشغل البيتي والأجهزة: dustbin, broom, mop, vacuum, detergent, laundry, dishwasher, fridge, freezer, toaster, scrub, sweep, polish, wipe, rinse, cluttered, spotless, damp, socket, plug. وفي القواعد: used to و be used to و get used to.",
+ "vocab": [
+  {
+   "w": "dustbin",
+   "ipa": "/ˈdʌstbɪn/",
+   "pron": "داست بن",
+   "pos": "noun",
+   "ar": "صندوق زبالة",
+   "ex": "Put the rubbish in the dustbin.",
+   "ex_ar": "حط الزبالة في صندوق الزبالة.",
+   "use": "dustbin = صندوق زبالة (بريطاني). أمريكي: trash can.",
+   "ex2": "The dustbin is collected on Mondays.",
+   "ex2_ar": "صندوق الزبالة بيتجمع أيام الاثنين.",
+   "rel": "bin (سلة) · trash can (سلة)"
+  },
+  {
+   "w": "broom",
+   "ipa": "/bruːm/",
+   "pron": "بروم",
+   "pos": "noun",
+   "ar": "مقشة",
+   "ex": "She swept the floor with a broom.",
+   "ex_ar": "كنست الأرض بمقشة.",
+   "use": "broom = مقشة لكنس الأرض.",
+   "ex2": "The broom is behind the door.",
+   "ex2_ar": "المقشة ورا الباب.",
+   "rel": "brush (فرشاة) · sweeper (كناسة)"
+  },
+  {
+   "w": "mop",
+   "ipa": "/mɒp/",
+   "pron": "موپ",
+   "pos": "noun",
+   "ar": "ممسحة",
+   "ex": "Use a mop to clean the floor.",
+   "ex_ar": "استخدم ممسحة تنضف الأرض.",
+   "use": "mop = ممسحة. وكفعل: mop the floor.",
+   "ex2": "He mopped the kitchen floor.",
+   "ex2_ar": "مسح أرض المطبخ.",
+   "rel": "cloth (قماشة) · sponge (إسفنجة)"
+  },
+  {
+   "w": "vacuum",
+   "ipa": "/ˈvækjuːm/",
+   "pron": "ڤاكيوم",
+   "pos": "verb",
+   "ar": "يكنس بالمكنسة الكهربائية",
+   "ex": "I vacuum the living room every Friday.",
+   "ex_ar": "بكنس الصالة بالمكنسة الكهربائية كل جمعة.",
+   "use": "vacuum = فراغ، وكفعل: يكنس بالمكنسة.",
+   "ex2": "She vacuumed the carpet.",
+   "ex2_ar": "كنست السجاد بالمكنسة.",
+   "rel": "hoover (مكنسة) · clean (ينضف)"
+  },
+  {
+   "w": "detergent",
+   "ipa": "/dɪˈtɜːdʒənt/",
+   "pron": "ديترجنت",
+   "pos": "noun",
+   "ar": "منظف",
+   "ex": "Add detergent to the washing machine.",
+   "ex_ar": "ضيف منظف للغسالة.",
+   "use": "detergent = مسحوق أو سائل للغسيل.",
+   "ex2": "This detergent smells of lemon.",
+   "ex2_ar": "المنظف ده ريحته ليمون.",
+   "rel": "soap (صابون) · cleaner (منظف)"
+  },
+  {
+   "w": "laundry",
+   "ipa": "/ˈlɔːndri/",
+   "pron": "لوندري",
+   "pos": "noun",
+   "ar": "غسيل",
+   "ex": "I do the laundry on Sundays.",
+   "ex_ar": "بغسل الهدوم أيام الأحد.",
+   "use": "laundry = الهدوم اللي بتتغسل. مش بتتجمع.",
+   "ex2": "The laundry is still wet.",
+   "ex2_ar": "الغسيل لسه مبلول.",
+   "rel": "washing (غسيل) · clothes (ملابس)"
+  },
+  {
+   "w": "dishwasher",
+   "ipa": "/ˈdɪʃwɒʃə/",
+   "pron": "ديش واشر",
+   "pos": "noun",
+   "ar": "غسالة أطباق",
+   "ex": "Put the plates in the dishwasher.",
+   "ex_ar": "حط الأطباق في غسالة الأطباق.",
+   "use": "dishwasher = جهاز بيغسل الأطباق.",
+   "ex2": "Our dishwasher is broken.",
+   "ex2_ar": "غسالة الأطباق عندنا بايظة.",
+   "rel": "washing machine (غسالة)"
+  },
+  {
+   "w": "fridge",
+   "ipa": "/frɪdʒ/",
+   "pron": "فريدج",
+   "pos": "noun",
+   "ar": "ثلاجة",
+   "ex": "There's milk in the fridge.",
+   "ex_ar": "فيه لبن في الثلاجة.",
+   "use": "fridge = ثلاجة، اختصار refrigerator.",
+   "ex2": "Keep the cheese in the fridge.",
+   "ex2_ar": "خلي الجبنة في الثلاجة.",
+   "rel": "refrigerator (ثلاجة) · cooler (مبرد)"
+  },
+  {
+   "w": "freezer",
+   "ipa": "/ˈfriːzə/",
+   "pron": "فريزر",
+   "pos": "noun",
+   "ar": "فريزر",
+   "ex": "The ice cream is in the freezer.",
+   "ex_ar": "الآيس كريم في الفريزر.",
+   "use": "freezer = جهاز أو جزء بيجمد الأكل.",
+   "ex2": "She froze the meat in the freezer.",
+   "ex2_ar": "جمدت اللحمة في الفريزر.",
+   "rel": "fridge (ثلاجة) · deep freeze (تجميد)"
+  },
+  {
+   "w": "toaster",
+   "ipa": "/ˈtəʊstə/",
+   "pron": "توستر",
+   "pos": "noun",
+   "ar": "محمصة خبز",
+   "ex": "The toaster popped up.",
+   "ex_ar": "المحمصة طلعت الخبز.",
+   "use": "toaster = جهاز بيحمص الخبز.",
+   "ex2": "We bought a new toaster.",
+   "ex2_ar": "اشترينا محمصة جديدة.",
+   "rel": "grill (شواية) · oven (فرن)"
+  },
+  {
+   "w": "scrub",
+   "ipa": "/skrʌb/",
+   "pron": "سكراب",
+   "pos": "verb",
+   "ar": "يفرك",
+   "ex": "She scrubbed the pan until it shone.",
+   "ex_ar": "فركت الطاسة لحد ما لمعت.",
+   "use": "scrub = يفرك بقوة بفرشاة.",
+   "ex2": "I scrubbed the stain off the floor.",
+   "ex2_ar": "فركت البقعة من على الأرض.",
+   "rel": "scour (يحك) · rub (يفرك)"
+  },
+  {
+   "w": "sweep",
+   "ipa": "/swiːp/",
+   "pron": "سويپ",
+   "pos": "verb",
+   "ar": "يكنس",
+   "ex": "Sweep the leaves off the patio.",
+   "ex_ar": "اكنس الورق من على الفناء.",
+   "use": "sweep = يكنس بمقشة. الماضي swept.",
+   "ex2": "He swept the floor after dinner.",
+   "ex2_ar": "كنس الأرض بعد العشا.",
+   "rel": "brush (يكنس) · clear (ينضف)"
+  },
+  {
+   "w": "polish",
+   "ipa": "/ˈpɒlɪʃ/",
+   "pron": "پوليش",
+   "pos": "verb",
+   "ar": "يلمّع",
+   "ex": "He polished his shoes every morning.",
+   "ex_ar": "كان بيلمع جزمته كل صباح.",
+   "use": "polish = يلمع بالفرك. وكاسم: ملمع.",
+   "ex2": "She polished the silver.",
+   "ex2_ar": "لمعت الفضة.",
+   "rel": "shine (يلمع) · buff (يصقل)"
+  },
+  {
+   "w": "wipe",
+   "ipa": "/waɪp/",
+   "pron": "وايپ",
+   "pos": "verb",
+   "ar": "يمسح",
+   "ex": "Wipe the table with a cloth.",
+   "ex_ar": "امسح الترابيزة بقماشة.",
+   "use": "wipe = يمسح سطح بقماشة.",
+   "ex2": "He wiped his hands on a towel.",
+   "ex2_ar": "مسح إيديه في فوطة.",
+   "rel": "clean (ينضف) · dry (يجفف)"
+  },
+  {
+   "w": "rinse",
+   "ipa": "/rɪns/",
+   "pron": "رينس",
+   "pos": "verb",
+   "ar": "يشطف",
+   "ex": "Rinse the plates before you put them in.",
+   "ex_ar": "اشطف الأطباق قبل ما تحطها.",
+   "use": "rinse = يشطف بمية من غير صابون.",
+   "ex2": "She rinsed her hair with cold water.",
+   "ex2_ar": "شطفت شعرها بمية باردة.",
+   "rel": "wash (يغسل) · flush (يشطف)"
+  },
+  {
+   "w": "cluttered",
+   "ipa": "/ˈklʌtəd/",
+   "pron": "كلاترد",
+   "pos": "adjective",
+   "ar": "مزدحم وغير مرتب",
+   "ex": "His desk was cluttered with papers.",
+   "ex_ar": "مكتبه كان مزدحم بالورق.",
+   "use": "cluttered = مليان حاجات من غير ترتيب.",
+   "ex2": "A cluttered room feels small.",
+   "ex2_ar": "الأوضة المزدحمة بتحس إنها صغيرة.",
+   "rel": "messy (مبهدل) · untidy (غير مرتب)",
+   "ant": "tidy (مرتب)"
+  },
+  {
+   "w": "spotless",
+   "ipa": "/ˈspɒtləs/",
+   "pron": "سبوتلِس",
+   "pos": "adjective",
+   "ar": "نظيف تماماً",
+   "ex": "The kitchen was spotless.",
+   "ex_ar": "المطبخ كان نضيف تماماً.",
+   "use": "spotless = من غير ولا بقعة.",
+   "ex2": "She keeps her house spotless.",
+   "ex2_ar": "بتخلي بيتها نضيف تماماً.",
+   "rel": "immaculate (نظيف) · clean (نضيف)",
+   "ant": "filthy (قذر)"
+  },
+  {
+   "w": "damp",
+   "ipa": "/dæmp/",
+   "pron": "دامب",
+   "pos": "adjective",
+   "ar": "رطب",
+   "ex": "The walls felt cold and damp.",
+   "ex_ar": "الحيطان كانت باردة ورطبة.",
+   "use": "damp = مبلول شوية. وكاسم: رطوبة.",
+   "ex2": "There is damp in the cellar.",
+   "ex2_ar": "فيه رطوبة في القبو.",
+   "rel": "moist (رطب) · humid (رطب)",
+   "ant": "dry (جاف)"
+  },
+  {
+   "w": "socket",
+   "ipa": "/ˈsɒkɪt/",
+   "pron": "سوكِت",
+   "pos": "noun",
+   "ar": "مقبس كهربا",
+   "ex": "Plug the lamp into the socket.",
+   "ex_ar": "وصّل اللمبة في المقبس.",
+   "use": "socket = فتحة الحيطة اللي بتوصل فيها الكهربا.",
+   "ex2": "There's only one socket in the room.",
+   "ex2_ar": "فيه مقبس واحد بس في الأوضة.",
+   "rel": "outlet (مخرج) · plug (فيشة)"
+  },
+  {
+   "w": "plug",
+   "ipa": "/plʌɡ/",
+   "pron": "پلاج",
+   "pos": "noun",
+   "ar": "فيشة",
+   "ex": "Pull the plug out of the wall.",
+   "ex_ar": "اسحب الفيشة من الحيطة.",
+   "use": "plug = فيشة. وكفعل: plug in.",
+   "ex2": "Plug in the kettle.",
+   "ex2_ar": "وصّل الغلاية.",
+   "rel": "socket (مقبس) · stopper (سدادة)"
+  }
+ ],
+ "grammar": {
+  "title": "Used to, be used to, get used to",
+  "ar": "used to + مصدر = كنت بعمل حاجة زمان ومبقيتش: I used to vacuum every day. be used to + -ing/اسم = متعود: I'm used to cleaning the house. get used to + -ing/اسم = بتتعود: She's getting used to living alone. السلبي والسؤال: didn't use to / Did you use to...؟ لاحظ: used to بتتقال للماضي بس، و be used to للحاضر والماضي.",
+  "examples": [
+   [
+    "I used to scrub the floor every day.",
+    "كنت بفرك الأرض كل يوم."
+   ],
+   [
+    "He is used to washing the dishes by hand.",
+    "هو متعود يغسل الأطباق بإيده."
+   ],
+   [
+    "She is getting used to the new dishwasher.",
+    "بتتعود على غسالة الأطباق الجديدة."
+   ],
+   [
+    "Did you use to mop the floor?",
+    "كنت بتمسح الأرض؟"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I used to wipe the table after every meal.",
+   "ar": "كنت بمسح الترابيزة بعد كل وجبة."
+  },
+  {
+   "spk": "B",
+   "text": "Now you have a dishwasher, so you're not used to rinsing plates.",
+   "ar": "دلوقتي عندك غسالة أطباق، فمش متعود تشطف الأطباق."
+  },
+  {
+   "spk": "A",
+   "text": "I'm still getting used to the new vacuum.",
+   "ar": "لسه بتعود على المكنسة الجديدة."
+  },
+  {
+   "spk": "B",
+   "text": "Did you use to sweep with a broom?",
+   "ar": "كنت بتكنس بمقشة؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, and I used to polish the silver on Sundays.",
+   "ar": "أيوه، وكنت بلمع الفضة أيام الأحد."
+  },
+  {
+   "spk": "B",
+   "text": "I'm used to a spotless kitchen, so a cluttered one drives me mad.",
+   "ar": "أنا متعود على مطبخ نضيف تماماً، فالمزدحم بيجنني."
+  },
+  {
+   "spk": "A",
+   "text": "Don't worry, you'll get used to the damp smell in the cellar.",
+   "ar": "ماتقلقش، هتتعود على ريحة الرطوبة في القبو."
+  },
+  {
+   "spk": "B",
+   "text": "I'd rather unplug the toaster and leave!",
+   "ar": "الأحسن أفصل المحمصة وأمشي!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ scrub the floor every day, but now I use a mop.",
+   "options": [
+    "used to",
+    "am used to",
+    "get used to",
+    "use to"
+   ],
+   "answer": 0,
+   "why": "used to للعادة الماضية."
+  },
+  {
+   "type": "mcq",
+   "q": "He is used to ___ the dishes by hand.",
+   "options": [
+    "washing",
+    "wash",
+    "washed",
+    "to wash"
+   ],
+   "answer": 0,
+   "why": "be used to + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "She is getting used to ___ alone.",
+   "options": [
+    "living",
+    "live",
+    "lived",
+    "to live"
+   ],
+   "answer": 0,
+   "why": "get used to + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Did you ___ to sweep with a broom?",
+   "options": [
+    "use",
+    "used",
+    "using",
+    "be used"
+   ],
+   "answer": 0,
+   "why": "didn't/did + use to."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a place on the wall where you connect an electric device?",
+   "options": [
+    "socket",
+    "mop",
+    "toaster",
+    "broom"
+   ],
+   "answer": 0,
+   "why": "socket = مقبس كهربا."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mop\" mean?",
+   "options": [
+    "غسيل",
+    "ممسحة",
+    "منظف",
+    "يكنس بالمكنسة الكهربائية"
+   ],
+   "answer": 1,
+   "why": "mop = ممسحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"toaster\" mean?",
+   "options": [
+    "يفرك",
+    "يكنس",
+    "يلمّع",
+    "محمصة خبز"
+   ],
+   "answer": 3,
+   "why": "toaster = محمصة خبز"
+  },
+  {
+   "type": "fill",
+   "q": "Put the rubbish in the ___.",
+   "answers": [
+    "dustbin"
+   ],
+   "why": "الكلمة المناسبة هنا: dustbin (صندوق زبالة)"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ the living room every Friday.",
+   "answers": [
+    "vacuum"
+   ],
+   "why": "الكلمة المناسبة هنا: vacuum (يكنس بالمكنسة الكهربائية)"
+  },
+  {
+   "type": "fill",
+   "q": "Add ___ to the washing machine.",
+   "answers": [
+    "detergent"
+   ],
+   "why": "الكلمة المناسبة هنا: detergent (منظف)"
+  },
+  {
+   "type": "fill",
+   "q": "___ the table with a cloth.",
+   "answers": [
+    "Wipe"
+   ],
+   "why": "الكلمة المناسبة هنا: wipe (يمسح)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"broom\" mean?",
+   "options": [
+    "يلمّع",
+    "فريزر",
+    "منظف",
+    "مقشة"
+   ],
+   "answer": 3,
+   "why": "broom = مقشة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dishwasher\" mean?",
+   "options": [
+    "غسالة أطباق",
+    "محمصة خبز",
+    "يمسح",
+    "رطب"
+   ],
+   "answer": 0,
+   "why": "dishwasher = غسالة أطباق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sweep\" mean?",
+   "options": [
+    "يكنس",
+    "ممسحة",
+    "يشطف",
+    "مقبس كهربا"
+   ],
+   "answer": 0,
+   "why": "sweep = يكنس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cluttered\" mean?",
+   "options": [
+    "ممسحة",
+    "مزدحم وغير مرتب",
+    "غسالة أطباق",
+    "مقبس كهربا"
+   ],
+   "answer": 1,
+   "why": "cluttered = مزدحم وغير مرتب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plug\" mean?",
+   "options": [
+    "ممسحة",
+    "فيشة",
+    "غسالة أطباق",
+    "يفرك"
+   ],
+   "answer": 1,
+   "why": "plug = فيشة"
+  }
+ ]
+}
