@@ -1,0 +1,551 @@
+{
+ "id": "en-b1-u12-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 12,
+ "unit_title": "Travel and places",
+ "order": 1,
+ "title": "Journeys and places to stay: future continuous and future perfect",
+ "goal": "Talk about travel plans, arrival and accommodation, and describe what will be happening or will have happened.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن السفر والإقامة والوصول: accommodation (إقامة)، arrival (وصول)، departure (مغادرة)، destination (وجهة)، expedition (رحلة استكشافية)، entrance (مدخل)، entry (دخول)، location (موقع)، locate (يحدد)، located (واقع في)، port (ميناء)، path (ممر)، remote (نائي)، outdoor (خارجي)، indoors (جوّه)، outdoors (برة)، tent (خيمة)، garage (جراج)، put up (ينصب/يستضيف)، stop over (يتوقف في الرحلة) — وقاعدة المستقبل المستمر والمستقبل التام: will be doing / will have done.",
+ "vocab": [
+  {
+   "w": "put up",
+   "ipa": "/pʊt ʌp/",
+   "pron": "پوت أب",
+   "pos": "phrasal verb",
+   "ar": "ينصب / يستضيف",
+   "ex": "We put up the tent in ten minutes.",
+   "ex_ar": "نصبنا الخيمة في عشر دقايق.",
+   "use": "put up = ينصب حاجة أو يستضيف حد. put up with = يتحمل.",
+   "ex2": "They put us up for two nights.",
+   "ex2_ar": "استضافونا ليلتين.",
+   "rel": "build (يبني) · host (يستضيف)",
+   "ant": "take down (يفك)"
+  },
+  {
+   "w": "stop over",
+   "ipa": "/stɒp ˈəʊvər/",
+   "pron": "ستوب أوڤَر",
+   "pos": "phrasal verb",
+   "ar": "يتوقف في الرحلة",
+   "ex": "We stopped over in Istanbul for one night.",
+   "ex_ar": "اتوقفنا في إسطنبول ليلة واحدة.",
+   "use": "stop over = يتوقف في مكان في نص الرحلة.",
+   "ex2": "The flight stops over in Dubai.",
+   "ex2_ar": "الرحلة بتتوقف في دبي.",
+   "rel": "break the journey (يقطع الرحلة) · rest (يرتاح)"
+  },
+  {
+   "w": "accommodation",
+   "ipa": "/əˌkɒməˈdeɪʃn/",
+   "pron": "أكامَديشِن",
+   "pos": "noun",
+   "ar": "إقامة / سكن",
+   "ex": "We found cheap accommodation near the station.",
+   "ex_ar": "لقينا إقامة رخيصة جنب المحطة.",
+   "use": "accommodation = مكان الإقامة (فندق، شقة). غير معدود في البريطاني.",
+   "ex2": "The price includes accommodation and breakfast.",
+   "ex2_ar": "السعر شامل الإقامة والفطار.",
+   "rel": "housing (سكن) · room (غرفة)"
+  },
+  {
+   "w": "arrival",
+   "ipa": "/əˈraɪvl/",
+   "pron": "أرايفَل",
+   "pos": "noun",
+   "ar": "وصول",
+   "ex": "Our arrival is at six in the morning.",
+   "ex_ar": "وصولنا الساعة ستة الصبح.",
+   "use": "arrival = الوصول. arrive = يوصل.",
+   "ex2": "The arrival hall was very busy.",
+   "ex2_ar": "صالة الوصول كانت مليانة.",
+   "rel": "coming (مجيء) · appearance (ظهور)",
+   "ant": "departure (مغادرة)"
+  },
+  {
+   "w": "departure",
+   "ipa": "/dɪˈpɑːrtʃər/",
+   "pron": "ديپارتَشَر",
+   "pos": "noun",
+   "ar": "مغادرة",
+   "ex": "The departure time changed to nine.",
+   "ex_ar": "وقت المغادرة اتغير لتسعة.",
+   "use": "departure = المغادرة. depart = يغادر.",
+   "ex2": "We waited in the departure lounge.",
+   "ex2_ar": "استنينا في صالة المغادرة.",
+   "rel": "leaving (مغادرة) · exit (خروج)",
+   "ant": "arrival (وصول)"
+  },
+  {
+   "w": "destination",
+   "ipa": "/ˌdestɪˈneɪʃn/",
+   "pron": "ديستينيشِن",
+   "pos": "noun",
+   "ar": "وجهة",
+   "ex": "Our destination is a small village by the sea.",
+   "ex_ar": "وجهتنا قرية صغيرة جنب البحر.",
+   "use": "destination = الوجهة اللي رايحها.",
+   "ex2": "Write your destination on the form.",
+   "ex2_ar": "اكتب وجهتك في الفورم.",
+   "rel": "target (هدف) · end (نهاية)",
+   "ant": "departure point (نقطة الانطلاق)"
+  },
+  {
+   "w": "expedition",
+   "ipa": "/ˌekspəˈdɪʃn/",
+   "pron": "إكسپَديشِن",
+   "pos": "noun",
+   "ar": "رحلة استكشافية",
+   "ex": "They joined an expedition to the desert.",
+   "ex_ar": "انضموا لرحلة استكشافية للصحرا.",
+   "use": "expedition = رحلة استكشافية منظمة.",
+   "ex2": "The expedition lasted three weeks.",
+   "ex2_ar": "الرحلة الاستكشافية استمرت تلات أسابيع.",
+   "rel": "trip (رحلة) · journey (رحلة)"
+  },
+  {
+   "w": "entrance",
+   "ipa": "/ˈentrəns/",
+   "pron": "إنترَنس",
+   "pos": "noun",
+   "ar": "مدخل / دخول",
+   "ex": "Wait for me at the main entrance.",
+   "ex_ar": "استنيني عند المدخل الرئيسي.",
+   "use": "entrance = المدخل أو الدخول. entrance fee = رسم دخول.",
+   "ex2": "There is a fee for entrance to the museum.",
+   "ex2_ar": "فيه رسم دخول للمتحف.",
+   "rel": "door (باب) · entry (دخول)",
+   "ant": "exit (خروج)"
+  },
+  {
+   "w": "entry",
+   "ipa": "/ˈentri/",
+   "pron": "إنترِي",
+   "pos": "noun",
+   "ar": "دخول / مشاركة",
+   "ex": "Entry to the site is free for students.",
+   "ex_ar": "الدخول للموقع مجاني للطلبة.",
+   "use": "entry = الدخول أو المشاركة في مسابقة.",
+   "ex2": "The competition had three hundred entries.",
+   "ex2_ar": "المسابقة كان فيها تلات مية مشاركة.",
+   "rel": "entrance (دخول) · admission (دخول)"
+  },
+  {
+   "w": "location",
+   "ipa": "/ləʊˈkeɪʃn/",
+   "pron": "لوكيشِن",
+   "pos": "noun",
+   "ar": "موقع",
+   "ex": "The location of the hotel is perfect.",
+   "ex_ar": "موقع الفندق ممتاز.",
+   "use": "location = الموقع. on location = في مكان التصوير.",
+   "ex2": "They chose a quiet location near the river.",
+   "ex2_ar": "اختاروا موقع هادي جنب النهر.",
+   "rel": "place (مكان) · position (موضع)"
+  },
+  {
+   "w": "locate",
+   "ipa": "/ləʊˈkeɪt/",
+   "pron": "لوكيت",
+   "pos": "verb",
+   "ar": "يحدد موقع / يعثر على",
+   "ex": "Can you locate the village on the map?",
+   "ex_ar": "تقدر تحدد القرية على الخريطة؟",
+   "use": "locate = يحدد مكان حاجة. located = موجود في مكان.",
+   "ex2": "The app locates the nearest station.",
+   "ex2_ar": "التطبيق بيحدد أقرب محطة.",
+   "rel": "find (يجد) · place (يحدد)"
+  },
+  {
+   "w": "located",
+   "ipa": "/ləʊˈkeɪtɪd/",
+   "pron": "لوكيتِد",
+   "pos": "adjective",
+   "ar": "واقع في",
+   "ex": "The hotel is located near the beach.",
+   "ex_ar": "الفندق واقع جنب الشط.",
+   "use": "be located = موجود في مكان معين.",
+   "ex2": "The office is located on the second floor.",
+   "ex2_ar": "المكتب موجود في الدور التاني.",
+   "rel": "situated (واقع) · placed (موضوع)"
+  },
+  {
+   "w": "port",
+   "ipa": "/pɔːrt/",
+   "pron": "پورت",
+   "pos": "noun",
+   "ar": "ميناء",
+   "ex": "The ship left the port at dawn.",
+   "ex_ar": "المركب ساب الميناء الفجر.",
+   "use": "port = الميناء. airport = مطار.",
+   "ex2": "The port is full of containers.",
+   "ex2_ar": "الميناء مليان حاويات.",
+   "rel": "harbour (ميناء) · dock (رصيف)"
+  },
+  {
+   "w": "path",
+   "ipa": "/pɑːθ/",
+   "pron": "پاث",
+   "pos": "noun",
+   "ar": "مسار / ممر",
+   "ex": "Follow the path to the top of the hill.",
+   "ex_ar": "امشي على الممر لحد قمة التل.",
+   "use": "path = ممر أو مسار في الطبيعة أو مسار حياة.",
+   "ex2": "The path was wet after the rain.",
+   "ex2_ar": "الممر كان مبلول بعد المطر.",
+   "rel": "track (مسار) · way (طريق)"
+  },
+  {
+   "w": "remote",
+   "ipa": "/rɪˈməʊt/",
+   "pron": "ريمَوت",
+   "pos": "adjective",
+   "ar": "بعيد / نائي",
+   "ex": "They stayed in a remote village for a month.",
+   "ex_ar": "قعدوا في قرية نائية شهر.",
+   "use": "remote = بعيد ومنعزل. remote control = ريموت.",
+   "ex2": "The village is too remote for tourists.",
+   "ex2_ar": "القرية بعيدة أوي على السياح.",
+   "rel": "far (بعيد) · isolated (معزول)",
+   "ant": "near (قريب)"
+  },
+  {
+   "w": "outdoor",
+   "ipa": "/ˈaʊtdɔːr/",
+   "pron": "أوتدور",
+   "pos": "adjective",
+   "ar": "خارجي / في الهواء الطلق",
+   "ex": "There is an outdoor market every Friday.",
+   "ex_ar": "فيه سوق في الهواء الطلق كل جمعة.",
+   "use": "outdoor = في الهواء الطلق. outdoors = برة.",
+   "ex2": "We had an outdoor lunch by the river.",
+   "ex2_ar": "اتغدينا في الهواء الطلق جنب النهر.",
+   "rel": "open-air (مفتوح) · outside (برة)",
+   "ant": "indoor (داخلي)"
+  },
+  {
+   "w": "indoors",
+   "ipa": "/ˌɪnˈdɔːrz/",
+   "pron": "إندورز",
+   "pos": "adverb",
+   "ar": "في البيت / جوّه",
+   "ex": "It rained, so we stayed indoors all day.",
+   "ex_ar": "نزل مطر، فقعدنا جوّه اليوم كله.",
+   "use": "indoors = جوّه في مبنى. عكسها outdoors.",
+   "ex2": "The children played indoors.",
+   "ex2_ar": "الأطفال لعبوا جوّه.",
+   "rel": "inside (جوّه) · at home (في البيت)",
+   "ant": "outdoors (برة)"
+  },
+  {
+   "w": "outdoors",
+   "ipa": "/ˌaʊtˈdɔːrz/",
+   "pron": "أوتدورز",
+   "pos": "adverb",
+   "ar": "في الهواء الطلق",
+   "ex": "They cooked outdoors at night.",
+   "ex_ar": "طبخوا برة بالليل.",
+   "use": "outdoors = برة في الهواء الطلق.",
+   "ex2": "The museum is better outdoors in summer.",
+   "ex2_ar": "المتحف أحلى برة في الصيف.",
+   "rel": "outside (برة) · in the open (في الخلا)",
+   "ant": "indoors (جوّه)"
+  },
+  {
+   "w": "tent",
+   "ipa": "/tent/",
+   "pron": "تينت",
+   "pos": "noun",
+   "ar": "خيمة",
+   "ex": "We put up the tent next to the river.",
+   "ex_ar": "نصبنا الخيمة جنب النهر.",
+   "use": "tent = الخيمة. camp = معسكر.",
+   "ex2": "The tent was too small for four people.",
+   "ex2_ar": "الخيمة كانت صغيرة لأربع أفراد.",
+   "rel": "camp (معسكر) · shelter (مأوى)"
+  },
+  {
+   "w": "garage",
+   "ipa": "/ˈɡærɑːʒ/",
+   "pron": "جاراج",
+   "pos": "noun",
+   "ar": "جراج / ورشة سيارات",
+   "ex": "We parked in a garage under the hotel.",
+   "ex_ar": "ركنّا في جراج تحت الفندق.",
+   "use": "garage = الجراج أو ورشة تصليح العربيات.",
+   "ex2": "The garage fixed the car in two hours.",
+   "ex2_ar": "الورشة صلحت العربية في ساعتين.",
+   "rel": "car park (باركنج) · workshop (ورشة)"
+  }
+ ],
+ "grammar": {
+  "title": "Future continuous and future perfect",
+  "ar": "will be + ing = هيكون في نص الحاجة في وقت معين: At eight tomorrow I will be travelling. will have + p.p. = هيكون خلّص الحاجة قبل وقت معين: By eight we will have arrived. بنستخدم by + وقت مع will have. by the time + جملة: By the time you arrive, I will have left. مابنستخدمش will بعد when/by the time.",
+  "examples": [
+   [
+    "At eight tomorrow I will be travelling to the airport.",
+    "الساعة تمانية بكرة هكون في الطريق للمطار."
+   ],
+   [
+    "By ten we will have arrived at the hotel.",
+    "الساعة عشرة هكون وصلنا الفندق."
+   ],
+   [
+    "This time next week I will be sitting by the sea.",
+    "نفس الوقت الأسبوع الجاي هكون قاعد جنب البحر."
+   ],
+   [
+    "By the time you arrive, I will have left.",
+    "لما توصل، هكون مشيت."
+   ],
+   [
+    "They will have finished the expedition by Friday.",
+    "هيكونوا خلصوا الرحلة الاستكشافية قبل الجمعة."
+   ],
+   [
+    "We will be waiting at the main entrance at six.",
+    "هنكون مستنيين عند المدخل الرئيسي الساعة ستة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "By ten we will arrive at the hotel.",
+    "By ten we will have arrived at the hotel.",
+    "by + وقت مع will have + p.p."
+   ],
+   [
+    "At eight I will travel.",
+    "At eight I will be travelling.",
+    "نشاط مستمر في وقت معين = will be + ing."
+   ],
+   [
+    "By the time you will arrive, I will have left.",
+    "By the time you arrive, I will have left.",
+    "مفيش will بعد by the time."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What time is your departure?",
+   "ar": "مغادرتك الساعة كام؟"
+  },
+  {
+   "spk": "B",
+   "text": "At six tomorrow. By eight I will have arrived at the port.",
+   "ar": "الساعة ستة بكرة. الساعة تمانية هكون وصلت الميناء."
+  },
+  {
+   "spk": "A",
+   "text": "Will you stop over anywhere?",
+   "ar": "هتتوقف في مكان؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, one night, then we will be travelling all day.",
+   "ar": "أيوه، ليلة واحدة، وبعدها هنكون في الطريق اليوم كله."
+  },
+  {
+   "spk": "A",
+   "text": "Where is your accommodation?",
+   "ar": "إقامتك فين؟"
+  },
+  {
+   "spk": "B",
+   "text": "A small tent in a remote location near the path.",
+   "ar": "خيمة صغيرة في موقع نائي جنب الممر."
+  },
+  {
+   "spk": "A",
+   "text": "Will you be outdoors at night?",
+   "ar": "هتكون برة بالليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only to put up the tent. Then we stay indoors.",
+   "ar": "بس عشان ننصب الخيمة. بعدها نقعد جوّه."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "By ten we ___ arrived at the hotel.",
+   "options": [
+    "will have",
+    "will",
+    "have",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "by + وقت مع will have + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "At eight tomorrow I ___ travelling to the airport.",
+   "options": [
+    "will be",
+    "will",
+    "am",
+    "have"
+   ],
+   "answer": 0,
+   "why": "will be + ing لنشاط مستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "By the time you ___, I will have left.",
+   "options": [
+    "arrive",
+    "will arrive",
+    "arrived",
+    "are arriving"
+   ],
+   "answer": 0,
+   "why": "مفيش will بعد by the time."
+  },
+  {
+   "type": "mcq",
+   "q": "Which phrasal verb means \"to spend a night somewhere during a journey\"?",
+   "options": [
+    "stop over",
+    "put up",
+    "check in",
+    "get in"
+   ],
+   "answer": 0,
+   "why": "stop over = يتوقف في الرحلة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"path\" mean?",
+   "options": [
+    "مسار / ممر",
+    "خيمة",
+    "موقع",
+    "جراج / ورشة سيارات"
+   ],
+   "answer": 0,
+   "why": "path = مسار / ممر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"entry\" mean?",
+   "options": [
+    "واقع في",
+    "دخول / مشاركة",
+    "وصول",
+    "مدخل / دخول"
+   ],
+   "answer": 1,
+   "why": "entry = دخول / مشاركة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stop over\" mean?",
+   "options": [
+    "يتوقف في الرحلة",
+    "خارجي / في الهواء الطلق",
+    "إقامة / سكن",
+    "وجهة"
+   ],
+   "answer": 0,
+   "why": "stop over = يتوقف في الرحلة"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ up the tent in ten minutes.",
+   "answers": [
+    "put"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: put"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ over in Istanbul for one night.",
+   "answers": [
+    "stopped"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: stopped"
+  },
+  {
+   "type": "fill",
+   "q": "We found cheap ___ near the station.",
+   "answers": [
+    "accommodation"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: accommodation"
+  },
+  {
+   "type": "fill",
+   "q": "Our ___ is at six in the morning.",
+   "answers": [
+    "arrival"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: arrival"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the place you are travelling to\"?",
+   "options": [
+    "destination",
+    "departure",
+    "entrance",
+    "port"
+   ],
+   "answer": 0,
+   "why": "destination = الوجهة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"arrival\" mean?",
+   "options": [
+    "ينصب / يستضيف",
+    "مغادرة",
+    "بعيد / نائي",
+    "وصول"
+   ],
+   "answer": 3,
+   "why": "arrival = وصول"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"remote\" mean?",
+   "options": [
+    "واقع في",
+    "بعيد / نائي",
+    "موقع",
+    "رحلة استكشافية"
+   ],
+   "answer": 1,
+   "why": "remote = بعيد / نائي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"destination\" mean?",
+   "options": [
+    "يحدد موقع / يعثر على",
+    "وجهة",
+    "رحلة استكشافية",
+    "واقع في"
+   ],
+   "answer": 1,
+   "why": "destination = وجهة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"located\" mean?",
+   "options": [
+    "واقع في",
+    "بعيد / نائي",
+    "وصول",
+    "خيمة"
+   ],
+   "answer": 0,
+   "why": "located = واقع في"
+  }
+ ]
+}

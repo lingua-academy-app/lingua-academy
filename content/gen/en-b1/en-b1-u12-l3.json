@@ -1,0 +1,558 @@
+{
+ "id": "en-b1-u12-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 12,
+ "unit_title": "Travel and places",
+ "order": 3,
+ "title": "Holidays and free time: adjective + preposition",
+ "goal": "Talk about holidays, sport and free time, and use the right preposition after common adjectives.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الإجازات ووقت الفراغ والرياضة: leisure (وقت الفراغ)، pleasure (متعة)، relaxing (مريح)، fitness (لياقة)، racing (سباقات)، rugby (رجبي)، champion (بطل)، competitive (تنافسي)، competitor (منافس)، fancy (فاخر/يعجبه)، fashionable (على الموضة)، fascinating (شيّق)، impressive (مبهر)، plenty (وفرة)، tiny (صغير جدًا)، ugly (وحش الشكل)، horrible (سيء جدًا)، similarly (بالمثل)، work out (يتمرن)، join in (يشارك) — وقاعدة الصفة + حرف الجر: good at / interested in / famous for.",
+ "vocab": [
+  {
+   "w": "work out",
+   "ipa": "/wɜːrk aʊt/",
+   "pron": "وورك أوت",
+   "pos": "phrasal verb",
+   "ar": "يتمرن",
+   "ex": "He works out at the hotel gym every morning.",
+   "ex_ar": "بيتمرن في جيم الفندق كل صبح.",
+   "use": "work out = يتمرن رياضة. كمان = يطلع نتيجة أو يحسب.",
+   "ex2": "Things worked out well in the end.",
+   "ex2_ar": "الأمور طلعت كويسة في الآخر.",
+   "rel": "exercise (يتمرن) · train (يتدرب)"
+  },
+  {
+   "w": "join in",
+   "ipa": "/dʒɔɪn ɪn/",
+   "pron": "جوين إن",
+   "pos": "phrasal verb",
+   "ar": "يشارك في نشاط",
+   "ex": "Everyone joined in the games on the beach.",
+   "ex_ar": "الكل شارك في الألعاب على الشط.",
+   "use": "join in = يشارك في نشاط جاري.",
+   "ex2": "She joined in the singing.",
+   "ex2_ar": "شاركت في الغنا.",
+   "rel": "take part (يشارك) · participate (يشارك)",
+   "ant": "watch (يتفرج)"
+  },
+  {
+   "w": "leisure",
+   "ipa": "/ˈleʒər/",
+   "pron": "ليژَر",
+   "pos": "noun",
+   "ar": "وقت الفراغ",
+   "ex": "We have little leisure time during the week.",
+   "ex_ar": "عندنا وقت فراغ قليل في الأسبوع.",
+   "use": "leisure = وقت الفراغ. leisure activities = أنشطة ترفيهية.",
+   "ex2": "The town has a new leisure centre.",
+   "ex2_ar": "المدينة فيها مركز ترفيهي جديد.",
+   "rel": "free time (وقت فراغ) · rest (راحة)",
+   "ant": "work (شغل)"
+  },
+  {
+   "w": "pleasure",
+   "ipa": "/ˈpleʒər/",
+   "pron": "پليژَر",
+   "pos": "noun",
+   "ar": "متعة",
+   "ex": "It was a pleasure to travel with them.",
+   "ex_ar": "كانت متعة إني أسافر معاهم.",
+   "use": "pleasure = متعة. with pleasure = بكل سرور.",
+   "ex2": "Reading gives her great pleasure.",
+   "ex2_ar": "القراية بتديها متعة كبيرة.",
+   "rel": "enjoyment (استمتاع) · joy (فرحة)",
+   "ant": "pain (ألم)"
+  },
+  {
+   "w": "relaxing",
+   "ipa": "/rɪˈlæksɪŋ/",
+   "pron": "ريلَكسينج",
+   "pos": "adjective",
+   "ar": "مريح",
+   "ex": "The trip was relaxing after a hard month.",
+   "ex_ar": "الرحلة كانت مريحة بعد شهر صعب.",
+   "use": "relaxing = مريح للأعصاب. relax = يرتاح.",
+   "ex2": "We had a relaxing evening by the sea.",
+   "ex2_ar": "قضينا ليلة مريحة جنب البحر.",
+   "rel": "calm (هادي) · peaceful (سلمي)",
+   "ant": "stressful (مجهد)"
+  },
+  {
+   "w": "fitness",
+   "ipa": "/ˈfɪtnəs/",
+   "pron": "فيتنِس",
+   "pos": "noun",
+   "ar": "لياقة",
+   "ex": "Swimming is good for fitness.",
+   "ex_ar": "العوم كويس لللياقة.",
+   "use": "fitness = اللياقة. fit = لائق بدنيًا.",
+   "ex2": "The hotel has a fitness room.",
+   "ex2_ar": "الفندق فيه قاعة لياقة.",
+   "rel": "health (صحة) · strength (قوة)"
+  },
+  {
+   "w": "racing",
+   "ipa": "/ˈreɪsɪŋ/",
+   "pron": "ريسِنج",
+   "pos": "noun",
+   "ar": "سباقات",
+   "ex": "They watched the racing on television.",
+   "ex_ar": "اتفرجوا على السباقات في التلفزيون.",
+   "use": "racing = رياضة السباقات. race = سباق.",
+   "ex2": "Horse racing is popular there.",
+   "ex2_ar": "سباق الخيل مشهور هناك.",
+   "rel": "race (سباق) · competition (منافسة)"
+  },
+  {
+   "w": "rugby",
+   "ipa": "/ˈrʌɡbi/",
+   "pron": "رَجبي",
+   "pos": "noun",
+   "ar": "رجبي",
+   "ex": "Rugby is played with an oval ball.",
+   "ex_ar": "الرجبي بيتلعب بكورة بيضاوية.",
+   "use": "rugby = رياضة الرجبي.",
+   "ex2": "He plays rugby every weekend.",
+   "ex2_ar": "بيلعب رجبي كل ويكند.",
+   "rel": "football (كورة قدم) · sport (رياضة)"
+  },
+  {
+   "w": "champion",
+   "ipa": "/ˈtʃæmpiən/",
+   "pron": "تشامپيَن",
+   "pos": "noun",
+   "ar": "بطل",
+   "ex": "She became the champion last year.",
+   "ex_ar": "بقت البطلة السنة اللي فاتت.",
+   "use": "champion = البطل. championship = بطولة.",
+   "ex2": "The champion thanked his team.",
+   "ex2_ar": "البطل شكر فريقه.",
+   "rel": "winner (فائز) · best (الأفضل)",
+   "ant": "loser (خاسر)"
+  },
+  {
+   "w": "competitive",
+   "ipa": "/kəmˈpetətɪv/",
+   "pron": "كَمپيتِتِڤ",
+   "pos": "adjective",
+   "ar": "تنافسي",
+   "ex": "The sports market is very competitive.",
+   "ex_ar": "سوق الرياضة تنافسي جدًا.",
+   "use": "competitive = تنافسي. compete = ينافس.",
+   "ex2": "He is a competitive player.",
+   "ex2_ar": "هو لاعب تنافسي.",
+   "rel": "tough (صعب) · aggressive (عدواني)",
+   "ant": "relaxed (هادي)"
+  },
+  {
+   "w": "competitor",
+   "ipa": "/kəmˈpetɪtər/",
+   "pron": "كَمپيتِتَر",
+   "pos": "noun",
+   "ar": "منافس",
+   "ex": "Our main competitor lowered its prices.",
+   "ex_ar": "منافسنا الأساسي قلل أسعاره.",
+   "use": "competitor = المنافس في سوق أو مسابقة.",
+   "ex2": "There were fifty competitors in the race.",
+   "ex2_ar": "كان فيه خمسين منافس في السباق.",
+   "rel": "rival (منافس) · opponent (خصم)",
+   "ant": "partner (شريك)"
+  },
+  {
+   "w": "fancy",
+   "ipa": "/ˈfænsi/",
+   "pron": "فانسي",
+   "pos": "adjective / verb",
+   "ar": "فاخر / يعجبه",
+   "ex": "They stayed in a fancy hotel near the beach.",
+   "ex_ar": "قعدوا في فندق فاخر جنب الشط.",
+   "use": "fancy = فاخر أو يعجبه (Do you fancy a walk?).",
+   "ex2": "Do you fancy a walk by the river?",
+   "ex2_ar": "تحب نتمشى جنب النهر؟",
+   "rel": "luxury (فاخر) · like (يحب)",
+   "ant": "simple (بسيط)"
+  },
+  {
+   "w": "fashionable",
+   "ipa": "/ˈfæʃnəbl/",
+   "pron": "فاشنَبِل",
+   "pos": "adjective",
+   "ar": "على الموضة",
+   "ex": "It is a fashionable area for young people.",
+   "ex_ar": "دي منطقة على الموضة للشباب.",
+   "use": "fashionable = على الموضة. fashion = موضة.",
+   "ex2": "The restaurant became fashionable quickly.",
+   "ex2_ar": "المطعم بقى على الموضة بسرعة.",
+   "rel": "modern (حديث) · popular (مشهور)",
+   "ant": "old-fashioned (قديم الطراز)"
+  },
+  {
+   "w": "fascinating",
+   "ipa": "/ˈfæsɪneɪtɪŋ/",
+   "pron": "فاسينيتينج",
+   "pos": "adjective",
+   "ar": "ساحر / شيّق جدًا",
+   "ex": "The old town is fascinating at night.",
+   "ex_ar": "البلدة القديمة ساحرة بالليل.",
+   "use": "fascinating = شيّق جدًا بيشد الانتباه.",
+   "ex2": "We learned fascinating facts about the port.",
+   "ex2_ar": "اتعلمنا حقائق شيّقة عن الميناء.",
+   "rel": "interesting (مثير) · amazing (مذهل)",
+   "ant": "boring (ممل)"
+  },
+  {
+   "w": "impressive",
+   "ipa": "/ɪmˈpresɪv/",
+   "pron": "إمپريسِڤ",
+   "pos": "adjective",
+   "ar": "مبهر",
+   "ex": "The view from the hill is impressive.",
+   "ex_ar": "المنظر من التل مبهر.",
+   "use": "impressive = مبهر وبيأثر. impress = يبهر.",
+   "ex2": "Her performance was impressive.",
+   "ex2_ar": "أداؤها كان مبهر.",
+   "rel": "amazing (مذهل) · strong (قوي)",
+   "ant": "disappointing (مخيب)"
+  },
+  {
+   "w": "plenty",
+   "ipa": "/ˈplenti/",
+   "pron": "پلينتي",
+   "pos": "noun",
+   "ar": "وفرة",
+   "ex": "There is plenty to do in the city.",
+   "ex_ar": "فيه حاجات كتيرة تتعمل في المدينة.",
+   "use": "plenty of = كتير / وفير (مع غير المعدود والجمع).",
+   "ex2": "We had plenty of time before the train.",
+   "ex2_ar": "كان عندنا وقت كتير قبل القطر.",
+   "rel": "a lot (كتير) · enough (كفاية)",
+   "ant": "lack (نقص)"
+  },
+  {
+   "w": "tiny",
+   "ipa": "/ˈtaɪni/",
+   "pron": "تايني",
+   "pos": "adjective",
+   "ar": "صغير جدًا",
+   "ex": "We stayed in a tiny cottage by the sea.",
+   "ex_ar": "قعدنا في بيت صغير جدًا جنب البحر.",
+   "use": "tiny = صغير جدًا (أصغر من small).",
+   "ex2": "The station is tiny but clean.",
+   "ex2_ar": "المحطة صغيرة جدًا لكن نضيفة.",
+   "rel": "small (صغير) · little (صغير)",
+   "ant": "huge (ضخم)"
+  },
+  {
+   "w": "ugly",
+   "ipa": "/ˈʌɡli/",
+   "pron": "أجلي",
+   "pos": "adjective",
+   "ar": "وحش الشكل",
+   "ex": "The new building is ugly and grey.",
+   "ex_ar": "المبنى الجديد وحش الشكل ورمادي.",
+   "use": "ugly = وحش الشكل. عكسها beautiful.",
+   "ex2": "They painted the ugly wall white.",
+   "ex2_ar": "دهنوا الحيطة الوحشة أبيض.",
+   "rel": "unattractive (غير جذاب) · horrible (وحش)",
+   "ant": "beautiful (جميل)"
+  },
+  {
+   "w": "horrible",
+   "ipa": "/ˈhɒrəbl/",
+   "pron": "هورَبِل",
+   "pos": "adjective",
+   "ar": "بشع / سيء جدًا",
+   "ex": "The weather was horrible all week.",
+   "ex_ar": "الجو كان سيء جدًا الأسبوع كله.",
+   "use": "horrible = سيء جدًا أو بشع. horror = رعب.",
+   "ex2": "We had a horrible journey home.",
+   "ex2_ar": "كانت رجعتنا وحشة جدًا.",
+   "rel": "terrible (سيء) · awful (وحش)",
+   "ant": "pleasant (لطيف)"
+  },
+  {
+   "w": "similarly",
+   "ipa": "/ˈsɪmələli/",
+   "pron": "سيمِلَلي",
+   "pos": "adverb",
+   "ar": "بالمثل",
+   "ex": "The northern beach is quiet; similarly, the eastern one is empty.",
+   "ex_ar": "الشط الشمالي هادي؛ وبالمثل الشرقي فاضي.",
+   "use": "similarly = بالمثل. similar = مشابه.",
+   "ex2": "Prices rose in Cairo and, similarly, in Alexandria.",
+   "ex2_ar": "الأسعار زادت في القاهرة وبالمثل في إسكندرية.",
+   "rel": "equally (بالتساوي) · in the same way (بنفس الطريقة)",
+   "ant": "differently (بشكل مختلف)"
+  }
+ ],
+ "grammar": {
+  "title": "Adjective + preposition: good at, interested in, famous for",
+  "ar": "بعض الصفات بتيجي مع حرف جر معين: good/bad at + ing، interested in + ing، famous for، afraid of، proud of، worried about، similar to، different from، full of، ready for، keen on، tired of. الحرف ثابت، ولو غلطت فيه المعنى بيتغير أو الجملة تبقى غلط. بعد حروف الجر بنستخدم الفعل + ing: good at swimming.",
+  "examples": [
+   [
+    "She is very good at swimming.",
+    "هي كويسة جدًا في العوم."
+   ],
+   [
+    "I am interested in local history.",
+    "أنا مهتم بالتاريخ المحلي."
+   ],
+   [
+    "The town is famous for its old port.",
+    "المدينة مشهورة بمينائها القديم."
+   ],
+   [
+    "He is afraid of travelling alone.",
+    "هو خايف يسافر لوحده."
+   ],
+   [
+    "We are proud of our new stadium.",
+    "إحنا فخورين باستادنا الجديد."
+   ],
+   [
+    "This beach is different from the other one.",
+    "الشط ده مختلف عن التاني."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She is good in swimming.",
+    "She is good at swimming.",
+    "good at."
+   ],
+   [
+    "I am interested about history.",
+    "I am interested in history.",
+    "interested in."
+   ],
+   [
+    "The town is famous of its port.",
+    "The town is famous for its port.",
+    "famous for."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How was the trip?",
+   "ar": "الرحلة كانت إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Relaxing. We had plenty of leisure time by the sea.",
+   "ar": "مريحة. كان عندنا وقت فراغ كتير جنب البحر."
+  },
+  {
+   "spk": "A",
+   "text": "Did you stay somewhere fancy?",
+   "ar": "قعدتوا في مكان فاخر؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, a tiny cottage. The view was impressive, though.",
+   "ar": "لأ، بيت صغير جدًا. لكن المنظر كان مبهر."
+  },
+  {
+   "spk": "A",
+   "text": "Is the area good for fitness?",
+   "ar": "المنطقة كويسة لللياقة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I worked out every morning and joined in the beach games.",
+   "ar": "أيوه. اتمرنت كل صبح وشاركت في ألعاب الشط."
+  },
+  {
+   "spk": "A",
+   "text": "Was it competitive?",
+   "ar": "كان تنافسي؟"
+  },
+  {
+   "spk": "B",
+   "text": "A bit. One competitor was a champion, and he was fascinating to watch.",
+   "ar": "شوية. منافس واحد كان بطل، وكان شيّق إنك تتفرج عليه."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She is very good ___ swimming.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "answer": 0,
+   "why": "good at + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I am interested ___ local history.",
+   "options": [
+    "in",
+    "about",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "why": "interested in."
+  },
+  {
+   "type": "mcq",
+   "q": "The town is famous ___ its old port.",
+   "options": [
+    "for",
+    "of",
+    "with",
+    "in"
+   ],
+   "answer": 0,
+   "why": "famous for."
+  },
+  {
+   "type": "mcq",
+   "q": "Which phrasal verb means \"to exercise\"?",
+   "options": [
+    "work out",
+    "join in",
+    "get in",
+    "look around"
+   ],
+   "answer": 0,
+   "why": "work out = يتمرن."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rugby\" mean?",
+   "options": [
+    "رجبي",
+    "مريح",
+    "متعة",
+    "وقت الفراغ"
+   ],
+   "answer": 0,
+   "why": "rugby = رجبي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ugly\" mean?",
+   "options": [
+    "صغير جدًا",
+    "وحش الشكل",
+    "سباقات",
+    "وقت الفراغ"
+   ],
+   "answer": 1,
+   "why": "ugly = وحش الشكل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pleasure\" mean?",
+   "options": [
+    "ساحر / شيّق جدًا",
+    "مريح",
+    "متعة",
+    "على الموضة"
+   ],
+   "answer": 2,
+   "why": "pleasure = متعة"
+  },
+  {
+   "type": "fill",
+   "q": "He ___ out at the hotel gym every morning.",
+   "answers": [
+    "works"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: works"
+  },
+  {
+   "type": "fill",
+   "q": "Everyone ___ in the games on the beach.",
+   "answers": [
+    "joined"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: joined"
+  },
+  {
+   "type": "fill",
+   "q": "We have little ___ time during the week.",
+   "answers": [
+    "leisure"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: leisure"
+  },
+  {
+   "type": "fill",
+   "q": "It was a ___ to travel with them.",
+   "answers": [
+    "pleasure"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: pleasure"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"very small\"?",
+   "options": [
+    "tiny",
+    "plenty",
+    "fancy",
+    "impressive"
+   ],
+   "answer": 0,
+   "why": "tiny = صغير جدًا."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"horrible\" mean?",
+   "options": [
+    "صغير جدًا",
+    "بشع / سيء جدًا",
+    "وحش الشكل",
+    "ساحر / شيّق جدًا"
+   ],
+   "answer": 1,
+   "why": "horrible = بشع / سيء جدًا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"racing\" mean?",
+   "options": [
+    "بشع / سيء جدًا",
+    "وفرة",
+    "صغير جدًا",
+    "سباقات"
+   ],
+   "answer": 3,
+   "why": "racing = سباقات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"leisure\" mean?",
+   "options": [
+    "وقت الفراغ",
+    "بطل",
+    "بالمثل",
+    "منافس"
+   ],
+   "answer": 0,
+   "why": "leisure = وقت الفراغ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"champion\" mean?",
+   "options": [
+    "بطل",
+    "يشارك في نشاط",
+    "منافس",
+    "مريح"
+   ],
+   "answer": 0,
+   "why": "champion = بطل"
+  }
+ ]
+}
