@@ -1,0 +1,464 @@
+{
+ "id": "en-a1-u7-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 7,
+ "unit_title": "Work and Jobs",
+ "order": 3,
+ "title": "Career and money: want to, would like to",
+ "goal": "Talk about your plans and money with want to / would like to.",
+ "explain_ar": "الدرس ده عن المستقبل والفلوس. apply يقدّم، application طلب، cv سيرة ذاتية، career كارير، university جامعة، degree شهادة، graduate يتخرج، earn يكسب، save يوفر، spend يصرف، price سعر، cost يكلف، cheap رخيص، expensive غالي، rich غني، poor فقير، money فلوس. عشان تقول عايز تعمل إيه: want to + فعل (I want to apply for a new job) أو would like to (أكتر أدباً: I'd like to work in a big company). والسبب بـ because: I study English because I want a better job.",
+ "vocab": [
+  {
+   "w": "apply",
+   "ipa": "/əˈplaɪ/",
+   "ar": "يقدّم (على شغل)",
+   "pron": "أبلاي",
+   "pos": "verb",
+   "ex": "I want to apply for a new job.",
+   "ex_ar": "عايز أقدّم على شغل جديد.",
+   "rel": "application · interview",
+   "use": "apply for a job."
+  },
+  {
+   "w": "application",
+   "ipa": "/ˌæplɪˈkeɪʃn/",
+   "ar": "طلب تقديم",
+   "pron": "أبليكيشن",
+   "pos": "noun",
+   "ex": "I sent my application yesterday.",
+   "ex_ar": "بعتّ طلبي امبارح.",
+   "rel": "apply · form",
+   "use": "application form."
+  },
+  {
+   "w": "cv",
+   "ipa": "/ˌsiː ˈviː/",
+   "ar": "السيرة الذاتية",
+   "pron": "سي ڤي",
+   "pos": "noun",
+   "ex": "Write your CV in English.",
+   "ex_ar": "اكتب سيرتك الذاتية بالإنجليزي.",
+   "rel": "resume · experience",
+   "use": "cv في البريطاني، resume في الأمريكي."
+  },
+  {
+   "w": "career",
+   "ipa": "/kəˈrɪə(r)/",
+   "ar": "مسار مهني / كارير",
+   "pron": "كاريَر",
+   "pos": "noun",
+   "ex": "I want a career in engineering.",
+   "ex_ar": "عايز كارير في الهندسة.",
+   "rel": "job · future",
+   "use": "career = مستقبل الشغل كله."
+  },
+  {
+   "w": "university",
+   "ipa": "/ˌjuːnɪˈvɜːsəti/",
+   "ar": "جامعة",
+   "pron": "يونيڤيرسيتي",
+   "pos": "noun",
+   "ex": "My brother studies at university.",
+   "ex_ar": "أخويا بيدرس في الجامعة.",
+   "rel": "college · degree",
+   "use": "at university بدون the."
+  },
+  {
+   "w": "degree",
+   "ipa": "/dɪˈɡriː/",
+   "ar": "شهادة جامعية",
+   "pron": "دِجري",
+   "pos": "noun",
+   "ex": "She has a degree in English.",
+   "ex_ar": "هي عندها شهادة في الإنجليزي.",
+   "rel": "university · graduate",
+   "use": "a degree in + مادة."
+  },
+  {
+   "w": "graduate",
+   "ipa": "/ˈɡrædʒuət/",
+   "ar": "يتخرج",
+   "pron": "جرادجويت",
+   "pos": "verb",
+   "ex": "I graduate next year.",
+   "ex_ar": "بتخرج السنة الجاية.",
+   "rel": "degree · student",
+   "use": "graduate from university."
+  },
+  {
+   "w": "earn",
+   "ipa": "/ɜːn/",
+   "ar": "يكسب (فلوس)",
+   "pron": "إيرن",
+   "pos": "verb",
+   "ex": "I earn 5,000 pounds a month.",
+   "ex_ar": "بكسب 5000 جنيه في الشهر.",
+   "rel": "salary · save",
+   "use": "earn money = يكسب فلوس."
+  },
+  {
+   "w": "save",
+   "ipa": "/seɪv/",
+   "ar": "يوفّر / يدّخر",
+   "pron": "سيف",
+   "pos": "verb",
+   "ex": "I save some money every month.",
+   "ex_ar": "بوفر شوية فلوس كل شهر.",
+   "rel": "spend · keep",
+   "use": "save money = يوفر."
+  },
+  {
+   "w": "spend",
+   "ipa": "/spend/",
+   "ar": "يصرف",
+   "pron": "سبيند",
+   "pos": "verb",
+   "ex": "I spend too much on food.",
+   "ex_ar": "بصرف كتير على الأكل.",
+   "rel": "save · money",
+   "use": "past: spent."
+  },
+  {
+   "w": "price",
+   "ipa": "/praɪs/",
+   "ar": "سعر",
+   "pron": "برايس",
+   "pos": "noun",
+   "ex": "The price is too high.",
+   "ex_ar": "السعر عالي أوي.",
+   "rel": "cost · cheap",
+   "use": "price = السعر المعلن."
+  },
+  {
+   "w": "cost",
+   "ipa": "/kɒst/",
+   "ar": "يكلّف",
+   "pron": "كوست",
+   "pos": "verb",
+   "ex": "How much does it cost?",
+   "ex_ar": "بيكلف كام؟",
+   "rel": "price · pay",
+   "use": "cost (فعل) و cost (اسم)."
+  },
+  {
+   "w": "cheap",
+   "ipa": "/tʃiːp/",
+   "ar": "رخيص",
+   "pron": "تشيب",
+   "pos": "adjective",
+   "ex": "This phone is cheap.",
+   "ex_ar": "الموبايل ده رخيص.",
+   "rel": "expensive · price",
+   "use": "cheap مقابلها expensive."
+  },
+  {
+   "w": "expensive",
+   "ipa": "/ɪkˈspensɪv/",
+   "ar": "غالي",
+   "pron": "إكسبينسِڤ",
+   "pos": "adjective",
+   "ex": "That car is very expensive.",
+   "ex_ar": "العربية دي غالية جداً.",
+   "rel": "cheap · price",
+   "use": "expensive ≠ rich."
+  },
+  {
+   "w": "rich",
+   "ipa": "/rɪtʃ/",
+   "ar": "غني",
+   "pron": "ريتش",
+   "pos": "adjective",
+   "ex": "He is a rich man.",
+   "ex_ar": "هو راجل غني.",
+   "rel": "poor · money",
+   "use": "rich = عنده فلوس كتير."
+  },
+  {
+   "w": "poor",
+   "ipa": "/pɔː(r)/",
+   "ar": "فقير",
+   "pron": "بور",
+   "pos": "adjective",
+   "ex": "They help poor families.",
+   "ex_ar": "بيساعدوا عائلات فقيرة.",
+   "rel": "rich · need",
+   "use": "poor كمان معناها (ضعيف) في المستوى."
+  },
+  {
+   "w": "money",
+   "ipa": "/ˈmʌni/",
+   "ar": "فلوس",
+   "pron": "ماني",
+   "pos": "noun",
+   "ex": "I don't have enough money.",
+   "ex_ar": "معنديش فلوس كفاية.",
+   "rel": "cash · pay",
+   "use": "money غير معدودة."
+  }
+ ],
+ "grammar": {
+  "title": "want to / would like to + verb, and because",
+  "ar": "want to + الفعل الأساسي: I want to earn more. He wants to study at university (لاحظ الـ s على want مع he/she/it). would like to + الفعل: I'd like to apply for this job (أكتر أدباً وأكثر استخداماً في المقابلات). النفي: I don't want to work at night. السؤال: Do you want to work here? would like بتختصر I'd / you'd. السبب: because + جملة كاملة: I learn English because I want a better job. أهم غلطة: want + فعل + ing غلط (I want going)، والصح I want to go.",
+  "examples": [
+   [
+    "I want to apply for a new job.",
+    "عايز أقدّم على شغل جديد."
+   ],
+   [
+    "She wants to study at university next year.",
+    "هي عايزة تدخل الجامعة السنة الجاية."
+   ],
+   [
+    "I'd like to work for an international company.",
+    "أحب أشتغل في شركة عالمية."
+   ],
+   [
+    "I save money because I want to buy a car.",
+    "بوفر فلوس عشان عايز أشتري عربية."
+   ],
+   [
+    "How much does the course cost?",
+    "الكورس بيكلف كام؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "I want going to university.",
+    "I want to go to university.",
+    "بعد want بنقول to + فعل."
+   ],
+   [
+    "He want to earn more.",
+    "He wants to earn more.",
+    "he + wants."
+   ],
+   [
+    "I study English for I want a good job.",
+    "I study English because I want a good job.",
+    "السبب بـ because."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What do you want to do after university?",
+   "ar": "عايز تعمل إيه بعد الجامعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I'd like to work for a big company.",
+   "ar": "أحب أشتغل في شركة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have a CV?",
+   "ar": "عندك سيرة ذاتية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I want to apply for a job in Cairo.",
+   "ar": "أيوه. عايز أقدّم على شغل في القاهرة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the salary good?",
+   "ar": "المرتب كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's not very high, but I can save money because I live with my family.",
+   "ar": "مش عالي أوي، بس أقدر أوفر فلوس عشان بسكن مع عيلتي."
+  },
+  {
+   "spk": "A",
+   "text": "And do you want to continue studying?",
+   "ar": "وعايز تكمل دراسة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I want to get a degree in English.",
+   "ar": "أيوه، عايز أخد شهادة في الإنجليزي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I want ___ a new job.",
+   "options": [
+    "apply for",
+    "to apply for",
+    "applying for",
+    "apply"
+   ],
+   "answer": 1,
+   "why": "want to + الفعل."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ to study at university.",
+   "options": [
+    "want",
+    "wants",
+    "wanting",
+    "is want"
+   ],
+   "answer": 1,
+   "why": "she + wants."
+  },
+  {
+   "type": "mcq",
+   "q": "This bag is very ___. I can't buy it.",
+   "options": [
+    "cheap",
+    "expensive",
+    "rich",
+    "poor"
+   ],
+   "answer": 1,
+   "why": "غالي أوي = can't buy."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I want going to university.",
+   "answer": false,
+   "why": "الصح I want to go."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ some money every month. (بوفر)",
+   "answers": [
+    "save"
+   ],
+   "why": "save money = يوفر."
+  },
+  {
+   "type": "fill",
+   "q": "How much does it ___? (يكلف)",
+   "answers": [
+    "cost"
+   ],
+   "why": "cost = يكلف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "want",
+    "I",
+    "English",
+    "study"
+   ],
+   "answer": "I want to study English",
+   "hint": "عايز أدرس إنجليزي"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "have",
+    "I",
+    "in",
+    "degree",
+    "English"
+   ],
+   "answer": "I have a degree in English",
+   "hint": "عندي شهادة في الإنجليزي"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بوفّر فلوس عشان عايز أشتري عربية",
+   "answers": [
+    "I save money because I want to buy a car",
+    "I'm saving money because I want to buy a car"
+   ],
+   "why": "because + want to."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "I'd like to work for an international company.",
+   "answers": [
+    "أحب أشتغل في شركة عالمية",
+    "أود أن أعمل في شركة دولية",
+    "عايز أشتغل في شركة عالمية"
+   ],
+   "why": "I'd like to = أحب / أود."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "I ___ to earn more money.",
+   "options": [
+    "want",
+    "wants",
+    "wanting",
+    "am want"
+   ],
+   "answer": 0,
+   "why": "I + want."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ 5,000 pounds a month.",
+   "options": [
+    "earn",
+    "earns",
+    "earning",
+    "is earn"
+   ],
+   "answer": 1,
+   "why": "he + earns."
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "apply",
+    "want",
+    "job",
+    "I",
+    "this",
+    "for"
+   ],
+   "answer": "I want to apply for this job",
+   "hint": "عايز أقدّم على الشغل ده"
+  },
+  {
+   "type": "order",
+   "words": [
+    "because",
+    "study",
+    "I",
+    "want",
+    "I",
+    "better",
+    "a",
+    "job"
+   ],
+   "answer": "I study because I want a better job",
+   "hint": "بدرس عشان عايز شغل أحسن"
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ of the phone is 8,000 pounds.",
+   "options": [
+    "price",
+    "cost",
+    "money",
+    "salary"
+   ],
+   "answer": 0,
+   "why": "price = السعر."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "id": "en-a1-u7-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 7,
+ "unit_title": "Work and Jobs",
+ "order": 1,
+ "title": "Jobs: What do you do?",
+ "goal": "Name common jobs and say what someone does.",
+ "explain_ar": "الدرس ده عن الوظائف. job شغل، doctor دكتور، engineer مهندس، nurse ممرض، driver سواق، farmer مزارع، waiter جرسون، policeman شرطي، journalist صحفي، accountant محاسب، lawyer محامي، manager مدير، employee موظف، company شركة، factory مصنع، salary مرتب، shift وردية. السؤال عن الشغل: What do you do? = إنت شغلك إيه؟ والرد: I'm a teacher / I work in a bank. خد بالك من a / an قبل الوظيفة: He is a doctor / She is an engineer (an قبل حرف متحرك).",
+ "vocab": [
+  {
+   "w": "job",
+   "ipa": "/dʒɒb/",
+   "ar": "شغل / وظيفة",
+   "pron": "جوب",
+   "pos": "noun",
+   "ex": "What is your job?",
+   "ex_ar": "شغلك إيه؟",
+   "rel": "work · career",
+   "use": "What do you do? = شغلك إيه؟"
+  },
+  {
+   "w": "doctor",
+   "ipa": "/ˈdɒktə(r)/",
+   "ar": "دكتور",
+   "pron": "دُكتور",
+   "pos": "noun",
+   "ex": "My sister is a doctor.",
+   "ex_ar": "أختي دكتورة.",
+   "rel": "hospital · nurse",
+   "use": "a doctor (بأداة a)."
+  },
+  {
+   "w": "engineer",
+   "ipa": "/ˌendʒɪˈnɪə(r)/",
+   "ar": "مهندس",
+   "pron": "إنجينير",
+   "pos": "noun",
+   "ex": "He is an engineer.",
+   "ex_ar": "هو مهندس.",
+   "rel": "factory · design",
+   "use": "an engineer (بأداة an)."
+  },
+  {
+   "w": "nurse",
+   "ipa": "/nɜːs/",
+   "ar": "ممرض / ممرضة",
+   "pron": "نيرس",
+   "pos": "noun",
+   "ex": "The nurse works at night.",
+   "ex_ar": "الممرضة بتشتغل بالليل.",
+   "rel": "hospital · doctor",
+   "use": "nurse مذكر ومؤنث."
+  },
+  {
+   "w": "driver",
+   "ipa": "/ˈdraɪvə(r)/",
+   "ar": "سواق",
+   "pron": "درايفَر",
+   "pos": "noun",
+   "ex": "My uncle is a bus driver.",
+   "ex_ar": "عمي سواق أتوبيس.",
+   "rel": "car · drive",
+   "use": "drive (فعل) → driver (شخص)."
+  },
+  {
+   "w": "farmer",
+   "ipa": "/ˈfɑːmə(r)/",
+   "ar": "مزارع",
+   "pron": "فارمَر",
+   "pos": "noun",
+   "ex": "The farmer gets up early.",
+   "ex_ar": "المزارع بيصحى بدري.",
+   "rel": "farm · field",
+   "use": "farm = مزرعة."
+  },
+  {
+   "w": "waiter",
+   "ipa": "/ˈweɪtə(r)/",
+   "ar": "جرسون",
+   "pron": "ويتر",
+   "pos": "noun",
+   "ex": "The waiter brings the food.",
+   "ex_ar": "الجرسون بيجيب الأكل.",
+   "rel": "restaurant · menu",
+   "use": "waitress = جرسونة."
+  },
+  {
+   "w": "policeman",
+   "ipa": "/pəˈliːsmən/",
+   "ar": "شرطي",
+   "pron": "بُليسمن",
+   "pos": "noun",
+   "ex": "The policeman helps people.",
+   "ex_ar": "الشرطي بيساعد الناس.",
+   "rel": "police · safe",
+   "use": "police officer أكتر رسمية."
+  },
+  {
+   "w": "journalist",
+   "ipa": "/ˈdʒɜːnəlɪst/",
+   "ar": "صحفي",
+   "pron": "جيرناليست",
+   "pos": "noun",
+   "ex": "She is a journalist.",
+   "ex_ar": "هي صحفية.",
+   "rel": "news · write",
+   "use": "journalist بيكتب الأخبار."
+  },
+  {
+   "w": "accountant",
+   "ipa": "/əˈkaʊntənt/",
+   "ar": "محاسب",
+   "pron": "أكاونتَنت",
+   "pos": "noun",
+   "ex": "The accountant works with numbers.",
+   "ex_ar": "المحاسب بيشتغل بالأرقام.",
+   "rel": "money · company",
+   "use": "accountant من account."
+  },
+  {
+   "w": "lawyer",
+   "ipa": "/ˈlɔːjə(r)/",
+   "ar": "محامي",
+   "pron": "لويَر",
+   "pos": "noun",
+   "ex": "My cousin is a lawyer.",
+   "ex_ar": "ابن عمي محامي.",
+   "rel": "law · court",
+   "use": "law = قانون."
+  },
+  {
+   "w": "manager",
+   "ipa": "/ˈmænɪdʒə(r)/",
+   "ar": "مدير",
+   "pron": "مانِجَر",
+   "pos": "noun",
+   "ex": "The manager is in a meeting.",
+   "ex_ar": "المدير في اجتماع.",
+   "rel": "boss · manage",
+   "use": "manager بيدير فريق."
+  },
+  {
+   "w": "employee",
+   "ipa": "/ɪmˈplɔɪiː/",
+   "ar": "موظف",
+   "pron": "إمبلويي",
+   "pos": "noun",
+   "ex": "The company has 50 employees.",
+   "ex_ar": "الشركة عندها 50 موظف.",
+   "rel": "employer · staff",
+   "use": "employee = الموظف، employer = صاحب العمل."
+  },
+  {
+   "w": "company",
+   "ipa": "/ˈkʌmpəni/",
+   "ar": "شركة",
+   "pron": "كومبَني",
+   "pos": "noun",
+   "ex": "I work for a big company.",
+   "ex_ar": "بشتغل في شركة كبيرة.",
+   "rel": "office · firm",
+   "use": "work for a company."
+  },
+  {
+   "w": "factory",
+   "ipa": "/ˈfæktri/",
+   "ar": "مصنع",
+   "pron": "فاكتري",
+   "pos": "noun",
+   "ex": "He works in a factory.",
+   "ex_ar": "هو بيشتغل في مصنع.",
+   "rel": "machine · worker",
+   "use": "work in a factory."
+  },
+  {
+   "w": "salary",
+   "ipa": "/ˈsæləri/",
+   "ar": "مرتب",
+   "pron": "سالَري",
+   "pos": "noun",
+   "ex": "My salary is good.",
+   "ex_ar": "مرتبي كويس.",
+   "rel": "pay · money",
+   "use": "salary شهري، wage أسبوعي."
+  },
+  {
+   "w": "shift",
+   "ipa": "/ʃɪft/",
+   "ar": "وردية",
+   "pron": "شيفت",
+   "pos": "noun",
+   "ex": "I work the night shift.",
+   "ex_ar": "بشتغل وردية الليل.",
+   "rel": "hours · schedule",
+   "use": "night shift = وردية ليل."
+  }
+ ],
+ "grammar": {
+  "title": "a / an with jobs + What do you do?",
+  "ar": "لما تقول وظيفة حد بنستخدم a أو an قبلها: I'm a nurse. He's an engineer. an قبل الأصوات المتحركة (a, e, i, o, u) و a قبل الباقي. السؤال: What do you do? (شغلك إيه؟) أو What does he do? والرد: I work in a hospital / I work for a company / I'm a driver. الفعل مع he/she/it بياخد s: He works in a factory. أهم غلطة: نسيان a (I am teacher غلط، الصح I am a teacher)، واستخدام an قبل الحروف الساكنة.",
+  "examples": [
+   [
+    "What do you do? — I'm a student, but I work in a shop at the weekend.",
+    "شغلك إيه؟ — أنا طالب، بس بشتغل في محل في الويك إند."
+   ],
+   [
+    "My father is an engineer.",
+    "أبويا مهندس."
+   ],
+   [
+    "She works in a hospital. She's a nurse.",
+    "هي بتشتغل في مستشفى. هي ممرضة."
+   ],
+   [
+    "He works for a big company.",
+    "هو بيشتغل في شركة كبيرة."
+   ],
+   [
+    "My salary is not very high, but I like my job.",
+    "مرتبي مش عالي أوي، بس بحب شغلي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am teacher.",
+    "I am a teacher.",
+    "الوظيفة بتاخد a/an."
+   ],
+   [
+    "He is a engineer.",
+    "He is an engineer.",
+    "engineer بتبدأ بصوت متحرك → an."
+   ],
+   [
+    "What is your work?",
+    "What do you do? / What is your job?",
+    "السؤال الصح: What do you do?"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What do you do?",
+   "ar": "شغلك إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I'm a nurse. I work in a hospital.",
+   "ar": "أنا ممرضة. بشتغل في مستشفى."
+  },
+  {
+   "spk": "A",
+   "text": "Do you work at night?",
+   "ar": "بتشتغلي بالليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Sometimes. I work the night shift twice a week.",
+   "ar": "أحياناً. بشتغل وردية الليل مرتين في الأسبوع."
+  },
+  {
+   "spk": "A",
+   "text": "And your brother? What does he do?",
+   "ar": "وأخوك؟ بيشتغل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "He's an engineer in a big company.",
+   "ar": "هو مهندس في شركة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Is his salary good?",
+   "ar": "مرتبه كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, but he works long hours.",
+   "ar": "أيوه، بس بيشتغل ساعات طويلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My mother is ___ nurse.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "—"
+   ],
+   "answer": 0,
+   "why": "nurse بتبدأ بحرف ساكن → a."
+  },
+  {
+   "type": "mcq",
+   "q": "He is ___ engineer.",
+   "options": [
+    "a",
+    "an",
+    "of",
+    "—"
+   ],
+   "answer": 1,
+   "why": "engineer بصوت متحرك → an."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ in a factory.",
+   "options": [
+    "work",
+    "works",
+    "working",
+    "is work"
+   ],
+   "answer": 1,
+   "why": "she + works."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I am teacher.",
+   "answer": false,
+   "why": "الصح I am a teacher."
+  },
+  {
+   "type": "fill",
+   "q": "What do you ___? — I'm a driver. (بتشتغل)",
+   "answers": [
+    "do"
+   ],
+   "why": "What do you do?"
+  },
+  {
+   "type": "fill",
+   "q": "He works the night ___. (وردية)",
+   "answers": [
+    "shift"
+   ],
+   "why": "night shift."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "is",
+    "She",
+    "doctor"
+   ],
+   "answer": "She is a doctor",
+   "hint": "هي دكتورة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "for",
+    "works",
+    "He",
+    "company",
+    "a",
+    "big"
+   ],
+   "answer": "He works for a big company",
+   "hint": "هو بيشتغل في شركة كبيرة"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أبويا مزارع وبصحى بدري",
+   "answers": [
+    "My father is a farmer and he gets up early",
+    "My father is a farmer and gets up early"
+   ],
+   "why": "a + وظيفة، و he + gets."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "What does your sister do?",
+   "answers": [
+    "أختك بتشتغل إيه؟",
+    "شغل أختك إيه؟",
+    "ماذا تعمل أختك؟"
+   ],
+   "why": "What does ... do? = شغلها إيه؟"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The ___ brings food to your table.",
+   "options": [
+    "waiter",
+    "farmer",
+    "driver",
+    "lawyer"
+   ],
+   "answer": 0,
+   "why": "الجرسون بيجيب الأكل."
+  },
+  {
+   "type": "mcq",
+   "q": "He is ___ accountant.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "of"
+   ],
+   "answer": 1,
+   "why": "accountant بصوت متحرك."
+  },
+  {
+   "type": "order",
+   "words": [
+    "in",
+    "works",
+    "She",
+    "hospital",
+    "a"
+   ],
+   "answer": "She works in a hospital",
+   "hint": "هي بتشتغل في مستشفى"
+  },
+  {
+   "type": "order",
+   "words": [
+    "salary",
+    "My",
+    "good",
+    "is"
+   ],
+   "answer": "My salary is good",
+   "hint": "مرتبي كويس"
+  },
+  {
+   "type": "mcq",
+   "q": "I work ___ a big company.",
+   "options": [
+    "for",
+    "at the",
+    "in for",
+    "of"
+   ],
+   "answer": 0,
+   "why": "work for a company."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
