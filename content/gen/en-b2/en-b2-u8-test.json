@@ -1,0 +1,419 @@
+{
+ "id": "en-b2-u8-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 8,
+ "unit_title": "Cities and transport",
+ "order": 4,
+ "title": "Unit 8 review test: Cities and transport",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة التامنة: كلمات المدن والمواصلات والسكن، وقواعد الوحدة (modal passives، unless/provided that/as long as، ودرجة المقارنة slightly/much/considerably). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "network",
+   "ipa": "/ˈnetwɜːk/",
+   "pron": "نِتوِرك",
+   "pos": "noun",
+   "ar": "شبكة",
+   "ex": "The metro network covers most of the city.",
+   "ex_ar": "شبكة المترو بتغطي معظم المدينة.",
+   "use": "network = شبكة مواصلات أو اتصالات أو علاقات.",
+   "ex2": "The bus network is being expanded.",
+   "ex2_ar": "شبكة الأتوبيسات بتتوسع.",
+   "rel": "system (نظام) · grid (شبكة)"
+  },
+  {
+   "w": "rent",
+   "ipa": "/rent/",
+   "pron": "رِنت",
+   "pos": "noun / verb",
+   "ar": "إيجار / يستأجر",
+   "ex": "The rent includes water but not electricity.",
+   "ex_ar": "الإيجار شامل المية بس مش الكهربا.",
+   "use": "rent = إيجار. for rent = للإيجار.",
+   "ex2": "They rent a small flat near the market.",
+   "ex2_ar": "هما بيستأجروا شقة صغيرة جنب السوق.",
+   "rel": "lease (إيجار طويل) · payment (دفعة)"
+  },
+  {
+   "w": "barrier",
+   "ipa": "/ˈbæriə/",
+   "pron": "باريَر",
+   "pos": "noun",
+   "ar": "حاجز / عائق",
+   "ex": "A barrier stops cars from entering the zone.",
+   "ex_ar": "حاجز بيمنع العربيات تدخل المنطقة.",
+   "use": "barrier = حاجز مادي، أو عائق معنوي.",
+   "ex2": "Language can be a barrier to work.",
+   "ex2_ar": "اللغة ممكن تكون عائق للشغل.",
+   "rel": "obstacle (عائق) · fence (سور)",
+   "ant": "opening (فتحة)"
+  },
+  {
+   "w": "transit",
+   "ipa": "/ˈtrænzɪt/",
+   "pron": "ترانزِت",
+   "pos": "noun",
+   "ar": "النقل العام / عبور",
+   "ex": "Public transit is cheap and fast here.",
+   "ex_ar": "النقل العام هنا رخيص وسريع.",
+   "use": "transit = نقل عام أو عبور. in transit = في الطريق.",
+   "ex2": "The goods were damaged in transit.",
+   "ex2_ar": "البضاعة اتضررت وهي في الطريق.",
+   "rel": "transport (نقل) · movement (حركة)"
+  },
+  {
+   "w": "terminal",
+   "ipa": "/ˈtɜːmɪnl/",
+   "pron": "تِرمِنَل",
+   "pos": "noun",
+   "ar": "محطة رئيسية / صالة",
+   "ex": "The bus terminal is behind the market.",
+   "ex_ar": "محطة الأتوبيس ورا السوق.",
+   "use": "terminal = محطة نهائية (أتوبيس/مطار) أو صالة.",
+   "ex2": "We met at the airport terminal.",
+   "ex2_ar": "اتقابلنا في صالة المطار.",
+   "rel": "station (محطة) · stop (موقف)"
+  },
+  {
+   "w": "litter",
+   "ipa": "/ˈlɪtə/",
+   "pron": "لِتَر",
+   "pos": "noun",
+   "ar": "قمامة مرمية / زبالة",
+   "ex": "There is litter all over the pavement.",
+   "ex_ar": "في زبالة مرمية على الرصيف كله.",
+   "use": "litter = زبالة مرمية في الشارع. littering = رمي الزبالة.",
+   "ex2": "Litter makes the neighbourhood look bad.",
+   "ex2_ar": "الزبالة المرمية بتخلي الحي شكله وحش.",
+   "rel": "rubbish (زبالة) · waste (نفايات)"
+  },
+  {
+   "w": "congestion",
+   "ipa": "/kənˈdʒestʃən/",
+   "pron": "كُنجِستشَن",
+   "pos": "noun",
+   "ar": "ازدحام مروري",
+   "ex": "Congestion is worst at eight in the morning.",
+   "ex_ar": "الازدحام بيكون أسوأ الساعة تمانية الصبح.",
+   "use": "congestion = ازدحام الطرق. congested = مزدحم.",
+   "ex2": "The new road reduced congestion by half.",
+   "ex2_ar": "الطريق الجديد قلل الازدحام للنص.",
+   "rel": "traffic (مرور) · crowding (تكدس)",
+   "ant": "free flow (سيولة)"
+  },
+  {
+   "w": "emission",
+   "ipa": "/ɪˈmɪʃn/",
+   "pron": "إميشَن",
+   "pos": "noun",
+   "ar": "انبعاث",
+   "ex": "New cars produce lower emissions.",
+   "ex_ar": "العربيات الجديدة بتطلع انبعاثات أقل.",
+   "use": "emission = انبعاث غاز أو دخان. emit = يبعث.",
+   "ex2": "The city measures emissions every year.",
+   "ex2_ar": "المدينة بتقيس الانبعاثات كل سنة.",
+   "rel": "pollution (تلوث) · discharge (تصريف)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 8 review",
+  "ar": "مراجعة قواعد الوحدة: المبني للمجهول مع الـ modals، شروط unless / provided that / as long as، ودرجة المقارنة.",
+  "examples": [
+   [
+    "The junction must be redesigned before winter.",
+    "التقاطع لازم يتصمم من جديد قبل الشتا."
+   ],
+   [
+    "The scheme will fail unless residents support it.",
+    "البرنامج هيفشل إلا لو السكان دعموه."
+   ],
+   [
+    "The suburb is considerably quieter than the centre.",
+    "الضاحية أهدى بشكل كبير من الوسط."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The timetable must be checked before the new line opens.",
+   "ar": "جدول المواعيد لازم يتراجع قبل ما الخط الجديد يفتح."
+  },
+  {
+   "spk": "B",
+   "text": "Passengers will complain unless the platforms are accessible.",
+   "ar": "الركاب هيشتكوا إلا لو الأرصفة كانت متاحة للكل."
+  },
+  {
+   "spk": "A",
+   "text": "The old terminal should have been renovated, not demolished.",
+   "ar": "كان المفروض المحطة القديمة تتجدد مش تتهد."
+  },
+  {
+   "spk": "B",
+   "text": "A new lane could be added at the junction instead.",
+   "ar": "كان ممكن يتضاف حارة جديدة عند التقاطع بدل كده."
+  },
+  {
+   "spk": "A",
+   "text": "Congestion is far worse in the morning.",
+   "ar": "الازدحام أسوأ بكتير في الصبح."
+  },
+  {
+   "spk": "B",
+   "text": "The suburb is slightly quieter, but the commute is longer.",
+   "ar": "الضاحية أهدى شوية، بس رحلة الشغل أطول."
+  },
+  {
+   "spk": "A",
+   "text": "My landlord refused to fix the lift in our block.",
+   "ar": "مالك الشقة رفض يصلح الأسانسير في عمارتنا."
+  },
+  {
+   "spk": "B",
+   "text": "Then the tenants should send a complaint to the council.",
+   "ar": "يبقى المستأجرين لازم يبعتوا شكوى للمجلس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The road must ___ repaired this month.",
+   "options": [
+    "be",
+    "been",
+    "is",
+    "being"
+   ],
+   "answer": 0,
+   "why": "must be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The bridge should have ___ built years ago.",
+   "options": [
+    "been",
+    "be",
+    "is",
+    "being"
+   ],
+   "answer": 0,
+   "why": "should have been + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The scheme will fail ___ residents support it.",
+   "options": [
+    "unless",
+    "if",
+    "provided",
+    "as"
+   ],
+   "answer": 0,
+   "why": "unless = إلا لو."
+  },
+  {
+   "type": "mcq",
+   "q": "The line will expand ___ that funding is approved.",
+   "options": [
+    "provided",
+    "unless",
+    "if not",
+    "as"
+   ],
+   "answer": 0,
+   "why": "provided that = بشرط إن."
+  },
+  {
+   "type": "mcq",
+   "q": "The new block is considerably ___ than the old one.",
+   "options": [
+    "quieter",
+    "quiet",
+    "more quiet",
+    "quietest"
+   ],
+   "answer": 0,
+   "why": "considerably + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "The flat is ___ cheaper than the last one.",
+   "options": [
+    "slightly",
+    "very",
+    "more",
+    "most"
+   ],
+   "answer": 0,
+   "why": "slightly + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"network\" mean?",
+   "options": [
+    "ماشي على رجليه",
+    "يتنقل للعمل / رحلة التنقل",
+    "بنية تحتية",
+    "شبكة"
+   ],
+   "answer": 3,
+   "why": "network = شبكة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rent\" mean?",
+   "options": [
+    "إيجار / يستأجر",
+    "مسار / خط سير",
+    "أجرة المواصلات",
+    "رصيف القطر"
+   ],
+   "answer": 0,
+   "why": "rent = إيجار / يستأجر"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ stops cars from entering the zone.",
+   "answers": [
+    "barrier"
+   ],
+   "why": "الكلمة المناسبة هنا: barrier (حاجز / عائق)"
+  },
+  {
+   "type": "fill",
+   "q": "Public ___ is cheap and fast here.",
+   "answers": [
+    "transit"
+   ],
+   "why": "الكلمة المناسبة هنا: transit (النقل العام / عبور)"
+  },
+  {
+   "type": "fill",
+   "q": "The bus ___ is behind the market.",
+   "answers": [
+    "terminal"
+   ],
+   "why": "الكلمة المناسبة هنا: terminal (محطة رئيسية / صالة)"
+  },
+  {
+   "type": "fill",
+   "q": "There is ___ all over the pavement.",
+   "answers": [
+    "litter"
+   ],
+   "why": "الكلمة المناسبة هنا: litter (قمامة مرمية / زبالة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"congestion\" mean?",
+   "options": [
+    "تقاطع طرق",
+    "ازدحام مروري",
+    "حضري / مدني",
+    "ضاحية"
+   ],
+   "answer": 1,
+   "why": "congestion = ازدحام مروري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"emission\" mean?",
+   "options": [
+    "يهد مبنى",
+    "منطقة",
+    "ريفي",
+    "انبعاث"
+   ],
+   "answer": 3,
+   "why": "emission = انبعاث"
+  },
+  {
+   "type": "fill",
+   "q": "The metro ___ covers most of the city.",
+   "answers": [
+    "network"
+   ],
+   "why": "الكلمة المناسبة هنا: network (شبكة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ includes water but not electricity.",
+   "answers": [
+    "rent"
+   ],
+   "why": "الكلمة المناسبة هنا: rent (إيجار / يستأجر)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ stops cars from entering the zone.",
+   "answers": [
+    "barrier"
+   ],
+   "why": "الكلمة المناسبة هنا: barrier (حاجز / عائق)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"network\" mean?",
+   "options": [
+    "شبكة",
+    "يهد مبنى",
+    "ريفي",
+    "منطقة"
+   ],
+   "answer": 0,
+   "why": "network = شبكة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rent\" mean?",
+   "options": [
+    "مزدحم أكتر من اللازم",
+    "إيجار / يستأجر",
+    "تأخير / يؤخر",
+    "حارة مرورية / زقاق"
+   ],
+   "answer": 1,
+   "why": "rent = إيجار / يستأجر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"barrier\" mean?",
+   "options": [
+    "سكة حديد",
+    "رصيف",
+    "حاجز / عائق",
+    "دوار مروري"
+   ],
+   "answer": 2,
+   "why": "barrier = حاجز / عائق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"transit\" mean?",
+   "options": [
+    "النقل العام / عبور",
+    "جدول مواعيد",
+    "مسافر / راكب",
+    "عربة قطر"
+   ],
+   "answer": 0,
+   "why": "transit = النقل العام / عبور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"terminal\" mean?",
+   "options": [
+    "محطة رئيسية / صالة",
+    "مخطط / برنامج",
+    "فعّال / كفء",
+    "راكب عجلة"
+   ],
+   "answer": 0,
+   "why": "terminal = محطة رئيسية / صالة"
+  }
+ ]
+}

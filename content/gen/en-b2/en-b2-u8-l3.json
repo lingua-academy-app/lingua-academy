@@ -1,0 +1,550 @@
+{
+ "id": "en-b2-u8-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 8,
+ "unit_title": "Cities and transport",
+ "order": 3,
+ "title": "Housing and neighbourhoods: degree with comparatives",
+ "goal": "Describe homes and neighbourhoods, and grade comparisons with slightly, much, far and considerably.",
+ "explain_ar": "الدرس ده عن السكن والحي: neighbourhood, landlord, tenant, rent, lease, spacious, cramped, furnished, utilities, amenity, block, balcony, lift, litter, noise, pollution, community, local, storey, courtyard. وفي القواعد هنتعلم إزاي ندي درجة للمقارنة: slightly, a bit, much, far, considerably, a great deal. Examples: The flat is slightly cheaper but far noisier. / The suburb is considerably quieter than the centre. القاعدة دي بتخلي كلامك دقيق لما تقارن شقتين أو حيين، والمحادثة عن اختيار شقة وإيجار وعقد.",
+ "vocab": [
+  {
+   "w": "neighbourhood",
+   "ipa": "/ˈneɪbəhʊd/",
+   "pron": "نيبَرهُود",
+   "pos": "noun",
+   "ar": "حي / جيرة",
+   "ex": "The neighbourhood is quiet after ten.",
+   "ex_ar": "الحي هادي بعد العشرة.",
+   "use": "neighbourhood = الحي اللي ساكن فيه. neighbour = الجار.",
+   "ex2": "Our neighbourhood has a weekly market.",
+   "ex2_ar": "حينا فيه سوق أسبوعي.",
+   "rel": "district (حي) · area (منطقة)"
+  },
+  {
+   "w": "landlord",
+   "ipa": "/ˈlændlɔːd/",
+   "pron": "لاندلورد",
+   "pos": "noun",
+   "ar": "مالك العقار المؤجر",
+   "ex": "The landlord raised the rent again.",
+   "ex_ar": "مالك الشقة رفع الإيجار تاني.",
+   "use": "landlord = صاحب المكان المؤجر. tenant = المستأجر.",
+   "ex2": "Ask the landlord about the heating.",
+   "ex2_ar": "اسأل المالك عن التدفئة.",
+   "rel": "owner (مالك) · proprietor (صاحب)",
+   "ant": "tenant (مستأجر)"
+  },
+  {
+   "w": "tenant",
+   "ipa": "/ˈtenənt/",
+   "pron": "تِنَنت",
+   "pos": "noun",
+   "ar": "مستأجر",
+   "ex": "Tenants must give one month's notice.",
+   "ex_ar": "المستأجرين لازم ينبهوا قبلها بشهر.",
+   "use": "tenant = اللي بيستأجر مكان.",
+   "ex2": "The new tenant moved in on Sunday.",
+   "ex2_ar": "المستأجر الجديد انتقل يوم الأحد.",
+   "rel": "renter (مستأجر) · occupier (شاغل)",
+   "ant": "landlord (مالك)"
+  },
+  {
+   "w": "rent",
+   "ipa": "/rent/",
+   "pron": "رِنت",
+   "pos": "noun / verb",
+   "ar": "إيجار / يستأجر",
+   "ex": "The rent includes water but not electricity.",
+   "ex_ar": "الإيجار شامل المية بس مش الكهربا.",
+   "use": "rent = إيجار. for rent = للإيجار.",
+   "ex2": "They rent a small flat near the market.",
+   "ex2_ar": "هما بيستأجروا شقة صغيرة جنب السوق.",
+   "rel": "lease (إيجار طويل) · payment (دفعة)"
+  },
+  {
+   "w": "lease",
+   "ipa": "/liːs/",
+   "pron": "ليس",
+   "pos": "noun / verb",
+   "ar": "عقد إيجار",
+   "ex": "The lease runs for two years.",
+   "ex_ar": "عقد الإيجار بيستمر سنتين.",
+   "use": "lease = عقد إيجار مكتوب لفترة محددة.",
+   "ex2": "He signed the lease last week.",
+   "ex2_ar": "هو مضى عقد الإيجار الأسبوع اللي فات.",
+   "rel": "contract (عقد) · agreement (اتفاق)"
+  },
+  {
+   "w": "spacious",
+   "ipa": "/ˈspeɪʃəs/",
+   "pron": "سبيشَس",
+   "pos": "adjective",
+   "ar": "واسع",
+   "ex": "The flat is small but the balcony is spacious.",
+   "ex_ar": "الشقة صغيرة بس البلكونة واسعة.",
+   "use": "spacious = واسع ومريح. space = مساحة.",
+   "ex2": "They moved to a more spacious house.",
+   "ex2_ar": "انتقلوا لبيت أوسع.",
+   "rel": "roomy (واسع) · large (كبير)",
+   "ant": "cramped (مضغوط)"
+  },
+  {
+   "w": "cramped",
+   "ipa": "/kræmpt/",
+   "pron": "كرامبت",
+   "pos": "adjective",
+   "ar": "مضغوط / ضيق",
+   "ex": "The kitchen is cramped for four people.",
+   "ex_ar": "المطبخ مضغوط على أربع أشخاص.",
+   "use": "cramped = ضيق أوي ومفيش مساحة.",
+   "ex2": "They lived in a cramped room for a year.",
+   "ex2_ar": "عاشوا في أوضة ضيقة لمدة سنة.",
+   "rel": "tight (ضيق) · small (صغير)",
+   "ant": "spacious (واسع)"
+  },
+  {
+   "w": "furnished",
+   "ipa": "/ˈfɜːnɪʃt/",
+   "pron": "فِرنِشت",
+   "pos": "adjective",
+   "ar": "مفروش",
+   "ex": "We need a furnished flat for six months.",
+   "ex_ar": "محتاجين شقة مفروشة لست شهور.",
+   "use": "furnished = فيه أثاث. furniture = أثاث.",
+   "ex2": "The room was furnished with two beds.",
+   "ex2_ar": "الأوضة كانت مفروشة بسريرين.",
+   "rel": "equipped (مجهز) · fitted (مجهز)",
+   "ant": "empty (فاضي)"
+  },
+  {
+   "w": "utilities",
+   "ipa": "/juːˈtɪlətiz/",
+   "pron": "يُوتِلِتيز",
+   "pos": "noun",
+   "ar": "مرافق (مية وكهربا)",
+   "ex": "Utilities cost about a fifth of our income.",
+   "ex_ar": "المرافق بتاخد حوالي خمس دخلنا.",
+   "use": "utilities = المية والكهربا والغاز (دايمًا جمع).",
+   "ex2": "The rent excludes utilities.",
+   "ex2_ar": "الإيجار مش شامل المرافق.",
+   "rel": "services (خدمات) · bills (فواتير)"
+  },
+  {
+   "w": "amenity",
+   "ipa": "/əˈmiːnəti/",
+   "pron": "أمينِتي",
+   "pos": "noun",
+   "ar": "مرفق / تسهيلة",
+   "ex": "The area has good amenities: schools, parks and a clinic.",
+   "ex_ar": "المنطقة فيها تسهيلات كويسة: مدارس وحدايق وعيادة.",
+   "use": "amenity = تسهيلة في مكان (نادي، حديقة، عيادة).",
+   "ex2": "Local amenities are within walking distance.",
+   "ex2_ar": "التسهيلات المحلية على مسافة مشي.",
+   "rel": "facility (مرفق) · service (خدمة)"
+  },
+  {
+   "w": "block",
+   "ipa": "/blɒk/",
+   "pron": "بلوك",
+   "pos": "noun",
+   "ar": "عمارة / مربع سكني",
+   "ex": "They live in a block of flats near the station.",
+   "ex_ar": "هما ساكنين في عمارة جنب المحطة.",
+   "use": "block = عمارة سكنية، أو مربع شوارع.",
+   "ex2": "The whole block lost power for an hour.",
+   "ex2_ar": "العمارة كلها قاطع عنها الكهربا ساعة.",
+   "rel": "building (مبنى) · tower (برج)"
+  },
+  {
+   "w": "balcony",
+   "ipa": "/ˈbælkəni/",
+   "pron": "بالكُني",
+   "pos": "noun",
+   "ar": "بلكونة",
+   "ex": "We eat breakfast on the balcony.",
+   "ex_ar": "بنتريق على البلكونة.",
+   "use": "balcony = بلكونة أو شرفة.",
+   "ex2": "The balcony faces the street.",
+   "ex2_ar": "البلكونة بتطل على الشارع.",
+   "rel": "terrace (تراس) · veranda (شرفة)"
+  },
+  {
+   "w": "lift",
+   "ipa": "/lɪft/",
+   "pron": "لِفت",
+   "pos": "noun / verb",
+   "ar": "أسانسير / يرفع",
+   "ex": "The lift is out of order again.",
+   "ex_ar": "الأسانسير باظ تاني.",
+   "use": "lift = أسانسير (أمريكي: elevator).",
+   "ex2": "Take the lift to the fifth floor.",
+   "ex2_ar": "خد الأسانسير للدور الخامس.",
+   "rel": "elevator (أسانسير) · hoist (رافعة)"
+  },
+  {
+   "w": "litter",
+   "ipa": "/ˈlɪtə/",
+   "pron": "لِتَر",
+   "pos": "noun",
+   "ar": "قمامة مرمية / زبالة",
+   "ex": "There is litter all over the pavement.",
+   "ex_ar": "في زبالة مرمية على الرصيف كله.",
+   "use": "litter = زبالة مرمية في الشارع. littering = رمي الزبالة.",
+   "ex2": "Litter makes the neighbourhood look bad.",
+   "ex2_ar": "الزبالة المرمية بتخلي الحي شكله وحش.",
+   "rel": "rubbish (زبالة) · waste (نفايات)"
+  },
+  {
+   "w": "noise",
+   "ipa": "/nɔɪz/",
+   "pron": "نويز",
+   "pos": "noun",
+   "ar": "ضوضاء / دوشة",
+   "ex": "Traffic noise keeps us awake at night.",
+   "ex_ar": "دوشة المرور بتخلينا صاحيين بالليل.",
+   "use": "noise = دوشة. noisy = دوشة عالية.",
+   "ex2": "The noise from the works stops at six.",
+   "ex2_ar": "الدوشة من الأعمال بتوقف الساعة ستة.",
+   "rel": "sound (صوت) · din (ضجيج)",
+   "ant": "silence (سكون)"
+  },
+  {
+   "w": "pollution",
+   "ipa": "/pəˈluːʃn/",
+   "pron": "بَلُوشَن",
+   "pos": "noun",
+   "ar": "تلوث",
+   "ex": "Air pollution is worse near the motorway.",
+   "ex_ar": "تلوث الهوا أسوأ جنب الطريق السريع.",
+   "use": "pollution = تلوث. pollute = يلوث.",
+   "ex2": "The city measures pollution every day.",
+   "ex2_ar": "المدينة بتقيس التلوث كل يوم.",
+   "rel": "contamination (تلوث) · dirt (قذارة)",
+   "ant": "cleanliness (نظافة)"
+  },
+  {
+   "w": "community",
+   "ipa": "/kəˈmjuːnəti/",
+   "pron": "كُـميُونِتي",
+   "pos": "noun",
+   "ar": "مجتمع محلي",
+   "ex": "The community centre runs free classes.",
+   "ex_ar": "مركز المجتمع بيعمل دروس مجانية.",
+   "use": "community = مجتمع محلي أو جماعة ساكنة.",
+   "ex2": "The whole community helped clean the street.",
+   "ex2_ar": "المجتمع كله ساعد في تنظيف الشارع.",
+   "rel": "society (مجتمع) · residents (سكان)"
+  },
+  {
+   "w": "local",
+   "ipa": "/ˈləʊkl/",
+   "pron": "لوُكَل",
+   "pos": "adjective / noun",
+   "ar": "محلي / من أهل البلد",
+   "ex": "The local shops close at nine.",
+   "ex_ar": "المحلات المحلية بتقفل الساعة تسعة.",
+   "use": "local = محلي. locals = أهل البلد.",
+   "ex2": "Ask a local for the shortest way.",
+   "ex2_ar": "اسأل حد من أهل البلد على أقصر طريق.",
+   "rel": "nearby (قريب) · regional (إقليمي)",
+   "ant": "foreign (أجنبي)"
+  },
+  {
+   "w": "storey",
+   "ipa": "/ˈstɔːri/",
+   "pron": "ستوري",
+   "pos": "noun",
+   "ar": "طابق / دور",
+   "ex": "The building has six storeys and no lift.",
+   "ex_ar": "المبنى ست أدوار ومفيش أسانسير.",
+   "use": "storey = دور في مبنى (أمريكي: story).",
+   "ex2": "They live on the top storey.",
+   "ex2_ar": "هما ساكنين في الدور الأخير.",
+   "rel": "floor (دور) · level (مستوى)"
+  },
+  {
+   "w": "courtyard",
+   "ipa": "/ˈkɔːtjɑːd/",
+   "pron": "كُورت يارد",
+   "pos": "noun",
+   "ar": "فناء داخلي",
+   "ex": "Children play in the courtyard after school.",
+   "ex_ar": "العيال بيلعبوا في الفناء بعد المدرسة.",
+   "use": "courtyard = فناء داخلي في مبنى أو بيت.",
+   "ex2": "The courtyard is shared by all tenants.",
+   "ex2_ar": "الفناء مشترك بين كل المستأجرين.",
+   "rel": "yard (فناء) · patio (فناء)"
+  }
+ ],
+ "grammar": {
+  "title": "Degree with comparatives: far more, slightly cheaper, considerably quieter",
+  "ar": "عشان تدي درجة للمقارنة، بتستخدم ظرف قبل الصفة المقارنة: slightly = شوية، a bit = شوية، much / far = بكتير، considerably = بشكل كبير، a great deal = كتير جدًا. مثال: The flat is slightly cheaper but far noisier. / The suburb is considerably quieter than the centre. ومهم: much وfar وa lot بيجوا قبل المقارنة مش بعدها، ومش بنقول very cheaper.",
+  "examples": [
+   [
+    "The new block is considerably quieter than the old one.",
+    "العمارة الجديدة أهدى بشكل كبير من القديمة."
+   ],
+   [
+    "This flat is slightly cheaper but far smaller.",
+    "الشقة دي أرخص شوية بس أصغر بكتير."
+   ],
+   [
+    "The suburb is a great deal safer at night.",
+    "الضاحية أأمن بكتير بالليل."
+   ],
+   [
+    "Rent near the station is much higher.",
+    "الإيجار جنب المحطة أعلى بكتير."
+   ],
+   [
+    "The courtyard makes the building far more pleasant.",
+    "الفناء بيخلي المبنى أحلى بكتير."
+   ],
+   [
+    "Utilities are slightly more expensive this year.",
+    "المرافق أغلى شوية السنة دي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The flat is very cheaper.",
+    "The flat is much cheaper.",
+    "very مش بتتخدم مع المقارنة."
+   ],
+   [
+    "It is more quieter here.",
+    "It is much quieter here.",
+    "مفيش more مع quieter."
+   ],
+   [
+    "The suburb is considerably quiet.",
+    "The suburb is considerably quieter.",
+    "لازم صفة مقارنة بعد considerably."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "This flat is slightly cheaper, but the street is far noisier.",
+   "ar": "الشقة دي أرخص شوية، بس الشارع أداوش بكتير."
+  },
+  {
+   "spk": "B",
+   "text": "The other one is considerably more spacious, and it has a balcony.",
+   "ar": "التانية أوسع بشكل كبير، وفيها بلكونة."
+  },
+  {
+   "spk": "A",
+   "text": "The landlord said utilities are not included in the rent.",
+   "ar": "المالك قال إن المرافق مش ضمن الإيجار."
+  },
+  {
+   "spk": "B",
+   "text": "Ask him to sign a two-year lease, and to fix the lift first.",
+   "ar": "اطلب منه يمضي عقد إيجار سنتين، ويصلح الأسانسير الأول."
+  },
+  {
+   "spk": "A",
+   "text": "There is litter in the courtyard, and the tenants complained.",
+   "ar": "في زبالة في الفناء، والمستأجرين اشتكوا."
+  },
+  {
+   "spk": "B",
+   "text": "The community centre is far more helpful than the council here.",
+   "ar": "مركز المجتمع أساعد بكتير من المجلس هنا."
+  },
+  {
+   "spk": "A",
+   "text": "True. The neighbourhood has good amenities but bad pollution.",
+   "ar": "صح. الحي فيه تسهيلات كويسة بس التلوث وحش."
+  },
+  {
+   "spk": "B",
+   "text": "A higher storey would be a great deal quieter, I think.",
+   "ar": "دور أعلى هيكون أهدى بكتير، على ما أعتقد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The flat is ___ cheaper than the last one.",
+   "options": [
+    "slightly",
+    "very",
+    "more",
+    "most"
+   ],
+   "answer": 0,
+   "why": "slightly + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "The suburb is considerably ___ than the centre.",
+   "options": [
+    "quieter",
+    "quiet",
+    "more quiet",
+    "quietest"
+   ],
+   "answer": 0,
+   "why": "considerably + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "Rent near the station is ___ higher.",
+   "options": [
+    "much",
+    "very",
+    "too",
+    "so"
+   ],
+   "answer": 0,
+   "why": "much + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person who rents a place from the owner\"?",
+   "options": [
+    "tenant",
+    "landlord",
+    "neighbour",
+    "guard"
+   ],
+   "answer": 0,
+   "why": "tenant = مستأجر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"rubbish left in the street\"?",
+   "options": [
+    "litter",
+    "amenity",
+    "storey",
+    "lease"
+   ],
+   "answer": 0,
+   "why": "litter = زبالة مرمية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tenant\" mean?",
+   "options": [
+    "واسع",
+    "مستأجر",
+    "عقد إيجار",
+    "إيجار / يستأجر"
+   ],
+   "answer": 1,
+   "why": "tenant = مستأجر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"amenity\" mean?",
+   "options": [
+    "عمارة / مربع سكني",
+    "بلكونة",
+    "أسانسير / يرفع",
+    "مرفق / تسهيلة"
+   ],
+   "answer": 3,
+   "why": "amenity = مرفق / تسهيلة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ raised the rent again.",
+   "answers": [
+    "landlord"
+   ],
+   "why": "الكلمة المناسبة هنا: landlord (مالك العقار المؤجر)"
+  },
+  {
+   "type": "fill",
+   "q": "The kitchen is ___ for four people.",
+   "answers": [
+    "cramped"
+   ],
+   "why": "الكلمة المناسبة هنا: cramped (مضغوط / ضيق)"
+  },
+  {
+   "type": "fill",
+   "q": "There is ___ all over the pavement.",
+   "answers": [
+    "litter"
+   ],
+   "why": "الكلمة المناسبة هنا: litter (قمامة مرمية / زبالة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ shops close at nine.",
+   "answers": [
+    "local"
+   ],
+   "why": "الكلمة المناسبة هنا: local (محلي / من أهل البلد)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"neighbourhood\" mean?",
+   "options": [
+    "حي / جيرة",
+    "إيجار / يستأجر",
+    "بلكونة",
+    "مفروش"
+   ],
+   "answer": 0,
+   "why": "neighbourhood = حي / جيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lease\" mean?",
+   "options": [
+    "عقد إيجار",
+    "مفروش",
+    "بلكونة",
+    "تلوث"
+   ],
+   "answer": 0,
+   "why": "lease = عقد إيجار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"utilities\" mean?",
+   "options": [
+    "فناء داخلي",
+    "مرافق (مية وكهربا)",
+    "بلكونة",
+    "تلوث"
+   ],
+   "answer": 1,
+   "why": "utilities = مرافق (مية وكهربا)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lift\" mean?",
+   "options": [
+    "أسانسير / يرفع",
+    "فناء داخلي",
+    "تلوث",
+    "إيجار / يستأجر"
+   ],
+   "answer": 0,
+   "why": "lift = أسانسير / يرفع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"community\" mean?",
+   "options": [
+    "مجتمع محلي",
+    "إيجار / يستأجر",
+    "مفروش",
+    "فناء داخلي"
+   ],
+   "answer": 0,
+   "why": "community = مجتمع محلي"
+  }
+ ]
+}

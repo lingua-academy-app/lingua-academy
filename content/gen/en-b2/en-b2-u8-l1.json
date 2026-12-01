@@ -1,0 +1,549 @@
+{
+ "id": "en-b2-u8-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 8,
+ "unit_title": "Cities and transport",
+ "order": 1,
+ "title": "Roads and public transport: modal passives",
+ "goal": "Talk about cities, transport and infrastructure, and describe what must be done with modal passives.",
+ "explain_ar": "الوحدة الجديدة عن المدن والمواصلات: infrastructure, congestion, commute, pedestrian, vehicle, emission, fuel, transit, route, fare, platform, junction, suburb, urban, rural, renovate, demolish, capacity, zone, planning. وفي القواعد هنتعلم المبني للمجهول مع الـ modals: must be repaired, should have been built, could be renovated. Examples: The junction must be redesigned before winter. / The bridge should have been repaired years ago. القاعدة دي مهمة جدًا في تقارير المدن والمشاريع، والمحادثة عن تقاطع مزدحم وخطة لتجديد محطة.",
+ "vocab": [
+  {
+   "w": "infrastructure",
+   "ipa": "/ˈɪnfrəstrʌktʃə/",
+   "pron": "إنفراستركتشَر",
+   "pos": "noun",
+   "ar": "بنية تحتية",
+   "ex": "The city spent millions on infrastructure.",
+   "ex_ar": "المدينة صرفت ملايين على البنية التحتية.",
+   "use": "infrastructure = الطرق والمواصلات والشبكات الأساسية.",
+   "ex2": "Good infrastructure attracts investors.",
+   "ex2_ar": "البنية التحتية الكويسة بتجذب مستثمرين.",
+   "rel": "facilities (مرافق) · network (شبكة)"
+  },
+  {
+   "w": "congestion",
+   "ipa": "/kənˈdʒestʃən/",
+   "pron": "كُنجِستشَن",
+   "pos": "noun",
+   "ar": "ازدحام مروري",
+   "ex": "Congestion is worst at eight in the morning.",
+   "ex_ar": "الازدحام بيكون أسوأ الساعة تمانية الصبح.",
+   "use": "congestion = ازدحام الطرق. congested = مزدحم.",
+   "ex2": "The new road reduced congestion by half.",
+   "ex2_ar": "الطريق الجديد قلل الازدحام للنص.",
+   "rel": "traffic (مرور) · crowding (تكدس)",
+   "ant": "free flow (سيولة)"
+  },
+  {
+   "w": "commute",
+   "ipa": "/kəˈmjuːt/",
+   "pron": "كُـميوت",
+   "pos": "verb / noun",
+   "ar": "يتنقل للعمل / رحلة التنقل",
+   "ex": "She commutes an hour each way.",
+   "ex_ar": "هي بتتنقل ساعة في كل اتجاه.",
+   "use": "commute = تروح وتيجي للشغل بانتظام. commuter = المسافر يوميًا.",
+   "ex2": "The commute is easier by train.",
+   "ex2_ar": "رحلة الشغل أسهل بالقطر.",
+   "rel": "travel (يسافر) · journey (رحلة)"
+  },
+  {
+   "w": "pedestrian",
+   "ipa": "/pəˈdestriən/",
+   "pron": "بِدِستريَن",
+   "pos": "noun",
+   "ar": "ماشي على رجليه",
+   "ex": "Pedestrians need safer crossings.",
+   "ex_ar": "الماشية محتاجين معابر أأمن.",
+   "use": "pedestrian = اللي بيمشي على رجليه. pedestrian zone = منطقة للمشاة.",
+   "ex2": "The street is closed to pedestrians today.",
+   "ex2_ar": "الشارع مقفول للماشية النهاردة.",
+   "rel": "walker (ماشي) · foot traffic (حركة مشاة)"
+  },
+  {
+   "w": "emission",
+   "ipa": "/ɪˈmɪʃn/",
+   "pron": "إميشَن",
+   "pos": "noun",
+   "ar": "انبعاث",
+   "ex": "New cars produce lower emissions.",
+   "ex_ar": "العربيات الجديدة بتطلع انبعاثات أقل.",
+   "use": "emission = انبعاث غاز أو دخان. emit = يبعث.",
+   "ex2": "The city measures emissions every year.",
+   "ex2_ar": "المدينة بتقيس الانبعاثات كل سنة.",
+   "rel": "pollution (تلوث) · discharge (تصريف)"
+  },
+  {
+   "w": "transit",
+   "ipa": "/ˈtrænzɪt/",
+   "pron": "ترانزِت",
+   "pos": "noun",
+   "ar": "النقل العام / عبور",
+   "ex": "Public transit is cheap and fast here.",
+   "ex_ar": "النقل العام هنا رخيص وسريع.",
+   "use": "transit = نقل عام أو عبور. in transit = في الطريق.",
+   "ex2": "The goods were damaged in transit.",
+   "ex2_ar": "البضاعة اتضررت وهي في الطريق.",
+   "rel": "transport (نقل) · movement (حركة)"
+  },
+  {
+   "w": "route",
+   "ipa": "/ruːt/",
+   "pron": "روت",
+   "pos": "noun",
+   "ar": "مسار / خط سير",
+   "ex": "This route avoids the city centre.",
+   "ex_ar": "المسار ده بيتجنب وسط البلد.",
+   "use": "route = خط سير. reroute = يغير المسار.",
+   "ex2": "The bus changed its route in winter.",
+   "ex2_ar": "الأتوبيس غيّر مساره في الشتا.",
+   "rel": "path (مسار) · way (طريق)"
+  },
+  {
+   "w": "fare",
+   "ipa": "/feə/",
+   "pron": "فير",
+   "pos": "noun",
+   "ar": "أجرة المواصلات",
+   "ex": "The bus fare went up by two pounds.",
+   "ex_ar": "أجرة الأتوبيس زادت جنيهين.",
+   "use": "fare = أجرة مواصلات (مش تذكرة concert).",
+   "ex2": "Students pay half the fare.",
+   "ex2_ar": "الطلبة بيدفعوا نص الأجرة.",
+   "rel": "ticket price (سعر التذكرة) · charge (رسم)"
+  },
+  {
+   "w": "platform",
+   "ipa": "/ˈplætfɔːm/",
+   "pron": "بلاتفورم",
+   "pos": "noun",
+   "ar": "رصيف القطر",
+   "ex": "The train leaves from platform four.",
+   "ex_ar": "القطر بيقوم من رصيف أربعة.",
+   "use": "platform = رصيف محطة، أو منصة إلكترونية.",
+   "ex2": "We waited on a cold platform for an hour.",
+   "ex2_ar": "استنينا على رصيف بارد لمدة ساعة.",
+   "rel": "stop (محطة) · stage (منصة)"
+  },
+  {
+   "w": "junction",
+   "ipa": "/ˈdʒʌŋkʃn/",
+   "pron": "جَنكشَن",
+   "pos": "noun",
+   "ar": "تقاطع طرق",
+   "ex": "Turn left at the next junction.",
+   "ex_ar": "خد شمال عند التقاطع اللي جاي.",
+   "use": "junction = نقطة التقاء طرق أو خطوط سكة حديد.",
+   "ex2": "There was an accident at the junction.",
+   "ex2_ar": "كان في حادثة عند التقاطع.",
+   "rel": "crossroads (ملتقى طرق) · crossing (معبر)"
+  },
+  {
+   "w": "suburb",
+   "ipa": "/ˈsʌbɜːb/",
+   "pron": "سَبِرب",
+   "pos": "noun",
+   "ar": "ضاحية",
+   "ex": "They moved to a quiet suburb.",
+   "ex_ar": "هما انتقلوا لضاحية هادية.",
+   "use": "suburb = ضاحية برا وسط المدينة. suburban = خاص بالضواحي.",
+   "ex2": "The suburb has no bus after ten.",
+   "ex2_ar": "الضاحية مفيهاش أتوبيس بعد العشرة.",
+   "rel": "outskirts (أطراف) · neighbourhood (حي)",
+   "ant": "city centre (وسط البلد)"
+  },
+  {
+   "w": "urban",
+   "ipa": "/ˈɜːbən/",
+   "pron": "إربَن",
+   "pos": "adjective",
+   "ar": "حضري / مدني",
+   "ex": "Urban life is faster than village life.",
+   "ex_ar": "الحياة الحضرية أسرع من حياة القرية.",
+   "use": "urban = متعلق بالمدينة. urbanisation = تحضر.",
+   "ex2": "Urban planning decides where new schools go.",
+   "ex2_ar": "التخطيط العمراني بيحدد أماكن المدارس الجديدة.",
+   "rel": "city (مدينة) · metropolitan (حضري)",
+   "ant": "rural (ريفي)"
+  },
+  {
+   "w": "rural",
+   "ipa": "/ˈrʊərəl/",
+   "pron": "رُورَل",
+   "pos": "adjective",
+   "ar": "ريفي",
+   "ex": "Rural roads are often narrow.",
+   "ex_ar": "الطرق الريفية غالبًا ضيقة.",
+   "use": "rural = ريفي. countryside = الريف.",
+   "ex2": "Many rural areas still lack fast internet.",
+   "ex2_ar": "مناطق ريفية كتير لسه مفيهاش نت سريع.",
+   "rel": "country (ريفي) · agricultural (زراعي)",
+   "ant": "urban (حضري)"
+  },
+  {
+   "w": "demolish",
+   "ipa": "/dɪˈmɒlɪʃ/",
+   "pron": "دِمُولِش",
+   "pos": "verb",
+   "ar": "يهد مبنى",
+   "ex": "They demolished the old factory.",
+   "ex_ar": "هما هدّوا المصنع القديم.",
+   "use": "demolish = يهد مبنى تمامًا. demolition = هد.",
+   "ex2": "The bridge will be demolished in spring.",
+   "ex2_ar": "الكوبري هيتهد في الربيع.",
+   "rel": "knock down (يهد) · destroy (يدمر)",
+   "ant": "build (يبني)"
+  },
+  {
+   "w": "zone",
+   "ipa": "/zəʊn/",
+   "pron": "زوُن",
+   "pos": "noun",
+   "ar": "منطقة",
+   "ex": "Cars are banned in the pedestrian zone.",
+   "ex_ar": "العربيات ممنوعة في منطقة المشاة.",
+   "use": "zone = منطقة محددة بغرض معين.",
+   "ex2": "Parking is free in this zone after six.",
+   "ex2_ar": "الركن مجاني في المنطقة دي بعد الستة.",
+   "rel": "area (منطقة) · district (حي)"
+  },
+  {
+   "w": "lane",
+   "ipa": "/leɪn/",
+   "pron": "لين",
+   "pos": "noun",
+   "ar": "حارة مرورية / زقاق",
+   "ex": "Cycles have their own lane now.",
+   "ex_ar": "العجل بقى ليه حارة خاصة دلوقتي.",
+   "use": "lane = حارة في الطريق، أو زقاق ضيق.",
+   "ex2": "Keep in the right lane at the junction.",
+   "ex2_ar": "خليك في الحارة اليمين عند التقاطع.",
+   "rel": "path (مسار) · road (طريق)"
+  },
+  {
+   "w": "delay",
+   "ipa": "/dɪˈleɪ/",
+   "pron": "دِيلَي",
+   "pos": "noun / verb",
+   "ar": "تأخير / يؤخر",
+   "ex": "The storm caused long delays on the line.",
+   "ex_ar": "العاصفة عملت تأخيرات طويلة على الخط.",
+   "use": "delay = تأخير. delayed = متأخر.",
+   "ex2": "My train was delayed by forty minutes.",
+   "ex2_ar": "قطري اتأخر أربعين دقيقة.",
+   "rel": "hold-up (تعطيل) · wait (انتظار)",
+   "ant": "on time (في الموعد)"
+  },
+  {
+   "w": "overcrowded",
+   "ipa": "/ˌəʊvəˈkraʊdɪd/",
+   "pron": "أوفَركرَودِد",
+   "pos": "adjective",
+   "ar": "مزدحم أكتر من اللازم",
+   "ex": "The morning trains are overcrowded.",
+   "ex_ar": "قطرات الصبح مزدحمة أكتر من اللازم.",
+   "use": "overcrowded = أكتر من طاقته. overcrowding = تكدس.",
+   "ex2": "The station gets overcrowded at five.",
+   "ex2_ar": "المحطة بتتكدس الساعة خمسة.",
+   "rel": "packed (مليان) · crowded (مزدحم)",
+   "ant": "empty (فاضي)"
+  },
+  {
+   "w": "pavement",
+   "ipa": "/ˈpeɪvmənt/",
+   "pron": "بيفمَنت",
+   "pos": "noun",
+   "ar": "رصيف",
+   "ex": "The pavement is too narrow for wheelchairs.",
+   "ex_ar": "الرصيف ضيق أوي على الكراسي المتحركة.",
+   "use": "pavement = رصيف المشاة (أمريكي: sidewalk).",
+   "ex2": "Bikes should not ride on the pavement.",
+   "ex2_ar": "العجل مش المفروض يمشي على الرصيف.",
+   "rel": "sidewalk (رصيف) · walkway (ممر)"
+  },
+  {
+   "w": "roundabout",
+   "ipa": "/ˈraʊndəbaʊt/",
+   "pron": "رَوندَبَاوت",
+   "pos": "noun",
+   "ar": "دوار مروري",
+   "ex": "Take the second exit at the roundabout.",
+   "ex_ar": "خد المخرج التاني في الدوار.",
+   "use": "roundabout = دوار بتلف حواليه. وممكن تعني كلام ملتف.",
+   "ex2": "The roundabout slows traffic near the school.",
+   "ex2_ar": "الدوار بيبطّأ المرور جنب المدرسة.",
+   "rel": "junction (تقاطع) · circle (دوار)"
+  }
+ ],
+ "grammar": {
+  "title": "Modal passives: must be done, should have been built",
+  "ar": "لما بتتكلم عن حاجة لازم تتعمل من غير ما تحدد مين يعملها، بتستخدم modal + be + تصريف تالت: The road must be repaired. وماضي: The bridge should have been built years ago. الصيغة دي أساسية في التقارير والكلام عن المدن والمشاريع، لأن التركيز بيبقى على الفعل نفسه مش على الفاعل.",
+  "examples": [
+   [
+    "The junction must be redesigned before winter.",
+    "التقاطع لازم يتصمم من جديد قبل الشتا."
+   ],
+   [
+    "A new lane should be added to this route.",
+    "لازم يتضاف حارة جديدة للمسار ده."
+   ],
+   [
+    "The old station could be renovated instead of demolished.",
+    "المحطة القديمة كان ممكن تتجدد بدل ما تتهد."
+   ],
+   [
+    "The bridge should have been repaired years ago.",
+    "كان المفروض الكوبري يتصلح من سنين."
+   ],
+   [
+    "Emissions must be measured every month.",
+    "الانبعاثات لازم تتقاس كل شهر."
+   ],
+   [
+    "More buses will be needed in the suburbs.",
+    "هيبقى في احتياج لأتوبيسات أكتر في الضواحي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The road must repaired.",
+    "The road must be repaired.",
+    "modal + be + تصريف تالت."
+   ],
+   [
+    "The bridge should been built earlier.",
+    "The bridge should have been built earlier.",
+    "للماضي: should have been."
+   ],
+   [
+    "The lane can added easily.",
+    "The lane can be added easily.",
+    "can + be + تصريف تالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Congestion at the junction must be fixed before the school year.",
+   "ar": "الازدحام عند التقاطع لازم يتصلح قبل بداية السنة الدراسية."
+  },
+  {
+   "spk": "B",
+   "text": "A new lane could be added, and the pedestrian crossing improved.",
+   "ar": "ممكن يتضاف حارة جديدة، ومعبر المشاة يتحسن."
+  },
+  {
+   "spk": "A",
+   "text": "The council says the infrastructure budget is limited.",
+   "ar": "المجلس بيقول ميزانية البنية التحتية محدودة."
+  },
+  {
+   "spk": "B",
+   "text": "The old station should have been renovated years ago.",
+   "ar": "كان المفروض المحطة القديمة تتجدد من سنين."
+  },
+  {
+   "spk": "A",
+   "text": "True. Now the plan is to demolish it and double capacity.",
+   "ar": "صح. دلوقتي الخطة إنها تتهد والسعة تتضاعف."
+  },
+  {
+   "spk": "B",
+   "text": "What about emissions? They must be measured near the route.",
+   "ar": "والانبعاثات؟ لازم تتقاس جنب المسار."
+  },
+  {
+   "spk": "A",
+   "text": "That will be done, and the fare will stay the same.",
+   "ar": "ده هيتعمل، والأجرة هتفضل زي ما هي."
+  },
+  {
+   "spk": "B",
+   "text": "Good. Otherwise commuters will go back to their vehicles.",
+   "ar": "كويس. وإلا المسافرين هيرجعوا لعربياتهم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The road must ___ repaired.",
+   "options": [
+    "be",
+    "been",
+    "being",
+    "is"
+   ],
+   "answer": 0,
+   "why": "must be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The bridge should have ___ built earlier.",
+   "options": [
+    "been",
+    "be",
+    "being",
+    "is"
+   ],
+   "answer": 0,
+   "why": "should have been + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "A new lane could ___ added easily.",
+   "options": [
+    "be",
+    "been",
+    "is",
+    "being"
+   ],
+   "answer": 0,
+   "why": "could be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the amount a vehicle can carry or hold\"?",
+   "options": [
+    "capacity",
+    "fare",
+    "route",
+    "zone"
+   ],
+   "answer": 0,
+   "why": "capacity = سعة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"traffic that is blocked and slow\"?",
+   "options": [
+    "congestion",
+    "junction",
+    "platform",
+    "lane"
+   ],
+   "answer": 0,
+   "why": "congestion = ازدحام."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"commute\" mean?",
+   "options": [
+    "النقل العام / عبور",
+    "يتنقل للعمل / رحلة التنقل",
+    "انبعاث",
+    "ماشي على رجليه"
+   ],
+   "answer": 1,
+   "why": "commute = يتنقل للعمل / رحلة التنقل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"junction\" mean?",
+   "options": [
+    "ضاحية",
+    "حضري / مدني",
+    "ريفي",
+    "تقاطع طرق"
+   ],
+   "answer": 3,
+   "why": "junction = تقاطع طرق"
+  },
+  {
+   "type": "fill",
+   "q": "___ is worst at eight in the morning.",
+   "answers": [
+    "Congestion"
+   ],
+   "why": "الكلمة المناسبة هنا: congestion (ازدحام مروري)"
+  },
+  {
+   "type": "fill",
+   "q": "This ___ avoids the city centre.",
+   "answers": [
+    "route"
+   ],
+   "why": "الكلمة المناسبة هنا: route (مسار / خط سير)"
+  },
+  {
+   "type": "fill",
+   "q": "Cars are banned in the pedestrian ___.",
+   "answers": [
+    "zone"
+   ],
+   "why": "الكلمة المناسبة هنا: zone (منطقة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is too narrow for wheelchairs.",
+   "answers": [
+    "pavement"
+   ],
+   "why": "الكلمة المناسبة هنا: pavement (رصيف)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"infrastructure\" mean?",
+   "options": [
+    "بنية تحتية",
+    "ماشي على رجليه",
+    "حضري / مدني",
+    "أجرة المواصلات"
+   ],
+   "answer": 0,
+   "why": "infrastructure = بنية تحتية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"emission\" mean?",
+   "options": [
+    "انبعاث",
+    "أجرة المواصلات",
+    "حضري / مدني",
+    "حارة مرورية / زقاق"
+   ],
+   "answer": 0,
+   "why": "emission = انبعاث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"platform\" mean?",
+   "options": [
+    "دوار مروري",
+    "رصيف القطر",
+    "حضري / مدني",
+    "حارة مرورية / زقاق"
+   ],
+   "answer": 1,
+   "why": "platform = رصيف القطر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rural\" mean?",
+   "options": [
+    "ريفي",
+    "دوار مروري",
+    "حارة مرورية / زقاق",
+    "ماشي على رجليه"
+   ],
+   "answer": 0,
+   "why": "rural = ريفي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"delay\" mean?",
+   "options": [
+    "تأخير / يؤخر",
+    "ماشي على رجليه",
+    "أجرة المواصلات",
+    "دوار مروري"
+   ],
+   "answer": 0,
+   "why": "delay = تأخير / يؤخر"
+  }
+ ]
+}
