@@ -1,0 +1,554 @@
+{
+ "id": "en-b1-u11-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 11,
+ "unit_title": "Society, law and politics",
+ "order": 3,
+ "title": "Society and change: wish and if only",
+ "goal": "Talk about social problems and change, and express wishes about the present and the past.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن المجتمع والتغيير والقضايا: cultural (ثقافي)، religion (دين)، religious (ديني)، participate (يشارك)، volunteer (متطوع)، donate (يتبرع)، influence (تأثير)، issue (قضية)، lack (نقص)، growth (نمو)، improvement (تحسن)، importance (أهمية)، investigate (يحقق)، conclude (يستنتج)، conclusion (استنتاج)، recommendation (توصية)، eventually (في الآخر)، currently (حاليًا)، take part in (يشارك)، speak out (يتكلم بصراحة) — وقاعدة wish / if only.",
+ "vocab": [
+  {
+   "w": "take part in",
+   "ipa": "/teɪk pɑːrt ɪn/",
+   "pron": "تيك بارت إن",
+   "pos": "phrasal verb",
+   "ar": "يشارك في",
+   "ex": "Thousands took part in the protest.",
+   "ex_ar": "آلاف شاركوا في الاحتجاج.",
+   "use": "take part in = يشارك في نشاط أو حدث.",
+   "ex2": "Will you take part in the campaign?",
+   "ex2_ar": "هتشارك في الحملة؟",
+   "rel": "join (ينضم) · participate (يشارك)",
+   "ant": "stay away (يبعد)"
+  },
+  {
+   "w": "speak out",
+   "ipa": "/spiːk aʊt/",
+   "pron": "سبيك أوت",
+   "pos": "phrasal verb",
+   "ar": "يتكلم بصراحة",
+   "ex": "She spoke out against the unfair law.",
+   "ex_ar": "تكلمت بصراحة ضد القانون الظالم.",
+   "use": "speak out = يتكلم بصراحة ضد حاجة أو يدافع عن حد.",
+   "ex2": "Few people spoke out about the problem.",
+   "ex2_ar": "قليلين اللي تكلموا بصراحة عن المشكلة.",
+   "rel": "protest (يحتج) · complain (يشتكي)",
+   "ant": "keep quiet (يسكت)"
+  },
+  {
+   "w": "cultural",
+   "ipa": "/ˈkʌltʃərəl/",
+   "pron": "كَلتشَرَل",
+   "pos": "adjective",
+   "ar": "ثقافي",
+   "ex": "The city has a rich cultural life.",
+   "ex_ar": "المدينة فيها حياة ثقافية غنية.",
+   "use": "cultural = ثقافي. culture = ثقافة.",
+   "ex2": "They organise cultural events every summer.",
+   "ex2_ar": "بينظموا أحداث ثقافية كل صيف.",
+   "rel": "social (اجتماعي) · artistic (فني)"
+  },
+  {
+   "w": "religion",
+   "ipa": "/rɪˈlɪdʒən/",
+   "pron": "رِليجِن",
+   "pos": "noun",
+   "ar": "دين",
+   "ex": "Religion plays a big part in many societies.",
+   "ex_ar": "الدين بيلعب دور كبير في مجتمعات كتير.",
+   "use": "religion = الدين. religious = متدين.",
+   "ex2": "They teach religion as a separate subject.",
+   "ex2_ar": "بيدرسوا الدين كمادة منفصلة.",
+   "rel": "belief (إيمان) · faith (إيمان)"
+  },
+  {
+   "w": "religious",
+   "ipa": "/rɪˈlɪdʒəs/",
+   "pron": "رِليجَس",
+   "pos": "adjective",
+   "ar": "ديني / متدين",
+   "ex": "It is a religious festival for the whole town.",
+   "ex_ar": "ده عيد ديني للمدينة كلها.",
+   "use": "religious = ديني أو متدين. عكسها secular.",
+   "ex2": "He is a religious man who prays every day.",
+   "ex2_ar": "هو راجل متدين بيصلي كل يوم.",
+   "rel": "spiritual (روحاني) · holy (مقدس)",
+   "ant": "secular (علماني)"
+  },
+  {
+   "w": "participate",
+   "ipa": "/pɑːrˈtɪsɪpeɪt/",
+   "pron": "پارتيپيت",
+   "pos": "verb",
+   "ar": "يشارك",
+   "ex": "More young people participate in local elections now.",
+   "ex_ar": "شباب أكتر بيشاركوا في الانتخابات المحلية دلوقتي.",
+   "use": "participate in = يشارك في. participation = مشاركة.",
+   "ex2": "She participated in the campaign for cleaner streets.",
+   "ex2_ar": "شاركت في حملة شوارع أنضف.",
+   "rel": "take part (يشارك) · join (ينضم)",
+   "ant": "stay away (يبعد)"
+  },
+  {
+   "w": "volunteer",
+   "ipa": "/ˌvɒlənˈtɪər/",
+   "pron": "ڤولَنتير",
+   "pos": "noun / verb",
+   "ar": "متطوع / يتطوع",
+   "ex": "Volunteers cleaned the park on Friday.",
+   "ex_ar": "متطوعين نضفوا الجنينة يوم الجمعة.",
+   "use": "volunteer = متطوع أو يتطوع. voluntary = تطوعي.",
+   "ex2": "He volunteers at the hospital every week.",
+   "ex2_ar": "هو بيتطوع في المستشفى كل أسبوع.",
+   "rel": "helper (مساعد) · supporter (داعم)"
+  },
+  {
+   "w": "donate",
+   "ipa": "/dəʊˈneɪt/",
+   "pron": "دونيت",
+   "pos": "verb",
+   "ar": "يتبرع",
+   "ex": "Many people donated money for the school.",
+   "ex_ar": "ناس كتير تبرعوا بفلوس للمدرسة.",
+   "use": "donate = يتبرع بفلوس أو حاجات. donation = تبرع.",
+   "ex2": "She donated her old books to the library.",
+   "ex2_ar": "تبرعت بكتبها القديمة للمكتبة.",
+   "rel": "give (يعطي) · contribute (يساهم)",
+   "ant": "take (ياخد)"
+  },
+  {
+   "w": "influence",
+   "ipa": "/ˈɪnfluəns/",
+   "pron": "إنفلوَنس",
+   "pos": "noun / verb",
+   "ar": "تأثير / يؤثر",
+   "ex": "The union has a strong influence on the decision.",
+   "ex_ar": "النقابة ليها تأثير قوي على القرار.",
+   "use": "influence = تأثير أو يؤثر على. influential = مؤثر.",
+   "ex2": "The report influenced the new law.",
+   "ex2_ar": "التقرير أثّر على القانون الجديد.",
+   "rel": "effect (تأثير) · power (قوة)"
+  },
+  {
+   "w": "issue",
+   "ipa": "/ˈɪʃuː/",
+   "pron": "إشو",
+   "pos": "noun",
+   "ar": "قضية / مسألة",
+   "ex": "Poverty is the biggest issue in this election.",
+   "ex_ar": "الفقر هو أكبر قضية في الانتخابات دي.",
+   "use": "issue = قضية مهمة أو موضوع. كمان = عدد مجلة.",
+   "ex2": "They discussed the issue of equal pay.",
+   "ex2_ar": "ناقشوا قضية الأجر المتساوي.",
+   "rel": "problem (مشكلة) · topic (موضوع)"
+  },
+  {
+   "w": "lack",
+   "ipa": "/læk/",
+   "pron": "لاك",
+   "pos": "noun / verb",
+   "ar": "نقص / يفتقر",
+   "ex": "The lack of jobs pushes young people to leave.",
+   "ex_ar": "نقص الوظايف بيدفع الشباب يسيبوا البلد.",
+   "use": "lack of = نقص في. lack something = يفتقر لحاجة.",
+   "ex2": "The school lacks a laboratory.",
+   "ex2_ar": "المدرسة ناقصها معمل.",
+   "rel": "shortage (نقص) · need (احتياج)",
+   "ant": "plenty (وفرة)"
+  },
+  {
+   "w": "growth",
+   "ipa": "/ɡrəʊθ/",
+   "pron": "جروث",
+   "pos": "noun",
+   "ar": "نمو",
+   "ex": "The city has seen fast growth in ten years.",
+   "ex_ar": "المدينة شافت نمو سريع في عشر سنين.",
+   "use": "growth = النمو. grow = ينمو.",
+   "ex2": "Economic growth brought new jobs.",
+   "ex2_ar": "النمو الاقتصادي جاب وظايف جديدة.",
+   "rel": "increase (زيادة) · development (تطور)",
+   "ant": "decline (انخفاض)"
+  },
+  {
+   "w": "improvement",
+   "ipa": "/ɪmˈpruːvmənt/",
+   "pron": "إمپروڤمِنت",
+   "pos": "noun",
+   "ar": "تحسن",
+   "ex": "There is a clear improvement in the schools.",
+   "ex_ar": "فيه تحسن واضح في المدارس.",
+   "use": "improvement = التحسن. improve = يحسن.",
+   "ex2": "The report asks for improvements in public transport.",
+   "ex2_ar": "التقرير بيطالب بتحسينات في المواصلات العامة.",
+   "rel": "progress (تقدم) · change (تغيير)",
+   "ant": "decline (تراجع)"
+  },
+  {
+   "w": "importance",
+   "ipa": "/ɪmˈpɔːrtns/",
+   "pron": "إمپورتنِس",
+   "pos": "noun",
+   "ar": "أهمية",
+   "ex": "The report explains the importance of equal rights.",
+   "ex_ar": "التقرير بيشرح أهمية الحقوق المتساوية.",
+   "use": "importance = الأهمية. important = مهم.",
+   "ex2": "They understood the importance of voting.",
+   "ex2_ar": "فهموا أهمية التصويت.",
+   "rel": "value (قيمة) · weight (وزن)"
+  },
+  {
+   "w": "investigate",
+   "ipa": "/ɪnˈvestɪɡeɪt/",
+   "pron": "إنڤيستيجيت",
+   "pos": "verb",
+   "ar": "يحقق في",
+   "ex": "The police are investigating the case.",
+   "ex_ar": "الشرطة بتحقق في القضية.",
+   "use": "investigate = يحقق في حاجة. investigation = تحقيق.",
+   "ex2": "A team investigated the accident.",
+   "ex2_ar": "فريق حقق في الحادثة.",
+   "rel": "examine (يفحص) · look into (يبحث في)",
+   "ant": "ignore (يتجاهل)"
+  },
+  {
+   "w": "conclude",
+   "ipa": "/kənˈkluːd/",
+   "pron": "كنكلود",
+   "pos": "verb",
+   "ar": "يستنتج / ينتهي",
+   "ex": "The report concludes that the law must change.",
+   "ex_ar": "التقرير بيستنتج إن القانون لازم يتغير.",
+   "use": "conclude = يستنتج أو يخلص (اجتماع). conclusion = استنتاج.",
+   "ex2": "They concluded the meeting at five.",
+   "ex2_ar": "خلصوا الاجتماع الساعة خمسة.",
+   "rel": "decide (يقرر) · finish (ينهي)",
+   "ant": "begin (يبدأ)"
+  },
+  {
+   "w": "conclusion",
+   "ipa": "/kənˈkluːʒn/",
+   "pron": "كنكلوژِن",
+   "pos": "noun",
+   "ar": "استنتاج / خاتمة",
+   "ex": "The conclusion of the study was clear.",
+   "ex_ar": "استنتاج الدراسة كان واضح.",
+   "use": "in conclusion = في الختام. reach a conclusion = يوصل لاستنتاج.",
+   "ex2": "They reached the same conclusion.",
+   "ex2_ar": "وصلوا لنفس الاستنتاج.",
+   "rel": "result (نتيجة) · decision (قرار)"
+  },
+  {
+   "w": "recommendation",
+   "ipa": "/ˌrekəmenˈdeɪʃn/",
+   "pron": "ريكَمِنديشِن",
+   "pos": "noun",
+   "ar": "توصية",
+   "ex": "The committee made three recommendations.",
+   "ex_ar": "اللجنة عملت تلات توصيات.",
+   "use": "recommendation = توصية. recommend = يوصي.",
+   "ex2": "One recommendation was to build more schools.",
+   "ex2_ar": "توصية منهم كانت بناء مدارس أكتر.",
+   "rel": "advice (نصيحة) · suggestion (اقتراح)"
+  },
+  {
+   "w": "eventually",
+   "ipa": "/ɪˈventʃuəli/",
+   "pron": "إڤينتشوَلي",
+   "pos": "adverb",
+   "ar": "في الآخر",
+   "ex": "The law changed eventually, after many years.",
+   "ex_ar": "القانون اتغير في الآخر، بعد سنين كتير.",
+   "use": "eventually = في الآخر بعد وقت طويل (مش \"ممكن\").",
+   "ex2": "They eventually agreed on the plan.",
+   "ex2_ar": "في الآخر اتفقوا على الخطة.",
+   "rel": "finally (أخيرًا) · in the end (في الآخر)",
+   "ant": "immediately (فورًا)"
+  },
+  {
+   "w": "currently",
+   "ipa": "/ˈkʌrəntli/",
+   "pron": "كَرِنتلي",
+   "pos": "adverb",
+   "ar": "حاليًا",
+   "ex": "The council is currently discussing the issue.",
+   "ex_ar": "المجلس بيناقش القضية حاليًا.",
+   "use": "currently = حاليًا. current = حالي.",
+   "ex2": "She is currently working on a new campaign.",
+   "ex2_ar": "هي حاليًا بتشتغل على حملة جديدة.",
+   "rel": "now (دلوقتي) · at present (حاليًا)",
+   "ant": "previously (سابقًا)"
+  }
+ ],
+ "grammar": {
+  "title": "wish and if only",
+  "ar": "wish + past simple = أتمنى الوضع يتغير دلوقتي: I wish I had more time. wish + past perfect = أتمنى حاجة كانت حصلت في الماضي: I wish I had voted. wish + would = أتمنى حد يغيّر سلوكه: I wish the council would listen. if only نفس المعنى وأقوى: If only we had more volunteers! خد بالك: بعد wish مابنستخدمش المضارع البسيط للحاضر (مش I wish I have).",
+  "examples": [
+   [
+    "I wish I had more time to volunteer.",
+    "أتمنى يكون عندي وقت أكتر أتطوع."
+   ],
+   [
+    "I wish I had voted in the last election.",
+    "أتمنى إني كنت صوتت في الانتخابات اللي فاتت."
+   ],
+   [
+    "I wish the council would listen to us.",
+    "أتمنى المجلس يسمع كلامنا."
+   ],
+   [
+    "If only we had more volunteers!",
+    "يا ريت كان عندنا متطوعين أكتر!"
+   ],
+   [
+    "She wishes she had studied politics.",
+    "هي بتتمنى إنها كانت درست سياسة."
+   ],
+   [
+    "I wish the streets were cleaner.",
+    "أتمنى الشوارع تكون أنضف."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I wish I have more time.",
+    "I wish I had more time.",
+    "بعد wish بنستخدم الماضي."
+   ],
+   [
+    "I wish I voted last year.",
+    "I wish I had voted last year.",
+    "للماضي: wish + had + p.p."
+   ],
+   [
+    "I wish he listens to me.",
+    "I wish he would listen to me.",
+    "لتغيير سلوك حد: wish + would."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you take part in the campaign last month?",
+   "ar": "شاركت في الحملة الشهر اللي فات؟"
+  },
+  {
+   "spk": "B",
+   "text": "No. I wish I had. They did something useful.",
+   "ar": "لأ. يا ريت كنت شاركت. عملوا حاجة مفيدة."
+  },
+  {
+   "spk": "A",
+   "text": "What was the issue?",
+   "ar": "كانت القضية إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "The lack of jobs and the growth of prices.",
+   "ar": "نقص الوظايف ونمو الأسعار."
+  },
+  {
+   "spk": "A",
+   "text": "Did volunteers donate anything?",
+   "ar": "المتطوعين تبرعوا بحاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and a committee investigated the problem and wrote a conclusion.",
+   "ar": "أيوه، ولجنة حققت في المشكلة وكتبت استنتاج."
+  },
+  {
+   "spk": "A",
+   "text": "Did the council accept the recommendation?",
+   "ar": "المجلس قبل التوصية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Eventually, yes. If only they had listened earlier.",
+   "ar": "في الآخر، أيوه. يا ريت كانوا سمعوا بدري."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I wish I ___ more time to volunteer.",
+   "options": [
+    "had",
+    "have",
+    "will have",
+    "am having"
+   ],
+   "answer": 0,
+   "why": "بعد wish: الماضي البسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "I wish I ___ voted in the last election.",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "would"
+   ],
+   "answer": 0,
+   "why": "للماضي: wish + had + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "I wish the council ___ listen to us.",
+   "options": [
+    "would",
+    "will",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "why": "لتغيير سلوك: wish + would."
+  },
+  {
+   "type": "mcq",
+   "q": "Which phrasal verb means \"to say publicly that you disagree\"?",
+   "options": [
+    "speak out",
+    "take part in",
+    "call for",
+    "stand for"
+   ],
+   "answer": 0,
+   "why": "speak out = يتكلم بصراحة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"eventually\" mean?",
+   "options": [
+    "حاليًا",
+    "متطوع / يتطوع",
+    "في الآخر",
+    "يشارك في"
+   ],
+   "answer": 2,
+   "why": "eventually = في الآخر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"improvement\" mean?",
+   "options": [
+    "أهمية",
+    "توصية",
+    "يتبرع",
+    "تحسن"
+   ],
+   "answer": 3,
+   "why": "improvement = تحسن"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"conclusion\" mean?",
+   "options": [
+    "توصية",
+    "متطوع / يتطوع",
+    "استنتاج / خاتمة",
+    "ثقافي"
+   ],
+   "answer": 2,
+   "why": "conclusion = استنتاج / خاتمة"
+  },
+  {
+   "type": "fill",
+   "q": "The city has a rich ___ life.",
+   "answers": [
+    "cultural"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: cultural"
+  },
+  {
+   "type": "fill",
+   "q": "___ plays a big part in many societies.",
+   "answers": [
+    "Religion"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Religion"
+  },
+  {
+   "type": "fill",
+   "q": "It is a ___ festival for the whole town.",
+   "answers": [
+    "religious"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: religious"
+  },
+  {
+   "type": "fill",
+   "q": "More young people ___ in local elections now.",
+   "answers": [
+    "participate"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: participate"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the state of getting better\"?",
+   "options": [
+    "improvement",
+    "lack",
+    "growth",
+    "issue"
+   ],
+   "answer": 0,
+   "why": "improvement = تحسن."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"recommendation\" mean?",
+   "options": [
+    "تأثير / يؤثر",
+    "ثقافي",
+    "توصية",
+    "نمو"
+   ],
+   "answer": 2,
+   "why": "recommendation = توصية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"conclude\" mean?",
+   "options": [
+    "يستنتج / ينتهي",
+    "يتكلم بصراحة",
+    "يشارك",
+    "نمو"
+   ],
+   "answer": 0,
+   "why": "conclude = يستنتج / ينتهي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"influence\" mean?",
+   "options": [
+    "تأثير / يؤثر",
+    "متطوع / يتطوع",
+    "يتبرع",
+    "أهمية"
+   ],
+   "answer": 0,
+   "why": "influence = تأثير / يؤثر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"take part in\" mean?",
+   "options": [
+    "متطوع / يتطوع",
+    "يشارك في",
+    "تحسن",
+    "استنتاج / خاتمة"
+   ],
+   "answer": 1,
+   "why": "take part in = يشارك في"
+  }
+ ]
+}
