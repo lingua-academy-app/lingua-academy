@@ -1,0 +1,545 @@
+{
+ "id": "en-b2-u9-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "unit_title": "Education and learning",
+ "order": 2,
+ "title": "Research and evidence: reporting verbs",
+ "goal": "Discuss research, evidence and publications, and report what people said with admit, deny, suggest and claim.",
+ "explain_ar": "الدرس ده بيكمل وحدة التعليم بجزء البحث: research, evidence, hypothesis, methodology, questionnaire, sample, finding, analysis, conclusion, citation, journal, peer, publication, draft, abstract, plagiarism, ethical, participant, reliable, framework, statistics, outcome. وفي القواعد هنتعلم أفعال النقل: admit وdeny + ing، suggest + ing، claim that. Examples: He admitted copying the paragraph without a citation. / They suggested testing a bigger sample. القاعدة دي أساسية في الكتابة الأكاديمية والكلام عن دراسات، والمحادثة عن مقال ضعيف الأدلة.",
+ "vocab": [
+  {
+   "w": "research",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "pron": "رِيسِرش",
+   "pos": "noun / verb",
+   "ar": "بحث",
+   "ex": "Her research focuses on early literacy.",
+   "ex_ar": "بحثها بيركز على القراءة المبكرة.",
+   "use": "research = بحث علمي (غير معدود). researcher = باحث.",
+   "ex2": "He is researching vocational training.",
+   "ex2_ar": "هو بيعمل بحث في التدريب المهني.",
+   "rel": "study (دراسة) · investigation (تحقيق)"
+  },
+  {
+   "w": "hypothesis",
+   "ipa": "/haɪˈpɒθəsɪs/",
+   "pron": "هايبُوثِسِس",
+   "pos": "noun",
+   "ar": "فرضية",
+   "ex": "The hypothesis was tested twice.",
+   "ex_ar": "الفرضية اتجرّبت مرتين.",
+   "use": "hypothesis = فرضية علمية (جمعها hypotheses).",
+   "ex2": "Their hypothesis failed the test.",
+   "ex2_ar": "فرضيتهم فشلت في الاختبار.",
+   "rel": "theory (نظرية) · assumption (افتراض)"
+  },
+  {
+   "w": "methodology",
+   "ipa": "/ˌmeθəˈdɒlədʒi/",
+   "pron": "مِثُودُولُوجي",
+   "pos": "noun",
+   "ar": "منهجية",
+   "ex": "The methodology is described in chapter two.",
+   "ex_ar": "المنهجية موصوفة في الفصل التاني.",
+   "use": "methodology = طريقة البحث العلمي. method = طريقة.",
+   "ex2": "A clear methodology makes results reliable.",
+   "ex2_ar": "المنهجية الواضحة بتخلي النتايج موثوقة.",
+   "rel": "method (طريقة) · approach (منهج)"
+  },
+  {
+   "w": "questionnaire",
+   "ipa": "/ˌkwestʃəˈneə/",
+   "pron": "كوِستشَنيَر",
+   "pos": "noun",
+   "ar": "استبيان",
+   "ex": "Two hundred students filled in the questionnaire.",
+   "ex_ar": "ميتين طالب ملّوا الاستبيان.",
+   "use": "questionnaire = استبيان ورقي أو إلكتروني.",
+   "ex2": "The questionnaire had twenty questions.",
+   "ex2_ar": "الاستبيان كان فيه عشرين سؤال.",
+   "rel": "survey (استبيان) · form (استمارة)"
+  },
+  {
+   "w": "finding",
+   "ipa": "/ˈfaɪndɪŋ/",
+   "pron": "فايندِنج",
+   "pos": "noun",
+   "ar": "نتيجة بحثية",
+   "ex": "The main finding surprised the team.",
+   "ex_ar": "النتيجة الأساسية فاجأت الفريق.",
+   "use": "finding = نتيجة بحث (دايمًا findings في التقارير).",
+   "ex2": "The findings were published last month.",
+   "ex2_ar": "النتايج اتنشرت الشهر اللي فات.",
+   "rel": "result (نتيجة) · conclusion (استنتاج)"
+  },
+  {
+   "w": "citation",
+   "ipa": "/saɪˈteɪʃn/",
+   "pron": "سايتيشَن",
+   "pos": "noun",
+   "ar": "اقتباس مرجعي / إشارة لمرجع",
+   "ex": "Every claim needs a citation.",
+   "ex_ar": "كل ادعاء محتاج مرجع.",
+   "use": "citation = ذكر المصدر في البحث. cite = يستشهد بـ.",
+   "ex2": "The citations are listed at the end.",
+   "ex2_ar": "المراجع مكتوبة في الآخر.",
+   "rel": "reference (مرجع) · quote (اقتباس)"
+  },
+  {
+   "w": "peer",
+   "ipa": "/pɪə/",
+   "pron": "بير",
+   "pos": "noun",
+   "ar": "زميل / نظير",
+   "ex": "The article was read by two peers.",
+   "ex_ar": "المقال اقراه زميلين.",
+   "use": "peer = زميل في نفس المستوى. peer review = مراجعة الأقران.",
+   "ex2": "Peer review improves research quality.",
+   "ex2_ar": "مراجعة الأقران بتحسن جودة البحث.",
+   "rel": "colleague (زميل) · equal (نظير)"
+  },
+  {
+   "w": "publication",
+   "ipa": "/ˌpʌblɪˈkeɪʃn/",
+   "pron": "بَابلكيشَن",
+   "pos": "noun",
+   "ar": "نشر / منشور",
+   "ex": "Publication usually takes a year.",
+   "ex_ar": "النشر عادة بياخد سنة.",
+   "use": "publication = عملية النشر أو المنشور نفسه.",
+   "ex2": "The publication date was moved.",
+   "ex2_ar": "تاريخ النشر اتأجل.",
+   "rel": "printing (طباعة) · issue (إصدار)"
+  },
+  {
+   "w": "draft",
+   "ipa": "/drɑːft/",
+   "pron": "درافت",
+   "pos": "noun / verb",
+   "ar": "مسودة / يكتب مسودة",
+   "ex": "Send me the first draft by Friday.",
+   "ex_ar": "ابعتلي المسودة الأولى يوم الجمعة.",
+   "use": "draft = مسودة. redraft = يكتب مسودة تانية.",
+   "ex2": "She drafted the introduction twice.",
+   "ex2_ar": "هي كتبت المقدمة مرتين.",
+   "rel": "version (نسخة) · outline (مخطط)"
+  },
+  {
+   "w": "ethical",
+   "ipa": "/ˈeθɪkl/",
+   "pron": "إثِكَل",
+   "pos": "adjective",
+   "ar": "أخلاقي",
+   "ex": "The study needed ethical approval.",
+   "ex_ar": "الدراسة كانت محتاجة موافقة أخلاقية.",
+   "use": "ethical = مطابق لأخلاقيات المهنة. ethics = أخلاقيات.",
+   "ex2": "Ethical rules protect participants.",
+   "ex2_ar": "القواعد الأخلاقية بتحمي المشاركين.",
+   "rel": "moral (أخلاقي) · proper (لائق)",
+   "ant": "unethical (غير أخلاقي)"
+  },
+  {
+   "w": "participant",
+   "ipa": "/pɑːˈtɪsɪpənt/",
+   "pron": "باتِسِبَنت",
+   "pos": "noun",
+   "ar": "مشارك",
+   "ex": "Each participant signed a form.",
+   "ex_ar": "كل مشارك مضى استمارة.",
+   "use": "participant = مشارك في بحث أو نشاط. participate = يشارك.",
+   "ex2": "Fifty participants joined the study.",
+   "ex2_ar": "خمسين مشارك انضموا للدراسة.",
+   "rel": "volunteer (متطوع) · subject (مفحوص)"
+  },
+  {
+   "w": "framework",
+   "ipa": "/ˈfreɪmwɜːk/",
+   "pron": "فريم وِرك",
+   "pos": "noun",
+   "ar": "إطار عمل",
+   "ex": "The paper offers a framework for assessment.",
+   "ex_ar": "البحث بيقدم إطار عمل للتقييم.",
+   "use": "framework = إطار أو هيكل تنظيمي للأفكار.",
+   "ex2": "They built the course on a simple framework.",
+   "ex2_ar": "بنوا الكورس على إطار بسيط.",
+   "rel": "structure (هيكل) · model (نموذج)"
+  },
+  {
+   "w": "dataset",
+   "ipa": "/ˈdeɪtəset/",
+   "pron": "ديتَاسِت",
+   "pos": "noun",
+   "ar": "مجموعة بيانات",
+   "ex": "The dataset covers ten years of results.",
+   "ex_ar": "مجموعة البيانات بتغطي عشر سنين نتايج.",
+   "use": "dataset = مجموعة بيانات مرتبة للتحليل.",
+   "ex2": "They shared the dataset online.",
+   "ex2_ar": "نشروا مجموعة البيانات على النت.",
+   "rel": "data (بيانات) · records (سجلات)"
+  },
+  {
+   "w": "variable",
+   "ipa": "/ˈveəriəbl/",
+   "pron": "فيريَبَل",
+   "pos": "noun",
+   "ar": "متغير",
+   "ex": "Age was the strongest variable in the study.",
+   "ex_ar": "السن كان أقوى متغير في الدراسة.",
+   "use": "variable = عامل بيتغير في البحث أو البرمجة.",
+   "ex2": "Control every variable before testing.",
+   "ex2_ar": "اضبط كل متغير قبل الاختبار.",
+   "rel": "factor (عامل) · element (عنصر)",
+   "ant": "constant (ثابت)"
+  },
+  {
+   "w": "correlation",
+   "ipa": "/ˌkɒrəˈleɪʃn/",
+   "pron": "كُورِلِيشَن",
+   "pos": "noun",
+   "ar": "ارتباط",
+   "ex": "There is a correlation between attendance and results.",
+   "ex_ar": "في ارتباط بين الحضور والنتايج.",
+   "use": "correlation = علاقة بين متغيرين (مش بالضرورة سبب).",
+   "ex2": "The correlation was weak.",
+   "ex2_ar": "الارتباط كان ضعيف.",
+   "rel": "link (ربط) · relation (علاقة)"
+  },
+  {
+   "w": "validity",
+   "ipa": "/vəˈlɪdəti/",
+   "pron": "فَلِدِتي",
+   "pos": "noun",
+   "ar": "صلاحية / صحة",
+   "ex": "The validity of the test was questioned.",
+   "ex_ar": "صحة الاختبار اتشكك فيها.",
+   "use": "validity = مدى صحة الأداة أو النتيجة. valid = صحيح.",
+   "ex2": "A small sample weakens validity.",
+   "ex2_ar": "العينة الصغيرة بتضعف الصلاحية.",
+   "rel": "accuracy (دقة) · soundness (سلامة)",
+   "ant": "invalidity (بطلان)"
+  },
+  {
+   "w": "experiment",
+   "ipa": "/ɪkˈsperɪmənt/",
+   "pron": "إكسبِرِمَنت",
+   "pos": "noun",
+   "ar": "تجربة",
+   "ex": "The experiment was repeated three times.",
+   "ex_ar": "التجربة اتكررت تلات مرات.",
+   "use": "experiment = تجربة علمية. experimental = تجريبي.",
+   "ex2": "They ran the experiment in a lab.",
+   "ex2_ar": "عملوا التجربة في معمل.",
+   "rel": "test (اختبار) · trial (تجربة)"
+  },
+  {
+   "w": "observe",
+   "ipa": "/əbˈzɜːv/",
+   "pron": "أبزِرف",
+   "pos": "verb",
+   "ar": "يراقب / يلاحظ",
+   "ex": "They observed the class for two weeks.",
+   "ex_ar": "هما راقبوا الفصل لمدة أسبوعين.",
+   "use": "observe = يراقب أو يلاحظ. observation = ملاحظة.",
+   "ex2": "The team observed a clear pattern.",
+   "ex2_ar": "الفريق لاحظ نمط واضح.",
+   "rel": "watch (يراقب) · notice (يلاحظ)"
+  },
+  {
+   "w": "measure",
+   "ipa": "/ˈmeʒə/",
+   "pron": "مِجَر",
+   "pos": "verb / noun",
+   "ar": "يقيس / مقياس",
+   "ex": "We measure progress every month.",
+   "ex_ar": "إحنا بنقيس التقدم كل شهر.",
+   "use": "measure = يقيس، أو إجراء. measurement = قياس.",
+   "ex2": "The study measured reading speed.",
+   "ex2_ar": "الدراسة قاست سرعة القراءة.",
+   "rel": "assess (يقيّم) · gauge (يقيس)"
+  },
+  {
+   "w": "reviewer",
+   "ipa": "/rɪˈvjuːə/",
+   "pron": "رِيفيُوَر",
+   "pos": "noun",
+   "ar": "مراجع",
+   "ex": "One reviewer asked for more evidence.",
+   "ex_ar": "مراجع واحد طلب أدلة أكتر.",
+   "use": "reviewer = اللي بيراجع البحث أو المنتج. review = مراجعة.",
+   "ex2": "Two reviewers approved the paper.",
+   "ex2_ar": "مراجعين وافقوا على البحث.",
+   "rel": "critic (ناقد) · editor (محرر)"
+  }
+ ],
+ "grammar": {
+  "title": "Reporting verbs: admit, deny, suggest, claim",
+  "ar": "أفعال النقل بتحدد شكل الفعل اللي بعدها: admit / deny + ing (He admitted copying the text. He denied copying it)، suggest + ing أو that (She suggested testing the sample again)، claim + that أو to + مصدر (They claim that the data is reliable)، argue + that، recommend + ing. ومهم إننا نختار الفعل اللي يناسب المعنى: deny عكس admit، وclaim معناها بيقول من غير دليل.",
+  "examples": [
+   [
+    "He admitted copying the paragraph without a citation.",
+    "هو اعترف إنه نسخ الفقرة من غير مرجع."
+   ],
+   [
+    "She denied changing the data.",
+    "هي أنكرت إنها غيّرت البيانات."
+   ],
+   [
+    "They suggested testing a bigger sample.",
+    "هما اقترحوا تجربة عينة أكبر."
+   ],
+   [
+    "The authors claim that the method is reliable.",
+    "المؤلفين بيدّعوا إن الطريقة موثوقة."
+   ],
+   [
+    "The tutor recommended reading the abstract first.",
+    "المدرّس نصح بقراءة الملخص الأول."
+   ],
+   [
+    "The journal argued that the study lacked evidence.",
+    "المجلة رأت إن الدراسة ناقصة أدلة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He admitted to copy the text.",
+    "He admitted copying the text.",
+    "admit + ing."
+   ],
+   [
+    "She denied to change the data.",
+    "She denied changing the data.",
+    "deny + ing."
+   ],
+   [
+    "They suggested to test a bigger sample.",
+    "They suggested testing a bigger sample.",
+    "suggest + ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you read the abstract of that journal article?",
+   "ar": "قريت ملخص المقال في المجلة دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The authors claim that the methodology is reliable.",
+   "ar": "أيوه. المؤلفين بيدّعوا إن المنهجية موثوقة."
+  },
+  {
+   "spk": "A",
+   "text": "The sample was small, so the findings are weak.",
+   "ar": "العينة كانت صغيرة، فالنتايج ضعيفة."
+  },
+  {
+   "spk": "B",
+   "text": "They admitted using only one questionnaire.",
+   "ar": "هما اعترفوا إنهم استخدموا استبيان واحد بس."
+  },
+  {
+   "spk": "A",
+   "text": "And the analysis has no citation for the statistics.",
+   "ar": "والتحليل مفيهوش مرجع للإحصاءات."
+  },
+  {
+   "spk": "B",
+   "text": "My tutor suggested writing a response with more evidence.",
+   "ar": "المدرّس بتاعي اقترح نكتب رد بأدلة أكتر."
+  },
+  {
+   "spk": "A",
+   "text": "Good. Peer review will catch any plagiarism anyway.",
+   "ar": "كويس. مراجعة الأقران هتكشف أي انتحال على أي حال."
+  },
+  {
+   "spk": "B",
+   "text": "True, and the ethical rules require a bigger sample next time.",
+   "ar": "صح، والقواعد الأخلاقية بتطلب عينة أكبر المرة الجاية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He admitted ___ the paragraph without a citation.",
+   "options": [
+    "copying",
+    "to copy",
+    "copy",
+    "copied"
+   ],
+   "answer": 0,
+   "why": "admit + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "She denied ___ the data.",
+   "options": [
+    "changing",
+    "to change",
+    "change",
+    "changed"
+   ],
+   "answer": 0,
+   "why": "deny + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They suggested ___ a bigger sample.",
+   "options": [
+    "testing",
+    "to test",
+    "test",
+    "tested"
+   ],
+   "answer": 0,
+   "why": "suggest + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a short summary at the start of a paper\"?",
+   "options": [
+    "abstract",
+    "draft",
+    "citation",
+    "finding"
+   ],
+   "answer": 0,
+   "why": "abstract = ملخص البحث."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"using someone else's words as your own\"?",
+   "options": [
+    "plagiarism",
+    "citation",
+    "publication",
+    "peer review"
+   ],
+   "answer": 0,
+   "why": "plagiarism = انتحال."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"methodology\" mean?",
+   "options": [
+    "اقتباس مرجعي / إشارة لمرجع",
+    "منهجية",
+    "نتيجة بحثية",
+    "استبيان"
+   ],
+   "answer": 1,
+   "why": "methodology = منهجية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ethical\" mean?",
+   "options": [
+    "مشارك",
+    "إطار عمل",
+    "مجموعة بيانات",
+    "أخلاقي"
+   ],
+   "answer": 3,
+   "why": "ethical = أخلاقي"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was tested twice.",
+   "answers": [
+    "hypothesis"
+   ],
+   "why": "الكلمة المناسبة هنا: hypothesis (فرضية)"
+  },
+  {
+   "type": "fill",
+   "q": "The article was read by two ___.",
+   "answers": [
+    "peers"
+   ],
+   "why": "الكلمة المناسبة هنا: peer (زميل / نظير)"
+  },
+  {
+   "type": "fill",
+   "q": "Age was the strongest ___ in the study.",
+   "answers": [
+    "variable"
+   ],
+   "why": "الكلمة المناسبة هنا: variable (متغير)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ the class for two weeks.",
+   "answers": [
+    "observed"
+   ],
+   "why": "الكلمة المناسبة هنا: observe (يراقب / يلاحظ)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"research\" mean?",
+   "options": [
+    "بحث",
+    "استبيان",
+    "إطار عمل",
+    "نشر / منشور"
+   ],
+   "answer": 0,
+   "why": "research = بحث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"finding\" mean?",
+   "options": [
+    "نتيجة بحثية",
+    "نشر / منشور",
+    "إطار عمل",
+    "صلاحية / صحة"
+   ],
+   "answer": 0,
+   "why": "finding = نتيجة بحثية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"draft\" mean?",
+   "options": [
+    "مراجع",
+    "مسودة / يكتب مسودة",
+    "إطار عمل",
+    "صلاحية / صحة"
+   ],
+   "answer": 1,
+   "why": "draft = مسودة / يكتب مسودة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dataset\" mean?",
+   "options": [
+    "مجموعة بيانات",
+    "مراجع",
+    "صلاحية / صحة",
+    "استبيان"
+   ],
+   "answer": 0,
+   "why": "dataset = مجموعة بيانات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"experiment\" mean?",
+   "options": [
+    "تجربة",
+    "استبيان",
+    "نشر / منشور",
+    "مراجع"
+   ],
+   "answer": 0,
+   "why": "experiment = تجربة"
+  }
+ ]
+}
