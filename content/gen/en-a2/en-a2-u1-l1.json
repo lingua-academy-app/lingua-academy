@@ -1,0 +1,462 @@
+{
+ "id": "en-a2-u1-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 1,
+ "unit_title": "Getting to Know You",
+ "order": 1,
+ "title": "Habits and what is happening now",
+ "goal": "Talk about your habits with the present simple and about things happening now with the present continuous, and tell the two apart.",
+ "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, currently. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
+ "vocab": [
+  {
+   "w": "habit",
+   "ipa": "/ˈhæbɪt/",
+   "ar": "عادة",
+   "pron": "هابِت",
+   "pos": "noun",
+   "ex": "Reading before bed is a good habit.",
+   "ex_ar": "القراية قبل النوم عادة كويسة.",
+   "rel": "routine (مرادف قريب) · custom (عادة مجتمع)",
+   "use": "بتقال عن حاجة بتعملها بانتظام، مش مرة واحدة. الجمع habits."
+  },
+  {
+   "w": "routine",
+   "ipa": "/ruːˈtiːn/",
+   "ar": "روتين / نظام ثابت",
+   "pron": "روتين",
+   "pos": "noun",
+   "ex": "My morning routine starts with a short walk.",
+   "ex_ar": "الروتين الصباحي عندي بيبدأ بمشية قصيرة.",
+   "rel": "habit (مرادف قريب) · chaos (عكس في المعنى)",
+   "use": "سلسلة حاجات بتعملها بنفس الترتيب كل يوم.وبنقول daily routine."
+  },
+  {
+   "w": "commute",
+   "ipa": "/kəˈmjuːt/",
+   "ar": "يتنقل بين البيت والشغل",
+   "pron": "كَميوت",
+   "pos": "verb / noun",
+   "ex": "I commute to work by metro, about forty minutes.",
+   "ex_ar": "بتنقل للشغل بالمترو، حوالي أربعين دقيقة.",
+   "rel": "travel (أعم) · work from home (عكس)",
+   "use": "فعل وكمان اسم: my commute is long. مابتقولش commute to home."
+  },
+  {
+   "w": "take up",
+   "ipa": "/teɪk ʌp/",
+   "ar": "يبدأ يمارس حاجة جديدة",
+   "pron": "تيك أب",
+   "pos": "phrasal verb",
+   "ex": "I took up swimming last year and I love it.",
+   "ex_ar": "بدأت أتمرن سباحة السنة اللي فاتت وبحبها.",
+   "rel": "start (مرادف) · give up (عكس)",
+   "use": "للهوايات والأنشطة: take up a hobby. الماضي took up."
+  },
+  {
+   "w": "give up",
+   "ipa": "/ɡɪv ʌp/",
+   "ar": "يبطل / يستسلم",
+   "pron": "جيف أب",
+   "pos": "phrasal verb",
+   "ex": "He gave up sugar for a month.",
+   "ex_ar": "بطل سكر لمدة شهر.",
+   "rel": "stop (مرادف) · take up (عكس)",
+   "use": "give up + اسم أو فعل بـ ing: give up smoking. الماضي gave up."
+  },
+  {
+   "w": "hardly ever",
+   "ipa": "/ˈhɑːdli ˈevə/",
+   "ar": "تقريباً أبداً",
+   "pron": "هاردلي إيفر",
+   "pos": "adverb phrase",
+   "ex": "I hardly ever eat fast food.",
+   "ex_ar": "أنا تقريباً ماباكلش أكل سريع.",
+   "rel": "almost never (مرادف) · always (عكس)",
+   "use": "أقوى من rarely. الفعل بعدها عادي مش منفي: مابنقولش hardly ever don't."
+  },
+  {
+   "w": "nowadays",
+   "ipa": "/ˈnaʊədeɪz/",
+   "ar": "في أيامنا دي",
+   "pron": "ناوَدِيز",
+   "pos": "adverb",
+   "ex": "Nowadays most students study with their phones.",
+   "ex_ar": "في أيامنا دي معظم الطلبة بتذاكر بموبايلاتها.",
+   "rel": "these days (مرادف) · in the past (عكس)",
+   "use": "بتقارن الحاضر بالماضي، وبتيجي في أول الجملة غالباً."
+  },
+  {
+   "w": "currently",
+   "ipa": "/ˈkʌrəntli/",
+   "ar": "حالياً",
+   "pron": "كارَنتلي",
+   "pos": "adverb",
+   "ex": "She is currently working on a new project.",
+   "ex_ar": "هي حالياً بتشتغل على مشروع جديد.",
+   "rel": "at the moment (مرادف) · previously (عكس)",
+   "use": "كلمة رسمية شوية، بتستخدم في الإيميلات والشغل، ومعناها دلوقتي."
+  },
+  {
+   "w": "mostly",
+   "ipa": "/ˈməʊstli/",
+   "ar": "أغلب الوقت / غالباً",
+   "pron": "موستلي",
+   "pos": "adverb",
+   "ex": "At weekends I mostly stay at home.",
+   "ex_ar": "في الويكند أغلب الوقت بفضل في البيت.",
+   "rel": "mainly (مرادف) · rarely (عكس)",
+   "use": "معناها أكتر من النص. بتختلف عن usually إنها عن الكمية مش العادة."
+  },
+  {
+   "w": "keep fit",
+   "ipa": "/kiːp fɪt/",
+   "ar": "يحافظ على لياقته",
+   "pron": "كيب فِت",
+   "pos": "phrase",
+   "ex": "I cycle to keep fit.",
+   "ex_ar": "بركب عجلة عشان أحافظ على لياقتي.",
+   "rel": "exercise (مرادف قريب) · sit all day (عكس)",
+   "use": "keep fit = تفضل في صحة ولياقة. الماضي kept fit."
+  },
+  {
+   "w": "hobby",
+   "ipa": "/ˈhɒbi/",
+   "ar": "هواية",
+   "pron": "هوبي",
+   "pos": "noun",
+   "ex": "My favourite hobby is photography.",
+   "ex_ar": "هوايتي المفضلة التصوير.",
+   "rel": "interest (مرادف قريب) · job (عكس في المعنى)",
+   "use": "حاجة بتعملها للمتعة مش للفلوس. الجمع hobbies."
+  },
+  {
+   "w": "chat",
+   "ipa": "/tʃæt/",
+   "ar": "يتكلم / دردشة",
+   "pron": "شات",
+   "pos": "verb / noun",
+   "ex": "We chat for an hour every evening.",
+   "ex_ar": "إحنا بنتكلم ساعة كل مسا.",
+   "rel": "talk (مرادف) · argue (عكس في النبرة)",
+   "use": "كلام ودي وخفيف. على النت بنقول chat online."
+  },
+  {
+   "w": "productive",
+   "ipa": "/prəˈdʌktɪv/",
+   "ar": "منتج / مثمر",
+   "pron": "برُدَكْتِف",
+   "pos": "adjective",
+   "ex": "I'm most productive in the morning.",
+   "ex_ar": "أنا بكون أكتر إنتاجية في الصبح.",
+   "rel": "efficient (مرادف قريب) · lazy (عكس)",
+   "use": "بتقال عن وقت أو شخص بيطلع شغل كتير."
+  },
+  {
+   "w": "catch up",
+   "ipa": "/kætʃ ʌp/",
+   "ar": "يلحق / يتكلم بعد فترة غياب",
+   "pron": "كاتش أب",
+   "pos": "phrasal verb",
+   "ex": "Let's meet on Saturday and catch up.",
+   "ex_ar": "نتقابل السبت ونتكلم عن أخبارنا.",
+   "rel": "meet (مرادف قريب) · fall behind (عكس)",
+   "use": "catch up with a friend (تشوف أخباره) / catch up on work (تلحق شغلك)."
+  },
+  {
+   "w": "spare time",
+   "ipa": "/speə taɪm/",
+   "ar": "وقت فراغ",
+   "pron": "سبير تايم",
+   "pos": "noun phrase",
+   "ex": "What do you do in your spare time?",
+   "ex_ar": "بتعمل إيه في وقت فراغك؟",
+   "rel": "free time (مرادف) · work hours (عكس)",
+   "use": "زي free time بالظبط، بس أكتر شيوعاً في الإنجليزي البريطاني."
+  },
+  {
+   "w": "overtime",
+   "ipa": "/ˈəʊvətaɪm/",
+   "ar": "وقت إضافي (شغل زيادة)",
+   "pron": "أوفَتايم",
+   "pos": "noun / adverb",
+   "ex": "She works overtime on Fridays.",
+   "ex_ar": "هي بتشتغل وقت إضافي أيام الجمعة.",
+   "rel": "extra hours (مرادف) · part-time (مختلف)",
+   "use": "مابنقولش an overtime. بتقال work overtime أو do overtime."
+  },
+  {
+   "w": "regularly",
+   "ipa": "/ˈreɡjələli/",
+   "ar": "بانتظام",
+   "pron": "ريجيولَرلي",
+   "pos": "adverb",
+   "ex": "She exercises regularly, three times a week.",
+   "ex_ar": "هي بتتمرن بانتظام، تلات مرات في الأسبوع.",
+   "rel": "often (مرادف قريب) · occasionally (عكس)",
+   "use": "معناها في مواعيد ثابتة ومش متقطعة."
+  }
+ ],
+ "grammar": {
+  "title": "Present simple vs present continuous",
+  "ar": "المضارع البسيط (I work) للعادة والحقيقة الثابتة: I work in a bank. He works in a bank. المضارع المستمر (I am working) لحاجة بتحصل دلوقتي أو في الفترة دي: I'm working from home this week. التكوين: am/is/are + الفعل + ing. أفعال زي know و like و want و need مابنستخدمهاش مع ing في المعنى ده: مابنقولش I am knowing. كلمات بتدل على البسيط: every day, usually, often, sometimes, never. وكلمات بتدل على المستمر: now, right now, at the moment, this week, nowadays, currently. سؤال مهم: Do you work here? بيسأل عن العادة، و Are you working today? بيسأل عن النهاردة بالذات.",
+  "examples": [
+   [
+    "I usually start work at nine.",
+    "أنا عادةً ببدأ شغل الساعة تسعة."
+   ],
+   [
+    "I'm starting late today because of the traffic.",
+    "أنا ببدأ متأخر النهاردة بسبب الزحمة."
+   ],
+   [
+    "He doesn't drink coffee.",
+    "هو مابيشربش قهوة."
+   ],
+   [
+    "He isn't drinking coffee now, he's drinking tea.",
+    "هو مش بيشرب قهوة دلوقتي، بيشرب شاي."
+   ],
+   [
+    "Do you play football? — Yes, twice a week.",
+    "بتلعب كورة؟ — أيوه، مرتين في الأسبوع."
+   ],
+   [
+    "Are you playing football today? — No, I'm busy.",
+    "بتلعب كورة النهاردة؟ — لأ، أنا مشغول."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am work in a shop.",
+    "I work in a shop.",
+    "المضارع البسيط مش محتاج am. am بتدخل بس مع ing: I am working."
+   ],
+   [
+    "She work in a hospital.",
+    "She works in a hospital.",
+    "مع he/she/it بنزود s على الفعل في المضارع البسيط."
+   ],
+   [
+    "I am knowing the answer.",
+    "I know the answer.",
+    "know من أفعال الحالة ومابتاخدش ing. نفس الكلام مع like و want و need."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Hi! Do you come to this club often?",
+   "ar": "أهلا! إنت بتيجي النادي ده كتير؟"
+  },
+  {
+   "spk": "B",
+   "text": "Twice a week, usually on Mondays and Thursdays. What about you?",
+   "ar": "مرتين في الأسبوع، عادةً الاتنين والخميس. وإنت؟"
+  },
+  {
+   "spk": "A",
+   "text": "I'm new here. I'm trying a few clubs this month.",
+   "ar": "أنا جديد هنا. بجرّب كام نادي الشهر ده."
+  },
+  {
+   "spk": "B",
+   "text": "What do you do? Are you a student?",
+   "ar": "بتشتغل إيه؟ إنت طالب؟"
+  },
+  {
+   "spk": "A",
+   "text": "I'm an engineer, but I'm studying English at the moment.",
+   "ar": "أنا مهندس، بس بدرس إنجليزي دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "Nice. My colleague studies here too. He hardly ever misses a class.",
+   "ar": "جميل. زميلي في الشغل بيذاكر هنا كمان. تقريباً مابيغيبش أي حصة."
+  },
+  {
+   "spk": "A",
+   "text": "Do you two practise together?",
+   "ar": "إنتو الاتنين بتتدربوا مع بعض؟"
+  },
+  {
+   "spk": "B",
+   "text": "Sometimes. We chat in English on the bus every day.",
+   "ar": "أحياناً. بنتكلم إنجليزي في الباص كل يوم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My brother ___ to the gym twice a week.",
+   "options": [
+    "go",
+    "goes",
+    "is going",
+    "going"
+   ],
+   "answer": 1,
+   "why": "عادة متكررة + فاعل مفرد (my brother) = goes."
+  },
+  {
+   "type": "mcq",
+   "q": "Be quiet! The baby ___ now.",
+   "options": [
+    "sleeps",
+    "sleep",
+    "is sleeping",
+    "sleeping"
+   ],
+   "answer": 2,
+   "why": "now معناها دلوقتي، فلازم مضارع مستمر: is sleeping."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: I hardly ever eat fast food",
+   "options": [
+    "باكل أكل سريع كتير",
+    "تقريباً ماباكلش أكل سريع",
+    "باكل أكل سريع أحياناً",
+    "ماباكلش أكل سريع خالص"
+   ],
+   "answer": 1,
+   "why": "hardly ever = تقريباً أبداً، أقوى من rarely."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is about a habit?",
+   "options": [
+    "She's working in Cairo this week.",
+    "She works in Cairo.",
+    "She's working right now.",
+    "She is working late today."
+   ],
+   "answer": 1,
+   "why": "works (بسيط) = عادة ثابتة. الباقي كله مؤقت."
+  },
+  {
+   "type": "tf",
+   "q": "\"Currently\" usually goes with the present continuous.",
+   "answer": true,
+   "why": "currently = حالياً، زي at the moment، فبتاخد ing."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I am knowing the answer.",
+   "answer": false,
+   "why": "know من أفعال الحالة ومابياخدش ing: I know the answer."
+  },
+  {
+   "type": "fill",
+   "q": "My neighbour ___ (work) in a hospital.",
+   "answers": [
+    "works"
+   ],
+   "why": "فاعل مفرد + عادة = works."
+  },
+  {
+   "type": "fill",
+   "q": "Don't call him now. He ___ (have) lunch.",
+   "answers": [
+    "is having",
+    "'s having"
+   ],
+   "why": "now = مستمر: is having."
+  },
+  {
+   "type": "order",
+   "words": [
+    "usually",
+    "walks",
+    "to",
+    "work",
+    "She"
+   ],
+   "answer": "She usually walks to work",
+   "why": "ظرف التكرار بييجي قبل الفعل الأساسي."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أنا عادةً بذاكر إنجليزي في وقت فراغي.",
+   "answers": [
+    "I usually study English in my free time.",
+    "I usually study English in my free time"
+   ],
+   "why": "usually + مضارع بسيط، و in my free time."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "He is currently working on a new project.",
+   "answers": [
+    "هو حالياً بيشتغل على مشروع جديد.",
+    "هو حاليا بيشتغل على مشروع جديد"
+   ],
+   "why": "currently + مستمر = حالياً + بيشتغل."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ you ___ any hobbies at the moment?",
+   "options": [
+    "Do / have",
+    "Are / having",
+    "Are / have",
+    "Do / having"
+   ],
+   "answer": 0,
+   "why": "السؤال عن هوايات ثابتة = مضارع بسيط: Do you have."
+  },
+  {
+   "type": "mcq",
+   "q": "My colleague ___ coffee five times a day.",
+   "options": [
+    "drink",
+    "drinks",
+    "is drinking",
+    "drinking"
+   ],
+   "answer": 1,
+   "why": "خمس مرات في اليوم = عادة، وفاعل مفرد = drinks."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "Rarely he watches TV.",
+    "He rarely watches TV.",
+    "He watches rarely TV.",
+    "He rarely watch TV."
+   ],
+   "answer": 1,
+   "why": "rarely بييجي قبل الفعل الأساسي، والفعل بياخد s مع he."
+  },
+  {
+   "type": "order",
+   "words": [
+    "am",
+    "busy",
+    "this",
+    "week",
+    "I"
+   ],
+   "answer": "I am busy this week",
+   "why": "this week فترة مؤقتة، والجملة بالترتيب العادي."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: Nowadays",
+   "options": [
+    "في الماضي",
+    "في أيامنا دي",
+    "بكرة",
+    "أبداً"
+   ],
+   "answer": 1,
+   "why": "nowadays = في أيامنا دي، بتقارن الحاضر بالماضي."
+  }
+ ]
+}

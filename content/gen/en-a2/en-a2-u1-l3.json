@@ -1,0 +1,466 @@
+{
+ "id": "en-a2-u1-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 1,
+ "unit_title": "Getting to Know You",
+ "order": 3,
+ "title": "Temporary situations and current life",
+ "goal": "Describe what is happening in your life these days with the present continuous, and say how long it has been going on.",
+ "explain_ar": "في الدرس ده بنتكلم عن حياتك دلوقتي: إنت ساكن فين، بتشتغل فين، بتدرس إيه. لو الحاجة مؤقتة بنستخدم المضارع المستمر: I'm living with my uncle for now. At the moment I'm working in a café. وبنحدد المدة بـ for: for three months، أو since: since June. ولو الحاجة دائمة بنستخدم البسيط: I live in Cairo. I work in a bank. الفرق مهم في المقابلات والتعارف: اللي بتقوله بالمستمر معناها (دلوقتي مش للأبد). وبنستخدم كمان تعبيرات زي these days و for now و at the moment عشان نوضح إن الوضع مؤقت.",
+ "vocab": [
+  {
+   "w": "flexible",
+   "ipa": "/ˈfleksəbl/",
+   "ar": "مرن",
+   "pron": "فليكسِبل",
+   "pos": "adjective",
+   "ex": "My working hours are flexible, so I can study in the morning.",
+   "ex_ar": "مواعيد شغلي مرنة، فأقدر أذاكر الصبح.",
+   "rel": "fixed (عكس) · adaptable (مرادف)",
+   "use": "بتقال عن الوقت أو الشخص اللي بيقدر يتأقلم."
+  },
+  {
+   "w": "stress",
+   "ipa": "/stres/",
+   "ar": "ضغط / توتر",
+   "pron": "ستريس",
+   "pos": "noun / verb",
+   "ex": "Moving to a new city causes a lot of stress.",
+   "ex_ar": "الانتقال لمدينة جديدة بيسبب ضغط كبير.",
+   "rel": "pressure (مرادف) · relax (عكس)",
+   "use": "اسم غير معدود: a lot of stress. والفعل stressed out = متوتر جداً."
+  },
+  {
+   "w": "burn out",
+   "ipa": "/bɜːn aʊt/",
+   "ar": "يتنهك من الشغل الزيادة",
+   "pron": "بِرن أوت",
+   "pos": "phrasal verb",
+   "ex": "If you work every weekend, you will burn out.",
+   "ex_ar": "لو بتشتغل كل ويكند هتتنهك.",
+   "rel": "exhaust (مرادف قريب) · rest (عكس)",
+   "use": "الاسم burnout بمعنى الإنهاك. الماضي burned out."
+  },
+  {
+   "w": "at least",
+   "ipa": "/ət liːst/",
+   "ar": "على الأقل",
+   "pron": "أت ليست",
+   "pos": "phrase",
+   "ex": "I study at least twenty minutes a day.",
+   "ex_ar": "بذاكر على الأقل عشرين دقيقة في اليوم.",
+   "rel": "at most (عكس) · minimum (مرادف)",
+   "use": "بتحدد الحد الأدنى. عكسها at most = على الأكثر."
+  },
+  {
+   "w": "in a row",
+   "ipa": "/ɪn ə rəʊ/",
+   "ar": "على التوالي / ورا بعض",
+   "pron": "إن أ رو",
+   "pos": "phrase",
+   "ex": "I studied for ten days in a row.",
+   "ex_ar": "ذاكرت عشرة أيام على التوالي.",
+   "rel": "one after another (مرادف) · with breaks (عكس)",
+   "use": "بتقال بعد الرقم والمدة: three days in a row."
+  },
+  {
+   "w": "sort out",
+   "ipa": "/sɔːt aʊt/",
+   "ar": "يرتب / يحل مشكلة",
+   "pron": "سورت أوت",
+   "pos": "phrasal verb",
+   "ex": "I need to sort out my visa this week.",
+   "ex_ar": "لازم أرتب موضوع الفيزا الأسبوع ده.",
+   "rel": "fix (مرادف) · mess up (عكس)",
+   "use": "sort out a problem / sort out the details. كلام عادي مش رسمي."
+  },
+  {
+   "w": "break a habit",
+   "ipa": "/breɪk ə ˈhæbɪt/",
+   "ar": "يكسر عادة",
+   "pron": "بريك أ هابِت",
+   "pos": "phrase",
+   "ex": "It's hard to break a habit like checking your phone at night.",
+   "ex_ar": "صعب تكسر عادة زي إنك تبص على موبايلك بالليل.",
+   "rel": "give up (مرادف قريب) · form a habit (عكس)",
+   "use": "break a habit / break the habit of + فعل بـ ing."
+  },
+  {
+   "w": "on weekdays",
+   "ipa": "/ɒn ˈwiːkdeɪz/",
+   "ar": "في أيام الأسبوع",
+   "pron": "أون ويكديز",
+   "pos": "phrase",
+   "ex": "On weekdays I'm usually at the office.",
+   "ex_ar": "في أيام الأسبوع عادةً بكون في المكتب.",
+   "rel": "at weekends (مقابل) · every day (أعم)",
+   "use": "weekdays = من الاتنين للجمعة. at/on weekends للويكند."
+  },
+  {
+   "w": "diary",
+   "ipa": "/ˈdaɪəri/",
+   "ar": "مفكرة / أجندة",
+   "pron": "دايَري",
+   "pos": "noun",
+   "ex": "I write my plans in my diary every evening.",
+   "ex_ar": "بكتب خططي في مفكرتي كل مسا.",
+   "rel": "calendar (مرادف قريب) · memory (مختلف)",
+   "use": "مفكرة المواعيد. متلخبطهاش مع dairy (منتجات الألبان)."
+  },
+  {
+   "w": "early bird",
+   "ipa": "/ˈɜːli bɜːd/",
+   "ar": "شخص بيصحى بدري",
+   "pron": "إيرلي بِرد",
+   "pos": "noun phrase",
+   "ex": "I'm an early bird, so I study at six in the morning.",
+   "ex_ar": "أنا بصحى بدري، فبذاكر الساعة ستة الصبح.",
+   "rel": "morning person (مرادف) · night owl (عكس)",
+   "use": "تعبير وصفي، والجمع early birds."
+  },
+  {
+   "w": "night owl",
+   "ipa": "/naɪt aʊl/",
+   "ar": "شخص بيسهر بالليل",
+   "pron": "نايت أول",
+   "pos": "noun phrase",
+   "ex": "My brother is a night owl and works after midnight.",
+   "ex_ar": "أخويا بيسهر بالليل وبيشتغل بعد نص الليل.",
+   "rel": "late riser (مرادف قريب) · early bird (عكس)",
+   "use": "بتقال عن اللي بيركز بالليل."
+  },
+  {
+   "w": "leisure",
+   "ipa": "/ˈleʒə/",
+   "ar": "وقت الفراغ / ترفيه",
+   "pron": "ليجَه",
+   "pos": "noun",
+   "ex": "We don't have much leisure time during exams.",
+   "ex_ar": "ماعندناش وقت فراغ كتير أيام الامتحانات.",
+   "rel": "free time (مرادف) · work (عكس)",
+   "use": "leisure time / leisure activities. أكتر رسمية من free time."
+  },
+  {
+   "w": "unwind",
+   "ipa": "/ˌʌnˈwaɪnd/",
+   "ar": "يرتاح ويخفف التوتر",
+   "pron": "أنـوايند",
+   "pos": "verb",
+   "ex": "I unwind by walking along the river.",
+   "ex_ar": "برتاح بالمشي جنب النهر.",
+   "rel": "relax (مرادف) · stress out (عكس)",
+   "use": "الماضي unwound. بيتقال بعد شغل أو ضغط."
+  },
+  {
+   "w": "chill",
+   "ipa": "/tʃɪl/",
+   "ar": "يهدى / يسترخي",
+   "pron": "تشيل",
+   "pos": "verb / adjective",
+   "ex": "We chilled at home after the exam.",
+   "ex_ar": "هدّينا في البيت بعد الامتحان.",
+   "rel": "relax (مرادف) · rush (عكس)",
+   "use": "كلام غير رسمي: chill out. chill as an adjective = هادي."
+  },
+  {
+   "w": "member",
+   "ipa": "/ˈmembə/",
+   "ar": "عضو",
+   "pron": "ميمبَه",
+   "pos": "noun",
+   "ex": "She's a member of a swimming club.",
+   "ex_ar": "هي عضوة في نادي سباحة.",
+   "rel": "member of / join (فعل مرتبط) · outsider (عكس)",
+   "use": "a member of + مجموعة. membership = العضوية."
+  },
+  {
+   "w": "improve",
+   "ipa": "/ɪmˈpruːv/",
+   "ar": "يتحسن / يطوّر",
+   "pron": "إمبروف",
+   "pos": "verb",
+   "ex": "My English is improving because I practise daily.",
+   "ex_ar": "إنجليزيتي بتتحسن عشان بتدرب كل يوم.",
+   "rel": "get better (مرادف) · get worse (عكس)",
+   "use": "improve something أو improve (من غير مفعول). الاسم improvement."
+  },
+  {
+   "w": "spend time",
+   "ipa": "/spend taɪm/",
+   "ar": "يقضي وقت",
+   "pron": "سبِند تايم",
+   "pos": "phrase",
+   "ex": "I spend two hours a day on English.",
+   "ex_ar": "بقضي ساعتين في اليوم على الإنجليزي.",
+   "rel": "waste time (عكس في المعنى) · save time (مقابل)",
+   "use": "spend time on something / spend time doing something. الماضي spent."
+  }
+ ],
+ "grammar": {
+  "title": "Present continuous for temporary situations",
+  "ar": "المضارع المستمر (am/is/are + ing) مش بس للحظة الحالية، كمان للفترة المؤقتة اللي إنت فيها: I'm living with my family for now. She's working in a hotel this summer. وبنحدد المدة بـ for + فترة (for three months) أو since + نقطة بداية (since June). الفرق عن البسيط: I live in Cairo (دائم) / I'm living in Cairo this year (مؤقت). وكمان بنستخدمه للخطة المرتبة في المستقبل القريب: I'm meeting my teacher tomorrow. أسئلة: What are you doing these days? Where are you staying? — I'm staying with a friend.",
+  "examples": [
+   [
+    "I'm studying English at the moment.",
+    "بدرس إنجليزي دلوقتي."
+   ],
+   [
+    "She's living with her aunt for three months.",
+    "هي ساكنة مع خالتها لمدة تلات شهور."
+   ],
+   [
+    "He's working in a café this summer.",
+    "هو بيشتغل في كافيه الصيف ده."
+   ],
+   [
+    "What are you doing these days?",
+    "بتعمل إيه الأيام دي؟"
+   ],
+   [
+    "I'm not working right now. I'm looking for a job.",
+    "أنا مش بشتغل دلوقتي. بدور على شغل."
+   ],
+   [
+    "We're staying in a hotel until we find a flat.",
+    "إحنا قاعدين في فندق لحد ما نلاقي شقة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am live in Cairo this year.",
+    "I'm living in Cairo this year.",
+    "المستمر محتاج ing على الفعل الأساسي."
+   ],
+   [
+    "I'm knowing my neighbour well.",
+    "I know my neighbour well.",
+    "know من أفعال الحالة، مابتاخدش ing."
+   ],
+   [
+    "I live here since June.",
+    "I've been living here since June. / I'm living here since June is not correct in writing.",
+    "since + نقطة بداية محتاجة صيغة مستمرة تامة. في A2 استخدم for + مدة: I'm living here for six months."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "So what are you doing these days? Still at the same company?",
+   "ar": "إيه أخبارك الأيام دي؟ لسه في نفس الشركة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not at the moment. I'm working in a small café while I look for a job in design.",
+   "ar": "مش دلوقتي. بشتغل في كافيه صغير لحد ما ألاقي شغل في التصميم."
+  },
+  {
+   "spk": "A",
+   "text": "Nice. Are you still living in Nasr City?",
+   "ar": "جميل. لسه ساكن في مدينة نصر؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, I'm staying with my cousin for three months to save money.",
+   "ar": "لأ، قاعد مع ابن خالتي لمدة تلات شهور عشان أوفر فلوس."
+  },
+  {
+   "spk": "A",
+   "text": "Smart. How are you finding time for English?",
+   "ar": "ذكي. بتلاقي وقت للإنجليزي إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "I study twenty minutes daily on the metro, and longer on my day off.",
+   "ar": "بذاكر عشرين دقيقة يومي في المترو، وأطول في يوم إجازتي."
+  },
+  {
+   "spk": "A",
+   "text": "That's at least two hours a week. Good habit.",
+   "ar": "ده على الأقل ساعتين في الأسبوع. عادة كويسة."
+  },
+  {
+   "spk": "B",
+   "text": "I'm trying to keep it up for ten days in a row. After that it's easier.",
+   "ar": "بحاول أكملها عشرة أيام على التوالي. بعد كده بتبقى أسهل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ with my uncle for now, until I find a flat.",
+   "options": [
+    "live",
+    "am living",
+    "lives",
+    "lived"
+   ],
+   "answer": 1,
+   "why": "for now = مؤقت، فالمستمر am living."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ in Cairo, but this month she ___ in Alexandria.",
+   "options": [
+    "lives / is working",
+    "is living / works",
+    "lives / works",
+    "is living / is working"
+   ],
+   "answer": 0,
+   "why": "الحياة الدائمة بسيط (lives)، والشهر المؤقت مستمر (is working)."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: I study at least twenty minutes a day",
+   "options": [
+    "بذاكر أكتر من عشرين دقيقة كل يوم",
+    "بذاكر عشرين دقيقة على الأقل في اليوم",
+    "بذاكر عشرين دقيقة بالظبط",
+    "بذاكر عشرين دقيقة في الأسبوع"
+   ],
+   "answer": 1,
+   "why": "at least = على الأقل."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct question.",
+   "options": [
+    "What you are doing these days?",
+    "What are you doing these days?",
+    "What do you doing these days?",
+    "What are you do these days?"
+   ],
+   "answer": 1,
+   "why": "السؤال في المستمر: are + فاعل + فعل ing."
+  },
+  {
+   "type": "tf",
+   "q": "\"I'm working in a café this summer\" suggests the job is temporary.",
+   "answer": true,
+   "why": "this summer + المستمر = فترة مؤقتة."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I'm knowing the answer.",
+   "answer": false,
+   "why": "know مابتاخدش ing."
+  },
+  {
+   "type": "fill",
+   "q": "He ___ (stay) with a friend for two weeks.",
+   "answers": [
+    "is staying",
+    "'s staying"
+   ],
+   "why": "مدة محددة مؤقتة = is staying."
+  },
+  {
+   "type": "fill",
+   "q": "I need to ___ out my visa before Friday.",
+   "answers": [
+    "sort"
+   ],
+   "why": "sort out = يرتب/يحل."
+  },
+  {
+   "type": "order",
+   "words": [
+    "working",
+    "I",
+    "a",
+    "in",
+    "this",
+    "am",
+    "café",
+    "month"
+   ],
+   "answer": "I am working in a café this month",
+   "why": "المستمر: am + ing + التعبير الزمني في الآخر."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أنا قاعد مع ابن عمي لمدة شهرين لحد ما ألاقي شقة.",
+   "answers": [
+    "I'm staying with my cousin for two months until I find a flat.",
+    "I am staying with my cousin for two months until I find a flat"
+   ],
+   "why": "مؤقت + for + مدة، و until = لحد ما."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "My English is improving because I spend twenty minutes on it daily.",
+   "answers": [
+    "إنجليزيتي بتتحسن عشان بقضي عشرين دقيقة عليها كل يوم.",
+    "إنجليزيتي بتتحسن لأني بقضي عشرين دقيقة عليها يومياً"
+   ],
+   "why": "is improving = بتتحسن، spend time on = يقضي وقت على."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "We ___ a weekly meeting on Sundays, but this week we ___ on Tuesday.",
+   "options": [
+    "have / are meeting",
+    "are having / meet",
+    "have / meet",
+    "are having / are meeting"
+   ],
+   "answer": 0,
+   "why": "العادة بسيط، والاستثناء المستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm an ___ bird, so I study before work.",
+   "options": [
+    "early",
+    "late",
+    "night",
+    "quick"
+   ],
+   "answer": 0,
+   "why": "early bird = بيصحى بدري."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the sentence about a temporary situation.",
+   "options": [
+    "I live in Cairo.",
+    "I'm living in Cairo for six months.",
+    "I lived in Cairo.",
+    "I always live in Cairo."
+   ],
+   "answer": 1,
+   "why": "for six months + المستمر = مؤقت."
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "She",
+    "at",
+    "working",
+    "the",
+    "moment"
+   ],
+   "answer": "She is working at the moment",
+   "why": "at the moment في آخر الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: burn out",
+   "options": [
+    "يتحرق",
+    "يتنهك من الشغل الزيادة",
+    "يولع النار",
+    "يسخن الأكل"
+   ],
+   "answer": 1,
+   "why": "burn out = إنهاك من الضغط والشغل."
+  }
+ ]
+}
