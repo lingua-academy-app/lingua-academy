@@ -919,7 +919,14 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname.startsWith('/api/')) {
       // native Android apps (Capacitor) call this API from https://localhost; token auth, no cookies
       const og = req.headers.origin; if (og && /^(https?|capacitor):\/\/localhost(:\d+)?$/.test(og)) { res.setHeader('access-control-allow-origin', og); res.setHeader('vary', 'Origin'); res.setHeader('access-control-expose-headers', 'x-tts-provider'); }
-      if (req.method === 'OPTIONS') { res.writeHead(204, { 'access-control-allow-methods': 'GET,POST,PUT,PATCH,DELETE,OPTIONS', 'access-control-allow-headers': 'authorization,content-type', 'access-control-max-age': '86400' }); return res.end(); }
+      if (req.method === 'OPTIONS') {
+        // The Android app runs from https://localhost, so every call is cross-origin and preflighted. Any header the client sends
+        // (x-idem for idempotent replay, x-owner-key for the owner dashboard) must be allowed here or the browser blocks the
+        // request before it is sent and the app sees a network failure. Echo what was asked for, on top of the known list.
+        const asked = String(req.headers['access-control-request-headers'] || '').replace(/[^a-z0-9\-,]/gi, '').slice(0, 200);
+        res.writeHead(204, { 'access-control-allow-methods': 'GET,POST,PUT,PATCH,DELETE,OPTIONS', 'access-control-allow-headers': 'authorization,content-type,x-idem,x-owner-key' + (asked ? ',' + asked : ''), 'access-control-max-age': '86400' });
+        return res.end();
+      }
       const idemKey = req.method !== 'GET' && req.headers['x-idem'] ? String(req.headers['x-idem']).slice(0, 80) : '';
       let idemUid = 0;
       if (idemKey) {

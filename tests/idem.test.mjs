@@ -54,5 +54,25 @@ await T('/push/settings times[] round trip (4 slots)', async () => {
   const s = (await call('GET', '/me', null, tok2)).j.user.settings;
   assert.deepEqual(s.reminderTimes, ['08:15', '12:00', '18:45', '21:00']);
 });
+// The Android app calls this API from https://localhost, so every write is preflighted. A header the preflight does not
+// allow makes the browser block the request before it is sent - that is what broke sign-in in 2.2.6 (x-idem was missing).
+await T('CORS preflight allows x-idem and content-type from the Android origin', async () => {
+  const r = await fetch(`http://localhost:${PORT}/api/auth/login`, { method: 'OPTIONS', headers: { origin: 'https://localhost', 'access-control-request-method': 'POST', 'access-control-request-headers': 'content-type,x-idem' } });
+  assert.equal(r.status, 204);
+  assert.equal(r.headers.get('access-control-allow-origin'), 'https://localhost');
+  const allow = (r.headers.get('access-control-allow-headers') || '').toLowerCase();
+  for (const h of ['authorization', 'content-type', 'x-idem']) assert.ok(allow.includes(h), 'preflight must allow ' + h + ', got: ' + allow);
+});
+await T('CORS preflight allows x-owner-key (owner dashboard app)', async () => {
+  const r = await fetch(`http://localhost:${PORT}/api/owner/signups`, { method: 'OPTIONS', headers: { origin: 'https://localhost', 'access-control-request-method': 'GET', 'access-control-request-headers': 'x-owner-key' } });
+  assert.equal(r.status, 204);
+  assert.ok((r.headers.get('access-control-allow-headers') || '').toLowerCase().includes('x-owner-key'));
+});
+await T('a cross-origin sign-in request with x-idem-style headers is answered, not blocked', async () => {
+  const r = await fetch(`http://localhost:${PORT}/api/auth/login`, { method: 'POST', headers: { origin: 'https://localhost', 'content-type': 'application/json' }, body: JSON.stringify({ email: 'one@test.local', password: 'password123' }) });
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('access-control-allow-origin'), 'https://localhost');
+  assert.ok((await r.json()).token);
+});
 srv.kill();
 console.log(`${pass} passed, ${fail} failed`); if (fail) { console.log(log.slice(-2000)); } process.exit(fail ? 1 : 0);
