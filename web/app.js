@@ -298,7 +298,9 @@ async function pLesson(id) {
           st.textContent = '';
           if (!s.tried) { s.tried = true; if (!r.pass) missed.set(s.v.w, s.v); }
           const ar = S.ui === 'ar';
-          $('#spres').innerHTML = mascot(r.pass ? 'happy' : 'sad', pick((r.pass ? CHEER : OOPS)[ar ? 'ar' : 'en'])) + `<div class="fb ${r.pass ? 'ok' : 'bad'}"><b>${r.pass ? (ar ? 'نطق كويس ✓' : 'Good ✓') : (ar ? 'قربت، جرّب تاني' : 'Close, try again')} · ${r.score}%</b><div class="ltr mut" style="direction:ltr">${ar ? 'سمعتك: ' : 'Heard: '}${esc(r.transcript)}</div>${r.wrong_words.length ? `<div class="ltr">${ar ? 'راجع: ' : 'Check: '}${r.wrong_words.map(esc).join(' · ')}</div>` : ''}${r.tip_ar ? `<div>${esc(r.tip_ar)}</div>` : ''}</div>`;
+          const band = r.band || (r.pass ? 'correct' : 'close');
+        const bandTxt = band === 'correct' ? (ar ? 'الجملة صح ✓' : 'Sentence correct ✓') : band === 'close' ? (ar ? 'قربت — راجع الكلمات' : 'Close — check the words') : (ar ? 'الجملة مختلفة' : 'Different sentence');
+        $('#spres').innerHTML = mascot(r.pass ? 'happy' : 'sad', pick((r.pass ? CHEER : OOPS)[ar ? 'ar' : 'en'])) + `<div class="fb ${r.pass ? 'ok' : 'bad'}"><b>${bandTxt} · ${ar ? 'مطابقة الكلام' : 'word match'} ${r.score}%</b><div class="ltr mut" style="direction:ltr">${ar ? 'سمعتك: ' : 'Heard: '}${esc(r.transcript)}</div>${r.wrong_words.length ? `<div class="ltr">${ar ? 'راجع: ' : 'Check: '}${r.wrong_words.map(esc).join(' · ')}</div>` : ''}${r.tip_ar ? `<div>${esc(r.tip_ar)}</div>` : ''}</div>`;
           try { LinguaFX.play(r.pass ? 'ok' : 'bad'); } catch { }
           if (r.pass) { $('#spnx').style.display = ''; $('#skp').style.display = 'none'; $('#spnx').focus(); }
           mic.disabled = false;
@@ -614,6 +616,23 @@ async function enablePush() {
   await api('/push/subscribe', { method: 'POST', body: { subscription: sub.toJSON(), tz: Intl.DateTimeFormat().resolvedOptions().timeZone } });
   await api('/push/settings', { method: 'PUT', body: { enabled: true } });
 }
+// If reminders are already on, keep the browser subscription in line with the server's current VAPID key.
+// A key that changed (new deployment) leaves the old subscription unusable, and the browser would stay silent.
+async function ensurePush() {
+  try {
+    if (window.__NATIVE_APP__ || !('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
+    if (Notification.permission !== 'granted') return;
+    const st = S.user && S.user.settings; if (!st || st.notifications === false) return;
+    const reg = await navigator.serviceWorker.ready; const existing = await reg.pushManager.getSubscription();
+    const { publicKey } = await api('/push/key'); const want = b64uToU8(publicKey);
+    const cur = existing && existing.options && existing.options.applicationServerKey;
+    const same = cur && (() => { const a = new Uint8Array(cur); return a.length === want.length && a.every((v, i) => v === want[i]); })();
+    if (existing && same) return;
+    if (existing) await existing.unsubscribe();
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: want });
+    await api('/push/subscribe', { method: 'POST', body: { subscription: sub.toJSON(), tz: Intl.DateTimeFormat().resolvedOptions().timeZone } });
+  } catch { }
+}
 
 async function route() {
   const h = location.hash.replace(/^#/, '') || '/'; const [, a, b, c2] = h.split('/');
@@ -750,3 +769,4 @@ new MutationObserver(() => {
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => { });
 applyUi();
 route();
+setTimeout(() => { ensurePush(); }, 4000);

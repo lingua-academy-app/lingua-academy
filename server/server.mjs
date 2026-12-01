@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const webpush = createRequire(import.meta.url)('web-push');
 import { decide, localParts } from './notify.mjs';
+import { speechMatch } from './speak.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // ---- config (all secrets from environment, never shipped to the browser) ----
@@ -117,6 +118,22 @@ function run(cmd, args, input) {
     p.stdout.on('data', d => out.push(d)); p.stderr.on('data', d => err.push(d));
     p.on('error', rej); p.on('close', c => c === 0 ? res(Buffer.concat(out)) : rej(new Error(cmd + ' exit ' + c + ': ' + Buffer.concat(err).toString().slice(-300))));
     if (input) p.stdin.end(input); else p.stdin.end();
+  });
+}
+// Loudness/duration of a recording, measured with ffmpeg. Used to refuse silent clips before asking the AI model
+// anything: a silent recording must never be graded as speech.
+function audioLevel(buf) {
+  return new Promise(resolve => {
+    let err = '';
+    const p = spawn(CFG.ffmpeg, ['-hide_banner', '-i', 'pipe:0', '-af', 'volumedetect', '-f', 'null', '-']);
+    p.stderr.on('data', d => { err += d.toString(); if (err.length > 8000) err = err.slice(-8000); });
+    p.on('error', () => resolve({ meanDb: null, seconds: null }));
+    p.on('close', () => {
+      const m = /mean_volume:\s*(-?\d+(?:\.\d+)?) dB/.exec(err);
+      const d = /Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)/.exec(err);
+      resolve({ meanDb: m ? +m[1] : null, seconds: d ? (+d[1] * 3600 + +d[2] * 60 + +d[3]) : null });
+    });
+    p.stdin.end(buf);
   });
 }
 const SPEEDS = { slow: 0.75, normal: 1, fast: 1.25 };
@@ -666,10 +683,10 @@ R('POST', '/api/ai/chat', async (req, res) => {
 });
 // Voice turn: audio -> Gemini transcribes and listens for pronunciation -> the normal teacher turn answers the transcript.
 const AUDIO_OK = /^audio\/(webm|ogg|mp4|mpeg|mp3|wav|x-wav|aac|x-m4a|m4a|flac)(;.*)?$/i;
-// Say-the-sentence check inside lessons: Gemini transcribes the audio, the score blends a text similarity with the AI's own match score.
-const normSpeech = (x, lang) => { let t = String(x || '').normalize('NFKC').toLowerCase().replace(/[\s\u3000]+/g, ' ').replace(/[.,!?;:"'`´’“”()\[\]{}。、！？「」…・~\-–—_]/g, '').trim(); if (lang === 'ja') t = t.replace(/ /g, ''); return t; };
-const lev = (a, b) => { const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; };
-export const speechSimilarity = (heard, target, lang) => { const a = normSpeech(heard, lang), b = normSpeech(target, lang); if (!b) return 0; if (!a) return 0; return Math.max(0, Math.round((1 - lev(a, b) / Math.max(a.length, b.length)) * 100)); };
+// Say-the-sentence check inside lessons.
+// The model only transcribes, blind: the target sentence is NOT in the prompt, so it cannot echo it back when the
+// recording contains no speech. The match is computed here (server/speak.mjs), word by word.
+const SPEAK_LANG_AR = { en: 'بالإنجليزي', de: 'بالألماني', ja: 'بالياباني', ar: 'بالعربي' };
 R('POST', '/api/speak/check', async (req, res) => {
   const u = authUser(req); const b = await body(req); need(b, 'lang', 'audio', 'mime', 'target'); if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang');
   const target = String(b.target).trim(); if (target.length < 1 || target.length > 200) throw new HttpErr(400, 'bad target');
@@ -678,15 +695,25 @@ R('POST', '/api/speak/check', async (req, res) => {
   const data = String(b.audio); if (data.length < 800) throw new HttpErr(400, 'Recording too short'); if (data.length > 6e5) throw new HttpErr(413, 'Recording too long');
   if (!/^[A-Za-z0-9+/=]+$/.test(data)) throw new HttpErr(400, 'Bad audio data');
   if (limited('speak' + u.id, 20, 60e3)) throw new HttpErr(429, 'Slow down a little');
-  const L = LNAME_EN[b.lang]; let heard;
+  const unclear = message => json(res, 200, { transcript: '', score: 0, similarity: 0, pass: false, unclear: true, wrong_words: [], tip_ar: '', message });
+  const level = await audioLevel(Buffer.from(data, 'base64')).catch(() => ({ meanDb: null, seconds: null }));
+  if (level.seconds !== null && level.seconds < 0.4) return unclear('التسجيل قصير جدًا. اضغط الميكروفون واتكلم جملة كاملة.');
+  if (level.meanDb !== null && level.meanDb < -50) return unclear('مفيش صوت في التسجيل. اتأكد إن الميكروفون مش مكتوم وقرّب منه وجرّب تاني.');
+  let heard;
   try {
-    heard = await geminiJSON(`You check a language learner's pronunciation. The Arabic-speaking learner was asked to say this ${L} sentence: "${target}". Listen to the audio and return JSON: {"transcript": exactly what was said. If the learner said the target sentence, write it in the target script; if they said something else, write what they actually said in the language they spoke (Latin letters are fine if you are unsure), and use "" only when the audio has no intelligible speech at all; never correct towards the target; "match": integer 0-100, how closely what was said matches the target sentence (0 if silent or another language; do not score accent, only whether the right words were said clearly); "wrong_words": array of up to 4 words from the target that were missing, wrong or unclear; "tip_ar": one short, kind tip in Egyptian Arabic about the most important problem you actually heard (a different sentence counts as a problem, say what was different), "" if it was fine}. Never invent words that were not said.`, [{ role: 'user', parts: [{ inlineData: { mimeType: String(b.mime).split(';')[0], data } }, { text: 'Audio of the learner.' }] }]);
+    heard = await geminiJSON(`Transcribe the speech in this audio exactly as it is spoken, word for word, in the language that is actually spoken. Return JSON: {"transcript": the words you heard, verbatim, with no corrections, no filling in and no guessing; "language": one of "en","de","ja","ar","other"; "speech": true when the audio has intelligible speech, false when it is silence, noise or only a breath}. Never write words that were not spoken. If a word is unclear, write what it sounded like.`, [{ role: 'user', parts: [{ inlineData: { mimeType: String(b.mime).split(';')[0], data } }, { text: 'Audio of the learner.' }] }]);
   } catch (e) { console.error('speak check error', e.message); throw new HttpErr(502, 'Could not check the recording right now. Try again or skip.'); }
   const transcript = String(heard?.transcript || '').trim().slice(0, 300);
-  if (!transcript) return json(res, 200, { transcript: '', score: 0, pass: false, unclear: true, wrong_words: [], tip_ar: '', message: 'لم أسمع صوتًا واضحًا. قرّب الميكروفون وجرّب تاني.' });
-  const sim = speechSimilarity(transcript, target, b.lang), ai = Number.isFinite(+heard.match) ? Math.max(0, Math.min(100, Math.round(+heard.match))) : sim;
-  const score = Math.round((sim + ai) / 2);
-  json(res, 200, { transcript, score, similarity: sim, pass: score >= 70, wrong_words: Array.isArray(heard.wrong_words) ? heard.wrong_words.slice(0, 4).map(x => String(x).slice(0, 40)) : [], tip_ar: String(heard.tip_ar || '').slice(0, 300), aiNote: 'AI-checked' });
+  if (!transcript || heard?.speech === false) return unclear('مسمعتش كلام واضح. قرّب الميكروفون من بقك واتكلم بصوت أعلى وجرّب تاني.');
+  const heardLang = String(heard?.language || '').toLowerCase();
+  if (heardLang && heardLang !== 'other' && heardLang !== b.lang) {
+    return json(res, 200, { transcript, score: 0, similarity: 0, pass: false, wrong_words: [], heard_lang: heardLang, tip_ar: `سمعتك بتتكلم بلغة تانية. الجملة المطلوبة ${SPEAK_LANG_AR[b.lang] || ''} — جرّب تقولها ${SPEAK_LANG_AR[b.lang] || ''}.`, aiNote: 'Blind transcription + word match' });
+  }
+  const m = speechMatch(transcript, target, b.lang);
+  const tip = m.pass ? '' : (m.missingContent.length
+    ? `سمعتك قلت «${transcript}». راجع كلمة «${m.missingContent[0]}» وجرّب تاني.`
+    : `قربت! سمعتك قلت «${transcript}». راجع الجملة وجرّب تاني.`);
+  json(res, 200, { transcript, score: m.score, similarity: m.coverage, pass: m.pass, band: m.band, wrong_words: m.missing.slice(0, 4), missing_content: m.missingContent.slice(0, 4), heard_lang: heardLang || null, tip_ar: tip.slice(0, 300), aiNote: 'Blind transcription + word match' });
 });
 R('POST', '/api/ai/voice', async (req, res) => {
   const u = authUser(req); const b = await body(req); need(b, 'lang', 'audio', 'mime'); if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang');
@@ -708,10 +735,27 @@ R('POST', '/api/ai/voice', async (req, res) => {
 
 
 // ================= Notifications (Web Push + scheduler) =================
-// VAPID keys: from env, else generated once and stored in data/.vapid.json (self-hosted, no vendor account).
-const vapid = (() => { if (env.VAPID_PUBLIC && env.VAPID_PRIVATE) return { publicKey: env.VAPID_PUBLIC, privateKey: env.VAPID_PRIVATE }; const f = path.join(path.dirname(CFG.dbPath), '.vapid.json'); try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { const k = webpush.generateVAPIDKeys(); fs.writeFileSync(f, JSON.stringify(k), { mode: 0o600 }); return k; } })();
-webpush.setVapidDetails(env.VAPID_SUBJECT || 'mailto:admin@example.com', vapid.publicKey, vapid.privateKey);
-mountExam({ R, db, authUser, body, json, HttpErr, synth, geminiJSON, limited, addXp, CFG, LEVEL_ORDER });
+// VAPID keys: from env, else generated once and kept in the database (which is the persistent part of this
+// deployment) with a file copy for local runs. They must not change between restarts: a browser subscription is
+// bound to the public key it was created with, so a fresh key silently breaks every stored subscription.
+// Resolved lazily on first use so start-up does no extra database work.
+let vapidCache = null;
+function getVapid() {
+  if (vapidCache) return vapidCache;
+  let k = null;
+  if (env.VAPID_PUBLIC && env.VAPID_PRIVATE) k = { publicKey: env.VAPID_PUBLIC, privateKey: env.VAPID_PRIVATE };
+  const file = path.join(path.dirname(CFG.dbPath), '.vapid.json');
+  if (!k) {
+    try { db.exec('CREATE TABLE IF NOT EXISTS app_kv(key TEXT PRIMARY KEY, value TEXT NOT NULL)'); const row = db.prepare('SELECT value FROM app_kv WHERE key=?').get('vapid'); if (row) { const p = JSON.parse(row.value); if (p.publicKey && p.privateKey) k = p; } } catch (e) { console.error('vapid read', e.message); }
+  }
+  if (!k) { try { const p = JSON.parse(fs.readFileSync(file, 'utf8')); if (p.publicKey && p.privateKey) k = p; } catch { } }
+  if (!k) k = webpush.generateVAPIDKeys();
+  try { db.exec('CREATE TABLE IF NOT EXISTS app_kv(key TEXT PRIMARY KEY, value TEXT NOT NULL)'); db.prepare('INSERT OR REPLACE INTO app_kv(key,value) VALUES(?,?)').run('vapid', JSON.stringify(k)); } catch (e) { console.error('vapid store', e.message); }
+  try { fs.writeFileSync(file, JSON.stringify(k), { mode: 0o600 }); } catch { }
+  webpush.setVapidDetails(env.VAPID_SUBJECT || 'mailto:admin@example.com', k.publicKey, k.privateKey);
+  vapidCache = k; return k;
+}
+mountExam({ R, db, authUser, body, json, HttpErr, synth, geminiJSON, limited, addXp, CFG, LEVEL_ORDER, audioLevel });
 // Grammar section: every lesson's grammar note, grouped by level, with studied state (lesson completed) and a link back to the lesson.
 R('GET', '/api/grammar/:lang', async (req, res, q, p) => {
   const u = authUser(req); if (!LANGS.includes(p.lang)) throw new HttpErr(400, 'bad lang');
@@ -742,7 +786,7 @@ R('POST', '/api/story/:id/check', async (req, res, q, p) => {
   json(res, 200, { score, detail, xp });
 });
 mountSocial({ R, db, authUser, body, json, HttpErr, addXp, dayStr, stats, limited });
-R('GET', '/api/push/key', async (req, res) => { authUser(req); json(res, 200, { publicKey: vapid.publicKey }); });
+R('GET', '/api/push/key', async (req, res) => { authUser(req); json(res, 200, { publicKey: getVapid().publicKey }); });
 R('POST', '/api/push/subscribe', async (req, res) => {
   const u = authUser(req); const b = await body(req); const sub = b.subscription; if (!sub?.endpoint || !sub?.keys?.p256dh || !sub?.keys?.auth) throw new HttpErr(400, 'bad subscription');
   let tz = 'Africa/Cairo'; try { new Intl.DateTimeFormat('en', { timeZone: b.tz }); tz = b.tz || tz; } catch { }
@@ -762,6 +806,7 @@ R('POST', '/api/reports', async (req, res) => {
   json(res, 200, { ok: true });
 });
 export async function runNotifier(now = Date.now(), send = (sub, payload) => webpush.sendNotification(sub, payload, { TTL: 3600 })) {
+  getVapid();
   const users = db.prepare('SELECT DISTINCT u.* FROM users u JOIN push_subs p ON p.user_id=u.id').all(); const sent = [];
   for (const u of users) {
     const st = JSON.parse(u.settings); const subs = db.prepare('SELECT * FROM push_subs WHERE user_id=?').all(u.id); const tz = subs[0].tz;

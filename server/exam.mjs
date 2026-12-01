@@ -49,7 +49,7 @@ export function scoreExam(skillScores) {
 }
 
 export function mountExam(c) {
-  const { R, db, authUser, body, json, HttpErr, synth, geminiJSON, limited, addXp, CFG, LEVEL_ORDER } = c;
+  const { R, db, authUser, body, json, HttpErr, synth, geminiJSON, limited, addXp, CFG, LEVEL_ORDER, audioLevel } = c;
   db.exec(`CREATE TABLE IF NOT EXISTS exam_sessions(id TEXT PRIMARY KEY, user_id INTEGER NOT NULL, lang TEXT NOT NULL, level TEXT NOT NULL, items TEXT NOT NULL, started_at INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'open');
   CREATE TABLE IF NOT EXISTS level_results(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, lang TEXT NOT NULL, level TEXT NOT NULL, passed INTEGER NOT NULL, overall INTEGER NOT NULL, skills TEXT NOT NULL, detail TEXT, code TEXT UNIQUE, at INTEGER NOT NULL);`);
   const LV = l => LEVEL_ORDER.includes(l);
@@ -103,7 +103,12 @@ export function mountExam(c) {
       if (wc < 3) { sc.writing = 0; detail.notes.writing = { feedback_ar: 'لم تكتب نصا كافيا.', errors: [] }; }
       else { const r = await aiWriting(s.lang, s.level, writeIt.q, text); sc.writing = wc < writeIt.minWords ? Math.min(+r.score || 0, 55) : +r.score || 0; detail.notes.writing = { feedback_ar: String(r.feedback_ar || '').slice(0, 600), errors: (r.errors || []).slice(0, 4), words: wc, shortCapped: wc < writeIt.minWords }; }
       if (!au || au.audio.length < 800) { sc.speaking = 0; detail.notes.speaking = { feedback_ar: 'لم يتم تسجيل كلام كاف.', errors: [] }; }
-      else { const r = await aiSpeaking(s.lang, s.level, speakIt.q, au.audio, String(au.mime)); sc.speaking = +r.score || 0; detail.notes.speaking = { transcript: String(r.transcript || '').slice(0, 800), feedback_ar: String(r.feedback_ar || '').slice(0, 600), errors: (r.errors || []).slice(0, 4) }; }
+      else {
+        // A silent or near-empty recording must never be graded as an answer: check the actual audio first.
+        const lv = await (audioLevel ? audioLevel(Buffer.from(au.audio, 'base64')) : Promise.resolve({ meanDb: null, seconds: null })).catch(() => ({ meanDb: null, seconds: null }));
+        if ((lv.meanDb !== null && lv.meanDb < -50) || (lv.seconds !== null && lv.seconds < 1)) { sc.speaking = 0; detail.notes.speaking = { feedback_ar: 'الصوت في التسجيل كان ساكت أو قصير جدًا فمينفعش يتقيّم. التسجيل ده محتاج محاولة جديدة.', errors: [] }; }
+        else { const r = await aiSpeaking(s.lang, s.level, speakIt.q, au.audio, String(au.mime)); sc.speaking = +r.score || 0; detail.notes.speaking = { transcript: String(r.transcript || '').slice(0, 800), feedback_ar: String(r.feedback_ar || '').slice(0, 600), errors: (r.errors || []).slice(0, 4) }; }
+      }
     } catch (e) { console.error('exam AI grading failed', String(e.message).slice(0, 120)); throw new HttpErr(503, 'The AI examiner is busy right now. Your answers are kept on this page: press submit again in a minute.'); }
     const r = scoreExam(sc);
     const claimed = db.prepare("UPDATE exam_sessions SET status='done' WHERE id=? AND status='open'").run(s.id); if (!claimed.changes) throw new HttpErr(409, 'Already submitted');
