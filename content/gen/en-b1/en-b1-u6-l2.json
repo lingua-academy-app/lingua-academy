@@ -1,0 +1,584 @@
+{
+ "id": "en-b1-u6-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 6,
+ "unit_title": "Travel and places",
+ "order": 2,
+ "title": "When things go wrong: complaints and reported speech",
+ "goal": "Report what people said, and complain politely about travel problems.",
+ "explain_ar": "الدرس ده بيعلمك تنقل كلام الناس (reported speech): He said he was tired. / She told me she had booked. وبنرجع الزمن خطوة لورا، وفي الأسئلة بنحولها لكلام عادي. وكلمات الشكوى والمشاعر: complaint (شكوى)، apologize (يعتذر)، annoyed (متضايق)، annoying (مزعج)، disappointed (محبط)، disappointing (مخيّب)، embarrassing (محرج)، frighten (يخوّف)، frightened (خايف)، ignore (يتجاهل)، warning (تحذير)، loss (خسارة)، mess (فوضى)، pressure (ضغط)، pretend (يتظاهر)، prove (يثبت)، doubt (شك)، guilty (مذنب)، innocent (بريء)، mystery (لغز)، put up with (يتحمل)، check out (يسيب الفندق).",
+ "vocab": [
+  {
+   "w": "put up with",
+   "ipa": "/pʊt ʌp wɪð/",
+   "pron": "بوت أَب وِذ",
+   "pos": "phrasal verb",
+   "ar": "يتحمل",
+   "ex": "We had to put up with noise all night.",
+   "ex_ar": "اضطرينا نتحمل الصوت الليلة كلها.",
+   "use": "put up with = يتحمل حاجة مزعجة، مش بمعنى الاحتمال الصحي.",
+   "ex2": "I cannot put up with this service any longer.",
+   "ex2_ar": "مابقدرش أتحمل الخدمة دي أكتر من كده.",
+   "rel": "tolerate (يتحمل) · accept (يقبل)"
+  },
+  {
+   "w": "check out",
+   "ipa": "/tʃek aʊt/",
+   "pron": "تشيك أوت",
+   "pos": "phrasal verb",
+   "ar": "يسيب الفندق / يتفرج على",
+   "ex": "We checked out at eleven and left our bags at reception.",
+   "ex_ar": "سيبنا الفندق الساعة حداشر وسبنا الشنط في الريسبشن.",
+   "use": "check out of a hotel = يسيب الأوضة رسميًا. check out something = يتفرج عليه.",
+   "ex2": "Check out the view from the top floor.",
+   "ex2_ar": "اتفرج على المنظر من الدور الأخير.",
+   "rel": "leave (يمشي) · look at (يبص على)",
+   "ant": "check in (يسجل الوصول)"
+  },
+  {
+   "w": "complaint",
+   "ipa": "/kəmˈpleɪnt/",
+   "pron": "كَمبلينت",
+   "pos": "noun",
+   "ar": "شكوى",
+   "ex": "We made a complaint about the dirty room.",
+   "ex_ar": "عملنا شكوى عن الأوضة الوسخة.",
+   "use": "make a complaint = يقدم شكوى. complain about الفعل.",
+   "ex2": "The hotel answered our complaint the next day.",
+   "ex2_ar": "الفندق رد على شكوتنا اليوم اللي بعده.",
+   "rel": "problem (مشكلة) · complain (يشكي)"
+  },
+  {
+   "w": "apologize",
+   "ipa": "/əˈpɑːlədʒaɪz/",
+   "pron": "أَبولَجَيز",
+   "pos": "verb",
+   "ar": "يعتذر",
+   "ex": "The manager apologized for the delay.",
+   "ex_ar": "المدير اعتذر عن التأخير.",
+   "use": "apologize to a person for something: apologize to me for the noise.",
+   "ex2": "He apologized and gave us a free night.",
+   "ex2_ar": "اعتذر وإدالنا ليلة ببلاش.",
+   "rel": "say sorry (يقول آسف) · apology (اعتذار)"
+  },
+  {
+   "w": "annoyed",
+   "ipa": "/əˈnɔɪd/",
+   "pron": "أَنويد",
+   "pos": "adjective",
+   "ar": "متضايق / منزعج",
+   "ex": "She was annoyed because nobody called her back.",
+   "ex_ar": "كانت متضايقة عشان محدش رد عليها.",
+   "use": "annoyed = متضايق من موقف. be annoyed with a person, at/about a thing.",
+   "ex2": "I am annoyed with the airline, not with you.",
+   "ex2_ar": "أنا متضايق من شركة الطيران، مش منك.",
+   "rel": "angry (غضبان) · annoyed (متضايق)",
+   "ant": "pleased (مبسوط)"
+  },
+  {
+   "w": "annoying",
+   "ipa": "/əˈnɔɪɪŋ/",
+   "pron": "أَنويينج",
+   "pos": "adjective",
+   "ar": "مزعج",
+   "ex": "The noise from the street was really annoying.",
+   "ex_ar": "الصوت من الشارع كان مزعج بجد.",
+   "use": "annoying = وصف الحاجة نفسها. annoyed = وصف الشخص.",
+   "ex2": "It is annoying when the wi-fi stops working.",
+   "ex2_ar": "مزعج لما الواي فاي يقطع.",
+   "rel": "irritating (مزعج) · annoying (مزعج)",
+   "ant": "pleasant (لطيف)"
+  },
+  {
+   "w": "disappointed",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "pron": "دِسَبوينتِد",
+   "pos": "adjective",
+   "ar": "محبط / مخيَّب",
+   "ex": "We were disappointed with the beach near the hotel.",
+   "ex_ar": "اتخيبنا من الشط اللي جنب الفندق.",
+   "use": "disappointed with/about something, disappointed in a person.",
+   "ex2": "I was disappointed that the tour was cancelled.",
+   "ex2_ar": "اتخيبت إن الرحلة اتلغت.",
+   "rel": "sad (زعلان) · unhappy (مش مبسوط)",
+   "ant": "pleased (مبسوط)"
+  },
+  {
+   "w": "disappointing",
+   "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+   "pron": "دِسَبوينتينج",
+   "pos": "adjective",
+   "ar": "مخيِّب للآمال",
+   "ex": "The food was disappointing for that price.",
+   "ex_ar": "الأكل كان مخيّب للسعر ده.",
+   "use": "disappointing = وصف الحاجة. disappointed = وصف إحساسك.",
+   "ex2": "It was a disappointing end to a good trip.",
+   "ex2_ar": "كانت نهاية مخيبة لرحلة حلوة.",
+   "rel": "bad (وحش) · poor (ضعيف)",
+   "ant": "excellent (ممتاز)"
+  },
+  {
+   "w": "embarrassing",
+   "ipa": "/ɪmˈbærəsɪŋ/",
+   "pron": "إمبارَسِنج",
+   "pos": "adjective",
+   "ar": "محرج",
+   "ex": "It was embarrassing when I forgot my passport.",
+   "ex_ar": "كان محرج لما نسيت جواز سفري.",
+   "use": "embarrassing = الموقف المحرج. embarrassed = إحساسك انت.",
+   "ex2": "Losing the key in front of everyone was embarrassing.",
+   "ex2_ar": "إني أضيّع المفتاح قدام الكل كان محرج.",
+   "rel": "uncomfortable (مش مريح) · awkward (محرج)",
+   "ant": "comfortable (مريح)"
+  },
+  {
+   "w": "frighten",
+   "ipa": "/ˈfraɪtn/",
+   "pron": "فرايتِن",
+   "pos": "verb",
+   "ar": "يخوّف",
+   "ex": "The noise outside frightened the children.",
+   "ex_ar": "الصوت اللي بره خوّف الأطفال.",
+   "use": "frighten = يخوّف حد. frightened = خايف. frightening = مخيف.",
+   "ex2": "The storm frightened everybody on the boat.",
+   "ex2_ar": "العاصفة خوّفت كل اللي في المركب.",
+   "rel": "scare (يخوّف) · fear (خوف)",
+   "ant": "calm (يهدي)"
+  },
+  {
+   "w": "frightened",
+   "ipa": "/ˈfraɪtnd/",
+   "pron": "فرايتِند",
+   "pos": "adjective",
+   "ar": "خايف",
+   "ex": "I was frightened when the lights went out.",
+   "ex_ar": "كنت خايف لما النور قطع.",
+   "use": "frightened of something: frightened of dogs. frightened by an event.",
+   "ex2": "She looked frightened after the flight.",
+   "ex2_ar": "كان شكلها خايفة بعد الطيارة.",
+   "rel": "scared (خايف) · afraid (خايف)",
+   "ant": "brave (شجاع)"
+  },
+  {
+   "w": "ignore",
+   "ipa": "/ɪɡˈnɔːr/",
+   "pron": "إجنور",
+   "pos": "verb",
+   "ar": "يتجاهل",
+   "ex": "They ignored my emails for a week.",
+   "ex_ar": "تجاهلوا إيميلاتي لمدة أسبوع.",
+   "use": "ignore = يتجاهل عن قصد، وده مش نفس forget.",
+   "ex2": "Do not ignore the warning on the ticket.",
+   "ex2_ar": "ماتتجاهلش التحذير اللي على التذكرة.",
+   "rel": "pay no attention (مايديش اهتمام) · notice (يلاحظ)",
+   "ant": "notice (يلاحظ)"
+  },
+  {
+   "w": "warning",
+   "ipa": "/ˈwɔːrnɪŋ/",
+   "pron": "وورنينج",
+   "pos": "noun",
+   "ar": "تحذير",
+   "ex": "There was a warning about strong wind at the port.",
+   "ex_ar": "كان في تحذير من ريح قوية في المينا.",
+   "use": "warning = تحذير قبل حاجة خطيرة. warn الفعل.",
+   "ex2": "The warning saved us from a long wait.",
+   "ex2_ar": "التحذير وفّر علينا انتظار طويل.",
+   "rel": "advice (نصيحة) · warn (يحذّر)"
+  },
+  {
+   "w": "loss",
+   "ipa": "/lɔːs/",
+   "pron": "لوس",
+   "pos": "noun",
+   "ar": "خسارة / فقدان",
+   "ex": "The loss of my bag ruined the first day.",
+   "ex_ar": "ضياع شنطتي بوّظ أول يوم.",
+   "use": "loss = خسارة أو فقدان. lose الفعل، lost الصفة.",
+   "ex2": "The company paid for the loss.",
+   "ex2_ar": "الشركة دفعت تعويض الخسارة.",
+   "rel": "damage (ضرر) · lose (يخسر)",
+   "ant": "gain (مكسب)"
+  },
+  {
+   "w": "mess",
+   "ipa": "/mes/",
+   "pron": "ميس",
+   "pos": "noun",
+   "ar": "فوضى / كركبة",
+   "ex": "The room was a mess when we arrived.",
+   "ex_ar": "الأوضة كانت فوضى لما وصلنا.",
+   "use": "in a mess = في فوضى. make a mess = يعمل فوضى.",
+   "ex2": "Sorry for the mess, we are moving today.",
+   "ex2_ar": "آسف على الفوضى، إحنا بننقل النهاردة.",
+   "rel": "chaos (فوضى) · tidy (مرتب)",
+   "ant": "order (نظام)"
+  },
+  {
+   "w": "pressure",
+   "ipa": "/ˈpreʃər/",
+   "pron": "بريشَر",
+   "pos": "noun",
+   "ar": "ضغط",
+   "ex": "There was pressure to book before the price went up.",
+   "ex_ar": "كان في ضغط إني أحجز قبل ما السعر يزيد.",
+   "use": "pressure = ضغط نفسي أو فيزيائي. under pressure = تحت ضغط.",
+   "ex2": "He works well under pressure.",
+   "ex2_ar": "هو بيشتغل كويس تحت الضغط.",
+   "rel": "stress (توتر) · force (قوة)"
+  },
+  {
+   "w": "pretend",
+   "ipa": "/prɪˈtend/",
+   "pron": "بريتِند",
+   "pos": "verb",
+   "ar": "يتظاهر",
+   "ex": "He pretended that he had not seen the sign.",
+   "ex_ar": "اتظاهر إنه ماشافش اللافتة.",
+   "use": "pretend + that / to do: pretend to be asleep.",
+   "ex2": "Do not pretend you forgot the booking.",
+   "ex2_ar": "ماتتظاهرش إنك نسيت الحجز.",
+   "rel": "act (يمثل) · fake (يزيّف)",
+   "ant": "admit (يعترف)"
+  },
+  {
+   "w": "prove",
+   "ipa": "/pruːv/",
+   "pron": "بروڤ",
+   "pos": "verb",
+   "ar": "يثبت",
+   "ex": "Can you prove that you paid for the room?",
+   "ex_ar": "تقدر تثبت إنك دفعت الأوضة؟",
+   "use": "prove = يثبت بمعلومة أو دليل. proof الاسم.",
+   "ex2": "The photo proved that the room was dirty.",
+   "ex2_ar": "الصورة أثبتت إن الأوضة كانت وسخة.",
+   "rel": "show (يوضّح) · proof (دليل)",
+   "ant": "deny (ينكر)"
+  },
+  {
+   "w": "doubt",
+   "ipa": "/daʊt/",
+   "pron": "داوت",
+   "pos": "noun / verb",
+   "ar": "شك",
+   "ex": "There is no doubt that the hotel was full.",
+   "ex_ar": "مافيش شك إن الفندق كان مليان.",
+   "use": "no doubt = بدون شك. doubt = يشك. I doubt it = أشك.",
+   "ex2": "I doubt we will get our money back.",
+   "ex2_ar": "أشك إننا هنرجع فلوسنا.",
+   "rel": "uncertainty (عدم تأكد) · sure (متأكد)",
+   "ant": "certainty (تأكد)"
+  },
+  {
+   "w": "guilty",
+   "ipa": "/ˈɡɪlti/",
+   "pron": "جيلتي",
+   "pos": "adjective",
+   "ar": "مذنب / حاسس بالذنب",
+   "ex": "The driver was guilty of dangerous driving.",
+   "ex_ar": "السواق كان مذنب بالسواقة الخطرة.",
+   "use": "guilty of a crime, أو feel guilty = حاسس بالذنب.",
+   "ex2": "I felt guilty about leaving so early.",
+   "ex2_ar": "حسيت بالذنب إني مشيت بدري كده.",
+   "rel": "responsible (مسؤول) · blame (لوم)",
+   "ant": "innocent (بريء)"
+  },
+  {
+   "w": "innocent",
+   "ipa": "/ˈɪnəsnt/",
+   "pron": "إنَسِنت",
+   "pos": "adjective",
+   "ar": "بريء",
+   "ex": "The hotel said the staff were innocent.",
+   "ex_ar": "الفندق قال إن الموظفين بريئين.",
+   "use": "innocent = بريء، عكسها guilty.",
+   "ex2": "Nobody was innocent in that argument.",
+   "ex2_ar": "محدش كان بريء في الخلاف ده.",
+   "rel": "not guilty (غير مذنب) · blameless (بلا لوم)",
+   "ant": "guilty (مذنب)"
+  },
+  {
+   "w": "mystery",
+   "ipa": "/ˈmɪstri/",
+   "pron": "ميستري",
+   "pos": "noun",
+   "ar": "لغز",
+   "ex": "It is a mystery how the bag disappeared.",
+   "ex_ar": "ده لغز إزاي الشنطة اختفت.",
+   "use": "mystery = حاجة مش مفهومة. mysterious = غامض.",
+   "ex2": "The missing key stayed a mystery for a week.",
+   "ex2_ar": "المفتاح الضايع فضل لغز أسبوع.",
+   "rel": "puzzle (لغز) · unknown (مجهول)"
+  }
+ ],
+ "grammar": {
+  "title": "Reported speech: say, tell and reported questions",
+  "ar": "لما تنقل كلام حد بتغيّر الزمن خطوة لورا: \"I am tired\" → He said he was tired. مع tell بنحدد الشخص: She told me she had booked. القواعد: present → past، will → would، can → could، past simple → past perfect. في الأسئلة بنشيل did ونحوّل السؤال لكلام عادي: \"Where is the port?\" → He asked where the port was. وبعد ask/tell مش بنستخدم did ولا علامة سؤال.",
+  "examples": [
+   [
+    "\"I am tired,\" he said. → He said he was tired.",
+    "\"أنا تعبان\" قال. → قال إنه كان تعبان."
+   ],
+   [
+    "She told me she had booked the room.",
+    "هي قالتلي إنها كانت حجزت الأوضة."
+   ],
+   [
+    "He asked where the port was.",
+    "سأل المينا فين."
+   ],
+   [
+    "They said the flight would leave at six.",
+    "قالوا إن الطيارة هتمشي الساعة ستة."
+   ],
+   [
+    "She asked me if I had my passport.",
+    "سألتني إذا كان معايا جواز سفري."
+   ],
+   [
+    "I told him not to ignore the warning.",
+    "قولتله مايتجاهلش التحذير."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He said me he was late.",
+    "He told me he was late.",
+    "مع say بنقول said that، ومع tell بنحدد الشخص."
+   ],
+   [
+    "She asked where was the hotel.",
+    "She asked where the hotel was.",
+    "في الكلام المنقول الترتيب عادي: فاعل + فعل."
+   ],
+   [
+    "He said he is tired.",
+    "He said he was tired.",
+    "بنرجع الزمن خطوة لورا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look annoyed. What happened at the hotel?",
+   "ar": "شكلك متضايق. حصل إيه في الفندق؟"
+  },
+  {
+   "spk": "B",
+   "text": "The room was a mess and the staff ignored my complaint.",
+   "ar": "الأوضة كانت فوضى والموظفين تجاهلوا شكوتي."
+  },
+  {
+   "spk": "A",
+   "text": "That is annoying. Did they apologize?",
+   "ar": "ده مزعج. اعتذروا؟"
+  },
+  {
+   "spk": "B",
+   "text": "The manager said he was sorry, but he told me the mess was not their fault.",
+   "ar": "المدير قال إنه آسف، بس قاللي إن الفوضى مش غلطتهم."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have proof?",
+   "ar": "معاك دليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I took photos. There is no doubt about it.",
+   "ar": "أيوه، صوّرت. مافيش شك في كده."
+  },
+  {
+   "spk": "A",
+   "text": "So you can prove it. Are you going to complain?",
+   "ar": "يعني تقدر تثبتها. هتقدم شكوى؟"
+  },
+  {
+   "spk": "B",
+   "text": "I am. I will not put up with it, even if I have to wait.",
+   "ar": "أيوه. مش هتحمل ده، حتى لو اضطررت أستنى."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She said she ___ tired.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "why": "الكلام المنقول: is → was."
+  },
+  {
+   "type": "mcq",
+   "q": "He told ___ he had booked the room.",
+   "options": [
+    "me",
+    "to me",
+    "my",
+    "I"
+   ],
+   "answer": 0,
+   "why": "tell + شخص من غير to."
+  },
+  {
+   "type": "mcq",
+   "q": "They asked where the port ___.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "why": "سؤال منقول: ترتيب عادي وزمن متأخر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to accept something annoying without complaining\"?",
+   "options": [
+    "put up with",
+    "check out",
+    "set off",
+    "get around"
+   ],
+   "answer": 0,
+   "why": "put up with = يتحمل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loss\" mean?",
+   "options": [
+    "محرج",
+    "يسيب الفندق / يتفرج على",
+    "خسارة / فقدان",
+    "مذنب / حاسس بالذنب"
+   ],
+   "answer": 2,
+   "why": "loss = خسارة / فقدان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pretend\" mean?",
+   "options": [
+    "يتظاهر",
+    "محرج",
+    "يثبت",
+    "فوضى / كركبة"
+   ],
+   "answer": 0,
+   "why": "pretend = يتظاهر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mystery\" mean?",
+   "options": [
+    "خسارة / فقدان",
+    "محبط / مخيَّب",
+    "لغز",
+    "متضايق / منزعج"
+   ],
+   "answer": 2,
+   "why": "mystery = لغز"
+  },
+  {
+   "type": "fill",
+   "q": "We had to ___ up with noise all night.",
+   "answers": [
+    "put"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: put"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ out at eleven and left our bags at reception.",
+   "answers": [
+    "checked"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: checked"
+  },
+  {
+   "type": "fill",
+   "q": "We made a ___ about the dirty room.",
+   "answers": [
+    "complaint"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: complaint"
+  },
+  {
+   "type": "fill",
+   "q": "The manager ___ for the delay.",
+   "answers": [
+    "apologized"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: apologized"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word describes a situation that makes you feel uncomfortable in front of people?",
+   "options": [
+    "embarrassing",
+    "disappointing",
+    "annoying",
+    "frightening"
+   ],
+   "answer": 0,
+   "why": "embarrassing = محرج."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"warning\" mean?",
+   "options": [
+    "بريء",
+    "مزعج",
+    "تحذير",
+    "يعتذر"
+   ],
+   "answer": 2,
+   "why": "warning = تحذير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"put up with\" mean?",
+   "options": [
+    "شكوى",
+    "لغز",
+    "شك",
+    "يتحمل"
+   ],
+   "answer": 3,
+   "why": "put up with = يتحمل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"complaint\" mean?",
+   "options": [
+    "متضايق / منزعج",
+    "شك",
+    "يتحمل",
+    "شكوى"
+   ],
+   "answer": 3,
+   "why": "complaint = شكوى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"embarrassing\" mean?",
+   "options": [
+    "يعتذر",
+    "متضايق / منزعج",
+    "لغز",
+    "محرج"
+   ],
+   "answer": 3,
+   "why": "embarrassing = محرج"
+  }
+ ]
+}

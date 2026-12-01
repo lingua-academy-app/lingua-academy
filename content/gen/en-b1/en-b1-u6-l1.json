@@ -1,0 +1,560 @@
+{
+ "id": "en-b1-u6-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 6,
+ "unit_title": "Travel and places",
+ "order": 1,
+ "title": "Getting there: travel words and the past perfect",
+ "goal": "Describe a journey with the past perfect, and use the unit travel words.",
+ "explain_ar": "الدرس ده بيعلمك تحكي رحلة بترتيبها الصح: الماضي التام (had + التصريف التالت) للحاجة اللي حصلت الأول، والماضي البسيط للحاجة اللي بعدها. When we arrived, the ship had already left. وكلمات السفر: accommodation (مكان إقامة)، arrival (وصول)، departure (مغادرة)، destination (وجهة)، currency (عملة)، exchange (يصرف)، explore (يستكشف)، expedition (رحلة استكشافية)، border (حدود)، port (مينا)، package (باكدج)، remote (بعيد)، sight (منظر)، path (درب)، hire (يستأجر)، queue (طابور)، announcement (إعلان)، attraction (معلم)، entrance (مدخل)، set off (يبدأ الرحلة)، get around (يتنقل).",
+ "vocab": [
+  {
+   "w": "get around",
+   "ipa": "/ɡet əˈraʊnd/",
+   "pron": "جِت أَراوند",
+   "pos": "phrasal verb",
+   "ar": "يتنقل",
+   "ex": "It is easy to get around the city by metro.",
+   "ex_ar": "سهل تتنقل في المدينة بالمترو.",
+   "use": "get around = يتنقل في مكان. get around to = يلاقي وقت لحاجة.",
+   "ex2": "We got around the island on bikes.",
+   "ex2_ar": "اتنقلنا في الجزيرة بالعجل.",
+   "rel": "travel (يسافر) · move (يتحرك)"
+  },
+  {
+   "w": "accommodation",
+   "ipa": "/əˌkɑːməˈdeɪʃn/",
+   "pron": "أكامَدِيشِن",
+   "pos": "noun",
+   "ar": "مكان إقامة",
+   "ex": "The accommodation was cheap but very clean.",
+   "ex_ar": "مكان الإقامة كان رخيص بس نضيف جدًا.",
+   "use": "accommodation غير معدودة في البريطاني، فمابنقولش accommodations.",
+   "ex2": "We booked the accommodation before the flights.",
+   "ex2_ar": "حجزنا مكان الإقامة قبل الطيران.",
+   "rel": "hotel (فندق) · housing (سكن)"
+  },
+  {
+   "w": "arrival",
+   "ipa": "/əˈraɪvl/",
+   "pron": "أَرايڤَل",
+   "pos": "noun",
+   "ar": "وصول",
+   "ex": "Our arrival was late because of the weather.",
+   "ex_ar": "وصولنا كان متأخر بسبب الجو.",
+   "use": "arrival = لحظة الوصول، والفعل arrive + at/in.",
+   "ex2": "Please tell the hotel your arrival time.",
+   "ex2_ar": "قول للفندق وقت وصولك لو سمحت.",
+   "rel": "arrive (يوصل) · departure (مغادرة)",
+   "ant": "departure (مغادرة)"
+  },
+  {
+   "w": "departure",
+   "ipa": "/dɪˈpɑːrtʃər/",
+   "pron": "دِپارچَر",
+   "pos": "noun",
+   "ar": "مغادرة",
+   "ex": "The departure was delayed by two hours.",
+   "ex_ar": "المغادرة اتأخرت ساعتين.",
+   "use": "departure lounge = صالة المغادرة في المطار.",
+   "ex2": "Check the departure time before you leave.",
+   "ex2_ar": "اتأكد من وقت المغادرة قبل ما تمشي.",
+   "rel": "leave (يمشي) · arrival (وصول)",
+   "ant": "arrival (وصول)"
+  },
+  {
+   "w": "destination",
+   "ipa": "/ˌdestɪˈneɪʃn/",
+   "pron": "ديستِنِيشِن",
+   "pos": "noun",
+   "ar": "الوجهة / مكان الوصول",
+   "ex": "Our destination was a small town by the sea.",
+   "ex_ar": "وجهتنا كانت بلدة صغيرة جنب البحر.",
+   "use": "destination = آخر مكان بتروحه، مش الطريق.",
+   "ex2": "What is your final destination?",
+   "ex2_ar": "إيه وجهتك الأخيرة؟",
+   "rel": "arrival (وصول) · journey (رحلة)"
+  },
+  {
+   "w": "currency",
+   "ipa": "/ˈkɜːrənsi/",
+   "pron": "كَرِنسي",
+   "pos": "noun",
+   "ar": "عملة",
+   "ex": "The local currency is much cheaper than the dollar.",
+   "ex_ar": "العملة المحلية أرخص بكتير من الدولار.",
+   "use": "foreign currency = عملة أجنبية. currency مالهاش جمع شائع.",
+   "ex2": "You can change currency at the airport.",
+   "ex2_ar": "تقدر تصرف عملة في المطار.",
+   "rel": "money (فلوس) · exchange (صرف)"
+  },
+  {
+   "w": "exchange",
+   "ipa": "/ɪksˈtʃeɪndʒ/",
+   "pron": "إكسچينج",
+   "pos": "verb / noun",
+   "ar": "يصرف / تبادل",
+   "ex": "We exchanged money at the bank, not at the hotel.",
+   "ex_ar": "صرفنا الفلوس في البنك، مش في الفندق.",
+   "use": "exchange rate = سعر الصرف. exchange money = يصرف فلوس.",
+   "ex2": "The exchange rate was better in town.",
+   "ex2_ar": "سعر الصرف كان أحسن في البلد.",
+   "rel": "change (يغيّر) · currency (عملة)"
+  },
+  {
+   "w": "explore",
+   "ipa": "/ɪkˈsplɔːr/",
+   "pron": "إكسبلور",
+   "pos": "verb",
+   "ar": "يستكشف",
+   "ex": "We spent the morning exploring the old streets.",
+   "ex_ar": "قضينا الصبح بنستكشف الشوارع القديمة.",
+   "use": "explore = تستكشف مكان أو فكرة. الاسم exploration.",
+   "ex2": "I want to explore the north of the country.",
+   "ex2_ar": "عايز أستكشف شمال البلد.",
+   "rel": "discover (يكتشف) · look around (يتفرج)"
+  },
+  {
+   "w": "expedition",
+   "ipa": "/ˌekspəˈdɪʃn/",
+   "pron": "إكسبِدِيشِن",
+   "pos": "noun",
+   "ar": "رحلة استكشافية",
+   "ex": "They joined an expedition to the desert.",
+   "ex_ar": "انضموا لرحلة استكشافية للصحرا.",
+   "use": "expedition = رحلة منظمة لغرض علمي أو مغامرة.",
+   "ex2": "The expedition lasted three weeks.",
+   "ex2_ar": "الرحلة الاستكشافية استمرت تلات أسابيع.",
+   "rel": "trip (رحلة) · journey (سفر)"
+  },
+  {
+   "w": "border",
+   "ipa": "/ˈbɔːrdər/",
+   "pron": "بوردَر",
+   "pos": "noun",
+   "ar": "حدود",
+   "ex": "We crossed the border at night.",
+   "ex_ar": "عدّينا الحدود بالليل.",
+   "use": "border بين بلدين. cross the border = يعدي الحدود.",
+   "ex2": "The border was closed for two days.",
+   "ex2_ar": "الحدود كانت مقفولة يومين.",
+   "rel": "line (خط) · country (بلد)"
+  },
+  {
+   "w": "port",
+   "ipa": "/pɔːrt/",
+   "pron": "بورت",
+   "pos": "noun",
+   "ar": "مينا",
+   "ex": "The ship stayed in the port for a day.",
+   "ex_ar": "السفينة قعدت في المينا يوم.",
+   "use": "port = مينا للسفن، وairport للمراتب الجوية.",
+   "ex2": "Alexandria is a big port.",
+   "ex2_ar": "إسكندرية مينا كبير.",
+   "rel": "airport (مطار) · ship (سفينة)"
+  },
+  {
+   "w": "package",
+   "ipa": "/ˈpækɪdʒ/",
+   "pron": "باكِج",
+   "pos": "noun",
+   "ar": "باكدج / طرد",
+   "ex": "The travel package included the hotel and the flights.",
+   "ex_ar": "الباكدج كان فيه الفندق والطيران.",
+   "use": "package holiday = رحلة بسعر واحد شامل. package كمان = طرد.",
+   "ex2": "A package arrived for you this morning.",
+   "ex2_ar": "وصل طرد ليك الصبح.",
+   "rel": "parcel (طرد) · offer (عرض)"
+  },
+  {
+   "w": "remote",
+   "ipa": "/rɪˈmoʊt/",
+   "pron": "رِموت",
+   "pos": "adjective",
+   "ar": "بعيد / نائي",
+   "ex": "They live in a remote village in the mountains.",
+   "ex_ar": "عايشين في قرية نائية في الجبال.",
+   "use": "remote = بعيد عن المدن. remote control = ريموت.",
+   "ex2": "The remote beach had no shops.",
+   "ex2_ar": "الشط البعيد ماكانش فيه محلات.",
+   "rel": "far (بعيد) · quiet (هادي)",
+   "ant": "central (مركزي)"
+  },
+  {
+   "w": "sight",
+   "ipa": "/saɪt/",
+   "pron": "سايت",
+   "pos": "noun",
+   "ar": "منظر / بصر",
+   "ex": "The old bridge is a beautiful sight at night.",
+   "ex_ar": "الكوبري القديم منظر جميل بالليل.",
+   "use": "sight = منظر أو حاسة البصر. sightseeing = زيارة المعالم.",
+   "ex2": "We went sightseeing on the first day.",
+   "ex2_ar": "رُحنا نتفرج على المعالم أول يوم.",
+   "rel": "view (منظر) · see (يشوف)"
+  },
+  {
+   "w": "path",
+   "ipa": "/pæθ/",
+   "pron": "باث",
+   "pos": "noun",
+   "ar": "درب / ممر",
+   "ex": "A narrow path led to the beach.",
+   "ex_ar": "درب ضيق كان بيوصل للشط.",
+   "use": "path = درب للمشي. في المجاز: career path = مسار مهني.",
+   "ex2": "Follow the path until you reach the river.",
+   "ex2_ar": "امشي في الدرب لحد ما توصل النهر.",
+   "rel": "road (طريق) · way (اتجاه)"
+  },
+  {
+   "w": "hire",
+   "ipa": "/ˈhaɪər/",
+   "pron": "هايَر",
+   "pos": "verb",
+   "ar": "يستأجر",
+   "ex": "We hired a car for three days.",
+   "ex_ar": "أجرنا عربية تلات أيام.",
+   "use": "hire في البريطاني = يستأجر، وrent في الأمريكي.",
+   "ex2": "You can hire bikes near the station.",
+   "ex2_ar": "تقدر تأجر عجل جنب المحطة.",
+   "rel": "rent (يستأجر) · borrow (يستلف)"
+  },
+  {
+   "w": "queue",
+   "ipa": "/kjuː/",
+   "pron": "كيو",
+   "pos": "noun",
+   "ar": "طابور",
+   "ex": "There was a long queue at the ticket office.",
+   "ex_ar": "كان في طابور طويل عند شباك التذاكر.",
+   "use": "queue في البريطاني، line في الأمريكي. stand in a queue.",
+   "ex2": "We waited in the queue for half an hour.",
+   "ex2_ar": "استنينا في الطابور نص ساعة.",
+   "rel": "line (طابور) · wait (ينتظر)"
+  },
+  {
+   "w": "announcement",
+   "ipa": "/əˈnaʊnsmənt/",
+   "pron": "أَناونسمَنت",
+   "pos": "noun",
+   "ar": "إعلان",
+   "ex": "The announcement said the flight was boarding.",
+   "ex_ar": "الإعلان قال إن الطيارة بتركب.",
+   "use": "announcement = إعلان رسمي في مكان عام. announce الفعل.",
+   "ex2": "Did you hear the announcement?",
+   "ex2_ar": "سمعت الإعلان؟",
+   "rel": "message (رسالة) · announce (يعلن)"
+  },
+  {
+   "w": "attraction",
+   "ipa": "/əˈtrækʃn/",
+   "pron": "أَتراكشِن",
+   "pos": "noun",
+   "ar": "معلم جذاب / جذب",
+   "ex": "The museum is the main attraction in the city.",
+   "ex_ar": "المتحف هو أهم معلم في المدينة.",
+   "use": "tourist attraction = معلم سياحي. attraction كمان = انجذاب.",
+   "ex2": "There are many attractions near the port.",
+   "ex2_ar": "في معالم كتير جنب المينا.",
+   "rel": "sight (منظر) · attract (يجذب)"
+  },
+  {
+   "w": "entrance",
+   "ipa": "/ˈentrəns/",
+   "pron": "إنترَنس",
+   "pos": "noun",
+   "ar": "مدخل",
+   "ex": "We met at the entrance of the hotel.",
+   "ex_ar": "اتقابلنا عند مدخل الفندق.",
+   "use": "entrance = مدخل، وعكسها exit.",
+   "ex2": "The entrance fee is five dollars.",
+   "ex2_ar": "رسوم الدخول خمسة دولار.",
+   "rel": "door (باب) · exit (مخرج)",
+   "ant": "exit (مخرج)"
+  },
+  {
+   "w": "set off",
+   "ipa": "/set ɔːf/",
+   "pron": "سِت أوف",
+   "pos": "phrasal verb",
+   "ar": "يبدأ الرحلة",
+   "ex": "We set off early to avoid the traffic.",
+   "ex_ar": "اتحركنا بدري عشان نتجنب الزحمة.",
+   "use": "set off = يبدأ السفر. set out نفس المعنى.",
+   "ex2": "They set off before sunrise.",
+   "ex2_ar": "اتحركوا قبل الشروق.",
+   "rel": "leave (يمشي) · start (يبدأ)",
+   "ant": "arrive (يوصل)"
+  }
+ ],
+ "grammar": {
+  "title": "Past perfect: had + past participle",
+  "ar": "الماضي التام (past perfect) بيتكون من had + التصريف التالت، وبيحكي عن حاجة خلصت قبل حاجة تانية في الماضي: When we arrived, the train had already left. يعني القطر مشي الأول، وبعدين إحنا وصلنا. بنستخدمه مع before / after / already / just / never: She had never flown before that day. النفي: hadn't + التصريف التالت. السؤال: Had you booked before you travelled? الفرق عن الماضي البسيط: البسيط بيحكي بالترتيب، والماضي التام بيرجع خطوة لورا.",
+  "examples": [
+   [
+    "When we arrived, the train had already left.",
+    "لما وصلنا، القطر كان مشي خلاص."
+   ],
+   [
+    "She had never flown before that day.",
+    "هي عمرها ما ركبت طيارة قبل اليوم ده."
+   ],
+   [
+    "We had booked the hotel before we left.",
+    "كنا حجزنا الفندق قبل ما نمشي."
+   ],
+   [
+    "He hadn't eaten, so he was very hungry.",
+    "هو ماكانش أكل، فعشان كده كان جعان جدًا."
+   ],
+   [
+    "Had you seen the sea before that trip?",
+    "كنت شفت البحر قبل الرحلة دي؟"
+   ],
+   [
+    "After they had crossed the border, they called home.",
+    "بعد ما عدّوا الحدود، اتصلوا بالبيت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "When we arrived, the train already left.",
+    "When we arrived, the train had already left.",
+    "الحدث الأسبق بياخد had + التصريف التالت."
+   ],
+   [
+    "She had went to the port.",
+    "She had gone to the port.",
+    "التصريف التالت من go هو gone."
+   ],
+   [
+    "I had saw it before.",
+    "I had seen it before.",
+    "التصريف التالت من see هو seen."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How was the trip? Did everything go as planned?",
+   "ar": "الرحلة كانت عاملة إيه؟ كل حاجة مشيت زي الخطة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Almost. When we got to the port, the ship had already left.",
+   "ar": "تقريبًا. لما وصلنا المينا، السفينة كانت مشيت خلاص."
+  },
+  {
+   "spk": "A",
+   "text": "Oh no. What did you do?",
+   "ar": "يا نهار. عملتوا إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "We had booked accommodation near the border, so we set off by car instead.",
+   "ar": "كنا حاجزين مكان إقامة جنب الحدود، فاتحركنا بالعربية بدل كده."
+  },
+  {
+   "spk": "A",
+   "text": "Was the drive difficult?",
+   "ar": "السواقة كانت صعبة؟"
+  },
+  {
+   "spk": "B",
+   "text": "A bit. We had not checked the currency exchange, so we paid too much at a remote petrol station.",
+   "ar": "شوية. ماكانش صرفنا العملة، فدفعنا كتير في محطة بنزين بعيدة."
+  },
+  {
+   "spk": "A",
+   "text": "And the destination? Was it worth it?",
+   "ar": "والوجهة؟ كانت تستاهل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The old path to the beach was the best sight of the whole expedition.",
+   "ar": "أيوه. الدرب القديم للشط كان أحلى منظر في الرحلة كلها."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "When we arrived, the film ___ already started.",
+   "options": [
+    "had",
+    "has",
+    "was",
+    "did"
+   ],
+   "answer": 0,
+   "why": "حدث أسبق في الماضي = had + التصريف التالت."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ never seen the sea before that day.",
+   "options": [
+    "had",
+    "has",
+    "was",
+    "did"
+   ],
+   "answer": 0,
+   "why": "never + had في حكاية ماضية."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ the hotel before they travelled.",
+   "options": [
+    "had booked",
+    "have booked",
+    "book",
+    "were booking"
+   ],
+   "answer": 0,
+   "why": "الحجز حصل قبل السفر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the place you are travelling to\"?",
+   "options": [
+    "destination",
+    "currency",
+    "queue",
+    "entrance"
+   ],
+   "answer": 0,
+   "why": "destination = الوجهة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"destination\" mean?",
+   "options": [
+    "الوجهة / مكان الوصول",
+    "يبدأ الرحلة",
+    "مكان إقامة",
+    "طابور"
+   ],
+   "answer": 0,
+   "why": "destination = الوجهة / مكان الوصول"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sight\" mean?",
+   "options": [
+    "يستأجر",
+    "معلم جذاب / جذب",
+    "منظر / بصر",
+    "حدود"
+   ],
+   "answer": 2,
+   "why": "sight = منظر / بصر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"expedition\" mean?",
+   "options": [
+    "مينا",
+    "يستأجر",
+    "حدود",
+    "رحلة استكشافية"
+   ],
+   "answer": 3,
+   "why": "expedition = رحلة استكشافية"
+  },
+  {
+   "type": "fill",
+   "q": "It is easy to ___ around the city by metro.",
+   "answers": [
+    "get"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: get"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was cheap but very clean.",
+   "answers": [
+    "accommodation"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: accommodation"
+  },
+  {
+   "type": "fill",
+   "q": "Our ___ was late because of the weather.",
+   "answers": [
+    "arrival"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: arrival"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was delayed by two hours.",
+   "answers": [
+    "departure"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: departure"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"to rent a car for a short time\"?",
+   "options": [
+    "hire",
+    "queue",
+    "explore",
+    "exchange"
+   ],
+   "answer": 0,
+   "why": "hire = يستأجر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"attraction\" mean?",
+   "options": [
+    "درب / ممر",
+    "معلم جذاب / جذب",
+    "يتنقل",
+    "عملة"
+   ],
+   "answer": 1,
+   "why": "attraction = معلم جذاب / جذب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"package\" mean?",
+   "options": [
+    "يستأجر",
+    "باكدج / طرد",
+    "مدخل",
+    "منظر / بصر"
+   ],
+   "answer": 1,
+   "why": "package = باكدج / طرد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"explore\" mean?",
+   "options": [
+    "يتنقل",
+    "عملة",
+    "يستكشف",
+    "مغادرة"
+   ],
+   "answer": 2,
+   "why": "explore = يستكشف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"currency\" mean?",
+   "options": [
+    "عملة",
+    "يستكشف",
+    "يستأجر",
+    "معلم جذاب / جذب"
+   ],
+   "answer": 0,
+   "why": "currency = عملة"
+  }
+ ]
+}
