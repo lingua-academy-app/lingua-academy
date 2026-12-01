@@ -10,61 +10,6 @@
  "explain_ar": "اختبار الوحدة التاسعة. بيراجع: الشرط الأول (if + مضارع، will + فعل)، unless (= if not)، when، والتوقعات بـ will / won't و probably. وكلمات التكنولوجيا والتواصل. راجع: مبنستخدمش will بعد if / when / unless.",
  "vocab": [
   {
-   "w": "notification",
-   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
-   "ar": "إشعار",
-   "pron": "نوتيفيكيشن",
-   "pos": "noun",
-   "ex": "Turn off notifications when you study.",
-   "ex_ar": "اقفل الإشعارات لما تذاكر.",
-   "rel": "alert (تنبيه) · silence (سكوت)",
-   "use": "turn notifications off."
-  },
-  {
-   "w": "attachment",
-   "ipa": "/əˈtætʃmənt/",
-   "ar": "مرفق",
-   "pron": "أتاتشمِنت",
-   "pos": "noun",
-   "ex": "The attachment is too big to send by email.",
-   "ex_ar": "المرفق كبير أوي على الإيميل.",
-   "rel": "file (ملف) · link (رابط)",
-   "use": "open an attachment."
-  },
-  {
-   "w": "subscription",
-   "ipa": "/səbˈskrɪpʃn/",
-   "ar": "اشتراك",
-   "pron": "سَبسكريپشِن",
-   "pos": "noun",
-   "ex": "I cancelled my subscription to save money.",
-   "ex_ar": "لغيت اشتراكي عشان أوفر فلوس.",
-   "rel": "payment (دفع) · free (مجاني)",
-   "use": "cancel a subscription."
-  },
-  {
-   "w": "log in",
-   "ipa": "/ˌlɒɡ ˈɪn/",
-   "ar": "يسجل دخول",
-   "pron": "لوج إن",
-   "pos": "verb",
-   "ex": "Log in again if the page closes.",
-   "ex_ar": "سجل دخول تاني لو الصفحة قفلت.",
-   "rel": "log out (يخرج) · sign up (يسجل جديد)",
-   "use": "log in to + الموقع."
-  },
-  {
-   "w": "privacy",
-   "ipa": "/ˈprɪvəsi/",
-   "ar": "خصوصية",
-   "pron": "پريڤَسي",
-   "pos": "noun",
-   "ex": "Privacy is important when you post photos.",
-   "ex_ar": "الخصوصية مهمة لما تنشر صور.",
-   "rel": "security (أمان) · public (عام)",
-   "use": "privacy settings."
-  },
-  {
    "w": "video call",
    "ipa": "/ˈvɪdiəʊ kɔːl/",
    "ar": "مكالمة فيديو",
@@ -73,7 +18,9 @@
    "ex": "We will have a video call at seven.",
    "ex_ar": "عندنا مكالمة فيديو الساعة سبعة.",
    "rel": "phone call (مكالمة صوت) · message (رسالة)",
-   "use": "on a video call."
+   "use": "on a video call.",
+   "ex2": "We had a video call with the team.",
+   "ex2_ar": "عملنا مكالمة فيديو مع الفريق."
   },
   {
    "w": "device",
@@ -84,7 +31,35 @@
    "ex": "This device needs a charger every day.",
    "ex_ar": "الجهاز ده محتاج شاحن كل يوم.",
    "rel": "machine (ماكينة) · app (تطبيق)",
-   "use": "mobile devices."
+   "use": "mobile devices.",
+   "ex2": "This device needs a new battery.",
+   "ex2_ar": "الجهاز ده محتاج بطارية جديدة."
+  },
+  {
+   "w": "attachment",
+   "ipa": "/əˈtætʃmənt/",
+   "ar": "مرفق",
+   "pron": "أتاتشمِنت",
+   "pos": "noun",
+   "ex": "The attachment is too big to send by email.",
+   "ex_ar": "المرفق كبير أوي على الإيميل.",
+   "rel": "file (ملف) · link (رابط)",
+   "use": "open an attachment.",
+   "ex2": "Open the attachment I sent.",
+   "ex2_ar": "افتح المرفق اللي بعتّه."
+  },
+  {
+   "w": "privacy",
+   "ipa": "/ˈprɪvəsi/",
+   "ar": "خصوصية",
+   "pron": "پريڤَسي",
+   "pos": "noun",
+   "ex": "Privacy is important when you post photos.",
+   "ex_ar": "الخصوصية مهمة لما تنشر صور.",
+   "rel": "security (أمان) · public (عام)",
+   "use": "privacy settings.",
+   "ex2": "Check your privacy settings.",
+   "ex2_ar": "راجع إعدادات الخصوصية."
   },
   {
    "w": "efficient",
@@ -95,7 +70,48 @@
    "ex": "New phones are more efficient and use less battery.",
    "ex_ar": "الموبايلات الجديدة أكتر كفاءة وبتاخد بطارية أقل.",
    "rel": "fast (سريع) · wasteful (مسرف)",
-   "use": "an efficient device."
+   "use": "an efficient device.",
+   "ex2": "This new heater is more efficient.",
+   "ex2_ar": "السخان الجديد أكتر كفاءة."
+  },
+  {
+   "w": "notification",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "ar": "إشعار",
+   "pron": "نوتيفيكيشن",
+   "pos": "noun",
+   "ex": "Turn off notifications when you study.",
+   "ex_ar": "اقفل الإشعارات لما تذاكر.",
+   "rel": "alert (تنبيه) · silence (سكوت)",
+   "use": "turn notifications off.",
+   "ex2": "I got a notification about the lesson.",
+   "ex2_ar": "وصلني إشعار عن الدرس."
+  },
+  {
+   "w": "subscription",
+   "ipa": "/səbˈskrɪpʃn/",
+   "ar": "اشتراك",
+   "pron": "سَبسكريپشِن",
+   "pos": "noun",
+   "ex": "I cancelled my subscription to save money.",
+   "ex_ar": "لغيت اشتراكي عشان أوفر فلوس.",
+   "rel": "payment (دفع) · free (مجاني)",
+   "use": "cancel a subscription.",
+   "ex2": "My subscription ends next month.",
+   "ex2_ar": "اشتراكي بينتهي الشهر الجاي."
+  },
+  {
+   "w": "log in",
+   "ipa": "/ˌlɒɡ ˈɪn/",
+   "ar": "يسجل دخول",
+   "pron": "لوج إن",
+   "pos": "verb",
+   "ex": "Log in again if the page closes.",
+   "ex_ar": "سجل دخول تاني لو الصفحة قفلت.",
+   "rel": "log out (يخرج) · sign up (يسجل جديد)",
+   "use": "log in to + الموقع.",
+   "ex2": "Log in with your email.",
+   "ex2_ar": "سجّل دخول بإيميلك."
   }
  ],
  "grammar": {

@@ -2,7 +2,7 @@
 // Items and answers are generated and graded on the server. Writing and speaking are graded by Gemini (labeled as AI grading).
 import crypto from 'node:crypto'; import fs from 'node:fs';
 import { LANGS, LNAME_EN } from './langs.mjs';
-export const SKILL_PASS = 60, OVERALL_PASS = 70, SKILLS = ['grammar_vocab', 'reading', 'listening', 'writing', 'speaking'];
+export const SKILL_PASS = 80, OVERALL_PASS = 80, SKILLS = ['grammar_vocab', 'reading', 'listening', 'writing', 'speaking'];
 const norm = s => { let t = String(s ?? '').toLowerCase().normalize('NFC').replace(/[.,!?;:"“”'’`´]/g, m => m === "'" || m === '’' ? "'" : '').replace(/\s+/g, ' ').trim(); if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(t)) t = t.replace(/[。、！？「」・，．\s]/g, ''); return t; };
 const shuffle = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = (a, n, rnd) => shuffle(a, rnd).slice(0, n);

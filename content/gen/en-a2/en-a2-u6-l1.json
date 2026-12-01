@@ -10,17 +10,6 @@
  "explain_ar": "عشان تقارن حاجتين: الصفة القصيرة بتاخد er + than (Cairo is bigger than Alexandria)، والصفة الطويلة بتاخد more + الصفة (The city is more expensive than the village). ولو الصفة منتهية بـ y بنقلبها i (noisy → noisier، easy → easier). وفي صفات شاذة: good → better، bad → worse، far → further. وبنستخدم much أو a lot للتأكيد: Cairo is much bigger than my town. وكلمات المكان: city، countryside (الريف)، village (قرية)، suburb (ضاحية)، downtown (وسط البلد)، neighbourhood (الحي)، skyscraper (ناطحة سحاب)، pollution (تلوث)، noisy، peaceful (هادي)، convenient (مريح/قريب من كل حاجة).",
  "vocab": [
   {
-   "w": "countryside",
-   "ipa": "/ˈkʌntrisaɪd/",
-   "ar": "الريف",
-   "pron": "كانتري سايد",
-   "pos": "noun",
-   "ex": "Life in the countryside is slower and quieter.",
-   "ex_ar": "الحياة في الريف أبطأ وأهدى.",
-   "rel": "city (عكس) · village (جزء منه)",
-   "use": "in the countryside = في الريف. غير معدود."
-  },
-  {
    "w": "village",
    "ipa": "/ˈvɪlɪdʒ/",
    "ar": "قرية",
@@ -29,106 +18,10 @@
    "ex": "My grandparents live in a small village near the Nile.",
    "ex_ar": "جدي وجدتي عايشين في قرية صغيرة جنب النيل.",
    "rel": "town (أكبر) · city (أكبر)",
-   "use": "الجمع villages."
-  },
-  {
-   "w": "pollution",
-   "ipa": "/pəˈluːʃn/",
-   "ar": "تلوث",
-   "pron": "بَلوشِن",
-   "pos": "noun",
-   "ex": "There is a lot of pollution in big cities.",
-   "ex_ar": "في تلوث كتير في المدن الكبيرة.",
-   "rel": "clean air (عكس) · noise (مرتبط)",
-   "use": "غير معدود: air pollution / a lot of pollution."
-  },
-  {
-   "w": "noisy",
-   "ipa": "/ˈnɔɪzi/",
-   "ar": "صوته عالي / مزعج",
-   "pron": "نويزي",
-   "pos": "adjective",
-   "ex": "Our street is noisier than I expected.",
-   "ex_ar": "شارعنا صوته أعلى مما توقعت.",
-   "rel": "quiet (عكس) · loud (مرادف قريب)",
-   "use": "مقارنة: noisier. الاسم noise."
-  },
-  {
-   "w": "skyscraper",
-   "ipa": "/ˈskaɪskreɪpə/",
-   "ar": "ناطحة سحاب",
-   "pron": "سكاي سكريپَه",
-   "pos": "noun",
-   "ex": "New skyscrapers are changing the city centre.",
-   "ex_ar": "نواطح سحاب جديدة بتغيّر وسط المدينة.",
-   "rel": "building (أعم) · village house (عكس)",
-   "use": "الجمع skyscrapers."
-  },
-  {
-   "w": "facility",
-   "ipa": "/fəˈsɪləti/",
-   "ar": "مرفق / تسهيل",
-   "pron": "فَسيلِتي",
-   "pos": "noun",
-   "ex": "The area has good facilities: a library, a pool and a park.",
-   "ex_ar": "المنطقة فيها مرافق حلوة: مكتبة وحمام سباحة وحديقة.",
-   "rel": "service (مرادف قريب) · nothing available (عكس)",
-   "use": "الجمع facilities (أكتر شيوعاً). sports facilities."
-  },
-  {
-   "w": "neighbourhood",
-   "ipa": "/ˈneɪbəhʊd/",
-   "ar": "الحي",
-   "pron": "نيبَهود",
-   "pos": "noun",
-   "ex": "Our neighbourhood is safe and friendly.",
-   "ex_ar": "حينا آمن وودود.",
-   "rel": "area (مرادف) · district (مرادف رسمي)",
-   "use": "in my neighbourhood. الأمريكية neighbourhood."
-  },
-  {
-   "w": "suburb",
-   "ipa": "/ˈsʌbɜːb/",
-   "ar": "ضاحية",
-   "pron": "سَبِرب",
-   "pos": "noun",
-   "ex": "They moved to a suburb because the centre was too expensive.",
-   "ex_ar": "انتقلوا لضاحية لأن الوسط كان غالي أوي.",
-   "rel": "city centre (عكس) · countryside (أبعد)",
-   "use": "in the suburbs = في الضواحي."
-  },
-  {
-   "w": "downtown",
-   "ipa": "/ˌdaʊnˈtaʊn/",
-   "ar": "وسط البلد",
-   "pron": "داون تاون",
-   "pos": "noun / adjective",
-   "ex": "Downtown is busy during the week.",
-   "ex_ar": "وسط البلد مشغول في أيام الأسبوع.",
-   "rel": "city centre (مرادف) · suburb (عكس)",
-   "use": "go downtown / downtown Cairo. أكتر أمريكي."
-  },
-  {
-   "w": "peaceful",
-   "ipa": "/ˈpiːsfl/",
-   "ar": "هادي / ساكن",
-   "pron": "پيسفِل",
-   "pos": "adjective",
-   "ex": "The village is much more peaceful than the city.",
-   "ex_ar": "القرية أهدى بكتير من المدينة.",
-   "rel": "quiet (مرادف) · noisy (عكس)",
-   "use": "a peaceful place / a peaceful evening."
-  },
-  {
-   "w": "convenient",
-   "ipa": "/kənˈviːniənt/",
-   "ar": "مريح / قريب من كل حاجة",
-   "pron": "كَنفينيَنت",
-   "pos": "adjective",
-   "ex": "The flat is convenient for the metro and the shops.",
-   "ex_ar": "الشقة مريحة وقريبة من المترو والمحلات.",
-   "rel": "easy (مرادف قريب) · inconvenient (عكس)",
-   "use": "convenient for + مكان. الاسم convenience."
+   "use": "الجمع villages.",
+   "ant": "town",
+   "ex2": "My grandmother lives in a small village.",
+   "ex2_ar": "جدتي عايشة في قرية صغيرة."
   },
   {
    "w": "modern",
@@ -139,7 +32,37 @@
    "ex": "The new library is more modern than the old one.",
    "ex_ar": "المكتبة الجديدة أحدث من القديمة.",
    "rel": "ancient (عكس) · new (مرادف قريب)",
-   "use": "modern building / modern life."
+   "use": "modern building / modern life.",
+   "ant": "ancient",
+   "ex2": "The library is modern and bright.",
+   "ex2_ar": "المكتبة حديثة ومضية."
+  },
+  {
+   "w": "pollution",
+   "ipa": "/pəˈluːʃn/",
+   "ar": "تلوث",
+   "pron": "بَلوشِن",
+   "pos": "noun",
+   "ex": "There is a lot of pollution in big cities.",
+   "ex_ar": "في تلوث كتير في المدن الكبيرة.",
+   "rel": "clean air (عكس) · noise (مرتبط)",
+   "use": "غير معدود: air pollution / a lot of pollution.",
+   "ex2": "Pollution is worse in the city centre.",
+   "ex2_ar": "التلوث أسوأ في وسط البلد."
+  },
+  {
+   "w": "noisy",
+   "ipa": "/ˈnɔɪzi/",
+   "ar": "صوته عالي / مزعج",
+   "pron": "نويزي",
+   "pos": "adjective",
+   "ex": "Our street is noisier than I expected.",
+   "ex_ar": "شارعنا صوته أعلى مما توقعت.",
+   "rel": "quiet (عكس) · loud (مرادف قريب)",
+   "use": "مقارنة: noisier. الاسم noise.",
+   "ant": "quiet",
+   "ex2": "Our street is noisy at night.",
+   "ex2_ar": "شارعنا صوته عالي بالليل."
   },
   {
    "w": "ancient",
@@ -150,18 +73,10 @@
    "ex": "The ancient part of the city is full of small streets.",
    "ex_ar": "الجزء القديم جداً من المدينة مليان شوارع صغيرة.",
    "rel": "modern (عكس) · historic (مرادف قريب)",
-   "use": "ancient history / ancient buildings."
-  },
-  {
-   "w": "historic",
-   "ipa": "/hɪˈstɒrɪk/",
-   "ar": "تاريخي",
-   "pron": "هيستورِك",
-   "pos": "adjective",
-   "ex": "It's a historic area with old mosques and markets.",
-   "ex_ar": "منطقة تاريخية فيها جوامع وأسواق قديمة.",
-   "rel": "ancient (مرادف قريب) · modern (عكس)",
-   "use": "a historic city. متتلخبطش مع historical (متعلق بالتاريخ)."
+   "use": "ancient history / ancient buildings.",
+   "ant": "modern",
+   "ex2": "The ancient wall is still standing.",
+   "ex2_ar": "السور القديم لسه واقف."
   },
   {
    "w": "lifestyle",
@@ -172,7 +87,128 @@
    "ex": "People move to the countryside for a healthier lifestyle.",
    "ex_ar": "الناس بتنتقل للريف عشان نمط حياة أصح.",
    "rel": "way of life (مرادف) · habit (أضيق)",
-   "use": "a healthy lifestyle / a busy lifestyle."
+   "use": "a healthy lifestyle / a busy lifestyle.",
+   "ex2": "Their lifestyle is very busy.",
+   "ex2_ar": "نمط حياتهم مشغول أوي."
+  },
+  {
+   "w": "countryside",
+   "ipa": "/ˈkʌntrisaɪd/",
+   "ar": "الريف",
+   "pron": "كانتري سايد",
+   "pos": "noun",
+   "ex": "Life in the countryside is slower and quieter.",
+   "ex_ar": "الحياة في الريف أبطأ وأهدى.",
+   "rel": "city (عكس) · village (جزء منه)",
+   "use": "in the countryside = في الريف. غير معدود.",
+   "ant": "city",
+   "ex2": "We spent the weekend in the countryside.",
+   "ex2_ar": "قضينا الويكند في الريف."
+  },
+  {
+   "w": "neighbourhood",
+   "ipa": "/ˈneɪbəhʊd/",
+   "ar": "الحي",
+   "pron": "نيبَهود",
+   "pos": "noun",
+   "ex": "Our neighbourhood is safe and friendly.",
+   "ex_ar": "حينا آمن وودود.",
+   "rel": "area (مرادف) · district (مرادف رسمي)",
+   "use": "in my neighbourhood. الأمريكية neighbourhood.",
+   "ex2": "Our neighbourhood is safe and friendly.",
+   "ex2_ar": "حينا آمن وودود."
+  },
+  {
+   "w": "peaceful",
+   "ipa": "/ˈpiːsfl/",
+   "ar": "هادي / ساكن",
+   "pron": "پيسفِل",
+   "pos": "adjective",
+   "ex": "The village is much more peaceful than the city.",
+   "ex_ar": "القرية أهدى بكتير من المدينة.",
+   "rel": "quiet (مرادف) · noisy (عكس)",
+   "use": "a peaceful place / a peaceful evening.",
+   "ant": "noisy",
+   "ex2": "The park is peaceful in the morning.",
+   "ex2_ar": "الحديقة هادية الصبح."
+  },
+  {
+   "w": "convenient",
+   "ipa": "/kənˈviːniənt/",
+   "ar": "مريح / قريب من كل حاجة",
+   "pron": "كَنفينيَنت",
+   "pos": "adjective",
+   "ex": "The flat is convenient for the metro and the shops.",
+   "ex_ar": "الشقة مريحة وقريبة من المترو والمحلات.",
+   "rel": "easy (مرادف قريب) · inconvenient (عكس)",
+   "use": "convenient for + مكان. الاسم convenience.",
+   "ex2": "The flat is convenient for the metro.",
+   "ex2_ar": "الشقة مريحة وقريبة من المترو."
+  },
+  {
+   "w": "historic",
+   "ipa": "/hɪˈstɒrɪk/",
+   "ar": "تاريخي",
+   "pron": "هيستورِك",
+   "pos": "adjective",
+   "ex": "It's a historic area with old mosques and markets.",
+   "ex_ar": "منطقة تاريخية فيها جوامع وأسواق قديمة.",
+   "rel": "ancient (مرادف قريب) · modern (عكس)",
+   "use": "a historic city. متتلخبطش مع historical (متعلق بالتاريخ).",
+   "ex2": "We walked around the historic centre.",
+   "ex2_ar": "مشينا في المركز التاريخي."
+  },
+  {
+   "w": "facility",
+   "ipa": "/fəˈsɪləti/",
+   "ar": "مرفق / تسهيل",
+   "pron": "فَسيلِتي",
+   "pos": "noun",
+   "ex": "The area has good facilities: a library, a pool and a park.",
+   "ex_ar": "المنطقة فيها مرافق حلوة: مكتبة وحمام سباحة وحديقة.",
+   "rel": "service (مرادف قريب) · nothing available (عكس)",
+   "use": "الجمع facilities (أكتر شيوعاً). sports facilities.",
+   "ex2": "The area has good sports facilities.",
+   "ex2_ar": "المنطقة فيها مرافق رياضية كويسة."
+  },
+  {
+   "w": "suburb",
+   "ipa": "/ˈsʌbɜːb/",
+   "ar": "ضاحية",
+   "pron": "سَبِرب",
+   "pos": "noun",
+   "ex": "They moved to a suburb because the centre was too expensive.",
+   "ex_ar": "انتقلوا لضاحية لأن الوسط كان غالي أوي.",
+   "rel": "city centre (عكس) · countryside (أبعد)",
+   "use": "in the suburbs = في الضواحي.",
+   "ex2": "They moved to a quiet suburb.",
+   "ex2_ar": "انتقلوا لضاحية هادية."
+  },
+  {
+   "w": "downtown",
+   "ipa": "/ˌdaʊnˈtaʊn/",
+   "ar": "وسط البلد",
+   "pron": "داون تاون",
+   "pos": "noun / adjective",
+   "ex": "Downtown is busy during the week.",
+   "ex_ar": "وسط البلد مشغول في أيام الأسبوع.",
+   "rel": "city centre (مرادف) · suburb (عكس)",
+   "use": "go downtown / downtown Cairo. أكتر أمريكي.",
+   "ex2": "I work downtown near the station.",
+   "ex2_ar": "بشتغل في وسط البلد جنب المحطة."
+  },
+  {
+   "w": "skyscraper",
+   "ipa": "/ˈskaɪskreɪpə/",
+   "ar": "ناطحة سحاب",
+   "pron": "سكاي سكريپَه",
+   "pos": "noun",
+   "ex": "New skyscrapers are changing the city centre.",
+   "ex_ar": "نواطح سحاب جديدة بتغيّر وسط المدينة.",
+   "rel": "building (أعم) · village house (عكس)",
+   "use": "الجمع skyscrapers.",
+   "ex2": "A new skyscraper is going up near the river.",
+   "ex2_ar": "ناطحة سحاب جديدة بتتبني جنب النيل."
   },
   {
    "w": "subway",
@@ -183,7 +219,9 @@
    "ex": "The subway is faster than the bus in the morning.",
    "ex_ar": "المترو أسرع من الباص في الصبح.",
    "rel": "metro (مرادف) · tram (فوق الأرض)",
-   "use": "take the subway. البريطاني بيقول underground أو tube."
+   "use": "take the subway. البريطاني بيقول underground أو tube.",
+   "ex2": "The subway is faster than the bus.",
+   "ex2_ar": "المترو أسرع من الباص."
   },
   {
    "w": "tram",
@@ -194,7 +232,9 @@
    "ex": "An old tram goes through the city centre.",
    "ex_ar": "ترام قديم بيمشي في وسط المدينة.",
    "rel": "bus (مرادف في الوظيفة) · subway (تحت الأرض)",
-   "use": "by tram / take the tram."
+   "use": "by tram / take the tram.",
+   "ex2": "The tram goes to the old market.",
+   "ex2_ar": "الترام بيروح السوق القديم."
   }
  ],
  "grammar": {

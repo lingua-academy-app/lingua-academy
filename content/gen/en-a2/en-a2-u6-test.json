@@ -10,28 +10,6 @@
  "explain_ar": "اختبار الوحدة السادسة بيراجع المقارنة والتفضيل: bigger، more expensive، the biggest، the most convenient، good → better → the best، bad → worse → the worst، و as ... as / not as ... as. وكلمات المدينة: countryside، suburb، downtown، neighbourhood، skyscraper، pollution، public transport، pedestrian، crossroads، outskirts. افتكر: than بعد المقارنة، و in مع المكان في التفضيل (the biggest city in Egypt)، و one of the + جمع.",
  "vocab": [
   {
-   "w": "countryside",
-   "ipa": "/ˈkʌntrisaɪd/",
-   "ar": "الريف",
-   "pron": "كانتري سايد",
-   "pos": "noun",
-   "ex": "The countryside is quieter, but there are fewer facilities.",
-   "ex_ar": "الريف أهدى، بس فيه مرافق أقل.",
-   "rel": "city (عكس) · village (جزء منه)",
-   "use": "in the countryside."
-  },
-  {
-   "w": "suburb",
-   "ipa": "/ˈsʌbɜːb/",
-   "ar": "ضاحية",
-   "pron": "سَبِرب",
-   "pos": "noun",
-   "ex": "The suburbs are cheaper than downtown.",
-   "ex_ar": "الضواحي أرخص من وسط البلد.",
-   "rel": "centre (عكس) · countryside (أبعد)",
-   "use": "in the suburbs."
-  },
-  {
    "w": "pollution",
    "ipa": "/pəˈluːʃn/",
    "ar": "تلوث",
@@ -40,7 +18,9 @@
    "ex": "Pollution is the worst problem in the city centre.",
    "ex_ar": "التلوث أوحش مشكلة في وسط المدينة.",
    "rel": "clean air (عكس) · noise (مرتبط)",
-   "use": "غير معدود."
+   "use": "غير معدود.",
+   "ex2": "Pollution is worse in the city centre.",
+   "ex2_ar": "التلوث أسوأ في وسط البلد."
   },
   {
    "w": "public transport",
@@ -51,18 +31,23 @@
    "ex": "Public transport here is better than in my town.",
    "ex_ar": "المواصلات العامة هنا أحسن من بلدي.",
    "rel": "private car (عكس) · taxi (جزء منها)",
-   "use": "take public transport."
+   "use": "take public transport.",
+   "ex2": "Public transport is cheap here.",
+   "ex2_ar": "المواصلات العامة رخيصة هنا."
   },
   {
-   "w": "pedestrian",
-   "ipa": "/pəˈdestriən/",
-   "ar": "مار / شخص ماشي",
-   "pron": "بِدِستريَن",
+   "w": "countryside",
+   "ipa": "/ˈkʌntrisaɪd/",
+   "ar": "الريف",
+   "pron": "كانتري سايد",
    "pos": "noun",
-   "ex": "The square is only for pedestrians.",
-   "ex_ar": "الميدان للمشاة بس.",
-   "rel": "driver (عكس) · cyclist (مختلف)",
-   "use": "a pedestrian street."
+   "ex": "The countryside is quieter, but there are fewer facilities.",
+   "ex_ar": "الريف أهدى، بس فيه مرافق أقل.",
+   "rel": "city (عكس) · village (جزء منه)",
+   "use": "in the countryside.",
+   "ant": "city",
+   "ex2": "We spent the weekend in the countryside.",
+   "ex2_ar": "قضينا الويكند في الريف."
   },
   {
    "w": "neighbourhood",
@@ -73,7 +58,9 @@
    "ex": "My neighbourhood is friendlier than I expected.",
    "ex_ar": "حينا أود مما توقعت.",
    "rel": "area (مرادف) · district (مرادف رسمي)",
-   "use": "in my neighbourhood."
+   "use": "in my neighbourhood.",
+   "ex2": "Our neighbourhood is safe and friendly.",
+   "ex2_ar": "حينا آمن وودود."
   },
   {
    "w": "rent",
@@ -84,7 +71,35 @@
    "ex": "The rent downtown is the highest in the city.",
    "ex_ar": "الإيجار في الوسط هو الأعلى في المدينة.",
    "rel": "buy (عكس) · own (عكس)",
-   "use": "pay rent / rent a flat."
+   "use": "pay rent / rent a flat.",
+   "ex2": "The rent is high in this area.",
+   "ex2_ar": "الإيجار غالي في المنطقة دي."
+  },
+  {
+   "w": "suburb",
+   "ipa": "/ˈsʌbɜːb/",
+   "ar": "ضاحية",
+   "pron": "سَبِرب",
+   "pos": "noun",
+   "ex": "The suburbs are cheaper than downtown.",
+   "ex_ar": "الضواحي أرخص من وسط البلد.",
+   "rel": "centre (عكس) · countryside (أبعد)",
+   "use": "in the suburbs.",
+   "ex2": "They moved to a quiet suburb.",
+   "ex2_ar": "انتقلوا لضاحية هادية."
+  },
+  {
+   "w": "pedestrian",
+   "ipa": "/pəˈdestriən/",
+   "ar": "مار / شخص ماشي",
+   "pron": "بِدِستريَن",
+   "pos": "noun",
+   "ex": "The square is only for pedestrians.",
+   "ex_ar": "الميدان للمشاة بس.",
+   "rel": "driver (عكس) · cyclist (مختلف)",
+   "use": "a pedestrian street.",
+   "ex2": "Pedestrians have the right of way here.",
+   "ex2_ar": "المشاة ليهم الأولوية هنا."
   },
   {
    "w": "outskirts",
@@ -95,7 +110,9 @@
    "ex": "They live on the outskirts, near the ring road.",
    "ex_ar": "ساكنين في الأطراف، جنب الطريق الدائري.",
    "rel": "centre (عكس) · suburb (مرادف قريب)",
-   "use": "on the outskirts of + مدينة."
+   "use": "on the outskirts of + مدينة.",
+   "ex2": "The factory is on the outskirts.",
+   "ex2_ar": "المصنع في أطراف المدينة."
   }
  ],
  "grammar": {

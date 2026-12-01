@@ -10,15 +10,17 @@
  "explain_ar": "كتير من الأفعال الشائعة مابتاخدش ed، وبتتغير شكلها: go → went، see → saw، eat → ate، buy → bought، meet → met، take → took، make → made، have → had، get → got، leave → left، tell → told، think → thought، sleep → slept. مفيش قاعدة، فبتتحفظ بالاستخدام. وفعل be في الماضي: I/he/she/it was، و you/we/they were. النفي: wasn't / weren't. وفي/كان في: There was + مفرد، There were + جمع. سؤال: Were you at the party? — Yes, I was. / Where were you? بنستخدم was/were للوصف في الماضي: The concert was amazing. The guests were tired.",
  "vocab": [
   {
-   "w": "hostel",
-   "ipa": "/ˈhɒstl/",
-   "ar": "بيت شباب / نُزل",
-   "pron": "هوستِل",
-   "pos": "noun",
-   "ex": "We stayed in a cheap hostel near the station.",
-   "ex_ar": "قعدنا في بيت شباب رخيص جنب المحطة.",
-   "rel": "hotel (مقابل) · guesthouse (مرادف قريب)",
-   "use": "أرخص من الفندق، وغالباً غرف مشتركة."
+   "w": "miss",
+   "ipa": "/mɪs/",
+   "ar": "يفوّت / يفتقد",
+   "pron": "مِس",
+   "pos": "verb",
+   "ex": "I missed the last train and slept at a hostel.",
+   "ex_ar": "فوّتت آخر قطار ونمت في بيت شباب.",
+   "rel": "catch (عكس) · lose (مرادف قريب)",
+   "use": "miss the bus (يفوّته) / miss my family (يفتقدهم).",
+   "ex2": "I missed the last bus and walked home.",
+   "ex2_ar": "فوّتت آخر أتوبيس ومشيت للبيت."
   },
   {
    "w": "gallery",
@@ -29,40 +31,9 @@
    "ex": "We visited a small gallery and bought a painting.",
    "ex_ar": "زرنا جاليري صغير واشترينا لوحة.",
    "rel": "museum (مرادف قريب) · exhibition (المعرض نفسه)",
-   "use": "art gallery. الجمع galleries."
-  },
-  {
-   "w": "fireworks",
-   "ipa": "/ˈfaɪəwɜːks/",
-   "ar": "ألعاب نارية",
-   "pron": "فايَوركس",
-   "pos": "noun",
-   "ex": "The fireworks started at nine and everyone watched.",
-   "ex_ar": "الألعاب النارية بدأت الساعة تسعة والكل اتفرج.",
-   "rel": "celebration (مرادف مرتبط) · silence (عكس)",
-   "use": "دايماً جمع: a fireworks display."
-  },
-  {
-   "w": "parade",
-   "ipa": "/pəˈreɪd/",
-   "ar": "استعراض / موكب",
-   "pron": "بَريد",
-   "pos": "noun / verb",
-   "ex": "There was a long parade in the main street.",
-   "ex_ar": "كان في استعراض طويل في الشارع الرئيسي.",
-   "rel": "procession (مرادف) · crowd (مرتبط)",
-   "use": "a military parade / a carnival parade."
-  },
-  {
-   "w": "ceremony",
-   "ipa": "/ˈserəməni/",
-   "ar": "حفل / مراسم",
-   "pron": "سيرَموني",
-   "pos": "noun",
-   "ex": "The wedding ceremony was short and simple.",
-   "ex_ar": "حفل الفرح كان قصير وبسيط.",
-   "rel": "celebration (مرادف) · ordinary day (عكس)",
-   "use": "الجمع ceremonies. opening ceremony = حفل الافتتاح."
+   "use": "art gallery. الجمع galleries.",
+   "ex2": "The gallery opens at ten.",
+   "ex2_ar": "الجاليري بيفتح العشرة."
   },
   {
    "w": "invitation",
@@ -73,29 +44,9 @@
    "ex": "I got an invitation to their wedding.",
    "ex_ar": "وصلتني دعوة لفرحهم.",
    "rel": "invite (فعل مرتبط) · refusal (عكس)",
-   "use": "an invitation to + مناسبة. الفعل invite."
-  },
-  {
-   "w": "host",
-   "ipa": "/həʊst/",
-   "ar": "مضيف / يستضيف",
-   "pron": "هوست",
-   "pos": "noun / verb",
-   "ex": "Our host cooked dinner for all the guests.",
-   "ex_ar": "مضيفنا طبخ عشا لكل الضيوف.",
-   "rel": "guest (عكس) · organise (مرادف قريب)",
-   "use": "المؤنث hostess. الفعل host a party."
-  },
-  {
-   "w": "grill",
-   "ipa": "/ɡrɪl/",
-   "ar": "يشوي / شواية",
-   "pron": "جريل",
-   "pos": "verb / noun",
-   "ex": "We grilled chicken and vegetables in the garden.",
-   "ex_ar": "شوينا فراخ وخضار في الجنينة.",
-   "rel": "barbecue (مرادف قريب) · boil (مختلف)",
-   "use": "grilled = مشوي. grill كاسم = الشواية."
+   "use": "an invitation to + مناسبة. الفعل invite.",
+   "ex2": "I got an invitation to their party.",
+   "ex2_ar": "وصلتني دعوة لحفلتهم."
   },
   {
    "w": "hall",
@@ -106,18 +57,9 @@
    "ex": "The ceremony was in a big hall near the river.",
    "ex_ar": "الحفل كان في قاعة كبيرة جنب النهر.",
    "rel": "room (أعم) · open air (عكس)",
-   "use": "a concert hall / a dining hall."
-  },
-  {
-   "w": "rehearsal",
-   "ipa": "/rɪˈhɜːsl/",
-   "ar": "بروفة / تدريب",
-   "pron": "ريهَسل",
-   "pos": "noun",
-   "ex": "We had a rehearsal the day before the performance.",
-   "ex_ar": "عملنا بروفة اليوم اللي قبل العرض.",
-   "rel": "practice (مرادف) · performance (بعدها)",
-   "use": "a rehearsal for the show. الفعل rehearse."
+   "use": "a concert hall / a dining hall.",
+   "ex2": "The meeting is in the big hall.",
+   "ex2_ar": "الاجتماع في القاعة الكبيرة."
   },
   {
    "w": "memory",
@@ -128,7 +70,9 @@
    "ex": "That weekend is one of my best memories.",
    "ex_ar": "الويكند ده من أحلى ذكرياتي.",
    "rel": "remembrance (مرادف قريب) · forgetfulness (عكس)",
-   "use": "الجمع memories. in memory of = تخليداً لـ."
+   "use": "الجمع memories. in memory of = تخليداً لـ.",
+   "ex2": "I have a happy memory of that trip.",
+   "ex2_ar": "عندي ذكرى حلوة عن الرحلة دي."
   },
   {
    "w": "whole",
@@ -139,18 +83,10 @@
    "ex": "We spent the whole day at the seaside.",
    "ex_ar": "قضينا اليوم كله على ساحل البحر.",
    "rel": "entire (مرادف) · part of (عكس)",
-   "use": "the whole day = اليوم كله. متتلخبطش مع hole (فتحة)."
-  },
-  {
-   "w": "miss",
-   "ipa": "/mɪs/",
-   "ar": "يفوّت / يفتقد",
-   "pron": "مِس",
-   "pos": "verb",
-   "ex": "I missed the last train and slept at a hostel.",
-   "ex_ar": "فوّتت آخر قطار ونمت في بيت شباب.",
-   "rel": "catch (عكس) · lose (مرادف قريب)",
-   "use": "miss the bus (يفوّته) / miss my family (يفتقدهم)."
+   "use": "the whole day = اليوم كله. متتلخبطش مع hole (فتحة).",
+   "ant": "part",
+   "ex2": "We spent the whole day at the beach.",
+   "ex2_ar": "قضينا اليوم كله على البحر."
   },
   {
    "w": "notice",
@@ -161,7 +97,9 @@
    "ex": "I noticed a small gallery next to the café.",
    "ex_ar": "لاحظت جاليري صغير جنب الكافيه.",
    "rel": "see (مرادف قريب) · ignore (عكس)",
-   "use": "notice something أو notice that... مابنقولش notice to."
+   "use": "notice something أو notice that... مابنقولش notice to.",
+   "ex2": "Did you notice her new glasses?",
+   "ex2_ar": "خدت بالك من نظارتها الجديدة؟"
   },
   {
    "w": "reply",
@@ -172,7 +110,36 @@
    "ex": "She replied to my invitation the same day.",
    "ex_ar": "ردت على دعوتي في نفس اليوم.",
    "rel": "answer (مرادف) · ask (عكس)",
-   "use": "reply to + شخص أو رسالة. الجمع replies."
+   "use": "reply to + شخص أو رسالة. الجمع replies.",
+   "ex2": "He replied to my message at night.",
+   "ex2_ar": "هو رد على رسالتي بالليل."
+  },
+  {
+   "w": "ceremony",
+   "ipa": "/ˈserəməni/",
+   "ar": "حفل / مراسم",
+   "pron": "سيرَموني",
+   "pos": "noun",
+   "ex": "The wedding ceremony was short and simple.",
+   "ex_ar": "حفل الفرح كان قصير وبسيط.",
+   "rel": "celebration (مرادف) · ordinary day (عكس)",
+   "use": "الجمع ceremonies. opening ceremony = حفل الافتتاح.",
+   "ex2": "The opening ceremony was short.",
+   "ex2_ar": "حفل الافتتاح كان قصير."
+  },
+  {
+   "w": "host",
+   "ipa": "/həʊst/",
+   "ar": "مضيف / يستضيف",
+   "pron": "هوست",
+   "pos": "noun / verb",
+   "ex": "Our host cooked dinner for all the guests.",
+   "ex_ar": "مضيفنا طبخ عشا لكل الضيوف.",
+   "rel": "guest (عكس) · organise (مرادف قريب)",
+   "use": "المؤنث hostess. الفعل host a party.",
+   "ant": "guest",
+   "ex2": "We will host my cousins next week.",
+   "ex2_ar": "هنستضيف ولاد خالتي الأسبوع الجاي."
   },
   {
    "w": "wonder",
@@ -183,7 +150,35 @@
    "ex": "I wonder where they went after the ceremony.",
    "ex_ar": "بتساءل راحوا فين بعد الحفل.",
    "rel": "ask yourself (مرادف) · know (عكس)",
-   "use": "I wonder + سؤال من غير ترتيب سؤال: I wonder where he is."
+   "use": "I wonder + سؤال من غير ترتيب سؤال: I wonder where he is.",
+   "ex2": "I wonder why the shop is closed.",
+   "ex2_ar": "بتساءل ليه المحل مقفول."
+  },
+  {
+   "w": "fireworks",
+   "ipa": "/ˈfaɪəwɜːks/",
+   "ar": "ألعاب نارية",
+   "pron": "فايَوركس",
+   "pos": "noun",
+   "ex": "The fireworks started at nine and everyone watched.",
+   "ex_ar": "الألعاب النارية بدأت الساعة تسعة والكل اتفرج.",
+   "rel": "celebration (مرادف مرتبط) · silence (عكس)",
+   "use": "دايماً جمع: a fireworks display.",
+   "ex2": "The fireworks started after dark.",
+   "ex2_ar": "الألعاب النارية بدأت بعد ما ظلم."
+  },
+  {
+   "w": "parade",
+   "ipa": "/pəˈreɪd/",
+   "ar": "استعراض / موكب",
+   "pron": "بَريد",
+   "pos": "noun / verb",
+   "ex": "There was a long parade in the main street.",
+   "ex_ar": "كان في استعراض طويل في الشارع الرئيسي.",
+   "rel": "procession (مرادف) · crowd (مرتبط)",
+   "use": "a military parade / a carnival parade.",
+   "ex2": "The parade went down the main street.",
+   "ex2_ar": "الموكب مشي في الشارع الرئيسي."
   },
   {
    "w": "delighted",
@@ -194,7 +189,49 @@
    "ex": "We were delighted with the fireworks.",
    "ex_ar": "كنا مبسوطين جداً بالألعاب النارية.",
    "rel": "very happy (مرادف) · disappointed (عكس)",
-   "use": "delighted with/about something. أقوى من happy."
+   "use": "delighted with/about something. أقوى من happy.",
+   "ant": "disappointed",
+   "ex2": "She was delighted with the gift.",
+   "ex2_ar": "هي كانت مبسوطة جداً بالهدية."
+  },
+  {
+   "w": "hostel",
+   "ipa": "/ˈhɒstl/",
+   "ar": "بيت شباب / نُزل",
+   "pron": "هوستِل",
+   "pos": "noun",
+   "ex": "We stayed in a cheap hostel near the station.",
+   "ex_ar": "قعدنا في بيت شباب رخيص جنب المحطة.",
+   "rel": "hotel (مقابل) · guesthouse (مرادف قريب)",
+   "use": "أرخص من الفندق، وغالباً غرف مشتركة.",
+   "ex2": "We slept in a cheap hostel near the station.",
+   "ex2_ar": "نومنا في بيت شباب رخيص جنب المحطة."
+  },
+  {
+   "w": "grill",
+   "ipa": "/ɡrɪl/",
+   "ar": "يشوي / شواية",
+   "pron": "جريل",
+   "pos": "verb / noun",
+   "ex": "We grilled chicken and vegetables in the garden.",
+   "ex_ar": "شوينا فراخ وخضار في الجنينة.",
+   "rel": "barbecue (مرادف قريب) · boil (مختلف)",
+   "use": "grilled = مشوي. grill كاسم = الشواية.",
+   "ex2": "He grilled chicken for everyone.",
+   "ex2_ar": "هو شوى فراخ للكل."
+  },
+  {
+   "w": "rehearsal",
+   "ipa": "/rɪˈhɜːsl/",
+   "ar": "بروفة / تدريب",
+   "pron": "ريهَسل",
+   "pos": "noun",
+   "ex": "We had a rehearsal the day before the performance.",
+   "ex_ar": "عملنا بروفة اليوم اللي قبل العرض.",
+   "rel": "practice (مرادف) · performance (بعدها)",
+   "use": "a rehearsal for the show. الفعل rehearse.",
+   "ex2": "The band has a rehearsal on Thursday.",
+   "ex2_ar": "الفرقة عندها بروفة يوم الخميس."
   }
  ],
  "grammar": {

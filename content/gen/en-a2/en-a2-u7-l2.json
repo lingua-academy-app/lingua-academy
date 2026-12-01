@@ -10,94 +10,6 @@
  "explain_ar": "في الوحدة دي بنفرق بين حاجتين الناس بتلخبطهم: mustn't = ممنوع (الدكتور بيقولك متعملش كذا). و don't have to = مش لازم (مسموح تعملها أو تسيبها). مثال: You mustn't smoke here = التدخين ممنوع هنا. You don't have to go to the gym = مش لازم تروح الجيم، لو عايز روح. وكلمات الصحة: weight (وزن)، lose weight (تخس)، muscle (عضلة)، stretch (تمدد)، warm up (تسخين)، workout (تمرين)، cut down on (قلل من)، quit (يبطل)، posture (وقفة الجسم).",
  "vocab": [
   {
-   "w": "weight",
-   "ipa": "/weɪt/",
-   "ar": "وزن",
-   "pron": "وِيت",
-   "pos": "noun",
-   "ex": "My weight is the same as last year.",
-   "ex_ar": "وزني زي السنة اللي فاتت.",
-   "rel": "heavy (تقيل) · light (خفيف)",
-   "use": "put on weight = يزيد وزنه. lose weight = يخس."
-  },
-  {
-   "w": "lose weight",
-   "ipa": "/ˌluːz ˈweɪt/",
-   "ar": "يخس وزن",
-   "pron": "لوز وِيت",
-   "pos": "verb",
-   "ex": "He wants to lose weight before the summer.",
-   "ex_ar": "عايز يخس قبل الصيف.",
-   "rel": "put on weight (يزيد) · diet (نظام أكل)",
-   "use": "lose weight من غير to. الماضي lost weight."
-  },
-  {
-   "w": "muscle",
-   "ipa": "/ˈmʌsl/",
-   "ar": "عضلة",
-   "pron": "مَسِل",
-   "pos": "noun",
-   "ex": "Swimming builds the muscles in your back.",
-   "ex_ar": "السباحة بتبني عضلات ضهرك.",
-   "rel": "bone (عظمة) · strength (قوة)",
-   "use": "الجمع muscles. حرف c مش بينطق."
-  },
-  {
-   "w": "skin",
-   "ipa": "/skɪn/",
-   "ar": "جلد",
-   "pron": "سكين",
-   "pos": "noun",
-   "ex": "Too much sun is bad for your skin.",
-   "ex_ar": "الشمس الكتير وحشة للجلد.",
-   "rel": "rash (طفح) · body (الجسم)",
-   "use": "غير معدود. dry skin = جلد ناشف."
-  },
-  {
-   "w": "bone",
-   "ipa": "/bəʊn/",
-   "ar": "عظمة",
-   "pron": "بون",
-   "pos": "noun",
-   "ex": "Milk is good for your bones.",
-   "ex_ar": "اللبن كويس للعضم.",
-   "rel": "muscle (عضلة) · broken (مكسور)",
-   "use": "الجمع bones."
-  },
-  {
-   "w": "heart",
-   "ipa": "/hɑːt/",
-   "ar": "قلب",
-   "pron": "هارت",
-   "pos": "noun",
-   "ex": "Walking every day is good for your heart.",
-   "ex_ar": "المشي كل يوم كويس للقلب.",
-   "rel": "lung (رئة) · blood (دم)",
-   "use": "by heart = عن ظهر قلب (معنى مختلف)."
-  },
-  {
-   "w": "lung",
-   "ipa": "/lʌŋ/",
-   "ar": "رئة",
-   "pron": "لانج",
-   "pos": "noun",
-   "ex": "Smoking damages your lungs.",
-   "ex_ar": "التدخين بيضر الرئتين.",
-   "rel": "heart (قلب) · breathe (يتنفس)",
-   "use": "غالباً بنستخدمها جمع lungs."
-  },
-  {
-   "w": "stretch",
-   "ipa": "/stretʃ/",
-   "ar": "يتمدد",
-   "pron": "ستريتش",
-   "pos": "verb",
-   "ex": "Stretch for five minutes before you run.",
-   "ex_ar": "اتمدد خمس دقايق قبل ما تجري.",
-   "rel": "warm up (تسخين) · relax (يرتاح)",
-   "use": "الجمع stretches كاسم = تمارين تمدد."
-  },
-  {
    "w": "warm up",
    "ipa": "/ˌwɔːm ˈʌp/",
    "ar": "تسخين قبل الرياضة",
@@ -106,18 +18,9 @@
    "ex": "You must warm up before football.",
    "ex_ar": "لازم تعمل تسخين قبل الكورة.",
    "rel": "stretch (يتمدد) · cool down (تبريد بعد الرياضة)",
-   "use": "warm up = تسخين. warm-up كاسم."
-  },
-  {
-   "w": "workout",
-   "ipa": "/ˈwɜːkaʊt/",
-   "ar": "تمرين (جلسة رياضة)",
-   "pron": "ووركاوت",
-   "pos": "noun",
-   "ex": "My workout takes about forty minutes.",
-   "ex_ar": "تمريني بياخد حوالي أربعين دقيقة.",
-   "rel": "exercise (تمرين) · gym (جيم)",
-   "use": "الجمع workouts. الفعل work out بمسافة."
+   "use": "warm up = تسخين. warm-up كاسم.",
+   "ex2": "We warmed up for ten minutes.",
+   "ex2_ar": "عملنا تسخين عشر دقايق."
   },
   {
    "w": "gym",
@@ -128,18 +31,9 @@
    "ex": "I go to the gym three times a week.",
    "ex_ar": "بروح الجيم تلات مرات في الأسبوع.",
    "rel": "workout (تمرين) · stadium (ملعب)",
-   "use": "go to the gym. الجمع gyms."
-  },
-  {
-   "w": "fizzy drink",
-   "ipa": "/ˈfɪzi drɪŋk/",
-   "ar": "مشروب غازي",
-   "pron": "فيزي درينك",
-   "pos": "noun",
-   "ex": "Fizzy drinks have a lot of sugar.",
-   "ex_ar": "المشروبات الغازية فيها سكر كتير.",
-   "rel": "water (ميه) · juice (عصير)",
-   "use": "الجمع fizzy drinks. أمريكي: soda."
+   "use": "go to the gym. الجمع gyms.",
+   "ex2": "The gym is closed on Friday.",
+   "ex2_ar": "الجيم مقفول يوم الجمعة."
   },
   {
    "w": "cut down on",
@@ -150,18 +44,74 @@
    "ex": "I am trying to cut down on coffee.",
    "ex_ar": "بحاول أقلل من القهوة.",
    "rel": "quit (يبطل تماماً) · increase (يزيد)",
-   "use": "cut down on + الحاجة. الماضي cut."
+   "use": "cut down on + الحاجة. الماضي cut.",
+   "ex2": "Try to cut down on sugar.",
+   "ex2_ar": "حاول تقلل من السكر."
   },
   {
-   "w": "quit",
-   "ipa": "/kwɪt/",
-   "ar": "يبطل (عادة)",
-   "pron": "كويت",
+   "w": "weight",
+   "ipa": "/weɪt/",
+   "ar": "وزن",
+   "pron": "وِيت",
+   "pos": "noun",
+   "ex": "My weight is the same as last year.",
+   "ex_ar": "وزني زي السنة اللي فاتت.",
+   "rel": "heavy (تقيل) · light (خفيف)",
+   "use": "put on weight = يزيد وزنه. lose weight = يخس.",
+   "ex2": "My weight is the same as last year.",
+   "ex2_ar": "وزني زي السنة اللي فاتت."
+  },
+  {
+   "w": "lose weight",
+   "ipa": "/ˌluːz ˈweɪt/",
+   "ar": "يخس وزن",
+   "pron": "لوز وِيت",
    "pos": "verb",
-   "ex": "She quit smoking last year.",
-   "ex_ar": "بطلت السجاير السنة اللي فاتت.",
-   "rel": "stop (يوقف) · start (يبدأ)",
-   "use": "quit + فعل بـ -ing: quit smoking."
+   "ex": "He wants to lose weight before the summer.",
+   "ex_ar": "عايز يخس قبل الصيف.",
+   "rel": "put on weight (يزيد) · diet (نظام أكل)",
+   "use": "lose weight من غير to. الماضي lost weight.",
+   "ex2": "She wants to lose weight slowly.",
+   "ex2_ar": "هي عايزة تخس وزن بالراحة."
+  },
+  {
+   "w": "skin",
+   "ipa": "/skɪn/",
+   "ar": "جلد",
+   "pron": "سكين",
+   "pos": "noun",
+   "ex": "Too much sun is bad for your skin.",
+   "ex_ar": "الشمس الكتير وحشة للجلد.",
+   "rel": "rash (طفح) · body (الجسم)",
+   "use": "غير معدود. dry skin = جلد ناشف.",
+   "ex2": "Use cream on dry skin.",
+   "ex2_ar": "استعمل كريم على الجلد الناشف."
+  },
+  {
+   "w": "bone",
+   "ipa": "/bəʊn/",
+   "ar": "عظمة",
+   "pron": "بون",
+   "pos": "noun",
+   "ex": "Milk is good for your bones.",
+   "ex_ar": "اللبن كويس للعضم.",
+   "rel": "muscle (عضلة) · broken (مكسور)",
+   "use": "الجمع bones.",
+   "ex2": "He broke a bone in his hand.",
+   "ex2_ar": "هو كسر عظمة في إيده."
+  },
+  {
+   "w": "heart",
+   "ipa": "/hɑːt/",
+   "ar": "قلب",
+   "pron": "هارت",
+   "pos": "noun",
+   "ex": "Walking every day is good for your heart.",
+   "ex_ar": "المشي كل يوم كويس للقلب.",
+   "rel": "lung (رئة) · blood (دم)",
+   "use": "by heart = عن ظهر قلب (معنى مختلف).",
+   "ex2": "My heart beats fast when I run.",
+   "ex2_ar": "قلبي بيدق بسرعة لما بجري."
   },
   {
    "w": "smoking",
@@ -172,18 +122,35 @@
    "ex": "Smoking is not allowed inside the building.",
    "ex_ar": "التدخين ممنوع جوة المبنى.",
    "rel": "smoke (يدخن) · healthy (صحي)",
-   "use": "غير معدود. no smoking = ممنوع التدخين."
+   "use": "غير معدود. no smoking = ممنوع التدخين.",
+   "ex2": "Smoking is not allowed here.",
+   "ex2_ar": "التدخين ممنوع هنا."
   },
   {
-   "w": "posture",
-   "ipa": "/ˈpɒstʃə/",
-   "ar": "وقفة الجسم",
-   "pron": "پوستشَر",
+   "w": "muscle",
+   "ipa": "/ˈmʌsl/",
+   "ar": "عضلة",
+   "pron": "مَسِل",
    "pos": "noun",
-   "ex": "Sitting all day is bad for your posture.",
-   "ex_ar": "القعدة طول اليوم وحشة لوقفة جسمك.",
-   "rel": "back (ضهر) · chair (كرسي)",
-   "use": "غير معدود. good / bad posture."
+   "ex": "Swimming builds the muscles in your back.",
+   "ex_ar": "السباحة بتبني عضلات ضهرك.",
+   "rel": "bone (عظمة) · strength (قوة)",
+   "use": "الجمع muscles. حرف c مش بينطق.",
+   "ex2": "My leg muscles hurt after the match.",
+   "ex2_ar": "عضلات رجلي وجعاني بعد الماتش."
+  },
+  {
+   "w": "quit",
+   "ipa": "/kwɪt/",
+   "ar": "يبطل (عادة)",
+   "pron": "كويت",
+   "pos": "verb",
+   "ex": "She quit smoking last year.",
+   "ex_ar": "بطلت السجاير السنة اللي فاتت.",
+   "rel": "stop (يوقف) · start (يبدأ)",
+   "use": "quit + فعل بـ -ing: quit smoking.",
+   "ex2": "He quit smoking last year.",
+   "ex2_ar": "هو بطل التدخين السنة اللي فاتت."
   },
   {
    "w": "plenty of",
@@ -194,7 +161,74 @@
    "ex": "Drink plenty of water in summer.",
    "ex_ar": "اشرب ميه كتير في الصيف.",
    "rel": "a lot of (مرادف) · a few (قليل)",
-   "use": "plenty of + اسم معدود أو غير معدود."
+   "use": "plenty of + اسم معدود أو غير معدود.",
+   "ex2": "Drink plenty of water.",
+   "ex2_ar": "اشرب كمية كبيرة من الميّة."
+  },
+  {
+   "w": "lung",
+   "ipa": "/lʌŋ/",
+   "ar": "رئة",
+   "pron": "لانج",
+   "pos": "noun",
+   "ex": "Smoking damages your lungs.",
+   "ex_ar": "التدخين بيضر الرئتين.",
+   "rel": "heart (قلب) · breathe (يتنفس)",
+   "use": "غالباً بنستخدمها جمع lungs.",
+   "ex2": "Smoking is bad for your lungs.",
+   "ex2_ar": "التدخين وحش على الرئة."
+  },
+  {
+   "w": "stretch",
+   "ipa": "/stretʃ/",
+   "ar": "يتمدد",
+   "pron": "ستريتش",
+   "pos": "verb",
+   "ex": "Stretch for five minutes before you run.",
+   "ex_ar": "اتمدد خمس دقايق قبل ما تجري.",
+   "rel": "warm up (تسخين) · relax (يرتاح)",
+   "use": "الجمع stretches كاسم = تمارين تمدد.",
+   "ex2": "Stretch before you run.",
+   "ex2_ar": "اتمدد قبل ما تجري."
+  },
+  {
+   "w": "workout",
+   "ipa": "/ˈwɜːkaʊt/",
+   "ar": "تمرين (جلسة رياضة)",
+   "pron": "ووركاوت",
+   "pos": "noun",
+   "ex": "My workout takes about forty minutes.",
+   "ex_ar": "تمريني بياخد حوالي أربعين دقيقة.",
+   "rel": "exercise (تمرين) · gym (جيم)",
+   "use": "الجمع workouts. الفعل work out بمسافة.",
+   "ex2": "My workout takes forty minutes.",
+   "ex2_ar": "جلسة الرياضة بتاعي بتاخد أربعين دقيقة."
+  },
+  {
+   "w": "fizzy drink",
+   "ipa": "/ˈfɪzi drɪŋk/",
+   "ar": "مشروب غازي",
+   "pron": "فيزي درينك",
+   "pos": "noun",
+   "ex": "Fizzy drinks have a lot of sugar.",
+   "ex_ar": "المشروبات الغازية فيها سكر كتير.",
+   "rel": "water (ميه) · juice (عصير)",
+   "use": "الجمع fizzy drinks. أمريكي: soda.",
+   "ex2": "I stopped drinking fizzy drinks.",
+   "ex2_ar": "بطلت أشرب مشروبات غازية."
+  },
+  {
+   "w": "posture",
+   "ipa": "/ˈpɒstʃə/",
+   "ar": "وقفة الجسم",
+   "pron": "پوستشَر",
+   "pos": "noun",
+   "ex": "Sitting all day is bad for your posture.",
+   "ex_ar": "القعدة طول اليوم وحشة لوقفة جسمك.",
+   "rel": "back (ضهر) · chair (كرسي)",
+   "use": "غير معدود. good / bad posture.",
+   "ex2": "Good posture helps your back.",
+   "ex2_ar": "وقفة الجسم الحلوة بتريح ضهرك."
   }
  ],
  "grammar": {

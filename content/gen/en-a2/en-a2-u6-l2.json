@@ -10,61 +10,6 @@
  "explain_ar": "عشان تقول إن حاجة هي الأحسن أو الأكبر في مجموعة: the + صفة + est للصفة القصيرة (the biggest، the cheapest، the oldest)، و the most + صفة للصفة الطويلة (the most expensive، the most convenient). وصفات شاذة: good → the best، bad → the worst، far → the furthest. ومابنقارنش حاجة بنفسها: مابنقولش Cairo is bigger than all cities، بنقول Cairo is one of the biggest cities in Africa. وكلمات المواصلات والمرافق: public transport، bus stop، pedestrian، cyclist، bike lane، roundabout، parking، square، theatre، cinema، lift، skyline، air.",
  "vocab": [
   {
-   "w": "pedestrian",
-   "ipa": "/pəˈdestriən/",
-   "ar": "مار / شخص ماشي",
-   "pron": "بِدِستريَن",
-   "pos": "noun",
-   "ex": "The centre is closed to cars, so it's safe for pedestrians.",
-   "ex_ar": "الوسط مقفول للعربيات، فآمن للمشاة.",
-   "rel": "driver (عكس) · cyclist (مختلف)",
-   "use": "a pedestrian street = شارع للمشاة."
-  },
-  {
-   "w": "square",
-   "ipa": "/skweə/",
-   "ar": "ميدان",
-   "pron": "سكوير",
-   "pos": "noun",
-   "ex": "There's a big square in front of the museum.",
-   "ex_ar": "في ميدان كبير قدام المتحف.",
-   "rel": "street (مختلف) · park (مرادف قريب)",
-   "use": "in the square / Tahrir Square."
-  },
-  {
-   "w": "rent",
-   "ipa": "/rent/",
-   "ar": "إيجار / يستأجر",
-   "pron": "رِنت",
-   "pos": "noun / verb",
-   "ex": "The rent downtown is the highest in the city.",
-   "ex_ar": "الإيجار في وسط البلد هو الأعلى في المدينة.",
-   "rel": "buy (عكس) · own (عكس)",
-   "use": "pay rent / rent a flat. للبيع: for sale، للإيجار: for rent."
-  },
-  {
-   "w": "public transport",
-   "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
-   "ar": "المواصلات العامة",
-   "pron": "پابليك ترانسپوت",
-   "pos": "noun phrase",
-   "ex": "Public transport here is cheap and fast.",
-   "ex_ar": "المواصلات العامة هنا رخيصة وسريعة.",
-   "rel": "private car (عكس) · taxi (جزء منها)",
-   "use": "take public transport. الأمريكية public transportation."
-  },
-  {
-   "w": "bike lane",
-   "ipa": "/baɪk leɪn/",
-   "ar": "مسار للعجل",
-   "pron": "بايك لين",
-   "pos": "noun phrase",
-   "ex": "The new bike lanes make cycling safer.",
-   "ex_ar": "مسارات العجل الجديدة بتخلي ركوب العجل أأمن.",
-   "rel": "road (أعم) · pavement (للمشاة)",
-   "use": "in the bike lane."
-  },
-  {
    "w": "theatre",
    "ipa": "/ˈθɪətə/",
    "ar": "مسرح",
@@ -73,7 +18,9 @@
    "ex": "The oldest theatre in the city is near the river.",
    "ex_ar": "أقدم مسرح في المدينة جنب النهر.",
    "rel": "cinema (مختلف) · concert hall (مرادف قريب)",
-   "use": "go to the theatre. الأمريكية theater."
+   "use": "go to the theatre. الأمريكية theater.",
+   "ex2": "We saw a play at the theatre.",
+   "ex2_ar": "شوفنا مسرحية في المسرح."
   },
   {
    "w": "cinema",
@@ -84,18 +31,9 @@
    "ex": "There are three cinemas in the new mall.",
    "ex_ar": "في تلات سينمات في المول الجديد.",
    "rel": "theatre (مختلف) · TV (مختلف)",
-   "use": "go to the cinema / at the cinema."
-  },
-  {
-   "w": "parking",
-   "ipa": "/ˈpɑːkɪŋ/",
-   "ar": "ركن السيارات",
-   "pron": "پاكِنج",
-   "pos": "noun",
-   "ex": "Parking downtown is expensive and hard to find.",
-   "ex_ar": "الركن في وسط البلد غالي وصعب تلاقيه.",
-   "rel": "garage (مرادف قريب) · driving (مرتبط)",
-   "use": "free parking / a parking space. غير معدود."
+   "use": "go to the cinema / at the cinema.",
+   "ex2": "The cinema is next to the mall.",
+   "ex2_ar": "السينما جنب المول."
   },
   {
    "w": "air",
@@ -106,7 +44,9 @@
    "ex": "The air is cleaner in the suburbs.",
    "ex_ar": "الهوا أنضف في الضواحي.",
    "rel": "pollution (عكس) · weather (مختلف)",
-   "use": "fresh air / clean air. غير معدود."
+   "use": "fresh air / clean air. غير معدود.",
+   "ex2": "The air is cleaner after the rain.",
+   "ex2_ar": "الهوا أنضف بعد المطر."
   },
   {
    "w": "space",
@@ -117,29 +57,9 @@
    "ex": "There isn't enough space for cars in the old town.",
    "ex_ar": "مافيش مساحة كفاية للعربيات في البلد القديمة.",
    "rel": "room (مرادف) · crowded (عكس)",
-   "use": "enough space / open space. كمان بمعنى الفضاء."
-  },
-  {
-   "w": "traffic jam",
-   "ipa": "/ˈtræfɪk dʒæm/",
-   "ar": "زحمة مرورية",
-   "pron": "ترافِك جام",
-   "pos": "noun phrase",
-   "ex": "We were in a traffic jam for forty minutes.",
-   "ex_ar": "كنا في زحمة مرورية أربعين دقيقة.",
-   "rel": "heavy traffic (مرادف قريب) · clear road (عكس)",
-   "use": "stuck in a traffic jam."
-  },
-  {
-   "w": "roundabout",
-   "ipa": "/ˈraʊndəbaʊt/",
-   "ar": "دوار",
-   "pron": "راونـدَباوت",
-   "pos": "noun",
-   "ex": "Take the second exit at the roundabout.",
-   "ex_ar": "خد المخرج التاني عند الدوار.",
-   "rel": "crossroads (مختلف) · junction (أعم)",
-   "use": "at the roundabout. الأمريكية traffic circle."
+   "use": "enough space / open space. كمان بمعنى الفضاء.",
+   "ex2": "There is no space for another car.",
+   "ex2_ar": "مفيش مساحة لعربية تانية."
   },
   {
    "w": "bus stop",
@@ -150,29 +70,61 @@
    "ex": "The nearest bus stop is five minutes away.",
    "ex_ar": "أقرب موقف باص على خمس دقايق.",
    "rel": "station (أكبر) · taxi rank (مختلف)",
-   "use": "at the bus stop / wait at the bus stop."
+   "use": "at the bus stop / wait at the bus stop.",
+   "ex2": "The bus stop is in front of the pharmacy.",
+   "ex2_ar": "موقف الباص قصاد الصيدلية."
   },
   {
-   "w": "cyclist",
-   "ipa": "/ˈsaɪklɪst/",
-   "ar": "راكب عجلة",
-   "pron": "سايكلِست",
+   "w": "square",
+   "ipa": "/skweə/",
+   "ar": "ميدان",
+   "pron": "سكوير",
    "pos": "noun",
-   "ex": "Cyclists use the new lanes near the river.",
-   "ex_ar": "ركاب العجل بيستخدموا المسارات الجديدة جنب النهر.",
-   "rel": "pedestrian (مختلف) · driver (مختلف)",
-   "use": "الجمع cyclists. الفعل cycle."
+   "ex": "There's a big square in front of the museum.",
+   "ex_ar": "في ميدان كبير قدام المتحف.",
+   "rel": "street (مختلف) · park (مرادف قريب)",
+   "use": "in the square / Tahrir Square.",
+   "ex2": "The main square is full on Fridays.",
+   "ex2_ar": "الميدان الرئيسي بيتملى أيام الجمعة."
   },
   {
-   "w": "resident",
-   "ipa": "/ˈrezɪdənt/",
-   "ar": "ساكن / مقيم",
-   "pron": "رِزِدَنت",
+   "w": "public transport",
+   "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+   "ar": "المواصلات العامة",
+   "pron": "پابليك ترانسپوت",
+   "pos": "noun phrase",
+   "ex": "Public transport here is cheap and fast.",
+   "ex_ar": "المواصلات العامة هنا رخيصة وسريعة.",
+   "rel": "private car (عكس) · taxi (جزء منها)",
+   "use": "take public transport. الأمريكية public transportation.",
+   "ex2": "Public transport is cheap here.",
+   "ex2_ar": "المواصلات العامة رخيصة هنا."
+  },
+  {
+   "w": "parking",
+   "ipa": "/ˈpɑːkɪŋ/",
+   "ar": "ركن السيارات",
+   "pron": "پاكِنج",
    "pos": "noun",
-   "ex": "Residents complained about the noise from the new road.",
-   "ex_ar": "السكان اشتكوا من الضوضاء من الطريق الجديد.",
-   "rel": "visitor (عكس) · local (مرادف قريب)",
-   "use": "local residents = السكان المحليين."
+   "ex": "Parking downtown is expensive and hard to find.",
+   "ex_ar": "الركن في وسط البلد غالي وصعب تلاقيه.",
+   "rel": "garage (مرادف قريب) · driving (مرتبط)",
+   "use": "free parking / a parking space. غير معدود.",
+   "ex2": "Parking is difficult near the market.",
+   "ex2_ar": "ركن السيارات صعب جنب السوق."
+  },
+  {
+   "w": "traffic jam",
+   "ipa": "/ˈtræfɪk dʒæm/",
+   "ar": "زحمة مرورية",
+   "pron": "ترافِك جام",
+   "pos": "noun phrase",
+   "ex": "We were in a traffic jam for forty minutes.",
+   "ex_ar": "كنا في زحمة مرورية أربعين دقيقة.",
+   "rel": "heavy traffic (مرادف قريب) · clear road (عكس)",
+   "use": "stuck in a traffic jam.",
+   "ex2": "We sat in a traffic jam for an hour.",
+   "ex2_ar": "قعدنا في زحمة مرورية ساعة."
   },
   {
    "w": "lift",
@@ -183,7 +135,87 @@
    "ex": "The building has a lift, but it's very slow.",
    "ex_ar": "العمارة فيها أسانسير، بس بطيء جداً.",
    "rel": "stairs (عكس) · escalator (مختلف)",
-   "use": "take the lift. الأمريكية elevator."
+   "use": "take the lift. الأمريكية elevator.",
+   "ex2": "The lift is out of order today.",
+   "ex2_ar": "الأسانسير عطلان النهاردة."
+  },
+  {
+   "w": "rent",
+   "ipa": "/rent/",
+   "ar": "إيجار / يستأجر",
+   "pron": "رِنت",
+   "pos": "noun / verb",
+   "ex": "The rent downtown is the highest in the city.",
+   "ex_ar": "الإيجار في وسط البلد هو الأعلى في المدينة.",
+   "rel": "buy (عكس) · own (عكس)",
+   "use": "pay rent / rent a flat. للبيع: for sale، للإيجار: for rent.",
+   "ex2": "The rent is high in this area.",
+   "ex2_ar": "الإيجار غالي في المنطقة دي."
+  },
+  {
+   "w": "bike lane",
+   "ipa": "/baɪk leɪn/",
+   "ar": "مسار للعجل",
+   "pron": "بايك لين",
+   "pos": "noun phrase",
+   "ex": "The new bike lanes make cycling safer.",
+   "ex_ar": "مسارات العجل الجديدة بتخلي ركوب العجل أأمن.",
+   "rel": "road (أعم) · pavement (للمشاة)",
+   "use": "in the bike lane.",
+   "ex2": "The new bike lane is wide.",
+   "ex2_ar": "مسار العجل الجديد واسع."
+  },
+  {
+   "w": "resident",
+   "ipa": "/ˈrezɪdənt/",
+   "ar": "ساكن / مقيم",
+   "pron": "رِزِدَنت",
+   "pos": "noun",
+   "ex": "Residents complained about the noise from the new road.",
+   "ex_ar": "السكان اشتكوا من الضوضاء من الطريق الجديد.",
+   "rel": "visitor (عكس) · local (مرادف قريب)",
+   "use": "local residents = السكان المحليين.",
+   "ex2": "Residents complained about the noise.",
+   "ex2_ar": "السكان اشتكوا من الصوت."
+  },
+  {
+   "w": "pedestrian",
+   "ipa": "/pəˈdestriən/",
+   "ar": "مار / شخص ماشي",
+   "pron": "بِدِستريَن",
+   "pos": "noun",
+   "ex": "The centre is closed to cars, so it's safe for pedestrians.",
+   "ex_ar": "الوسط مقفول للعربيات، فآمن للمشاة.",
+   "rel": "driver (عكس) · cyclist (مختلف)",
+   "use": "a pedestrian street = شارع للمشاة.",
+   "ex2": "Pedestrians have the right of way here.",
+   "ex2_ar": "المشاة ليهم الأولوية هنا."
+  },
+  {
+   "w": "roundabout",
+   "ipa": "/ˈraʊndəbaʊt/",
+   "ar": "دوار",
+   "pron": "راونـدَباوت",
+   "pos": "noun",
+   "ex": "Take the second exit at the roundabout.",
+   "ex_ar": "خد المخرج التاني عند الدوار.",
+   "rel": "crossroads (مختلف) · junction (أعم)",
+   "use": "at the roundabout. الأمريكية traffic circle.",
+   "ex2": "Take the second exit at the roundabout.",
+   "ex2_ar": "خد المخرج التاني عند الدوار."
+  },
+  {
+   "w": "cyclist",
+   "ipa": "/ˈsaɪklɪst/",
+   "ar": "راكب عجلة",
+   "pron": "سايكلِست",
+   "pos": "noun",
+   "ex": "Cyclists use the new lanes near the river.",
+   "ex_ar": "ركاب العجل بيستخدموا المسارات الجديدة جنب النهر.",
+   "rel": "pedestrian (مختلف) · driver (مختلف)",
+   "use": "الجمع cyclists. الفعل cycle.",
+   "ex2": "Cyclists use this road every morning.",
+   "ex2_ar": "راكبي العجل بيستعملوا الطريق ده كل صباح."
   },
   {
    "w": "skyline",
@@ -194,7 +226,9 @@
    "ex": "The skyline is full of new towers.",
    "ex_ar": "أفق المدينة مليان أبراج جديدة.",
    "rel": "view (مرادف قريب) · landscape (مختلف)",
-   "use": "the city skyline."
+   "use": "the city skyline.",
+   "ex2": "The skyline looks beautiful at night.",
+   "ex2_ar": "أفق المدينة بيبان جميل بالليل."
   }
  ],
  "grammar": {

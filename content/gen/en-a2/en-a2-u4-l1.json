@@ -10,37 +10,17 @@
  "explain_ar": "لما بتشتري حاجة، بتحتاج تسأل عن الكمية والسعر. How much + غير معدود (How much money? How much sugar?) و How many + معدود جمع (How many apples?). some في الإثبات والعروض (Would you like some tea?)، و any في النفي والسؤال (We don't have any bags. Do you have any bread?). much و many أكتر في النفي والسؤال، وفي الإثبات بنستخدم a lot of. a few + معدود جمع (a few coins)، و a little + غير معدود (a little money). وكلمات الشراء: budget، bargain، offer، deal، checkout، delivery.",
  "vocab": [
   {
-   "w": "afford",
-   "ipa": "/əˈfɔːd/",
-   "ar": "يقدر يدفع تمن حاجة",
-   "pron": "أفود",
-   "pos": "verb",
-   "ex": "I can't afford a new phone this month.",
-   "ex_ar": "مش قادر أدفع تمن موبايل جديد الشهر ده.",
-   "rel": "can pay for (مرادف) · be too expensive (عكس)",
-   "use": "can/can't afford + اسم أو to + فعل. مابنقولش afford money for."
-  },
-  {
-   "w": "bargain",
-   "ipa": "/ˈbɑːɡɪn/",
-   "ar": "صفقة رخيصة / يفاصل",
-   "pron": "باجِن",
+   "w": "order",
+   "ipa": "/ˈɔːdə/",
+   "ar": "طلب / يطلب",
+   "pron": "أودَه",
    "pos": "noun / verb",
-   "ex": "These shoes were only 200 pounds. What a bargain!",
-   "ex_ar": "الجزمة دي كانت بـ200 جنيه بس. يا سلام على الصفقة!",
-   "rel": "deal (مرادف) · rip-off (عكس)",
-   "use": "a real bargain = حاجة رخيصة وقيمتها عالية. الفعل bargain = يفاصل في السعر."
-  },
-  {
-   "w": "budget",
-   "ipa": "/ˈbʌdʒɪt/",
-   "ar": "ميزانية",
-   "pron": "بَدجِت",
-   "pos": "noun / verb",
-   "ex": "My monthly budget for food is 3000 pounds.",
-   "ex_ar": "ميزانيتي الشهرية للأكل 3000 جنيه.",
-   "rel": "plan (مرادف قريب) · overspend (عكس)",
-   "use": "on a budget = بميزانية محدودة. الفعل budget for something."
+   "ex": "I ordered the shoes online and they arrived in two days.",
+   "ex_ar": "طلبت الجزمة أونلاين ووصلت في يومين.",
+   "rel": "buy (مرادف قريب) · cancel (عكس)",
+   "use": "place an order / order something online.",
+   "ex2": "I ordered a table online.",
+   "ex2_ar": "طلبت ترابيزة أونلاين."
   },
   {
    "w": "deal",
@@ -51,7 +31,9 @@
    "ex": "The shop had a good deal: two shirts for the price of one.",
    "ex_ar": "المحل كان عنده عرض حلو: قميصين بسعر واحد.",
    "rel": "offer (مرادف) · bargain (مرادف قريب)",
-   "use": "a good deal / make a deal = يتفق."
+   "use": "a good deal / make a deal = يتفق.",
+   "ex2": "They made a deal with the shop.",
+   "ex2_ar": "عملوا اتفاق مع المحل."
   },
   {
    "w": "offer",
@@ -62,51 +44,9 @@
    "ex": "There's a special offer on coffee this week.",
    "ex_ar": "في عرض خاص على القهوة الأسبوع ده.",
    "rel": "deal (مرادف) · full price (عكس)",
-   "use": "a special offer / on offer = معروض بسعر أقل."
-  },
-  {
-   "w": "value",
-   "ipa": "/ˈvæljuː/",
-   "ar": "قيمة",
-   "pron": "فاليو",
-   "pos": "noun / verb",
-   "ex": "This bag is good value for money.",
-   "ex_ar": "الشنطة دي قيمتها حلوة بالنسبة لسعرها.",
-   "rel": "worth (مرادف قريب) · price (مختلف)",
-   "use": "good value for money = تستاهل تمنها. الفعل value = يقدّر."
-  },
-  {
-   "w": "worth",
-   "ipa": "/wɜːθ/",
-   "ar": "يستاهل / بقيمة",
-   "pron": "وِرث",
-   "pos": "adjective",
-   "ex": "The ticket is worth 150 pounds.",
-   "ex_ar": "التذكرة قيمتها 150 جنيه.",
-   "rel": "value (مرادف قريب) · useless (عكس)",
-   "use": "be worth + سعر أو فعل بـ ing: It's worth buying."
-  },
-  {
-   "w": "waste",
-   "ipa": "/weɪst/",
-   "ar": "يضيع / إسراف",
-   "pron": "ويست",
-   "pos": "verb / noun",
-   "ex": "Don't waste money on things you don't need.",
-   "ex_ar": "ماتضيعش فلوس على حاجات مش محتاجها.",
-   "rel": "spend badly (مرادف) · save (عكس)",
-   "use": "waste money / waste time. a waste of money = إهدار فلوس."
-  },
-  {
-   "w": "fitting room",
-   "ipa": "/ˈfɪtɪŋ ruːm/",
-   "ar": "غرفة القياس",
-   "pron": "فيتينج روم",
-   "pos": "noun phrase",
-   "ex": "The fitting rooms are at the back of the shop.",
-   "ex_ar": "غرف القياس في آخر المحل.",
-   "rel": "try on (فعل مرتبط) · checkout (مختلف)",
-   "use": "in the fitting room = في غرفة القياس. الجمع fitting rooms."
+   "use": "a special offer / on offer = معروض بسعر أقل.",
+   "ex2": "The shop has an offer on phones this week.",
+   "ex2_ar": "المحل عنده عرض على الموبايلات الأسبوع ده."
   },
   {
    "w": "shop assistant",
@@ -117,18 +57,87 @@
    "ex": "The shop assistant helped me find my size.",
    "ex_ar": "البائع ساعدني ألاقي مقاسي.",
    "rel": "cashier (مختلف) · customer (عكس)",
-   "use": "الأمريكي بيقول sales assistant أو clerk."
+   "use": "الأمريكي بيقول sales assistant أو clerk.",
+   "ex2": "The shop assistant helped me find my size.",
+   "ex2_ar": "البائع ساعدني ألاقي مقاسي."
   },
   {
-   "w": "trolley",
-   "ipa": "/ˈtrɒli/",
-   "ar": "عربة تسوق",
-   "pron": "ترولي",
-   "pos": "noun",
-   "ex": "We filled a trolley with food for the week.",
-   "ex_ar": "مليت عربة أكل للأسبوع.",
-   "rel": "basket (أصغر) · bag (مختلف)",
-   "use": "الأمريكي بيقول cart. الجمع trolleys."
+   "w": "afford",
+   "ipa": "/əˈfɔːd/",
+   "ar": "يقدر يدفع تمن حاجة",
+   "pron": "أفود",
+   "pos": "verb",
+   "ex": "I can't afford a new phone this month.",
+   "ex_ar": "مش قادر أدفع تمن موبايل جديد الشهر ده.",
+   "rel": "can pay for (مرادف) · be too expensive (عكس)",
+   "use": "can/can't afford + اسم أو to + فعل. مابنقولش afford money for.",
+   "ex2": "We can't afford a new car this year.",
+   "ex2_ar": "مش قادرين ندفع تمن عربية جديدة السنة دي."
+  },
+  {
+   "w": "value",
+   "ipa": "/ˈvæljuː/",
+   "ar": "قيمة",
+   "pron": "فاليو",
+   "pos": "noun / verb",
+   "ex": "This bag is good value for money.",
+   "ex_ar": "الشنطة دي قيمتها حلوة بالنسبة لسعرها.",
+   "rel": "worth (مرادف قريب) · price (مختلف)",
+   "use": "good value for money = تستاهل تمنها. الفعل value = يقدّر.",
+   "ex2": "This phone is good value for the money.",
+   "ex2_ar": "الموبايل ده قيمته حلوة بالنسبة لتمنه."
+  },
+  {
+   "w": "worth",
+   "ipa": "/wɜːθ/",
+   "ar": "يستاهل / بقيمة",
+   "pron": "وِرث",
+   "pos": "adjective",
+   "ex": "The ticket is worth 150 pounds.",
+   "ex_ar": "التذكرة قيمتها 150 جنيه.",
+   "rel": "value (مرادف قريب) · useless (عكس)",
+   "use": "be worth + سعر أو فعل بـ ing: It's worth buying.",
+   "ex2": "That watch is not worth the price.",
+   "ex2_ar": "الساعة دي مش بتستاهل السعر."
+  },
+  {
+   "w": "waste",
+   "ipa": "/weɪst/",
+   "ar": "يضيع / إسراف",
+   "pron": "ويست",
+   "pos": "verb / noun",
+   "ex": "Don't waste money on things you don't need.",
+   "ex_ar": "ماتضيعش فلوس على حاجات مش محتاجها.",
+   "rel": "spend badly (مرادف) · save (عكس)",
+   "use": "waste money / waste time. a waste of money = إهدار فلوس.",
+   "ex2": "Don't waste money on things you never use.",
+   "ex2_ar": "متضيعش فلوس على حاجات عمرك ما هتستعملها."
+  },
+  {
+   "w": "bargain",
+   "ipa": "/ˈbɑːɡɪn/",
+   "ar": "صفقة رخيصة / يفاصل",
+   "pron": "باجِن",
+   "pos": "noun / verb",
+   "ex": "These shoes were only 200 pounds. What a bargain!",
+   "ex_ar": "الجزمة دي كانت بـ200 جنيه بس. يا سلام على الصفقة!",
+   "rel": "deal (مرادف) · rip-off (عكس)",
+   "use": "a real bargain = حاجة رخيصة وقيمتها عالية. الفعل bargain = يفاصل في السعر.",
+   "ex2": "I got this jacket for a bargain.",
+   "ex2_ar": "جبت الجاكيت ده بصفقة رخيصة."
+  },
+  {
+   "w": "budget",
+   "ipa": "/ˈbʌdʒɪt/",
+   "ar": "ميزانية",
+   "pron": "بَدجِت",
+   "pos": "noun / verb",
+   "ex": "My monthly budget for food is 3000 pounds.",
+   "ex_ar": "ميزانيتي الشهرية للأكل 3000 جنيه.",
+   "rel": "plan (مرادف قريب) · overspend (عكس)",
+   "use": "on a budget = بميزانية محدودة. الفعل budget for something.",
+   "ex2": "Our food budget is two thousand pounds a month.",
+   "ex2_ar": "ميزانية الأكل عندنا ألفين جنيه في الشهر."
   },
   {
    "w": "basket",
@@ -139,7 +148,9 @@
    "ex": "I only need a basket for these few things.",
    "ex_ar": "محتاج سلة بس للحاجات القليلة دي.",
    "rel": "trolley (أكبر) · bag (مختلف)",
-   "use": "a shopping basket."
+   "use": "a shopping basket.",
+   "ex2": "Take a basket if you need only a few things.",
+   "ex2_ar": "خد سلة لو محتاج حاجات قليلة."
   },
   {
    "w": "checkout",
@@ -150,7 +161,9 @@
    "ex": "There was a long queue at the checkout.",
    "ex_ar": "كان في طابور طويل عند الكاشير.",
    "rel": "cashier (مرادف قريب) · shelves (عكس)",
-   "use": "at the checkout / online checkout."
+   "use": "at the checkout / online checkout.",
+   "ex2": "There was a long line at the checkout.",
+   "ex2_ar": "كان في طابور طويل عند الكاشير."
   },
   {
    "w": "delivery",
@@ -161,18 +174,35 @@
    "ex": "Delivery is free if you spend more than 500 pounds.",
    "ex_ar": "التوصيل مجاني لو اشتريت أكتر من 500 جنيه.",
    "rel": "shipping (مرادف) · pickup (عكس)",
-   "use": "free delivery / next-day delivery. الفعل deliver."
+   "use": "free delivery / next-day delivery. الفعل deliver.",
+   "ex2": "Delivery takes two days.",
+   "ex2_ar": "التوصيل بياخد يومين."
   },
   {
-   "w": "order",
-   "ipa": "/ˈɔːdə/",
-   "ar": "طلب / يطلب",
-   "pron": "أودَه",
-   "pos": "noun / verb",
-   "ex": "I ordered the shoes online and they arrived in two days.",
-   "ex_ar": "طلبت الجزمة أونلاين ووصلت في يومين.",
-   "rel": "buy (مرادف قريب) · cancel (عكس)",
-   "use": "place an order / order something online."
+   "w": "fitting room",
+   "ipa": "/ˈfɪtɪŋ ruːm/",
+   "ar": "غرفة القياس",
+   "pron": "فيتينج روم",
+   "pos": "noun phrase",
+   "ex": "The fitting rooms are at the back of the shop.",
+   "ex_ar": "غرف القياس في آخر المحل.",
+   "rel": "try on (فعل مرتبط) · checkout (مختلف)",
+   "use": "in the fitting room = في غرفة القياس. الجمع fitting rooms.",
+   "ex2": "The fitting room is at the back.",
+   "ex2_ar": "غرفة القياس في الآخر."
+  },
+  {
+   "w": "trolley",
+   "ipa": "/ˈtrɒli/",
+   "ar": "عربة تسوق",
+   "pron": "ترولي",
+   "pos": "noun",
+   "ex": "We filled a trolley with food for the week.",
+   "ex_ar": "مليت عربة أكل للأسبوع.",
+   "rel": "basket (أصغر) · bag (مختلف)",
+   "use": "الأمريكي بيقول cart. الجمع trolleys.",
+   "ex2": "Our trolley was full of fruit.",
+   "ex2_ar": "عربة التسوق كانت مليانة فاكهة."
   },
   {
    "w": "coupon",
@@ -183,7 +213,9 @@
    "ex": "I used a coupon and saved fifty pounds.",
    "ex_ar": "استخدمت كوبون ووفّرت خمسين جنيه.",
    "rel": "voucher (مرادف) · full price (عكس)",
-   "use": "a discount coupon / use a coupon."
+   "use": "a discount coupon / use a coupon.",
+   "ex2": "I used a coupon and saved fifty pounds.",
+   "ex2_ar": "استعملت كوبون ووفّرت خمسين جنيه."
   },
   {
    "w": "voucher",
@@ -194,7 +226,9 @@
    "ex": "My aunt gave me a gift voucher for the bookshop.",
    "ex_ar": "خالتي أدتني قسيمة هدية لمكتبة.",
    "rel": "coupon (مرادف قريب) · cash (مختلف)",
-   "use": "a gift voucher = قسيمة هدية."
+   "use": "a gift voucher = قسيمة هدية.",
+   "ex2": "She paid with a gift voucher.",
+   "ex2_ar": "هي دفعت بقسيمة هدية."
   }
  ],
  "grammar": {

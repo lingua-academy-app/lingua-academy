@@ -10,15 +10,17 @@
  "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي luckily و unfortunately بتحط إحساس للقصة.",
  "vocab": [
   {
-   "w": "apologize",
-   "ipa": "/əˈpɒlədʒaɪz/",
-   "ar": "يعتذر",
-   "pron": "أبولُجايز",
+   "w": "describe",
+   "ipa": "/dɪˈskraɪb/",
+   "ar": "يوصف",
+   "pron": "دِسكرايب",
    "pos": "verb",
-   "ex": "He apologized for arriving late.",
-   "ex_ar": "اعتذر لأنه وصل متأخر.",
-   "rel": "say sorry (مرادف) · thank (مختلف)",
-   "use": "apologize for + سبب / apologize to + شخص. الاسم apology."
+   "ex": "Can you describe the place where you stayed?",
+   "ex_ar": "تقدر توصف المكان اللي قعدت فيه؟",
+   "rel": "explain (مرادف قريب) · keep secret (عكس)",
+   "use": "describe something to someone. الاسم description.",
+   "ex2": "Can you describe the bag you lost?",
+   "ex2_ar": "تقدر توصف الشنطة اللي ضاعت منك؟"
   },
   {
    "w": "complain",
@@ -29,7 +31,9 @@
    "ex": "We complained about the noise at the hostel.",
    "ex_ar": "اشتكينا من الضوضاء في بيت الشباب.",
    "rel": "object to (مرادف رسمي) · praise (عكس)",
-   "use": "complain about something / complain to someone."
+   "use": "complain about something / complain to someone.",
+   "ex2": "Guests complained about the noise.",
+   "ex2_ar": "الضيوف اشتكوا من الضوضاء."
   },
   {
    "w": "mention",
@@ -40,18 +44,9 @@
    "ex": "She mentioned that the gallery was free on Fridays.",
    "ex_ar": "ذكرت إن الجاليري مجاني أيام الجمعة.",
    "rel": "say (مرادف قريب) · hide (عكس)",
-   "use": "mention something أو mention that... مابنقولش mention about."
-  },
-  {
-   "w": "describe",
-   "ipa": "/dɪˈskraɪb/",
-   "ar": "يوصف",
-   "pron": "دِسكرايب",
-   "pos": "verb",
-   "ex": "Can you describe the place where you stayed?",
-   "ex_ar": "تقدر توصف المكان اللي قعدت فيه؟",
-   "rel": "explain (مرادف قريب) · keep secret (عكس)",
-   "use": "describe something to someone. الاسم description."
+   "use": "mention something أو mention that... مابنقولش mention about.",
+   "ex2": "She mentioned your name in the meeting.",
+   "ex2_ar": "هي ذكرت اسمك في الاجتماع."
   },
   {
    "w": "shout",
@@ -62,7 +57,10 @@
    "ex": "The guide shouted so everyone could hear.",
    "ex_ar": "المرشد زعق عشان الكل يسمع.",
    "rel": "yell (مرادف) · whisper (عكس)",
-   "use": "shout at someone = يزعق عليه / shout to someone = ينادي عليه."
+   "use": "shout at someone = يزعق عليه / shout to someone = ينادي عليه.",
+   "ant": "whisper",
+   "ex2": "Don't shout; the baby is asleep.",
+   "ex2_ar": "متزعقش، البيبي نايم."
   },
   {
    "w": "argue",
@@ -73,7 +71,10 @@
    "ex": "They argued about the bill for ten minutes.",
    "ex_ar": "اتجادلوا على الحساب عشر دقايق.",
    "rel": "disagree (مرادف قريب) · agree (عكس)",
-   "use": "argue with someone about something. الاسم argument."
+   "use": "argue with someone about something. الاسم argument.",
+   "ant": "agree",
+   "ex2": "They argued about the bill.",
+   "ex2_ar": "اتخانقوا على الحساب."
   },
   {
    "w": "promise",
@@ -84,7 +85,9 @@
    "ex": "He promised to send the photos, but he didn't.",
    "ex_ar": "وعد يبعت الصور، بس مابعتهاش.",
    "rel": "swear (مرادف قوي) · refuse (عكس)",
-   "use": "promise to do something / promise someone something."
+   "use": "promise to do something / promise someone something.",
+   "ex2": "He promised to call me back.",
+   "ex2_ar": "هو وعد إنه يرجعلي."
   },
   {
    "w": "refuse",
@@ -95,7 +98,10 @@
    "ex": "She refused to pay the extra charge.",
    "ex_ar": "رفضت تدفع الرسوم الزيادة.",
    "rel": "say no (مرادف) · accept (عكس)",
-   "use": "refuse to do something. الاسم refusal."
+   "use": "refuse to do something. الاسم refusal.",
+   "ant": "accept",
+   "ex2": "She refused the second cup of tea.",
+   "ex2_ar": "هي رفضت كوباية الشاي التانية."
   },
   {
    "w": "accept",
@@ -106,18 +112,10 @@
    "ex": "We accepted the invitation and went on Saturday.",
    "ex_ar": "قبلنا الدعوة وروحنا يوم السبت.",
    "rel": "agree (مرادف) · refuse (عكس)",
-   "use": "accept + اسم أو accept to do. متتلخبطش مع except (ما عدا)."
-  },
-  {
-   "w": "luckily",
-   "ipa": "/ˈlʌkɪli/",
-   "ar": "لحسن الحظ",
-   "pron": "لاكِلي",
-   "pos": "adverb",
-   "ex": "Luckily, we found a taxi after ten minutes.",
-   "ex_ar": "لحسن الحظ لقينا تاكسي بعد عشر دقايق.",
-   "rel": "fortunately (مرادف) · unfortunately (عكس)",
-   "use": "بتيجي في أول الجملة غالباً مع فاصلة."
+   "use": "accept + اسم أو accept to do. متتلخبطش مع except (ما عدا).",
+   "ant": "refuse",
+   "ex2": "He accepted the invitation happily.",
+   "ex2_ar": "هو قبل الدعوة بسرور."
   },
   {
    "w": "unfortunately",
@@ -128,7 +126,10 @@
    "ex": "Unfortunately, the gallery was closed.",
    "ex_ar": "للأسف الجاليري كان مقفول.",
    "rel": "sadly (مرادف) · luckily (عكس)",
-   "use": "بتيجي في أول الجملة مع فاصلة، أو قبل الفعل."
+   "use": "بتيجي في أول الجملة مع فاصلة، أو قبل الفعل.",
+   "ant": "luckily",
+   "ex2": "Unfortunately, the museum was closed.",
+   "ex2_ar": "للأسف المتحف كان مقفول."
   },
   {
    "w": "suddenly",
@@ -139,7 +140,9 @@
    "ex": "Suddenly, the lights went off and everyone stopped talking.",
    "ex_ar": "فجأة النور قطع والكل بطل يتكلم.",
    "rel": "all at once (مرادف) · slowly (عكس)",
-   "use": "بتحكي حدث مفاجئ، وبتيجي قبل الفعل أو في أول الجملة."
+   "use": "بتحكي حدث مفاجئ، وبتيجي قبل الفعل أو في أول الجملة.",
+   "ex2": "Suddenly the lights went out.",
+   "ex2_ar": "فجأة النور قطع."
   },
   {
    "w": "finally",
@@ -150,40 +153,10 @@
    "ex": "Finally, we arrived home at two in the morning.",
    "ex_ar": "أخيراً وصلنا البيت الساعة اتنين الصبح.",
    "rel": "in the end (مرادف) · at first (عكس)",
-   "use": "للنهاية بعد انتظار طويل."
-  },
-  {
-   "w": "afterwards",
-   "ipa": "/ˈɑːftəwədz/",
-   "ar": "بعد كده",
-   "pron": "أفتَوَردز",
-   "pos": "adverb",
-   "ex": "We watched the parade and afterwards we had dinner.",
-   "ex_ar": "اتفرجنا على الاستعراض وبعد كده اتعشينا.",
-   "rel": "after that (مرادف) · before (عكس)",
-   "use": "بتيجي في أول الجملة أو آخرها. الأمريكية afterwards كمان."
-  },
-  {
-   "w": "disappointed",
-   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
-   "ar": "محبط / مخيَّب",
-   "pron": "دِسَبوينتِد",
-   "pos": "adjective",
-   "ex": "We were disappointed because the concert was cancelled.",
-   "ex_ar": "كنا محبطين لأن الحفلة اتلغت.",
-   "rel": "sad (مرادف) · delighted (عكس)",
-   "use": "disappointed with/about something. الفعل disappoint."
-  },
-  {
-   "w": "annoyed",
-   "ipa": "/əˈnɔɪd/",
-   "ar": "متضايق / متعصب",
-   "pron": "أنويد",
-   "pos": "adjective",
-   "ex": "She was annoyed because the train was late again.",
-   "ex_ar": "كانت متضايقة لأن القطار اتأخر تاني.",
-   "rel": "irritated (مرادف) · pleased (عكس)",
-   "use": "annoyed with someone / annoyed about something."
+   "use": "للنهاية بعد انتظار طويل.",
+   "ant": "firstly",
+   "ex2": "Finally, we reached the hotel.",
+   "ex2_ar": "أخيراً وصلنا الفندق."
   },
   {
    "w": "realize",
@@ -194,7 +167,78 @@
    "ex": "I realized I had the wrong address.",
    "ex_ar": "أدركت إن العنوان غلط.",
    "rel": "understand (مرادف) · ignore (عكس)",
-   "use": "realize that... / realize something. البريطاني بيكتبها realise."
+   "use": "realize that... / realize something. البريطاني بيكتبها realise.",
+   "ex2": "I realized I had the wrong address.",
+   "ex2_ar": "أدركت إن العنوان غلط."
+  },
+  {
+   "w": "apologize",
+   "ipa": "/əˈpɒlədʒaɪz/",
+   "ar": "يعتذر",
+   "pron": "أبولُجايز",
+   "pos": "verb",
+   "ex": "He apologized for arriving late.",
+   "ex_ar": "اعتذر لأنه وصل متأخر.",
+   "rel": "say sorry (مرادف) · thank (مختلف)",
+   "use": "apologize for + سبب / apologize to + شخص. الاسم apology.",
+   "ex2": "He apologized for being late.",
+   "ex2_ar": "هو اعتذر إنه اتأخر."
+  },
+  {
+   "w": "disappointed",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "ar": "محبط / مخيَّب",
+   "pron": "دِسَبوينتِد",
+   "pos": "adjective",
+   "ex": "We were disappointed because the concert was cancelled.",
+   "ex_ar": "كنا محبطين لأن الحفلة اتلغت.",
+   "rel": "sad (مرادف) · delighted (عكس)",
+   "use": "disappointed with/about something. الفعل disappoint.",
+   "ant": "delighted",
+   "ex2": "I was disappointed with the film.",
+   "ex2_ar": "كنت مخيَّب من الفيلم."
+  },
+  {
+   "w": "annoyed",
+   "ipa": "/əˈnɔɪd/",
+   "ar": "متضايق / متعصب",
+   "pron": "أنويد",
+   "pos": "adjective",
+   "ex": "She was annoyed because the train was late again.",
+   "ex_ar": "كانت متضايقة لأن القطار اتأخر تاني.",
+   "rel": "irritated (مرادف) · pleased (عكس)",
+   "use": "annoyed with someone / annoyed about something.",
+   "ant": "pleased",
+   "ex2": "He was annoyed about the delay.",
+   "ex2_ar": "هو كان متضايق من التأخير."
+  },
+  {
+   "w": "afterwards",
+   "ipa": "/ˈɑːftəwədz/",
+   "ar": "بعد كده",
+   "pron": "أفتَوَردز",
+   "pos": "adverb",
+   "ex": "We watched the parade and afterwards we had dinner.",
+   "ex_ar": "اتفرجنا على الاستعراض وبعد كده اتعشينا.",
+   "rel": "after that (مرادف) · before (عكس)",
+   "use": "بتيجي في أول الجملة أو آخرها. الأمريكية afterwards كمان.",
+   "ant": "before",
+   "ex2": "We ate and afterwards we walked.",
+   "ex2_ar": "أكلنا وبعد كده مشينا."
+  },
+  {
+   "w": "luckily",
+   "ipa": "/ˈlʌkɪli/",
+   "ar": "لحسن الحظ",
+   "pron": "لاكِلي",
+   "pos": "adverb",
+   "ex": "Luckily, we found a taxi after ten minutes.",
+   "ex_ar": "لحسن الحظ لقينا تاكسي بعد عشر دقايق.",
+   "rel": "fortunately (مرادف) · unfortunately (عكس)",
+   "use": "بتيجي في أول الجملة غالباً مع فاصلة.",
+   "ant": "unfortunately",
+   "ex2": "Luckily, we found a taxi quickly.",
+   "ex2_ar": "لحسن الحظ لقينا تاكسي بسرعة."
   }
  ],
  "grammar": {

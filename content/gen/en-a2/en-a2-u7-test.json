@@ -10,48 +10,17 @@
  "explain_ar": "اختبار الوحدة السابعة. بيراجع: have to / has to / don't have to، والفرق بين mustn't و don't have to، والنصيحة بـ why don't you / try + -ing، وكلمات الصحة والطوارئ. راجع الفرق ده قبل ما تبدأ: mustn't = ممنوع، don't have to = مش لازم.",
  "vocab": [
   {
-   "w": "sore throat",
-   "ipa": "/ˌsɔː ˈθrəʊt/",
-   "ar": "التهاب في الزور",
-   "pron": "سور ثروت",
+   "w": "gym",
+   "ipa": "/dʒɪm/",
+   "ar": "جيم",
+   "pron": "جيم",
    "pos": "noun",
-   "ex": "I have a sore throat, so I drink warm water with honey.",
-   "ex_ar": "عندي التهاب في الزور، فبشرب ميه دافية بعسل.",
-   "rel": "throat (الزور) · cold (برد)",
-   "use": "have a sore throat."
-  },
-  {
-   "w": "symptom",
-   "ipa": "/ˈsɪmptəm/",
-   "ar": "عرض (مرض)",
-   "pron": "سيمپتِم",
-   "pos": "noun",
-   "ex": "A fever is a symptom of many illnesses.",
-   "ex_ar": "السخونية عرض لكذا مرض.",
-   "rel": "sign (علامة) · cure (علاج)",
-   "use": "a symptom of + المرض."
-  },
-  {
-   "w": "painkiller",
-   "ipa": "/ˈpeɪnkɪlə/",
-   "ar": "مسكن",
-   "pron": "پين كيلَر",
-   "pos": "noun",
-   "ex": "The pharmacist gave me a painkiller for my back.",
-   "ex_ar": "الصيدلي أداني مسكن لضهري.",
-   "rel": "pill (حبة) · dose (جرعة)",
-   "use": "take a painkiller."
-  },
-  {
-   "w": "allergic",
-   "ipa": "/əˈlɜːdʒɪk/",
-   "ar": "عنده حساسية",
-   "pron": "أليرجيك",
-   "pos": "adjective",
-   "ex": "Tell the doctor if you are allergic to anything.",
-   "ex_ar": "قول للدكتور لو عندك حساسية من أي حاجة.",
-   "rel": "allergy (حساسية) · safe (آمن)",
-   "use": "allergic to + حاجة."
+   "ex": "He goes to the gym after work twice a week.",
+   "ex_ar": "بيروح الجيم بعد الشغل مرتين في الأسبوع.",
+   "rel": "workout (تمرين) · exercise (تمرين)",
+   "use": "go to the gym.",
+   "ex2": "The gym is closed on Friday.",
+   "ex2_ar": "الجيم مقفول يوم الجمعة."
   },
   {
    "w": "weight",
@@ -62,29 +31,9 @@
    "ex": "Regular exercise helps you keep a healthy weight.",
    "ex_ar": "الرياضة المنتظمة بتساعدك تحافظ على وزن صحي.",
    "rel": "lose weight (يخس) · heavy (تقيل)",
-   "use": "keep a healthy weight."
-  },
-  {
-   "w": "gym",
-   "ipa": "/dʒɪm/",
-   "ar": "جيم",
-   "pron": "جيم",
-   "pos": "noun",
-   "ex": "He goes to the gym after work twice a week.",
-   "ex_ar": "بيروح الجيم بعد الشغل مرتين في الأسبوع.",
-   "rel": "workout (تمرين) · exercise (تمرين)",
-   "use": "go to the gym."
-  },
-  {
-   "w": "first aid",
-   "ipa": "/ˌfɜːst ˈeɪd/",
-   "ar": "إسعافات أولية",
-   "pron": "فيرست إيد",
-   "pos": "noun",
-   "ex": "Every car should have a first-aid kit.",
-   "ex_ar": "كل عربية لازم يكون فيها شنطة إسعافات أولية.",
-   "rel": "emergency room (طوارئ) · bandage (ضمادة)",
-   "use": "first-aid kit = شنطة إسعافات."
+   "use": "keep a healthy weight.",
+   "ex2": "My weight is the same as last year.",
+   "ex2_ar": "وزني زي السنة اللي فاتت."
   },
   {
    "w": "seat belt",
@@ -95,7 +44,74 @@
    "ex": "Always wear a seat belt in the back seat too.",
    "ex_ar": "البس حزام الأمان حتى في الكنبة الورانية.",
    "rel": "helmet (خوذة) · safe (آمن)",
-   "use": "wear / fasten a seat belt."
+   "use": "wear / fasten a seat belt.",
+   "ex2": "Always wear your seat belt.",
+   "ex2_ar": "اربط حزام الأمان دايمًا."
+  },
+  {
+   "w": "symptom",
+   "ipa": "/ˈsɪmptəm/",
+   "ar": "عرض (مرض)",
+   "pron": "سيمپتِم",
+   "pos": "noun",
+   "ex": "A fever is a symptom of many illnesses.",
+   "ex_ar": "السخونية عرض لكذا مرض.",
+   "rel": "sign (علامة) · cure (علاج)",
+   "use": "a symptom of + المرض.",
+   "ex2": "A headache is a common symptom of stress.",
+   "ex2_ar": "الصداع عرض شائع للضغط."
+  },
+  {
+   "w": "first aid",
+   "ipa": "/ˌfɜːst ˈeɪd/",
+   "ar": "إسعافات أولية",
+   "pron": "فيرست إيد",
+   "pos": "noun",
+   "ex": "Every car should have a first-aid kit.",
+   "ex_ar": "كل عربية لازم يكون فيها شنطة إسعافات أولية.",
+   "rel": "emergency room (طوارئ) · bandage (ضمادة)",
+   "use": "first-aid kit = شنطة إسعافات.",
+   "ex2": "He learned first aid at work.",
+   "ex2_ar": "هو اتعلم إسعافات أولية في الشغل."
+  },
+  {
+   "w": "sore throat",
+   "ipa": "/ˌsɔː ˈθrəʊt/",
+   "ar": "التهاب في الزور",
+   "pron": "سور ثروت",
+   "pos": "noun",
+   "ex": "I have a sore throat, so I drink warm water with honey.",
+   "ex_ar": "عندي التهاب في الزور، فبشرب ميه دافية بعسل.",
+   "rel": "throat (الزور) · cold (برد)",
+   "use": "have a sore throat.",
+   "ex2": "I have a sore throat and a cough.",
+   "ex2_ar": "عندي التهاب في الزور وكحة."
+  },
+  {
+   "w": "painkiller",
+   "ipa": "/ˈpeɪnkɪlə/",
+   "ar": "مسكن",
+   "pron": "پين كيلَر",
+   "pos": "noun",
+   "ex": "The pharmacist gave me a painkiller for my back.",
+   "ex_ar": "الصيدلي أداني مسكن لضهري.",
+   "rel": "pill (حبة) · dose (جرعة)",
+   "use": "take a painkiller.",
+   "ex2": "Take a painkiller after food.",
+   "ex2_ar": "خد مسكن بعد الأكل."
+  },
+  {
+   "w": "allergic",
+   "ipa": "/əˈlɜːdʒɪk/",
+   "ar": "عنده حساسية",
+   "pron": "أليرجيك",
+   "pos": "adjective",
+   "ex": "Tell the doctor if you are allergic to anything.",
+   "ex_ar": "قول للدكتور لو عندك حساسية من أي حاجة.",
+   "rel": "allergy (حساسية) · safe (آمن)",
+   "use": "allergic to + حاجة.",
+   "ex2": "I am allergic to nuts.",
+   "ex2_ar": "عندي حساسية من المكسرات."
   }
  ],
  "grammar": {

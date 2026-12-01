@@ -10,15 +10,17 @@
  "explain_ar": "عشان تزن قرار أو تغيير: advantage (ميزة)، disadvantage (عيب)، benefit (فايدة)، drawback (سلبية)، impact (أثر)، consequence (نتيجة)، outcome (نتيجة نهائية)، factor (عامل)، aspect (جانب). وبنقول: One advantage of the metro is that it is fast. / The main drawback is the cost. وبنشرح النتيجة بـ so / because / that is why. وكلمات التحليل: trend (اتجاه)، rise (زيادة)، decline (انخفاض)، predict (يتوقع)، reflect (يتأمل/يعكس)، compare (يقارن)، challenge (تحدي)، solution (حل)، measure (إجراء)، priority (أولوية)، progress (تقدم)، achievement (إنجاز)، failure (فشل)، effort (مجهود).",
  "vocab": [
   {
-   "w": "decline",
-   "ipa": "/dɪˈklaɪn/",
-   "ar": "انخفاض / يقل",
-   "pron": "ديكلاين",
-   "pos": "noun / verb",
-   "ex": "There has been a decline in the number of small shops.",
-   "ex_ar": "حصل انخفاض في عدد المحلات الصغيرة.",
-   "rel": "rise (زيادة) · growth (نمو)",
-   "use": "a decline in + حاجة. الفعل decline."
+   "w": "compare",
+   "ipa": "/kəmˈpeə/",
+   "ar": "يقارن",
+   "pron": "كومپير",
+   "pos": "verb",
+   "ex": "Compare the old photos with the new ones.",
+   "ex_ar": "قارن الصور القديمة بالجديدة.",
+   "rel": "contrast (يقابل) · ignore (يتجاهل)",
+   "use": "compare A with B.",
+   "ex2": "Compare the two areas before you decide.",
+   "ex2_ar": "قارن المنطقتين قبل ما تقرر."
   },
   {
    "w": "rise",
@@ -29,40 +31,9 @@
    "ex": "There has been a rise in bus prices.",
    "ex_ar": "حصل زيادة في أسعار الباصات.",
    "rel": "fall (انخفاض) · decline (انخفاض)",
-   "use": "a rise in + حاجة. الماضي rose."
-  },
-  {
-   "w": "trend",
-   "ipa": "/trend/",
-   "ar": "اتجاه / ترند",
-   "pron": "تريند",
-   "pos": "noun",
-   "ex": "There is a trend towards working from home.",
-   "ex_ar": "في اتجاه ناحية الشغل من البيت.",
-   "rel": "pattern (نمط) · fashion (موضة)",
-   "use": "الجمع trends. a growing trend."
-  },
-  {
-   "w": "impact",
-   "ipa": "/ˈɪmpækt/",
-   "ar": "أثر / تأثير",
-   "pron": "إمپاكت",
-   "pos": "noun",
-   "ex": "The new road had a big impact on the area.",
-   "ex_ar": "الطريق الجديد كان له أثر كبير على المنطقة.",
-   "rel": "effect (تأثير) · cause (سبب)",
-   "use": "have an impact on + حاجة."
-  },
-  {
-   "w": "consequence",
-   "ipa": "/ˈkɒnsɪkwəns/",
-   "ar": "نتيجة / تبعة",
-   "pron": "كونسِكوِنس",
-   "pos": "noun",
-   "ex": "One consequence of the change was higher rents.",
-   "ex_ar": "من نتايج التغيير إن الإيجارات غلت.",
-   "rel": "result (نتيجة) · cause (سبب)",
-   "use": "الجمع consequences. as a consequence."
+   "use": "a rise in + حاجة. الماضي rose.",
+   "ex2": "Rents rose again this year.",
+   "ex2_ar": "الإيجارات زادت تاني السنة دي."
   },
   {
    "w": "advantage",
@@ -73,18 +44,10 @@
    "ex": "One advantage of the metro is that it is fast.",
    "ex_ar": "من ميزات المترو إنه سريع.",
    "rel": "disadvantage (عيب) · benefit (فايدة)",
-   "use": "الجمع advantages. an advantage of + حاجة."
-  },
-  {
-   "w": "disadvantage",
-   "ipa": "/ˌdɪsədˈvɑːntɪdʒ/",
-   "ar": "عيب / سلبية",
-   "pron": "ديسأدڤانتِج",
-   "pos": "noun",
-   "ex": "The main disadvantage is the price.",
-   "ex_ar": "أكبر عيب هو السعر.",
-   "rel": "advantage (ميزة) · drawback (سلبية)",
-   "use": "الجمع disadvantages."
+   "use": "الجمع advantages. an advantage of + حاجة.",
+   "ant": "disadvantage",
+   "ex2": "Living near work is a real advantage.",
+   "ex2_ar": "السكن جنب الشغل ميزة حقيقية."
   },
   {
    "w": "benefit",
@@ -95,18 +58,9 @@
    "ex": "A clear benefit is cleaner air.",
    "ex_ar": "فايدة واضحة هي هوا أنضف.",
    "rel": "advantage (ميزة) · harm (ضرر)",
-   "use": "الجمع benefits. benefit from = يستفيد من."
-  },
-  {
-   "w": "drawback",
-   "ipa": "/ˈdrɔːbæk/",
-   "ar": "سلبية",
-   "pron": "درو باك",
-   "pos": "noun",
-   "ex": "The only drawback is that it is far from the centre.",
-   "ex_ar": "السلبية الوحيدة إنه بعيد عن الوسط.",
-   "rel": "advantage (ميزة) · benefit (فايدة)",
-   "use": "الجمع drawbacks."
+   "use": "الجمع benefits. benefit from = يستفيد من.",
+   "ex2": "Walking has a health benefit.",
+   "ex2_ar": "المشي له فايدة صحية."
   },
   {
    "w": "opportunity",
@@ -117,18 +71,9 @@
    "ex": "The new job is a great opportunity for her.",
    "ex_ar": "الشغل الجديد فرصة عظيمة ليها.",
    "rel": "chance (فرصة) · problem (مشكلة)",
-   "use": "الجمع opportunities. an opportunity to + فعل."
-  },
-  {
-   "w": "challenge",
-   "ipa": "/ˈtʃælɪndʒ/",
-   "ar": "تحدي",
-   "pron": "تشالِنج",
-   "pos": "noun / verb",
-   "ex": "Finding a cheap flat was a real challenge.",
-   "ex_ar": "إني ألاقي شقة رخيصة كان تحدي حقيقي.",
-   "rel": "difficulty (صعوبة) · easy task (حاجة سهلة)",
-   "use": "الجمع challenges. face a challenge."
+   "use": "الجمع opportunities. an opportunity to + فعل.",
+   "ex2": "The new job is a good opportunity.",
+   "ex2_ar": "الشغل الجديد فرصة كويسة."
   },
   {
    "w": "solution",
@@ -139,29 +84,9 @@
    "ex": "The solution is to build more affordable homes.",
    "ex_ar": "الحل إننا نبني بيوت بسعر معقول أكتر.",
    "rel": "problem (مشكلة) · answer (إجابة)",
-   "use": "الجمع solutions. a solution to + مشكلة."
-  },
-  {
-   "w": "measure",
-   "ipa": "/ˈmeʒə/",
-   "ar": "إجراء / يقيس",
-   "pron": "ميجَر",
-   "pos": "noun / verb",
-   "ex": "The city took measures to reduce traffic.",
-   "ex_ar": "المدينة خدت إجراءات لتقليل الزحمة.",
-   "rel": "action (إجراء) · plan (خطة)",
-   "use": "take measures. الجمع measures."
-  },
-  {
-   "w": "priority",
-   "ipa": "/praɪˈɒrəti/",
-   "ar": "أولوية",
-   "pron": "برايأورِتي",
-   "pos": "noun",
-   "ex": "Safety is our first priority.",
-   "ex_ar": "السلامة أولويتنا الأولى.",
-   "rel": "choice (اختيار) · last (آخر حاجة)",
-   "use": "الجمع priorities. a top priority."
+   "use": "الجمع solutions. a solution to + مشكلة.",
+   "ex2": "The solution is more buses.",
+   "ex2_ar": "الحل هو باصات أكتر."
   },
   {
    "w": "progress",
@@ -172,51 +97,9 @@
    "ex": "We have made good progress this term.",
    "ex_ar": "عملنا تقدم كويس الفصل ده.",
    "rel": "improvement (تحسن) · decline (تراجع)",
-   "use": "غير معدود. make progress."
-  },
-  {
-   "w": "achievement",
-   "ipa": "/əˈtʃiːvmənt/",
-   "ar": "إنجاز",
-   "pron": "أتشيڤمِنت",
-   "pos": "noun",
-   "ex": "Finishing the course was a big achievement.",
-   "ex_ar": "إني أخلص الكورس كان إنجاز كبير.",
-   "rel": "success (نجاح) · failure (فشل)",
-   "use": "الجمع achievements."
-  },
-  {
-   "w": "failure",
-   "ipa": "/ˈfeɪljə/",
-   "ar": "فشل",
-   "pron": "فيلْيَر",
-   "pos": "noun",
-   "ex": "The first plan was a failure, but we tried again.",
-   "ex_ar": "الخطة الأولى كانت فشل، بس جربنا تاني.",
-   "rel": "success (نجاح) · achievement (إنجاز)",
-   "use": "الجمع failures. fail = يفشل."
-  },
-  {
-   "w": "effort",
-   "ipa": "/ˈefət/",
-   "ar": "مجهود",
-   "pron": "إيفَرت",
-   "pos": "noun",
-   "ex": "It took a lot of effort to change the system.",
-   "ex_ar": "خد مجهود كبير إننا نغير النظام.",
-   "rel": "work (شغل) · laziness (كسل)",
-   "use": "make an effort. الجمع efforts."
-  },
-  {
-   "w": "outcome",
-   "ipa": "/ˈaʊtkʌm/",
-   "ar": "نتيجة نهائية",
-   "pron": "أوتكام",
-   "pos": "noun",
-   "ex": "The outcome of the meeting was positive.",
-   "ex_ar": "نتيجة الاجتماع كانت إيجابية.",
-   "rel": "result (نتيجة) · cause (سبب)",
-   "use": "الجمع outcomes."
+   "use": "غير معدود. make progress.",
+   "ex2": "The project made good progress.",
+   "ex2_ar": "المشروع عمل تقدم كويس."
   },
   {
    "w": "factor",
@@ -227,18 +110,9 @@
    "ex": "Price is the main factor for most buyers.",
    "ex_ar": "السعر هو العامل الأساسي لأغلب المشترين.",
    "rel": "reason (سبب) · result (نتيجة)",
-   "use": "الجمع factors. a key factor."
-  },
-  {
-   "w": "aspect",
-   "ipa": "/ˈæspekt/",
-   "ar": "جانب",
-   "pron": "أسپيكت",
-   "pos": "noun",
-   "ex": "One aspect I like is the friendly atmosphere.",
-   "ex_ar": "جانب بحبه هو الجو الودود.",
-   "rel": "part (جزء) · whole (الكل)",
-   "use": "الجمع aspects."
+   "use": "الجمع factors. a key factor.",
+   "ex2": "Price is the main factor for me.",
+   "ex2_ar": "السعر هو العامل الأساسي عندي."
   },
   {
    "w": "predict",
@@ -249,7 +123,114 @@
    "ex": "Nobody can predict prices next year.",
    "ex_ar": "محدش يقدر يتوقع الأسعار السنة الجاية.",
    "rel": "expect (يتوقع) · guess (يخمن)",
-   "use": "predict + جملة. الاسم prediction."
+   "use": "predict + جملة. الاسم prediction.",
+   "ex2": "Nobody can predict the weather exactly.",
+   "ex2_ar": "محدش يقدر يتنبأ بالجو بدقة."
+  },
+  {
+   "w": "trend",
+   "ipa": "/trend/",
+   "ar": "اتجاه / ترند",
+   "pron": "تريند",
+   "pos": "noun",
+   "ex": "There is a trend towards working from home.",
+   "ex_ar": "في اتجاه ناحية الشغل من البيت.",
+   "rel": "pattern (نمط) · fashion (موضة)",
+   "use": "الجمع trends. a growing trend.",
+   "ex2": "That is a new trend among students.",
+   "ex2_ar": "ده اتجاه جديد بين الطلبة."
+  },
+  {
+   "w": "impact",
+   "ipa": "/ˈɪmpækt/",
+   "ar": "أثر / تأثير",
+   "pron": "إمپاكت",
+   "pos": "noun",
+   "ex": "The new road had a big impact on the area.",
+   "ex_ar": "الطريق الجديد كان له أثر كبير على المنطقة.",
+   "rel": "effect (تأثير) · cause (سبب)",
+   "use": "have an impact on + حاجة.",
+   "ex2": "The new road had a big impact.",
+   "ex2_ar": "الطريق الجديد كان له أثر كبير."
+  },
+  {
+   "w": "consequence",
+   "ipa": "/ˈkɒnsɪkwəns/",
+   "ar": "نتيجة / تبعة",
+   "pron": "كونسِكوِنس",
+   "pos": "noun",
+   "ex": "One consequence of the change was higher rents.",
+   "ex_ar": "من نتايج التغيير إن الإيجارات غلت.",
+   "rel": "result (نتيجة) · cause (سبب)",
+   "use": "الجمع consequences. as a consequence.",
+   "ex2": "Traffic has one clear consequence: noise.",
+   "ex2_ar": "الزحمة لها نتيجة واضحة: الصوت."
+  },
+  {
+   "w": "disadvantage",
+   "ipa": "/ˌdɪsədˈvɑːntɪdʒ/",
+   "ar": "عيب / سلبية",
+   "pron": "ديسأدڤانتِج",
+   "pos": "noun",
+   "ex": "The main disadvantage is the price.",
+   "ex_ar": "أكبر عيب هو السعر.",
+   "rel": "advantage (ميزة) · drawback (سلبية)",
+   "use": "الجمع disadvantages.",
+   "ant": "advantage",
+   "ex2": "The only disadvantage is the price.",
+   "ex2_ar": "العيب الوحيد هو السعر."
+  },
+  {
+   "w": "challenge",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "ar": "تحدي",
+   "pron": "تشالِنج",
+   "pos": "noun / verb",
+   "ex": "Finding a cheap flat was a real challenge.",
+   "ex_ar": "إني ألاقي شقة رخيصة كان تحدي حقيقي.",
+   "rel": "difficulty (صعوبة) · easy task (حاجة سهلة)",
+   "use": "الجمع challenges. face a challenge.",
+   "ex2": "Living alone was a challenge.",
+   "ex2_ar": "العيش لوحدي كان تحدي."
+  },
+  {
+   "w": "measure",
+   "ipa": "/ˈmeʒə/",
+   "ar": "إجراء / يقيس",
+   "pron": "ميجَر",
+   "pos": "noun / verb",
+   "ex": "The city took measures to reduce traffic.",
+   "ex_ar": "المدينة خدت إجراءات لتقليل الزحمة.",
+   "rel": "action (إجراء) · plan (خطة)",
+   "use": "take measures. الجمع measures.",
+   "ex2": "The city took new measures.",
+   "ex2_ar": "المدينة خدت إجراءات جديدة."
+  },
+  {
+   "w": "achievement",
+   "ipa": "/əˈtʃiːvmənt/",
+   "ar": "إنجاز",
+   "pron": "أتشيڤمِنت",
+   "pos": "noun",
+   "ex": "Finishing the course was a big achievement.",
+   "ex_ar": "إني أخلص الكورس كان إنجاز كبير.",
+   "rel": "success (نجاح) · failure (فشل)",
+   "use": "الجمع achievements.",
+   "ex2": "Finishing the course was an achievement.",
+   "ex2_ar": "إني أخلص الكورس كان إنجاز."
+  },
+  {
+   "w": "effort",
+   "ipa": "/ˈefət/",
+   "ar": "مجهود",
+   "pron": "إيفَرت",
+   "pos": "noun",
+   "ex": "It took a lot of effort to change the system.",
+   "ex_ar": "خد مجهود كبير إننا نغير النظام.",
+   "rel": "work (شغل) · laziness (كسل)",
+   "use": "make an effort. الجمع efforts.",
+   "ex2": "It took a lot of effort.",
+   "ex2_ar": "خد مجهود كبير."
   },
   {
    "w": "reflect",
@@ -260,18 +241,88 @@
    "ex": "Take time to reflect on what changed.",
    "ex_ar": "خد وقت تتأمل في اللي اتغير.",
    "rel": "think (يفكر) · ignore (يتجاهل)",
-   "use": "reflect on + حاجة."
+   "use": "reflect on + حاجة.",
+   "ex2": "The result reflects the hard work.",
+   "ex2_ar": "النتيجة بتعكس الشغل الكتير."
   },
   {
-   "w": "compare",
-   "ipa": "/kəmˈpeə/",
-   "ar": "يقارن",
-   "pron": "كومپير",
-   "pos": "verb",
-   "ex": "Compare the old photos with the new ones.",
-   "ex_ar": "قارن الصور القديمة بالجديدة.",
-   "rel": "contrast (يقابل) · ignore (يتجاهل)",
-   "use": "compare A with B."
+   "w": "decline",
+   "ipa": "/dɪˈklaɪn/",
+   "ar": "انخفاض / يقل",
+   "pron": "ديكلاين",
+   "pos": "noun / verb",
+   "ex": "There has been a decline in the number of small shops.",
+   "ex_ar": "حصل انخفاض في عدد المحلات الصغيرة.",
+   "rel": "rise (زيادة) · growth (نمو)",
+   "use": "a decline in + حاجة. الفعل decline.",
+   "ex2": "The number of small shops declined.",
+   "ex2_ar": "عدد المحلات الصغيرة قل."
+  },
+  {
+   "w": "priority",
+   "ipa": "/praɪˈɒrəti/",
+   "ar": "أولوية",
+   "pron": "برايأورِتي",
+   "pos": "noun",
+   "ex": "Safety is our first priority.",
+   "ex_ar": "السلامة أولويتنا الأولى.",
+   "rel": "choice (اختيار) · last (آخر حاجة)",
+   "use": "الجمع priorities. a top priority.",
+   "ex2": "Safety is our first priority.",
+   "ex2_ar": "السلامة أولويتنا الأولى."
+  },
+  {
+   "w": "failure",
+   "ipa": "/ˈfeɪljə/",
+   "ar": "فشل",
+   "pron": "فيلْيَر",
+   "pos": "noun",
+   "ex": "The first plan was a failure, but we tried again.",
+   "ex_ar": "الخطة الأولى كانت فشل، بس جربنا تاني.",
+   "rel": "success (نجاح) · achievement (إنجاز)",
+   "use": "الجمع failures. fail = يفشل.",
+   "ex2": "The first plan was a failure.",
+   "ex2_ar": "أول خطة كانت فشل."
+  },
+  {
+   "w": "outcome",
+   "ipa": "/ˈaʊtkʌm/",
+   "ar": "نتيجة نهائية",
+   "pron": "أوتكام",
+   "pos": "noun",
+   "ex": "The outcome of the meeting was positive.",
+   "ex_ar": "نتيجة الاجتماع كانت إيجابية.",
+   "rel": "result (نتيجة) · cause (سبب)",
+   "use": "الجمع outcomes.",
+   "ex2": "The outcome was better than expected.",
+   "ex2_ar": "النتيجة النهائية كانت أحسن من المتوقع."
+  },
+  {
+   "w": "aspect",
+   "ipa": "/ˈæspekt/",
+   "ar": "جانب",
+   "pron": "أسپيكت",
+   "pos": "noun",
+   "ex": "One aspect I like is the friendly atmosphere.",
+   "ex_ar": "جانب بحبه هو الجو الودود.",
+   "rel": "part (جزء) · whole (الكل)",
+   "use": "الجمع aspects.",
+   "ex2": "I like every aspect of the job.",
+   "ex2_ar": "بحب كل جانب في الشغل."
+  },
+  {
+   "w": "drawback",
+   "ipa": "/ˈdrɔːbæk/",
+   "ar": "سلبية",
+   "pron": "درو باك",
+   "pos": "noun",
+   "ex": "The only drawback is that it is far from the centre.",
+   "ex_ar": "السلبية الوحيدة إنه بعيد عن الوسط.",
+   "rel": "advantage (ميزة) · benefit (فايدة)",
+   "use": "الجمع drawbacks.",
+   "ant": "benefit",
+   "ex2": "The main drawback is the noise.",
+   "ex2_ar": "أكبر سلبية هي الصوت."
   }
  ],
  "grammar": {

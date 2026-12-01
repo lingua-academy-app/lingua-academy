@@ -10,17 +10,6 @@
  "explain_ar": "عشان تتوقع حاجة في المستقبل من غير خطة: will / won't + فعل مجرد. I think robots will do more housework. وبنضيف probably أو maybe للاحتمال: Probably people will pay with their phones. and I think... / I don't think... مهم: I think he will come (صح) / I don't think he will come (أفضل من I think he won't). وكلمات التكنولوجيا: robot (روبوت)، device (جهاز)، invention (اختراع)، digital (رقمي)، automatic (أوتوماتيك)، remote control (ريموت)، smart home (بيت ذكي)، electric car (عربية كهربا)، solar panel (خلية شمسية)، satellite (قمر صناعي)، GPS، cashless (بدون كاش)، contactless (بدون لمس)، screen time (وقت الشاشة)، efficient (فعّال)، replace (يستبدل)، rely on (يعتمد على).",
  "vocab": [
   {
-   "w": "robot",
-   "ipa": "/ˈrəʊbɒt/",
-   "ar": "روبوت",
-   "pron": "روبوت",
-   "pos": "noun",
-   "ex": "Some factories use robots to build cars.",
-   "ex_ar": "بعض المصانع بتستخدم روبوتات في بناء العربيات.",
-   "rel": "machine (ماكينة) · human (إنسان)",
-   "use": "الجمع robots."
-  },
-  {
    "w": "device",
    "ipa": "/dɪˈvaɪs/",
    "ar": "جهاز",
@@ -29,7 +18,9 @@
    "ex": "A phone is a small device with a big screen.",
    "ex_ar": "الموبايل جهاز صغير بشاشة كبيرة.",
    "rel": "machine (ماكينة) · app (تطبيق)",
-   "use": "الجمع devices. mobile devices."
+   "use": "الجمع devices. mobile devices.",
+   "ex2": "This device needs a new battery.",
+   "ex2_ar": "الجهاز ده محتاج بطارية جديدة."
   },
   {
    "w": "invention",
@@ -40,7 +31,9 @@
    "ex": "The internet is a great invention.",
    "ex_ar": "الإنترنت اختراع عظيم.",
    "rel": "discovery (اكتشاف) · inventor (مخترع)",
-   "use": "الجمع inventions. invent = يخترع."
+   "use": "الجمع inventions. invent = يخترع.",
+   "ex2": "The telephone was a great invention.",
+   "ex2_ar": "التليفون كان اختراع عظيم."
   },
   {
    "w": "digital",
@@ -51,40 +44,9 @@
    "ex": "Most people read digital news now.",
    "ex_ar": "معظم الناس بتقرأ أخبار رقمية دلوقتي.",
    "rel": "paper (ورقي) · online (أونلاين)",
-   "use": "digital money / digital camera."
-  },
-  {
-   "w": "automatic",
-   "ipa": "/ˌɔːtəˈmætɪk/",
-   "ar": "أوتوماتيك / تلقائي",
-   "pron": "أوتومَتِك",
-   "pos": "adjective",
-   "ex": "The door is automatic, so it opens by itself.",
-   "ex_ar": "الباب أوتوماتيك، فبيفتح لوحده.",
-   "rel": "manual (يدوي) · by hand (بالإيد)",
-   "use": "automatic doors / payments."
-  },
-  {
-   "w": "remote control",
-   "ipa": "/rɪˌməʊt kənˈtrəʊl/",
-   "ar": "ريموت كنترول",
-   "pron": "ريموت كونترول",
-   "pos": "noun",
-   "ex": "Where is the remote control for the TV?",
-   "ex_ar": "فين ريموت التلفزيون؟",
-   "rel": "button (زر) · switch (مفتاح)",
-   "use": "الجمع remote controls. on remote control."
-  },
-  {
-   "w": "smart home",
-   "ipa": "/ˌsmɑːt ˈhəʊm/",
-   "ar": "بيت ذكي",
-   "pron": "سمارت هوم",
-   "pos": "noun",
-   "ex": "In a smart home, lights turn on with your voice.",
-   "ex_ar": "في البيت الذكي، النور بيشتغل بصوتك.",
-   "rel": "device (جهاز) · automatic (أوتوماتيك)",
-   "use": "الجمع smart homes."
+   "use": "digital money / digital camera.",
+   "ex2": "I keep my notes in digital form.",
+   "ex2_ar": "بحفظ ملاحظاتي بشكل رقمي."
   },
   {
    "w": "electric car",
@@ -95,62 +57,9 @@
    "ex": "Electric cars are quiet and cheap to run.",
    "ex_ar": "العربيات الكهربا هادية ورخيصة في التشغيل.",
    "rel": "petrol (بنزين) · charger (شاحن)",
-   "use": "الجمع electric cars."
-  },
-  {
-   "w": "solar panel",
-   "ipa": "/ˈsəʊlə ˌpænl/",
-   "ar": "خلية شمسية",
-   "pron": "سولَر پانِل",
-   "pos": "noun",
-   "ex": "They put solar panels on the roof.",
-   "ex_ar": "حطوا خلايا شمسية على السطح.",
-   "rel": "sun (شمس) · electricity (كهربا)",
-   "use": "الجمع solar panels."
-  },
-  {
-   "w": "satellite",
-   "ipa": "/ˈsætəlaɪt/",
-   "ar": "قمر صناعي",
-   "pron": "ساتِلايت",
-   "pos": "noun",
-   "ex": "The satellite sends the TV signal.",
-   "ex_ar": "القمر الصناعي بيبعت إشارة التلفزيون.",
-   "rel": "signal (إشارة) · space (فضاء)",
-   "use": "الجمع satellites."
-  },
-  {
-   "w": "GPS",
-   "ipa": "/ˌdʒiː piː ˈes/",
-   "ar": "نظام تحديد المواقع",
-   "pron": "جي بي إس",
-   "pos": "noun",
-   "ex": "The GPS took us through a small street.",
-   "ex_ar": "الـ GPS ودّانا من شارع صغير.",
-   "rel": "map (خريطة) · direction (اتجاه)",
-   "use": "use the GPS. غير معدود."
-  },
-  {
-   "w": "cashless",
-   "ipa": "/ˈkæʃləs/",
-   "ar": "بدون كاش",
-   "pron": "كاشلِس",
-   "pos": "adjective",
-   "ex": "Some shops are cashless and only take cards.",
-   "ex_ar": "بعض المحلات بدون كاش وبتاخد كروت بس.",
-   "rel": "cash (كاش) · card (كارت)",
-   "use": "a cashless society."
-  },
-  {
-   "w": "contactless",
-   "ipa": "/ˈkɒntæktləs/",
-   "ar": "بدون لمس (دفع)",
-   "pron": "كونتاكتلِس",
-   "pos": "adjective",
-   "ex": "You can pay contactless with your phone.",
-   "ex_ar": "تقدر تدفع من غير لمس بموبايلك.",
-   "rel": "card (كارت) · cash (كاش)",
-   "use": "contactless payment."
+   "use": "الجمع electric cars.",
+   "ex2": "Electric cars are quiet.",
+   "ex2_ar": "العربيات الكهربائية هادية."
   },
   {
    "w": "screen time",
@@ -161,18 +70,9 @@
    "ex": "Parents limit their children's screen time.",
    "ex_ar": "الأهل بيحددوا وقت الشاشة للأطفال.",
    "rel": "phone (موبايل) · break (استراحة)",
-   "use": "غير معدود. too much screen time."
-  },
-  {
-   "w": "efficient",
-   "ipa": "/ɪˈfɪʃnt/",
-   "ar": "فعّال / بكفاءة",
-   "pron": "إفيشِنت",
-   "pos": "adjective",
-   "ex": "New machines are more efficient than old ones.",
-   "ex_ar": "الماكينات الجديدة أكتر كفاءة من القديمة.",
-   "rel": "fast (سريع) · slow (بطيء)",
-   "use": "an efficient system."
+   "use": "غير معدود. too much screen time.",
+   "ex2": "Cut your screen time before bed.",
+   "ex2_ar": "قلل وقت الشاشة قبل النوم."
   },
   {
    "w": "replace",
@@ -183,7 +83,113 @@
    "ex": "Robots will replace people in some jobs.",
    "ex_ar": "الروبوتات هتستبدل الناس في بعض الشغلات.",
    "rel": "change (يغير) · keep (يحتفظ)",
-   "use": "replace + القديم + with + الجديد."
+   "use": "replace + القديم + with + الجديد.",
+   "ex2": "I replaced my old phone.",
+   "ex2_ar": "استبدلت موبايلي القديم."
+  },
+  {
+   "w": "robot",
+   "ipa": "/ˈrəʊbɒt/",
+   "ar": "روبوت",
+   "pron": "روبوت",
+   "pos": "noun",
+   "ex": "Some factories use robots to build cars.",
+   "ex_ar": "بعض المصانع بتستخدم روبوتات في بناء العربيات.",
+   "rel": "machine (ماكينة) · human (إنسان)",
+   "use": "الجمع robots.",
+   "ex2": "The robot cleans the floor.",
+   "ex2_ar": "الروبوت بينضف الأرضية."
+  },
+  {
+   "w": "remote control",
+   "ipa": "/rɪˌməʊt kənˈtrəʊl/",
+   "ar": "ريموت كنترول",
+   "pron": "ريموت كونترول",
+   "pos": "noun",
+   "ex": "Where is the remote control for the TV?",
+   "ex_ar": "فين ريموت التلفزيون؟",
+   "rel": "button (زر) · switch (مفتاح)",
+   "use": "الجمع remote controls. on remote control.",
+   "ex2": "Where is the remote control?",
+   "ex2_ar": "فين الريموت كنترول؟"
+  },
+  {
+   "w": "smart home",
+   "ipa": "/ˌsmɑːt ˈhəʊm/",
+   "ar": "بيت ذكي",
+   "pron": "سمارت هوم",
+   "pos": "noun",
+   "ex": "In a smart home, lights turn on with your voice.",
+   "ex_ar": "في البيت الذكي، النور بيشتغل بصوتك.",
+   "rel": "device (جهاز) · automatic (أوتوماتيك)",
+   "use": "الجمع smart homes.",
+   "ex2": "A smart home saves electricity.",
+   "ex2_ar": "البيت الذكي بيوفر كهرباء."
+  },
+  {
+   "w": "automatic",
+   "ipa": "/ˌɔːtəˈmætɪk/",
+   "ar": "أوتوماتيك / تلقائي",
+   "pron": "أوتومَتِك",
+   "pos": "adjective",
+   "ex": "The door is automatic, so it opens by itself.",
+   "ex_ar": "الباب أوتوماتيك، فبيفتح لوحده.",
+   "rel": "manual (يدوي) · by hand (بالإيد)",
+   "use": "automatic doors / payments.",
+   "ex2": "The door is automatic.",
+   "ex2_ar": "الباب أوتوماتيك."
+  },
+  {
+   "w": "solar panel",
+   "ipa": "/ˈsəʊlə ˌpænl/",
+   "ar": "خلية شمسية",
+   "pron": "سولَر پانِل",
+   "pos": "noun",
+   "ex": "They put solar panels on the roof.",
+   "ex_ar": "حطوا خلايا شمسية على السطح.",
+   "rel": "sun (شمس) · electricity (كهربا)",
+   "use": "الجمع solar panels.",
+   "ex2": "They put solar panels on the roof.",
+   "ex2_ar": "حطوا خلايا شمسية على السطح."
+  },
+  {
+   "w": "satellite",
+   "ipa": "/ˈsætəlaɪt/",
+   "ar": "قمر صناعي",
+   "pron": "ساتِلايت",
+   "pos": "noun",
+   "ex": "The satellite sends the TV signal.",
+   "ex_ar": "القمر الصناعي بيبعت إشارة التلفزيون.",
+   "rel": "signal (إشارة) · space (فضاء)",
+   "use": "الجمع satellites.",
+   "ex2": "The satellite sends the signal.",
+   "ex2_ar": "القمر الصناعي بيبعت الإشارة."
+  },
+  {
+   "w": "GPS",
+   "ipa": "/ˌdʒiː piː ˈes/",
+   "ar": "نظام تحديد المواقع",
+   "pron": "جي بي إس",
+   "pos": "noun",
+   "ex": "The GPS took us through a small street.",
+   "ex_ar": "الـ GPS ودّانا من شارع صغير.",
+   "rel": "map (خريطة) · direction (اتجاه)",
+   "use": "use the GPS. غير معدود.",
+   "ex2": "GPS showed a shorter road.",
+   "ex2_ar": "نظام تحديد المواقع ورّى طريق أقصر."
+  },
+  {
+   "w": "efficient",
+   "ipa": "/ɪˈfɪʃnt/",
+   "ar": "فعّال / بكفاءة",
+   "pron": "إفيشِنت",
+   "pos": "adjective",
+   "ex": "New machines are more efficient than old ones.",
+   "ex_ar": "الماكينات الجديدة أكتر كفاءة من القديمة.",
+   "rel": "fast (سريع) · slow (بطيء)",
+   "use": "an efficient system.",
+   "ex2": "This new heater is more efficient.",
+   "ex2_ar": "السخان الجديد أكتر كفاءة."
   },
   {
    "w": "rely on",
@@ -194,7 +200,35 @@
    "ex": "We rely on the internet for work and study.",
    "ex_ar": "بنعتمد على الإنترنت في الشغل والدراسة.",
    "rel": "depend on (مرادف) · avoid (يتجنب)",
-   "use": "rely on + حاجة أو شخص."
+   "use": "rely on + حاجة أو شخص.",
+   "ex2": "We rely on the internet for work.",
+   "ex2_ar": "بنعتمد على النت في الشغل."
+  },
+  {
+   "w": "cashless",
+   "ipa": "/ˈkæʃləs/",
+   "ar": "بدون كاش",
+   "pron": "كاشلِس",
+   "pos": "adjective",
+   "ex": "Some shops are cashless and only take cards.",
+   "ex_ar": "بعض المحلات بدون كاش وبتاخد كروت بس.",
+   "rel": "cash (كاش) · card (كارت)",
+   "use": "a cashless society.",
+   "ex2": "Some shops are cashless now.",
+   "ex2_ar": "بعض المحلات بقت بدون كاش."
+  },
+  {
+   "w": "contactless",
+   "ipa": "/ˈkɒntæktləs/",
+   "ar": "بدون لمس (دفع)",
+   "pron": "كونتاكتلِس",
+   "pos": "adjective",
+   "ex": "You can pay contactless with your phone.",
+   "ex_ar": "تقدر تدفع من غير لمس بموبايلك.",
+   "rel": "card (كارت) · cash (كاش)",
+   "use": "contactless payment.",
+   "ex2": "I paid contactless at the gate.",
+   "ex2_ar": "دفعت بدون لمس عند البوابة."
   }
  ],
  "grammar": {

@@ -10,39 +10,6 @@
  "explain_ar": "لو حاجتين زي بعض: as + صفة + as. The new flat is as big as the old one. ولو مش زي بعض: not as + صفة + as. The suburb isn't as busy as the centre. وكمان The same as: My street is the same as yours (مشابه). ولو عايز تقول إن الفرق كبير أو صغير: much bigger، a bit more expensive. وكلمات الشوارع والمباني: avenue (شارع كبير)، alley (حارة)، crossroads، pedestrian crossing، one-way street، dead end (طريق مسدود)، block of flats (عمارة سكنية)، apartment (شقة)، fountain (نافورة)، harbour (ميناء)، escalator (سلم متحرك)، outskirts (أطراف المدينة)، district (منطقة)، litter (زبالة)، recycling (إعادة تدوير)، tourism، local (محلي).",
  "vocab": [
   {
-   "w": "fountain",
-   "ipa": "/ˈfaʊntən/",
-   "ar": "نافورة",
-   "pron": "فاونـتِن",
-   "pos": "noun",
-   "ex": "Children play near the fountain in the square.",
-   "ex_ar": "الأطفال بيلعبوا جنب النافورة في الميدان.",
-   "rel": "pool (مرادف قريب) · tap (مختلف)",
-   "use": "in the fountain / next to the fountain."
-  },
-  {
-   "w": "harbour",
-   "ipa": "/ˈhɑːbə/",
-   "ar": "ميناء",
-   "pron": "هابَه",
-   "pos": "noun",
-   "ex": "There are small boats in the harbour.",
-   "ex_ar": "في مراكب صغيرة في الميناء.",
-   "rel": "port (مرادف) · airport (مختلف)",
-   "use": "الأمريكي بيكتبها harbor."
-  },
-  {
-   "w": "block of flats",
-   "ipa": "/blɒk əv flæts/",
-   "ar": "عمارة سكنية",
-   "pron": "بلوك أوف فلاتس",
-   "pos": "noun phrase",
-   "ex": "They live in a new block of flats near the metro.",
-   "ex_ar": "ساكنين في عمارة جديدة جنب المترو.",
-   "rel": "apartment (جزء منها) · house (عكس)",
-   "use": "الأمريكي: apartment building. الجمع blocks of flats."
-  },
-  {
    "w": "apartment",
    "ipa": "/əˈpɑːtmənt/",
    "ar": "شقة",
@@ -51,7 +18,9 @@
    "ex": "The apartment is on the fifth floor.",
    "ex_ar": "الشقة في الدور الخامس.",
    "rel": "flat (مرادف بريطاني) · house (عكس)",
-   "use": "rent an apartment / a two-bedroom apartment."
+   "use": "rent an apartment / a two-bedroom apartment.",
+   "ex2": "Her apartment is on the third floor.",
+   "ex2_ar": "شقتها في الدور التالت."
   },
   {
    "w": "local",
@@ -62,51 +31,9 @@
    "ex": "The local shops are cheaper than the supermarket.",
    "ex_ar": "المحلات المحلية أرخص من السوبرماركت.",
    "rel": "foreign (عكس) · resident (مرتبط)",
-   "use": "local people / the locals = أهل البلد."
-  },
-  {
-   "w": "tourism",
-   "ipa": "/ˈtʊərɪzəm/",
-   "ar": "السياحة",
-   "pron": "توريزِم",
-   "pos": "noun",
-   "ex": "Tourism brings a lot of money to the city.",
-   "ex_ar": "السياحة بتجيب فلوس كتير للمدينة.",
-   "rel": "travel (مرادف قريب) · business (مختلف)",
-   "use": "غير معدود. tourist = سائح."
-  },
-  {
-   "w": "escalator",
-   "ipa": "/ˈeskəleɪtə/",
-   "ar": "سلم متحرك",
-   "pron": "إسكَلَيتَه",
-   "pos": "noun",
-   "ex": "Take the escalator to the second floor.",
-   "ex_ar": "خد السلم المتحرك للدور التاني.",
-   "rel": "lift (مرادف في الوظيفة) · stairs (عكس)",
-   "use": "on the escalator."
-  },
-  {
-   "w": "crossroads",
-   "ipa": "/ˈkrɒsrəʊdz/",
-   "ar": "تقاطع طرق",
-   "pron": "كروس رودز",
-   "pos": "noun",
-   "ex": "Turn left at the crossroads.",
-   "ex_ar": "خد شمال عند التقاطع.",
-   "rel": "roundabout (مختلف) · junction (أعم)",
-   "use": "at the crossroads. دايماً جمع."
-  },
-  {
-   "w": "pedestrian crossing",
-   "ipa": "/pəˈdestriən ˈkrɒsɪŋ/",
-   "ar": "معبر للمشاة",
-   "pron": "بِدِستريَن كروسِنج",
-   "pos": "noun phrase",
-   "ex": "Always use the pedestrian crossing.",
-   "ex_ar": "استخدم معبر المشاة دايماً.",
-   "rel": "zebra crossing (مرادف) · jaywalking (عكس)",
-   "use": "at the pedestrian crossing."
+   "use": "local people / the locals = أهل البلد.",
+   "ex2": "We buy from the local shop.",
+   "ex2_ar": "بنشتري من المحل المحلي."
   },
   {
    "w": "one-way street",
@@ -117,7 +44,22 @@
    "ex": "It's a one-way street, so we can't go back.",
    "ex_ar": "ده شارع اتجاه واحد، فمش نقدر نرجع.",
    "rel": "two-way street (عكس) · dead end (مختلف)",
-   "use": "on a one-way street."
+   "use": "on a one-way street.",
+   "ex2": "This is a one-way street.",
+   "ex2_ar": "ده شارع اتجاه واحد."
+  },
+  {
+   "w": "tourism",
+   "ipa": "/ˈtʊərɪzəm/",
+   "ar": "السياحة",
+   "pron": "توريزِم",
+   "pos": "noun",
+   "ex": "Tourism brings a lot of money to the city.",
+   "ex_ar": "السياحة بتجيب فلوس كتير للمدينة.",
+   "rel": "travel (مرادف قريب) · business (مختلف)",
+   "use": "غير معدود. tourist = سائح.",
+   "ex2": "Tourism brings money to the city.",
+   "ex2_ar": "السياحة بتجيب فلوس للمدينة."
   },
   {
    "w": "dead end",
@@ -128,62 +70,9 @@
    "ex": "Our street is a dead end, so it's quiet.",
    "ex_ar": "شارعنا طريق مسدود، فهادي.",
    "rel": "main road (عكس) · one-way street (مختلف)",
-   "use": "at a dead end. كمان مجازاً: وصلنا لطريق مسدود."
-  },
-  {
-   "w": "avenue",
-   "ipa": "/ˈævənjuː/",
-   "ar": "شارع كبير / جادة",
-   "pron": "أفَنيو",
-   "pos": "noun",
-   "ex": "The avenue is full of trees and cafés.",
-   "ex_ar": "الجادة مليانة شجر وكافيهات.",
-   "rel": "street (أعم) · alley (أصغر)",
-   "use": "on the avenue."
-  },
-  {
-   "w": "alley",
-   "ipa": "/ˈæli/",
-   "ar": "حارة / زقاق",
-   "pron": "آلي",
-   "pos": "noun",
-   "ex": "We walked through a narrow alley to the market.",
-   "ex_ar": "مشينا في حارة ضيقة للسوق.",
-   "rel": "avenue (عكس) · street (أعم)",
-   "use": "الجمع alleys."
-  },
-  {
-   "w": "outskirts",
-   "ipa": "/ˈaʊtskɜːts/",
-   "ar": "أطراف المدينة",
-   "pron": "أوتسكِرتس",
-   "pos": "noun",
-   "ex": "The factory is on the outskirts of the city.",
-   "ex_ar": "المصنع في أطراف المدينة.",
-   "rel": "centre (عكس) · suburb (مرادف قريب)",
-   "use": "on the outskirts of + مدينة. دايماً جمع."
-  },
-  {
-   "w": "district",
-   "ipa": "/ˈdɪstrɪkt/",
-   "ar": "منطقة / حي إداري",
-   "pron": "دِستريكت",
-   "pos": "noun",
-   "ex": "This district is famous for its restaurants.",
-   "ex_ar": "المنطقة دي مشهورة بمطاعمها.",
-   "rel": "neighbourhood (مرادف قريب) · area (أعم)",
-   "use": "a business district / a residential district."
-  },
-  {
-   "w": "litter",
-   "ipa": "/ˈlɪtə/",
-   "ar": "زبالة / قمامة ملقاة",
-   "pron": "ليتَه",
-   "pos": "noun",
-   "ex": "There's a lot of litter in the streets near the market.",
-   "ex_ar": "في زبالة كتير في الشوارع جنب السوق.",
-   "rel": "rubbish (مرادف) · clean street (عكس)",
-   "use": "غير معدود: drop litter = يرمي زبالة."
+   "use": "at a dead end. كمان مجازاً: وصلنا لطريق مسدود.",
+   "ex2": "The road ends in a dead end.",
+   "ex2_ar": "الطريق بينتهي في طريق مسدود."
   },
   {
    "w": "recycling",
@@ -194,7 +83,152 @@
    "ex": "The council started a recycling programme last year.",
    "ex_ar": "المجلس بدأ برنامج إعادة تدوير السنة اللي فاتت.",
    "rel": "waste (مرتبط) · litter (مختلف)",
-   "use": "غير معدود. الفعل recycle."
+   "use": "غير معدود. الفعل recycle.",
+   "ex2": "Recycling bins are behind the building.",
+   "ex2_ar": "صناديق إعادة التدوير ورا المبنى."
+  },
+  {
+   "w": "block of flats",
+   "ipa": "/blɒk əv flæts/",
+   "ar": "عمارة سكنية",
+   "pron": "بلوك أوف فلاتس",
+   "pos": "noun phrase",
+   "ex": "They live in a new block of flats near the metro.",
+   "ex_ar": "ساكنين في عمارة جديدة جنب المترو.",
+   "rel": "apartment (جزء منها) · house (عكس)",
+   "use": "الأمريكي: apartment building. الجمع blocks of flats.",
+   "ex2": "They live in a new block of flats.",
+   "ex2_ar": "عايشين في عمارة سكنية جديدة."
+  },
+  {
+   "w": "harbour",
+   "ipa": "/ˈhɑːbə/",
+   "ar": "ميناء",
+   "pron": "هابَه",
+   "pos": "noun",
+   "ex": "There are small boats in the harbour.",
+   "ex_ar": "في مراكب صغيرة في الميناء.",
+   "rel": "port (مرادف) · airport (مختلف)",
+   "use": "الأمريكي بيكتبها harbor.",
+   "ex2": "The boats are in the harbour.",
+   "ex2_ar": "المراكب في الميناء."
+  },
+  {
+   "w": "avenue",
+   "ipa": "/ˈævənjuː/",
+   "ar": "شارع كبير / جادة",
+   "pron": "أفَنيو",
+   "pos": "noun",
+   "ex": "The avenue is full of trees and cafés.",
+   "ex_ar": "الجادة مليانة شجر وكافيهات.",
+   "rel": "street (أعم) · alley (أصغر)",
+   "use": "on the avenue.",
+   "ex2": "The avenue is lined with trees.",
+   "ex2_ar": "الجادة مليانة شجر على الجانبين."
+  },
+  {
+   "w": "district",
+   "ipa": "/ˈdɪstrɪkt/",
+   "ar": "منطقة / حي إداري",
+   "pron": "دِستريكت",
+   "pos": "noun",
+   "ex": "This district is famous for its restaurants.",
+   "ex_ar": "المنطقة دي مشهورة بمطاعمها.",
+   "rel": "neighbourhood (مرادف قريب) · area (أعم)",
+   "use": "a business district / a residential district.",
+   "ex2": "This district has many schools.",
+   "ex2_ar": "المنطقة دي فيها مدارس كتير."
+  },
+  {
+   "w": "litter",
+   "ipa": "/ˈlɪtə/",
+   "ar": "زبالة / قمامة ملقاة",
+   "pron": "ليتَه",
+   "pos": "noun",
+   "ex": "There's a lot of litter in the streets near the market.",
+   "ex_ar": "في زبالة كتير في الشوارع جنب السوق.",
+   "rel": "rubbish (مرادف) · clean street (عكس)",
+   "use": "غير معدود: drop litter = يرمي زبالة.",
+   "ex2": "There is too much litter in the park.",
+   "ex2_ar": "في زبالة كتير في الحديقة."
+  },
+  {
+   "w": "fountain",
+   "ipa": "/ˈfaʊntən/",
+   "ar": "نافورة",
+   "pron": "فاونـتِن",
+   "pos": "noun",
+   "ex": "Children play near the fountain in the square.",
+   "ex_ar": "الأطفال بيلعبوا جنب النافورة في الميدان.",
+   "rel": "pool (مرادف قريب) · tap (مختلف)",
+   "use": "in the fountain / next to the fountain.",
+   "ex2": "Children play near the fountain.",
+   "ex2_ar": "الأطفال بيلعبوا جنب النافورة."
+  },
+  {
+   "w": "escalator",
+   "ipa": "/ˈeskəleɪtə/",
+   "ar": "سلم متحرك",
+   "pron": "إسكَلَيتَه",
+   "pos": "noun",
+   "ex": "Take the escalator to the second floor.",
+   "ex_ar": "خد السلم المتحرك للدور التاني.",
+   "rel": "lift (مرادف في الوظيفة) · stairs (عكس)",
+   "use": "on the escalator.",
+   "ex2": "Take the escalator to the second floor.",
+   "ex2_ar": "خد السلم المتحرك للدور التاني."
+  },
+  {
+   "w": "crossroads",
+   "ipa": "/ˈkrɒsrəʊdz/",
+   "ar": "تقاطع طرق",
+   "pron": "كروس رودز",
+   "pos": "noun",
+   "ex": "Turn left at the crossroads.",
+   "ex_ar": "خد شمال عند التقاطع.",
+   "rel": "roundabout (مختلف) · junction (أعم)",
+   "use": "at the crossroads. دايماً جمع.",
+   "ex2": "Turn left at the crossroads.",
+   "ex2_ar": "خد شمال عند تقاطع الطرق."
+  },
+  {
+   "w": "pedestrian crossing",
+   "ipa": "/pəˈdestriən ˈkrɒsɪŋ/",
+   "ar": "معبر للمشاة",
+   "pron": "بِدِستريَن كروسِنج",
+   "pos": "noun phrase",
+   "ex": "Always use the pedestrian crossing.",
+   "ex_ar": "استخدم معبر المشاة دايماً.",
+   "rel": "zebra crossing (مرادف) · jaywalking (عكس)",
+   "use": "at the pedestrian crossing.",
+   "ex2": "Use the pedestrian crossing, not the middle of the road.",
+   "ex2_ar": "استعمل معبر المشاة، مش وسط الطريق."
+  },
+  {
+   "w": "alley",
+   "ipa": "/ˈæli/",
+   "ar": "حارة / زقاق",
+   "pron": "آلي",
+   "pos": "noun",
+   "ex": "We walked through a narrow alley to the market.",
+   "ex_ar": "مشينا في حارة ضيقة للسوق.",
+   "rel": "avenue (عكس) · street (أعم)",
+   "use": "الجمع alleys.",
+   "ex2": "We found a small café in an alley.",
+   "ex2_ar": "لقينا قهوة صغيرة في حارة."
+  },
+  {
+   "w": "outskirts",
+   "ipa": "/ˈaʊtskɜːts/",
+   "ar": "أطراف المدينة",
+   "pron": "أوتسكِرتس",
+   "pos": "noun",
+   "ex": "The factory is on the outskirts of the city.",
+   "ex_ar": "المصنع في أطراف المدينة.",
+   "rel": "centre (عكس) · suburb (مرادف قريب)",
+   "use": "on the outskirts of + مدينة. دايماً جمع.",
+   "ex2": "The factory is on the outskirts.",
+   "ex2_ar": "المصنع في أطراف المدينة."
   }
  ],
  "grammar": {

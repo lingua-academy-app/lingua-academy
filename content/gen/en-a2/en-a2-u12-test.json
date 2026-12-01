@@ -10,15 +10,17 @@
  "explain_ar": "اختبار الوحدة الأخيرة في A2. بيراجع used to، والتغيير بـ present perfect، وكلمات التحليل (advantage، drawback، impact، outcome)، ومراجعة عامة لقواعد A2: الماضي البسيط مقابل present perfect، الشرط الأول، might، المقارنة.",
  "vocab": [
   {
-   "w": "childhood",
-   "ipa": "/ˈtʃaɪldhʊd/",
-   "ar": "الطفولة",
-   "pron": "تشايلد هود",
-   "pos": "noun",
-   "ex": "He spent his childhood in Alexandria.",
-   "ex_ar": "قضى طفولته في إسكندرية.",
-   "rel": "adult (بالغ) · old age (شيخوخة)",
-   "use": "in my childhood."
+   "w": "compare",
+   "ipa": "/kəmˈpeə/",
+   "ar": "يقارن",
+   "pron": "كومپير",
+   "pos": "verb",
+   "ex": "Compare the city now with the city in 2010.",
+   "ex_ar": "قارن المدينة دلوقتي بالمدينة في 2010.",
+   "rel": "contrast (يقابل) · ignore (يتجاهل)",
+   "use": "compare A with B.",
+   "ex2": "Compare the two areas before you decide.",
+   "ex2_ar": "قارن المنطقتين قبل ما تقرر."
   },
   {
    "w": "tradition",
@@ -29,18 +31,9 @@
    "ex": "Eating together on Friday is a family tradition.",
    "ex_ar": "الأكل مع بعض يوم الجمعة تقليد عائلي.",
    "rel": "custom (عرف) · habit (عادة)",
-   "use": "الجمع traditions."
-  },
-  {
-   "w": "development",
-   "ipa": "/dɪˈveləpmənt/",
-   "ar": "تطوير",
-   "pron": "ديڤيلوپمِنت",
-   "pos": "noun",
-   "ex": "The development of the area took years.",
-   "ex_ar": "تطوير المنطقة خد سنين.",
-   "rel": "growth (نمو) · decline (تدهور)",
-   "use": "الجمع developments."
+   "use": "الجمع traditions.",
+   "ex2": "Sunday lunch is a family tradition.",
+   "ex2_ar": "غدا الحد تقليد عائلي."
   },
   {
    "w": "advantage",
@@ -51,29 +44,10 @@
    "ex": "The main advantage is the low price.",
    "ex_ar": "أكبر ميزة هي السعر المنخفض.",
    "rel": "drawback (سلبية) · benefit (فايدة)",
-   "use": "an advantage of + حاجة."
-  },
-  {
-   "w": "impact",
-   "ipa": "/ˈɪmpækt/",
-   "ar": "أثر",
-   "pron": "إمپاكت",
-   "pos": "noun",
-   "ex": "The metro had a big impact on traffic.",
-   "ex_ar": "المترو كان له أثر كبير على الزحمة.",
-   "rel": "effect (تأثير) · cause (سبب)",
-   "use": "have an impact on."
-  },
-  {
-   "w": "priority",
-   "ipa": "/praɪˈɒrəti/",
-   "ar": "أولوية",
-   "pron": "برايأورِتي",
-   "pos": "noun",
-   "ex": "Our first priority is safety.",
-   "ex_ar": "أولويتنا الأولى هي السلامة.",
-   "rel": "choice (اختيار) · last (آخر)",
-   "use": "الجمع priorities."
+   "use": "an advantage of + حاجة.",
+   "ant": "disadvantage",
+   "ex2": "Living near work is a real advantage.",
+   "ex2_ar": "السكن جنب الشغل ميزة حقيقية."
   },
   {
    "w": "opportunity",
@@ -84,18 +58,61 @@
    "ex": "It is a good opportunity to practise English.",
    "ex_ar": "دي فرصة كويسة تتمرن على الإنجليزي.",
    "rel": "chance (فرصة) · problem (مشكلة)",
-   "use": "an opportunity to + فعل."
+   "use": "an opportunity to + فعل.",
+   "ex2": "The new job is a good opportunity.",
+   "ex2_ar": "الشغل الجديد فرصة كويسة."
   },
   {
-   "w": "compare",
-   "ipa": "/kəmˈpeə/",
-   "ar": "يقارن",
-   "pron": "كومپير",
-   "pos": "verb",
-   "ex": "Compare the city now with the city in 2010.",
-   "ex_ar": "قارن المدينة دلوقتي بالمدينة في 2010.",
-   "rel": "contrast (يقابل) · ignore (يتجاهل)",
-   "use": "compare A with B."
+   "w": "childhood",
+   "ipa": "/ˈtʃaɪldhʊd/",
+   "ar": "الطفولة",
+   "pron": "تشايلد هود",
+   "pos": "noun",
+   "ex": "He spent his childhood in Alexandria.",
+   "ex_ar": "قضى طفولته في إسكندرية.",
+   "rel": "adult (بالغ) · old age (شيخوخة)",
+   "use": "in my childhood.",
+   "ex2": "I spent my childhood in Alexandria.",
+   "ex2_ar": "قضيت طفولتي في إسكندرية."
+  },
+  {
+   "w": "development",
+   "ipa": "/dɪˈveləpmənt/",
+   "ar": "تطوير",
+   "pron": "ديڤيلوپمِنت",
+   "pos": "noun",
+   "ex": "The development of the area took years.",
+   "ex_ar": "تطوير المنطقة خد سنين.",
+   "rel": "growth (نمو) · decline (تدهور)",
+   "use": "الجمع developments.",
+   "ex2": "The development of the area took years.",
+   "ex2_ar": "تطوير المنطقة خد سنين."
+  },
+  {
+   "w": "impact",
+   "ipa": "/ˈɪmpækt/",
+   "ar": "أثر",
+   "pron": "إمپاكت",
+   "pos": "noun",
+   "ex": "The metro had a big impact on traffic.",
+   "ex_ar": "المترو كان له أثر كبير على الزحمة.",
+   "rel": "effect (تأثير) · cause (سبب)",
+   "use": "have an impact on.",
+   "ex2": "The new road had a big impact.",
+   "ex2_ar": "الطريق الجديد كان له أثر كبير."
+  },
+  {
+   "w": "priority",
+   "ipa": "/praɪˈɒrəti/",
+   "ar": "أولوية",
+   "pron": "برايأورِتي",
+   "pos": "noun",
+   "ex": "Our first priority is safety.",
+   "ex_ar": "أولويتنا الأولى هي السلامة.",
+   "rel": "choice (اختيار) · last (آخر)",
+   "use": "الجمع priorities.",
+   "ex2": "Safety is our first priority.",
+   "ex2_ar": "السلامة أولويتنا الأولى."
   }
  ],
  "grammar": {

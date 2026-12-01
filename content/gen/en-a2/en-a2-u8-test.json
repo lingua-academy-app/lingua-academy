@@ -18,29 +18,9 @@
    "ex": "The lecture was about the history of Cairo.",
    "ex_ar": "المحاضرة كانت عن تاريخ القاهرة.",
    "rel": "class (درس) · seminar (حلقة)",
-   "use": "attend a lecture."
-  },
-  {
-   "w": "assignment",
-   "ipa": "/əˈsaɪnmənt/",
-   "ar": "تكليف دراسي",
-   "pron": "أساينمِنت",
-   "pos": "noun",
-   "ex": "I handed in the assignment two days late.",
-   "ex_ar": "سلمت التكليف متأخر يومين.",
-   "rel": "homework (واجب) · project (مشروع)",
-   "use": "hand in an assignment."
-  },
-  {
-   "w": "promotion",
-   "ipa": "/prəˈməʊʃn/",
-   "ar": "ترقية",
-   "pron": "پروموشِن",
-   "pos": "noun",
-   "ex": "He has just got a promotion at work.",
-   "ex_ar": "لسه خد ترقية في الشغل.",
-   "rel": "get promoted (يترقى) · resign (يستقيل)",
-   "use": "get a promotion."
+   "use": "attend a lecture.",
+   "ex2": "The lecture starts at ten.",
+   "ex2_ar": "المحاضرة بتبدأ العشرة."
   },
   {
    "w": "employer",
@@ -51,18 +31,22 @@
    "ex": "My employer gave me a permanent contract.",
    "ex_ar": "صاحب العمل أداني عقد دائم.",
    "rel": "employee (موظف) · trainee (متدرب)",
-   "use": "الجمع employers."
+   "use": "الجمع employers.",
+   "ex2": "My employer pays for the training.",
+   "ex2_ar": "صاحب العمل بيدفع التدريب."
   },
   {
-   "w": "semester",
-   "ipa": "/sɪˈmestə/",
-   "ar": "فصل دراسي",
-   "pron": "سيمستَر",
+   "w": "assignment",
+   "ipa": "/əˈsaɪnmənt/",
+   "ar": "تكليف دراسي",
+   "pron": "أساينمِنت",
    "pos": "noun",
-   "ex": "I have four exams this semester.",
-   "ex_ar": "عندي أربع امتحانات الفصل ده.",
-   "rel": "term (فصل) · year (سنة)",
-   "use": "in the second semester."
+   "ex": "I handed in the assignment two days late.",
+   "ex_ar": "سلمت التكليف متأخر يومين.",
+   "rel": "homework (واجب) · project (مشروع)",
+   "use": "hand in an assignment.",
+   "ex2": "I finished the assignment last night.",
+   "ex2_ar": "خلصت الواجب امبارح بالليل."
   },
   {
    "w": "grade",
@@ -73,7 +57,9 @@
    "ex": "She has already got her grade for the essay.",
    "ex_ar": "هي خلاص جابت درجة المقال.",
    "rel": "mark (درجة) · score (نتيجة)",
-   "use": "get a good grade."
+   "use": "get a good grade.",
+   "ex2": "He got a good grade in maths.",
+   "ex2_ar": "هو جاب درجة كويسة في الرياضة."
   },
   {
    "w": "unemployed",
@@ -84,7 +70,35 @@
    "ex": "He has been unemployed for three months.",
    "ex_ar": "عاطل من تلات شهور.",
    "rel": "employed (بيشتغل) · freelance (مستقل)",
-   "use": "be unemployed."
+   "use": "be unemployed.",
+   "ex2": "He has been unemployed since June.",
+   "ex2_ar": "هو عاطل عن العمل من يونيو."
+  },
+  {
+   "w": "promotion",
+   "ipa": "/prəˈməʊʃn/",
+   "ar": "ترقية",
+   "pron": "پروموشِن",
+   "pos": "noun",
+   "ex": "He has just got a promotion at work.",
+   "ex_ar": "لسه خد ترقية في الشغل.",
+   "rel": "get promoted (يترقى) · resign (يستقيل)",
+   "use": "get a promotion.",
+   "ex2": "She got a promotion after two years.",
+   "ex2_ar": "هي أخدت ترقية بعد سنتين."
+  },
+  {
+   "w": "semester",
+   "ipa": "/sɪˈmestə/",
+   "ar": "فصل دراسي",
+   "pron": "سيمستَر",
+   "pos": "noun",
+   "ex": "I have four exams this semester.",
+   "ex_ar": "عندي أربع امتحانات الفصل ده.",
+   "rel": "term (فصل) · year (سنة)",
+   "use": "in the second semester.",
+   "ex2": "The new semester begins in February.",
+   "ex2_ar": "الفصل الدراسي الجديد يبدأ في فبراير."
   },
   {
    "w": "teamwork",
@@ -95,7 +109,9 @@
    "ex": "The manager likes people with good teamwork.",
    "ex_ar": "المدير بيحب الناس اللي بتشتغل جماعي.",
    "rel": "team (فريق) · alone (لوحده)",
-   "use": "غير معدود."
+   "use": "غير معدود.",
+   "ex2": "Good teamwork saves time.",
+   "ex2_ar": "العمل الجماعي الحلو بيوفر وقت."
   }
  ],
  "grammar": {

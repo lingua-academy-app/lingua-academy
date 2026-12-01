@@ -1,42 +1,497 @@
-{"id":"en-a2-u5-l3","lang":"en","level":"A2","unit":5,"unit_title":"Food and Cooking","order":3,"title":"How does it taste? too, enough and food habits","goal":"Describe how food tastes and use too and enough to say what is wrong with a dish.","explain_ar":"عشان توصف الأكل: It's spicy (حار)، sweet، salty (مالح)، sour (حامض)، bitter (مر)، tasty (طعمه حلو)، delicious. ولو الحاجة زيادة عن اللزوم بنقول too: It's too spicy (حار أكتر من اللازم). ولو مش كفاية بنقول not ... enough: It isn't sweet enough. خد بالك: too معناها (أكتر من اللازم) مش (كمان)، و very معناها (جداً) من غير المشكلة. وكلمات عادات الأكل: snack (سناك)، meal (وجبة)، takeaway (أكل برا/تيك أوي)، junk food (أكل غير صحي)، fresh (طازة)، frozen (مجمد)، tin (علبة صفيح)، leftovers (بواقي أكل)، homemade (بيتي)، organic (أورجانيك)، raw (نيء)، microwave (ميكروويف)، reservation (حجز ترابيزة).",
-"vocab":[
-{"w":"spicy","ipa":"/ˈspaɪsi/","ar":"حار (فيه فلفل)","pron":"سپايسي","pos":"adjective","ex":"This sauce is too spicy for me.","ex_ar":"الصوص ده حار أكتر من اللازم بالنسبالي.","rel":"hot (مرادف قريب) · mild (عكس)","use":"spicy food. مابنقولش spicy pepper عن الفلفل الحلو."},
-{"w":"snack","ipa":"/snæk/","ar":"سناك / وجبة خفيفة","pron":"سناك","pos":"noun / verb","ex":"I had a quick snack before the film.","ex_ar":"أكلت سناك سريع قبل الفيلم.","rel":"meal (أكبر) · feast (عكس)","use":"have a snack / a snack bar."},
-{"w":"meal","ipa":"/miːl/","ar":"وجبة","pron":"ميل","pos":"noun","ex":"Breakfast is my biggest meal of the day.","ex_ar":"الفطار أكبر وجبة عندي في اليوم.","rel":"snack (أصغر) · dish (طبق)","use":"a meal = فطار أو غدا أو عشا."},
-{"w":"takeaway","ipa":"/ˈteɪkəweɪ/","ar":"أكل تيك أوي / برا","pron":"تيكَوَي","pos":"noun / adjective","ex":"Let's get a takeaway tonight; I don't want to cook.","ex_ar":"هات تيك أوي الليلة؛ مش عايز أطبخ.","rel":"delivery (توصيل) · dine in (عكس)","use":"الأمريكي بيقول takeout. a takeaway pizza."},
-{"w":"junk food","ipa":"/dʒʌŋk fuːd/","ar":"أكل غير صحي","pron":"جانك فود","pos":"noun","ex":"He eats a lot of junk food when he's busy.","ex_ar":"بيأكل أكل غير صحي كتير لما يكون مشغول.","rel":"fast food (مرادف قريب) · healthy food (عكس)","use":"غير معدود: a lot of junk food."},
-{"w":"fresh","ipa":"/freʃ/","ar":"طازة","pron":"فريش","pos":"adjective","ex":"The fish is fresh today, not frozen.","ex_ar":"السمك طازة النهاردة، مش مجمد.","rel":"frozen (عكس) · old (عكس)","use":"fresh fruit / fresh bread."},
-{"w":"frozen","ipa":"/ˈfrəʊzn/","ar":"مجمد","pron":"فروزِن","pos":"adjective","ex":"We keep frozen vegetables in the freezer.","ex_ar":"بنحفظ خضار مجمد في الفريزر.","rel":"fresh (عكس) · tinned (مختلف)","use":"frozen food. الفعل freeze."},
-{"w":"tin","ipa":"/tɪn/","ar":"علبة صفيح / كانز","pron":"تِن","pos":"noun","ex":"Open a tin of beans and add it to the pan.","ex_ar":"افتح علبة فاصوليا وضيفها للطاسة.","rel":"can (مرادف أمريكي) · jar (مختلف)","use":"a tin of tomatoes. البريطاني بيقول tin والأمريكي can."},
-{"w":"reservation","ipa":"/ˌrezəˈveɪʃn/","ar":"حجز (ترابيزة)","pron":"رِزَفيشن","pos":"noun","ex":"I made a reservation for seven o'clock.","ex_ar":"عملت حجز للساعة سبعة.","rel":"booking (مرادف) · walk-in (عكس)","use":"make a reservation / a reservation for two."},
-{"w":"flavour","ipa":"/ˈfleɪvə/","ar":"طعم / نكهة","pron":"فليفَه","pos":"noun","ex":"This ice cream has a strange flavour.","ex_ar":"الأيس كريم ده طعمه غريب.","rel":"taste (مرادف) · smell (مختلف)","use":"الأمريكي بيكتبها flavor. what flavour?"},
-{"w":"homemade","ipa":"/ˌhəʊmˈmeɪd/","ar":"بيتي / معمول في البيت","pron":"هوم ميد","pos":"adjective","ex":"Her homemade bread is better than the shop's.","ex_ar":"عيشها البيتي أحسن من بتاع المحل.","rel":"shop-bought (عكس) · fresh (مرادف قريب)","use":"homemade soup / homemade cake."},
-{"w":"leftovers","ipa":"/ˈleftəʊvəz/","ar":"بواقي أكل","pron":"ليفتوفَرز","pos":"noun","ex":"We ate the leftovers for lunch the next day.","ex_ar":"أكلنا البواقي غدا اليوم اللي بعده.","rel":"waste (عكس) · fresh food (عكس)","use":"دايماً جمع: the leftovers. الفعل leave over."},
-{"w":"organic","ipa":"/ɔːˈɡænɪk/","ar":"أورجانيك / طبيعي","pron":"أوجانِك","pos":"adjective","ex":"Organic vegetables are more expensive here.","ex_ar":"الخضار الأورجانيك أغلى هنا.","rel":"natural (مرادف قريب) · processed (عكس)","use":"organic food / organic farming."},
-{"w":"raw","ipa":"/rɔː/","ar":"نيء","pron":"رو","pos":"adjective","ex":"Don't eat raw chicken; cook it well.","ex_ar":"ماتاكلش فراخ نيئة؛ اطبخها كويس.","rel":"cooked (عكس) · fresh (مختلف)","use":"raw vegetables / raw fish."},
-{"w":"tasty","ipa":"/ˈteɪsti/","ar":"طعمه حلو / لذيذ","pron":"تيستي","pos":"adjective","ex":"The soup was simple but very tasty.","ex_ar":"الشوربة كانت بسيطة بس طعمها حلو جداً.","rel":"delicious (مرادف) · tasteless (عكس)","use":"a tasty meal. غير رسمية شوية."},
-{"w":"dish","ipa":"/dɪʃ/","ar":"أكلة / طبق تقديم","pron":"دِش","pos":"noun","ex":"Koshari is a popular Egyptian dish.","ex_ar":"الكشري أكلة مصرية مشهورة.","rel":"meal (أعم) · plate (الطبق نفسه)","use":"a national dish / wash the dishes = يغسل الأطباق."},
-{"w":"microwave","ipa":"/ˈmaɪkrəweɪv/","ar":"ميكروويف","pron":"مايكروويف","pos":"noun / verb","ex":"Just heat the leftovers in the microwave.","ex_ar":"سخّن البواقي في الميكروويف وخلاص.","rel":"oven (أبطأ) · fridge (عكس)","use":"in the microwave / microwave the food."}
-],
-"grammar":{"title":"too and enough: saying what is wrong with food","ar":"too + صفة = أكتر من اللازم: It's too spicy. The soup is too salty. not + صفة + enough = مش كفاية: It isn't sweet enough. The portion isn't big enough. ولاحظ الفرق: very spicy = حار جداً (وصف عادي)، too spicy = حار لدرجة إنك مش قادر تاكله. وبنستخدم too much + غير معدود: too much salt، و too many + جمع: too many onions. والسؤال عن الطعم: How does it taste? — It tastes good / a bit sour.","examples":[["The sauce is too spicy for me.","الصوص حار أكتر من اللازم بالنسبالي."],["There's too much salt in this soup.","في ملح كتير أوي في الشوربة دي."],["The rice isn't hot enough.","الرز مش سخن كفاية."],["This bread is very tasty.","العيش ده طعمه حلو جداً."],["How does the fish taste? — A little salty.","طعم السمك إيه؟ — مالح شوية."],["I'd like a dish that isn't too heavy.","عايز أكلة مش تقيلة أوي."]],"mistakes":[["It's too much spicy.","It's too spicy.","too + صفة من غير much."],["The soup isn't enough hot.","The soup isn't hot enough.","enough بتيجي بعد الصفة."],["I eat too many junk food.","I eat too much junk food.","junk food غير معدود = too much."]]},
-"dialogue":[{"spk":"A","text":"How was the new restaurant?","ar":"المطعم الجديد كان عامل إيه؟"},{"spk":"B","text":"The portions were big, but the food was too salty for me.","ar":"الحصص كانت كبيرة، بس الأكل كان مالح أكتر من اللازم بالنسبالي."},{"spk":"A","text":"Did you complain?","ar":"اشتكيت؟"},{"spk":"B","text":"I said it politely, and they brought another dish. That one was tasty.","ar":"قلت بأدب، وجابوا أكلة تانية. دي كان طعمها حلو."},{"spk":"A","text":"Do you cook at home much?","ar":"بتطبخ في البيت كتير؟"},{"spk":"B","text":"Usually yes, because takeaway is expensive and junk food isn't good for me.","ar":"عادةً أيوه، لأن التيك أوي غالي والأكل غير الصحي مش كويس ليا."},{"spk":"A","text":"And leftovers?","ar":"والبواقي؟"},{"spk":"B","text":"I heat them in the microwave the next day, and I freeze what I can't finish.","ar":"بسخّنها في الميكروويف اليوم اللي بعده، وبجمّد اللي مش قادر أخلصه."}],
-"exercises":[
-{"type":"mcq","q":"This soup is ___ salty for me.","options":["too","enough","very much","many"],"answer":0,"why":"too + صفة = أكتر من اللازم."},
-{"type":"mcq","q":"The rice isn't hot ___ .","options":["too","enough","much","many"],"answer":1,"why":"not + صفة + enough."},
-{"type":"mcq","q":"ما معنى: the leftovers","options":["الأكل الطازة","بواقي الأكل","الأكل المجمد","المقبلات"],"answer":1,"why":"leftovers = بواقي أكل."},
-{"type":"mcq","q":"There's too ___ salt in this dish.","options":["many","much","few","enough"],"answer":1,"why":"salt غير معدود = too much."},
-{"type":"tf","q":"\"Junk food\" is healthy food.","answer":false,"why":"junk food = أكل غير صحي."},
-{"type":"tf","q":"We say: It's too much spicy.","answer":false,"why":"too + صفة: It's too spicy."},
-{"type":"fill","q":"I made a ___ for two at eight o'clock.","answers":["reservation","booking"],"why":"reservation = حجز ترابيزة."},
-{"type":"fill","q":"Don't eat ___ chicken; cook it first.","answers":["raw"],"why":"raw = نيء."},
-{"type":"order","words":["isn't","The","enough","sweet","cake"],"answer":"The cake isn't sweet enough","why":"not + صفة + enough."},
-{"type":"translate","dir":"ar2t","prompt":"الأكل كان حار أكتر من اللازم، فطلبنا أكلة تانية.","answers":["The food was too spicy, so we asked for another dish.","The food was too spicy so we ordered another dish"],"why":"too spicy + another dish."},
-{"type":"translate","dir":"t2ar","prompt":"I heat the leftovers in the microwave and eat them with fresh bread.","answers":["بسخّن البواقي في الميكروويف وباكلها مع عيش طازة.","بسخن البواقي في الميكروويف وأكلها مع عيش طازج"],"why":"leftovers، microwave، fresh bread."}
-],
-"quiz":[
-{"type":"mcq","q":"The dish was good, but the portion wasn't big ___ .","options":["too","enough","much","many"],"answer":1,"why":"enough بعد الصفة."},
-{"type":"mcq","q":"This cake has a lovely ___ .","options":["flavour","meal","snack","tin"],"answer":0,"why":"flavour = طعم/نكهة."},
-{"type":"mcq","q":"Which one is a snack?","options":["a big lunch","a piece of fruit","a wedding dinner","a main course"],"answer":1,"why":"قطعة فاكهة = سناك خفيف."},
-{"type":"order","words":["a","of","tin","I","beans","opened"],"answer":"I opened a tin of beans","why":"a tin of + جمع."},
-{"type":"mcq","q":"ما معنى: homemade","options":["من المطعم","بيتي","مجمد","أورجانيك"],"answer":1,"why":"homemade = معمول في البيت."}
-]}
+{
+ "id": "en-a2-u5-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 5,
+ "unit_title": "Food and Cooking",
+ "order": 3,
+ "title": "How does it taste? too, enough and food habits",
+ "goal": "Describe how food tastes and use too and enough to say what is wrong with a dish.",
+ "explain_ar": "عشان توصف الأكل: It's spicy (حار)، sweet، salty (مالح)، sour (حامض)، bitter (مر)، tasty (طعمه حلو)، delicious. ولو الحاجة زيادة عن اللزوم بنقول too: It's too spicy (حار أكتر من اللازم). ولو مش كفاية بنقول not ... enough: It isn't sweet enough. خد بالك: too معناها (أكتر من اللازم) مش (كمان)، و very معناها (جداً) من غير المشكلة. وكلمات عادات الأكل: snack (سناك)، meal (وجبة)، takeaway (أكل برا/تيك أوي)، junk food (أكل غير صحي)، fresh (طازة)، frozen (مجمد)، tin (علبة صفيح)، leftovers (بواقي أكل)، homemade (بيتي)، organic (أورجانيك)، raw (نيء)، microwave (ميكروويف)، reservation (حجز ترابيزة).",
+ "vocab": [
+  {
+   "w": "meal",
+   "ipa": "/miːl/",
+   "ar": "وجبة",
+   "pron": "ميل",
+   "pos": "noun",
+   "ex": "Breakfast is my biggest meal of the day.",
+   "ex_ar": "الفطار أكبر وجبة عندي في اليوم.",
+   "rel": "snack (أصغر) · dish (طبق)",
+   "use": "a meal = فطار أو غدا أو عشا.",
+   "ex2": "We had a long meal on Friday.",
+   "ex2_ar": "أكلنا وجبة طويلة يوم الجمعة."
+  },
+  {
+   "w": "dish",
+   "ipa": "/dɪʃ/",
+   "ar": "أكلة / طبق تقديم",
+   "pron": "دِش",
+   "pos": "noun",
+   "ex": "Koshari is a popular Egyptian dish.",
+   "ex_ar": "الكشري أكلة مصرية مشهورة.",
+   "rel": "meal (أعم) · plate (الطبق نفسه)",
+   "use": "a national dish / wash the dishes = يغسل الأطباق.",
+   "ex2": "This dish is famous in Egypt.",
+   "ex2_ar": "الأكلة دي مشهورة في مصر."
+  },
+  {
+   "w": "fresh",
+   "ipa": "/freʃ/",
+   "ar": "طازة",
+   "pron": "فريش",
+   "pos": "adjective",
+   "ex": "The fish is fresh today, not frozen.",
+   "ex_ar": "السمك طازة النهاردة، مش مجمد.",
+   "rel": "frozen (عكس) · old (عكس)",
+   "use": "fresh fruit / fresh bread.",
+   "ex2": "Buy fresh bread in the morning.",
+   "ex2_ar": "اشتري عيش طازة الصبح."
+  },
+  {
+   "w": "spicy",
+   "ipa": "/ˈspaɪsi/",
+   "ar": "حار (فيه فلفل)",
+   "pron": "سپايسي",
+   "pos": "adjective",
+   "ex": "This sauce is too spicy for me.",
+   "ex_ar": "الصوص ده حار أكتر من اللازم بالنسبالي.",
+   "rel": "hot (مرادف قريب) · mild (عكس)",
+   "use": "spicy food. مابنقولش spicy pepper عن الفلفل الحلو.",
+   "ex2": "This curry is very spicy.",
+   "ex2_ar": "الكاري ده حار أوي."
+  },
+  {
+   "w": "frozen",
+   "ipa": "/ˈfrəʊzn/",
+   "ar": "مجمد",
+   "pron": "فروزِن",
+   "pos": "adjective",
+   "ex": "We keep frozen vegetables in the freezer.",
+   "ex_ar": "بنحفظ خضار مجمد في الفريزر.",
+   "rel": "fresh (عكس) · tinned (مختلف)",
+   "use": "frozen food. الفعل freeze.",
+   "ex2": "The fish is frozen, not fresh.",
+   "ex2_ar": "السمك مجمد، مش طازة."
+  },
+  {
+   "w": "tin",
+   "ipa": "/tɪn/",
+   "ar": "علبة صفيح / كانز",
+   "pron": "تِن",
+   "pos": "noun",
+   "ex": "Open a tin of beans and add it to the pan.",
+   "ex_ar": "افتح علبة فاصوليا وضيفها للطاسة.",
+   "rel": "can (مرادف أمريكي) · jar (مختلف)",
+   "use": "a tin of tomatoes. البريطاني بيقول tin والأمريكي can.",
+   "ex2": "Open a tin of beans.",
+   "ex2_ar": "افتح علبة فاصوليا."
+  },
+  {
+   "w": "reservation",
+   "ipa": "/ˌrezəˈveɪʃn/",
+   "ar": "حجز (ترابيزة)",
+   "pron": "رِزَفيشن",
+   "pos": "noun",
+   "ex": "I made a reservation for seven o'clock.",
+   "ex_ar": "عملت حجز للساعة سبعة.",
+   "rel": "booking (مرادف) · walk-in (عكس)",
+   "use": "make a reservation / a reservation for two.",
+   "ex2": "I made a reservation for eight o'clock.",
+   "ex2_ar": "عملت حجز للتمانية."
+  },
+  {
+   "w": "flavour",
+   "ipa": "/ˈfleɪvə/",
+   "ar": "طعم / نكهة",
+   "pron": "فليفَه",
+   "pos": "noun",
+   "ex": "This ice cream has a strange flavour.",
+   "ex_ar": "الأيس كريم ده طعمه غريب.",
+   "rel": "taste (مرادف) · smell (مختلف)",
+   "use": "الأمريكي بيكتبها flavor. what flavour?",
+   "ex2": "This ice cream has a strange flavour.",
+   "ex2_ar": "المثلجات دي طعمها غريب."
+  },
+  {
+   "w": "organic",
+   "ipa": "/ɔːˈɡænɪk/",
+   "ar": "أورجانيك / طبيعي",
+   "pron": "أوجانِك",
+   "pos": "adjective",
+   "ex": "Organic vegetables are more expensive here.",
+   "ex_ar": "الخضار الأورجانيك أغلى هنا.",
+   "rel": "natural (مرادف قريب) · processed (عكس)",
+   "use": "organic food / organic farming.",
+   "ex2": "Organic vegetables cost more.",
+   "ex2_ar": "الخضار الأورجانيك أغلى."
+  },
+  {
+   "w": "raw",
+   "ipa": "/rɔː/",
+   "ar": "نيء",
+   "pron": "رو",
+   "pos": "adjective",
+   "ex": "Don't eat raw chicken; cook it well.",
+   "ex_ar": "ماتاكلش فراخ نيئة؛ اطبخها كويس.",
+   "rel": "cooked (عكس) · fresh (مختلف)",
+   "use": "raw vegetables / raw fish.",
+   "ex2": "Don't eat raw chicken.",
+   "ex2_ar": "متكلش فراخ نيئة."
+  },
+  {
+   "w": "snack",
+   "ipa": "/snæk/",
+   "ar": "سناك / وجبة خفيفة",
+   "pron": "سناك",
+   "pos": "noun / verb",
+   "ex": "I had a quick snack before the film.",
+   "ex_ar": "أكلت سناك سريع قبل الفيلم.",
+   "rel": "meal (أكبر) · feast (عكس)",
+   "use": "have a snack / a snack bar.",
+   "ex2": "I had a light snack before the lesson.",
+   "ex2_ar": "أكلت سناك خفيف قبل الدرس."
+  },
+  {
+   "w": "takeaway",
+   "ipa": "/ˈteɪkəweɪ/",
+   "ar": "أكل تيك أوي / برا",
+   "pron": "تيكَوَي",
+   "pos": "noun / adjective",
+   "ex": "Let's get a takeaway tonight; I don't want to cook.",
+   "ex_ar": "هات تيك أوي الليلة؛ مش عايز أطبخ.",
+   "rel": "delivery (توصيل) · dine in (عكس)",
+   "use": "الأمريكي بيقول takeout. a takeaway pizza.",
+   "ex2": "Let's get a takeaway tonight.",
+   "ex2_ar": "خلينا نجيب أكل تيك أوي النهاردة."
+  },
+  {
+   "w": "junk food",
+   "ipa": "/dʒʌŋk fuːd/",
+   "ar": "أكل غير صحي",
+   "pron": "جانك فود",
+   "pos": "noun",
+   "ex": "He eats a lot of junk food when he's busy.",
+   "ex_ar": "بيأكل أكل غير صحي كتير لما يكون مشغول.",
+   "rel": "fast food (مرادف قريب) · healthy food (عكس)",
+   "use": "غير معدود: a lot of junk food.",
+   "ex2": "Children eat too much junk food.",
+   "ex2_ar": "الأطفال بياكلوا أكل غير صحي كتير."
+  },
+  {
+   "w": "homemade",
+   "ipa": "/ˌhəʊmˈmeɪd/",
+   "ar": "بيتي / معمول في البيت",
+   "pron": "هوم ميد",
+   "pos": "adjective",
+   "ex": "Her homemade bread is better than the shop's.",
+   "ex_ar": "عيشها البيتي أحسن من بتاع المحل.",
+   "rel": "shop-bought (عكس) · fresh (مرادف قريب)",
+   "use": "homemade soup / homemade cake.",
+   "ex2": "Her cake is homemade.",
+   "ex2_ar": "الكيكة بتاعتها بيتي."
+  },
+  {
+   "w": "leftovers",
+   "ipa": "/ˈleftəʊvəz/",
+   "ar": "بواقي أكل",
+   "pron": "ليفتوفَرز",
+   "pos": "noun",
+   "ex": "We ate the leftovers for lunch the next day.",
+   "ex_ar": "أكلنا البواقي غدا اليوم اللي بعده.",
+   "rel": "waste (عكس) · fresh food (عكس)",
+   "use": "دايماً جمع: the leftovers. الفعل leave over.",
+   "ex2": "We ate the leftovers for lunch.",
+   "ex2_ar": "أكلنا البواقي على الغدا."
+  },
+  {
+   "w": "tasty",
+   "ipa": "/ˈteɪsti/",
+   "ar": "طعمه حلو / لذيذ",
+   "pron": "تيستي",
+   "pos": "adjective",
+   "ex": "The soup was simple but very tasty.",
+   "ex_ar": "الشوربة كانت بسيطة بس طعمها حلو جداً.",
+   "rel": "delicious (مرادف) · tasteless (عكس)",
+   "use": "a tasty meal. غير رسمية شوية.",
+   "ex2": "The soup was really tasty.",
+   "ex2_ar": "الشوربة كانت لذيذة بجد."
+  },
+  {
+   "w": "microwave",
+   "ipa": "/ˈmaɪkrəweɪv/",
+   "ar": "ميكروويف",
+   "pron": "مايكروويف",
+   "pos": "noun / verb",
+   "ex": "Just heat the leftovers in the microwave.",
+   "ex_ar": "سخّن البواقي في الميكروويف وخلاص.",
+   "rel": "oven (أبطأ) · fridge (عكس)",
+   "use": "in the microwave / microwave the food.",
+   "ex2": "Heat the rice in the microwave.",
+   "ex2_ar": "سخّن الرز في الميكروويف."
+  }
+ ],
+ "grammar": {
+  "title": "too and enough: saying what is wrong with food",
+  "ar": "too + صفة = أكتر من اللازم: It's too spicy. The soup is too salty. not + صفة + enough = مش كفاية: It isn't sweet enough. The portion isn't big enough. ولاحظ الفرق: very spicy = حار جداً (وصف عادي)، too spicy = حار لدرجة إنك مش قادر تاكله. وبنستخدم too much + غير معدود: too much salt، و too many + جمع: too many onions. والسؤال عن الطعم: How does it taste? — It tastes good / a bit sour.",
+  "examples": [
+   [
+    "The sauce is too spicy for me.",
+    "الصوص حار أكتر من اللازم بالنسبالي."
+   ],
+   [
+    "There's too much salt in this soup.",
+    "في ملح كتير أوي في الشوربة دي."
+   ],
+   [
+    "The rice isn't hot enough.",
+    "الرز مش سخن كفاية."
+   ],
+   [
+    "This bread is very tasty.",
+    "العيش ده طعمه حلو جداً."
+   ],
+   [
+    "How does the fish taste? — A little salty.",
+    "طعم السمك إيه؟ — مالح شوية."
+   ],
+   [
+    "I'd like a dish that isn't too heavy.",
+    "عايز أكلة مش تقيلة أوي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It's too much spicy.",
+    "It's too spicy.",
+    "too + صفة من غير much."
+   ],
+   [
+    "The soup isn't enough hot.",
+    "The soup isn't hot enough.",
+    "enough بتيجي بعد الصفة."
+   ],
+   [
+    "I eat too many junk food.",
+    "I eat too much junk food.",
+    "junk food غير معدود = too much."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How was the new restaurant?",
+   "ar": "المطعم الجديد كان عامل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "The portions were big, but the food was too salty for me.",
+   "ar": "الحصص كانت كبيرة، بس الأكل كان مالح أكتر من اللازم بالنسبالي."
+  },
+  {
+   "spk": "A",
+   "text": "Did you complain?",
+   "ar": "اشتكيت؟"
+  },
+  {
+   "spk": "B",
+   "text": "I said it politely, and they brought another dish. That one was tasty.",
+   "ar": "قلت بأدب، وجابوا أكلة تانية. دي كان طعمها حلو."
+  },
+  {
+   "spk": "A",
+   "text": "Do you cook at home much?",
+   "ar": "بتطبخ في البيت كتير؟"
+  },
+  {
+   "spk": "B",
+   "text": "Usually yes, because takeaway is expensive and junk food isn't good for me.",
+   "ar": "عادةً أيوه، لأن التيك أوي غالي والأكل غير الصحي مش كويس ليا."
+  },
+  {
+   "spk": "A",
+   "text": "And leftovers?",
+   "ar": "والبواقي؟"
+  },
+  {
+   "spk": "B",
+   "text": "I heat them in the microwave the next day, and I freeze what I can't finish.",
+   "ar": "بسخّنها في الميكروويف اليوم اللي بعده، وبجمّد اللي مش قادر أخلصه."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "This soup is ___ salty for me.",
+   "options": [
+    "too",
+    "enough",
+    "very much",
+    "many"
+   ],
+   "answer": 0,
+   "why": "too + صفة = أكتر من اللازم."
+  },
+  {
+   "type": "mcq",
+   "q": "The rice isn't hot ___ .",
+   "options": [
+    "too",
+    "enough",
+    "much",
+    "many"
+   ],
+   "answer": 1,
+   "why": "not + صفة + enough."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: the leftovers",
+   "options": [
+    "الأكل الطازة",
+    "بواقي الأكل",
+    "الأكل المجمد",
+    "المقبلات"
+   ],
+   "answer": 1,
+   "why": "leftovers = بواقي أكل."
+  },
+  {
+   "type": "mcq",
+   "q": "There's too ___ salt in this dish.",
+   "options": [
+    "many",
+    "much",
+    "few",
+    "enough"
+   ],
+   "answer": 1,
+   "why": "salt غير معدود = too much."
+  },
+  {
+   "type": "tf",
+   "q": "\"Junk food\" is healthy food.",
+   "answer": false,
+   "why": "junk food = أكل غير صحي."
+  },
+  {
+   "type": "tf",
+   "q": "We say: It's too much spicy.",
+   "answer": false,
+   "why": "too + صفة: It's too spicy."
+  },
+  {
+   "type": "fill",
+   "q": "I made a ___ for two at eight o'clock.",
+   "answers": [
+    "reservation",
+    "booking"
+   ],
+   "why": "reservation = حجز ترابيزة."
+  },
+  {
+   "type": "fill",
+   "q": "Don't eat ___ chicken; cook it first.",
+   "answers": [
+    "raw"
+   ],
+   "why": "raw = نيء."
+  },
+  {
+   "type": "order",
+   "words": [
+    "isn't",
+    "The",
+    "enough",
+    "sweet",
+    "cake"
+   ],
+   "answer": "The cake isn't sweet enough",
+   "why": "not + صفة + enough."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الأكل كان حار أكتر من اللازم، فطلبنا أكلة تانية.",
+   "answers": [
+    "The food was too spicy, so we asked for another dish.",
+    "The food was too spicy so we ordered another dish"
+   ],
+   "why": "too spicy + another dish."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "I heat the leftovers in the microwave and eat them with fresh bread.",
+   "answers": [
+    "بسخّن البواقي في الميكروويف وباكلها مع عيش طازة.",
+    "بسخن البواقي في الميكروويف وأكلها مع عيش طازج"
+   ],
+   "why": "leftovers، microwave، fresh bread."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The dish was good, but the portion wasn't big ___ .",
+   "options": [
+    "too",
+    "enough",
+    "much",
+    "many"
+   ],
+   "answer": 1,
+   "why": "enough بعد الصفة."
+  },
+  {
+   "type": "mcq",
+   "q": "This cake has a lovely ___ .",
+   "options": [
+    "flavour",
+    "meal",
+    "snack",
+    "tin"
+   ],
+   "answer": 0,
+   "why": "flavour = طعم/نكهة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which one is a snack?",
+   "options": [
+    "a big lunch",
+    "a piece of fruit",
+    "a wedding dinner",
+    "a main course"
+   ],
+   "answer": 1,
+   "why": "قطعة فاكهة = سناك خفيف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "of",
+    "tin",
+    "I",
+    "beans",
+    "opened"
+   ],
+   "answer": "I opened a tin of beans",
+   "why": "a tin of + جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: homemade",
+   "options": [
+    "من المطعم",
+    "بيتي",
+    "مجمد",
+    "أورجانيك"
+   ],
+   "answer": 1,
+   "why": "homemade = معمول في البيت."
+  }
+ ]
+}

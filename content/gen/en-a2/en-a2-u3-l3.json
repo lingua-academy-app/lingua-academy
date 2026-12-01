@@ -10,39 +10,6 @@
  "explain_ar": "في السفر بتحصل مشاكل: الشنطة تضيع، الفلوس تخلص، الموبايل مايشحنش. الدرس ده بيعلمك تحكي المشكلة وتطلب مساعدة بأدب. السؤال في الماضي المستمر: What were you doing when you lost your bag? Were you waiting at the gate? ولما تطلب مساعدة: Could you help me, please? / Can you tell me where the lost property office is? ولما تشرح: I was waiting for my flight when I realized my bag was missing. وكلمات مهمة: get lost (تضيع الطريق)، run out of (يخلص منك حاجة)، signal (شبكة الموبايل)، announcement (إعلان في المطار)، embassy (السفارة)، insurance (تأمين).",
  "vocab": [
   {
-   "w": "meanwhile",
-   "ipa": "/ˈmiːnwaɪl/",
-   "ar": "في نفس الوقت / وفي الأثناء",
-   "pron": "مينوايل",
-   "pos": "adverb",
-   "ex": "I was looking for my bag. Meanwhile, my wife was calling the airline.",
-   "ex_ar": "كنت بدور على شنطتي. وفي نفس الوقت مراتي كانت بتتصل بالشركة.",
-   "rel": "at the same time (مرادف) · later (عكس في الترتيب)",
-   "use": "بتربط جملتين بيحصلوا في نفس الوقت."
-  },
-  {
-   "w": "noise",
-   "ipa": "/nɔɪz/",
-   "ar": "ضوضاء / صوت عالي",
-   "pron": "نويز",
-   "pos": "noun",
-   "ex": "There was a lot of noise from the street, so we changed rooms.",
-   "ex_ar": "كان في ضوضاء كتير من الشارع، فغيرنا الأوضة.",
-   "rel": "sound (أعم) · silence (عكس)",
-   "use": "make a noise / a lot of noise. الصفة noisy."
-  },
-  {
-   "w": "crowd",
-   "ipa": "/kraʊd/",
-   "ar": "زحمة ناس / جمهور",
-   "pron": "كراود",
-   "pos": "noun",
-   "ex": "A big crowd was waiting outside the station.",
-   "ex_ar": "زحمة كبيرة كانت بتستنى برا المحطة.",
-   "rel": "group (أعم) · empty space (عكس)",
-   "use": "a crowd of people. الصفة crowded."
-  },
-  {
    "w": "get lost",
    "ipa": "/ɡet lɒst/",
    "ar": "تضيع / يتوه",
@@ -51,7 +18,9 @@
    "ex": "We got lost in the old town and asked a shopkeeper for directions.",
    "ex_ar": "توهنا في البلدة القديمة وسألنا صاحب محل عن الطريق.",
    "rel": "lose your way (مرادف) · find your way (عكس)",
-   "use": "get lost = تتوه. الماضي got lost."
+   "use": "get lost = تتوه. الماضي got lost.",
+   "ex2": "We got lost near the old market.",
+   "ex2_ar": "توهنا جنب السوق القديم."
   },
   {
    "w": "run out of",
@@ -62,95 +31,9 @@
    "ex": "We ran out of cash on the last day.",
    "ex_ar": "خلصت الكاش معانا في آخر يوم.",
    "rel": "use up (مرادف) · have plenty (عكس)",
-   "use": "run out of + اسم. الماضي ran out of."
-  },
-  {
-   "w": "boarding pass",
-   "ipa": "/ˈbɔːdɪŋ pɑːs/",
-   "ar": "بطاقة الصعود للطيارة",
-   "pron": "بوردينج باس",
-   "pos": "noun phrase",
-   "ex": "I couldn't find my boarding pass at the gate.",
-   "ex_ar": "مقدرتش ألاقي بطاقة الصعود عند البوابة.",
-   "rel": "ticket (مرادف قريب) · passport (مختلف)",
-   "use": "boarding pass = الورقة أو الـ QR اللي بتطلع بيه للطيارة. الجمع boarding passes."
-  },
-  {
-   "w": "signal",
-   "ipa": "/ˈsɪɡnəl/",
-   "ar": "شبكة / إشارة",
-   "pron": "سيجنَل",
-   "pos": "noun",
-   "ex": "There was no signal in the mountains.",
-   "ex_ar": "ماكانش في شبكة في الجبال.",
-   "rel": "connection (مرادف) · no service (عكس)",
-   "use": "phone signal / a weak signal."
-  },
-  {
-   "w": "passport control",
-   "ipa": "/ˈpɑːspɔːt kənˈtrəʊl/",
-   "ar": "الجوازات / مراقبة الجوازات",
-   "pron": "باسبورت كنترول",
-   "pos": "noun phrase",
-   "ex": "The queue at passport control was very long.",
-   "ex_ar": "الطابور في الجوازات كان طويل جداً.",
-   "rel": "customs (بعدها) · check-in (قبلها)",
-   "use": "go through passport control."
-  },
-  {
-   "w": "claim",
-   "ipa": "/kleɪm/",
-   "ar": "مطالبة / يطالب بحقه",
-   "pron": "كليم",
-   "pos": "noun / verb",
-   "ex": "I made a claim after the airline lost my bag.",
-   "ex_ar": "قدمت مطالبة بعد ما الشركة ضيّعت شنطتي.",
-   "rel": "demand (مرادف قريب) · give up (عكس)",
-   "use": "make a claim / claim for something. في التأمين: file a claim."
-  },
-  {
-   "w": "embassy",
-   "ipa": "/ˈembəsi/",
-   "ar": "سفارة",
-   "pron": "إمبَسي",
-   "pos": "noun",
-   "ex": "I went to the embassy to replace my passport.",
-   "ex_ar": "رحت السفارة عشان أستخرج بدل جواز السفر.",
-   "rel": "consulate (مرادف قريب) · local office (مختلف)",
-   "use": "the Egyptian embassy in + بلد. الجمع embassies."
-  },
-  {
-   "w": "announcement",
-   "ipa": "/əˈnaʊnsmənt/",
-   "ar": "إعلان",
-   "pron": "أنونسمَنت",
-   "pos": "noun",
-   "ex": "We heard an announcement about our gate.",
-   "ex_ar": "سمعنا إعلان عن بوابتنا.",
-   "rel": "notice (مرادف) · silence (عكس)",
-   "use": "make an announcement. الفعل announce."
-  },
-  {
-   "w": "boarding gate",
-   "ipa": "/ˈbɔːdɪŋ ɡeɪt/",
-   "ar": "بوابة الصعود",
-   "pron": "بوردينج جيت",
-   "pos": "noun phrase",
-   "ex": "Our boarding gate changed from 12 to 20.",
-   "ex_ar": "بوابة الصعود اتغيرت من 12 لـ 20.",
-   "rel": "check-in (قبلها) · runway (بعدها)",
-   "use": "go to the boarding gate."
-  },
-  {
-   "w": "lost property",
-   "ipa": "/lɒst ˈprɒpəti/",
-   "ar": "مكتب المفقودات",
-   "pron": "لوست بروبَتي",
-   "pos": "noun phrase",
-   "ex": "The lost property office found my backpack.",
-   "ex_ar": "مكتب المفقودات لقى شنطة ظهري.",
-   "rel": "found (عكس) · lost and found (مرادف أمريكي)",
-   "use": "ask at lost property."
+   "use": "run out of + اسم. الماضي ran out of.",
+   "ex2": "We ran out of water on the second day.",
+   "ex2_ar": "خلص ميّتنا في اليوم التاني."
   },
   {
    "w": "ask for help",
@@ -161,7 +44,140 @@
    "ex": "Don't wait: ask for help at the information desk.",
    "ex_ar": "ماتستناش: اطلب مساعدة في مكتب المعلومات.",
    "rel": "request (مرادف رسمي) · refuse help (عكس)",
-   "use": "ask someone for help / ask for help with something."
+   "use": "ask someone for help / ask for help with something.",
+   "ex2": "If you are lost, ask for help.",
+   "ex2_ar": "لو توهت، اطلب مساعدة."
+  },
+  {
+   "w": "noise",
+   "ipa": "/nɔɪz/",
+   "ar": "ضوضاء / صوت عالي",
+   "pron": "نويز",
+   "pos": "noun",
+   "ex": "There was a lot of noise from the street, so we changed rooms.",
+   "ex_ar": "كان في ضوضاء كتير من الشارع، فغيرنا الأوضة.",
+   "rel": "sound (أعم) · silence (عكس)",
+   "use": "make a noise / a lot of noise. الصفة noisy.",
+   "ant": "silence",
+   "ex2": "The noise from the street woke me up.",
+   "ex2_ar": "الضوضاء من الشارع صحّتني."
+  },
+  {
+   "w": "crowd",
+   "ipa": "/kraʊd/",
+   "ar": "زحمة ناس / جمهور",
+   "pron": "كراود",
+   "pos": "noun",
+   "ex": "A big crowd was waiting outside the station.",
+   "ex_ar": "زحمة كبيرة كانت بتستنى برا المحطة.",
+   "rel": "group (أعم) · empty space (عكس)",
+   "use": "a crowd of people. الصفة crowded.",
+   "ex2": "A big crowd waited outside.",
+   "ex2_ar": "زحمة ناس كبيرة استنت برة."
+  },
+  {
+   "w": "boarding pass",
+   "ipa": "/ˈbɔːdɪŋ pɑːs/",
+   "ar": "بطاقة الصعود للطيارة",
+   "pron": "بوردينج باس",
+   "pos": "noun phrase",
+   "ex": "I couldn't find my boarding pass at the gate.",
+   "ex_ar": "مقدرتش ألاقي بطاقة الصعود عند البوابة.",
+   "rel": "ticket (مرادف قريب) · passport (مختلف)",
+   "use": "boarding pass = الورقة أو الـ QR اللي بتطلع بيه للطيارة. الجمع boarding passes.",
+   "ex2": "Keep your boarding pass in your pocket.",
+   "ex2_ar": "خلي بطاقة الصعود في جيبك."
+  },
+  {
+   "w": "passport control",
+   "ipa": "/ˈpɑːspɔːt kənˈtrəʊl/",
+   "ar": "الجوازات / مراقبة الجوازات",
+   "pron": "باسبورت كنترول",
+   "pos": "noun phrase",
+   "ex": "The queue at passport control was very long.",
+   "ex_ar": "الطابور في الجوازات كان طويل جداً.",
+   "rel": "customs (بعدها) · check-in (قبلها)",
+   "use": "go through passport control.",
+   "ex2": "Passport control took a long time.",
+   "ex2_ar": "الجوازات خدت وقت طويل."
+  },
+  {
+   "w": "boarding gate",
+   "ipa": "/ˈbɔːdɪŋ ɡeɪt/",
+   "ar": "بوابة الصعود",
+   "pron": "بوردينج جيت",
+   "pos": "noun phrase",
+   "ex": "Our boarding gate changed from 12 to 20.",
+   "ex_ar": "بوابة الصعود اتغيرت من 12 لـ 20.",
+   "rel": "check-in (قبلها) · runway (بعدها)",
+   "use": "go to the boarding gate.",
+   "ex2": "Our boarding gate is number twelve.",
+   "ex2_ar": "بوابة الصعود بتاعتنا رقم اتناشر."
+  },
+  {
+   "w": "meanwhile",
+   "ipa": "/ˈmiːnwaɪl/",
+   "ar": "في نفس الوقت / وفي الأثناء",
+   "pron": "مينوايل",
+   "pos": "adverb",
+   "ex": "I was looking for my bag. Meanwhile, my wife was calling the airline.",
+   "ex_ar": "كنت بدور على شنطتي. وفي نفس الوقت مراتي كانت بتتصل بالشركة.",
+   "rel": "at the same time (مرادف) · later (عكس في الترتيب)",
+   "use": "بتربط جملتين بيحصلوا في نفس الوقت.",
+   "ex2": "I packed; meanwhile she booked a taxi.",
+   "ex2_ar": "أنا حزمت، وفي نفس الوقت هي حجزت تاكسي."
+  },
+  {
+   "w": "signal",
+   "ipa": "/ˈsɪɡnəl/",
+   "ar": "شبكة / إشارة",
+   "pron": "سيجنَل",
+   "pos": "noun",
+   "ex": "There was no signal in the mountains.",
+   "ex_ar": "ماكانش في شبكة في الجبال.",
+   "rel": "connection (مرادف) · no service (عكس)",
+   "use": "phone signal / a weak signal.",
+   "ex2": "There is no signal in the valley.",
+   "ex2_ar": "مفيش شبكة في الوادي."
+  },
+  {
+   "w": "claim",
+   "ipa": "/kleɪm/",
+   "ar": "مطالبة / يطالب بحقه",
+   "pron": "كليم",
+   "pos": "noun / verb",
+   "ex": "I made a claim after the airline lost my bag.",
+   "ex_ar": "قدمت مطالبة بعد ما الشركة ضيّعت شنطتي.",
+   "rel": "demand (مرادف قريب) · give up (عكس)",
+   "use": "make a claim / claim for something. في التأمين: file a claim.",
+   "ex2": "She claimed her bag at the desk.",
+   "ex2_ar": "هي طالبت بشنطتها عند المكتب."
+  },
+  {
+   "w": "announcement",
+   "ipa": "/əˈnaʊnsmənt/",
+   "ar": "إعلان",
+   "pron": "أنونسمَنت",
+   "pos": "noun",
+   "ex": "We heard an announcement about our gate.",
+   "ex_ar": "سمعنا إعلان عن بوابتنا.",
+   "rel": "notice (مرادف) · silence (عكس)",
+   "use": "make an announcement. الفعل announce.",
+   "ex2": "The announcement said the gate had changed.",
+   "ex2_ar": "الإعلان قال إن البوابة اتغيرت."
+  },
+  {
+   "w": "lost property",
+   "ipa": "/lɒst ˈprɒpəti/",
+   "ar": "مكتب المفقودات",
+   "pron": "لوست بروبَتي",
+   "pos": "noun phrase",
+   "ex": "The lost property office found my backpack.",
+   "ex_ar": "مكتب المفقودات لقى شنطة ظهري.",
+   "rel": "found (عكس) · lost and found (مرادف أمريكي)",
+   "use": "ask at lost property.",
+   "ex2": "I found my coat at lost property.",
+   "ex2_ar": "لقيت بالطو في مكتب المفقودات."
   },
   {
    "w": "keep calm",
@@ -172,7 +188,9 @@
    "ex": "Keep calm and check your documents again.",
    "ex_ar": "خليك هادي وراجع أوراقك تاني.",
    "rel": "stay relaxed (مرادف) · panic (عكس)",
-   "use": "keep calm = افضل هادي. الصفة calm."
+   "use": "keep calm = افضل هادي. الصفة calm.",
+   "ex2": "Try to keep calm and read the signs.",
+   "ex2_ar": "حاول تفضل هادي واقرا اللافتات."
   },
   {
    "w": "panic",
@@ -183,7 +201,22 @@
    "ex": "Don't panic if your flight is delayed.",
    "ex_ar": "ماتهلعش لو طيارتك اتأخرت.",
    "rel": "worry (مرادف) · keep calm (عكس)",
-   "use": "الماضي panicked (بـ k قبل ed)."
+   "use": "الماضي panicked (بـ k قبل ed).",
+   "ex2": "She panicked when she lost her ticket.",
+   "ex2_ar": "هي هلعت لما ضاعت تذكرتها."
+  },
+  {
+   "w": "embassy",
+   "ipa": "/ˈembəsi/",
+   "ar": "سفارة",
+   "pron": "إمبَسي",
+   "pos": "noun",
+   "ex": "I went to the embassy to replace my passport.",
+   "ex_ar": "رحت السفارة عشان أستخرج بدل جواز السفر.",
+   "rel": "consulate (مرادف قريب) · local office (مختلف)",
+   "use": "the Egyptian embassy in + بلد. الجمع embassies.",
+   "ex2": "The embassy helped him get a new passport.",
+   "ex2_ar": "السفارة ساعدته يجيب جواز جديد."
   },
   {
    "w": "refund",
@@ -194,7 +227,9 @@
    "ex": "The airline gave us a refund for the cancelled flight.",
    "ex_ar": "الشركة رجعتلنا فلوس الطيارة الملغية.",
    "rel": "money back (مرادف) · charge (عكس)",
-   "use": "ask for a refund / get a refund. الفعل بتتنطق رِفَند."
+   "use": "ask for a refund / get a refund. الفعل بتتنطق رِفَند.",
+   "ex2": "I asked for a refund for the cancelled tour.",
+   "ex2_ar": "طلبت استرداد فلوس الرحلة اللي اتلغت."
   }
  ],
  "grammar": {

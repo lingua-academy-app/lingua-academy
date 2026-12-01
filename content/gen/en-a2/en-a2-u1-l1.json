@@ -10,17 +10,6 @@
  "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, currently. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
  "vocab": [
   {
-   "w": "habit",
-   "ipa": "/ˈhæbɪt/",
-   "ar": "عادة",
-   "pron": "هابِت",
-   "pos": "noun",
-   "ex": "Reading before bed is a good habit.",
-   "ex_ar": "القراية قبل النوم عادة كويسة.",
-   "rel": "routine (مرادف قريب) · custom (عادة مجتمع)",
-   "use": "بتقال عن حاجة بتعملها بانتظام، مش مرة واحدة. الجمع habits."
-  },
-  {
    "w": "routine",
    "ipa": "/ruːˈtiːn/",
    "ar": "روتين / نظام ثابت",
@@ -29,18 +18,9 @@
    "ex": "My morning routine starts with a short walk.",
    "ex_ar": "الروتين الصباحي عندي بيبدأ بمشية قصيرة.",
    "rel": "habit (مرادف قريب) · chaos (عكس في المعنى)",
-   "use": "سلسلة حاجات بتعملها بنفس الترتيب كل يوم.وبنقول daily routine."
-  },
-  {
-   "w": "commute",
-   "ipa": "/kəˈmjuːt/",
-   "ar": "يتنقل بين البيت والشغل",
-   "pron": "كَميوت",
-   "pos": "verb / noun",
-   "ex": "I commute to work by metro, about forty minutes.",
-   "ex_ar": "بتنقل للشغل بالمترو، حوالي أربعين دقيقة.",
-   "rel": "travel (أعم) · work from home (عكس)",
-   "use": "فعل وكمان اسم: my commute is long. مابتقولش commute to home."
+   "use": "سلسلة حاجات بتعملها بنفس الترتيب كل يوم.وبنقول daily routine.",
+   "ex2": "The doctor told him to change his daily routine.",
+   "ex2_ar": "الدكتور قاله يغيّر روتينه اليومي."
   },
   {
    "w": "take up",
@@ -51,7 +31,10 @@
    "ex": "I took up swimming last year and I love it.",
    "ex_ar": "بدأت أتمرن سباحة السنة اللي فاتت وبحبها.",
    "rel": "start (مرادف) · give up (عكس)",
-   "use": "للهوايات والأنشطة: take up a hobby. الماضي took up."
+   "use": "للهوايات والأنشطة: take up a hobby. الماضي took up.",
+   "ant": "give up",
+   "ex2": "He took up swimming last summer.",
+   "ex2_ar": "هو بدأ يمارس العوم الصيف اللي فات."
   },
   {
    "w": "give up",
@@ -62,62 +45,10 @@
    "ex": "He gave up sugar for a month.",
    "ex_ar": "بطل سكر لمدة شهر.",
    "rel": "stop (مرادف) · take up (عكس)",
-   "use": "give up + اسم أو فعل بـ ing: give up smoking. الماضي gave up."
-  },
-  {
-   "w": "hardly ever",
-   "ipa": "/ˈhɑːdli ˈevə/",
-   "ar": "تقريباً أبداً",
-   "pron": "هاردلي إيفر",
-   "pos": "adverb phrase",
-   "ex": "I hardly ever eat fast food.",
-   "ex_ar": "أنا تقريباً ماباكلش أكل سريع.",
-   "rel": "almost never (مرادف) · always (عكس)",
-   "use": "أقوى من rarely. الفعل بعدها عادي مش منفي: مابنقولش hardly ever don't."
-  },
-  {
-   "w": "nowadays",
-   "ipa": "/ˈnaʊədeɪz/",
-   "ar": "في أيامنا دي",
-   "pron": "ناوَدِيز",
-   "pos": "adverb",
-   "ex": "Nowadays most students study with their phones.",
-   "ex_ar": "في أيامنا دي معظم الطلبة بتذاكر بموبايلاتها.",
-   "rel": "these days (مرادف) · in the past (عكس)",
-   "use": "بتقارن الحاضر بالماضي، وبتيجي في أول الجملة غالباً."
-  },
-  {
-   "w": "currently",
-   "ipa": "/ˈkʌrəntli/",
-   "ar": "حالياً",
-   "pron": "كارَنتلي",
-   "pos": "adverb",
-   "ex": "She is currently working on a new project.",
-   "ex_ar": "هي حالياً بتشتغل على مشروع جديد.",
-   "rel": "at the moment (مرادف) · previously (عكس)",
-   "use": "كلمة رسمية شوية، بتستخدم في الإيميلات والشغل، ومعناها دلوقتي."
-  },
-  {
-   "w": "mostly",
-   "ipa": "/ˈməʊstli/",
-   "ar": "أغلب الوقت / غالباً",
-   "pron": "موستلي",
-   "pos": "adverb",
-   "ex": "At weekends I mostly stay at home.",
-   "ex_ar": "في الويكند أغلب الوقت بفضل في البيت.",
-   "rel": "mainly (مرادف) · rarely (عكس)",
-   "use": "معناها أكتر من النص. بتختلف عن usually إنها عن الكمية مش العادة."
-  },
-  {
-   "w": "keep fit",
-   "ipa": "/kiːp fɪt/",
-   "ar": "يحافظ على لياقته",
-   "pron": "كيب فِت",
-   "pos": "phrase",
-   "ex": "I cycle to keep fit.",
-   "ex_ar": "بركب عجلة عشان أحافظ على لياقتي.",
-   "rel": "exercise (مرادف قريب) · sit all day (عكس)",
-   "use": "keep fit = تفضل في صحة ولياقة. الماضي kept fit."
+   "use": "give up + اسم أو فعل بـ ing: give up smoking. الماضي gave up.",
+   "ant": "take up",
+   "ex2": "Don't give up after one bad lesson.",
+   "ex2_ar": "متبطلش بعد درس وحش واحد."
   },
   {
    "w": "hobby",
@@ -128,7 +59,49 @@
    "ex": "My favourite hobby is photography.",
    "ex_ar": "هوايتي المفضلة التصوير.",
    "rel": "interest (مرادف قريب) · job (عكس في المعنى)",
-   "use": "حاجة بتعملها للمتعة مش للفلوس. الجمع hobbies."
+   "use": "حاجة بتعملها للمتعة مش للفلوس. الجمع hobbies.",
+   "ant": "job",
+   "ex2": "Her hobby is drawing old buildings.",
+   "ex2_ar": "هوايتها رسم المباني القديمة."
+  },
+  {
+   "w": "habit",
+   "ipa": "/ˈhæbɪt/",
+   "ar": "عادة",
+   "pron": "هابِت",
+   "pos": "noun",
+   "ex": "Reading before bed is a good habit.",
+   "ex_ar": "القراية قبل النوم عادة كويسة.",
+   "rel": "routine (مرادف قريب) · custom (عادة مجتمع)",
+   "use": "بتقال عن حاجة بتعملها بانتظام، مش مرة واحدة. الجمع habits.",
+   "ex2": "My morning habit is a cup of tea before work.",
+   "ex2_ar": "عادتي الصبح كوباية شاي قبل الشغل."
+  },
+  {
+   "w": "mostly",
+   "ipa": "/ˈməʊstli/",
+   "ar": "أغلب الوقت / غالباً",
+   "pron": "موستلي",
+   "pos": "adverb",
+   "ex": "At weekends I mostly stay at home.",
+   "ex_ar": "في الويكند أغلب الوقت بفضل في البيت.",
+   "rel": "mainly (مرادف) · rarely (عكس)",
+   "use": "معناها أكتر من النص. بتختلف عن usually إنها عن الكمية مش العادة.",
+   "ex2": "On Fridays we mostly stay at home.",
+   "ex2_ar": "يوم الجمعة أغلب الوقت بنقعد في البيت."
+  },
+  {
+   "w": "keep fit",
+   "ipa": "/kiːp fɪt/",
+   "ar": "يحافظ على لياقته",
+   "pron": "كيب فِت",
+   "pos": "phrase",
+   "ex": "I cycle to keep fit.",
+   "ex_ar": "بركب عجلة عشان أحافظ على لياقتي.",
+   "rel": "exercise (مرادف قريب) · sit all day (عكس)",
+   "use": "keep fit = تفضل في صحة ولياقة. الماضي kept fit.",
+   "ex2": "He runs every morning to keep fit.",
+   "ex2_ar": "هو بيجري كل صباح عشان يحافظ على لياقته."
   },
   {
    "w": "chat",
@@ -139,18 +112,9 @@
    "ex": "We chat for an hour every evening.",
    "ex_ar": "إحنا بنتكلم ساعة كل مسا.",
    "rel": "talk (مرادف) · argue (عكس في النبرة)",
-   "use": "كلام ودي وخفيف. على النت بنقول chat online."
-  },
-  {
-   "w": "productive",
-   "ipa": "/prəˈdʌktɪv/",
-   "ar": "منتج / مثمر",
-   "pron": "برُدَكْتِف",
-   "pos": "adjective",
-   "ex": "I'm most productive in the morning.",
-   "ex_ar": "أنا بكون أكتر إنتاجية في الصبح.",
-   "rel": "efficient (مرادف قريب) · lazy (عكس)",
-   "use": "بتقال عن وقت أو شخص بيطلع شغل كتير."
+   "use": "كلام ودي وخفيف. على النت بنقول chat online.",
+   "ex2": "We chatted for an hour after class.",
+   "ex2_ar": "اتكلمنا مع بعض ساعة بعد الحصة."
   },
   {
    "w": "catch up",
@@ -161,29 +125,37 @@
    "ex": "Let's meet on Saturday and catch up.",
    "ex_ar": "نتقابل السبت ونتكلم عن أخبارنا.",
    "rel": "meet (مرادف قريب) · fall behind (عكس)",
-   "use": "catch up with a friend (تشوف أخباره) / catch up on work (تلحق شغلك)."
+   "use": "catch up with a friend (تشوف أخباره) / catch up on work (تلحق شغلك).",
+   "ex2": "Let's meet on Friday and catch up.",
+   "ex2_ar": "نتقابل يوم الجمعة ونتكلم بعد غياب."
   },
   {
-   "w": "spare time",
-   "ipa": "/speə taɪm/",
-   "ar": "وقت فراغ",
-   "pron": "سبير تايم",
-   "pos": "noun phrase",
-   "ex": "What do you do in your spare time?",
-   "ex_ar": "بتعمل إيه في وقت فراغك؟",
-   "rel": "free time (مرادف) · work hours (عكس)",
-   "use": "زي free time بالظبط، بس أكتر شيوعاً في الإنجليزي البريطاني."
+   "w": "hardly ever",
+   "ipa": "/ˈhɑːdli ˈevə/",
+   "ar": "تقريباً أبداً",
+   "pron": "هاردلي إيفر",
+   "pos": "adverb phrase",
+   "ex": "I hardly ever eat fast food.",
+   "ex_ar": "أنا تقريباً ماباكلش أكل سريع.",
+   "rel": "almost never (مرادف) · always (عكس)",
+   "use": "أقوى من rarely. الفعل بعدها عادي مش منفي: مابنقولش hardly ever don't.",
+   "ant": "always",
+   "ex2": "I hardly ever watch TV in the morning.",
+   "ex2_ar": "أنا تقريباً عمري ما بتفرج على التلفزيون الصبح."
   },
   {
-   "w": "overtime",
-   "ipa": "/ˈəʊvətaɪm/",
-   "ar": "وقت إضافي (شغل زيادة)",
-   "pron": "أوفَتايم",
-   "pos": "noun / adverb",
-   "ex": "She works overtime on Fridays.",
-   "ex_ar": "هي بتشتغل وقت إضافي أيام الجمعة.",
-   "rel": "extra hours (مرادف) · part-time (مختلف)",
-   "use": "مابنقولش an overtime. بتقال work overtime أو do overtime."
+   "w": "currently",
+   "ipa": "/ˈkʌrəntli/",
+   "ar": "حالياً",
+   "pron": "كارَنتلي",
+   "pos": "adverb",
+   "ex": "She is currently working on a new project.",
+   "ex_ar": "هي حالياً بتشتغل على مشروع جديد.",
+   "rel": "at the moment (مرادف) · previously (عكس)",
+   "use": "كلمة رسمية شوية، بتستخدم في الإيميلات والشغل، ومعناها دلوقتي.",
+   "ant": "previously",
+   "ex2": "She is currently working in a bank.",
+   "ex2_ar": "هي حالياً بتشتغل في بنك."
   },
   {
    "w": "regularly",
@@ -194,7 +166,78 @@
    "ex": "She exercises regularly, three times a week.",
    "ex_ar": "هي بتتمرن بانتظام، تلات مرات في الأسبوع.",
    "rel": "often (مرادف قريب) · occasionally (عكس)",
-   "use": "معناها في مواعيد ثابتة ومش متقطعة."
+   "use": "معناها في مواعيد ثابتة ومش متقطعة.",
+   "ant": "rarely",
+   "ex2": "She regularly walks to the office.",
+   "ex2_ar": "هي بتمشي للمكتب بانتظام."
+  },
+  {
+   "w": "nowadays",
+   "ipa": "/ˈnaʊədeɪz/",
+   "ar": "في أيامنا دي",
+   "pron": "ناوَدِيز",
+   "pos": "adverb",
+   "ex": "Nowadays most students study with their phones.",
+   "ex_ar": "في أيامنا دي معظم الطلبة بتذاكر بموبايلاتها.",
+   "rel": "these days (مرادف) · in the past (عكس)",
+   "use": "بتقارن الحاضر بالماضي، وبتيجي في أول الجملة غالباً.",
+   "ex2": "Nowadays most people pay with their phone.",
+   "ex2_ar": "في أيامنا دي معظم الناس بتدفع بموبايلها."
+  },
+  {
+   "w": "spare time",
+   "ipa": "/speə taɪm/",
+   "ar": "وقت فراغ",
+   "pron": "سبير تايم",
+   "pos": "noun phrase",
+   "ex": "What do you do in your spare time?",
+   "ex_ar": "بتعمل إيه في وقت فراغك؟",
+   "rel": "free time (مرادف) · work hours (عكس)",
+   "use": "زي free time بالظبط، بس أكتر شيوعاً في الإنجليزي البريطاني.",
+   "ant": "work time",
+   "ex2": "In my spare time I fix old bikes.",
+   "ex2_ar": "في وقت فراغي بصلّح عجل قديم."
+  },
+  {
+   "w": "commute",
+   "ipa": "/kəˈmjuːt/",
+   "ar": "يتنقل بين البيت والشغل",
+   "pron": "كَميوت",
+   "pos": "verb / noun",
+   "ex": "I commute to work by metro, about forty minutes.",
+   "ex_ar": "بتنقل للشغل بالمترو، حوالي أربعين دقيقة.",
+   "rel": "travel (أعم) · work from home (عكس)",
+   "use": "فعل وكمان اسم: my commute is long. مابتقولش commute to home.",
+   "ant": "stay home",
+   "ex2": "She commutes to work by metro every day.",
+   "ex2_ar": "هي بتتنقل للشغل بالمترو كل يوم."
+  },
+  {
+   "w": "productive",
+   "ipa": "/prəˈdʌktɪv/",
+   "ar": "منتج / مثمر",
+   "pron": "برُدَكْتِف",
+   "pos": "adjective",
+   "ex": "I'm most productive in the morning.",
+   "ex_ar": "أنا بكون أكتر إنتاجية في الصبح.",
+   "rel": "efficient (مرادف قريب) · lazy (عكس)",
+   "use": "بتقال عن وقت أو شخص بيطلع شغل كتير.",
+   "ant": "lazy",
+   "ex2": "I feel productive when I finish my list early.",
+   "ex2_ar": "بحس إني منتج لما أخلص قايمتي بدري."
+  },
+  {
+   "w": "overtime",
+   "ipa": "/ˈəʊvətaɪm/",
+   "ar": "وقت إضافي (شغل زيادة)",
+   "pron": "أوفَتايم",
+   "pos": "noun / adverb",
+   "ex": "She works overtime on Fridays.",
+   "ex_ar": "هي بتشتغل وقت إضافي أيام الجمعة.",
+   "rel": "extra hours (مرادف) · part-time (مختلف)",
+   "use": "مابنقولش an overtime. بتقال work overtime أو do overtime.",
+   "ex2": "He worked overtime three days this week.",
+   "ex2_ar": "اشتغل وقت إضافي تلات أيام الأسبوع ده."
   }
  ],
  "grammar": {

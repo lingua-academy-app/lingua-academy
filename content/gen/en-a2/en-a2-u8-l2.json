@@ -10,6 +10,19 @@
  "explain_ar": "في الجامعة بنقول إيه اللي خلص وإيه اللي لسه: have / has + التصريف التالت + just / already / yet. just = لسه حالاً (I have just handed in my essay). already = خلاص عملتها (She has already finished the assignment). yet = لسه، وبتيجي في النفي والسؤال في الآخر (I haven't finished it yet. / Have you done it yet?). وكلمات الدراسة: lecture (محاضرة)، assignment (واجب/تكليف)، tutor (مدرس مساعد)، scholarship (منحة)، semester (فصل دراسي)، essay (مقال)، grade (درجة)، attendance (حضور)، hand in (يسلم)، concentrate (يركز)، campus (الحرم الجامعي).",
  "vocab": [
   {
+   "w": "hand in",
+   "ipa": "/ˌhænd ˈɪn/",
+   "ar": "يسلم (شغل للمدرس)",
+   "pron": "هاند إن",
+   "pos": "verb",
+   "ex": "Please hand in your homework on Monday.",
+   "ex_ar": "سلّم واجبك يوم الاتنين.",
+   "rel": "give back (يرجع) · submit (يقدم)",
+   "use": "hand in + الورقة أو التكليف.",
+   "ex2": "Hand in your work before Sunday.",
+   "ex2_ar": "سلّم شغلك قبل الحد."
+  },
+  {
    "w": "lecture",
    "ipa": "/ˈlektʃə/",
    "ar": "محاضرة",
@@ -18,51 +31,9 @@
    "ex": "The lecture starts at nine in the main hall.",
    "ex_ar": "المحاضرة بتبدأ تسعة في القاعة الكبيرة.",
    "rel": "class (درس) · seminar (حلقة نقاش)",
-   "use": "الجمع lectures. attend a lecture."
-  },
-  {
-   "w": "assignment",
-   "ipa": "/əˈsaɪnmənt/",
-   "ar": "واجب / تكليف دراسي",
-   "pron": "أساينمِنت",
-   "pos": "noun",
-   "ex": "I have to hand in the assignment on Friday.",
-   "ex_ar": "لازم أسلم التكليف يوم الجمعة.",
-   "rel": "homework (واجب بيتي) · project (مشروع)",
-   "use": "الجمع assignments. do / hand in an assignment."
-  },
-  {
-   "w": "tutor",
-   "ipa": "/ˈtjuːtə/",
-   "ar": "مدرس مساعد / مدرس خصوصي",
-   "pron": "تيوتَر",
-   "pos": "noun",
-   "ex": "My tutor helped me plan the essay.",
-   "ex_ar": "المدرس المساعد ساعدني أخطط المقال.",
-   "rel": "teacher (مدرس) · student (طالب)",
-   "use": "الجمع tutors. personal tutor في الجامعات."
-  },
-  {
-   "w": "scholarship",
-   "ipa": "/ˈskɒləʃɪp/",
-   "ar": "منحة دراسية",
-   "pron": "سكولَرشيب",
-   "pos": "noun",
-   "ex": "She won a scholarship to study in Turkey.",
-   "ex_ar": "خدت منحة دراسية تدرس في تركيا.",
-   "rel": "fee (رسوم) · loan (قرض)",
-   "use": "win / get a scholarship. الجمع scholarships."
-  },
-  {
-   "w": "semester",
-   "ipa": "/sɪˈmestə/",
-   "ar": "فصل دراسي",
-   "pron": "سيمستَر",
-   "pos": "noun",
-   "ex": "The second semester begins in February.",
-   "ex_ar": "الفصل الدراسي التاني يبدأ في فبراير.",
-   "rel": "term (فصل) · year (سنة)",
-   "use": "الجمع semesters. in the first semester."
+   "use": "الجمع lectures. attend a lecture.",
+   "ex2": "The lecture starts at ten.",
+   "ex2_ar": "المحاضرة بتبدأ العشرة."
   },
   {
    "w": "research",
@@ -73,7 +44,9 @@
    "ex": "He is doing research on old Cairo.",
    "ex_ar": "بيعمل بحث عن القاهرة القديمة.",
    "rel": "study (دراسة) · essay (مقال)",
-   "use": "غير معدود. do research on + موضوع."
+   "use": "غير معدود. do research on + موضوع.",
+   "ex2": "She does research on cities.",
+   "ex2_ar": "هي بتعمل بحث عن المدن."
   },
   {
    "w": "essay",
@@ -84,62 +57,9 @@
    "ex": "I have just finished my essay about pollution.",
    "ex_ar": "لسه مخلص مقالي عن التلوث.",
    "rel": "assignment (تكليف) · report (تقرير)",
-   "use": "الجمع essays. write an essay on + موضوع."
-  },
-  {
-   "w": "grade",
-   "ipa": "/ɡreɪd/",
-   "ar": "درجة / تقدير",
-   "pron": "جريد",
-   "pos": "noun",
-   "ex": "She got a good grade in the test.",
-   "ex_ar": "خدت درجة كويسة في الاختبار.",
-   "rel": "mark (درجة) · score (نتيجة)",
-   "use": "get a grade. الجمع grades."
-  },
-  {
-   "w": "certificate",
-   "ipa": "/səˈtɪfɪkət/",
-   "ar": "شهادة",
-   "pron": "سِرتيفيكِت",
-   "pos": "noun",
-   "ex": "You get a certificate when you finish the course.",
-   "ex_ar": "بتاخد شهادة لما تخلص الكورس.",
-   "rel": "degree (شهادة جامعية) · diploma (دبلوم)",
-   "use": "الجمع certificates."
-  },
-  {
-   "w": "attendance",
-   "ipa": "/əˈtendəns/",
-   "ar": "حضور",
-   "pron": "أتِندِنس",
-   "pos": "noun",
-   "ex": "Attendance is important in this course.",
-   "ex_ar": "الحضور مهم في الكورس ده.",
-   "rel": "absent (غايب) · present (موجود)",
-   "use": "غير معدود. full attendance = حضور كامل."
-  },
-  {
-   "w": "hand in",
-   "ipa": "/ˌhænd ˈɪn/",
-   "ar": "يسلم (شغل للمدرس)",
-   "pron": "هاند إن",
-   "pos": "verb",
-   "ex": "Please hand in your homework on Monday.",
-   "ex_ar": "سلّم واجبك يوم الاتنين.",
-   "rel": "give back (يرجع) · submit (يقدم)",
-   "use": "hand in + الورقة أو التكليف."
-  },
-  {
-   "w": "concentrate",
-   "ipa": "/ˈkɒnsntreɪt/",
-   "ar": "يركز",
-   "pron": "كونسِنتريت",
-   "pos": "verb",
-   "ex": "I can't concentrate with the TV on.",
-   "ex_ar": "مش قادر أركز والتلفزيون شغال.",
-   "rel": "focus (يركز) · distract (يشوش)",
-   "use": "concentrate on + الحاجة."
+   "use": "الجمع essays. write an essay on + موضوع.",
+   "ex2": "I wrote a short essay about travel.",
+   "ex2_ar": "كتبت مقال قصير عن السفر."
   },
   {
    "w": "focus on",
@@ -150,18 +70,48 @@
    "ex": "This semester I want to focus on speaking.",
    "ex_ar": "الفصل ده عايز أركز على الكلام.",
    "rel": "concentrate on (مرادف) · ignore (يتجاهل)",
-   "use": "focus on + الحاجة. الماضي focused."
+   "use": "focus on + الحاجة. الماضي focused.",
+   "ex2": "Focus on one lesson at a time.",
+   "ex2_ar": "ركز على درس واحد في المرة."
   },
   {
-   "w": "textbook",
-   "ipa": "/ˈtekstbʊk/",
-   "ar": "كتاب دراسي",
-   "pron": "تيكست بوك",
+   "w": "assignment",
+   "ipa": "/əˈsaɪnmənt/",
+   "ar": "واجب / تكليف دراسي",
+   "pron": "أساينمِنت",
    "pos": "noun",
-   "ex": "The exercises are in the textbook, page forty.",
-   "ex_ar": "التمارين في الكتاب صفحة أربعين.",
-   "rel": "notebook (كشكول) · dictionary (قاموس)",
-   "use": "الجمع textbooks."
+   "ex": "I have to hand in the assignment on Friday.",
+   "ex_ar": "لازم أسلم التكليف يوم الجمعة.",
+   "rel": "homework (واجب بيتي) · project (مشروع)",
+   "use": "الجمع assignments. do / hand in an assignment.",
+   "ex2": "I finished the assignment last night.",
+   "ex2_ar": "خلصت الواجب امبارح بالليل."
+  },
+  {
+   "w": "grade",
+   "ipa": "/ɡreɪd/",
+   "ar": "درجة / تقدير",
+   "pron": "جريد",
+   "pos": "noun",
+   "ex": "She got a good grade in the test.",
+   "ex_ar": "خدت درجة كويسة في الاختبار.",
+   "rel": "mark (درجة) · score (نتيجة)",
+   "use": "get a grade. الجمع grades.",
+   "ex2": "He got a good grade in maths.",
+   "ex2_ar": "هو جاب درجة كويسة في الرياضة."
+  },
+  {
+   "w": "concentrate",
+   "ipa": "/ˈkɒnsntreɪt/",
+   "ar": "يركز",
+   "pron": "كونسِنتريت",
+   "pos": "verb",
+   "ex": "I can't concentrate with the TV on.",
+   "ex_ar": "مش قادر أركز والتلفزيون شغال.",
+   "rel": "focus (يركز) · distract (يشوش)",
+   "use": "concentrate on + الحاجة.",
+   "ex2": "I can't concentrate with this noise.",
+   "ex2_ar": "مش قادر أركز مع الصوت ده."
   },
   {
    "w": "summary",
@@ -172,7 +122,9 @@
    "ex": "Write a short summary of the article.",
    "ex_ar": "اكتب ملخص قصير للمقال.",
    "rel": "notes (ملاحظات) · details (تفاصيل)",
-   "use": "الجمع summaries. a summary of + حاجة."
+   "use": "الجمع summaries. a summary of + حاجة.",
+   "ex2": "Write a summary of the chapter.",
+   "ex2_ar": "اكتب ملخص للفصل."
   },
   {
    "w": "campus",
@@ -183,7 +135,48 @@
    "ex": "There is a library on campus.",
    "ex_ar": "في مكتبة جوة الحرم الجامعي.",
    "rel": "university (جامعة) · building (مبنى)",
-   "use": "on campus = جوة الحرم."
+   "use": "on campus = جوة الحرم.",
+   "ex2": "The campus is near the river.",
+   "ex2_ar": "الحرم الجامعي جنب النيل."
+  },
+  {
+   "w": "scholarship",
+   "ipa": "/ˈskɒləʃɪp/",
+   "ar": "منحة دراسية",
+   "pron": "سكولَرشيب",
+   "pos": "noun",
+   "ex": "She won a scholarship to study in Turkey.",
+   "ex_ar": "خدت منحة دراسية تدرس في تركيا.",
+   "rel": "fee (رسوم) · loan (قرض)",
+   "use": "win / get a scholarship. الجمع scholarships.",
+   "ex2": "He won a scholarship to study abroad.",
+   "ex2_ar": "هو كسب منحة دراسية يدرس برة."
+  },
+  {
+   "w": "certificate",
+   "ipa": "/səˈtɪfɪkət/",
+   "ar": "شهادة",
+   "pron": "سِرتيفيكِت",
+   "pos": "noun",
+   "ex": "You get a certificate when you finish the course.",
+   "ex_ar": "بتاخد شهادة لما تخلص الكورس.",
+   "rel": "degree (شهادة جامعية) · diploma (دبلوم)",
+   "use": "الجمع certificates.",
+   "ex2": "The course gives a certificate.",
+   "ex2_ar": "الكورس بيدي شهادة."
+  },
+  {
+   "w": "textbook",
+   "ipa": "/ˈtekstbʊk/",
+   "ar": "كتاب دراسي",
+   "pron": "تيكست بوك",
+   "pos": "noun",
+   "ex": "The exercises are in the textbook, page forty.",
+   "ex_ar": "التمارين في الكتاب صفحة أربعين.",
+   "rel": "notebook (كشكول) · dictionary (قاموس)",
+   "use": "الجمع textbooks.",
+   "ex2": "Open your textbook at page twenty.",
+   "ex2_ar": "افتح كتابك على صفحة عشرين."
   },
   {
    "w": "assessment",
@@ -194,7 +187,48 @@
    "ex": "The assessment has three parts: speaking, writing and a test.",
    "ex_ar": "التقييم فيه تلات أجزاء: كلام وكتابة واختبار.",
    "rel": "exam (اختبار) · grade (درجة)",
-   "use": "الجمع assessments."
+   "use": "الجمع assessments.",
+   "ex2": "The assessment has three parts.",
+   "ex2_ar": "التقييم فيه تلات أجزاء."
+  },
+  {
+   "w": "tutor",
+   "ipa": "/ˈtjuːtə/",
+   "ar": "مدرس مساعد / مدرس خصوصي",
+   "pron": "تيوتَر",
+   "pos": "noun",
+   "ex": "My tutor helped me plan the essay.",
+   "ex_ar": "المدرس المساعد ساعدني أخطط المقال.",
+   "rel": "teacher (مدرس) · student (طالب)",
+   "use": "الجمع tutors. personal tutor في الجامعات.",
+   "ex2": "My tutor explains grammar clearly.",
+   "ex2_ar": "المدرس الخصوصي بيشرح القواعد بوضوح."
+  },
+  {
+   "w": "semester",
+   "ipa": "/sɪˈmestə/",
+   "ar": "فصل دراسي",
+   "pron": "سيمستَر",
+   "pos": "noun",
+   "ex": "The second semester begins in February.",
+   "ex_ar": "الفصل الدراسي التاني يبدأ في فبراير.",
+   "rel": "term (فصل) · year (سنة)",
+   "use": "الجمع semesters. in the first semester.",
+   "ex2": "The new semester begins in February.",
+   "ex2_ar": "الفصل الدراسي الجديد يبدأ في فبراير."
+  },
+  {
+   "w": "attendance",
+   "ipa": "/əˈtendəns/",
+   "ar": "حضور",
+   "pron": "أتِندِنس",
+   "pos": "noun",
+   "ex": "Attendance is important in this course.",
+   "ex_ar": "الحضور مهم في الكورس ده.",
+   "rel": "absent (غايب) · present (موجود)",
+   "use": "غير معدود. full attendance = حضور كامل.",
+   "ex2": "Attendance is checked every lesson.",
+   "ex2_ar": "الحضور بيتحسب كل درس."
   }
  ],
  "grammar": {

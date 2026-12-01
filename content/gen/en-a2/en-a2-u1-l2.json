@@ -18,7 +18,9 @@
    "ex": "How often do you meet your friends?",
    "ex_ar": "بتقابل أصحابك كل قد إيه؟",
    "rel": "how many times (مرادف قريب) · when (سؤال عن وقت محدد)",
-   "use": "بيتبعه فعل مساعد + فاعل + فعل أساسي: How often does she call?"
+   "use": "بيتبعه فعل مساعد + فاعل + فعل أساسي: How often does she call?",
+   "ex2": "How often do you visit your grandmother?",
+   "ex2_ar": "كل قد إيه بتزور جدتك؟"
   },
   {
    "w": "once in a while",
@@ -29,7 +31,10 @@
    "ex": "We eat out once in a while, maybe once a month.",
    "ex_ar": "بناكل برا من وقت للتاني، يمكن مرة في الشهر.",
    "rel": "from time to time (مرادف) · all the time (عكس)",
-   "use": "معناها مش كتير، أقل من sometimes."
+   "use": "معناها مش كتير، أقل من sometimes.",
+   "ant": "always",
+   "ex2": "Once in a while we eat out.",
+   "ex2_ar": "من وقت للتاني بنتاكل برة."
   },
   {
    "w": "from time to time",
@@ -40,7 +45,10 @@
    "ex": "He still calls me from time to time.",
    "ex_ar": "لسه بيتصل بي بين فترة وفترة.",
    "rel": "occasionally (مرادف) · never (عكس)",
-   "use": "زي once in a while بالظبط، وبتيجي في آخر الجملة."
+   "use": "زي once in a while بالظبط، وبتيجي في آخر الجملة.",
+   "ant": "never",
+   "ex2": "From time to time I call my old teacher.",
+   "ex2_ar": "بين فترة وفترة بكلّم مدرسي القديم."
   },
   {
    "w": "all the time",
@@ -51,29 +59,10 @@
    "ex": "She's on her phone all the time.",
    "ex_ar": "هي على موبايلها طول الوقت.",
    "rel": "constantly (مرادف) · rarely (عكس)",
-   "use": "أقوى من always في الكلام العادي، وبتيجي في آخر الجملة."
-  },
-  {
-   "w": "daily",
-   "ipa": "/ˈdeɪli/",
-   "ar": "يومي / كل يوم",
-   "pron": "ديلي",
-   "pos": "adjective / adverb",
-   "ex": "Reading is part of my daily routine.",
-   "ex_ar": "القراية جزء من روتيني اليومي.",
-   "rel": "every day (مرادف) · weekly (مقابل)",
-   "use": "صفة قبل الاسم (daily routine) أو ظرف (I check it daily)."
-  },
-  {
-   "w": "weekly",
-   "ipa": "/ˈwiːkli/",
-   "ar": "أسبوعي / كل أسبوع",
-   "pron": "ويكلي",
-   "pos": "adjective / adverb",
-   "ex": "We have a weekly meeting on Sunday.",
-   "ex_ar": "عندنا اجتماع أسبوعي يوم الأحد.",
-   "rel": "every week (مرادف) · monthly (مقابل)",
-   "use": "زي daily بس للأسبوع. monthly للشهر و yearly للسنة."
+   "use": "أقوى من always في الكلام العادي، وبتيجي في آخر الجملة.",
+   "ant": "never",
+   "ex2": "He checks his phone all the time.",
+   "ex2_ar": "هو بيتابع موبايله طول الوقت."
   },
   {
    "w": "day off",
@@ -84,7 +73,9 @@
    "ex": "I have two days off every week.",
    "ex_ar": "عندي يومين إجازة كل أسبوع.",
    "rel": "holiday (مرادف قريب) · workday (عكس)",
-   "use": "day off من الشغل. الجمع days off."
+   "use": "day off من الشغل. الجمع days off.",
+   "ex2": "Sunday is my only day off.",
+   "ex2_ar": "الحد هو يوم الإجازة الوحيد بتاعي."
   },
   {
    "w": "get together",
@@ -95,29 +86,9 @@
    "ex": "Our family gets together every Friday.",
    "ex_ar": "عيلتنا بتتجمع كل جمعة.",
    "rel": "meet up (مرادف) · split up (عكس)",
-   "use": "بيستخدم للجمعات العائلية أو جمعات الأصحاب."
-  },
-  {
-   "w": "hang out",
-   "ipa": "/hæŋ aʊt/",
-   "ar": "يتسكع / يقضي وقت مع حد",
-   "pron": "هانج أوت",
-   "pos": "phrasal verb",
-   "ex": "On Fridays we hang out at a café near the Nile.",
-   "ex_ar": "أيام الجمعة بنقعد في كافيه قريب من النيل.",
-   "rel": "spend time (مرادف) · stay alone (عكس)",
-   "use": "كلام غير رسمي مع الأصحاب. الماضي hung out."
-  },
-  {
-   "w": "come round",
-   "ipa": "/kʌm raʊnd/",
-   "ar": "يجي البيت / يعدي عليك",
-   "pron": "كَم راوند",
-   "pos": "phrasal verb",
-   "ex": "Come round for tea this evening.",
-   "ex_ar": "تعالى البيت على شاي المسا.",
-   "rel": "visit (مرادف) · leave (عكس)",
-   "use": "البريطاني بيقول come round، والأمريكي come over. الماضي came round."
+   "use": "بيستخدم للجمعات العائلية أو جمعات الأصحاب.",
+   "ex2": "The family gets together every Eid.",
+   "ex2_ar": "العيلة بتتجمع كل عيد."
   },
   {
    "w": "join",
@@ -128,7 +99,37 @@
    "ex": "I joined a book club last month.",
    "ex_ar": "اشتركت في نادي كتاب الشهر اللي فات.",
    "rel": "sign up (مرادف قريب) · leave (عكس)",
-   "use": "join a club / join a team. مابنقولش join in a club."
+   "use": "join a club / join a team. مابنقولش join in a club.",
+   "ant": "leave",
+   "ex2": "I joined a football team this month.",
+   "ex2_ar": "انضممت لفريق كورة الشهر ده."
+  },
+  {
+   "w": "daily",
+   "ipa": "/ˈdeɪli/",
+   "ar": "يومي / كل يوم",
+   "pron": "ديلي",
+   "pos": "adjective / adverb",
+   "ex": "Reading is part of my daily routine.",
+   "ex_ar": "القراية جزء من روتيني اليومي.",
+   "rel": "every day (مرادف) · weekly (مقابل)",
+   "use": "صفة قبل الاسم (daily routine) أو ظرف (I check it daily).",
+   "ant": "weekly",
+   "ex2": "My daily walk is twenty minutes.",
+   "ex2_ar": "مشيتي اليومية عشرين دقيقة."
+  },
+  {
+   "w": "come round",
+   "ipa": "/kʌm raʊnd/",
+   "ar": "يجي البيت / يعدي عليك",
+   "pron": "كَم راوند",
+   "pos": "phrasal verb",
+   "ex": "Come round for tea this evening.",
+   "ex_ar": "تعالى البيت على شاي المسا.",
+   "rel": "visit (مرادف) · leave (عكس)",
+   "use": "البريطاني بيقول come round، والأمريكي come over. الماضي came round.",
+   "ex2": "My cousin came round for tea.",
+   "ex2_ar": "ابن خالتي عدا عليّ على شاي."
   },
   {
    "w": "sign up",
@@ -139,7 +140,23 @@
    "ex": "You can sign up for the course online.",
    "ex_ar": "تقدر تسجل في الكورس أونلاين.",
    "rel": "register (مرادف) · cancel (عكس)",
-   "use": "sign up for something. أكتر رسمية من join."
+   "use": "sign up for something. أكتر رسمية من join.",
+   "ant": "cancel",
+   "ex2": "He signed up for an online course.",
+   "ex2_ar": "هو سجّل في كورس أونلاين."
+  },
+  {
+   "w": "hang out",
+   "ipa": "/hæŋ aʊt/",
+   "ar": "يتسكع / يقضي وقت مع حد",
+   "pron": "هانج أوت",
+   "pos": "phrasal verb",
+   "ex": "On Fridays we hang out at a café near the Nile.",
+   "ex_ar": "أيام الجمعة بنقعد في كافيه قريب من النيل.",
+   "rel": "spend time (مرادف) · stay alone (عكس)",
+   "use": "كلام غير رسمي مع الأصحاب. الماضي hung out.",
+   "ex2": "We hang out near the river after school.",
+   "ex2_ar": "بنقعد نتمشى جنب النيل بعد المدرسة."
   },
   {
    "w": "keen on",
@@ -150,7 +167,9 @@
    "ex": "My sister is keen on photography.",
    "ex_ar": "أختي بتحب التصوير جداً.",
    "rel": "interested in (مرادف) · bored by (عكس)",
-   "use": "be keen on + اسم أو فعل بـ ing: keen on swimming."
+   "use": "be keen on + اسم أو فعل بـ ing: keen on swimming.",
+   "ex2": "She is keen on learning Japanese.",
+   "ex2_ar": "هي متحمسة لتعلم الياباني."
   },
   {
    "w": "volunteer",
@@ -161,29 +180,9 @@
    "ex": "He volunteers at the local library twice a week.",
    "ex_ar": "هو بيتطوع في المكتبة المحلية مرتين في الأسبوع.",
    "rel": "help (مرادف قريب) · get paid (عكس)",
-   "use": "شغل من غير فلوس. volunteer to do something = يعرض يعمل حاجة."
-  },
-  {
-   "w": "rush",
-   "ipa": "/rʌʃ/",
-   "ar": "يستعجل / يجري",
-   "pron": "رَش",
-   "pos": "verb / noun",
-   "ex": "I rush to the station every morning.",
-   "ex_ar": "بجري على المحطة كل صباح.",
-   "rel": "hurry (مرادف) · slow down (عكس)",
-   "use": "in a rush = مستعجل. rush hour = وقت الزحمة."
-  },
-  {
-   "w": "oversleep",
-   "ipa": "/ˌəʊvəˈsliːp/",
-   "ar": "ينام زيادة ويتأخر",
-   "pron": "أوفَ سليب",
-   "pos": "verb",
-   "ex": "I overslept and missed the bus.",
-   "ex_ar": "نمت زيادة وفوّتت الباص.",
-   "rel": "sleep in (مرادف قريب) · wake up early (عكس)",
-   "use": "الماضي overslept. مابتاخدش مفعول: مابنقولش I overslept my alarm."
+   "use": "شغل من غير فلوس. volunteer to do something = يعرض يعمل حاجة.",
+   "ex2": "He volunteers at the animal shelter on Fridays.",
+   "ex2_ar": "هو بيتطوع في ملجأ الحيوانات أيام الجمعة."
   },
   {
    "w": "set an alarm",
@@ -194,7 +193,50 @@
    "ex": "I set an alarm for half past five.",
    "ex_ar": "بظبط منبه على الخمسة والنص.",
    "rel": "wake up (مرادف قريب) · oversleep (عكس)",
-   "use": "الماضي set (زي ما هي). set an alarm for + وقت."
+   "use": "الماضي set (زي ما هي). set an alarm for + وقت.",
+   "ex2": "I set an alarm for six every morning.",
+   "ex2_ar": "بظبط منبه على الستة كل صباح."
+  },
+  {
+   "w": "weekly",
+   "ipa": "/ˈwiːkli/",
+   "ar": "أسبوعي / كل أسبوع",
+   "pron": "ويكلي",
+   "pos": "adjective / adverb",
+   "ex": "We have a weekly meeting on Sunday.",
+   "ex_ar": "عندنا اجتماع أسبوعي يوم الأحد.",
+   "rel": "every week (مرادف) · monthly (مقابل)",
+   "use": "زي daily بس للأسبوع. monthly للشهر و yearly للسنة.",
+   "ant": "daily",
+   "ex2": "We have a weekly meeting on Sunday.",
+   "ex2_ar": "عندنا اجتماع أسبوعي يوم الحد."
+  },
+  {
+   "w": "rush",
+   "ipa": "/rʌʃ/",
+   "ar": "يستعجل / يجري",
+   "pron": "رَش",
+   "pos": "verb / noun",
+   "ex": "I rush to the station every morning.",
+   "ex_ar": "بجري على المحطة كل صباح.",
+   "rel": "hurry (مرادف) · slow down (عكس)",
+   "use": "in a rush = مستعجل. rush hour = وقت الزحمة.",
+   "ant": "slow down",
+   "ex2": "Don't rush; we have plenty of time.",
+   "ex2_ar": "متستعجلش، عندنا وقت كتير."
+  },
+  {
+   "w": "oversleep",
+   "ipa": "/ˌəʊvəˈsliːp/",
+   "ar": "ينام زيادة ويتأخر",
+   "pron": "أوفَ سليب",
+   "pos": "verb",
+   "ex": "I overslept and missed the bus.",
+   "ex_ar": "نمت زيادة وفوّتت الباص.",
+   "rel": "sleep in (مرادف قريب) · wake up early (عكس)",
+   "use": "الماضي overslept. مابتاخدش مفعول: مابنقولش I overslept my alarm.",
+   "ex2": "I overslept and missed the bus.",
+   "ex2_ar": "نمت زيادة وفوّتت الأتوبيس."
   }
  ],
  "grammar": {

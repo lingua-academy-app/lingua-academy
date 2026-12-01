@@ -10,39 +10,6 @@
  "explain_ar": "عشان تقول \"لو عملت كذا، هيحصل كذا\" بنستخدم الشرط الأول: If + مضارع بسيط، وبعدين will + فعل مجرد. مثال: If you click that link, it will open a new page. و If you don't back up your photos, you will lose them. مهم: في الجزء اللي بعد if مبنستخدمش will أبداً: If you will click (غلط). والشرط ممكن ييجي في الأول أو في الآخر: It will open a new page if you click that link. وكلمات التكنولوجيا: notification (إشعار)، update (تحديث)، upload (يرفع)، back up (ياخد نسخة احتياطية)، attachment (مرفق)، link (رابط)، log in (يسجل دخول)، subscription (اشتراك)، virus (فيروس)، scam (نصب).",
  "vocab": [
   {
-   "w": "notification",
-   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
-   "ar": "إشعار",
-   "pron": "نوتيفيكيشن",
-   "pos": "noun",
-   "ex": "I get a notification when someone sends me a message.",
-   "ex_ar": "بيجيلي إشعار لما حد يبعتلي رسالة.",
-   "rel": "alert (تنبيه) · silence (سكوت)",
-   "use": "الجمع notifications. turn notifications off."
-  },
-  {
-   "w": "update",
-   "ipa": "/ˌʌpˈdeɪt/",
-   "ar": "تحديث / يحدّث",
-   "pron": "أپديت",
-   "pos": "noun / verb",
-   "ex": "Install the update tonight; it fixes the app.",
-   "ex_ar": "نزّل التحديث النهاردة بالليل؛ بيصلح التطبيق.",
-   "rel": "upgrade (ترقية) · old version (نسخة قديمة)",
-   "use": "an update for + التطبيق. الفعل update."
-  },
-  {
-   "w": "upload",
-   "ipa": "/ˌʌpˈləʊd/",
-   "ar": "يرفع ملف",
-   "pron": "أپلود",
-   "pos": "verb",
-   "ex": "Upload the photos before you close the page.",
-   "ex_ar": "ارفع الصور قبل ما تقفل الصفحة.",
-   "rel": "download (ينزّل) · delete (يمسح)",
-   "use": "upload + ملف + to + مكان."
-  },
-  {
    "w": "back up",
    "ipa": "/ˌbæk ˈʌp/",
    "ar": "ياخد نسخة احتياطية",
@@ -51,18 +18,9 @@
    "ex": "Back up your phone every week.",
    "ex_ar": "خد نسخة احتياطية من موبايلك كل أسبوع.",
    "rel": "save (يحفظ) · lose (يضيع)",
-   "use": "back up + الجهاز. الاسم backup كلمة واحدة."
-  },
-  {
-   "w": "attachment",
-   "ipa": "/əˈtætʃmənt/",
-   "ar": "مرفق",
-   "pron": "أتاتشمِنت",
-   "pos": "noun",
-   "ex": "I can't open the attachment in your email.",
-   "ex_ar": "مش قادر أفتح المرفق في إيميلك.",
-   "rel": "file (ملف) · link (رابط)",
-   "use": "الجمع attachments. attach a file = يرفق ملف."
+   "use": "back up + الجهاز. الاسم backup كلمة واحدة.",
+   "ex2": "Back up your files every week.",
+   "ex2_ar": "خد نسخة احتياطية لملفاتك كل أسبوع."
   },
   {
    "w": "link",
@@ -73,73 +31,9 @@
    "ex": "Do not click a link from someone you don't know.",
    "ex_ar": "متضغطش على رابط من حد متعرفهوش.",
    "rel": "website (موقع) · button (زر)",
-   "use": "الجمع links. click a link."
-  },
-  {
-   "w": "log in",
-   "ipa": "/ˌlɒɡ ˈɪn/",
-   "ar": "يسجل دخول",
-   "pron": "لوج إن",
-   "pos": "verb",
-   "ex": "You have to log in with your email and password.",
-   "ex_ar": "لازم تسجل دخول بإيميلك والباسورد.",
-   "rel": "log out (يخرج) · sign up (يسجل جديد)",
-   "use": "log in to + الموقع."
-  },
-  {
-   "w": "log out",
-   "ipa": "/ˌlɒɡ ˈaʊt/",
-   "ar": "يخرج من الحساب",
-   "pron": "لوج أوت",
-   "pos": "verb",
-   "ex": "Log out when you use a public computer.",
-   "ex_ar": "اخرج من الحساب لو بتستخدم كمبيوتر عام.",
-   "rel": "log in (يسجل دخول) · stay (يفضل)",
-   "use": "log out of + الحساب."
-  },
-  {
-   "w": "subscription",
-   "ipa": "/səbˈskrɪpʃn/",
-   "ar": "اشتراك",
-   "pron": "سَبسكريپشِن",
-   "pos": "noun",
-   "ex": "My subscription ends next month, so I will renew it.",
-   "ex_ar": "اشتراكي بيخلص الشهر الجاي، فهجدده.",
-   "rel": "free (مجاني) · payment (دفع)",
-   "use": "الجمع subscriptions. cancel a subscription."
-  },
-  {
-   "w": "charger",
-   "ipa": "/ˈtʃɑːdʒə/",
-   "ar": "شاحن",
-   "pron": "تشارجَر",
-   "pos": "noun",
-   "ex": "I forgot my charger at home.",
-   "ex_ar": "نسيت الشاحن في البيت.",
-   "rel": "battery (بطارية) · cable (كابل)",
-   "use": "الجمع chargers. phone charger."
-  },
-  {
-   "w": "headphones",
-   "ipa": "/ˈhedfəʊnz/",
-   "ar": "سماعة راس",
-   "pron": "هيدفونز",
-   "pos": "noun",
-   "ex": "I listen to podcasts with headphones on the bus.",
-   "ex_ar": "بسمع بودكاست بالسماعة في الباص.",
-   "rel": "speaker (سماعة صوت) · ear (ودن)",
-   "use": "دايماً جمع. a pair of headphones."
-  },
-  {
-   "w": "keyboard",
-   "ipa": "/ˈkiːbɔːd/",
-   "ar": "كيبورد",
-   "pron": "كيبورد",
-   "pos": "noun",
-   "ex": "My keyboard has Arabic letters too.",
-   "ex_ar": "الكيبورد بتاعي فيه حروف عربي كمان.",
-   "rel": "screen (شاشة) · mouse (ماوس)",
-   "use": "الجمع keyboards."
+   "use": "الجمع links. click a link.",
+   "ex2": "Send me the link to the video.",
+   "ex2_ar": "ابعتلي رابط الفيديو."
   },
   {
    "w": "data",
@@ -150,18 +44,9 @@
    "ex": "I have no data left on my phone this month.",
    "ex_ar": "مبقاش عندي بيانات على الموبايل الشهر ده.",
    "rel": "internet (إنترنت) · wifi",
-   "use": "غير معدود. mobile data."
-  },
-  {
-   "w": "connection",
-   "ipa": "/kəˈnekʃn/",
-   "ar": "اتصال",
-   "pron": "كونيكشِن",
-   "pos": "noun",
-   "ex": "The connection is slow in this building.",
-   "ex_ar": "الاتصال بطيء في المبنى ده.",
-   "rel": "wifi · signal (إشارة)",
-   "use": "a good / bad connection."
+   "use": "غير معدود. mobile data.",
+   "ex2": "I used all my data this week.",
+   "ex2_ar": "استهلكت كل بياناتي الأسبوع ده."
   },
   {
    "w": "virus",
@@ -172,7 +57,152 @@
    "ex": "That file has a virus, so don't open it.",
    "ex_ar": "الملف ده فيه فيروس، فمتفتحهوش.",
    "rel": "virus protection (حماية) · safe (آمن)",
-   "use": "الجمع viruses. catch a virus."
+   "use": "الجمع viruses. catch a virus.",
+   "ex2": "A virus deleted his files.",
+   "ex2_ar": "فيروس مسح ملفاته."
+  },
+  {
+   "w": "update",
+   "ipa": "/ˌʌpˈdeɪt/",
+   "ar": "تحديث / يحدّث",
+   "pron": "أپديت",
+   "pos": "noun / verb",
+   "ex": "Install the update tonight; it fixes the app.",
+   "ex_ar": "نزّل التحديث النهاردة بالليل؛ بيصلح التطبيق.",
+   "rel": "upgrade (ترقية) · old version (نسخة قديمة)",
+   "use": "an update for + التطبيق. الفعل update.",
+   "ex2": "The app update fixed the sound.",
+   "ex2_ar": "تحديث التطبيق صلّح الصوت."
+  },
+  {
+   "w": "keyboard",
+   "ipa": "/ˈkiːbɔːd/",
+   "ar": "كيبورد",
+   "pron": "كيبورد",
+   "pos": "noun",
+   "ex": "My keyboard has Arabic letters too.",
+   "ex_ar": "الكيبورد بتاعي فيه حروف عربي كمان.",
+   "rel": "screen (شاشة) · mouse (ماوس)",
+   "use": "الجمع keyboards.",
+   "ex2": "My keyboard has a broken key.",
+   "ex2_ar": "الكيبورد بتاعي فيه زرار مكسور."
+  },
+  {
+   "w": "connection",
+   "ipa": "/kəˈnekʃn/",
+   "ar": "اتصال",
+   "pron": "كونيكشِن",
+   "pos": "noun",
+   "ex": "The connection is slow in this building.",
+   "ex_ar": "الاتصال بطيء في المبنى ده.",
+   "rel": "wifi · signal (إشارة)",
+   "use": "a good / bad connection.",
+   "ex2": "The connection is slow tonight.",
+   "ex2_ar": "الاتصال بطيء الليلة."
+  },
+  {
+   "w": "attachment",
+   "ipa": "/əˈtætʃmənt/",
+   "ar": "مرفق",
+   "pron": "أتاتشمِنت",
+   "pos": "noun",
+   "ex": "I can't open the attachment in your email.",
+   "ex_ar": "مش قادر أفتح المرفق في إيميلك.",
+   "rel": "file (ملف) · link (رابط)",
+   "use": "الجمع attachments. attach a file = يرفق ملف.",
+   "ex2": "Open the attachment I sent.",
+   "ex2_ar": "افتح المرفق اللي بعتّه."
+  },
+  {
+   "w": "notification",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "ar": "إشعار",
+   "pron": "نوتيفيكيشن",
+   "pos": "noun",
+   "ex": "I get a notification when someone sends me a message.",
+   "ex_ar": "بيجيلي إشعار لما حد يبعتلي رسالة.",
+   "rel": "alert (تنبيه) · silence (سكوت)",
+   "use": "الجمع notifications. turn notifications off.",
+   "ex2": "I got a notification about the lesson.",
+   "ex2_ar": "وصلني إشعار عن الدرس."
+  },
+  {
+   "w": "upload",
+   "ipa": "/ˌʌpˈləʊd/",
+   "ar": "يرفع ملف",
+   "pron": "أپلود",
+   "pos": "verb",
+   "ex": "Upload the photos before you close the page.",
+   "ex_ar": "ارفع الصور قبل ما تقفل الصفحة.",
+   "rel": "download (ينزّل) · delete (يمسح)",
+   "use": "upload + ملف + to + مكان.",
+   "ex2": "Upload the photo to the group.",
+   "ex2_ar": "ارفع الصورة على الجروب."
+  },
+  {
+   "w": "log in",
+   "ipa": "/ˌlɒɡ ˈɪn/",
+   "ar": "يسجل دخول",
+   "pron": "لوج إن",
+   "pos": "verb",
+   "ex": "You have to log in with your email and password.",
+   "ex_ar": "لازم تسجل دخول بإيميلك والباسورد.",
+   "rel": "log out (يخرج) · sign up (يسجل جديد)",
+   "use": "log in to + الموقع.",
+   "ex2": "Log in with your email.",
+   "ex2_ar": "سجّل دخول بإيميلك."
+  },
+  {
+   "w": "log out",
+   "ipa": "/ˌlɒɡ ˈaʊt/",
+   "ar": "يخرج من الحساب",
+   "pron": "لوج أوت",
+   "pos": "verb",
+   "ex": "Log out when you use a public computer.",
+   "ex_ar": "اخرج من الحساب لو بتستخدم كمبيوتر عام.",
+   "rel": "log in (يسجل دخول) · stay (يفضل)",
+   "use": "log out of + الحساب.",
+   "ex2": "Log out when you use a public computer.",
+   "ex2_ar": "اخرج من الحساب لما تستعمل كمبيوتر عام."
+  },
+  {
+   "w": "subscription",
+   "ipa": "/səbˈskrɪpʃn/",
+   "ar": "اشتراك",
+   "pron": "سَبسكريپشِن",
+   "pos": "noun",
+   "ex": "My subscription ends next month, so I will renew it.",
+   "ex_ar": "اشتراكي بيخلص الشهر الجاي، فهجدده.",
+   "rel": "free (مجاني) · payment (دفع)",
+   "use": "الجمع subscriptions. cancel a subscription.",
+   "ex2": "My subscription ends next month.",
+   "ex2_ar": "اشتراكي بينتهي الشهر الجاي."
+  },
+  {
+   "w": "charger",
+   "ipa": "/ˈtʃɑːdʒə/",
+   "ar": "شاحن",
+   "pron": "تشارجَر",
+   "pos": "noun",
+   "ex": "I forgot my charger at home.",
+   "ex_ar": "نسيت الشاحن في البيت.",
+   "rel": "battery (بطارية) · cable (كابل)",
+   "use": "الجمع chargers. phone charger.",
+   "ex2": "I forgot my charger at home.",
+   "ex2_ar": "نسيت الشاحن في البيت."
+  },
+  {
+   "w": "headphones",
+   "ipa": "/ˈhedfəʊnz/",
+   "ar": "سماعة راس",
+   "pron": "هيدفونز",
+   "pos": "noun",
+   "ex": "I listen to podcasts with headphones on the bus.",
+   "ex_ar": "بسمع بودكاست بالسماعة في الباص.",
+   "rel": "speaker (سماعة صوت) · ear (ودن)",
+   "use": "دايماً جمع. a pair of headphones.",
+   "ex2": "Use headphones on the bus.",
+   "ex2_ar": "استعمل سماعة راس في الباص."
   },
   {
    "w": "spam",
@@ -183,7 +213,9 @@
    "ex": "My inbox is full of spam.",
    "ex_ar": "الإنبوكس بتاعي مليان سبام.",
    "rel": "junk (خردة) · important (مهم)",
-   "use": "غير معدود. spam folder = مجلد السبام."
+   "use": "غير معدود. spam folder = مجلد السبام.",
+   "ex2": "My inbox is full of spam.",
+   "ex2_ar": "الإيميل بتاعي مليان رسايل مزعجة."
   },
   {
    "w": "scam",
@@ -194,7 +226,9 @@
    "ex": "If it looks too cheap, it is probably a scam.",
    "ex_ar": "لو السعر رخيص أوي، غالباً ده نصب.",
    "rel": "fraud (احتيال) · honest (أمين)",
-   "use": "الجمع scams. a scam email."
+   "use": "الجمع scams. a scam email.",
+   "ex2": "That message is a scam; don't pay.",
+   "ex2_ar": "الرسالة دي نصب، متدفعش."
   }
  ],
  "grammar": {
