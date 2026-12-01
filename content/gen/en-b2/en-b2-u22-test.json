@@ -1,0 +1,443 @@
+{
+ "id": "en-b2-u22-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 22,
+ "unit_title": "Fashion and language",
+ "order": 4,
+ "title": "Unit 22 review test: Fashion and language",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 22: كلمات الموضة والمظهر واللغة، وقواعد الوحدة (ترتيب الصفات، الجمل الموصولة، الكلام المنقول). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "seam",
+   "ipa": "/siːm/",
+   "pron": "سيم",
+   "pos": "noun",
+   "ar": "درزة",
+   "ex": "The seam on my trousers has come apart.",
+   "ex_ar": "درزة البنطلون اتفكت.",
+   "use": "seam = خط الخياطة اللي بيوصل قطعتين قماش.",
+   "ex2": "Check the seams before you buy.",
+   "ex2_ar": "افحص الدرزات قبل ما تشتري.",
+   "rel": "stitch (غرزة) · join (وصلة)"
+  },
+  {
+   "w": "hem",
+   "ipa": "/hem/",
+   "pron": "هيم",
+   "pos": "noun",
+   "ar": "حاشية",
+   "ex": "The hem of her dress was too long.",
+   "ex_ar": "حاشية فستانها كانت طويلة أوي.",
+   "use": "hem = طرف القماش المطوي في آخر الهدوم.",
+   "ex2": "I need to shorten the hem.",
+   "ex2_ar": "محتاج أقصّر الحاشية.",
+   "rel": "edge (طرف) · border (حدود)"
+  },
+  {
+   "w": "bilingual",
+   "ipa": "/baɪˈlɪŋɡwəl/",
+   "pron": "بايلينجوال",
+   "pos": "adjective",
+   "ar": "ثنائي اللغة",
+   "ex": "She is bilingual in Arabic and English.",
+   "ex_ar": "هي بتتكلم العربي والإنجليزي بطلاقة.",
+   "use": "bilingual = بيتكلم لغتين.",
+   "ex2": "It's a bilingual school.",
+   "ex2_ar": "دي مدرسة ثنائية اللغة.",
+   "rel": "multilingual (متعدد اللغات)",
+   "ant": "monolingual (أحادي)"
+  },
+  {
+   "w": "checked",
+   "ipa": "/tʃekt/",
+   "pron": "تشيكت",
+   "pos": "adjective",
+   "ar": "مربعات",
+   "ex": "He wore a checked shirt.",
+   "ex_ar": "لبس قميص مربعات.",
+   "use": "checked = فيه مربعات. غير checked بمعنى اتفحص.",
+   "ex2": "The checked tablecloth was red and white.",
+   "ex2_ar": "مفرش المربعات كان أحمر وأبيض.",
+   "rel": "chequered (مربعات) · tartan (تارتان)"
+  },
+  {
+   "w": "grammar",
+   "ipa": "/ˈɡræmə/",
+   "pron": "جرامَر",
+   "pos": "noun",
+   "ar": "قواعد",
+   "ex": "English grammar can be tricky.",
+   "ex_ar": "قواعد الإنجليزي ممكن تبقى صعبة.",
+   "use": "grammar = قواعد تركيب الجمل.",
+   "ex2": "Her grammar is excellent.",
+   "ex2_ar": "قواعدها ممتازة.",
+   "rel": "syntax (تركيب) · rules (قواعد)"
+  },
+  {
+   "w": "linen",
+   "ipa": "/ˈlɪnɪn/",
+   "pron": "لينِن",
+   "pos": "noun",
+   "ar": "كتان",
+   "ex": "Linen shirts are perfect for summer.",
+   "ex_ar": "قمصان الكتان مناسبة للصيف.",
+   "use": "linen = قماش من نبات الكتان. وكمان مفارش السرير.",
+   "ex2": "The hotel changes the linen every day.",
+   "ex2_ar": "الفندق بيغير المفارش كل يوم.",
+   "rel": "cotton (قطن) · flax (كتان)"
+  },
+  {
+   "w": "trendy",
+   "ipa": "/ˈtrendi/",
+   "pron": "ترندي",
+   "pos": "adjective",
+   "ar": "عصري موضة",
+   "ex": "It's a trendy café full of students.",
+   "ex_ar": "دي كافيه عصري مليان طلبة.",
+   "use": "trendy = دلوقتي موضة عند ناس.",
+   "ex2": "She wears trendy sunglasses.",
+   "ex2_ar": "بتلبس نضارة شمس على الموضة.",
+   "rel": "fashionable (على الموضة) · hip (عصري)",
+   "ant": "old-fashioned (قديم)"
+  },
+  {
+   "w": "sleeve",
+   "ipa": "/sliːv/",
+   "pron": "سليف",
+   "pos": "noun",
+   "ar": "كُم",
+   "ex": "He rolled up his sleeves and started cooking.",
+   "ex_ar": "شمّر كمّه وبدأ يطبخ.",
+   "use": "sleeve = الجزء اللي بيغطي الدراع. وكمان غلاف الأسطوانة.",
+   "ex2": "The shirt has short sleeves.",
+   "ex2_ar": "القميص له كمام قصيرة.",
+   "rel": "arm (دراع) · cuff (طرف الكم)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 22 review",
+  "ar": "مراجعة: ترتيب الصفات، who / which / whose، والكلام المنقول.",
+  "examples": [
+   [
+    "She wore a lovely long red silk dress.",
+    "لبست فستان حرير أحمر طويل جميل."
+   ],
+   [
+    "My uncle, who is bald, loves hats.",
+    "عمي، اللي أصلع، بيحب الطواقي."
+   ],
+   [
+    "She said she would translate it.",
+    "قالت إنها هتترجمه."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I'm looking for a lovely long red silk dress.",
+   "ar": "بدور على فستان حرير أحمر طويل جميل."
+  },
+  {
+   "spk": "B",
+   "text": "The tailor who works here can alter it.",
+   "ar": "الخياط اللي بيشتغل هنا يقدر يعدله."
+  },
+  {
+   "spk": "A",
+   "text": "My sister, who is petite, needs a smaller size.",
+   "ar": "أختي، اللي صغيرة الحجم، محتاجة مقاس أصغر."
+  },
+  {
+   "spk": "B",
+   "text": "She asked if the fabric was soft.",
+   "ar": "سألت لو القماش ناعم."
+  },
+  {
+   "spk": "A",
+   "text": "I said it was smooth silk.",
+   "ar": "قلتلها إنه حرير أملس."
+  },
+  {
+   "spk": "B",
+   "text": "She told me she would wear it with a gold necklace.",
+   "ar": "قالتلي إنها هتلبسه مع عقد دهب."
+  },
+  {
+   "spk": "A",
+   "text": "Her accent is lovely when she speaks English.",
+   "ar": "لكنتها جميلة لما بتتكلم إنجليزي."
+  },
+  {
+   "spk": "B",
+   "text": "She's fluent, and her vocabulary is excellent.",
+   "ar": "هي بتتكلم بطلاقة ومفرداتها ممتازة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She wore a ___ scarf.",
+   "options": [
+    "lovely long red silk",
+    "silk red long lovely",
+    "red silk lovely long",
+    "long lovely silk red"
+   ],
+   "answer": 0,
+   "why": "ترتيب الصفات."
+  },
+  {
+   "type": "mcq",
+   "q": "The talk was so ___ that everyone listened.",
+   "options": [
+    "fascinating",
+    "fascinated",
+    "fascinate",
+    "fascination"
+   ],
+   "answer": 0,
+   "why": "-ing للشيء."
+  },
+  {
+   "type": "mcq",
+   "q": "The man ___ wears a moustache is my uncle.",
+   "options": [
+    "who",
+    "whose",
+    "where",
+    "what"
+   ],
+   "answer": 0,
+   "why": "who للشخص."
+  },
+  {
+   "type": "mcq",
+   "q": "My aunt, ___ lives in Cairo, loves silk.",
+   "options": [
+    "who",
+    "that",
+    "whose she",
+    "whom she"
+   ],
+   "answer": 0,
+   "why": "non-defining: who مش that."
+  },
+  {
+   "type": "mcq",
+   "q": "She said, I will help. She said she ___ help.",
+   "options": [
+    "would",
+    "will",
+    "can",
+    "does"
+   ],
+   "answer": 0,
+   "why": "will تبقى would."
+  },
+  {
+   "type": "mcq",
+   "q": "He asked, Do you speak Arabic? He asked ___ I spoke Arabic.",
+   "options": [
+    "if",
+    "that",
+    "what",
+    "where"
+   ],
+   "answer": 0,
+   "why": "yes/no تبقى if."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who makes or alters clothes?",
+   "options": [
+    "tailor",
+    "interpreter",
+    "razor",
+    "pendant"
+   ],
+   "answer": 0,
+   "why": "tailor = خياط."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a regional form of a language?",
+   "options": [
+    "dialect",
+    "belt",
+    "hem",
+    "wig"
+   ],
+   "answer": 0,
+   "why": "dialect = لهجة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"seam\" mean?",
+   "options": [
+    "خياط",
+    "طقم ملابس",
+    "قطعة ملابس",
+    "درزة"
+   ],
+   "answer": 3,
+   "why": "seam = درزة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hem\" mean?",
+   "options": [
+    "حاشية",
+    "ياقة",
+    "طرف الكم",
+    "سحّاب"
+   ],
+   "answer": 0,
+   "why": "hem = حاشية"
+  },
+  {
+   "type": "fill",
+   "q": "She is ___ in Arabic and English.",
+   "answers": [
+    "bilingual"
+   ],
+   "why": "الكلمة المناسبة هنا: bilingual (ثنائي اللغة)"
+  },
+  {
+   "type": "fill",
+   "q": "He wore a ___ shirt.",
+   "answers": [
+    "checked"
+   ],
+   "why": "الكلمة المناسبة هنا: checked (مربعات)"
+  },
+  {
+   "type": "fill",
+   "q": "English ___ can be tricky.",
+   "answers": [
+    "grammar"
+   ],
+   "why": "الكلمة المناسبة هنا: grammar (قواعد)"
+  },
+  {
+   "type": "fill",
+   "q": "___ shirts are perfect for summer.",
+   "answers": [
+    "Linen"
+   ],
+   "why": "الكلمة المناسبة هنا: linen (كتان)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trendy\" mean?",
+   "options": [
+    "دانتيل",
+    "عصري موضة",
+    "حرير",
+    "قطيفة"
+   ],
+   "answer": 1,
+   "why": "trendy = عصري موضة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sleeve\" mean?",
+   "options": [
+    "قماش",
+    "خط عريض",
+    "قماش الجينز",
+    "كُم"
+   ],
+   "answer": 3,
+   "why": "sleeve = كُم"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ on my trousers has come apart.",
+   "answers": [
+    "seam"
+   ],
+   "why": "الكلمة المناسبة هنا: seam (درزة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of her dress was too long.",
+   "answers": [
+    "hem"
+   ],
+   "why": "الكلمة المناسبة هنا: hem (حاشية)"
+  },
+  {
+   "type": "fill",
+   "q": "She is ___ in Arabic and English.",
+   "answers": [
+    "bilingual"
+   ],
+   "why": "الكلمة المناسبة هنا: bilingual (ثنائي اللغة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"seam\" mean?",
+   "options": [
+    "درزة",
+    "قماش",
+    "قماش الجينز",
+    "خط عريض"
+   ],
+   "answer": 0,
+   "why": "seam = درزة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hem\" mean?",
+   "options": [
+    "فضفاض",
+    "حاشية",
+    "واسع",
+    "سادة"
+   ],
+   "answer": 1,
+   "why": "hem = حاشية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bilingual\" mean?",
+   "options": [
+    "غير رسمي",
+    "أنيق وعصري",
+    "ثنائي اللغة",
+    "أنيق راقي"
+   ],
+   "answer": 2,
+   "why": "bilingual = ثنائي اللغة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"checked\" mean?",
+   "options": [
+    "مربعات",
+    "رث ومبهدل",
+    "أملس ولامع",
+    "رسمي"
+   ],
+   "answer": 0,
+   "why": "checked = مربعات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grammar\" mean?",
+   "options": [
+    "قواعد",
+    "دولاب ملابس",
+    "إكسسوار",
+    "بوتيك"
+   ],
+   "answer": 0,
+   "why": "grammar = قواعد"
+  }
+ ]
+}

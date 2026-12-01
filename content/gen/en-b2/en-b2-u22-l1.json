@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u22-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 22,
+ "unit_title": "Fashion and language",
+ "order": 1,
+ "title": "Clothes and fabrics: adjective order",
+ "goal": "Describe clothes, fabrics and style with several adjectives in the right order.",
+ "explain_ar": "الوحدة الجديدة عن الموضة واللغة: garment, outfit, tailor, seam, hem, sleeve, collar, cuff, zip, lace, velvet, silk, linen, denim, fabric, stripe, plain, checked, baggy, loose, stylish, trendy, elegant, casual, formal, scruffy, sleek, boutique, wardrobe, accessory. وفي القواعد: ترتيب الصفات والفرق بين -ed و-ing.",
+ "vocab": [
+  {
+   "w": "garment",
+   "ipa": "/ˈɡɑːmənt/",
+   "pron": "جارمِنت",
+   "pos": "noun",
+   "ar": "قطعة ملابس",
+   "ex": "Each garment is checked before it leaves the factory.",
+   "ex_ar": "كل قطعة ملابس بتتفحص قبل ما تسيب المصنع.",
+   "use": "garment = أي حاجة بتلبسها. رسمية أكتر من clothes.",
+   "ex2": "Wash this garment by hand.",
+   "ex2_ar": "اغسل القطعة دي بإيدك.",
+   "rel": "clothing (ملابس) · item (قطعة)"
+  },
+  {
+   "w": "outfit",
+   "ipa": "/ˈaʊtfɪt/",
+   "pron": "آوت فيت",
+   "pos": "noun",
+   "ar": "طقم ملابس",
+   "ex": "She chose a smart outfit for the interview.",
+   "ex_ar": "اختارت طقم أنيق للمقابلة.",
+   "use": "outfit = مجموعة ملابس بتتلبس مع بعض. وكمان: فريق أو شركة.",
+   "ex2": "He bought a new outfit for the wedding.",
+   "ex2_ar": "اشترى طقم جديد للفرح.",
+   "rel": "clothes (ملابس) · ensemble (طقم)"
+  },
+  {
+   "w": "tailor",
+   "ipa": "/ˈteɪlə/",
+   "pron": "تَيلَر",
+   "pos": "noun",
+   "ar": "خياط",
+   "ex": "The tailor altered my jacket.",
+   "ex_ar": "الخياط عدّل الچاكيت بتاعي.",
+   "use": "tailor = شخص بيفصّل ويعدّل ملابس. وكفعل: يفصّل على مقاس.",
+   "ex2": "The course was tailored to our needs.",
+   "ex2_ar": "الدورة اتفصلت على احتياجاتنا.",
+   "rel": "dressmaker (خياطة) · seamstress (خياطة)"
+  },
+  {
+   "w": "seam",
+   "ipa": "/siːm/",
+   "pron": "سيم",
+   "pos": "noun",
+   "ar": "درزة",
+   "ex": "The seam on my trousers has come apart.",
+   "ex_ar": "درزة البنطلون اتفكت.",
+   "use": "seam = خط الخياطة اللي بيوصل قطعتين قماش.",
+   "ex2": "Check the seams before you buy.",
+   "ex2_ar": "افحص الدرزات قبل ما تشتري.",
+   "rel": "stitch (غرزة) · join (وصلة)"
+  },
+  {
+   "w": "hem",
+   "ipa": "/hem/",
+   "pron": "هيم",
+   "pos": "noun",
+   "ar": "حاشية",
+   "ex": "The hem of her dress was too long.",
+   "ex_ar": "حاشية فستانها كانت طويلة أوي.",
+   "use": "hem = طرف القماش المطوي في آخر الهدوم.",
+   "ex2": "I need to shorten the hem.",
+   "ex2_ar": "محتاج أقصّر الحاشية.",
+   "rel": "edge (طرف) · border (حدود)"
+  },
+  {
+   "w": "sleeve",
+   "ipa": "/sliːv/",
+   "pron": "سليف",
+   "pos": "noun",
+   "ar": "كُم",
+   "ex": "He rolled up his sleeves and started cooking.",
+   "ex_ar": "شمّر كمّه وبدأ يطبخ.",
+   "use": "sleeve = الجزء اللي بيغطي الدراع. وكمان غلاف الأسطوانة.",
+   "ex2": "The shirt has short sleeves.",
+   "ex2_ar": "القميص له كمام قصيرة.",
+   "rel": "arm (دراع) · cuff (طرف الكم)"
+  },
+  {
+   "w": "collar",
+   "ipa": "/ˈkɒlə/",
+   "pron": "كولَر",
+   "pos": "noun",
+   "ar": "ياقة",
+   "ex": "His collar was turned up against the wind.",
+   "ex_ar": "ياقته كانت مرفوعة ضد الريح.",
+   "use": "collar = الجزء حوالين الرقبة في القميص. وكمان طوق حيوان.",
+   "ex2": "The dog wore a red collar.",
+   "ex2_ar": "الكلب كان لابس طوق أحمر.",
+   "rel": "neckband (حاشية الرقبة) · neckline (فتحة)"
+  },
+  {
+   "w": "cuff",
+   "ipa": "/kʌf/",
+   "pron": "كاف",
+   "pos": "noun",
+   "ar": "طرف الكم",
+   "ex": "There was a stain on his shirt cuff.",
+   "ex_ar": "كان فيه بقعة على طرف كم قميصه.",
+   "use": "cuff = حاشية الكم عند المعصم. وكمان: بنطلون مثني.",
+   "ex2": "He wore cufflinks on his cuffs.",
+   "ex2_ar": "لبس أزرار كم على أطراف كمامه.",
+   "rel": "sleeve end (نهاية كم)"
+  },
+  {
+   "w": "zip",
+   "ipa": "/zɪp/",
+   "pron": "زيب",
+   "pos": "noun",
+   "ar": "سحّاب",
+   "ex": "The zip on my bag is stuck.",
+   "ex_ar": "سحاب الشنطة عالق.",
+   "use": "zip = سحاب بيقفل الهدوم. وكفعل: zip up.",
+   "ex2": "She zipped up her coat.",
+   "ex2_ar": "قفلت سحاب معطفها.",
+   "rel": "zipper (سوستة) · fastener (مشبك)"
+  },
+  {
+   "w": "lace",
+   "ipa": "/leɪs/",
+   "pron": "ليس",
+   "pos": "noun",
+   "ar": "دانتيل",
+   "ex": "The dress was trimmed with white lace.",
+   "ex_ar": "الفستان كان مزين بدانتيل أبيض.",
+   "use": "lace = قماش مثقوب رقيق. وكمان رباط الجزمة.",
+   "ex2": "Tie your laces before you run.",
+   "ex2_ar": "اربط رباط جزمتك قبل ما تجري.",
+   "rel": "ribbon (شريط) · string (خيط)"
+  },
+  {
+   "w": "velvet",
+   "ipa": "/ˈvelvɪt/",
+   "pron": "ڤيلڤِت",
+   "pos": "noun",
+   "ar": "قطيفة",
+   "ex": "The sofa is covered in blue velvet.",
+   "ex_ar": "الكنبة مغطاة بقطيفة زرقا.",
+   "use": "velvet = قماش ناعم أوي وله وبر.",
+   "ex2": "She wore a black velvet dress.",
+   "ex2_ar": "لبست فستان قطيفة أسود.",
+   "rel": "silk (حرير) · satin (ساتان)"
+  },
+  {
+   "w": "silk",
+   "ipa": "/sɪlk/",
+   "pron": "سيلك",
+   "pos": "noun",
+   "ar": "حرير",
+   "ex": "The scarf is made of pure silk.",
+   "ex_ar": "الإيشارب مصنوع من حرير خالص.",
+   "use": "silk = قماش ناعم من خيوط دودة القز.",
+   "ex2": "Silk feels cool on the skin.",
+   "ex2_ar": "الحرير بيبقى بارد على الجلد.",
+   "rel": "satin (ساتان) · fabric (قماش)"
+  },
+  {
+   "w": "linen",
+   "ipa": "/ˈlɪnɪn/",
+   "pron": "لينِن",
+   "pos": "noun",
+   "ar": "كتان",
+   "ex": "Linen shirts are perfect for summer.",
+   "ex_ar": "قمصان الكتان مناسبة للصيف.",
+   "use": "linen = قماش من نبات الكتان. وكمان مفارش السرير.",
+   "ex2": "The hotel changes the linen every day.",
+   "ex2_ar": "الفندق بيغير المفارش كل يوم.",
+   "rel": "cotton (قطن) · flax (كتان)"
+  },
+  {
+   "w": "denim",
+   "ipa": "/ˈdenɪm/",
+   "pron": "دينِم",
+   "pos": "noun",
+   "ar": "قماش الجينز",
+   "ex": "He wore a denim jacket.",
+   "ex_ar": "لبس جاكيت جينز.",
+   "use": "denim = قماش قطني متين بيتعمل منه الجينز.",
+   "ex2": "Denim never goes out of fashion.",
+   "ex2_ar": "الجينز عمره ما بيخرج من الموضة.",
+   "rel": "jeans (جينز) · cotton (قطن)"
+  },
+  {
+   "w": "fabric",
+   "ipa": "/ˈfæbrɪk/",
+   "pron": "فابرِك",
+   "pos": "noun",
+   "ar": "قماش",
+   "ex": "The fabric is soft and light.",
+   "ex_ar": "القماش ناعم وخفيف.",
+   "use": "fabric = أي قماش. وكمان بنية المجتمع: the fabric of society.",
+   "ex2": "Crime damages the fabric of society.",
+   "ex2_ar": "الجريمة بتضر بنية المجتمع.",
+   "rel": "cloth (قماش) · textile (نسيج)"
+  },
+  {
+   "w": "stripe",
+   "ipa": "/straɪp/",
+   "pron": "ستْرايپ",
+   "pos": "noun",
+   "ar": "خط عريض",
+   "ex": "He wore a shirt with blue stripes.",
+   "ex_ar": "لبس قميص بخطوط زرقا.",
+   "use": "stripe = خط ملون عريض. والصفة: striped.",
+   "ex2": "The zebra has black and white stripes.",
+   "ex2_ar": "الحمار الوحشي له خطوط سودا وبيضا.",
+   "rel": "line (خط) · band (شريط)"
+  },
+  {
+   "w": "plain",
+   "ipa": "/pleɪn/",
+   "pron": "پلين",
+   "pos": "adjective",
+   "ar": "سادة",
+   "ex": "She prefers plain clothes without patterns.",
+   "ex_ar": "بتفضل هدوم سادة من غير نقوش.",
+   "use": "plain = من غير زخرفة. وكمان: واضح، وكاسم: سهل.",
+   "ex2": "Let me be plain with you.",
+   "ex2_ar": "خليني أكون واضح معاك.",
+   "rel": "simple (بسيط) · clear (واضح)",
+   "ant": "fancy (مزخرف)"
+  },
+  {
+   "w": "checked",
+   "ipa": "/tʃekt/",
+   "pron": "تشيكت",
+   "pos": "adjective",
+   "ar": "مربعات",
+   "ex": "He wore a checked shirt.",
+   "ex_ar": "لبس قميص مربعات.",
+   "use": "checked = فيه مربعات. غير checked بمعنى اتفحص.",
+   "ex2": "The checked tablecloth was red and white.",
+   "ex2_ar": "مفرش المربعات كان أحمر وأبيض.",
+   "rel": "chequered (مربعات) · tartan (تارتان)"
+  },
+  {
+   "w": "baggy",
+   "ipa": "/ˈbæɡi/",
+   "pron": "باجي",
+   "pos": "adjective",
+   "ar": "واسع",
+   "ex": "He likes baggy jeans.",
+   "ex_ar": "بيحب جينز واسع.",
+   "use": "baggy = واسع ومش على الجسم.",
+   "ex2": "A baggy sweater hid her figure.",
+   "ex2_ar": "بلوفر واسع أخفى جسمها.",
+   "rel": "loose (واسع) · roomy (فسيح)",
+   "ant": "tight (ضيق)"
+  },
+  {
+   "w": "loose",
+   "ipa": "/luːs/",
+   "pron": "لوس",
+   "pos": "adjective",
+   "ar": "فضفاض",
+   "ex": "Wear loose clothes in hot weather.",
+   "ex_ar": "البس هدوم فضفاضة في الجو الحر.",
+   "use": "loose = مش ضيق أو مش مثبت. وبتنطق لوس مش لوز.",
+   "ex2": "A loose button fell off.",
+   "ex2_ar": "زرار سايب وقع.",
+   "rel": "baggy (واسع) · free (حر)",
+   "ant": "tight (ضيق)"
+  }
+ ],
+ "grammar": {
+  "title": "Adjective order and participle adjectives",
+  "ar": "لما نستخدم أكتر من صفة قبل الاسم بنرتبهم: الرأي (lovely) ثم الحجم (small) ثم العمر (old) ثم الشكل (round) ثم اللون (red) ثم الأصل (Italian) ثم المادة (silk) ثم الغرض: a lovely old red silk dress. وكمان صفات الـ -ed والـ -ing: -ing بتوصف الشيء (a fascinating design)، و-ed بتوصف الشعور (I was fascinated). قارن: The sale was exciting, so shoppers were excited.",
+  "examples": [
+   [
+    "She wore a lovely long red silk dress.",
+    "لبست فستان حرير أحمر طويل جميل."
+   ],
+   [
+    "He bought a small old leather bag.",
+    "اشترى شنطة جلد قديمة صغيرة."
+   ],
+   [
+    "The new collection is fascinating.",
+    "المجموعة الجديدة مذهلة."
+   ],
+   [
+    "I was fascinated by the design.",
+    "اتبهرت بالتصميم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I'm looking for a lovely long red silk dress.",
+   "ar": "بدور على فستان حرير أحمر طويل جميل."
+  },
+  {
+   "spk": "B",
+   "text": "This boutique has a fascinating collection.",
+   "ar": "البوتيك ده عنده مجموعة مذهلة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the fabric soft or rough?",
+   "ar": "القماش ناعم ولا خشن؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's smooth silk with a plain collar and no stripes.",
+   "ar": "حرير أملس بياقة سادة ومن غير خطوط."
+  },
+  {
+   "spk": "A",
+   "text": "I'm worried the sleeve is too tight.",
+   "ar": "قلقان إن الكم ضيق."
+  },
+  {
+   "spk": "B",
+   "text": "The tailor can alter the seam and the hem.",
+   "ar": "الخياط يقدر يعدل الدرزة والحاشية."
+  },
+  {
+   "spk": "A",
+   "text": "I'm really pleased with the elegant style.",
+   "ar": "أنا مبسوط جداً بالأسلوب الأنيق."
+  },
+  {
+   "spk": "B",
+   "text": "Then it's an exciting purchase!",
+   "ar": "يبقى ده شراء مثير!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She wore a ___ dress.",
+   "options": [
+    "lovely long red silk",
+    "silk red long lovely",
+    "red lovely silk long",
+    "long silk lovely red"
+   ],
+   "answer": 0,
+   "why": "الترتيب: الرأي ثم الحجم ثم اللون ثم المادة."
+  },
+  {
+   "type": "mcq",
+   "q": "The film was so ___ that I fell asleep.",
+   "options": [
+    "boring",
+    "bored",
+    "bore",
+    "bores"
+   ],
+   "answer": 0,
+   "why": "-ing تصف الشيء."
+  },
+  {
+   "type": "mcq",
+   "q": "I was ___ by the beautiful design.",
+   "options": [
+    "fascinated",
+    "fascinating",
+    "fascinate",
+    "fascination"
+   ],
+   "answer": 0,
+   "why": "-ed تصف شعورك."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who makes or alters clothes?",
+   "options": [
+    "tailor",
+    "collar",
+    "wardrobe",
+    "fabric"
+   ],
+   "answer": 0,
+   "why": "tailor = خياط."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means not formal?",
+   "options": [
+    "casual",
+    "elegant",
+    "sleek",
+    "plain"
+   ],
+   "answer": 0,
+   "why": "casual = غير رسمي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tailor\" mean?",
+   "options": [
+    "كُم",
+    "خياط",
+    "حاشية",
+    "درزة"
+   ],
+   "answer": 1,
+   "why": "tailor = خياط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lace\" mean?",
+   "options": [
+    "قطيفة",
+    "حرير",
+    "كتان",
+    "دانتيل"
+   ],
+   "answer": 3,
+   "why": "lace = دانتيل"
+  },
+  {
+   "type": "fill",
+   "q": "Each ___ is checked before it leaves the factory.",
+   "answers": [
+    "garment"
+   ],
+   "why": "الكلمة المناسبة هنا: garment (قطعة ملابس)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ on my trousers has come apart.",
+   "answers": [
+    "seam"
+   ],
+   "why": "الكلمة المناسبة هنا: seam (درزة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of her dress was too long.",
+   "answers": [
+    "hem"
+   ],
+   "why": "الكلمة المناسبة هنا: hem (حاشية)"
+  },
+  {
+   "type": "fill",
+   "q": "He wore a ___ jacket.",
+   "answers": [
+    "denim"
+   ],
+   "why": "الكلمة المناسبة هنا: denim (قماش الجينز)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"outfit\" mean?",
+   "options": [
+    "كتان",
+    "سحّاب",
+    "حاشية",
+    "طقم ملابس"
+   ],
+   "answer": 3,
+   "why": "outfit = طقم ملابس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"collar\" mean?",
+   "options": [
+    "ياقة",
+    "دانتيل",
+    "قماش الجينز",
+    "مربعات"
+   ],
+   "answer": 0,
+   "why": "collar = ياقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"silk\" mean?",
+   "options": [
+    "حرير",
+    "خياط",
+    "قماش",
+    "واسع"
+   ],
+   "answer": 0,
+   "why": "silk = حرير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stripe\" mean?",
+   "options": [
+    "خياط",
+    "خط عريض",
+    "ياقة",
+    "واسع"
+   ],
+   "answer": 1,
+   "why": "stripe = خط عريض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loose\" mean?",
+   "options": [
+    "خياط",
+    "فضفاض",
+    "ياقة",
+    "قطيفة"
+   ],
+   "answer": 1,
+   "why": "loose = فضفاض"
+  }
+ ]
+}

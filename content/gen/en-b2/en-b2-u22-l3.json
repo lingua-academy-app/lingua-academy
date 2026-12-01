@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u22-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 22,
+ "unit_title": "Fashion and language",
+ "order": 3,
+ "title": "Language and communication: reported speech",
+ "goal": "Talk about languages, accents, writing and punctuation, and report what people said.",
+ "explain_ar": "الدرس ده عن اللغة والتواصل: accent, dialect, slang, proverb, idiom, cliche, jargon, interpreter, bilingual, fluent, pronunciation, syllable, intonation, grammar, spelling, punctuation, comma, hyphen, paragraph, vocabulary. وفي القواعد: الكلام المنقول reported speech للجمل والأسئلة.",
+ "vocab": [
+  {
+   "w": "accent",
+   "ipa": "/ˈæksent/",
+   "pron": "أكسنت",
+   "pos": "noun",
+   "ar": "لكنة",
+   "ex": "She has a strong Scottish accent.",
+   "ex_ar": "عندها لكنة اسكتلندية قوية.",
+   "use": "accent = طريقة النطق الخاصة بمنطقة أو بلد.",
+   "ex2": "I can't place his accent.",
+   "ex2_ar": "مش عارف أحدد لكنته.",
+   "rel": "dialect (لهجة) · pronunciation (نطق)"
+  },
+  {
+   "w": "dialect",
+   "ipa": "/ˈdaɪəlekt/",
+   "pron": "دايالِكت",
+   "pos": "noun",
+   "ar": "لهجة",
+   "ex": "Egyptian is a dialect of Arabic.",
+   "ex_ar": "المصري لهجة من العربية.",
+   "use": "dialect = شكل من اللغة في منطقة معينة بكلمات وقواعد مختلفة.",
+   "ex2": "They speak a local dialect.",
+   "ex2_ar": "بيتكلموا لهجة محلية.",
+   "rel": "accent (لكنة) · variety (نوع)"
+  },
+  {
+   "w": "slang",
+   "ipa": "/slæŋ/",
+   "pron": "سلانج",
+   "pos": "noun",
+   "ar": "عامية",
+   "ex": "Teenagers use a lot of slang.",
+   "ex_ar": "المراهقين بيستخدموا عامية كتير.",
+   "use": "slang = كلمات غير رسمية بتتغير بسرعة.",
+   "ex2": "I don't understand this slang.",
+   "ex2_ar": "مش فاهم العامية دي.",
+   "rel": "colloquial (عامي) · informal (غير رسمي)",
+   "ant": "formal (رسمي)"
+  },
+  {
+   "w": "proverb",
+   "ipa": "/ˈprɒvɜːb/",
+   "pron": "پروڤيرب",
+   "pos": "noun",
+   "ar": "مثل",
+   "ex": "There is a proverb about patience.",
+   "ex_ar": "فيه مثل عن الصبر.",
+   "use": "proverb = جملة قصيرة معروفة فيها حكمة.",
+   "ex2": "An old proverb says, look before you leap.",
+   "ex2_ar": "مثل قديم بيقول، فكر قبل ما تقفز.",
+   "rel": "saying (قول) · motto (شعار)"
+  },
+  {
+   "w": "idiom",
+   "ipa": "/ˈɪdiəm/",
+   "pron": "إيديَم",
+   "pos": "noun",
+   "ar": "تعبير اصطلاحي",
+   "ex": "\"Break the ice\" is an idiom.",
+   "ex_ar": "\"Break the ice\" تعبير اصطلاحي.",
+   "use": "idiom = تعبير معناه مش من معنى كلماته.",
+   "ex2": "Learn one idiom every day.",
+   "ex2_ar": "اتعلم تعبير اصطلاحي كل يوم.",
+   "rel": "expression (تعبير) · phrase (عبارة)"
+  },
+  {
+   "w": "cliche",
+   "ipa": "/ˈkliːʃeɪ/",
+   "pron": "كليشيه",
+   "pos": "noun",
+   "ar": "عبارة مبتذلة",
+   "ex": "\"Time heals all wounds\" is a cliche.",
+   "ex_ar": "\"الوقت بيشفي\" عبارة مبتذلة.",
+   "use": "cliche = عبارة اتقالت كتير وفقدت قوتها.",
+   "ex2": "Avoid cliches in your essay.",
+   "ex2_ar": "ابعد عن الكليشيهات في المقال.",
+   "rel": "stereotype (قالب) · platitude (عبارة مستهلكة)"
+  },
+  {
+   "w": "jargon",
+   "ipa": "/ˈdʒɑːɡən/",
+   "pron": "جارجن",
+   "pos": "noun",
+   "ar": "مصطلحات تخصصية",
+   "ex": "The report was full of technical jargon.",
+   "ex_ar": "التقرير كان مليان مصطلحات تقنية.",
+   "use": "jargon = كلمات خاصة بمجال والناس برا بتستصعبها.",
+   "ex2": "Please avoid jargon.",
+   "ex2_ar": "من فضلك تجنب المصطلحات الصعبة.",
+   "rel": "terminology (مصطلحات)"
+  },
+  {
+   "w": "interpreter",
+   "ipa": "/ɪnˈtɜːprɪtə/",
+   "pron": "إنتربريتر",
+   "pos": "noun",
+   "ar": "مترجم فوري",
+   "ex": "The interpreter helped at the meeting.",
+   "ex_ar": "المترجم الفوري ساعد في الاجتماع.",
+   "use": "interpreter = بيترجم شفهي. translator بيترجم مكتوب.",
+   "ex2": "We hired an interpreter.",
+   "ex2_ar": "وظفنا مترجم فوري.",
+   "rel": "translator (مترجم)"
+  },
+  {
+   "w": "bilingual",
+   "ipa": "/baɪˈlɪŋɡwəl/",
+   "pron": "بايلينجوال",
+   "pos": "adjective",
+   "ar": "ثنائي اللغة",
+   "ex": "She is bilingual in Arabic and English.",
+   "ex_ar": "هي بتتكلم العربي والإنجليزي بطلاقة.",
+   "use": "bilingual = بيتكلم لغتين.",
+   "ex2": "It's a bilingual school.",
+   "ex2_ar": "دي مدرسة ثنائية اللغة.",
+   "rel": "multilingual (متعدد اللغات)",
+   "ant": "monolingual (أحادي)"
+  },
+  {
+   "w": "fluent",
+   "ipa": "/ˈfluːənt/",
+   "pron": "فلوَنت",
+   "pos": "adjective",
+   "ar": "طليق اللغة",
+   "ex": "He is fluent in French.",
+   "ex_ar": "هو بيتكلم فرنسي بطلاقة.",
+   "use": "fluent = بيتكلم بسهولة ومن غير توقف.",
+   "ex2": "She gave a fluent speech.",
+   "ex2_ar": "ألقت خطاب سلس.",
+   "rel": "articulate (فصيح) · smooth (سلس)",
+   "ant": "hesitant (متردد)"
+  },
+  {
+   "w": "pronunciation",
+   "ipa": "/prəˌnʌnsiˈeɪʃn/",
+   "pron": "برونانسيإيشن",
+   "pos": "noun",
+   "ar": "نطق",
+   "ex": "Her pronunciation is very clear.",
+   "ex_ar": "نطقها واضح جداً.",
+   "use": "pronunciation = طريقة نطق الكلمة. الفعل: pronounce.",
+   "ex2": "Check the pronunciation in a dictionary.",
+   "ex2_ar": "راجع النطق في القاموس.",
+   "rel": "accent (لكنة) · articulation (نطق)"
+  },
+  {
+   "w": "syllable",
+   "ipa": "/ˈsɪləbl/",
+   "pron": "سيلابل",
+   "pos": "noun",
+   "ar": "مقطع صوتي",
+   "ex": "\"Banana\" has three syllables.",
+   "ex_ar": "\"Banana\" فيها تلات مقاطع.",
+   "use": "syllable = جزء من الكلمة بينطق دفعة واحدة.",
+   "ex2": "Stress the first syllable.",
+   "ex2_ar": "شدد على المقطع الأول.",
+   "rel": "beat (نبرة) · sound (صوت)"
+  },
+  {
+   "w": "intonation",
+   "ipa": "/ˌɪntəˈneɪʃn/",
+   "pron": "إنتونيشن",
+   "pos": "noun",
+   "ar": "نغمة الصوت",
+   "ex": "Rising intonation shows a question.",
+   "ex_ar": "نغمة الصوت الصاعدة بتدل على سؤال.",
+   "use": "intonation = ارتفاع وانخفاض الصوت وانت بتتكلم.",
+   "ex2": "Her intonation sounded friendly.",
+   "ex2_ar": "نغمة صوتها كانت ودودة.",
+   "rel": "tone (نبرة) · pitch (درجة)"
+  },
+  {
+   "w": "grammar",
+   "ipa": "/ˈɡræmə/",
+   "pron": "جرامَر",
+   "pos": "noun",
+   "ar": "قواعد",
+   "ex": "English grammar can be tricky.",
+   "ex_ar": "قواعد الإنجليزي ممكن تبقى صعبة.",
+   "use": "grammar = قواعد تركيب الجمل.",
+   "ex2": "Her grammar is excellent.",
+   "ex2_ar": "قواعدها ممتازة.",
+   "rel": "syntax (تركيب) · rules (قواعد)"
+  },
+  {
+   "w": "spelling",
+   "ipa": "/ˈspelɪŋ/",
+   "pron": "سبيلينج",
+   "pos": "noun",
+   "ar": "تهجئة",
+   "ex": "His spelling is poor.",
+   "ex_ar": "تهجئته ضعيفة.",
+   "use": "spelling = ترتيب حروف الكلمة. الفعل: spell.",
+   "ex2": "Check your spelling before you send it.",
+   "ex2_ar": "راجع التهجئة قبل ما تبعت.",
+   "rel": "orthography (إملاء)"
+  },
+  {
+   "w": "punctuation",
+   "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+   "pron": "بانكتشويإيشن",
+   "pos": "noun",
+   "ar": "علامات الترقيم",
+   "ex": "Good punctuation makes writing clear.",
+   "ex_ar": "الترقيم الجيد بيخلي الكتابة واضحة.",
+   "use": "punctuation = النقط والفواصل وعلامات السؤال.",
+   "ex2": "Add punctuation to the sentence.",
+   "ex2_ar": "ضيف علامات ترقيم للجملة.",
+   "rel": "comma (فاصلة) · full stop (نقطة)"
+  },
+  {
+   "w": "comma",
+   "ipa": "/ˈkɒmə/",
+   "pron": "كوما",
+   "pos": "noun",
+   "ar": "فاصلة",
+   "ex": "Put a comma after the first word.",
+   "ex_ar": "حط فاصلة بعد الكلمة الأولى.",
+   "use": "comma = علامة , بتفصل بين أجزاء الجملة.",
+   "ex2": "He forgot the comma.",
+   "ex2_ar": "نسي الفاصلة.",
+   "rel": "full stop (نقطة) · semicolon (فاصلة منقوطة)"
+  },
+  {
+   "w": "hyphen",
+   "ipa": "/ˈhaɪfn/",
+   "pron": "هايفن",
+   "pos": "noun",
+   "ar": "واصلة",
+   "ex": "Use a hyphen in well-known.",
+   "ex_ar": "استخدم واصلة في well-known.",
+   "use": "hyphen = علامة - بتوصل كلمتين.",
+   "ex2": "The hyphen joins the two words.",
+   "ex2_ar": "الواصلة بتوصل الكلمتين.",
+   "rel": "dash (شرطة)"
+  },
+  {
+   "w": "paragraph",
+   "ipa": "/ˈpærəɡrɑːf/",
+   "pron": "پاراجراف",
+   "pos": "noun",
+   "ar": "فقرة",
+   "ex": "Write a paragraph about your family.",
+   "ex_ar": "اكتب فقرة عن عيلتك.",
+   "use": "paragraph = جزء من نص بيتكلم عن فكرة.",
+   "ex2": "The first paragraph is the introduction.",
+   "ex2_ar": "الفقرة الأولى هي المقدمة.",
+   "rel": "section (قسم) · passage (مقطع)"
+  },
+  {
+   "w": "vocabulary",
+   "ipa": "/vəˈkæbjələri/",
+   "pron": "ڤوكابيولَري",
+   "pos": "noun",
+   "ar": "مفردات",
+   "ex": "Reading improves your vocabulary.",
+   "ex_ar": "القراءة بتحسن مفرداتك.",
+   "use": "vocabulary = الكلمات اللي بتعرفها.",
+   "ex2": "Learn ten new vocabulary items a day.",
+   "ex2_ar": "اتعلم عشر كلمات جديدة في اليوم.",
+   "rel": "words (كلمات) · lexicon (معجم)"
+  }
+ ],
+ "grammar": {
+  "title": "Reported speech: statements and questions",
+  "ar": "في الـ reported speech بنرجع الزمن خطوة للخلف: present simple تبقى past simple، و will تبقى would، و can تبقى could. والضمائر وظروف الزمان بتتغير: today تبقى that day، tomorrow تبقى the next day. الأسئلة بتبقى جملة خبرية من غير do/did: She asked where I came from. وأسئلة yes/no بنستخدم if أو whether.",
+  "examples": [
+   [
+    "He said, I am fluent in French. He said he was fluent in French.",
+    "قال إنه بيتكلم فرنسي بطلاقة."
+   ],
+   [
+    "She said, I will translate it. She said she would translate it.",
+    "قالت إنها هتترجمه."
+   ],
+   [
+    "She asked, Where do you come from? She asked where I came from.",
+    "سألت أنا منين."
+   ],
+   [
+    "He asked, Do you speak Arabic? He asked if I spoke Arabic.",
+    "سأل لو بتكلم عربي."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The teacher said that my pronunciation was improving.",
+   "ar": "المدرس قال إن نطقي بيتحسن."
+  },
+  {
+   "spk": "B",
+   "text": "Did she say anything about your grammar?",
+   "ar": "قالت حاجة عن قواعدك؟"
+  },
+  {
+   "spk": "A",
+   "text": "She asked me if I knew the difference between a comma and a hyphen.",
+   "ar": "سألتني لو كنت أعرف الفرق بين الفاصلة والواصلة."
+  },
+  {
+   "spk": "B",
+   "text": "And did you?",
+   "ar": "وانت كنت تعرف؟"
+  },
+  {
+   "spk": "A",
+   "text": "I told her I would check my punctuation more carefully.",
+   "ar": "قلتلها إني هراجع الترقيم بتاعي بعناية أكتر."
+  },
+  {
+   "spk": "B",
+   "text": "She said you were bilingual, didn't she?",
+   "ar": "هي قالت إنك ثنائي اللغة، مش كده؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, she asked whether I could be an interpreter one day.",
+   "ar": "أيوه، سألت لو ممكن أبقى مترجم فوري يوم."
+  },
+  {
+   "spk": "B",
+   "text": "She also said your vocabulary was excellent.",
+   "ar": "وقالت كمان إن مفرداتك ممتازة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He said, I am tired. He said he ___ tired.",
+   "options": [
+    "was",
+    "is",
+    "will be",
+    "has been"
+   ],
+   "answer": 0,
+   "why": "present تبقى past."
+  },
+  {
+   "type": "mcq",
+   "q": "She said, I will call. She said she ___ call.",
+   "options": [
+    "would",
+    "will",
+    "can",
+    "did"
+   ],
+   "answer": 0,
+   "why": "will تبقى would."
+  },
+  {
+   "type": "mcq",
+   "q": "He asked, Where do you live? He asked where I ___.",
+   "options": [
+    "lived",
+    "did live",
+    "do live",
+    "live you"
+   ],
+   "answer": 0,
+   "why": "من غير do، والزمن للخلف."
+  },
+  {
+   "type": "mcq",
+   "q": "She asked, Do you like tea? She asked ___ I liked tea.",
+   "options": [
+    "if",
+    "that",
+    "what",
+    "which"
+   ],
+   "answer": 0,
+   "why": "yes/no تبقى if."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means someone who speaks two languages?",
+   "options": [
+    "bilingual",
+    "fluent",
+    "formal",
+    "casual"
+   ],
+   "answer": 0,
+   "why": "bilingual = ثنائي اللغة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slang\" mean?",
+   "options": [
+    "عبارة مبتذلة",
+    "عامية",
+    "تعبير اصطلاحي",
+    "مثل"
+   ],
+   "answer": 1,
+   "why": "slang = عامية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fluent\" mean?",
+   "options": [
+    "نطق",
+    "مقطع صوتي",
+    "نغمة الصوت",
+    "طليق اللغة"
+   ],
+   "answer": 3,
+   "why": "fluent = طليق اللغة"
+  },
+  {
+   "type": "fill",
+   "q": "She has a strong Scottish ___.",
+   "answers": [
+    "accent"
+   ],
+   "why": "الكلمة المناسبة هنا: accent (لكنة)"
+  },
+  {
+   "type": "fill",
+   "q": "There is a ___ about patience.",
+   "answers": [
+    "proverb"
+   ],
+   "why": "الكلمة المناسبة هنا: proverb (مثل)"
+  },
+  {
+   "type": "fill",
+   "q": "\"Break the ice\" is an ___.",
+   "answers": [
+    "idiom"
+   ],
+   "why": "الكلمة المناسبة هنا: idiom (تعبير اصطلاحي)"
+  },
+  {
+   "type": "fill",
+   "q": "English ___ can be tricky.",
+   "answers": [
+    "grammar"
+   ],
+   "why": "الكلمة المناسبة هنا: grammar (قواعد)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"dialect\" mean?",
+   "options": [
+    "نغمة الصوت",
+    "ثنائي اللغة",
+    "تعبير اصطلاحي",
+    "لهجة"
+   ],
+   "answer": 3,
+   "why": "dialect = لهجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"jargon\" mean?",
+   "options": [
+    "مصطلحات تخصصية",
+    "طليق اللغة",
+    "قواعد",
+    "واصلة"
+   ],
+   "answer": 0,
+   "why": "jargon = مصطلحات تخصصية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"syllable\" mean?",
+   "options": [
+    "مقطع صوتي",
+    "عامية",
+    "تهجئة",
+    "فقرة"
+   ],
+   "answer": 0,
+   "why": "syllable = مقطع صوتي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"punctuation\" mean?",
+   "options": [
+    "عامية",
+    "علامات الترقيم",
+    "مصطلحات تخصصية",
+    "فقرة"
+   ],
+   "answer": 1,
+   "why": "punctuation = علامات الترقيم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vocabulary\" mean?",
+   "options": [
+    "عامية",
+    "مفردات",
+    "مصطلحات تخصصية",
+    "نطق"
+   ],
+   "answer": 1,
+   "why": "vocabulary = مفردات"
+  }
+ ]
+}
