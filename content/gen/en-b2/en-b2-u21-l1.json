@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u21-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 21,
+ "unit_title": "Animals and nature",
+ "order": 1,
+ "title": "Wild animals: comparative correlatives",
+ "goal": "Talk about animals, their bodies and habits, and show how one change leads to another.",
+ "explain_ar": "الوحدة الجديدة عن الحيوانات والطبيعة: mammal, reptile, amphibian, insect, swarm, herd, flock, hive, burrow, cage, migrate, hibernate, hatch, graze, roam, zoo, poach, ivory, tusk, feather, beak, claw, paw, hoof, mane, whale, dolphin. وفي القواعد: the + comparative ... the + comparative.",
+ "vocab": [
+  {
+   "w": "mammal",
+   "ipa": "/ˈmæml/",
+   "pron": "مامل",
+   "pos": "noun",
+   "ar": "ثديي",
+   "ex": "A whale is a mammal, not a fish.",
+   "ex_ar": "الحوت ثديي مش سمكة.",
+   "use": "mammal = حيوان بيرضّع صغاره ودمه دافي.",
+   "ex2": "Bats are the only flying mammals.",
+   "ex2_ar": "الخفافيش هي الثدييات الوحيدة اللي بتطير.",
+   "rel": "animal (حيوان) · vertebrate (فقاري)"
+  },
+  {
+   "w": "reptile",
+   "ipa": "/ˈreptaɪl/",
+   "pron": "رِپتايل",
+   "pos": "noun",
+   "ar": "زاحف",
+   "ex": "Snakes and lizards are reptiles.",
+   "ex_ar": "التعابين والسحالي زواحف.",
+   "use": "reptile = حيوان دمه بارد وجلده حرشفي.",
+   "ex2": "The reptile house at the zoo is always warm.",
+   "ex2_ar": "بيت الزواحف في الحديقة دايماً دافي.",
+   "rel": "lizard (سحلية) · snake (تعبان)"
+  },
+  {
+   "w": "amphibian",
+   "ipa": "/æmˈfɪbiən/",
+   "pron": "أمفِبيَن",
+   "pos": "noun",
+   "ar": "برمائي",
+   "ex": "Frogs are amphibians that live on land and in water.",
+   "ex_ar": "الضفادع برمائيات بتعيش في البر والميه.",
+   "use": "amphibian = حيوان بيعيش في البر والميه.",
+   "ex2": "Many amphibians are sensitive to pollution.",
+   "ex2_ar": "برمائيات كتير حساسة للتلوث.",
+   "rel": "frog (ضفدع) · newt (سمندل)"
+  },
+  {
+   "w": "insect",
+   "ipa": "/ˈɪnsekt/",
+   "pron": "إنسِكت",
+   "pos": "noun",
+   "ar": "حشرة",
+   "ex": "An insect landed on my arm.",
+   "ex_ar": "حشرة وقعت على دراعي.",
+   "use": "insect = حيوان صغير ليه ست رجلين.",
+   "ex2": "Bees are useful insects.",
+   "ex2_ar": "النحل حشرات مفيدة.",
+   "rel": "bug (حشرة) · pest (آفة)"
+  },
+  {
+   "w": "swarm",
+   "ipa": "/swɔːm/",
+   "pron": "سوورم",
+   "pos": "noun",
+   "ar": "سرب حشرات",
+   "ex": "A swarm of bees flew over the garden.",
+   "ex_ar": "سرب نحل طار فوق الجنينة.",
+   "use": "swarm = مجموعة كبيرة من الحشرات. وكفعل: swarm = يتجمع بأعداد كبيرة.",
+   "ex2": "Tourists swarmed the beach in July.",
+   "ex2_ar": "السياح تجمعوا بأعداد كبيرة على الشاطئ في يوليو.",
+   "rel": "crowd (زحمة) · cloud (سحابة)"
+  },
+  {
+   "w": "herd",
+   "ipa": "/hɜːd/",
+   "pron": "هيرد",
+   "pos": "noun",
+   "ar": "قطيع",
+   "ex": "A herd of elephants crossed the river.",
+   "ex_ar": "قطيع فيلة عدّى النهر.",
+   "use": "herd = مجموعة حيوانات كبيرة بتعيش وتتحرك مع بعض. وكفعل: يسوق.",
+   "ex2": "The farmer herded the cattle into the barn.",
+   "ex2_ar": "المزارع ساق الماشية للحظيرة.",
+   "rel": "flock (قطيع طيور) · pack (قطيع ذئاب)"
+  },
+  {
+   "w": "flock",
+   "ipa": "/flɒk/",
+   "pron": "فلوك",
+   "pos": "noun",
+   "ar": "سرب طيور أو قطيع غنم",
+   "ex": "A flock of birds flew south.",
+   "ex_ar": "سرب طيور طار ناحية الجنوب.",
+   "use": "flock = مجموعة طيور أو غنم. وكفعل: flock = يتجمع.",
+   "ex2": "Crowds flocked to the new exhibition.",
+   "ex2_ar": "الجماهير تجمعت على المعرض الجديد.",
+   "rel": "herd (قطيع) · group (مجموعة)"
+  },
+  {
+   "w": "hive",
+   "ipa": "/haɪv/",
+   "pron": "هايڤ",
+   "pos": "noun",
+   "ar": "خلية نحل",
+   "ex": "The beekeeper opened the hive carefully.",
+   "ex_ar": "مربي النحل فتح الخلية بحذر.",
+   "use": "hive = بيت النحل. وكمان مكان مليان نشاط: a hive of activity.",
+   "ex2": "The office was a hive of activity.",
+   "ex2_ar": "المكتب كان خلية نحل.",
+   "rel": "nest (عش) · beehive (خلية)"
+  },
+  {
+   "w": "burrow",
+   "ipa": "/ˈbʌrəʊ/",
+   "pron": "بارو",
+   "pos": "noun",
+   "ar": "جحر",
+   "ex": "The rabbit disappeared into its burrow.",
+   "ex_ar": "الأرنب اختفى في جحره.",
+   "use": "burrow = حفرة تحت الأرض بيعيش فيها حيوان. وكفعل: يحفر.",
+   "ex2": "Moles burrow underground.",
+   "ex2_ar": "الخلد بيحفر تحت الأرض.",
+   "rel": "hole (حفرة) · den (وكر)"
+  },
+  {
+   "w": "cage",
+   "ipa": "/keɪdʒ/",
+   "pron": "كيدج",
+   "pos": "noun",
+   "ar": "قفص",
+   "ex": "The parrot lives in a large cage.",
+   "ex_ar": "الببغاء عايش في قفص كبير.",
+   "use": "cage = مكان محبوس بقضبان للحيوانات.",
+   "ex2": "He opened the cage and the bird flew away.",
+   "ex2_ar": "فتح القفص والعصفور طار.",
+   "rel": "enclosure (سياج) · pen (حظيرة)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "migrate",
+   "ipa": "/maɪˈɡreɪt/",
+   "pron": "مايجرَيت",
+   "pos": "verb",
+   "ar": "يهاجر موسمياً",
+   "ex": "Many birds migrate south in winter.",
+   "ex_ar": "طيور كتير بتهاجر جنوب في الشتا.",
+   "use": "migrate = ينتقل بشكل موسمي لمكان تاني. وللناس: يهاجر.",
+   "ex2": "Workers migrate to the cities to find jobs.",
+   "ex2_ar": "العمال بيهاجروا للمدن يدوروا على شغل.",
+   "rel": "travel (يسافر) · relocate (ينتقل)",
+   "ant": "stay (يفضل)"
+  },
+  {
+   "w": "hibernate",
+   "ipa": "/ˈhaɪbəneɪt/",
+   "pron": "هايبَنيت",
+   "pos": "verb",
+   "ar": "يدخل في سبات شتوي",
+   "ex": "Bears hibernate during the winter.",
+   "ex_ar": "الدببة بتدخل في سبات الشتا.",
+   "use": "hibernate = ينام فترة طويلة في الشتا.",
+   "ex2": "Hedgehogs hibernate from November to March.",
+   "ex2_ar": "القنافذ بتدخل في سبات من نوفمبر لمارس.",
+   "rel": "sleep (ينام) · rest (يرتاح)"
+  },
+  {
+   "w": "hatch",
+   "ipa": "/hætʃ/",
+   "pron": "هاتش",
+   "pos": "verb",
+   "ar": "يفقس",
+   "ex": "The eggs hatch after three weeks.",
+   "ex_ar": "البيض بيفقس بعد تلات أسابيع.",
+   "use": "hatch = يطلع من البيضة. وكاسم: فتحة صغيرة في سقف أو سفينة.",
+   "ex2": "The chicks hatched during the night.",
+   "ex2_ar": "الكتاكيت فقست بالليل.",
+   "rel": "emerge (يظهر) · break out (يخرج)"
+  },
+  {
+   "w": "graze",
+   "ipa": "/ɡreɪz/",
+   "pron": "جريز",
+   "pos": "verb",
+   "ar": "يرعى",
+   "ex": "Cows graze in the field all day.",
+   "ex_ar": "البقر بيرعى في الحقل طول اليوم.",
+   "use": "graze = ياكل عشب. وكمان: يجرح الجلد جرح سطحي.",
+   "ex2": "I grazed my knee when I fell.",
+   "ex2_ar": "جرحت ركبتي جرح سطحي لما وقعت.",
+   "rel": "feed (يأكل) · browse (يرعى)"
+  },
+  {
+   "w": "roam",
+   "ipa": "/rəʊm/",
+   "pron": "روم",
+   "pos": "verb",
+   "ar": "يتجول بحرية",
+   "ex": "Wild horses roam across the plains.",
+   "ex_ar": "الخيول البرية بتتجول عبر السهول.",
+   "use": "roam = يتنقل بحرية من غير هدف محدد.",
+   "ex2": "Teenagers roam the city after school.",
+   "ex2_ar": "المراهقين بيتجولوا في المدينة بعد المدرسة.",
+   "rel": "wander (يتجول) · drift (ينجرف)",
+   "ant": "stay (يفضل)"
+  },
+  {
+   "w": "zoo",
+   "ipa": "/zuː/",
+   "pron": "زو",
+   "pos": "noun",
+   "ar": "حديقة حيوان",
+   "ex": "We took the children to the zoo.",
+   "ex_ar": "خدنا الأطفال لحديقة الحيوان.",
+   "use": "zoo = مكان بيعرض حيوانات للجمهور.",
+   "ex2": "The zoo has a new baby giraffe.",
+   "ex2_ar": "حديقة الحيوان فيها زرافة صغيرة جديدة.",
+   "rel": "safari park (محمية سفاري) · aquarium (حوض أسماك)"
+  },
+  {
+   "w": "poach",
+   "ipa": "/pəʊtʃ/",
+   "pron": "بوتش",
+   "pos": "verb",
+   "ar": "يصطاد بشكل غير قانوني",
+   "ex": "Criminals poach elephants for their ivory.",
+   "ex_ar": "المجرمين بيصطادوا الفيلة بشكل غير قانوني عشان العاج.",
+   "use": "poach = يصطاد حيوانات محمية. وكمان: يسلق برفق.",
+   "ex2": "Poach the eggs for three minutes.",
+   "ex2_ar": "اسلق البيض برفق تلات دقايق.",
+   "rel": "hunt (يصطاد) · steal (يسرق)"
+  },
+  {
+   "w": "ivory",
+   "ipa": "/ˈaɪvəri/",
+   "pron": "آيڤَري",
+   "pos": "noun",
+   "ar": "عاج",
+   "ex": "Trade in ivory is banned in most countries.",
+   "ex_ar": "تجارة العاج ممنوعة في أغلب البلاد.",
+   "use": "ivory = المادة البيضا في أنياب الفيل.",
+   "ex2": "The old chess set was made of ivory.",
+   "ex2_ar": "طقم الشطرنج القديم كان من العاج.",
+   "rel": "tusk (ناب) · bone (عظم)"
+  },
+  {
+   "w": "tusk",
+   "ipa": "/tʌsk/",
+   "pron": "تاسك",
+   "pos": "noun",
+   "ar": "ناب الفيل",
+   "ex": "The elephant raised its long tusk.",
+   "ex_ar": "الفيل رفع نابه الطويل.",
+   "use": "tusk = ناب طويل بيطلع بره الفم.",
+   "ex2": "Walruses also have tusks.",
+   "ex2_ar": "الفظ كمان له أنياب.",
+   "rel": "tooth (سنة) · fang (ناب)"
+  },
+  {
+   "w": "feather",
+   "ipa": "/ˈfeðə/",
+   "pron": "فيذَر",
+   "pos": "noun",
+   "ar": "ريشة",
+   "ex": "She found a blue feather on the path.",
+   "ex_ar": "لقت ريشة زرقا على الطريق.",
+   "use": "feather = الجزء الخفيف اللي بيغطي الطيور.",
+   "ex2": "The pillow is filled with feathers.",
+   "ex2_ar": "المخدة محشية ريش.",
+   "rel": "plume (ريشة كبيرة) · down (زغب)"
+  }
+ ],
+ "grammar": {
+  "title": "Comparative correlatives",
+  "ar": "the + comparative ... the + comparative بنستخدمها لما حاجة بتزيد مع زيادة حاجة تانية. The more we learn about animals, the more we want to protect them. The warmer the weather, the earlier the birds migrate. The fewer the predators, the larger the herd. ولو في as مع شكل comparative بنوصف تغيير تدريجي: It is getting warmer and warmer. As the climate changes, more species disappear. بعد the + comparative بنحط فاعل وفعل في الجملتين.",
+  "examples": [
+   [
+    "The more we learn about animals, the more we want to protect them.",
+    "كل ما نعرف أكتر عن الحيوانات، كل ما نحب نحميها أكتر."
+   ],
+   [
+    "The warmer the weather, the earlier the birds migrate.",
+    "كل ما الجو يبقى أدفى، الطيور بتهاجر بدري أكتر."
+   ],
+   [
+    "The fewer the predators, the larger the herd.",
+    "كل ما المفترسين يقلوا، القطيع يكبر."
+   ],
+   [
+    "The bigger the animal, the longer it lives.",
+    "كل ما الحيوان أكبر، عمره أطول."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The more I read about whales, the more fascinated I am.",
+   "ar": "كل ما أقرأ عن الحيتان، كل ما أنبهر أكتر."
+  },
+  {
+   "spk": "B",
+   "text": "The bigger they are, the more they need to eat.",
+   "ar": "كل ما يبقوا أكبر، كل ما يحتاجوا ياكلوا أكتر."
+  },
+  {
+   "spk": "A",
+   "text": "Did you know birds migrate earlier when it is warmer?",
+   "ar": "عارف إن الطيور بتهاجر بدري لما الجو يدفى؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The warmer the winter, the fewer hibernate.",
+   "ar": "أيوه. كل ما الشتا يدفى، عدد اللي بيدخل في سبات يقل."
+  },
+  {
+   "spk": "A",
+   "text": "At the zoo, the closer you get, the more you see the claws and the beak.",
+   "ar": "في حديقة الحيوان، كل ما تقرب، كل ما تشوف المخالب والمنقار."
+  },
+  {
+   "spk": "B",
+   "text": "The less poaching there is, the safer the elephants will be.",
+   "ar": "كل ما الصيد الجائر يقل، الفيلة هتبقى أكتر أمان."
+  },
+  {
+   "spk": "A",
+   "text": "The sooner we act, the better.",
+   "ar": "كل ما نتحرك أسرع، كان أحسن."
+  },
+  {
+   "spk": "B",
+   "text": "Agreed. Let's join the conservation group.",
+   "ar": "موافق. يلا ننضم لجماعة الحفاظ على الحياة البرية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The ___ the weather, the earlier the birds migrate.",
+   "options": [
+    "warmer",
+    "warm",
+    "warmest",
+    "more warm"
+   ],
+   "answer": 0,
+   "why": "the + comparative: the warmer."
+  },
+  {
+   "type": "mcq",
+   "q": "The more we learn, ___ we care.",
+   "options": [
+    "the more",
+    "more",
+    "the most",
+    "most"
+   ],
+   "answer": 0,
+   "why": "the more ... the more."
+  },
+  {
+   "type": "mcq",
+   "q": "The fewer predators there are, ___ the herd grows.",
+   "options": [
+    "the larger",
+    "larger",
+    "the largest",
+    "more large"
+   ],
+   "answer": 0,
+   "why": "the + comparative: the larger."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to travel to another region with the seasons?",
+   "options": [
+    "migrate",
+    "hatch",
+    "graze",
+    "poach"
+   ],
+   "answer": 0,
+   "why": "migrate = يهاجر موسمياً."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a group of birds flying together?",
+   "options": [
+    "flock",
+    "burrow",
+    "mane",
+    "claw"
+   ],
+   "answer": 0,
+   "why": "flock = سرب طيور."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"amphibian\" mean?",
+   "options": [
+    "قطيع",
+    "برمائي",
+    "سرب حشرات",
+    "حشرة"
+   ],
+   "answer": 1,
+   "why": "amphibian = برمائي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cage\" mean?",
+   "options": [
+    "يهاجر موسمياً",
+    "يدخل في سبات شتوي",
+    "يفقس",
+    "قفص"
+   ],
+   "answer": 3,
+   "why": "cage = قفص"
+  },
+  {
+   "type": "fill",
+   "q": "A whale is a ___, not a fish.",
+   "answers": [
+    "mammal"
+   ],
+   "why": "الكلمة المناسبة هنا: mammal (ثديي)"
+  },
+  {
+   "type": "fill",
+   "q": "An ___ landed on my arm.",
+   "answers": [
+    "insect"
+   ],
+   "why": "الكلمة المناسبة هنا: insect (حشرة)"
+  },
+  {
+   "type": "fill",
+   "q": "The beekeeper opened the ___ carefully.",
+   "answers": [
+    "hive"
+   ],
+   "why": "الكلمة المناسبة هنا: hive (خلية نحل)"
+  },
+  {
+   "type": "fill",
+   "q": "Bears ___ during the winter.",
+   "answers": [
+    "hibernate"
+   ],
+   "why": "الكلمة المناسبة هنا: hibernate (يدخل في سبات شتوي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"reptile\" mean?",
+   "options": [
+    "يفقس",
+    "جحر",
+    "سرب حشرات",
+    "زاحف"
+   ],
+   "answer": 3,
+   "why": "reptile = زاحف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flock\" mean?",
+   "options": [
+    "سرب طيور أو قطيع غنم",
+    "قفص",
+    "يرعى",
+    "عاج"
+   ],
+   "answer": 0,
+   "why": "flock = سرب طيور أو قطيع غنم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hibernate\" mean?",
+   "options": [
+    "يدخل في سبات شتوي",
+    "برمائي",
+    "يتجول بحرية",
+    "ناب الفيل"
+   ],
+   "answer": 0,
+   "why": "hibernate = يدخل في سبات شتوي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"zoo\" mean?",
+   "options": [
+    "برمائي",
+    "حديقة حيوان",
+    "سرب طيور أو قطيع غنم",
+    "ناب الفيل"
+   ],
+   "answer": 1,
+   "why": "zoo = حديقة حيوان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"feather\" mean?",
+   "options": [
+    "برمائي",
+    "ريشة",
+    "سرب طيور أو قطيع غنم",
+    "يهاجر موسمياً"
+   ],
+   "answer": 1,
+   "why": "feather = ريشة"
+  }
+ ]
+}

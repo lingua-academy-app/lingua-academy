@@ -1,0 +1,524 @@
+{
+ "id": "en-b2-u21-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 21,
+ "unit_title": "Animals and nature",
+ "order": 3,
+ "title": "Weather, pets and farms: the future in the past",
+ "goal": "Talk about weather, pets and farm life, and describe plans and expectations that belonged to the past.",
+ "explain_ar": "الدرس ده عن الجو والحيوانات الأليفة والمزرعة: thunder, gale, thaw, fog, rainbow, horizon, sunrise, sunset, twilight, dawn, pet, vet, kennel, leash, obedient, stray, adopt, companion, livestock, cattle, harvest, orchard, vineyard, barn, tractor, pasture, sheep, goat. وفي القواعد: المستقبل في الماضي (was going to / was about to / would).",
+ "vocab": [
+  {
+   "w": "thunder",
+   "ipa": "/ˈθʌndə/",
+   "pron": "ثاندَر",
+   "pos": "noun",
+   "ar": "رعد",
+   "ex": "We heard thunder in the distance.",
+   "ex_ar": "سمعنا رعد من بعيد.",
+   "use": "thunder = الصوت العالي بعد البرق.",
+   "ex2": "The thunder woke the baby.",
+   "ex2_ar": "الرعد صحّى الطفل.",
+   "rel": "lightning (برق) · storm (عاصفة)"
+  },
+  {
+   "w": "gale",
+   "ipa": "/ɡeɪl/",
+   "pron": "جيل",
+   "pos": "noun",
+   "ar": "رياح عاتية",
+   "ex": "A gale blew the roof off the barn.",
+   "ex_ar": "ريح عاتية طيّرت سقف الحظيرة.",
+   "use": "gale = رياح قوية جداً.",
+   "ex2": "Ferries were cancelled because of the gale.",
+   "ex2_ar": "العبّارات اتلغت بسبب الريح العاتية.",
+   "rel": "storm (عاصفة) · wind (ريح)",
+   "ant": "breeze (نسمة)"
+  },
+  {
+   "w": "thaw",
+   "ipa": "/θɔː/",
+   "pron": "ثو",
+   "pos": "verb",
+   "ar": "يذوب الجليد",
+   "ex": "The snow began to thaw in March.",
+   "ex_ar": "التلج بدأ يذوب في مارس.",
+   "use": "thaw = يذوب بعد التجمد. وكمان: العلاقات تتحسن.",
+   "ex2": "Relations between the countries are starting to thaw.",
+   "ex2_ar": "العلاقات بين الدولتين بدأت تتحسن.",
+   "rel": "melt (يذوب) · defrost (يزيل الجليد)",
+   "ant": "freeze (يتجمد)"
+  },
+  {
+   "w": "fog",
+   "ipa": "/fɒɡ/",
+   "pron": "فوج",
+   "pos": "noun",
+   "ar": "ضباب",
+   "ex": "Thick fog covered the motorway.",
+   "ex_ar": "ضباب كثيف غطى الطريق السريع.",
+   "use": "fog = سحاب قريب من الأرض بيقلل الرؤية.",
+   "ex2": "Flights were delayed by fog.",
+   "ex2_ar": "الرحلات اتأخرت بسبب الضباب.",
+   "rel": "mist (شبورة) · haze (ضبابية)"
+  },
+  {
+   "w": "rainbow",
+   "ipa": "/ˈreɪnbəʊ/",
+   "pron": "رينبو",
+   "pos": "noun",
+   "ar": "قوس قزح",
+   "ex": "A rainbow appeared after the rain.",
+   "ex_ar": "ظهر قوس قزح بعد المطر.",
+   "use": "rainbow = قوس ألوان بيظهر لما الشمس والمطر مع بعض.",
+   "ex2": "The children drew a rainbow.",
+   "ex2_ar": "الأطفال رسموا قوس قزح.",
+   "rel": "spectrum (طيف)"
+  },
+  {
+   "w": "horizon",
+   "ipa": "/həˈraɪzn/",
+   "pron": "هَرايزن",
+   "pos": "noun",
+   "ar": "الأفق",
+   "ex": "The sun sank below the horizon.",
+   "ex_ar": "الشمس غابت تحت الأفق.",
+   "use": "horizon = الخط البعيد اللي الأرض والسما بيتقابلوا فيه. وكمان: آفاق: broaden your horizons.",
+   "ex2": "Travel broadens your horizons.",
+   "ex2_ar": "السفر بيوسّع آفاقك.",
+   "rel": "skyline (أفق المدينة) · outlook (نظرة)"
+  },
+  {
+   "w": "sunrise",
+   "ipa": "/ˈsʌnraɪz/",
+   "pron": "سان رايز",
+   "pos": "noun",
+   "ar": "شروق الشمس",
+   "ex": "We climbed the hill to watch the sunrise.",
+   "ex_ar": "طلعنا التل نشوف الشروق.",
+   "use": "sunrise = وقت ظهور الشمس الصبح.",
+   "ex2": "The sunrise turned the sky pink.",
+   "ex2_ar": "الشروق خلّى السما وردي.",
+   "rel": "dawn (فجر) · daybreak (طلوع النهار)",
+   "ant": "sunset (غروب)"
+  },
+  {
+   "w": "sunset",
+   "ipa": "/ˈsʌnset/",
+   "pron": "سان سيت",
+   "pos": "noun",
+   "ar": "غروب الشمس",
+   "ex": "The sunset over the desert was stunning.",
+   "ex_ar": "الغروب فوق الصحرا كان مذهل.",
+   "use": "sunset = وقت اختفاء الشمس.",
+   "ex2": "We had dinner at sunset.",
+   "ex2_ar": "تعشينا وقت الغروب.",
+   "rel": "dusk (غسق) · evening (مساء)",
+   "ant": "sunrise (شروق)"
+  },
+  {
+   "w": "twilight",
+   "ipa": "/ˈtwaɪlaɪt/",
+   "pron": "تووايلايت",
+   "pos": "noun",
+   "ar": "الشفق",
+   "ex": "The garden looked magical in the twilight.",
+   "ex_ar": "الجنينة كانت ساحرة في الشفق.",
+   "use": "twilight = الضوء الخافت بعد الغروب أو قبل الشروق.",
+   "ex2": "Bats come out at twilight.",
+   "ex2_ar": "الخفافيش بتطلع وقت الشفق.",
+   "rel": "dusk (غسق) · half-light (نور خافت)"
+  },
+  {
+   "w": "dawn",
+   "ipa": "/dɔːn/",
+   "pron": "دون",
+   "pos": "noun",
+   "ar": "فجر",
+   "ex": "We left at dawn to avoid the heat.",
+   "ex_ar": "مشينا وقت الفجر عشان نتجنب الحر.",
+   "use": "dawn = بداية النهار. وكفعل: dawn on = يتضح له.",
+   "ex2": "It suddenly dawned on me that I'd forgotten my keys.",
+   "ex2_ar": "فجأة اتضح لي إني نسيت مفاتيحي.",
+   "rel": "daybreak (طلوع النهار) · sunrise (شروق)",
+   "ant": "dusk (غسق)"
+  },
+  {
+   "w": "pet",
+   "ipa": "/pet/",
+   "pron": "بيت",
+   "pos": "noun",
+   "ar": "حيوان أليف",
+   "ex": "Do you have any pets at home?",
+   "ex_ar": "عندك حيوانات أليفة في البيت؟",
+   "use": "pet = حيوان بيتربى في البيت. وكصفة: pet hate = حاجة بتكرهها.",
+   "ex2": "Slow drivers are my pet hate.",
+   "ex2_ar": "السواقين البطيئين هما أكتر حاجة بكرهها.",
+   "rel": "companion (رفيق) · animal (حيوان)"
+  },
+  {
+   "w": "vet",
+   "ipa": "/vet/",
+   "pron": "ڤيت",
+   "pos": "noun",
+   "ar": "طبيب بيطري",
+   "ex": "We took the cat to the vet.",
+   "ex_ar": "خدنا القطة للطبيب البيطري.",
+   "use": "vet = اختصار veterinarian.",
+   "ex2": "The vet gave the dog an injection.",
+   "ex2_ar": "الطبيب البيطري إدى الكلب حقنة.",
+   "rel": "animal doctor (طبيب حيوان)"
+  },
+  {
+   "w": "kennel",
+   "ipa": "/ˈkenl/",
+   "pron": "كينِل",
+   "pos": "noun",
+   "ar": "بيت كلب",
+   "ex": "The dog slept in its kennel.",
+   "ex_ar": "الكلب نام في بيته.",
+   "use": "kennel = بيت الكلب. وكمان مكان بيرعى كلاب للإيجار.",
+   "ex2": "We left the dog at a kennel while on holiday.",
+   "ex2_ar": "سبنا الكلب في مكان رعاية وإحنا في الإجازة.",
+   "rel": "dog house (بيت كلب)"
+  },
+  {
+   "w": "leash",
+   "ipa": "/liːʃ/",
+   "pron": "ليش",
+   "pos": "noun",
+   "ar": "رباط كلب",
+   "ex": "Dogs must be kept on a leash.",
+   "ex_ar": "الكلاب لازم تتحط على رباط.",
+   "use": "leash = الحبل اللي بيمسك بيه الكلب.",
+   "ex2": "She clipped the leash to his collar.",
+   "ex2_ar": "ثبتت الرباط في طوق الكلب.",
+   "rel": "lead (رباط) · rope (حبل)"
+  },
+  {
+   "w": "obedient",
+   "ipa": "/əˈbiːdiənt/",
+   "pron": "أبيدِيَنت",
+   "pos": "adjective",
+   "ar": "مطيع",
+   "ex": "The dog is calm and obedient.",
+   "ex_ar": "الكلب هادي ومطيع.",
+   "use": "obedient = بيسمع الكلام ويتبع الأوامر.",
+   "ex2": "She is an obedient child.",
+   "ex2_ar": "هي طفلة مطيعة.",
+   "rel": "well-behaved (مؤدب) · dutiful (ملتزم)",
+   "ant": "disobedient (عنيد)"
+  },
+  {
+   "w": "stray",
+   "ipa": "/streɪ/",
+   "pron": "ستراي",
+   "pos": "adjective",
+   "ar": "ضال",
+   "ex": "A stray cat followed us home.",
+   "ex_ar": "قطة ضالة تبعتنا للبيت.",
+   "use": "stray = حيوان ضايع من غير صاحب. وكفعل: يضل الطريق.",
+   "ex2": "Two children strayed from the group.",
+   "ex2_ar": "طفلين ضلوا عن المجموعة.",
+   "rel": "lost (ضايع) · homeless (من غير بيت)"
+  },
+  {
+   "w": "adopt",
+   "ipa": "/əˈdɒpt/",
+   "pron": "أدوپت",
+   "pos": "verb",
+   "ar": "يتبنى",
+   "ex": "They adopted a dog from the shelter.",
+   "ex_ar": "تبنوا كلب من الملجأ.",
+   "use": "adopt = ياخد حد أو حيوان ويرعاه. وكمان: يعتمد طريقة.",
+   "ex2": "The school adopted a new policy.",
+   "ex2_ar": "المدرسة اعتمدت سياسة جديدة.",
+   "rel": "take in (ياخد) · accept (يقبل)",
+   "ant": "abandon (يتخلى)"
+  },
+  {
+   "w": "companion",
+   "ipa": "/kəmˈpænjən/",
+   "pron": "كَمپانيَن",
+   "pos": "noun",
+   "ar": "رفيق",
+   "ex": "The dog was her faithful companion.",
+   "ex_ar": "الكلب كان رفيقها الوفي.",
+   "use": "companion = شخص أو حيوان بتقضي معاه وقت.",
+   "ex2": "He travelled with a companion.",
+   "ex2_ar": "سافر مع رفيق.",
+   "rel": "friend (صديق) · partner (شريك)"
+  },
+  {
+   "w": "livestock",
+   "ipa": "/ˈlaɪvstɒk/",
+   "pron": "لايڤ ستوك",
+   "pos": "noun",
+   "ar": "ماشية ومواشي",
+   "ex": "Farmers lost livestock in the flood.",
+   "ex_ar": "المزارعين فقدوا مواشي في الفيضان.",
+   "use": "livestock = حيوانات المزرعة. اسم غير معدود.",
+   "ex2": "The market sells livestock on Fridays.",
+   "ex2_ar": "السوق بيبيع مواشي أيام الجمعة.",
+   "rel": "cattle (ماشية) · animals (حيوانات)"
+  },
+  {
+   "w": "cattle",
+   "ipa": "/ˈkætl/",
+   "pron": "كاتِل",
+   "pos": "noun",
+   "ar": "ماشية",
+   "ex": "The cattle were grazing by the river.",
+   "ex_ar": "الماشية كانت بترعى جنب النهر.",
+   "use": "cattle = بقر وثيران. دايماً جمع.",
+   "ex2": "Cattle farming needs a lot of land.",
+   "ex2_ar": "تربية الماشية محتاجة أرض كتير.",
+   "rel": "cows (بقر) · livestock (مواشي)"
+  }
+ ],
+ "grammar": {
+  "title": "The future in the past",
+  "ar": "بنتكلم عن خطة أو توقع كان في الماضي بـ: was / were going to + مصدر: We were going to hike, but it rained. was / were about to + مصدر (على وشك): I was about to leave when the thunder started. would + مصدر (توقع أو نتيجة في حكي الماضي): He said he would call. was / were to + مصدر (رسمي، مصير): She was to become a famous vet. وبنقدر نستخدم was going to مع but للتعبير عن خطة ما حصلتش.",
+  "examples": [
+   [
+    "We were going to hike, but it rained.",
+    "كنا هنعمل رحلة مشي، بس مطرت."
+   ],
+   [
+    "I was about to leave when the thunder started.",
+    "كنت على وشك أمشي لما الرعد بدأ."
+   ],
+   [
+    "He said he would call the vet.",
+    "قال إنه هيتصل بالطبيب البيطري."
+   ],
+   [
+    "She was to become a famous vet.",
+    "كان مقدّر ليها تبقى طبيبة بيطرية مشهورة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "We were going to have a picnic at sunset.",
+   "ar": "كنا هنعمل نزهة وقت الغروب."
+  },
+  {
+   "spk": "B",
+   "text": "What happened?",
+   "ar": "إيه اللي حصل؟"
+  },
+  {
+   "spk": "A",
+   "text": "I was about to pack the food when thick fog came down.",
+   "ar": "كنت على وشك أحضّر الأكل لما ضباب كثيف نزل."
+  },
+  {
+   "spk": "B",
+   "text": "Did the forecast say it would clear up?",
+   "ar": "النشرة قالت هيصفى؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, but the gale got stronger. The farmer said the livestock would stay in the barn.",
+   "ar": "أيوه، بس الريح زادت. المزارع قال إن المواشي هتفضل في الحظيرة."
+  },
+  {
+   "spk": "B",
+   "text": "And your dog? You were going to bring him.",
+   "ar": "وكلبك؟ كنت هتجيبه."
+  },
+  {
+   "spk": "A",
+   "text": "I was going to, but I left him with the vet's companion.",
+   "ar": "كنت هجيبه، بس سبته مع رفيق الطبيب البيطري."
+  },
+  {
+   "spk": "B",
+   "text": "Next time, check the weather first.",
+   "ar": "المرة الجاية، شوف الجو الأول."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "We ___ hike, but it rained.",
+   "options": [
+    "were going to",
+    "will",
+    "are going to",
+    "had go"
+   ],
+   "answer": 0,
+   "why": "خطة في الماضي: were going to."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ leave when the thunder started.",
+   "options": [
+    "was about to",
+    "am about to",
+    "would be about",
+    "had about"
+   ],
+   "answer": 0,
+   "why": "على وشك في الماضي: was about to."
+  },
+  {
+   "type": "mcq",
+   "q": "He said he ___ call the vet.",
+   "options": [
+    "would",
+    "will",
+    "is going",
+    "shall"
+   ],
+   "answer": 0,
+   "why": "في الحكي الماضي: would."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a lost animal with no owner?",
+   "options": [
+    "stray",
+    "obedient",
+    "companion",
+    "livestock"
+   ],
+   "answer": 0,
+   "why": "stray = ضال."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the line where land and sky seem to meet?",
+   "options": [
+    "horizon",
+    "twilight",
+    "dawn",
+    "gale"
+   ],
+   "answer": 0,
+   "why": "horizon = الأفق."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"thaw\" mean?",
+   "options": [
+    "الأفق",
+    "يذوب الجليد",
+    "قوس قزح",
+    "ضباب"
+   ],
+   "answer": 1,
+   "why": "thaw = يذوب الجليد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dawn\" mean?",
+   "options": [
+    "حيوان أليف",
+    "طبيب بيطري",
+    "بيت كلب",
+    "فجر"
+   ],
+   "answer": 3,
+   "why": "dawn = فجر"
+  },
+  {
+   "type": "fill",
+   "q": "We heard ___ in the distance.",
+   "answers": [
+    "thunder"
+   ],
+   "why": "الكلمة المناسبة هنا: thunder (رعد)"
+  },
+  {
+   "type": "fill",
+   "q": "Thick ___ covered the motorway.",
+   "answers": [
+    "fog"
+   ],
+   "why": "الكلمة المناسبة هنا: fog (ضباب)"
+  },
+  {
+   "type": "fill",
+   "q": "Do you have any ___ at home?",
+   "answers": [
+    "pets"
+   ],
+   "why": "الكلمة المناسبة هنا: pet (حيوان أليف)"
+  },
+  {
+   "type": "fill",
+   "q": "The dog is calm and ___.",
+   "answers": [
+    "obedient"
+   ],
+   "why": "الكلمة المناسبة هنا: obedient (مطيع)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"gale\" mean?",
+   "options": [
+    "بيت كلب",
+    "الشفق",
+    "قوس قزح",
+    "رياح عاتية"
+   ],
+   "answer": 3,
+   "why": "gale = رياح عاتية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sunrise\" mean?",
+   "options": [
+    "شروق الشمس",
+    "فجر",
+    "رباط كلب",
+    "رفيق"
+   ],
+   "answer": 0,
+   "why": "sunrise = شروق الشمس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vet\" mean?",
+   "options": [
+    "طبيب بيطري",
+    "يذوب الجليد",
+    "مطيع",
+    "ماشية ومواشي"
+   ],
+   "answer": 0,
+   "why": "vet = طبيب بيطري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stray\" mean?",
+   "options": [
+    "يذوب الجليد",
+    "ضال",
+    "شروق الشمس",
+    "ماشية ومواشي"
+   ],
+   "answer": 1,
+   "why": "stray = ضال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cattle\" mean?",
+   "options": [
+    "يذوب الجليد",
+    "ماشية",
+    "شروق الشمس",
+    "حيوان أليف"
+   ],
+   "answer": 1,
+   "why": "cattle = ماشية"
+  }
+ ]
+}

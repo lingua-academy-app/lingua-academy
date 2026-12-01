@@ -1,0 +1,518 @@
+{
+ "id": "en-b2-u21-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 21,
+ "unit_title": "Animals and nature",
+ "order": 2,
+ "title": "Plants and landscapes: narrative tenses",
+ "goal": "Describe plants, habitats and natural places, and tell a story with the right past tenses.",
+ "explain_ar": "الدرس ده عن النباتات والمناظر الطبيعية: woodland, meadow, swamp, pond, stream, coral, reef, organism, bacteria, fungus, moss, fern, oak, pine, bloom, blossom, petal, sprout, trunk, bark, fertile, erosion, shepherd. وفي القواعد: الأزمنة السردية (past simple, past continuous, past perfect, past perfect continuous).",
+ "vocab": [
+  {
+   "w": "woodland",
+   "ipa": "/ˈwʊdlənd/",
+   "pron": "وودلاند",
+   "pos": "noun",
+   "ar": "منطقة حرجية",
+   "ex": "We walked through ancient woodland.",
+   "ex_ar": "مشينا في أحراش قديمة.",
+   "use": "woodland = أرض مغطاة بالأشجار، أصغر من الغابة.",
+   "ex2": "The woodland is home to deer and foxes.",
+   "ex2_ar": "الأحراش فيها غزلان وثعالب.",
+   "rel": "forest (غابة) · wood (غابة صغيرة)"
+  },
+  {
+   "w": "meadow",
+   "ipa": "/ˈmedəʊ/",
+   "pron": "ميدو",
+   "pos": "noun",
+   "ar": "مرج",
+   "ex": "Wild flowers cover the meadow in spring.",
+   "ex_ar": "الزهور البرية بتغطي المرج في الربيع.",
+   "use": "meadow = أرض عشب مفتوحة فيها زهور.",
+   "ex2": "Cows were grazing in the meadow.",
+   "ex2_ar": "البقر كان بيرعى في المرج.",
+   "rel": "field (حقل) · pasture (مرعى)"
+  },
+  {
+   "w": "swamp",
+   "ipa": "/swɒmp/",
+   "pron": "سوومپ",
+   "pos": "noun",
+   "ar": "مستنقع",
+   "ex": "Crocodiles live in the swamp.",
+   "ex_ar": "التماسيح بتعيش في المستنقع.",
+   "use": "swamp = أرض مغطاة بالميه والطين والنباتات. وكفعل: swamp = يغمر.",
+   "ex2": "I'm swamped with work this week.",
+   "ex2_ar": "أنا غرقان في الشغل الأسبوع ده.",
+   "rel": "marsh (مستنقع) · bog (وحل)"
+  },
+  {
+   "w": "pond",
+   "ipa": "/pɒnd/",
+   "pron": "بوند",
+   "pos": "noun",
+   "ar": "بركة",
+   "ex": "Ducks swam on the pond.",
+   "ex_ar": "البط عام على البركة.",
+   "use": "pond = تجمع ميه صغير.",
+   "ex2": "We have a small fish pond in the garden.",
+   "ex2_ar": "عندنا بركة سمك صغيرة في الجنينة.",
+   "rel": "pool (حوض) · lake (بحيرة)"
+  },
+  {
+   "w": "stream",
+   "ipa": "/striːm/",
+   "pron": "ستريم",
+   "pos": "noun",
+   "ar": "جدول ماء",
+   "ex": "A clear stream runs through the valley.",
+   "ex_ar": "جدول ميه صافي بيعدي في الوادي.",
+   "use": "stream = نهر صغير. وكمان: بث (live stream) أو تيار.",
+   "ex2": "We watched the match as a live stream.",
+   "ex2_ar": "شفنا المباراة ببث مباشر.",
+   "rel": "brook (جدول) · river (نهر)"
+  },
+  {
+   "w": "coral",
+   "ipa": "/ˈkɒrəl/",
+   "pron": "كورَل",
+   "pos": "noun",
+   "ar": "مرجان",
+   "ex": "Divers explored the coral near the island.",
+   "ex_ar": "الغطاسين استكشفوا المرجان جنب الجزيرة.",
+   "use": "coral = كائن بحري بيكوّن شعاب.",
+   "ex2": "Warm water can kill coral.",
+   "ex2_ar": "الميه الدافية ممكن تقتل المرجان.",
+   "rel": "reef (شعاب) · sea life (حياة بحرية)"
+  },
+  {
+   "w": "reef",
+   "ipa": "/riːf/",
+   "pron": "ريف",
+   "pos": "noun",
+   "ar": "شعاب مرجانية",
+   "ex": "The Red Sea has beautiful reefs.",
+   "ex_ar": "البحر الأحمر فيه شعاب جميلة.",
+   "use": "reef = صخور أو مرجان قريب من سطح البحر.",
+   "ex2": "The ship hit a reef and sank.",
+   "ex2_ar": "السفينة خبطت شعاب وغرقت.",
+   "rel": "coral (مرجان) · sandbank (حاجز رملي)"
+  },
+  {
+   "w": "organism",
+   "ipa": "/ˈɔːɡənɪzəm/",
+   "pron": "أورجَنِزَم",
+   "pos": "noun",
+   "ar": "كائن حي",
+   "ex": "A bacterium is a tiny organism.",
+   "ex_ar": "البكتيريا كائن حي صغير جداً.",
+   "use": "organism = أي كائن حي نبات أو حيوان أو ميكروب.",
+   "ex2": "Every organism needs energy.",
+   "ex2_ar": "كل كائن حي محتاج طاقة.",
+   "rel": "creature (مخلوق) · life form (شكل حياة)"
+  },
+  {
+   "w": "bacteria",
+   "ipa": "/bækˈtɪəriə/",
+   "pron": "باكتيريا",
+   "pos": "noun",
+   "ar": "بكتيريا",
+   "ex": "Some bacteria are harmful, others are helpful.",
+   "ex_ar": "بعض البكتيريا ضارة وبعضها مفيد.",
+   "use": "bacteria = جمع bacterium: كائنات دقيقة.",
+   "ex2": "Yoghurt contains friendly bacteria.",
+   "ex2_ar": "الزبادي فيه بكتيريا مفيدة.",
+   "rel": "germs (جراثيم) · microbes (ميكروبات)"
+  },
+  {
+   "w": "fungus",
+   "ipa": "/ˈfʌŋɡəs/",
+   "pron": "فانجَس",
+   "pos": "noun",
+   "ar": "فطر",
+   "ex": "A fungus was growing on the old tree.",
+   "ex_ar": "فطر كان بينمو على الشجرة القديمة.",
+   "use": "fungus = كائن زي المشروم أو العفن. الجمع: fungi.",
+   "ex2": "Some fungi are edible, others are poisonous.",
+   "ex2_ar": "بعض الفطريات صالحة للأكل وبعضها سام.",
+   "rel": "mushroom (مشروم) · mould (عفن)"
+  },
+  {
+   "w": "moss",
+   "ipa": "/mɒs/",
+   "pron": "موس",
+   "pos": "noun",
+   "ar": "طحلب",
+   "ex": "Moss covered the stones by the river.",
+   "ex_ar": "الطحلب غطى الحجارة جنب النهر.",
+   "use": "moss = نبات أخضر صغير بينمو على الحجر والأشجار.",
+   "ex2": "Moss grows well in damp places.",
+   "ex2_ar": "الطحلب بينمو كويس في الأماكن الرطبة.",
+   "rel": "algae (طحالب) · lichen (حزاز)"
+  },
+  {
+   "w": "fern",
+   "ipa": "/fɜːn/",
+   "pron": "فيرن",
+   "pos": "noun",
+   "ar": "سرخس",
+   "ex": "Ferns grow in the shade of the trees.",
+   "ex_ar": "السراخس بتنمو في ظل الأشجار.",
+   "use": "fern = نبات أخضر أوراقه ريشية من غير زهور.",
+   "ex2": "She keeps a fern in the bathroom.",
+   "ex2_ar": "بتحتفظ بسرخس في الحمام.",
+   "rel": "plant (نبات) · shrub (شجيرة)"
+  },
+  {
+   "w": "oak",
+   "ipa": "/əʊk/",
+   "pron": "أوك",
+   "pos": "noun",
+   "ar": "شجرة بلوط",
+   "ex": "The old oak has stood here for centuries.",
+   "ex_ar": "شجرة البلوط القديمة واقفة هنا من قرون.",
+   "use": "oak = شجرة قوية خشبها صلب.",
+   "ex2": "The table is made of solid oak.",
+   "ex2_ar": "الترابيزة مصنوعة من بلوط صلب.",
+   "rel": "tree (شجرة) · timber (خشب)"
+  },
+  {
+   "w": "pine",
+   "ipa": "/paɪn/",
+   "pron": "باين",
+   "pos": "noun",
+   "ar": "صنوبر",
+   "ex": "The air smelled of pine.",
+   "ex_ar": "الهوا كان ريحته صنوبر.",
+   "use": "pine = شجرة دايماً خضرا ليها إبر. وكفعل: pine for = يشتاق.",
+   "ex2": "She pined for her old home.",
+   "ex2_ar": "اشتاقت لبيتها القديم.",
+   "rel": "fir (تنوب) · evergreen (دايم الخضرة)"
+  },
+  {
+   "w": "bloom",
+   "ipa": "/bluːm/",
+   "pron": "بلوم",
+   "pos": "verb",
+   "ar": "يزهر",
+   "ex": "The roses bloom in May.",
+   "ex_ar": "الورد بيزهر في مايو.",
+   "use": "bloom = تفتح الزهور. وكاسم: زهرة.",
+   "ex2": "Her career bloomed after the first book.",
+   "ex2_ar": "مسيرتها ازدهرت بعد الكتاب الأول.",
+   "rel": "flower (يزهر) · flourish (يزدهر)",
+   "ant": "wither (يذبل)"
+  },
+  {
+   "w": "blossom",
+   "ipa": "/ˈblɒsəm/",
+   "pron": "بلوسَم",
+   "pos": "noun",
+   "ar": "أزهار الشجر",
+   "ex": "The cherry blossom lasts only a week.",
+   "ex_ar": "أزهار الكرز بتفضل أسبوع بس.",
+   "use": "blossom = الزهور على الشجر. وكفعل: يزدهر.",
+   "ex2": "The orchard is full of apple blossom.",
+   "ex2_ar": "البستان مليان أزهار تفاح.",
+   "rel": "bloom (زهرة) · flower (وردة)"
+  },
+  {
+   "w": "petal",
+   "ipa": "/ˈpetl/",
+   "pron": "پيتل",
+   "pos": "noun",
+   "ar": "بتلة",
+   "ex": "A single petal fell from the rose.",
+   "ex_ar": "بتلة واحدة وقعت من الوردة.",
+   "use": "petal = الجزء الملون من الزهرة.",
+   "ex2": "She scattered rose petals on the table.",
+   "ex2_ar": "نثرت بتلات ورد على الترابيزة.",
+   "rel": "leaf (ورقة) · flower part (جزء زهرة)"
+  },
+  {
+   "w": "sprout",
+   "ipa": "/spraʊt/",
+   "pron": "سبراوت",
+   "pos": "verb",
+   "ar": "ينبت",
+   "ex": "The seeds sprouted after the rain.",
+   "ex_ar": "البذور نبتت بعد المطر.",
+   "use": "sprout = يبدأ ينمو. وكاسم: نبتة صغيرة.",
+   "ex2": "Brussels sprouts are a winter vegetable.",
+   "ex2_ar": "كرنب بروكسل خضار شتوي.",
+   "rel": "grow (ينمو) · shoot (يبرعم)"
+  },
+  {
+   "w": "trunk",
+   "ipa": "/trʌŋk/",
+   "pron": "ترانك",
+   "pos": "noun",
+   "ar": "جذع الشجرة",
+   "ex": "The trunk was too wide to hug.",
+   "ex_ar": "الجذع كان أعرض من إنك تحضنه.",
+   "use": "trunk = جذع الشجرة. وكمان: خرطوم الفيل وشنطة العربية.",
+   "ex2": "I put the luggage in the trunk.",
+   "ex2_ar": "حطيت الشنط في شنطة العربية.",
+   "rel": "stem (ساق) · boot (شنطة)"
+  },
+  {
+   "w": "bark",
+   "ipa": "/bɑːk/",
+   "pron": "بارك",
+   "pos": "noun",
+   "ar": "لحاء الشجرة",
+   "ex": "The bark of the tree was rough.",
+   "ex_ar": "لحاء الشجرة كان خشن.",
+   "use": "bark = الغلاف الخارجي لجذع الشجرة. وكفعل: ينبح.",
+   "ex2": "The dog barked at the postman.",
+   "ex2_ar": "الكلب نبح على ساعي البريد.",
+   "rel": "skin (جلد) · shell (قشرة)"
+  }
+ ],
+ "grammar": {
+  "title": "Narrative tenses: past perfect continuous",
+  "ar": "في الحكي بنخلط بين أزمنة. past simple للأحداث الأساسية: The rain started. past continuous للخلفية: The sun was shining. past perfect لحاجة حصلت قبل: The seeds had sprouted. past perfect continuous (had been + ing) لحاجة كانت مستمرة قبل حدث تاني وبتبين المدة أو السبب: The river had been rising for days, so the village flooded. وبنستخدم for / since / all day مع النوع ده.",
+  "examples": [
+   [
+    "The river had been rising for days, so the village flooded.",
+    "النهر كان بيرتفع من أيام، فالقرية غرقت."
+   ],
+   [
+    "The seeds had sprouted by the time we returned.",
+    "البذور كانت نبتت لما رجعنا."
+   ],
+   [
+    "We were walking through the woodland when it started to rain.",
+    "كنا ماشيين في الأحراش لما بدأت تمطر."
+   ],
+   [
+    "Her hands were dirty because she had been planting ferns.",
+    "إيديها كانت وسخة لأنها كانت بتزرع سراخس."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why were you so muddy yesterday?",
+   "ar": "ليه كنت مليان طين امبارح؟"
+  },
+  {
+   "spk": "B",
+   "text": "I had been walking in the swamp for three hours.",
+   "ar": "كنت ماشي في المستنقع تلات ساعات."
+  },
+  {
+   "spk": "A",
+   "text": "Had you been looking for something?",
+   "ar": "كنت بتدور على حاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I had been trying to photograph a rare fern.",
+   "ar": "أيوه، كنت بحاول أصور سرخس نادر."
+  },
+  {
+   "spk": "A",
+   "text": "Did you find it?",
+   "ar": "لقيته؟"
+  },
+  {
+   "spk": "B",
+   "text": "The moss had grown over it, so I almost missed it.",
+   "ar": "الطحلب كان نما فوقه فكنت هفوته."
+  },
+  {
+   "spk": "A",
+   "text": "What was the weather like?",
+   "ar": "كان الجو عامل إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "It was raining, and the stream had been rising all morning.",
+   "ar": "كانت بتمطر، والجدول كان بيرتفع طول الصبح."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The river ___ for days before the village flooded.",
+   "options": [
+    "had been rising",
+    "was rise",
+    "has risen",
+    "rose"
+   ],
+   "answer": 0,
+   "why": "past perfect continuous: had been + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "By the time we arrived, the seeds ___.",
+   "options": [
+    "had sprouted",
+    "sprouted",
+    "were sprout",
+    "have sprouted"
+   ],
+   "answer": 0,
+   "why": "past perfect: had + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ through the woodland when it started to rain.",
+   "options": [
+    "were walking",
+    "had walk",
+    "walk",
+    "have walked"
+   ],
+   "answer": 0,
+   "why": "past continuous للخلفية."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means able to produce a lot of crops?",
+   "options": [
+    "fertile",
+    "barren",
+    "bark",
+    "petal"
+   ],
+   "answer": 0,
+   "why": "fertile = خصب."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the rough outside layer of a tree?",
+   "options": [
+    "bark",
+    "fern",
+    "moss",
+    "coral"
+   ],
+   "answer": 0,
+   "why": "bark = لحاء."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"swamp\" mean?",
+   "options": [
+    "مرجان",
+    "مستنقع",
+    "جدول ماء",
+    "بركة"
+   ],
+   "answer": 1,
+   "why": "swamp = مستنقع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fungus\" mean?",
+   "options": [
+    "طحلب",
+    "سرخس",
+    "شجرة بلوط",
+    "فطر"
+   ],
+   "answer": 3,
+   "why": "fungus = فطر"
+  },
+  {
+   "type": "fill",
+   "q": "We walked through ancient ___.",
+   "answers": [
+    "woodland"
+   ],
+   "why": "الكلمة المناسبة هنا: woodland (منطقة حرجية)"
+  },
+  {
+   "type": "fill",
+   "q": "Ducks swam on the ___.",
+   "answers": [
+    "pond"
+   ],
+   "why": "الكلمة المناسبة هنا: pond (بركة)"
+  },
+  {
+   "type": "fill",
+   "q": "The old ___ has stood here for centuries.",
+   "answers": [
+    "oak"
+   ],
+   "why": "الكلمة المناسبة هنا: oak (شجرة بلوط)"
+  },
+  {
+   "type": "fill",
+   "q": "The cherry ___ lasts only a week.",
+   "answers": [
+    "blossom"
+   ],
+   "why": "الكلمة المناسبة هنا: blossom (أزهار الشجر)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"meadow\" mean?",
+   "options": [
+    "شجرة بلوط",
+    "بكتيريا",
+    "جدول ماء",
+    "مرج"
+   ],
+   "answer": 3,
+   "why": "meadow = مرج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reef\" mean?",
+   "options": [
+    "شعاب مرجانية",
+    "فطر",
+    "صنوبر",
+    "ينبت"
+   ],
+   "answer": 0,
+   "why": "reef = شعاب مرجانية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fern\" mean?",
+   "options": [
+    "سرخس",
+    "مستنقع",
+    "يزهر",
+    "جذع الشجرة"
+   ],
+   "answer": 0,
+   "why": "fern = سرخس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"blossom\" mean?",
+   "options": [
+    "مستنقع",
+    "أزهار الشجر",
+    "شعاب مرجانية",
+    "جذع الشجرة"
+   ],
+   "answer": 1,
+   "why": "blossom = أزهار الشجر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bark\" mean?",
+   "options": [
+    "مستنقع",
+    "لحاء الشجرة",
+    "شعاب مرجانية",
+    "طحلب"
+   ],
+   "answer": 1,
+   "why": "bark = لحاء الشجرة"
+  }
+ ]
+}
