@@ -1,0 +1,462 @@
+{
+ "id": "en-a2-u6-l2",
+ "lang": "en",
+ "level": "A2",
+ "unit": 6,
+ "unit_title": "City Life and Comparisons",
+ "order": 2,
+ "title": "The best and the worst: superlatives",
+ "goal": "Say which place is the best, the biggest or the most expensive, and talk about transport and facilities in a city.",
+ "explain_ar": "عشان تقول إن حاجة هي الأحسن أو الأكبر في مجموعة: the + صفة + est للصفة القصيرة (the biggest، the cheapest، the oldest)، و the most + صفة للصفة الطويلة (the most expensive، the most convenient). وصفات شاذة: good → the best، bad → the worst، far → the furthest. ومابنقارنش حاجة بنفسها: مابنقولش Cairo is bigger than all cities، بنقول Cairo is one of the biggest cities in Africa. وكلمات المواصلات والمرافق: public transport، bus stop، pedestrian، cyclist، bike lane، roundabout، parking، square، theatre، cinema، lift، skyline، air.",
+ "vocab": [
+  {
+   "w": "pedestrian",
+   "ipa": "/pəˈdestriən/",
+   "ar": "مار / شخص ماشي",
+   "pron": "بِدِستريَن",
+   "pos": "noun",
+   "ex": "The centre is closed to cars, so it's safe for pedestrians.",
+   "ex_ar": "الوسط مقفول للعربيات، فآمن للمشاة.",
+   "rel": "driver (عكس) · cyclist (مختلف)",
+   "use": "a pedestrian street = شارع للمشاة."
+  },
+  {
+   "w": "square",
+   "ipa": "/skweə/",
+   "ar": "ميدان",
+   "pron": "سكوير",
+   "pos": "noun",
+   "ex": "There's a big square in front of the museum.",
+   "ex_ar": "في ميدان كبير قدام المتحف.",
+   "rel": "street (مختلف) · park (مرادف قريب)",
+   "use": "in the square / Tahrir Square."
+  },
+  {
+   "w": "rent",
+   "ipa": "/rent/",
+   "ar": "إيجار / يستأجر",
+   "pron": "رِنت",
+   "pos": "noun / verb",
+   "ex": "The rent downtown is the highest in the city.",
+   "ex_ar": "الإيجار في وسط البلد هو الأعلى في المدينة.",
+   "rel": "buy (عكس) · own (عكس)",
+   "use": "pay rent / rent a flat. للبيع: for sale، للإيجار: for rent."
+  },
+  {
+   "w": "public transport",
+   "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+   "ar": "المواصلات العامة",
+   "pron": "پابليك ترانسپوت",
+   "pos": "noun phrase",
+   "ex": "Public transport here is cheap and fast.",
+   "ex_ar": "المواصلات العامة هنا رخيصة وسريعة.",
+   "rel": "private car (عكس) · taxi (جزء منها)",
+   "use": "take public transport. الأمريكية public transportation."
+  },
+  {
+   "w": "bike lane",
+   "ipa": "/baɪk leɪn/",
+   "ar": "مسار للعجل",
+   "pron": "بايك لين",
+   "pos": "noun phrase",
+   "ex": "The new bike lanes make cycling safer.",
+   "ex_ar": "مسارات العجل الجديدة بتخلي ركوب العجل أأمن.",
+   "rel": "road (أعم) · pavement (للمشاة)",
+   "use": "in the bike lane."
+  },
+  {
+   "w": "theatre",
+   "ipa": "/ˈθɪətə/",
+   "ar": "مسرح",
+   "pron": "ثيَتَه",
+   "pos": "noun",
+   "ex": "The oldest theatre in the city is near the river.",
+   "ex_ar": "أقدم مسرح في المدينة جنب النهر.",
+   "rel": "cinema (مختلف) · concert hall (مرادف قريب)",
+   "use": "go to the theatre. الأمريكية theater."
+  },
+  {
+   "w": "cinema",
+   "ipa": "/ˈsɪnəmə/",
+   "ar": "سينما",
+   "pron": "سينَمَ",
+   "pos": "noun",
+   "ex": "There are three cinemas in the new mall.",
+   "ex_ar": "في تلات سينمات في المول الجديد.",
+   "rel": "theatre (مختلف) · TV (مختلف)",
+   "use": "go to the cinema / at the cinema."
+  },
+  {
+   "w": "parking",
+   "ipa": "/ˈpɑːkɪŋ/",
+   "ar": "ركن السيارات",
+   "pron": "پاكِنج",
+   "pos": "noun",
+   "ex": "Parking downtown is expensive and hard to find.",
+   "ex_ar": "الركن في وسط البلد غالي وصعب تلاقيه.",
+   "rel": "garage (مرادف قريب) · driving (مرتبط)",
+   "use": "free parking / a parking space. غير معدود."
+  },
+  {
+   "w": "air",
+   "ipa": "/eə/",
+   "ar": "هوا",
+   "pron": "إير",
+   "pos": "noun",
+   "ex": "The air is cleaner in the suburbs.",
+   "ex_ar": "الهوا أنضف في الضواحي.",
+   "rel": "pollution (عكس) · weather (مختلف)",
+   "use": "fresh air / clean air. غير معدود."
+  },
+  {
+   "w": "space",
+   "ipa": "/speɪs/",
+   "ar": "مساحة / مكان",
+   "pron": "سپيس",
+   "pos": "noun",
+   "ex": "There isn't enough space for cars in the old town.",
+   "ex_ar": "مافيش مساحة كفاية للعربيات في البلد القديمة.",
+   "rel": "room (مرادف) · crowded (عكس)",
+   "use": "enough space / open space. كمان بمعنى الفضاء."
+  },
+  {
+   "w": "traffic jam",
+   "ipa": "/ˈtræfɪk dʒæm/",
+   "ar": "زحمة مرورية",
+   "pron": "ترافِك جام",
+   "pos": "noun phrase",
+   "ex": "We were in a traffic jam for forty minutes.",
+   "ex_ar": "كنا في زحمة مرورية أربعين دقيقة.",
+   "rel": "heavy traffic (مرادف قريب) · clear road (عكس)",
+   "use": "stuck in a traffic jam."
+  },
+  {
+   "w": "roundabout",
+   "ipa": "/ˈraʊndəbaʊt/",
+   "ar": "دوار",
+   "pron": "راونـدَباوت",
+   "pos": "noun",
+   "ex": "Take the second exit at the roundabout.",
+   "ex_ar": "خد المخرج التاني عند الدوار.",
+   "rel": "crossroads (مختلف) · junction (أعم)",
+   "use": "at the roundabout. الأمريكية traffic circle."
+  },
+  {
+   "w": "bus stop",
+   "ipa": "/bʌs stɒp/",
+   "ar": "موقف باص",
+   "pron": "باس ستوب",
+   "pos": "noun phrase",
+   "ex": "The nearest bus stop is five minutes away.",
+   "ex_ar": "أقرب موقف باص على خمس دقايق.",
+   "rel": "station (أكبر) · taxi rank (مختلف)",
+   "use": "at the bus stop / wait at the bus stop."
+  },
+  {
+   "w": "cyclist",
+   "ipa": "/ˈsaɪklɪst/",
+   "ar": "راكب عجلة",
+   "pron": "سايكلِست",
+   "pos": "noun",
+   "ex": "Cyclists use the new lanes near the river.",
+   "ex_ar": "ركاب العجل بيستخدموا المسارات الجديدة جنب النهر.",
+   "rel": "pedestrian (مختلف) · driver (مختلف)",
+   "use": "الجمع cyclists. الفعل cycle."
+  },
+  {
+   "w": "resident",
+   "ipa": "/ˈrezɪdənt/",
+   "ar": "ساكن / مقيم",
+   "pron": "رِزِدَنت",
+   "pos": "noun",
+   "ex": "Residents complained about the noise from the new road.",
+   "ex_ar": "السكان اشتكوا من الضوضاء من الطريق الجديد.",
+   "rel": "visitor (عكس) · local (مرادف قريب)",
+   "use": "local residents = السكان المحليين."
+  },
+  {
+   "w": "lift",
+   "ipa": "/lɪft/",
+   "ar": "أسانسير",
+   "pron": "لِفت",
+   "pos": "noun",
+   "ex": "The building has a lift, but it's very slow.",
+   "ex_ar": "العمارة فيها أسانسير، بس بطيء جداً.",
+   "rel": "stairs (عكس) · escalator (مختلف)",
+   "use": "take the lift. الأمريكية elevator."
+  },
+  {
+   "w": "skyline",
+   "ipa": "/ˈskaɪlaɪn/",
+   "ar": "أفق المدينة",
+   "pron": "سكاي لاين",
+   "pos": "noun",
+   "ex": "The skyline is full of new towers.",
+   "ex_ar": "أفق المدينة مليان أبراج جديدة.",
+   "rel": "view (مرادف قريب) · landscape (مختلف)",
+   "use": "the city skyline."
+  }
+ ],
+ "grammar": {
+  "title": "Superlatives: the biggest, the most expensive",
+  "ar": "the + صفة قصيرة + est: the biggest، the oldest، the cheapest. و the most + صفة طويلة: the most expensive، the most convenient، the most peaceful. شاذة: good → the best، bad → the worst، far → the furthest. بنستخدم in مع المكان أو المجموعة: the best restaurant in Cairo، و of مع مجموعة محددة: the best of the three. ومابنقولش the most biggest. ولما نتكلم عن مجموعة: one of the biggest cities = واحدة من أكبر المدن (بعدها جمع).",
+  "examples": [
+   [
+    "This is the oldest mosque in the city.",
+    "ده أقدم جامع في المدينة."
+   ],
+   [
+    "The metro is the fastest way to travel here.",
+    "المترو أسرع طريقة للتنقل هنا."
+   ],
+   [
+    "It's one of the most expensive areas in Cairo.",
+    "دي واحدة من أغلى المناطق في القاهرة."
+   ],
+   [
+    "The worst time to drive is rush hour.",
+    "أوحش وقت للسواقة هو وقت الزحمة."
+   ],
+   [
+    "What's the best restaurant in your neighbourhood?",
+    "إيه أحسن مطعم في حيك؟"
+   ],
+   [
+    "Public transport is the cheapest option.",
+    "المواصلات العامة أرخص اختيار."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It's the most big mall.",
+    "It's the biggest mall.",
+    "الصفة القصيرة بتاخد est مش most."
+   ],
+   [
+    "Cairo is the biggest city of Africa.",
+    "Cairo is the biggest city in Africa.",
+    "in + قارة/بلد/مدينة."
+   ],
+   [
+    "She is the more experienced.",
+    "She is the most experienced.",
+    "most للتفضيل مش more."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What's the best way to get downtown?",
+   "ar": "إيه أحسن طريقة للوصول لوسط البلد؟"
+  },
+  {
+   "spk": "B",
+   "text": "The metro. It's the fastest, and it's the cheapest too.",
+   "ar": "المترو. هو الأسرع، وكمان الأرخص."
+  },
+  {
+   "spk": "A",
+   "text": "Is parking really that bad?",
+   "ar": "الركن فعلاً وحش للدرجة دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's the worst part of living here. The centre has the highest parking prices.",
+   "ar": "ده أوحش حاجة في العيشة هنا. الوسط فيه أعلى أسعار ركن."
+  },
+  {
+   "spk": "A",
+   "text": "And for families?",
+   "ar": "وللعيلات؟"
+  },
+  {
+   "spk": "B",
+   "text": "The suburbs are the most convenient. There's more space, fresh air and a big square with bike lanes.",
+   "ar": "الضواحي أريح. في مساحة أكتر وهوا نضيف وميدان كبير بمسارات عجل."
+  },
+  {
+   "spk": "A",
+   "text": "What about facilities?",
+   "ar": "والمرافق؟"
+  },
+  {
+   "spk": "B",
+   "text": "We have one of the biggest sports facilities in the city, and the newest cinema.",
+   "ar": "عندنا واحد من أكبر المرافق الرياضية في المدينة، وأحدث سينما."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "This is the ___ mosque in the city.",
+   "options": [
+    "oldest",
+    "most old",
+    "older",
+    "old"
+   ],
+   "answer": 0,
+   "why": "صفة قصيرة في التفضيل = the oldest."
+  },
+  {
+   "type": "mcq",
+   "q": "It's one of the ___ areas in Cairo.",
+   "options": [
+    "most expensive",
+    "more expensive",
+    "expensivest",
+    "expensive"
+   ],
+   "answer": 0,
+   "why": "one of the + most + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: public transport",
+   "options": [
+    "العربيات الخاصة",
+    "المواصلات العامة",
+    "التاكسي",
+    "المترو بس"
+   ],
+   "answer": 1,
+   "why": "public transport = المواصلات العامة."
+  },
+  {
+   "type": "mcq",
+   "q": "The metro is the ___ way to travel.",
+   "options": [
+    "fastest",
+    "most fast",
+    "faster",
+    "fast"
+   ],
+   "answer": 0,
+   "why": "fast → the fastest."
+  },
+  {
+   "type": "tf",
+   "q": "\"A pedestrian\" is someone who walks.",
+   "answer": true,
+   "why": "pedestrian = شخص ماشي."
+  },
+  {
+   "type": "tf",
+   "q": "We say: It's the most big mall.",
+   "answer": false,
+   "why": "big → the biggest."
+  },
+  {
+   "type": "fill",
+   "q": "We were stuck in a traffic ___ for an hour.",
+   "answers": [
+    "jam"
+   ],
+   "why": "traffic jam = زحمة مرورية."
+  },
+  {
+   "type": "fill",
+   "q": "Take the second exit at the ___ .",
+   "answers": [
+    "roundabout"
+   ],
+   "why": "roundabout = دوار."
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "is",
+    "metro",
+    "The",
+    "fastest",
+    "option"
+   ],
+   "answer": "The metro is the fastest option",
+   "why": "the + صفة + est."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ده أوحش وقت للسواقة، والإيجار هنا أعلى سعر.",
+   "answers": [
+    "This is the worst time to drive, and the rent here is the highest.",
+    "This is the worst time to drive and the rent here is the highest"
+   ],
+   "why": "worst/highest شاذة ومنتظمة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Residents say the new square is the most convenient place for families.",
+   "answers": [
+    "السكان بيقولوا إن الميدان الجديد أريح مكان للعيلات.",
+    "السكان يقولون إن الميدان الجديد هو المكان الأنسب للعائلات"
+   ],
+   "why": "residents = سكان، most convenient = أريح."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "It's the ___ restaurant in the area.",
+   "options": [
+    "best",
+    "goodest",
+    "most good",
+    "better"
+   ],
+   "answer": 0,
+   "why": "good → the best."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a place where you can leave your car?",
+   "options": [
+    "parking",
+    "square",
+    "lift",
+    "lane"
+   ],
+   "answer": 0,
+   "why": "parking = ركن السيارات."
+  },
+  {
+   "type": "mcq",
+   "q": "The building has a ___ , so we don't use the stairs.",
+   "options": [
+    "lift",
+    "lane",
+    "square",
+    "stop"
+   ],
+   "answer": 0,
+   "why": "lift = أسانسير."
+  },
+  {
+   "type": "order",
+   "words": [
+    "cinema",
+    "is",
+    "This",
+    "newest",
+    "the"
+   ],
+   "answer": "This is the newest cinema",
+   "why": "the + newest."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: the skyline",
+   "options": [
+    "أفق المدينة",
+    "السماء",
+    "الشمس",
+    "الشارع"
+   ],
+   "answer": 0,
+   "why": "skyline = أفق المدينة."
+  }
+ ]
+}

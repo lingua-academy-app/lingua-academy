@@ -1,0 +1,466 @@
+{
+ "id": "en-a2-u6-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 6,
+ "unit_title": "City Life and Comparisons",
+ "order": 1,
+ "title": "The city and the countryside: comparatives",
+ "goal": "Compare two places with -er and more, and talk about where people live.",
+ "explain_ar": "عشان تقارن حاجتين: الصفة القصيرة بتاخد er + than (Cairo is bigger than Alexandria)، والصفة الطويلة بتاخد more + الصفة (The city is more expensive than the village). ولو الصفة منتهية بـ y بنقلبها i (noisy → noisier، easy → easier). وفي صفات شاذة: good → better، bad → worse، far → further. وبنستخدم much أو a lot للتأكيد: Cairo is much bigger than my town. وكلمات المكان: city، countryside (الريف)، village (قرية)، suburb (ضاحية)، downtown (وسط البلد)، neighbourhood (الحي)، skyscraper (ناطحة سحاب)، pollution (تلوث)، noisy، peaceful (هادي)، convenient (مريح/قريب من كل حاجة).",
+ "vocab": [
+  {
+   "w": "countryside",
+   "ipa": "/ˈkʌntrisaɪd/",
+   "ar": "الريف",
+   "pron": "كانتري سايد",
+   "pos": "noun",
+   "ex": "Life in the countryside is slower and quieter.",
+   "ex_ar": "الحياة في الريف أبطأ وأهدى.",
+   "rel": "city (عكس) · village (جزء منه)",
+   "use": "in the countryside = في الريف. غير معدود."
+  },
+  {
+   "w": "village",
+   "ipa": "/ˈvɪlɪdʒ/",
+   "ar": "قرية",
+   "pron": "فيلِج",
+   "pos": "noun",
+   "ex": "My grandparents live in a small village near the Nile.",
+   "ex_ar": "جدي وجدتي عايشين في قرية صغيرة جنب النيل.",
+   "rel": "town (أكبر) · city (أكبر)",
+   "use": "الجمع villages."
+  },
+  {
+   "w": "pollution",
+   "ipa": "/pəˈluːʃn/",
+   "ar": "تلوث",
+   "pron": "بَلوشِن",
+   "pos": "noun",
+   "ex": "There is a lot of pollution in big cities.",
+   "ex_ar": "في تلوث كتير في المدن الكبيرة.",
+   "rel": "clean air (عكس) · noise (مرتبط)",
+   "use": "غير معدود: air pollution / a lot of pollution."
+  },
+  {
+   "w": "noisy",
+   "ipa": "/ˈnɔɪzi/",
+   "ar": "صوته عالي / مزعج",
+   "pron": "نويزي",
+   "pos": "adjective",
+   "ex": "Our street is noisier than I expected.",
+   "ex_ar": "شارعنا صوته أعلى مما توقعت.",
+   "rel": "quiet (عكس) · loud (مرادف قريب)",
+   "use": "مقارنة: noisier. الاسم noise."
+  },
+  {
+   "w": "skyscraper",
+   "ipa": "/ˈskaɪskreɪpə/",
+   "ar": "ناطحة سحاب",
+   "pron": "سكاي سكريپَه",
+   "pos": "noun",
+   "ex": "New skyscrapers are changing the city centre.",
+   "ex_ar": "نواطح سحاب جديدة بتغيّر وسط المدينة.",
+   "rel": "building (أعم) · village house (عكس)",
+   "use": "الجمع skyscrapers."
+  },
+  {
+   "w": "facility",
+   "ipa": "/fəˈsɪləti/",
+   "ar": "مرفق / تسهيل",
+   "pron": "فَسيلِتي",
+   "pos": "noun",
+   "ex": "The area has good facilities: a library, a pool and a park.",
+   "ex_ar": "المنطقة فيها مرافق حلوة: مكتبة وحمام سباحة وحديقة.",
+   "rel": "service (مرادف قريب) · nothing available (عكس)",
+   "use": "الجمع facilities (أكتر شيوعاً). sports facilities."
+  },
+  {
+   "w": "neighbourhood",
+   "ipa": "/ˈneɪbəhʊd/",
+   "ar": "الحي",
+   "pron": "نيبَهود",
+   "pos": "noun",
+   "ex": "Our neighbourhood is safe and friendly.",
+   "ex_ar": "حينا آمن وودود.",
+   "rel": "area (مرادف) · district (مرادف رسمي)",
+   "use": "in my neighbourhood. الأمريكية neighbourhood."
+  },
+  {
+   "w": "suburb",
+   "ipa": "/ˈsʌbɜːb/",
+   "ar": "ضاحية",
+   "pron": "سَبِرب",
+   "pos": "noun",
+   "ex": "They moved to a suburb because the centre was too expensive.",
+   "ex_ar": "انتقلوا لضاحية لأن الوسط كان غالي أوي.",
+   "rel": "city centre (عكس) · countryside (أبعد)",
+   "use": "in the suburbs = في الضواحي."
+  },
+  {
+   "w": "downtown",
+   "ipa": "/ˌdaʊnˈtaʊn/",
+   "ar": "وسط البلد",
+   "pron": "داون تاون",
+   "pos": "noun / adjective",
+   "ex": "Downtown is busy during the week.",
+   "ex_ar": "وسط البلد مشغول في أيام الأسبوع.",
+   "rel": "city centre (مرادف) · suburb (عكس)",
+   "use": "go downtown / downtown Cairo. أكتر أمريكي."
+  },
+  {
+   "w": "peaceful",
+   "ipa": "/ˈpiːsfl/",
+   "ar": "هادي / ساكن",
+   "pron": "پيسفِل",
+   "pos": "adjective",
+   "ex": "The village is much more peaceful than the city.",
+   "ex_ar": "القرية أهدى بكتير من المدينة.",
+   "rel": "quiet (مرادف) · noisy (عكس)",
+   "use": "a peaceful place / a peaceful evening."
+  },
+  {
+   "w": "convenient",
+   "ipa": "/kənˈviːniənt/",
+   "ar": "مريح / قريب من كل حاجة",
+   "pron": "كَنفينيَنت",
+   "pos": "adjective",
+   "ex": "The flat is convenient for the metro and the shops.",
+   "ex_ar": "الشقة مريحة وقريبة من المترو والمحلات.",
+   "rel": "easy (مرادف قريب) · inconvenient (عكس)",
+   "use": "convenient for + مكان. الاسم convenience."
+  },
+  {
+   "w": "modern",
+   "ipa": "/ˈmɒdn/",
+   "ar": "حديث",
+   "pron": "مودِن",
+   "pos": "adjective",
+   "ex": "The new library is more modern than the old one.",
+   "ex_ar": "المكتبة الجديدة أحدث من القديمة.",
+   "rel": "ancient (عكس) · new (مرادف قريب)",
+   "use": "modern building / modern life."
+  },
+  {
+   "w": "ancient",
+   "ipa": "/ˈeɪnʃənt/",
+   "ar": "قديم جداً",
+   "pron": "يَنشَنت",
+   "pos": "adjective",
+   "ex": "The ancient part of the city is full of small streets.",
+   "ex_ar": "الجزء القديم جداً من المدينة مليان شوارع صغيرة.",
+   "rel": "modern (عكس) · historic (مرادف قريب)",
+   "use": "ancient history / ancient buildings."
+  },
+  {
+   "w": "historic",
+   "ipa": "/hɪˈstɒrɪk/",
+   "ar": "تاريخي",
+   "pron": "هيستورِك",
+   "pos": "adjective",
+   "ex": "It's a historic area with old mosques and markets.",
+   "ex_ar": "منطقة تاريخية فيها جوامع وأسواق قديمة.",
+   "rel": "ancient (مرادف قريب) · modern (عكس)",
+   "use": "a historic city. متتلخبطش مع historical (متعلق بالتاريخ)."
+  },
+  {
+   "w": "lifestyle",
+   "ipa": "/ˈlaɪfstaɪl/",
+   "ar": "نمط الحياة",
+   "pron": "لايفستايل",
+   "pos": "noun",
+   "ex": "People move to the countryside for a healthier lifestyle.",
+   "ex_ar": "الناس بتنتقل للريف عشان نمط حياة أصح.",
+   "rel": "way of life (مرادف) · habit (أضيق)",
+   "use": "a healthy lifestyle / a busy lifestyle."
+  },
+  {
+   "w": "subway",
+   "ipa": "/ˈsʌbweɪ/",
+   "ar": "مترو الأنفاق",
+   "pron": "سَبوي",
+   "pos": "noun",
+   "ex": "The subway is faster than the bus in the morning.",
+   "ex_ar": "المترو أسرع من الباص في الصبح.",
+   "rel": "metro (مرادف) · tram (فوق الأرض)",
+   "use": "take the subway. البريطاني بيقول underground أو tube."
+  },
+  {
+   "w": "tram",
+   "ipa": "/træm/",
+   "ar": "ترام",
+   "pron": "ترام",
+   "pos": "noun",
+   "ex": "An old tram goes through the city centre.",
+   "ex_ar": "ترام قديم بيمشي في وسط المدينة.",
+   "rel": "bus (مرادف في الوظيفة) · subway (تحت الأرض)",
+   "use": "by tram / take the tram."
+  }
+ ],
+ "grammar": {
+  "title": "Comparatives: -er and more",
+  "ar": "صفة قصيرة (مقطع واحد غالباً) + er: small → smaller، big → bigger (بنضاعف الحرف)، easy → easier (y بتتحول i)، nice → nicer. صفة طويلة (تلات مقاطع أو أكتر) بنستخدم more: more expensive، more peaceful، more modern. وبعد الصفة بنحط than: The city is bigger than the village. صفات شاذة: good → better، bad → worse، far → further. وللتأكيد: much / a lot / a little + er: much bigger، a little cheaper. سؤال المقارنة: Which is better, the city or the countryside?",
+  "examples": [
+   [
+    "Cairo is much bigger than Alexandria.",
+    "القاهرة أكبر بكتير من إسكندرية."
+   ],
+   [
+    "The countryside is quieter and more peaceful.",
+    "الريف أهدى وأكثر سكوناً."
+   ],
+   [
+    "This flat is cheaper than the one downtown.",
+    "الشقة دي أرخص من اللي في وسط البلد."
+   ],
+   [
+    "The metro is faster than the bus.",
+    "المترو أسرع من الباص."
+   ],
+   [
+    "My neighbourhood is friendlier than I expected.",
+    "حينا أرحم/أود مما توقعت."
+   ],
+   [
+    "Which is better for families, a suburb or the centre?",
+    "إيه الأحسن للعيلات، ضاحية ولا الوسط؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "The city is more big than the village.",
+    "The city is bigger than the village.",
+    "الصفة القصيرة بتاخد er مش more."
+   ],
+   [
+    "My street is more noisy.",
+    "My street is noisier.",
+    "y بتتحول i: noisier."
+   ],
+   [
+    "Cairo is bigger that Alexandria.",
+    "Cairo is bigger than Alexandria.",
+    "than مش that."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You moved to a suburb last month. How is it?",
+   "ar": "انتقلت لضاحية الشهر اللي فات. عاملة إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Much quieter than downtown, and the air is cleaner.",
+   "ar": "أهدى بكتير من وسط البلد، والهوا أنضف."
+  },
+  {
+   "spk": "A",
+   "text": "Is it convenient for work?",
+   "ar": "مريحة للشغل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not really. The commute is longer, but the rent is cheaper.",
+   "ar": "مش أوي. المشوار أطول، بس الإيجار أرخص."
+  },
+  {
+   "spk": "A",
+   "text": "And facilities?",
+   "ar": "والمرافق؟"
+  },
+  {
+   "spk": "B",
+   "text": "There's a new sports facility and a bigger park than the one in the centre.",
+   "ar": "في مرفق رياضي جديد وحديقة أكبر من اللي في الوسط."
+  },
+  {
+   "spk": "A",
+   "text": "Would you go back to the city?",
+   "ar": "هترجع المدينة تاني؟"
+  },
+  {
+   "spk": "B",
+   "text": "Maybe later. For now the lifestyle here is better for my family.",
+   "ar": "يمكن بعدين. دلوقتي نمط الحياة هنا أحسن لعيلتي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The countryside is ___ than the city.",
+   "options": [
+    "more peaceful",
+    "peacefuller",
+    "most peaceful",
+    "peaceful"
+   ],
+   "answer": 0,
+   "why": "صفة طويلة = more + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "My street is ___ than yours.",
+   "options": [
+    "noisier",
+    "more noisy",
+    "noisy",
+    "noisiest"
+   ],
+   "answer": 0,
+   "why": "noisy → noisier (y بتتحول i)."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: the suburbs",
+   "options": [
+    "وسط البلد",
+    "الضواحي",
+    "الريف",
+    "القرية"
+   ],
+   "answer": 1,
+   "why": "suburbs = الضواحي."
+  },
+  {
+   "type": "mcq",
+   "q": "The metro is ___ than the bus in the morning.",
+   "options": [
+    "fast",
+    "faster",
+    "more fast",
+    "fastest"
+   ],
+   "answer": 1,
+   "why": "صفة قصيرة = faster."
+  },
+  {
+   "type": "tf",
+   "q": "\"Pollution\" is worse in big cities.",
+   "answer": true,
+   "why": "التلوث أكتر في المدن الكبيرة."
+  },
+  {
+   "type": "tf",
+   "q": "We say: The city is more big than the village.",
+   "answer": false,
+   "why": "big → bigger."
+  },
+  {
+   "type": "fill",
+   "q": "The rent here is much ___ (cheap) than downtown.",
+   "answers": [
+    "cheaper"
+   ],
+   "why": "cheap → cheaper، و much للتأكيد."
+  },
+  {
+   "type": "fill",
+   "q": "Our ___ has a library, a pool and a park.",
+   "answers": [
+    "neighbourhood",
+    "neighborhood"
+   ],
+   "why": "neighbourhood = الحي."
+  },
+  {
+   "type": "order",
+   "words": [
+    "than",
+    "is",
+    "The",
+    "village",
+    "quieter",
+    "the",
+    "city"
+   ],
+   "answer": "The village is quieter than the city",
+   "why": "مقارنة: صفة + er + than."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "حينا أهدى من وسط البلد، والإيجار أرخص.",
+   "answers": [
+    "My neighbourhood is quieter than downtown, and the rent is cheaper.",
+    "My neighborhood is quieter than downtown and the rent is cheaper"
+   ],
+   "why": "quieter/cheaper + than."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "The new library is more modern than the old one, but it's further from my flat.",
+   "answers": [
+    "المكتبة الجديدة أحدث من القديمة، بس أبعد من شقتي.",
+    "المكتبة الجديدة أكثر حداثة من القديمة، لكنها أبعد عن شقتي"
+   ],
+   "why": "more modern، further (شاذة)."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "This area is ___ than I thought.",
+   "options": [
+    "convenienter",
+    "more convenient",
+    "most convenient",
+    "convenient"
+   ],
+   "answer": 1,
+   "why": "صفة طويلة = more convenient."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a very tall building?",
+   "options": [
+    "skyscraper",
+    "suburb",
+    "village",
+    "facility"
+   ],
+   "answer": 0,
+   "why": "skyscraper = ناطحة سحاب."
+  },
+  {
+   "type": "mcq",
+   "q": "Life in the ___ is slower.",
+   "options": [
+    "countryside",
+    "downtown",
+    "skyscraper",
+    "subway"
+   ],
+   "answer": 0,
+   "why": "countryside = الريف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "flat",
+    "This",
+    "than",
+    "cheaper",
+    "is",
+    "one",
+    "that"
+   ],
+   "answer": "This flat is cheaper than that one",
+   "why": "cheaper + than."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: a historic area",
+   "options": [
+    "منطقة جديدة",
+    "منطقة تاريخية",
+    "منطقة صناعية",
+    "منطقة سكنية"
+   ],
+   "answer": 1,
+   "why": "historic = تاريخي."
+  }
+ ]
+}

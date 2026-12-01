@@ -1,0 +1,469 @@
+{
+ "id": "en-a2-u6-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 6,
+ "unit_title": "City Life and Comparisons",
+ "order": 3,
+ "title": "As ... as, not as ... as, and choosing where to live",
+ "goal": "Compare places that are equal or not equal, and describe streets and buildings in a city.",
+ "explain_ar": "لو حاجتين زي بعض: as + صفة + as. The new flat is as big as the old one. ولو مش زي بعض: not as + صفة + as. The suburb isn't as busy as the centre. وكمان The same as: My street is the same as yours (مشابه). ولو عايز تقول إن الفرق كبير أو صغير: much bigger، a bit more expensive. وكلمات الشوارع والمباني: avenue (شارع كبير)، alley (حارة)، crossroads، pedestrian crossing، one-way street، dead end (طريق مسدود)، block of flats (عمارة سكنية)، apartment (شقة)، fountain (نافورة)، harbour (ميناء)، escalator (سلم متحرك)، outskirts (أطراف المدينة)، district (منطقة)، litter (زبالة)، recycling (إعادة تدوير)، tourism، local (محلي).",
+ "vocab": [
+  {
+   "w": "fountain",
+   "ipa": "/ˈfaʊntən/",
+   "ar": "نافورة",
+   "pron": "فاونـتِن",
+   "pos": "noun",
+   "ex": "Children play near the fountain in the square.",
+   "ex_ar": "الأطفال بيلعبوا جنب النافورة في الميدان.",
+   "rel": "pool (مرادف قريب) · tap (مختلف)",
+   "use": "in the fountain / next to the fountain."
+  },
+  {
+   "w": "harbour",
+   "ipa": "/ˈhɑːbə/",
+   "ar": "ميناء",
+   "pron": "هابَه",
+   "pos": "noun",
+   "ex": "There are small boats in the harbour.",
+   "ex_ar": "في مراكب صغيرة في الميناء.",
+   "rel": "port (مرادف) · airport (مختلف)",
+   "use": "الأمريكي بيكتبها harbor."
+  },
+  {
+   "w": "block of flats",
+   "ipa": "/blɒk əv flæts/",
+   "ar": "عمارة سكنية",
+   "pron": "بلوك أوف فلاتس",
+   "pos": "noun phrase",
+   "ex": "They live in a new block of flats near the metro.",
+   "ex_ar": "ساكنين في عمارة جديدة جنب المترو.",
+   "rel": "apartment (جزء منها) · house (عكس)",
+   "use": "الأمريكي: apartment building. الجمع blocks of flats."
+  },
+  {
+   "w": "apartment",
+   "ipa": "/əˈpɑːtmənt/",
+   "ar": "شقة",
+   "pron": "أپاتمَنت",
+   "pos": "noun",
+   "ex": "The apartment is on the fifth floor.",
+   "ex_ar": "الشقة في الدور الخامس.",
+   "rel": "flat (مرادف بريطاني) · house (عكس)",
+   "use": "rent an apartment / a two-bedroom apartment."
+  },
+  {
+   "w": "local",
+   "ipa": "/ˈləʊkl/",
+   "ar": "محلي / من نفس المنطقة",
+   "pron": "لوكِل",
+   "pos": "adjective / noun",
+   "ex": "The local shops are cheaper than the supermarket.",
+   "ex_ar": "المحلات المحلية أرخص من السوبرماركت.",
+   "rel": "foreign (عكس) · resident (مرتبط)",
+   "use": "local people / the locals = أهل البلد."
+  },
+  {
+   "w": "tourism",
+   "ipa": "/ˈtʊərɪzəm/",
+   "ar": "السياحة",
+   "pron": "توريزِم",
+   "pos": "noun",
+   "ex": "Tourism brings a lot of money to the city.",
+   "ex_ar": "السياحة بتجيب فلوس كتير للمدينة.",
+   "rel": "travel (مرادف قريب) · business (مختلف)",
+   "use": "غير معدود. tourist = سائح."
+  },
+  {
+   "w": "escalator",
+   "ipa": "/ˈeskəleɪtə/",
+   "ar": "سلم متحرك",
+   "pron": "إسكَلَيتَه",
+   "pos": "noun",
+   "ex": "Take the escalator to the second floor.",
+   "ex_ar": "خد السلم المتحرك للدور التاني.",
+   "rel": "lift (مرادف في الوظيفة) · stairs (عكس)",
+   "use": "on the escalator."
+  },
+  {
+   "w": "crossroads",
+   "ipa": "/ˈkrɒsrəʊdz/",
+   "ar": "تقاطع طرق",
+   "pron": "كروس رودز",
+   "pos": "noun",
+   "ex": "Turn left at the crossroads.",
+   "ex_ar": "خد شمال عند التقاطع.",
+   "rel": "roundabout (مختلف) · junction (أعم)",
+   "use": "at the crossroads. دايماً جمع."
+  },
+  {
+   "w": "pedestrian crossing",
+   "ipa": "/pəˈdestriən ˈkrɒsɪŋ/",
+   "ar": "معبر للمشاة",
+   "pron": "بِدِستريَن كروسِنج",
+   "pos": "noun phrase",
+   "ex": "Always use the pedestrian crossing.",
+   "ex_ar": "استخدم معبر المشاة دايماً.",
+   "rel": "zebra crossing (مرادف) · jaywalking (عكس)",
+   "use": "at the pedestrian crossing."
+  },
+  {
+   "w": "one-way street",
+   "ipa": "/wʌn weɪ striːt/",
+   "ar": "شارع اتجاه واحد",
+   "pron": "وَن واي ستريت",
+   "pos": "noun phrase",
+   "ex": "It's a one-way street, so we can't go back.",
+   "ex_ar": "ده شارع اتجاه واحد، فمش نقدر نرجع.",
+   "rel": "two-way street (عكس) · dead end (مختلف)",
+   "use": "on a one-way street."
+  },
+  {
+   "w": "dead end",
+   "ipa": "/ded end/",
+   "ar": "طريق مسدود",
+   "pron": "ديد إند",
+   "pos": "noun phrase",
+   "ex": "Our street is a dead end, so it's quiet.",
+   "ex_ar": "شارعنا طريق مسدود، فهادي.",
+   "rel": "main road (عكس) · one-way street (مختلف)",
+   "use": "at a dead end. كمان مجازاً: وصلنا لطريق مسدود."
+  },
+  {
+   "w": "avenue",
+   "ipa": "/ˈævənjuː/",
+   "ar": "شارع كبير / جادة",
+   "pron": "أفَنيو",
+   "pos": "noun",
+   "ex": "The avenue is full of trees and cafés.",
+   "ex_ar": "الجادة مليانة شجر وكافيهات.",
+   "rel": "street (أعم) · alley (أصغر)",
+   "use": "on the avenue."
+  },
+  {
+   "w": "alley",
+   "ipa": "/ˈæli/",
+   "ar": "حارة / زقاق",
+   "pron": "آلي",
+   "pos": "noun",
+   "ex": "We walked through a narrow alley to the market.",
+   "ex_ar": "مشينا في حارة ضيقة للسوق.",
+   "rel": "avenue (عكس) · street (أعم)",
+   "use": "الجمع alleys."
+  },
+  {
+   "w": "outskirts",
+   "ipa": "/ˈaʊtskɜːts/",
+   "ar": "أطراف المدينة",
+   "pron": "أوتسكِرتس",
+   "pos": "noun",
+   "ex": "The factory is on the outskirts of the city.",
+   "ex_ar": "المصنع في أطراف المدينة.",
+   "rel": "centre (عكس) · suburb (مرادف قريب)",
+   "use": "on the outskirts of + مدينة. دايماً جمع."
+  },
+  {
+   "w": "district",
+   "ipa": "/ˈdɪstrɪkt/",
+   "ar": "منطقة / حي إداري",
+   "pron": "دِستريكت",
+   "pos": "noun",
+   "ex": "This district is famous for its restaurants.",
+   "ex_ar": "المنطقة دي مشهورة بمطاعمها.",
+   "rel": "neighbourhood (مرادف قريب) · area (أعم)",
+   "use": "a business district / a residential district."
+  },
+  {
+   "w": "litter",
+   "ipa": "/ˈlɪtə/",
+   "ar": "زبالة / قمامة ملقاة",
+   "pron": "ليتَه",
+   "pos": "noun",
+   "ex": "There's a lot of litter in the streets near the market.",
+   "ex_ar": "في زبالة كتير في الشوارع جنب السوق.",
+   "rel": "rubbish (مرادف) · clean street (عكس)",
+   "use": "غير معدود: drop litter = يرمي زبالة."
+  },
+  {
+   "w": "recycling",
+   "ipa": "/ˌriːˈsaɪklɪŋ/",
+   "ar": "إعادة تدوير",
+   "pron": "ريسايكلِنج",
+   "pos": "noun",
+   "ex": "The council started a recycling programme last year.",
+   "ex_ar": "المجلس بدأ برنامج إعادة تدوير السنة اللي فاتت.",
+   "rel": "waste (مرتبط) · litter (مختلف)",
+   "use": "غير معدود. الفعل recycle."
+  }
+ ],
+ "grammar": {
+  "title": "as ... as and not as ... as",
+  "ar": "لو حاجتين متساويتين: as + صفة + as. My new flat is as big as the old one. ولو واحدة أقل: not as + صفة + as. The suburb isn't as noisy as the centre. وبنستخدم the same as: My street is the same as yours. ولما الفرق بسيط أو كبير: a bit + صفة + er / much + صفة + er. والتفضيل بنعيده: the biggest، the most convenient. وكلمات الوصف: narrow (ضيقة)، wide (واسعة)، busy، quiet، clean، dirty.",
+  "examples": [
+   [
+    "The new flat is as big as the old one.",
+    "الشقة الجديدة قديمة زي القديمة في المساحة."
+   ],
+   [
+    "The suburb isn't as busy as the centre.",
+    "الضاحية مش زحمة زي الوسط."
+   ],
+   [
+    "My street is much quieter than the main road.",
+    "شارعي أهدى بكتير من الشارع الرئيسي."
+   ],
+   [
+    "The alleys in the old town are narrower than the avenues.",
+    "حارات البلد القديمة أضيق من الجادات."
+   ],
+   [
+    "Is the rent the same as last year?",
+    "الإيجار زي السنة اللي فاتت؟"
+   ],
+   [
+    "The outskirts are cheaper, but not as convenient.",
+    "الأطراف أرخص، بس مش مريحة زي الوسط."
+   ]
+  ],
+  "mistakes": [
+   [
+    "My flat is as bigger as yours.",
+    "My flat is as big as yours.",
+    "as + صفة أساسية + as."
+   ],
+   [
+    "The suburb isn't so noisy than the centre.",
+    "The suburb isn't as noisy as the centre.",
+    "not as ... as، مش than."
+   ],
+   [
+    "It's more cheap than the other one.",
+    "It's cheaper than the other one.",
+    "صفة قصيرة = cheaper."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "We're choosing between two flats. One downtown, one on the outskirts.",
+   "ar": "بيننا شقتين. واحدة في الوسط وواحدة في الأطراف."
+  },
+  {
+   "spk": "B",
+   "text": "Which is bigger?",
+   "ar": "أنهي أكبر؟"
+  },
+  {
+   "spk": "A",
+   "text": "The one on the outskirts. It's as big as the other one, but much cheaper.",
+   "ar": "اللي في الأطراف. هي زي التانية في المساحة، بس أرخص بكتير."
+  },
+  {
+   "spk": "B",
+   "text": "And the area?",
+   "ar": "والمنطقة؟"
+  },
+  {
+   "spk": "A",
+   "text": "It isn't as convenient. There's no metro, and the street is a dead end.",
+   "ar": "مش مريحة زي الوسط. مفيش مترو، والشارع طريق مسدود."
+  },
+  {
+   "spk": "B",
+   "text": "A dead end is good for noise, though. Is there a bus stop?",
+   "ar": "الطريق المسدود كويس للضوضاء. في موقف باص؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, five minutes away, and the district has a new square with a fountain.",
+   "ar": "أيوه، على خمس دقايق، والمنطقة فيها ميدان جديد بنافورة."
+  },
+  {
+   "spk": "B",
+   "text": "Then I'd take the cheaper one. The extra money is worth more than the metro.",
+   "ar": "يبقى أنا هاخد الأرخص. الفلوس الزيادة تستاهل أكتر من المترو."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My flat is as ___ as yours.",
+   "options": [
+    "big",
+    "bigger",
+    "biggest",
+    "more big"
+   ],
+   "answer": 0,
+   "why": "as + صفة أساسية + as."
+  },
+  {
+   "type": "mcq",
+   "q": "The suburb isn't ___ busy as the centre.",
+   "options": [
+    "as",
+    "than",
+    "so",
+    "more"
+   ],
+   "answer": 0,
+   "why": "not as ... as."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: on the outskirts",
+   "options": [
+    "في وسط المدينة",
+    "في أطراف المدينة",
+    "في الضواحي البعيدة",
+    "في القرية"
+   ],
+   "answer": 1,
+   "why": "outskirts = أطراف المدينة."
+  },
+  {
+   "type": "mcq",
+   "q": "Our street is a ___ end, so there's no traffic.",
+   "options": [
+    "dead",
+    "one",
+    "cross",
+    "stop"
+   ],
+   "answer": 0,
+   "why": "dead end = طريق مسدود."
+  },
+  {
+   "type": "tf",
+   "q": "An alley is wider than an avenue.",
+   "answer": false,
+   "why": "alley حارة ضيقة، avenue شارع كبير."
+  },
+  {
+   "type": "tf",
+   "q": "We say: My flat is as bigger as yours.",
+   "answer": false,
+   "why": "as big as، من غير er."
+  },
+  {
+   "type": "fill",
+   "q": "Always use the pedestrian ___ when you cross the road.",
+   "answers": [
+    "crossing"
+   ],
+   "why": "pedestrian crossing = معبر مشاة."
+  },
+  {
+   "type": "fill",
+   "q": "The council started a ___ programme to reduce waste.",
+   "answers": [
+    "recycling"
+   ],
+   "why": "recycling = إعادة تدوير."
+  },
+  {
+   "type": "order",
+   "words": [
+    "as",
+    "as",
+    "The",
+    "isn't",
+    "flat",
+    "big",
+    "old",
+    "the",
+    "new",
+    "one"
+   ],
+   "answer": "The new flat isn't as big as the old one",
+   "why": "not as + صفة + as للمقارنة بالنقص."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الإيجار في الأطراف أرخص، بس مش مريح زي الوسط.",
+   "answers": [
+    "The rent on the outskirts is cheaper, but it isn't as convenient as the centre.",
+    "The rent on the outskirts is cheaper but it isn't as convenient as the centre"
+   ],
+   "why": "cheaper + not as ... as."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "There's a lot of litter in the alleys near the market.",
+   "answers": [
+    "في زبالة كتير في الحارات جنب السوق.",
+    "هناك الكثير من القمامة في الأزقة قرب السوق"
+   ],
+   "why": "litter = زبالة، alleys = حارات."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "This district is ___ than my neighbourhood.",
+   "options": [
+    "cleaner",
+    "more clean",
+    "cleanest",
+    "as clean"
+   ],
+   "answer": 0,
+   "why": "صفة قصيرة = cleaner."
+  },
+  {
+   "type": "mcq",
+   "q": "Which place is on the water?",
+   "options": [
+    "the harbour",
+    "the avenue",
+    "the alley",
+    "the district"
+   ],
+   "answer": 0,
+   "why": "harbour = ميناء."
+  },
+  {
+   "type": "mcq",
+   "q": "We took the ___ to the second floor.",
+   "options": [
+    "escalator",
+    "crossroads",
+    "fountain",
+    "litter"
+   ],
+   "answer": 0,
+   "why": "escalator = سلم متحرك."
+  },
+  {
+   "type": "order",
+   "words": [
+    "as",
+    "is",
+    "rent",
+    "The",
+    "as",
+    "high",
+    "last",
+    "year"
+   ],
+   "answer": "The rent is as high as last year",
+   "why": "as + صفة + as."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: a one-way street",
+   "options": [
+    "شارع اتجاه واحد",
+    "شارع رئيسي",
+    "طريق مسدود",
+    "شارع للمشاة"
+   ],
+   "answer": 0,
+   "why": "one-way street = اتجاه واحد."
+  }
+ ]
+}
