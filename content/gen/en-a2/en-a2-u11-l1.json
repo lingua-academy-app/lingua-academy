@@ -1,0 +1,540 @@
+{
+ "id": "en-a2-u11-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 11,
+ "unit_title": "Feelings and Relationships",
+ "order": 1,
+ "title": "She spoke politely: feelings and adverbs of manner",
+ "goal": "Describe how people feel and how they do things with adverbs of manner.",
+ "explain_ar": "عشان تصف إزاي حد بيعمل حاجة، بناخد الصفة ونضيف ly: polite → politely، careful → carefully، quiet → quietly. وممكن تيجي بعد الفعل: She spoke politely. أو قبل الصفة: He was terribly tired. وصفتين شاذتين: good → well، fast → fast، hard → hard (مش hardly، لأن hardly معناها تقريباً مش). وكلمات المشاعر: grateful (شاكر)، jealous (غيور)، embarrassed (محرج)، furious (غضبان جداً)، anxious (قلقان)، relieved (مرتاح بعد قلق)، curious (فضولي)، generous (كريم)، selfish (أناني)، gentle (وديع)، stubborn (عنيد)، loyal (مخلص)، moody (متقلب المزاج)، cheerful (مرح)، miserable (تعيس)، terrified (مرعوب)، exhausted (منهك)، thrilled (مبسوط جداً)، ashamed (مكسوف/خجلان)، satisfied (راضي)، brave (شجاع)، silly (سخيف)، sensible (عاقل)، sensitive (حساس).",
+ "vocab": [
+  {
+   "w": "grateful",
+   "ipa": "/ˈɡreɪtfl/",
+   "ar": "شاكر / ممتن",
+   "pron": "جريت فِل",
+   "pos": "adjective",
+   "ex": "I am grateful for all your help.",
+   "ex_ar": "أنا شاكر لكل مساعدتك.",
+   "rel": "thankful (شاكر) · ungrateful (ناكر الجميل)",
+   "use": "grateful to somebody for something."
+  },
+  {
+   "w": "jealous",
+   "ipa": "/ˈdʒeləs/",
+   "ar": "غيور",
+   "pron": "چيلَس",
+   "pos": "adjective",
+   "ex": "He gets jealous when she talks to her old friends.",
+   "ex_ar": "بيغير لما تتكلم مع أصحابها القدام.",
+   "rel": "envious (حاسد) · trusting (واثق)",
+   "use": "jealous of + شخص."
+  },
+  {
+   "w": "embarrassed",
+   "ipa": "/ɪmˈbærəst/",
+   "ar": "محرج / مكسوف",
+   "pron": "إمبارَست",
+   "pos": "adjective",
+   "ex": "I felt embarrassed when I forgot his name.",
+   "ex_ar": "اتكسفت لما نسيت اسمه.",
+   "rel": "ashamed (خجلان) · proud (فخور)",
+   "use": "embarrassed about + حاجة."
+  },
+  {
+   "w": "furious",
+   "ipa": "/ˈfjʊəriəs/",
+   "ar": "غضبان جداً",
+   "pron": "فيوريَس",
+   "pos": "adjective",
+   "ex": "She was furious when they cancelled the flight.",
+   "ex_ar": "كانت غضبانة جداً لما ألغوا الرحلة.",
+   "rel": "angry (غضبان) · calm (هادي)",
+   "use": "furious with + شخص / about + حاجة."
+  },
+  {
+   "w": "anxious",
+   "ipa": "/ˈæŋkʃəs/",
+   "ar": "قلقان",
+   "pron": "أنكشَس",
+   "pos": "adjective",
+   "ex": "I am anxious about the exam results.",
+   "ex_ar": "أنا قلقان من نتيجة الامتحان.",
+   "rel": "worried (قلقان) · relaxed (مرتاح)",
+   "use": "anxious about + حاجة."
+  },
+  {
+   "w": "relieved",
+   "ipa": "/rɪˈliːvd/",
+   "ar": "مرتاح بعد قلق",
+   "pron": "ريليڤد",
+   "pos": "adjective",
+   "ex": "We were relieved when he called.",
+   "ex_ar": "ارتاحنا لما اتصل.",
+   "rel": "worried (قلقان) · anxious (قلقان)",
+   "use": "relieved that + جملة."
+  },
+  {
+   "w": "curious",
+   "ipa": "/ˈkjʊəriəs/",
+   "ar": "فضولي",
+   "pron": "كيوريَس",
+   "pos": "adjective",
+   "ex": "She is curious about everything.",
+   "ex_ar": "هي فضولية في كل حاجة.",
+   "rel": "interested (مهتم) · bored (زهقان)",
+   "use": "curious about + حاجة."
+  },
+  {
+   "w": "generous",
+   "ipa": "/ˈdʒenərəs/",
+   "ar": "كريم",
+   "pron": "چينَرَس",
+   "pos": "adjective",
+   "ex": "My uncle is generous; he always pays for everybody.",
+   "ex_ar": "عمي كريم؛ دايماً بيدفع عن الكل.",
+   "rel": "mean (بخيل) · selfish (أناني)",
+   "use": "generous with + حاجة."
+  },
+  {
+   "w": "selfish",
+   "ipa": "/ˈselfɪʃ/",
+   "ar": "أناني",
+   "pron": "سيلفِش",
+   "pos": "adjective",
+   "ex": "It was selfish to take the last ticket.",
+   "ex_ar": "كان أناني إنه ياخد أخر تذكرة.",
+   "rel": "generous (كريم) · caring (مهتم)",
+   "use": "selfish behaviour."
+  },
+  {
+   "w": "gentle",
+   "ipa": "/ˈdʒentl/",
+   "ar": "وديع / لطيف",
+   "pron": "چينتِل",
+   "pos": "adjective",
+   "ex": "He is very gentle with the children.",
+   "ex_ar": "هو وديع جداً مع الأطفال.",
+   "rel": "rough (خشن) · kind (لطيف)",
+   "use": "gentle with + شخص."
+  },
+  {
+   "w": "stubborn",
+   "ipa": "/ˈstʌbən/",
+   "ar": "عنيد",
+   "pron": "ستَبَرن",
+   "pos": "adjective",
+   "ex": "He is too stubborn to say sorry.",
+   "ex_ar": "هو عنيد أوي لدرجة إنه ميقولش آسف.",
+   "rel": "flexible (مرن) · easy-going (هادي)",
+   "use": "stubborn about + حاجة."
+  },
+  {
+   "w": "loyal",
+   "ipa": "/ˈlɔɪəl/",
+   "ar": "مخلص",
+   "pron": "لويَل",
+   "pos": "adjective",
+   "ex": "She has been loyal to her friends for years.",
+   "ex_ar": "هي مخلصة لأصحابها من سنين.",
+   "rel": "faithful (مخلص) · disloyal (خاين)",
+   "use": "loyal to + شخص."
+  },
+  {
+   "w": "moody",
+   "ipa": "/ˈmuːdi/",
+   "ar": "متقلب المزاج",
+   "pron": "مودي",
+   "pos": "adjective",
+   "ex": "He is moody in the morning before coffee.",
+   "ex_ar": "مزاجه متقلب الصبح قبل القهوة.",
+   "rel": "cheerful (مرح) · steady (ثابت)",
+   "use": "a moody person / moody weather."
+  },
+  {
+   "w": "cheerful",
+   "ipa": "/ˈtʃɪəfl/",
+   "ar": "مرح / بشوش",
+   "pron": "تشيرفِل",
+   "pos": "adjective",
+   "ex": "Our neighbour is always cheerful.",
+   "ex_ar": "جارنا دايماً بشوش.",
+   "rel": "miserable (تعيس) · sad (حزين)",
+   "use": "a cheerful smile."
+  },
+  {
+   "w": "miserable",
+   "ipa": "/ˈmɪzrəbl/",
+   "ar": "تعيس / بائس",
+   "pron": "ميزرَبِل",
+   "pos": "adjective",
+   "ex": "I felt miserable after the argument.",
+   "ex_ar": "حسيت إني تعيس بعد الخناقة.",
+   "rel": "happy (مبسوط) · cheerful (مرح)",
+   "use": "feel miserable."
+  },
+  {
+   "w": "terrified",
+   "ipa": "/ˈterɪfaɪd/",
+   "ar": "مرعوب",
+   "pron": "تيريفايد",
+   "pos": "adjective",
+   "ex": "She is terrified of flying.",
+   "ex_ar": "هي مرعوبة من الطيران.",
+   "rel": "scared (خايف) · brave (شجاع)",
+   "use": "terrified of + حاجة."
+  },
+  {
+   "w": "exhausted",
+   "ipa": "/ɪɡˈzɔːstɪd/",
+   "ar": "منهك",
+   "pron": "إجزوستِد",
+   "pos": "adjective",
+   "ex": "I was exhausted after the long trip.",
+   "ex_ar": "كنت منهك بعد الرحلة الطويلة.",
+   "rel": "tired (تعبان) · energetic (نشيط)",
+   "use": "feel exhausted. أقوى من tired."
+  },
+  {
+   "w": "thrilled",
+   "ipa": "/θrɪld/",
+   "ar": "مبسوط جداً",
+   "pron": "ثريلْد",
+   "pos": "adjective",
+   "ex": "We are thrilled about the news.",
+   "ex_ar": "إحنا مبسوطين جداً بالخبر.",
+   "rel": "delighted (مبسوط) · disappointed (مخيب)",
+   "use": "thrilled about / with."
+  },
+  {
+   "w": "ashamed",
+   "ipa": "/əˈʃeɪmd/",
+   "ar": "خجلان من نفسه",
+   "pron": "أشيمد",
+   "pos": "adjective",
+   "ex": "He was ashamed of his behaviour.",
+   "ex_ar": "كان خجلان من تصرفه.",
+   "rel": "proud (فخور) · shameless (وقح)",
+   "use": "ashamed of + حاجة."
+  },
+  {
+   "w": "satisfied",
+   "ipa": "/ˈsætɪsfaɪd/",
+   "ar": "راضي",
+   "pron": "ساتِسفايد",
+   "pos": "adjective",
+   "ex": "The customer was satisfied with the service.",
+   "ex_ar": "العميل كان راضي بالخدمة.",
+   "rel": "pleased (مبسوط) · unhappy (مش مبسوط)",
+   "use": "satisfied with + حاجة."
+  },
+  {
+   "w": "brave",
+   "ipa": "/breɪv/",
+   "ar": "شجاع",
+   "pron": "بريڤ",
+   "pos": "adjective",
+   "ex": "It was brave of her to speak in front of everyone.",
+   "ex_ar": "كانت شجاعة إنها تتكلم قدام الكل.",
+   "rel": "afraid (خايف) · scared (خايف)",
+   "use": "brave enough to + فعل."
+  },
+  {
+   "w": "silly",
+   "ipa": "/ˈsɪli/",
+   "ar": "سخيف / عبيط",
+   "pron": "سيلي",
+   "pos": "adjective",
+   "ex": "It was a silly mistake, don't worry.",
+   "ex_ar": "كان غلط عبيط، متقلقش.",
+   "rel": "sensible (عاقل) · serious (جاد)",
+   "use": "a silly mistake."
+  },
+  {
+   "w": "sensible",
+   "ipa": "/ˈsensəbl/",
+   "ar": "عاقل / معقول",
+   "pron": "سينسِبِل",
+   "pos": "adjective",
+   "ex": "That is a sensible plan.",
+   "ex_ar": "دي خطة عاقلة.",
+   "rel": "silly (عبيط) · careless (مهمل)",
+   "use": "a sensible decision."
+  },
+  {
+   "w": "sensitive",
+   "ipa": "/ˈsensətɪv/",
+   "ar": "حساس",
+   "pron": "سينسِتِڤ",
+   "pos": "adjective",
+   "ex": "He is sensitive about his accent.",
+   "ex_ar": "هو حساس بخصوص لهجته.",
+   "rel": "tough (قوي) · careless (مهمل)",
+   "use": "sensitive about + حاجة."
+  }
+ ],
+ "grammar": {
+  "title": "Adverbs of manner: -ly",
+  "ar": "الظرف بيوصف إزاي بيعمل الحاجة: صفة + ly. quick → quickly، polite → politely، careful → carefully، quiet → quietly، sudden → suddenly. لو الصفة منتهية بـ y: easy → easily، happy → happily. ولو منتهية بـ le: gentle → gently، simple → simply. شواذ مهمة: good → well، fast → fast، hard → hard. الظرف بييجي بعد الفعل أو بعد المفعول: She spoke politely. / He drives carefully. وبنستخدمه كمان قبل الصفة: It was terribly hot.",
+  "examples": [
+   [
+    "She spoke politely to the customer.",
+    "كلمت العميل بأدب."
+   ],
+   [
+    "He drives very carefully in the rain.",
+    "بيسوق بحرص شديد في المطر."
+   ],
+   [
+    "They answered the question easily.",
+    "جاوبوا على السؤال بسهولة."
+   ],
+   [
+    "She sings well, and she dances well too.",
+    "بتغني كويس، وترقص كويس كمان."
+   ],
+   [
+    "He works hard, but he speaks quietly.",
+    "بيشتغل بجد، بس بيتكلم بصوت واطي."
+   ],
+   [
+    "I was terribly tired after the trip.",
+    "كنت تعبان جداً بعد الرحلة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She speaks very good English. (people: also correct, but for manner) She speaks English well.",
+    "She speaks English well.",
+    "الظرف من good هو well."
+   ],
+   [
+    "He drives very careful.",
+    "He drives very carefully.",
+    "بنوصف الفعل بظرف مش صفة."
+   ],
+   [
+    "She spoke politelyly.",
+    "She spoke politely.",
+    "polite + ly = politely، بدون تكرار ly."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look exhausted. Are you all right?",
+   "ar": "شكلك منهك. إنت كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "I am fine, just tired. The exam was harder than I expected.",
+   "ar": "أنا كويس، بس تعبان. الامتحان كان أصعب من توقعي."
+  },
+  {
+   "spk": "A",
+   "text": "You answered the questions quickly, I saw you.",
+   "ar": "جاوبت على الأسئلة بسرعة، أنا شفتك."
+  },
+  {
+   "spk": "B",
+   "text": "Quickly, yes, but not carefully. I made a silly mistake.",
+   "ar": "بسرعة أيوه، بس مش بحرص. عملت غلط عبيط."
+  },
+  {
+   "spk": "A",
+   "text": "Don't be so hard on yourself. You were brave to try.",
+   "ar": "متكونش قاسي على نفسك كده. كنت شجاع إنك جربت."
+  },
+  {
+   "spk": "B",
+   "text": "Thanks. I am grateful you said that.",
+   "ar": "شكراً. أنا شاكر إنك قلت كده."
+  },
+  {
+   "spk": "A",
+   "text": "And you spoke politely to the teacher, that helps.",
+   "ar": "وكمان كلمت المدرس بأدب، وده بيساعد."
+  },
+  {
+   "spk": "B",
+   "text": "I hope so. I am curious about the result, honestly.",
+   "ar": "أتمنى. أنا فضولي أعرف النتيجة بصراحة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She spoke ___ to the customer.",
+   "options": [
+    "polite",
+    "politely",
+    "politelyly",
+    "politeful"
+   ],
+   "answer": 1,
+   "why": "بنوصف الفعل بظرف: politely."
+  },
+  {
+   "type": "mcq",
+   "q": "He drives very ___.",
+   "options": [
+    "careful",
+    "carefully",
+    "carefuly",
+    "carefullyly"
+   ],
+   "answer": 1,
+   "why": "careful + ly = carefully."
+  },
+  {
+   "type": "mcq",
+   "q": "She sings very ___.",
+   "options": [
+    "good",
+    "well",
+    "goodly",
+    "betterly"
+   ],
+   "answer": 1,
+   "why": "ظرف good هو well."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: grateful",
+   "options": [
+    "شاكر",
+    "غيور",
+    "قلقان",
+    "مرتاح"
+   ],
+   "answer": 0,
+   "why": "grateful = شاكر."
+  },
+  {
+   "type": "tf",
+   "q": "'Hardly' means 'in a hard way'.",
+   "answer": false,
+   "why": "hardly معناها تقريباً مش، والظرف من hard هو hard."
+  },
+  {
+   "type": "tf",
+   "q": "Adverbs of manner are often made by adding -ly to an adjective.",
+   "answer": true,
+   "why": "صفة + ly = ظرف."
+  },
+  {
+   "type": "fill",
+   "q": "He is ___ of flying, so he always takes the train.",
+   "answers": [
+    "terrified"
+   ],
+   "why": "terrified of + حاجة."
+  },
+  {
+   "type": "fill",
+   "q": "I felt ___ when I forgot his name.",
+   "answers": [
+    "embarrassed"
+   ],
+   "why": "embarrassed = محرج."
+  },
+  {
+   "type": "order",
+   "words": [
+    "answered",
+    "she",
+    "the",
+    "question",
+    "easily"
+   ],
+   "answer": "she answered the question easily",
+   "why": "الظرف بعد المفعول."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بيسوق بحرص شديد في المطر.",
+   "answers": [
+    "He drives very carefully in the rain",
+    "He drives very carefully in the rain.",
+    "He drives carefully in the rain"
+   ],
+   "why": "drive + carefully."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "I am grateful for your help.",
+   "answers": [
+    "أنا شاكر لمساعدتك",
+    "أنا شاكر لمساعدتك.",
+    "أنا ممتن لمساعدتك"
+   ],
+   "why": "grateful for + حاجة."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "They answered ___ .",
+   "options": [
+    "easyly",
+    "easily",
+    "easy",
+    "easier"
+   ],
+   "answer": 1,
+   "why": "easy → easily."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means very angry?",
+   "options": [
+    "furious",
+    "relieved",
+    "curious",
+    "cheerful"
+   ],
+   "answer": 0,
+   "why": "furious = غضبان جداً."
+  },
+  {
+   "type": "mcq",
+   "q": "He works ___ and never complains.",
+   "options": [
+    "hard",
+    "hardly",
+    "hardly ever",
+    "hardful"
+   ],
+   "answer": 0,
+   "why": "hard = بجد، و hard ظرف برضه."
+  },
+  {
+   "type": "order",
+   "words": [
+    "he",
+    "spoke",
+    "us",
+    "quietly",
+    "to"
+   ],
+   "answer": "he spoke quietly to us",
+   "why": "الظرف بعد الفعل."
+  },
+  {
+   "type": "mcq",
+   "q": "She is ___ of her little brother; she never shares.",
+   "options": [
+    "jealous",
+    "generous",
+    "loyal",
+    "sensitive"
+   ],
+   "answer": 0,
+   "why": "jealous = غيور."
+  }
+ ]
+}

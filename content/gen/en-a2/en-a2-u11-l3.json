@@ -1,0 +1,541 @@
+{
+ "id": "en-a2-u11-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 11,
+ "unit_title": "Feelings and Relationships",
+ "order": 3,
+ "title": "It was such a good idea: reactions and so / such",
+ "goal": "React to situations with so and such, and describe how people respond to each other.",
+ "explain_ar": "لما نبالغ في وصف حاجة: so + صفة (He was so angry!) و such + (a/an) + صفة + اسم (It was such a good idea!). وممكن نكمل بـ that: I was so tired that I fell asleep. / It was such a hot day that we stayed inside. خد بالك: so بتيجي لوحدها قبل الصفة، لكن such بتيجي قبل الاسم (مع a/an لو الاسم معدود مفرد). وكلمات ردود الفعل: reaction (رد فعل)، express (يعبر)، hide (يخبي)، admit (يعترف)، blame (يلوم)، praise (يمدح)، criticize (ينتقد)، insult (يهين)، tease (يضايق بالكلام)، cheer (يشجع/يبسط)، comfort (يواسي)، encourage (يشجع)، discourage (يحبط)، persuade (يقنع)، threaten (يهدد)، whisper (يهمس)، sigh (يتنهد)، nod (يومئ)، shrug (يرفع كتفه)، apology (اعتذار)، temper (أعصاب)، patience (صبر)، understanding (تفهم)، sympathy (تعاطف).",
+ "vocab": [
+  {
+   "w": "reaction",
+   "ipa": "/riˈækʃn/",
+   "ar": "رد فعل",
+   "pron": "ريأكشِن",
+   "pos": "noun",
+   "ex": "His reaction to the news was very calm.",
+   "ex_ar": "رد فعله على الخبر كان هادي جداً.",
+   "rel": "response (رد) · silence (سكوت)",
+   "use": "الجمع reactions. a reaction to + حاجة."
+  },
+  {
+   "w": "express",
+   "ipa": "/ɪkˈspres/",
+   "ar": "يعبّر",
+   "pron": "إكسپريس",
+   "pos": "verb",
+   "ex": "She finds it easy to express her feelings.",
+   "ex_ar": "سهل عليها تعبر عن مشاعرها.",
+   "rel": "hide (يخبي) · show (يوري)",
+   "use": "express yourself. express an opinion."
+  },
+  {
+   "w": "hide",
+   "ipa": "/haɪd/",
+   "ar": "يخبي / يختبئ",
+   "pron": "هايد",
+   "pos": "verb",
+   "ex": "He hid his disappointment and smiled.",
+   "ex_ar": "خبى خيبته وابتسم.",
+   "rel": "show (يوري) · express (يعبر)",
+   "use": "الماضي hid. hide something from somebody."
+  },
+  {
+   "w": "admit",
+   "ipa": "/ədˈmɪt/",
+   "ar": "يعترف",
+   "pron": "أدمِت",
+   "pos": "verb",
+   "ex": "He admitted that he was wrong.",
+   "ex_ar": "اعترف إنه كان غلطان.",
+   "rel": "deny (ينكر) · confess (يعترف)",
+   "use": "admit + فعل بـ -ing أو that."
+  },
+  {
+   "w": "blame",
+   "ipa": "/bleɪm/",
+   "ar": "يلوم",
+   "pron": "بليم",
+   "pos": "verb / noun",
+   "ex": "Don't blame me for the delay.",
+   "ex_ar": "متلومنيش على التأخير.",
+   "rel": "praise (يمدح) · thank (يشكر)",
+   "use": "blame somebody for something."
+  },
+  {
+   "w": "praise",
+   "ipa": "/preɪz/",
+   "ar": "يمدح",
+   "pron": "بريز",
+   "pos": "verb / noun",
+   "ex": "The teacher praised her for her hard work.",
+   "ex_ar": "المدرس مدحها على شغلها الجد.",
+   "rel": "criticize (ينتقد) · blame (يلوم)",
+   "use": "praise somebody for something."
+  },
+  {
+   "w": "criticize",
+   "ipa": "/ˈkrɪtɪsaɪz/",
+   "ar": "ينتقد",
+   "pron": "كريتِسايز",
+   "pos": "verb",
+   "ex": "He criticizes everything I do.",
+   "ex_ar": "بينتقد كل حاجة بعملها.",
+   "rel": "praise (يمدح) · support (يدعم)",
+   "use": "criticize somebody for something."
+  },
+  {
+   "w": "insult",
+   "ipa": "/ɪnˈsʌlt/",
+   "ar": "يهين",
+   "pron": "إنسالت",
+   "pos": "verb / noun",
+   "ex": "He insulted the waiter and left.",
+   "ex_ar": "أهان الجرسون ومشي.",
+   "rel": "respect (يحترم) · praise (يمدح)",
+   "use": "insult + شخص."
+  },
+  {
+   "w": "tease",
+   "ipa": "/tiːz/",
+   "ar": "يضايق بالكلام",
+   "pron": "تيز",
+   "pos": "verb",
+   "ex": "They tease him about his old phone.",
+   "ex_ar": "بيضايقوه بالكلام على موبايله القديم.",
+   "rel": "laugh at (يضحك على) · praise (يمدح)",
+   "use": "tease somebody about something."
+  },
+  {
+   "w": "cheer",
+   "ipa": "/tʃɪə/",
+   "ar": "يبسط / يشجع",
+   "pron": "تشير",
+   "pos": "verb",
+   "ex": "The good news cheered everybody up.",
+   "ex_ar": "الخبر الحلو بسط الكل.",
+   "rel": "upset (يزعل) · discourage (يحبط)",
+   "use": "cheer somebody up."
+  },
+  {
+   "w": "comfort",
+   "ipa": "/ˈkʌmfət/",
+   "ar": "يواسي",
+   "pron": "كامفَرت",
+   "pos": "verb / noun",
+   "ex": "She comforted her friend after the bad news.",
+   "ex_ar": "واسّت صاحبتها بعد الخبر الوحش.",
+   "rel": "upset (يزعل) · ignore (يتجاهل)",
+   "use": "comfort somebody."
+  },
+  {
+   "w": "encourage",
+   "ipa": "/ɪnˈkʌrɪdʒ/",
+   "ar": "يشجع",
+   "pron": "إنكارِج",
+   "pos": "verb",
+   "ex": "My parents encouraged me to study abroad.",
+   "ex_ar": "أهلي شجعوني أدرس برة.",
+   "rel": "discourage (يحبط) · support (يدعم)",
+   "use": "encourage somebody to + فعل."
+  },
+  {
+   "w": "discourage",
+   "ipa": "/dɪsˈkʌrɪdʒ/",
+   "ar": "يحبط / يثبط",
+   "pron": "ديسكارِج",
+   "pos": "verb",
+   "ex": "Don't let one mistake discourage you.",
+   "ex_ar": "متخليش غلطة واحدة تحبطك.",
+   "rel": "encourage (يشجع) · cheer (يبسط)",
+   "use": "discourage somebody from + -ing."
+  },
+  {
+   "w": "persuade",
+   "ipa": "/pəˈsweɪd/",
+   "ar": "يقنع",
+   "pron": "پَسويد",
+   "pos": "verb",
+   "ex": "She persuaded me to try the course.",
+   "ex_ar": "أقنعتني أجرب الكورس.",
+   "rel": "convince (يقنع) · discourage (يحبط)",
+   "use": "persuade somebody to + فعل."
+  },
+  {
+   "w": "threaten",
+   "ipa": "/ˈθretn/",
+   "ar": "يهدد",
+   "pron": "ثريتِن",
+   "pos": "verb",
+   "ex": "He threatened to leave the team.",
+   "ex_ar": "هدد إنه يسيب الفريق.",
+   "rel": "warn (يحذر) · promise (يوعد)",
+   "use": "threaten to + فعل."
+  },
+  {
+   "w": "whisper",
+   "ipa": "/ˈwɪspə/",
+   "ar": "يهمس",
+   "pron": "ويسپَر",
+   "pos": "verb",
+   "ex": "She whispered the answer to me.",
+   "ex_ar": "همست لي بالإجابة.",
+   "rel": "shout (يصوت) · speak (يتكلم)",
+   "use": "whisper to somebody."
+  },
+  {
+   "w": "sigh",
+   "ipa": "/saɪ/",
+   "ar": "يتنهد",
+   "pron": "ساي",
+   "pos": "verb",
+   "ex": "He sighed and looked at the clock.",
+   "ex_ar": "تنهد وبص للساعة.",
+   "rel": "laugh (يضحك) · shout (يصوت)",
+   "use": "sigh with relief = يتنهد من الراحة."
+  },
+  {
+   "w": "nod",
+   "ipa": "/nɒd/",
+   "ar": "يومئ براسه",
+   "pron": "نود",
+   "pos": "verb",
+   "ex": "She nodded and smiled.",
+   "ex_ar": "أومات وابتسمت.",
+   "rel": "shake your head (يهز راسه لا) · ignore",
+   "use": "nod your head. الماضي nodded."
+  },
+  {
+   "w": "shrug",
+   "ipa": "/ʃrʌɡ/",
+   "ar": "يرفع كتفه (لا مبالاة)",
+   "pron": "شراج",
+   "pos": "verb",
+   "ex": "He shrugged and said he didn't know.",
+   "ex_ar": "رفع كتفه وقال إنه مش عارف.",
+   "rel": "nod (يومئ) · answer (يجاوب)",
+   "use": "shrug your shoulders."
+  },
+  {
+   "w": "apology",
+   "ipa": "/əˈpɒlədʒi/",
+   "ar": "اعتذار",
+   "pron": "أپولُوجي",
+   "pos": "noun",
+   "ex": "She wrote a short apology and sent flowers.",
+   "ex_ar": "كتبت اعتذار قصير وبعتت ورد.",
+   "rel": "excuse (عذر) · thanks (شكر)",
+   "use": "الجمع apologies. make an apology."
+  },
+  {
+   "w": "temper",
+   "ipa": "/ˈtempə/",
+   "ar": "أعصاب / مزاج حاد",
+   "pron": "تيمپَر",
+   "pos": "noun",
+   "ex": "He has a bad temper in the morning.",
+   "ex_ar": "أعصابه حامية الصبح.",
+   "rel": "calm (هدوء) · patience (صبر)",
+   "use": "lose your temper = يتعصب."
+  },
+  {
+   "w": "patience",
+   "ipa": "/ˈpeɪʃns/",
+   "ar": "صبر",
+   "pron": "پيشِنس",
+   "pos": "noun",
+   "ex": "You need patience to teach children.",
+   "ex_ar": "محتاج صبر عشان تعلّم أطفال.",
+   "rel": "impatience (نفاد صبر) · anger (غضب)",
+   "use": "غير معدود. have patience."
+  },
+  {
+   "w": "understanding",
+   "ipa": "/ˌʌndəˈstændɪŋ/",
+   "ar": "تفهم",
+   "pron": "أندَستاندينج",
+   "pos": "noun",
+   "ex": "Thank you for your understanding.",
+   "ex_ar": "شكراً لتفهمك.",
+   "rel": "sympathy (تعاطف) · anger (غضب)",
+   "use": "غير معدود. be understanding = يتفهم."
+  },
+  {
+   "w": "sympathy",
+   "ipa": "/ˈsɪmpəθi/",
+   "ar": "تعاطف",
+   "pron": "سيمپَثي",
+   "pos": "noun",
+   "ex": "I have a lot of sympathy for her.",
+   "ex_ar": "عندي تعاطف كبير معاها.",
+   "rel": "support (دعم) · indifference (لا مبالاة)",
+   "use": "غير معدود. sympathy for + شخص."
+  }
+ ],
+ "grammar": {
+  "title": "so and such",
+  "ar": "للمبالغة: so + صفة أو ظرف: He was so angry. / She spoke so quickly. و such + (a / an) + صفة + اسم: It was such a good idea. / They are such kind people. وممكن نكمل بـ that: I was so tired that I fell asleep. / It was such a hot day that we stayed inside. الغلط الشائع: so قبل الاسم (so good idea غلط) و such قبل الصفة لوحدها (such angry غلط).",
+  "examples": [
+   [
+    "He was so angry that he left the room.",
+    "كان غضبان لدرجة إنه ساب الأوضة."
+   ],
+   [
+    "It was such a good idea that we started at once.",
+    "كانت فكرة حلوة لدرجة إننا بدأنا فوراً."
+   ],
+   [
+    "They are such kind people.",
+    "دول ناس طيبين جداً."
+   ],
+   [
+    "She spoke so quietly that I couldn't hear her.",
+    "تكلمت بصوت واطي لدرجة إني مسمعتهاش."
+   ],
+   [
+    "I had such a bad day that I went to bed early.",
+    "كان يومي وحش لدرجة إني نمت بدري."
+   ],
+   [
+    "Thank you, you are so understanding.",
+    "شكراً، إنت متفهم جداً."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It was so good idea.",
+    "It was such a good idea.",
+    "قبل اسم بنستخدم such a."
+   ],
+   [
+    "He was such angry.",
+    "He was so angry.",
+    "قبل صفة لوحدها بنستخدم so."
+   ],
+   [
+    "She is so a kind person.",
+    "She is such a kind person.",
+    "such a + صفة + اسم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look upset. What happened?",
+   "ar": "شكلك زعلان. حصل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "My manager criticized my report in front of everybody.",
+   "ar": "مديري انتقد تقريري قدام الكل."
+  },
+  {
+   "spk": "A",
+   "text": "That was such a bad thing to do.",
+   "ar": "ده تصرف وحش جداً."
+  },
+  {
+   "spk": "B",
+   "text": "I was so embarrassed that I couldn't speak.",
+   "ar": "اتكسفت لدرجة إني مقدرتش أتكلم."
+  },
+  {
+   "spk": "A",
+   "text": "Did he apologise?",
+   "ar": "اعتذر؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but he praised my work later, quietly.",
+   "ar": "لأ، بس مدح شغلي بعدها بهدوء."
+  },
+  {
+   "spk": "A",
+   "text": "Try to talk to him when he is calm.",
+   "ar": "جرب تكلمه وهو هادي."
+  },
+  {
+   "spk": "B",
+   "text": "I will. I need patience, and a lot of understanding.",
+   "ar": "هعمل. محتاج صبر، وتفهم كتير."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He was ___ angry that he left.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "very a"
+   ],
+   "answer": 0,
+   "why": "so + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "It was ___ good idea.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "so a"
+   ],
+   "answer": 2,
+   "why": "such a + صفة + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "They are ___ kind people.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "so much"
+   ],
+   "answer": 1,
+   "why": "such + صفة + جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: to persuade",
+   "options": [
+    "يقنع",
+    "يهدد",
+    "يواسي",
+    "ينتقد"
+   ],
+   "answer": 0,
+   "why": "persuade = يقنع."
+  },
+  {
+   "type": "tf",
+   "q": "'Such' comes before an adjective alone.",
+   "answer": false,
+   "why": "such بتيجي قبل صفة + اسم."
+  },
+  {
+   "type": "tf",
+   "q": "'Apology' is a noun and 'apologise' is the verb.",
+   "answer": true,
+   "why": "apology اسم، apologise فعل."
+  },
+  {
+   "type": "fill",
+   "q": "Don't let one mistake ___ you.",
+   "answers": [
+    "discourage"
+   ],
+   "why": "discourage = يحبط."
+  },
+  {
+   "type": "fill",
+   "q": "He lost his ___ and shouted at the driver.",
+   "answers": [
+    "temper"
+   ],
+   "why": "lose your temper = يتعصب."
+  },
+  {
+   "type": "order",
+   "words": [
+    "such",
+    "it",
+    "was",
+    "a",
+    "long",
+    "day"
+   ],
+   "answer": "it was such a long day",
+   "why": "such a + صفة + اسم."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كان غضبان لدرجة إنه ساب الأوضة.",
+   "answers": [
+    "He was so angry that he left the room",
+    "He was so angry that he left the room.",
+    "He was so angry he left the room"
+   ],
+   "why": "so + صفة + that."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "She comforted her friend after the bad news.",
+   "answers": [
+    "واسّت صاحبتها بعد الخبر الوحش",
+    "واسّت صاحبتها بعد الخبر الوحش.",
+    "هي وست صاحبتها بعد الخبر الوحش"
+   ],
+   "why": "comfort = يواسي."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "She spoke ___ quietly that nobody heard.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "very"
+   ],
+   "answer": 0,
+   "why": "so + ظرف."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to say something to hurt someone?",
+   "options": [
+    "insult",
+    "praise",
+    "comfort",
+    "encourage"
+   ],
+   "answer": 0,
+   "why": "insult = يهين."
+  },
+  {
+   "type": "mcq",
+   "q": "I have a lot of ___ for her; she lost her job.",
+   "options": [
+    "sympathy",
+    "temper",
+    "patience",
+    "reaction"
+   ],
+   "answer": 0,
+   "why": "sympathy = تعاطف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "yesterday",
+    "he",
+    "his",
+    "admitted",
+    "mistake"
+   ],
+   "answer": "he admitted his mistake yesterday",
+   "why": "admit + مفعول."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ his shoulders and said nothing.",
+   "options": [
+    "shrugged",
+    "nodded",
+    "sighed",
+    "whispered"
+   ],
+   "answer": 0,
+   "why": "shrug = يرفع كتفه."
+  }
+ ]
+}
