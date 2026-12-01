@@ -329,13 +329,17 @@ R('GET', '/api/curriculum', async (req, res, q) => {
   const rows = db.prepare('SELECT id,level,unit,unit_title,ord,title,data FROM lessons WHERE lang=? AND published=1 ORDER BY level,unit,ord').all(lang);
   const prog = Object.fromEntries(db.prepare('SELECT lesson_id,best_score FROM progress WHERE user_id=?').all(u.id).map(p => [p.lesson_id, p.best_score]));
   const levels = {}; let unlockedNext = true; const gate = openLevels(u.id, lang);
+  // Mid-level placement: units before the learner's start unit inside the entry level are already known, so they never hold back the next lesson. Nothing is written to the database: a new placement result changes this immediately.
+  const plRow = db.prepare('SELECT detail FROM placements WHERE user_id=? AND lang=? ORDER BY id DESC LIMIT 1').get(u.id, lang);
+  let startUnit = null; try { const d = plRow ? JSON.parse(plRow.detail) : null; if (d && d.unitStart && d.unitStart.level === gate.entry) startUnit = d.unitStart.startUnit; } catch { startUnit = null; }
   for (const r of rows) {
     const L = levels[r.level] ??= { level: r.level, units: {} };
     const U = L.units[r.unit] ??= { unit: r.unit, title: r.unit_title, lessons: [] };
     const d = JSON.parse(r.data);
     const done = prog[r.id] !== undefined;
-    U.lessons.push({ id: r.id, title: r.title, goal: d.goal, order: r.ord, done, score: prog[r.id] ?? null, locked: (!unlockedNext && !done) || !gate.open.has(r.level), levelLocked: !gate.open.has(r.level) });
-    if (!done && gate.open.has(r.level) && LEVEL_ORDER.indexOf(r.level) >= LEVEL_ORDER.indexOf(gate.entry)) unlockedNext = false; // sequential unlock; skipped lower levels do not hold back the entry level
+    const skipped = startUnit !== null && r.level === gate.entry && r.unit < startUnit;
+    U.lessons.push({ id: r.id, title: r.title, goal: d.goal, order: r.ord, done, score: prog[r.id] ?? null, ...(skipped && !done ? { skipped: true } : {}), locked: (!unlockedNext && !done && !skipped) || !gate.open.has(r.level), levelLocked: !gate.open.has(r.level) });
+    if (!done && !skipped && gate.open.has(r.level) && LEVEL_ORDER.indexOf(r.level) >= LEVEL_ORDER.indexOf(gate.entry)) unlockedNext = false; // sequential unlock; skipped lower levels do not hold back the entry level
   }
   json(res, 200, { lang, levels: Object.values(levels).map(l => ({ ...l, units: Object.values(l.units) })) });
 });
@@ -580,13 +584,21 @@ R('POST', '/api/placement/:lang/session', async (req, res, q, p) => {
 R('POST', '/api/placement/:lang/session/:id/answers', async (req, res, q, p) => {
   const u = authUser(req); const s = PSESS.get(p.id); if (!s || s.uid !== u.id || s.lang !== p.lang) throw new HttpErr(404, 'Placement session not found or expired. Start again.'); if (s.done) throw new HttpErr(409, 'Already finished');
   const b = await body(req); const A = b.answers && typeof b.answers === 'object' ? b.answers : {}; const L = s.lv[s.idx]; let right = 0;
-  for (const x of s.round) { const ok = Number.isInteger(A[x.id]) && A[x.id] === x.answer; if (ok) right++; (s.skills[x.skill] ??= { right: 0, total: 0 }).total++; if (ok) s.skills[x.skill].right++; s.answered.push({ id: x.id, level: L, ok }); }
+  for (const x of s.round) { const ok = Number.isInteger(A[x.id]) && A[x.id] === x.answer; if (ok) right++; (s.skills[x.skill] ??= { right: 0, total: 0 }).total++; if (ok) s.skills[x.skill].right++; s.answered.push({ id: x.id, level: L, ok, unit: Number.isInteger(x.unit) ? x.unit : null }); }
   s.tested[L] = { right, total: s.round.length }; const passed = right >= PASS_AT; let next = null;
   if (passed) { if (s.idx + 1 < s.lv.length && !s.tested[s.lv[s.idx + 1]]) next = s.idx + 1; } else if (s.idx > 0 && !s.tested[s.lv[s.idx - 1]]) next = s.idx - 1;
   if (next !== null && s.round.length) { s.idx = next; s.round = pickRound(p.lang, s.lv[next], s.used); s.round.forEach(x => s.used.add(x.id)); if (s.round.length) return json(res, 200, { done: false, level: s.lv[next], roundNo: Object.keys(s.tested).length + 1, questions: s.round.map(pubItem) }); }
   const passedLv = s.lv.filter(l => s.tested[l] && s.tested[l].right >= PASS_AT); const level = passedLv.length ? passedLv[passedLv.length - 1] : 'A1';
+  // Where inside the placed level does the learner start? Conservative: the lowest unit with a wrong answer, else the first unit the test did not cover. Units are read from the published lessons, so a level without unit-tagged bank items simply starts at unit 1.
+  const lvUnits = db.prepare('SELECT DISTINCT unit FROM lessons WHERE lang=? AND level=? AND published=1 ORDER BY unit').all(p.lang, level).map(r => r.unit);
+  const measured = {}; for (const a of s.answered) { if (a.level !== level || a.unit == null) continue; (measured[a.unit] ??= { right: 0, total: 0 }).total++; if (a.ok) measured[a.unit].right++; }
+  let startUnit = 1;
+  if (Object.keys(measured).length && lvUnits.length) {
+    const wrongUnits = Object.keys(measured).map(Number).filter(u => measured[u].right < measured[u].total).sort((a, b) => a - b);
+    startUnit = wrongUnits.length ? wrongUnits[0] : (lvUnits.find(u => !(u in measured)) ?? lvUnits[lvUnits.length - 1] + 1);
+  }
   const total = s.answered.length;
-  s.done = { level, per: s.tested, skills: s.skills, answered: total, total, adaptive: true, belowA1: !passedLv.length, writingAdvisory: null, confidence: 'medium (reading, grammar, vocabulary, listening; add the writing sample for more detail. Speaking is assessed only in a final level exam)' };
+  s.done = { level, per: s.tested, skills: s.skills, answered: total, total, adaptive: true, belowA1: !passedLv.length, unitStart: { level, startUnit, measured, rule: 'conservative: the lowest unit with a wrong answer, else the first unit the test did not cover' }, writingAdvisory: null, confidence: 'medium (reading, grammar, vocabulary, listening; add the writing sample for more detail. Speaking is assessed only in a final level exam)' };
   db.prepare('INSERT INTO placements(user_id,lang,level,detail,at) VALUES(?,?,?,?,?)').run(u.id, p.lang, level, JSON.stringify(s.done), Date.now()); s.rowAt = Date.now();
   json(res, 200, { done: true, ...s.done });
 });
