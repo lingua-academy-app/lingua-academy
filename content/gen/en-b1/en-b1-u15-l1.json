@@ -1,0 +1,554 @@
+{
+ "id": "en-b1-u15-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 15,
+ "unit_title": "Language, learning and technology",
+ "order": 1,
+ "title": "Language and meaning: adverbs",
+ "goal": "Talk about language, translation and learning, and use adverbs of manner and comment.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن اللغة والترجمة والتعلم: translate (يترجم)، translation (ترجمة)، spoken (منطوق)، written (مكتوب)، clause (جملة فرعية)، definite (مؤكد)، native (أصلي)، relate (يربط)، related (مرتبط)، relation (علاقة)، similarity (تشابه)، specifically (على وجه التحديد)، generally (بشكل عام)، typically (عادةً)، basic (أساسي)، advanced (متقدم)، technical (تقني)، technique (تقنية)، software (برمجيات)، file (ملف) — وقاعدة الظروف.",
+ "vocab": [
+  {
+   "w": "translate",
+   "ipa": "/trænzˈleɪt/",
+   "pron": "ترانزليت",
+   "pos": "verb",
+   "ar": "يترجم",
+   "ex": "Can you translate this sentence into Arabic?",
+   "ex_ar": "تقدر تترجم الجملة دي للعربي؟",
+   "use": "translate = يترجم. translate from/into.",
+   "ex2": "The app translates spoken words quickly.",
+   "ex2_ar": "التطبيق بيترجم الكلام المنطوق بسرعة.",
+   "rel": "interpret (يترجم شفهيًا) · explain (يشرح)"
+  },
+  {
+   "w": "translation",
+   "ipa": "/trænzˈleɪʃn/",
+   "pron": "ترانزليشِن",
+   "pos": "noun",
+   "ar": "ترجمة",
+   "ex": "The translation of the poem is beautiful.",
+   "ex_ar": "ترجمة القصيدة جميلة.",
+   "use": "translation = الترجمة. translator = المترجم.",
+   "ex2": "The written translation took two days.",
+   "ex2_ar": "الترجمة المكتوبة خدت يومين.",
+   "rel": "version (نسخة) · meaning (معنى)"
+  },
+  {
+   "w": "spoken",
+   "ipa": "/ˈspəʊkən/",
+   "pron": "سبوكِن",
+   "pos": "adjective",
+   "ar": "منطوق",
+   "ex": "Spoken English is easier than written English for me.",
+   "ex_ar": "الإنجليزي المنطوق أسهل من المكتوب بالنسبة لي.",
+   "use": "spoken = منطوق. spoken English = الإنجليزي المحكي.",
+   "ex2": "The course has a spoken test at the end.",
+   "ex2_ar": "الكورس فيه اختبار منطوق في الآخر.",
+   "rel": "oral (شفهي) · said (مقول)",
+   "ant": "written (مكتوب)"
+  },
+  {
+   "w": "written",
+   "ipa": "/ˈrɪtn/",
+   "pron": "ريتِن",
+   "pos": "adjective",
+   "ar": "مكتوب",
+   "ex": "The written exam lasts one hour.",
+   "ex_ar": "الامتحان المكتوب مدته ساعة.",
+   "use": "written = مكتوب. write = يكتب.",
+   "ex2": "Send a written translation, not a spoken one.",
+   "ex2_ar": "ابعت ترجمة مكتوبة، مش شفهية.",
+   "rel": "printed (مطبوع) · recorded (مسجل)",
+   "ant": "spoken (منطوق)"
+  },
+  {
+   "w": "clause",
+   "ipa": "/klɔːz/",
+   "pron": "كلوز",
+   "pos": "noun",
+   "ar": "جملة فرعية / بند",
+   "ex": "A clause needs a subject and a verb.",
+   "ex_ar": "الجملة الفرعية محتاجة فاعل وفعل.",
+   "use": "clause = جملة فرعية في القواعد أو بند في عقد.",
+   "ex2": "Read every clause in the contract carefully.",
+   "ex2_ar": "اقرا كل بند في العقد بعناية.",
+   "rel": "sentence (جملة) · section (بند)"
+  },
+  {
+   "w": "definite",
+   "ipa": "/ˈdefɪnət/",
+   "pron": "ديفينِت",
+   "pos": "adjective",
+   "ar": "مؤكد / واضح",
+   "ex": "We need a definite answer today.",
+   "ex_ar": "محتاجين إجابة مؤكدة النهاردة.",
+   "use": "definite = مؤكد وواضح. definitely = بالتأكيد.",
+   "ex2": "There is a definite improvement in his spoken English.",
+   "ex2_ar": "فيه تحسن واضح في إنجليزيه المنطوق.",
+   "rel": "certain (مؤكد) · clear (واضح)",
+   "ant": "uncertain (غير مؤكد)"
+  },
+  {
+   "w": "native",
+   "ipa": "/ˈneɪtɪv/",
+   "pron": "نيتِڤ",
+   "pos": "adjective / noun",
+   "ar": "أصلي / مواطن",
+   "ex": "She speaks like a native speaker.",
+   "ex_ar": "بتتكلم زي المتحدث الأصلي.",
+   "use": "native = أصلي أو مواطن أصلي. native speaker = متحدث أصلي.",
+   "ex2": "Arabic is his native language.",
+   "ex2_ar": "العربي لغته الأصلية.",
+   "rel": "original (أصلي) · local (محلي)",
+   "ant": "foreign (أجنبي)"
+  },
+  {
+   "w": "relate",
+   "ipa": "/rɪˈleɪt/",
+   "pron": "ريليت",
+   "pos": "verb",
+   "ar": "يربط / يتعلق",
+   "ex": "The lesson relates grammar to real conversation.",
+   "ex_ar": "الدرس بيربط القواعد بالمحادثة الحقيقية.",
+   "use": "relate to = يتعلق بـ أو يتعاطف مع.",
+   "ex2": "I relate to that story very well.",
+   "ex2_ar": "أنا متعاطف جدًا مع القصة دي.",
+   "rel": "connect (يربط) · link (يربط)"
+  },
+  {
+   "w": "related",
+   "ipa": "/rɪˈleɪtɪd/",
+   "pron": "ريليتِد",
+   "pos": "adjective",
+   "ar": "مرتبط / من نفس العائلة",
+   "ex": "These two words are related in meaning.",
+   "ex_ar": "الكلمتين دول مرتبطين في المعنى.",
+   "use": "related = مرتبط أو من نفس العيلة.",
+   "ex2": "She studies translation and related subjects.",
+   "ex2_ar": "بتدرس الترجمة والمواضيع المرتبطة بيها.",
+   "rel": "connected (مرتبط) · similar (مشابه)",
+   "ant": "unrelated (غير مرتبط)"
+  },
+  {
+   "w": "relation",
+   "ipa": "/rɪˈleɪʃn/",
+   "pron": "ريليشِن",
+   "pos": "noun",
+   "ar": "علاقة / صلة",
+   "ex": "There is a relation between reading and writing.",
+   "ex_ar": "فيه علاقة بين القراية والكتابة.",
+   "use": "relation = علاقة. in relation to = بالنسبة لـ.",
+   "ex2": "He has good relations with his teachers.",
+   "ex2_ar": "عنده علاقات كويسة مع مدرسيه.",
+   "rel": "connection (صلة) · link (رابط)"
+  },
+  {
+   "w": "similarity",
+   "ipa": "/ˌsɪməˈlærəti/",
+   "pron": "سيمِلارِتي",
+   "pos": "noun",
+   "ar": "تشابه",
+   "ex": "The similarity between the two translations is clear.",
+   "ex_ar": "التشابه بين الترجمتين واضح.",
+   "use": "similarity = التشابه. similar = مشابه.",
+   "ex2": "There is a strong similarity in their writing.",
+   "ex2_ar": "فيه تشابه قوي في كتابتهم.",
+   "rel": "resemblance (تشابه) · likeness (شبه)",
+   "ant": "difference (اختلاف)"
+  },
+  {
+   "w": "specifically",
+   "ipa": "/spəˈsɪfɪkli/",
+   "pron": "سبَسيفِكلي",
+   "pos": "adverb",
+   "ar": "على وجه التحديد",
+   "ex": "The course is specifically for spoken English.",
+   "ex_ar": "الكورس مخصص على وجه التحديد للإنجليزي المنطوق.",
+   "use": "specifically = على وجه التحديد. specific = محدد.",
+   "ex2": "She asked specifically about the written test.",
+   "ex2_ar": "سألت على وجه التحديد عن الاختبار المكتوب.",
+   "rel": "exactly (بالظبط) · especially (خصوصًا)",
+   "ant": "generally (بشكل عام)"
+  },
+  {
+   "w": "generally",
+   "ipa": "/ˈdʒenərəli/",
+   "pron": "جنَرَلي",
+   "pos": "adverb",
+   "ar": "بشكل عام",
+   "ex": "Generally, students learn faster with practice.",
+   "ex_ar": "بشكل عام، الطلبة بيتعلموا أسرع بالتدريب.",
+   "use": "generally = بشكل عام. general = عام.",
+   "ex2": "He generally studies in the evening.",
+   "ex2_ar": "هو بيذاكر بشكل عام بالليل.",
+   "rel": "usually (عادة) · mostly (غالبًا)",
+   "ant": "specifically (على وجه التحديد)"
+  },
+  {
+   "w": "typically",
+   "ipa": "/ˈtɪpɪkli/",
+   "pron": "تيپِكلي",
+   "pos": "adverb",
+   "ar": "عادةً / بشكل نموذجي",
+   "ex": "A typical lesson typically lasts forty minutes.",
+   "ex_ar": "الدرس النموذجي عادةً مدته أربعين دقيقة.",
+   "use": "typically = عادةً أو بشكل نموذجي. typical = نموذجي.",
+   "ex2": "The test typically has five parts.",
+   "ex2_ar": "الاختبار عادةً فيه خمس أجزاء.",
+   "rel": "usually (عادة) · normally (طبيعي)",
+   "ant": "rarely (نادرًا)"
+  },
+  {
+   "w": "basic",
+   "ipa": "/ˈbeɪsɪk/",
+   "pron": "بيسِك",
+   "pos": "adjective",
+   "ar": "أساسي",
+   "ex": "You need basic grammar before this course.",
+   "ex_ar": "محتاج قواعد أساسية قبل الكورس ده.",
+   "use": "basic = أساسي وبسيط. basics = الأساسيات.",
+   "ex2": "He has a basic knowledge of Japanese.",
+   "ex2_ar": "عنده معرفة أساسية بالياباني.",
+   "rel": "simple (بسيط) · essential (أساسي)",
+   "ant": "advanced (متقدم)"
+  },
+  {
+   "w": "advanced",
+   "ipa": "/ədˈvɑːnst/",
+   "pron": "أدڤانست",
+   "pos": "adjective",
+   "ar": "متقدم",
+   "ex": "This is an advanced translation course.",
+   "ex_ar": "ده كورس ترجمة متقدم.",
+   "use": "advanced = متقدم. advance = تقدم.",
+   "ex2": "Her spoken English is advanced.",
+   "ex2_ar": "إنجليزيها المنطوق متقدم.",
+   "rel": "higher (أعلى) · complex (معقد)",
+   "ant": "basic (أساسي)"
+  },
+  {
+   "w": "technical",
+   "ipa": "/ˈteknɪkl/",
+   "pron": "تكنيكَل",
+   "pos": "adjective",
+   "ar": "تقني",
+   "ex": "The text is full of technical words.",
+   "ex_ar": "النص مليان كلمات تقنية.",
+   "use": "technical = تقني مرتبط بالتكنولوجيا أو التفاصيل.",
+   "ex2": "He wrote a technical report in English.",
+   "ex2_ar": "كتب تقرير تقني بالإنجليزي.",
+   "rel": "specialist (متخصص) · scientific (علمي)"
+  },
+  {
+   "w": "technique",
+   "ipa": "/tekˈniːk/",
+   "pron": "تكنيك",
+   "pos": "noun",
+   "ar": "أسلوب / تقنية",
+   "ex": "Reading aloud is a good technique for pronunciation.",
+   "ex_ar": "القراية بصوت عالي تقنية كويسة للنطق.",
+   "use": "technique = أسلوب أو طريقة عمل.",
+   "ex2": "She learned a new technique for memorising words.",
+   "ex2_ar": "اتعلمت تقنية جديدة لحفظ الكلمات.",
+   "rel": "method (طريقة) · way (طريقة)"
+  },
+  {
+   "w": "software",
+   "ipa": "/ˈsɒftweər/",
+   "pron": "سوفتوير",
+   "pos": "noun",
+   "ar": "برمجيات",
+   "ex": "The software translates whole sentences.",
+   "ex_ar": "البرمجيات بتترجم جمل كاملة.",
+   "use": "software = البرامج. غير معدود.",
+   "ex2": "We use software to check written work.",
+   "ex2_ar": "بنستخدم برمجيات نراجع الشغل المكتوب.",
+   "rel": "program (برنامج) · app (تطبيق)",
+   "ant": "hardware (أجهزة)"
+  },
+  {
+   "w": "file",
+   "ipa": "/faɪl/",
+   "pron": "فايل",
+   "pos": "noun / verb",
+   "ar": "ملف",
+   "ex": "Save the translation in a separate file.",
+   "ex_ar": "احفظ الترجمة في ملف منفصل.",
+   "use": "file = ملف أو يحفظ في ملف.",
+   "ex2": "Please file the reports by Friday.",
+   "ex2_ar": "لو سمحت رتب التقارير قبل الجمعة.",
+   "rel": "document (مستند) · folder (مجلد)"
+  }
+ ],
+ "grammar": {
+  "title": "Adverbs of manner and comment: -ly adverbs",
+  "ar": "الظرف بيوصف الفعل أو الجملة كلها: She speaks clearly. / Generally, students prefer practice. صفات تنتهي بـ -ly بنفس الشكل: friendly, lovely (مش ظروف). الظروف بتتكون من صفة + ly: quick → quickly، لكن happy → happily (y بتتحول لـ i). ظروف المكان والزمان مش دايمًا بـ ly: here, there, today. ترتيب الظروف: manner قبل place قبل time: She spoke clearly at the meeting yesterday.",
+  "examples": [
+   [
+    "She speaks clearly and slowly.",
+    "هي بتتكلم بوضوح وببطء."
+   ],
+   [
+    "Generally, students learn faster with practice.",
+    "بشكل عام، الطلبة بيتعلموا أسرع بالتدريب."
+   ],
+   [
+    "He answered the question correctly.",
+    "جاوب على السؤال بشكل صحيح."
+   ],
+   [
+    "They worked successfully on the translation.",
+    "اشتغلوا على الترجمة بنجاح."
+   ],
+   [
+    "She spoke clearly at the meeting yesterday.",
+    "تكلمت بوضوح في الاجتماع أمس."
+   ],
+   [
+    "The software translates sentences almost perfectly.",
+    "البرمجيات بتترجم الجمل بشكل شبه مثالي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She speaks clear.",
+    "She speaks clearly.",
+    "الظرف = صفة + ly."
+   ],
+   [
+    "He did it very good.",
+    "He did it very well.",
+    "good صفة، well ظرف."
+   ],
+   [
+    "She spoke friendly.",
+    "She spoke in a friendly way.",
+    "friendly صفة مش ظرف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is the course for spoken or written English?",
+   "ar": "الكورس للإنجليزي المنطوق ولا المكتوب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Both. Specifically, it relates grammar to real conversation.",
+   "ar": "الاتنين. على وجه التحديد، بيربط القواعد بالمحادثة الحقيقية."
+  },
+  {
+   "spk": "A",
+   "text": "Is it advanced?",
+   "ar": "هو متقدم؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it starts from a basic level.",
+   "ar": "لأ، بيبدأ من مستوى أساسي."
+  },
+  {
+   "spk": "A",
+   "text": "Do you use software to translate?",
+   "ar": "بتستخدم برمجيات تترجم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Sometimes. But a native speaker checks the translation.",
+   "ar": "أحيانًا. لكن متحدث أصلي بيراجع الترجمة."
+  },
+  {
+   "spk": "A",
+   "text": "What is the best technique?",
+   "ar": "أحسن تقنية إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Generally, reading aloud. It works almost perfectly.",
+   "ar": "بشكل عام، القراية بصوت عالي. بتشتغل بشكل شبه مثالي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She speaks ___.",
+   "options": [
+    "clearly",
+    "clear",
+    "clearness",
+    "clearing"
+   ],
+   "answer": 0,
+   "why": "الظرف = صفة + ly."
+  },
+  {
+   "type": "mcq",
+   "q": "He answered the question ___.",
+   "options": [
+    "correctly",
+    "correct",
+    "correctness",
+    "correcting"
+   ],
+   "answer": 0,
+   "why": "correctly = بشكل صحيح."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is correct?",
+   "options": [
+    "He did it very well.",
+    "He did it very good.",
+    "He did it very goodly.",
+    "He did it good."
+   ],
+   "answer": 0,
+   "why": "well ظرف."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to change words into another language\"?",
+   "options": [
+    "translate",
+    "relate",
+    "convince",
+    "pretend"
+   ],
+   "answer": 0,
+   "why": "translate = يترجم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"translate\" mean?",
+   "options": [
+    "مرتبط / من نفس العائلة",
+    "علاقة / صلة",
+    "يترجم",
+    "منطوق"
+   ],
+   "answer": 2,
+   "why": "translate = يترجم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"definite\" mean?",
+   "options": [
+    "يترجم",
+    "برمجيات",
+    "منطوق",
+    "مؤكد / واضح"
+   ],
+   "answer": 3,
+   "why": "definite = مؤكد / واضح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"clause\" mean?",
+   "options": [
+    "مؤكد / واضح",
+    "علاقة / صلة",
+    "أساسي",
+    "جملة فرعية / بند"
+   ],
+   "answer": 3,
+   "why": "clause = جملة فرعية / بند"
+  },
+  {
+   "type": "fill",
+   "q": "Can you ___ this sentence into Arabic?",
+   "answers": [
+    "translate"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: translate"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the poem is beautiful.",
+   "answers": [
+    "translation"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: translation"
+  },
+  {
+   "type": "fill",
+   "q": "___ English is easier than written English for me.",
+   "answers": [
+    "Spoken"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Spoken"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ exam lasts one hour.",
+   "answers": [
+    "written"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: written"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person who speaks a language from birth\"?",
+   "options": [
+    "native speaker",
+    "translator",
+    "clause",
+    "technique"
+   ],
+   "answer": 0,
+   "why": "native speaker = متحدث أصلي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"file\" mean?",
+   "options": [
+    "ملف",
+    "أسلوب / تقنية",
+    "منطوق",
+    "تقني"
+   ],
+   "answer": 0,
+   "why": "file = ملف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"relation\" mean?",
+   "options": [
+    "جملة فرعية / بند",
+    "علاقة / صلة",
+    "أسلوب / تقنية",
+    "مكتوب"
+   ],
+   "answer": 1,
+   "why": "relation = علاقة / صلة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"generally\" mean?",
+   "options": [
+    "بشكل عام",
+    "أصلي / مواطن",
+    "منطوق",
+    "أساسي"
+   ],
+   "answer": 0,
+   "why": "generally = بشكل عام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"written\" mean?",
+   "options": [
+    "ملف",
+    "مكتوب",
+    "منطوق",
+    "عادةً / بشكل نموذجي"
+   ],
+   "answer": 1,
+   "why": "written = مكتوب"
+  }
+ ]
+}

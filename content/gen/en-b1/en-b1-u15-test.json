@@ -1,0 +1,413 @@
+{
+ "id": "en-b1-u15-test",
+ "lang": "en",
+ "level": "B1",
+ "unit": 15,
+ "unit_title": "Language, learning and technology",
+ "order": 4,
+ "title": "Unit 15 review test: Language, learning and technology",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة: كلمات وقواعد ومحادثة من نفس الوحدة. لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "translate",
+   "ipa": "/trænzˈleɪt/",
+   "pron": "ترانزليت",
+   "pos": "verb",
+   "ar": "يترجم",
+   "ex": "Can you translate this sentence into Arabic?",
+   "ex_ar": "تقدر تترجم الجملة دي للعربي؟",
+   "use": "translate = يترجم. translate from/into.",
+   "ex2": "The app translates spoken words quickly.",
+   "ex2_ar": "التطبيق بيترجم الكلام المنطوق بسرعة.",
+   "rel": "interpret (يترجم شفهيًا) · explain (يشرح)"
+  },
+  {
+   "w": "absolutely",
+   "ipa": "/ˈæbsəluːtli/",
+   "pron": "أبسَلوتلي",
+   "pos": "adverb",
+   "ar": "تمامًا / بالتأكيد",
+   "ex": "You are absolutely right about the technique.",
+   "ex_ar": "انت صح تمامًا بخصوص التقنية.",
+   "use": "absolutely = تمامًا أو بالتأكيد (للتأكيد القوي).",
+   "ex2": "The translation is absolutely clear.",
+   "ex2_ar": "الترجمة واضحة تمامًا.",
+   "rel": "completely (تمامًا) · certainly (بالتأكيد)",
+   "ant": "slightly (قليلًا)"
+  },
+  {
+   "w": "complain",
+   "ipa": "/kəmˈpleɪn/",
+   "pron": "كَمپلين",
+   "pos": "verb",
+   "ar": "يشتكي",
+   "ex": "Several students complained about the test.",
+   "ex_ar": "طلبة كتير اشتكوا من الاختبار.",
+   "use": "complain about = يشتكي من. complaint = شكوى.",
+   "ex2": "He complained that the file was too long.",
+   "ex2_ar": "اشتكى إن الملف طويل أوي.",
+   "rel": "object (يعترض) · protest (يحتج)",
+   "ant": "praise (يمدح)"
+  },
+  {
+   "w": "translation",
+   "ipa": "/trænzˈleɪʃn/",
+   "pron": "ترانزليشِن",
+   "pos": "noun",
+   "ar": "ترجمة",
+   "ex": "The translation of the poem is beautiful.",
+   "ex_ar": "ترجمة القصيدة جميلة.",
+   "use": "translation = الترجمة. translator = المترجم.",
+   "ex2": "The written translation took two days.",
+   "ex2_ar": "الترجمة المكتوبة خدت يومين.",
+   "rel": "version (نسخة) · meaning (معنى)"
+  },
+  {
+   "w": "incredibly",
+   "ipa": "/ɪnˈkredəbli/",
+   "pron": "إنكريدَبلي",
+   "pos": "adverb",
+   "ar": "بشكل لا يصدق",
+   "ex": "The software works incredibly fast.",
+   "ex_ar": "البرمجيات بتشتغل بسرعة لا تُصدق.",
+   "use": "incredibly = بشكل لا يصدق أو جدًا جدًا.",
+   "ex2": "He learned spoken English incredibly quickly.",
+   "ex2_ar": "اتعلم الإنجليزي المنطوق بسرعة لا تُصدق.",
+   "rel": "amazingly (بشكل مذهل) · extremely (للغاية)"
+  },
+  {
+   "w": "gentleman",
+   "ipa": "/ˈdʒentlmən/",
+   "pron": "جنتِلمَن",
+   "pos": "noun",
+   "ar": "رجل محترم",
+   "ex": "A gentleman helped her with the heavy bag.",
+   "ex_ar": "راجل محترم ساعدها في الشنطة التقيلة.",
+   "use": "gentleman = راجل محترم. الجمع gentlemen.",
+   "ex2": "He behaved like a gentleman in the meeting.",
+   "ex2_ar": "اتصرف زي الراجل المحترم في الاجتماع.",
+   "rel": "polite man (رجل مؤدب)",
+   "ant": "rude man (رجل وقح)"
+  },
+  {
+   "w": "spoken",
+   "ipa": "/ˈspəʊkən/",
+   "pron": "سبوكِن",
+   "pos": "adjective",
+   "ar": "منطوق",
+   "ex": "Spoken English is easier than written English for me.",
+   "ex_ar": "الإنجليزي المنطوق أسهل من المكتوب بالنسبة لي.",
+   "use": "spoken = منطوق. spoken English = الإنجليزي المحكي.",
+   "ex2": "The course has a spoken test at the end.",
+   "ex2_ar": "الكورس فيه اختبار منطوق في الآخر.",
+   "rel": "oral (شفهي) · said (مقول)",
+   "ant": "written (مكتوب)"
+  },
+  {
+   "w": "indeed",
+   "ipa": "/ɪnˈdiːd/",
+   "pron": "إنديد",
+   "pos": "adverb",
+   "ar": "في الواقع / بالفعل",
+   "ex": "The course is useful indeed.",
+   "ex_ar": "الكورس مفيد بالفعل.",
+   "use": "indeed = بالفعل (للتأكيد) أو في الواقع.",
+   "ex2": "Indeed, the written test was harder.",
+   "ex2_ar": "في الواقع، الاختبار المكتوب كان أصعب.",
+   "rel": "really (بجد) · actually (في الواقع)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 15 review",
+  "ar": "مراجعة قواعد الوحدة كلها.",
+  "examples": [
+   [
+    "Unit 15 review.",
+    "مراجعة الوحدة 15."
+   ],
+   [
+    "Unit 15 review.",
+    "مراجعة الوحدة 15."
+   ],
+   [
+    "Unit 15 review.",
+    "مراجعة الوحدة 15."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you finished the translation yet?",
+   "ar": "خلصت الترجمة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I have just finished the spoken part. The written part is slightly harder.",
+   "ar": "لسه خلصت الجزء المنطوق حالًا. الجزء المكتوب أصعب شوية."
+  },
+  {
+   "spk": "A",
+   "text": "Do you use software?",
+   "ar": "بتستخدم برمجيات؟"
+  },
+  {
+   "spk": "B",
+   "text": "Regularly, but a native speaker checks the files.",
+   "ar": "بانتظام، لكن متحدث أصلي بيراجع الملفات."
+  },
+  {
+   "spk": "A",
+   "text": "Is the course advanced?",
+   "ar": "الكورس متقدم؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it starts basic and moves to technical words.",
+   "ar": "لأ، بيبدأ أساسي وبعدها بينتقل لكلمات تقنية."
+  },
+  {
+   "spk": "A",
+   "text": "You had better read the clause again.",
+   "ar": "الأفضل تقرا الجملة الفرعية تاني."
+  },
+  {
+   "spk": "B",
+   "text": "I would rather practise with the software first.",
+   "ar": "أنا أفضل أتدرب بالبرمجيات الأول."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She speaks ___.",
+   "options": [
+    "clearly",
+    "clear",
+    "clearness",
+    "clearing"
+   ],
+   "answer": 0,
+   "why": "ظرف = صفة + ly."
+  },
+  {
+   "type": "mcq",
+   "q": "I have not finished the test ___.",
+   "options": [
+    "yet",
+    "already",
+    "just",
+    "ever"
+   ],
+   "answer": 0,
+   "why": "yet في النفي."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ better check the translation.",
+   "options": [
+    "had",
+    "would",
+    "have",
+    "has"
+   ],
+   "answer": 0,
+   "why": "had better."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to change words into another language\"?",
+   "options": [
+    "translate",
+    "relate",
+    "convince",
+    "pretend"
+   ],
+   "answer": 0,
+   "why": "translate."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"incredibly\" mean?",
+   "options": [
+    "ذكاء",
+    "بشكل لا يصدق",
+    "ينشر / يطلق",
+    "تمامًا / بالتأكيد"
+   ],
+   "answer": 1,
+   "why": "incredibly = بشكل لا يصدق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"relate\" mean?",
+   "options": [
+    "يربط / يتعلق",
+    "جملة فرعية / بند",
+    "سابقًا",
+    "مؤكد / واضح"
+   ],
+   "answer": 0,
+   "why": "relate = يربط / يتعلق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hunt\" mean?",
+   "options": [
+    "عادةً / بشكل نموذجي",
+    "يصطاد / يبحث",
+    "ترجمة",
+    "أصلي / مواطن"
+   ],
+   "answer": 1,
+   "why": "hunt = يصطاد / يبحث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"previously\" mean?",
+   "options": [
+    "نادرًا",
+    "يخيف",
+    "سابقًا",
+    "مايحبش"
+   ],
+   "answer": 2,
+   "why": "previously = سابقًا"
+  },
+  {
+   "type": "fill",
+   "q": "Can you ___ this sentence into Arabic?",
+   "answers": [
+    "translate"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: translate"
+  },
+  {
+   "type": "fill",
+   "q": "You are ___ right about the technique.",
+   "answers": [
+    "absolutely"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: absolutely"
+  },
+  {
+   "type": "fill",
+   "q": "Several students ___ about the test.",
+   "answers": [
+    "complained"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: complained"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the poem is beautiful.",
+   "answers": [
+    "translation"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: translation"
+  },
+  {
+   "type": "fill",
+   "q": "The software works ___ fast.",
+   "answers": [
+    "incredibly"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: incredibly"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ helped her with the heavy bag.",
+   "answers": [
+    "gentleman"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: gentleman"
+  },
+  {
+   "type": "fill",
+   "q": "___ English is easier than written English for me.",
+   "answers": [
+    "Spoken"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Spoken"
+  },
+  {
+   "type": "fill",
+   "q": "The course is useful ___.",
+   "answers": [
+    "indeed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: indeed"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the ship spoke to the passengers.",
+   "answers": [
+    "captain"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: captain"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"software\" mean?",
+   "options": [
+    "قليلًا",
+    "بانتظام",
+    "برمجيات",
+    "يتظاهر"
+   ],
+   "answer": 2,
+   "why": "software = برمجيات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"explore\" mean?",
+   "options": [
+    "يترجم",
+    "يستكشف",
+    "طبيعيًا",
+    "ينشر / يطلق"
+   ],
+   "answer": 1,
+   "why": "explore = يستكشف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"attach\" mean?",
+   "options": [
+    "بشكل عام",
+    "نية",
+    "يرفق / يثبت",
+    "بشكل لا يصدق"
+   ],
+   "answer": 2,
+   "why": "attach = يرفق / يثبت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dislike\" mean?",
+   "options": [
+    "بانتظام",
+    "كابتن / قائد",
+    "يتظاهر",
+    "مايحبش"
+   ],
+   "answer": 3,
+   "why": "dislike = مايحبش"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rarely\" mean?",
+   "options": [
+    "نادرًا",
+    "رجل محترم",
+    "بشكل مثالي",
+    "يتظاهر"
+   ],
+   "answer": 0,
+   "why": "rarely = نادرًا"
+  }
+ ]
+}
