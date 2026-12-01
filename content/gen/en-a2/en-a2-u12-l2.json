@@ -1,0 +1,540 @@
+{
+ "id": "en-a2-u12-l2",
+ "lang": "en",
+ "level": "A2",
+ "unit": 12,
+ "unit_title": "Changes and Memories",
+ "order": 2,
+ "title": "The city has changed: describing development",
+ "goal": "Describe how a place has changed and compare the past with today.",
+ "explain_ar": "لما نتكلم عن تغير في مكان: It used to be quiet, but now it is crowded. وبنستخدم present perfect للتغيير اللي حصل وله أثر دلوقتي: The area has changed a lot. وكلمات التطوير: development (تطوير)، modernise (يحدث)، renovate (يجدد)، demolish (يهد)، construct (يبني)، expand (يوسع)، green space (مساحة خضرا)، high-rise (برج عالي)، amenities (مرافق وخدمات)، community (مجتمع)، atmosphere (جو/روح المكان)، rubbish (زبالة)، sustainable (مستدام)، affordable (بسعر معقول)، overcrowded (مزدحم أوي)، traffic-free (من غير عربيات)، pedestrian area (منطقة للمشاة)، cycle path (مسار عجل)، street market (سوق شارع)، car park (جراج)، shopping centre (مول)، public square (ميدان عام)، quality of life (جودة الحياة)، cost of living (تكلفة المعيشة).",
+ "vocab": [
+  {
+   "w": "development",
+   "ipa": "/dɪˈveləpmənt/",
+   "ar": "تطوير / تنمية",
+   "pron": "ديڤيلوپمِنت",
+   "pos": "noun",
+   "ex": "The development of the area took five years.",
+   "ex_ar": "تطوير المنطقة خد خمس سنين.",
+   "rel": "growth (نمو) · decline (تدهور)",
+   "use": "الجمع developments."
+  },
+  {
+   "w": "modernise",
+   "ipa": "/ˈmɒdənaɪz/",
+   "ar": "يحدث",
+   "pron": "مودَنايز",
+   "pos": "verb",
+   "ex": "They modernised the old library.",
+   "ex_ar": "حدثوا المكتبة القديمة.",
+   "rel": "renovate (يجدد) · keep (يحتفظ)",
+   "use": "modernise + مكان أو نظام."
+  },
+  {
+   "w": "renovate",
+   "ipa": "/ˈrenəveɪt/",
+   "ar": "يجدد (مبنى)",
+   "pron": "رينَوِيت",
+   "pos": "verb",
+   "ex": "We renovated the flat before moving in.",
+   "ex_ar": "جددنا الشقة قبل ما نسكن.",
+   "rel": "repair (يصلح) · demolish (يهد)",
+   "use": "renovate + مبنى. الاسم renovation."
+  },
+  {
+   "w": "demolish",
+   "ipa": "/dɪˈmɒlɪʃ/",
+   "ar": "يهد",
+   "pron": "ديمولِش",
+   "pos": "verb",
+   "ex": "They demolished the old factory last year.",
+   "ex_ar": "هدوا المصنع القديم السنة اللي فاتت.",
+   "rel": "build (يبني) · renovate (يجدد)",
+   "use": "demolish + مبنى."
+  },
+  {
+   "w": "construct",
+   "ipa": "/kənˈstrʌkt/",
+   "ar": "يبني / ينشئ",
+   "pron": "كونسترَكت",
+   "pos": "verb",
+   "ex": "A new bridge was constructed in two years.",
+   "ex_ar": "اتبني كوبري جديد في سنتين.",
+   "rel": "build (يبني) · destroy (يهد)",
+   "use": "construct + مبنى. الاسم construction."
+  },
+  {
+   "w": "expand",
+   "ipa": "/ɪkˈspænd/",
+   "ar": "يوسّع",
+   "pron": "إكسپاند",
+   "pos": "verb",
+   "ex": "The school expanded and took the next building.",
+   "ex_ar": "المدرسة اتوسعت وخدت المبنى اللي جنبها.",
+   "rel": "grow (ينمو) · reduce (يقلل)",
+   "use": "expand + شيء. الاسم expansion."
+  },
+  {
+   "w": "green space",
+   "ipa": "/ˌɡriːn ˈspeɪs/",
+   "ar": "مساحة خضرا",
+   "pron": "جرين سپيس",
+   "pos": "noun",
+   "ex": "The city needs more green space for families.",
+   "ex_ar": "المدينة محتاجة مساحات خضرا أكتر للعيلات.",
+   "rel": "park (حديقة) · building (مبنى)",
+   "use": "الجمع green spaces."
+  },
+  {
+   "w": "high-rise",
+   "ipa": "/ˈhaɪ raɪz/",
+   "ar": "برج عالي",
+   "pron": "هاي رايز",
+   "pos": "noun / adjective",
+   "ex": "High-rise buildings changed the skyline.",
+   "ex_ar": "الأبراج العالية غيرت شكل المدينة.",
+   "rel": "skyscraper (ناطحة سحاب) · house (بيت)",
+   "use": "الجمع high-rises."
+  },
+  {
+   "w": "amenities",
+   "ipa": "/əˈmiːnətiz/",
+   "ar": "مرافق وخدمات",
+   "pron": "أمينِتيز",
+   "pos": "noun",
+   "ex": "The area has good amenities: schools and a hospital.",
+   "ex_ar": "المنطقة فيها خدمات حلوة: مدارس ومستشفى.",
+   "rel": "facilities (مرافق) · services (خدمات)",
+   "use": "دايماً جمع. local amenities."
+  },
+  {
+   "w": "community",
+   "ipa": "/kəˈmjuːnəti/",
+   "ar": "مجتمع / أهل المنطقة",
+   "pron": "كوميونِتي",
+   "pos": "noun",
+   "ex": "The community meets in the square on Fridays.",
+   "ex_ar": "أهل المنطقة بيتجمعوا في الميدان يوم الجمعة.",
+   "rel": "society (مجتمع) · individual (فرد)",
+   "use": "الجمع communities."
+  },
+  {
+   "w": "atmosphere",
+   "ipa": "/ˈætməsfɪə/",
+   "ar": "جو / روح المكان",
+   "pron": "أتموسفير",
+   "pos": "noun",
+   "ex": "The old market has a friendly atmosphere.",
+   "ex_ar": "السوق القديم فيه جو ودود.",
+   "rel": "mood (مزاج) · feeling (إحساس)",
+   "use": "الجمع atmospheres. a relaxed atmosphere."
+  },
+  {
+   "w": "rubbish",
+   "ipa": "/ˈrʌbɪʃ/",
+   "ar": "زبالة",
+   "pron": "رابِش",
+   "pos": "noun",
+   "ex": "There was rubbish everywhere after the festival.",
+   "ex_ar": "كان في زبالة في كل مكان بعد المهرجان.",
+   "rel": "litter (قمامة) · clean (نضيف)",
+   "use": "غير معدود. rubbish bin = سلة زبالة."
+  },
+  {
+   "w": "sustainable",
+   "ipa": "/səˈsteɪnəbl/",
+   "ar": "مستدام",
+   "pron": "سَستينَبِل",
+   "pos": "adjective",
+   "ex": "The city wants sustainable transport.",
+   "ex_ar": "المدينة عايزة مواصلات مستدامة.",
+   "rel": "wasteful (مسرف) · green (أخضر)",
+   "use": "sustainable energy / transport."
+  },
+  {
+   "w": "affordable",
+   "ipa": "/əˈfɔːdəbl/",
+   "ar": "بسعر معقول",
+   "pron": "أفوردَبِل",
+   "pos": "adjective",
+   "ex": "We need affordable flats for young families.",
+   "ex_ar": "محتاجين شقق بسعر معقول للعيلات الصغيرة.",
+   "rel": "expensive (غالي) · cheap (رخيص)",
+   "use": "affordable housing."
+  },
+  {
+   "w": "overcrowded",
+   "ipa": "/ˌəʊvəˈkraʊdɪd/",
+   "ar": "مزدحم أوي",
+   "pron": "أوڤَكراودِد",
+   "pos": "adjective",
+   "ex": "The buses are overcrowded in the morning.",
+   "ex_ar": "الباصات مزدحمة أوي الصبح.",
+   "rel": "empty (فاضي) · quiet (هادي)",
+   "use": "overcrowded buses / schools."
+  },
+  {
+   "w": "traffic-free",
+   "ipa": "/ˈtræfɪk friː/",
+   "ar": "من غير عربيات",
+   "pron": "ترافيك فري",
+   "pos": "adjective",
+   "ex": "The centre is traffic-free on Sundays.",
+   "ex_ar": "الوسط من غير عربيات يوم الأحد.",
+   "rel": "busy (مزدحم) · blocked (مسدود)",
+   "use": "a traffic-free zone."
+  },
+  {
+   "w": "pedestrian area",
+   "ipa": "/pəˈdestriən ˌeəriə/",
+   "ar": "منطقة للمشاة",
+   "pron": "پيديستريَن إيريَ",
+   "pos": "noun",
+   "ex": "They turned the street into a pedestrian area.",
+   "ex_ar": "حولوا الشارع لمنطقة للمشاة.",
+   "rel": "road (طريق) · car park (جراج)",
+   "use": "الجمع pedestrian areas."
+  },
+  {
+   "w": "cycle path",
+   "ipa": "/ˈsaɪkl pɑːθ/",
+   "ar": "مسار للعجل",
+   "pron": "سايكِل پاث",
+   "pos": "noun",
+   "ex": "There is a new cycle path along the river.",
+   "ex_ar": "في مسار جديد للعجل على طول النهر.",
+   "rel": "bike lane (مرادف) · road (طريق)",
+   "use": "الجمع cycle paths."
+  },
+  {
+   "w": "street market",
+   "ipa": "/ˌstriːt ˈmɑːkɪt/",
+   "ar": "سوق شارع",
+   "pron": "ستريت ماركِت",
+   "pos": "noun",
+   "ex": "The street market opens every Friday morning.",
+   "ex_ar": "سوق الشارع بيفتح كل جمعة الصبح.",
+   "rel": "shop (محل) · mall (مول)",
+   "use": "الجمع street markets."
+  },
+  {
+   "w": "car park",
+   "ipa": "/ˈkɑː pɑːk/",
+   "ar": "جراج / موقف عربيات",
+   "pron": "كار پاك",
+   "pos": "noun",
+   "ex": "The new car park holds three hundred cars.",
+   "ex_ar": "الجراج الجديد بياخد تلاتميت عربية.",
+   "rel": "parking (ركن) · road (طريق)",
+   "use": "الجمع car parks. أمريكي: parking lot."
+  },
+  {
+   "w": "shopping centre",
+   "ipa": "/ˈʃɒpɪŋ ˌsentə/",
+   "ar": "مول / مركز تجاري",
+   "pron": "شوپينج سينتَ",
+   "pos": "noun",
+   "ex": "A new shopping centre opened near the ring road.",
+   "ex_ar": "مول جديد اتفتح جنب الطريق الدائري.",
+   "rel": "market (سوق) · shop (محل)",
+   "use": "الجمع shopping centres."
+  },
+  {
+   "w": "public square",
+   "ipa": "/ˌpʌblɪk ˈskweə/",
+   "ar": "ميدان عام",
+   "pron": "پابليك سكوير",
+   "pos": "noun",
+   "ex": "The public square is full of children in the evening.",
+   "ex_ar": "الميدان العام مليان أطفال بالليل.",
+   "rel": "park (حديقة) · street (شارع)",
+   "use": "الجمع public squares."
+  },
+  {
+   "w": "quality of life",
+   "ipa": "/ˌkwɒləti əv ˈlaɪf/",
+   "ar": "جودة الحياة",
+   "pron": "كوالِتي أوف لايف",
+   "pos": "noun",
+   "ex": "Green spaces improve the quality of life.",
+   "ex_ar": "المساحات الخضرا بتحسن جودة الحياة.",
+   "rel": "standard of living (مستوى المعيشة) · cost of living",
+   "use": "غير معدود."
+  },
+  {
+   "w": "cost of living",
+   "ipa": "/ˌkɒst əv ˈlɪvɪŋ/",
+   "ar": "تكلفة المعيشة",
+   "pron": "كوست أوف ليفينج",
+   "pos": "noun",
+   "ex": "The cost of living has gone up this year.",
+   "ex_ar": "تكلفة المعيشة زادت السنة دي.",
+   "rel": "prices (أسعار) · income (دخل)",
+   "use": "غير معدود. the high cost of living."
+  }
+ ],
+ "grammar": {
+  "title": "Describing change: used to vs now",
+  "ar": "عشان تصف تغير: It used to be + صفة (It used to be quiet) و but now it is + صفة (but now it is busy). وبنستخدم present perfect للتغيير اللي حصل وأثره مستمر: The area has changed a lot. / They have built three new schools. وممكن نستخدم there used to be / there didn't use to be: There used to be a market here. المقارنة بالصفات: It is much busier than before. / It is not as quiet as it used to be.",
+  "examples": [
+   [
+    "The area used to be quiet, but now it is crowded.",
+    "المنطقة كانت هادية، بس دلوقتي مزدحمة."
+   ],
+   [
+    "They have built a new shopping centre.",
+    "بنوا مول جديد."
+   ],
+   [
+    "There used to be a street market here.",
+    "كان في سوق شارع هنا زمان."
+   ],
+   [
+    "The cost of living has gone up.",
+    "تكلفة المعيشة زادت."
+   ],
+   [
+    "It is not as quiet as it used to be.",
+    "مبقاش هادي زي زمان."
+   ],
+   [
+    "The city has changed a lot in ten years.",
+    "المدينة اتغيرت كتير في عشر سنين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "There use to be a shop here.",
+    "There used to be a shop here.",
+    "الإثبات: used to."
+   ],
+   [
+    "The area has change a lot.",
+    "The area has changed a lot.",
+    "بعد has بنحط التصريف التالت."
+   ],
+   [
+    "It is more busier than before.",
+    "It is much busier than before.",
+    "busier مش معاها more."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "This street looks completely different.",
+   "ar": "الشارع ده شكله مختلف خالص."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it used to be full of small shops.",
+   "ar": "أيوه، كان مليان محلات صغيرة زمان."
+  },
+  {
+   "spk": "A",
+   "text": "What happened to them?",
+   "ar": "حصلهم إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "They demolished the old buildings and built a shopping centre.",
+   "ar": "هدوا المباني القديمة وبنوا مول."
+  },
+  {
+   "spk": "A",
+   "text": "Is it better now?",
+   "ar": "بقى أحسن دلوقتي؟"
+  },
+  {
+   "spk": "B",
+   "text": "In some ways. There is a new cycle path and a pedestrian area.",
+   "ar": "من ناحية أيوه. في مسار عجل جديد ومنطقة للمشاة."
+  },
+  {
+   "spk": "A",
+   "text": "But the cost of living has gone up too.",
+   "ar": "بس تكلفة المعيشة زادت كمان."
+  },
+  {
+   "spk": "B",
+   "text": "True. The community still meets in the public square on Fridays.",
+   "ar": "صح. أهل المنطقة لسه بيتجمعوا في الميدان يوم الجمعة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The area ___ be quiet, but now it is noisy.",
+   "options": [
+    "used to",
+    "use to",
+    "is used to",
+    "uses to"
+   ],
+   "answer": 0,
+   "why": "used to + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "There ___ be a market here.",
+   "options": [
+    "used to",
+    "use to",
+    "uses to",
+    "using to"
+   ],
+   "answer": 0,
+   "why": "There used to be."
+  },
+  {
+   "type": "mcq",
+   "q": "They have ___ a new school.",
+   "options": [
+    "build",
+    "built",
+    "building",
+    "builds"
+   ],
+   "answer": 1,
+   "why": "بعد have: التصريف التالت."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: affordable",
+   "options": [
+    "بسعر معقول",
+    "غالي",
+    "قديم",
+    "مزدحم"
+   ],
+   "answer": 0,
+   "why": "affordable = بسعر معقول."
+  },
+  {
+   "type": "tf",
+   "q": "'Renovate' means to destroy a building.",
+   "answer": false,
+   "why": "renovate = يجدد. demolish = يهد."
+  },
+  {
+   "type": "tf",
+   "q": "We can say 'It is much busier than before'.",
+   "answer": true,
+   "why": "busier مع much مش more."
+  },
+  {
+   "type": "fill",
+   "q": "They ___ the old factory and built flats.",
+   "answers": [
+    "demolished"
+   ],
+   "why": "demolish = يهد."
+  },
+  {
+   "type": "fill",
+   "q": "The city needs more ___ space for families.",
+   "answers": [
+    "green"
+   ],
+   "why": "green space = مساحة خضرا."
+  },
+  {
+   "type": "order",
+   "words": [
+    "used",
+    "it",
+    "to",
+    "quiet",
+    "be"
+   ],
+   "answer": "it used to be quiet",
+   "why": "used to + be + صفة."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "المنطقة كانت هادية، بس دلوقتي مزدحمة.",
+   "answers": [
+    "The area used to be quiet, but now it is crowded",
+    "The area used to be quiet, but now it is crowded.",
+    "The area used to be quiet but now it is crowded"
+   ],
+   "why": "used to + but now."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "They have built a new shopping centre.",
+   "answers": [
+    "بنوا مول جديد",
+    "بنوا مول جديد.",
+    "هما بنوا مول جديد"
+   ],
+   "why": "present perfect للتغيير."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The cost of living ___ gone up.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "was"
+   ],
+   "answer": 0,
+   "why": "cost of living = مفرد، يبقى has."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the spirit or feeling of a place?",
+   "options": [
+    "atmosphere",
+    "amenities",
+    "rubbish",
+    "community"
+   ],
+   "answer": 0,
+   "why": "atmosphere = جو المكان."
+  },
+  {
+   "type": "mcq",
+   "q": "There ___ to be a small park here.",
+   "options": [
+    "used",
+    "use",
+    "uses",
+    "using"
+   ],
+   "answer": 0,
+   "why": "used to be."
+  },
+  {
+   "type": "order",
+   "words": [
+    "they",
+    "the",
+    "old",
+    "demolished",
+    "factory"
+   ],
+   "answer": "they demolished the old factory",
+   "why": "demolish + مبنى."
+  },
+  {
+   "type": "mcq",
+   "q": "Buses in the morning are ___.",
+   "options": [
+    "overcrowded",
+    "traffic-free",
+    "affordable",
+    "sustainable"
+   ],
+   "answer": 0,
+   "why": "overcrowded = مزدحم أوي."
+  }
+ ]
+}
