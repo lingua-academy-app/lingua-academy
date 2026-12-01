@@ -1,0 +1,524 @@
+{
+ "id": "en-b2-u23-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 23,
+ "unit_title": "People and feelings",
+ "order": 1,
+ "title": "Looks and first impressions: modals of deduction",
+ "goal": "Describe how people look, guess about them, and talk about looks and glances.",
+ "explain_ar": "الدرس ده عن الشكل والانطباع الأول: makeup, shampoo, razor, haircut, hairstyle, moustache, wig, bald, freckle, wrinkle, complexion, stocky, plump, petite, bony, muscular, athletic, appearance, glance, stare. وفي القواعد: التخمين بـ must / might / can't (حاضر وماضي).",
+ "vocab": [
+  {
+   "w": "makeup",
+   "ipa": "/ˈmeɪkʌp/",
+   "pron": "ميك أپ",
+   "pos": "noun",
+   "ar": "مكياج",
+   "ex": "She doesn't wear much makeup.",
+   "ex_ar": "مابتحطش مكياج كتير.",
+   "use": "makeup = مكياج، ومش بيتجمع. وكمان: make up = يتصالح أو يألف.",
+   "ex2": "They kissed and made up.",
+   "ex2_ar": "اتصالحوا.",
+   "rel": "cosmetics (مستحضرات تجميل)"
+  },
+  {
+   "w": "shampoo",
+   "ipa": "/ʃæmˈpuː/",
+   "pron": "شامبو",
+   "pos": "noun",
+   "ar": "شامبو",
+   "ex": "This shampoo is good for dry hair.",
+   "ex_ar": "الشامبو ده كويس للشعر الجاف.",
+   "use": "shampoo = شامبو. وكفعل: يغسل بشامبو.",
+   "ex2": "I need to buy shampoo.",
+   "ex2_ar": "لازم أشتري شامبو.",
+   "rel": "conditioner (بلسم) · soap (صابون)"
+  },
+  {
+   "w": "razor",
+   "ipa": "/ˈreɪzə/",
+   "pron": "ريزَر",
+   "pos": "noun",
+   "ar": "ماكينة حلاقة",
+   "ex": "He cut himself with a razor.",
+   "ex_ar": "اتجرح بماكينة الحلاقة.",
+   "use": "razor = شفرة أو ماكينة حلاقة.",
+   "ex2": "Use a sharp razor for a clean shave.",
+   "ex2_ar": "استخدم شفرة حادة لحلاقة نضيفة.",
+   "rel": "blade (شفرة) · shaver (ماكينة)"
+  },
+  {
+   "w": "haircut",
+   "ipa": "/ˈheəkʌt/",
+   "pron": "هيَر كَت",
+   "pos": "noun",
+   "ar": "قصة شعر",
+   "ex": "You need a haircut.",
+   "ex_ar": "محتاج قصة شعر.",
+   "use": "haircut = قص الشعر أو شكله. get a haircut.",
+   "ex2": "He got a haircut before the interview.",
+   "ex2_ar": "قص شعره قبل المقابلة.",
+   "rel": "hairstyle (تسريحة) · trim (تشذيب)"
+  },
+  {
+   "w": "hairstyle",
+   "ipa": "/ˈheəstaɪl/",
+   "pron": "هيَر ستايل",
+   "pos": "noun",
+   "ar": "تسريحة شعر",
+   "ex": "Her new hairstyle suits her.",
+   "ex_ar": "تسريحتها الجديدة مناسباها.",
+   "use": "hairstyle = شكل الشعر.",
+   "ex2": "He changed his hairstyle completely.",
+   "ex2_ar": "غيّر تسريحة شعره بالكامل.",
+   "rel": "haircut (قصة) · hairdo (تسريحة)"
+  },
+  {
+   "w": "moustache",
+   "ipa": "/məˈstɑːʃ/",
+   "pron": "ماستاش",
+   "pos": "noun",
+   "ar": "شارب",
+   "ex": "He grew a moustache last year.",
+   "ex_ar": "سيب شارب السنة اللي فاتت.",
+   "use": "moustache = شارب. وبالأمريكي mustache.",
+   "ex2": "His moustache was grey.",
+   "ex2_ar": "شاربه كان رمادي.",
+   "rel": "beard (دقن) · sideburns (سوالف)"
+  },
+  {
+   "w": "wig",
+   "ipa": "/wɪɡ/",
+   "pron": "ويج",
+   "pos": "noun",
+   "ar": "باروكة",
+   "ex": "The actor wore a long wig.",
+   "ex_ar": "الممثل لبس باروكة طويلة.",
+   "use": "wig = شعر مستعار.",
+   "ex2": "She wears a wig after treatment.",
+   "ex2_ar": "بتلبس باروكة بعد العلاج.",
+   "rel": "hairpiece (قطعة شعر)"
+  },
+  {
+   "w": "bald",
+   "ipa": "/bɔːld/",
+   "pron": "بولد",
+   "pos": "adjective",
+   "ar": "أصلع",
+   "ex": "He went bald at thirty.",
+   "ex_ar": "بقى أصلع وعنده تلاتين.",
+   "use": "bald = من غير شعر.",
+   "ex2": "The tyre was bald and unsafe.",
+   "ex2_ar": "الكاوتش كان مسطح وخطر.",
+   "rel": "hairless (من غير شعر)",
+   "ant": "hairy (كثيف الشعر)"
+  },
+  {
+   "w": "freckle",
+   "ipa": "/ˈfrekl/",
+   "pron": "فريكل",
+   "pos": "noun",
+   "ar": "نمشة",
+   "ex": "She has freckles on her nose.",
+   "ex_ar": "عندها نمش على مناخيرها.",
+   "use": "freckle = بقع بنية صغيرة على البشرة. غالباً freckles.",
+   "ex2": "The sun brought out his freckles.",
+   "ex2_ar": "الشمس ظهرت نمشه.",
+   "rel": "spot (بقعة) · mole (شامة)"
+  },
+  {
+   "w": "wrinkle",
+   "ipa": "/ˈrɪŋkl/",
+   "pron": "رينكل",
+   "pos": "noun",
+   "ar": "تجعيدة",
+   "ex": "There were wrinkles around her eyes.",
+   "ex_ar": "كان فيه تجاعيد حوالين عينيها.",
+   "use": "wrinkle = خط في الجلد أو في القماش.",
+   "ex2": "Iron the shirt to remove the wrinkles.",
+   "ex2_ar": "اكوي القميص عشان تشيل التجاعيد.",
+   "rel": "crease (طية) · line (خط)"
+  },
+  {
+   "w": "complexion",
+   "ipa": "/kəmˈplekʃn/",
+   "pron": "كومپليكشن",
+   "pos": "noun",
+   "ar": "لون البشرة",
+   "ex": "She has a fresh, clear complexion.",
+   "ex_ar": "بشرتها صافية ونضرة.",
+   "use": "complexion = لون ونضارة بشرة الوش. وكمان: الطابع.",
+   "ex2": "The news put a different complexion on things.",
+   "ex2_ar": "الخبر غيّر طابع الأمور.",
+   "rel": "skin (جلد) · look (مظهر)"
+  },
+  {
+   "w": "stocky",
+   "ipa": "/ˈstɒki/",
+   "pron": "ستوكي",
+   "pos": "adjective",
+   "ar": "قصير ومكتنز",
+   "ex": "He was a short, stocky man.",
+   "ex_ar": "كان راجل قصير ومكتنز.",
+   "use": "stocky = قصير وعريض وقوي.",
+   "ex2": "The stocky player pushed through.",
+   "ex2_ar": "اللاعب المكتنز شق طريقه.",
+   "rel": "sturdy (متين) · solid (صلب)",
+   "ant": "skinny (نحيف)"
+  },
+  {
+   "w": "plump",
+   "ipa": "/plʌmp/",
+   "pron": "پلامب",
+   "pos": "adjective",
+   "ar": "ممتلئ",
+   "ex": "The baby had plump cheeks.",
+   "ex_ar": "الطفل كان خدوده ممتلئة.",
+   "use": "plump = ممتلئ شوية وبشكل لطيف.",
+   "ex2": "She chose plump red tomatoes.",
+   "ex2_ar": "اختارت طماطم حمرا ممتلئة.",
+   "rel": "chubby (ممتلئ) · round (مدور)",
+   "ant": "thin (رفيع)"
+  },
+  {
+   "w": "petite",
+   "ipa": "/pəˈtiːt/",
+   "pron": "پتيت",
+   "pos": "adjective",
+   "ar": "صغيرة الحجم",
+   "ex": "She's petite, so she buys small sizes.",
+   "ex_ar": "هي صغيرة الحجم فبتشتري مقاسات صغيرة.",
+   "use": "petite = للست قصيرة ونحيفة بشكل لطيف.",
+   "ex2": "The petite dancer jumped high.",
+   "ex2_ar": "الراقصة الصغيرة قفزت عالي.",
+   "rel": "slim (نحيفة) · small (صغيرة)",
+   "ant": "tall (طويلة)"
+  },
+  {
+   "w": "bony",
+   "ipa": "/ˈbəʊni/",
+   "pron": "بوني",
+   "pos": "adjective",
+   "ar": "نحيف وعظمي",
+   "ex": "He had long, bony fingers.",
+   "ex_ar": "كان له صوابع طويلة وعظمية.",
+   "use": "bony = عضمه باين من النحافة.",
+   "ex2": "The bony horse looked hungry.",
+   "ex2_ar": "الحصان الهزيل شكله جعان.",
+   "rel": "skinny (نحيف) · thin (رفيع)",
+   "ant": "plump (ممتلئ)"
+  },
+  {
+   "w": "muscular",
+   "ipa": "/ˈmʌskjələ/",
+   "pron": "ماسكيولَر",
+   "pos": "adjective",
+   "ar": "عضلي",
+   "ex": "He has a muscular body.",
+   "ex_ar": "جسمه عضلي.",
+   "use": "muscular = عنده عضلات كبيرة.",
+   "ex2": "The muscular boxer won easily.",
+   "ex2_ar": "الملاكم العضلي كسب بسهولة.",
+   "rel": "strong (قوي) · powerful (قوي)",
+   "ant": "weak (ضعيف)"
+  },
+  {
+   "w": "athletic",
+   "ipa": "/æθˈletɪk/",
+   "pron": "أثليتيك",
+   "pos": "adjective",
+   "ar": "رياضي البنية",
+   "ex": "She has an athletic build.",
+   "ex_ar": "عندها جسم رياضي.",
+   "use": "athletic = جسمه قوي ومناسب للرياضة.",
+   "ex2": "He's tall and athletic.",
+   "ex2_ar": "هو طويل ورياضي.",
+   "rel": "sporty (رياضي) · fit (لائق)"
+  },
+  {
+   "w": "appearance",
+   "ipa": "/əˈpɪərəns/",
+   "pron": "أبيرانس",
+   "pos": "noun",
+   "ar": "مظهر",
+   "ex": "Don't judge people by their appearance.",
+   "ex_ar": "ماتحكمش على الناس من مظهرهم.",
+   "use": "appearance = الشكل الخارجي. وكمان ظهور.",
+   "ex2": "His appearance on TV surprised everyone.",
+   "ex2_ar": "ظهوره على التلفزيون فاجأ الكل.",
+   "rel": "look (شكل) · image (صورة)"
+  },
+  {
+   "w": "glance",
+   "ipa": "/ɡlɑːns/",
+   "pron": "جلانس",
+   "pos": "noun",
+   "ar": "نظرة سريعة",
+   "ex": "She took a quick glance at her watch.",
+   "ex_ar": "بصّت بسرعة على ساعتها.",
+   "use": "glance = نظرة سريعة. وكفعل: glance at.",
+   "ex2": "At first glance it looks easy.",
+   "ex2_ar": "من أول نظرة شكله سهل.",
+   "rel": "look (نظرة) · peek (نظرة خاطفة)"
+  },
+  {
+   "w": "stare",
+   "ipa": "/steə/",
+   "pron": "ستير",
+   "pos": "verb",
+   "ar": "يحدّق",
+   "ex": "It's rude to stare at people.",
+   "ex_ar": "من قلة الذوق إنك تحدّق في الناس.",
+   "use": "stare = تبص لوقت طويل. stare at.",
+   "ex2": "He stared at the screen in shock.",
+   "ex2_ar": "حدّق في الشاشة مصدوم.",
+   "rel": "gaze (يحدّق) · gawp (يبحلق)",
+   "ant": "glance (نظرة)"
+  }
+ ],
+ "grammar": {
+  "title": "Modals of deduction: must, might, can't",
+  "ar": "نستخدم modals عشان نخمن بدرجات يقين. must = متأكد تقريباً إنه حقيقي: He must be tired. might / may / could = ممكن: She might be ill. can't = مستحيل: That can't be him. للماضي: must have + past participle: She must have left early. might have / can't have بنفس الفكرة.",
+  "examples": [
+   [
+    "He must be tired after the long flight.",
+    "لازم يكون تعبان بعد الرحلة الطويلة."
+   ],
+   [
+    "She might be in the library.",
+    "ممكن تكون في المكتبة."
+   ],
+   [
+    "That can't be Ali, he is abroad.",
+    "مستحيل يكون علي، هو برا."
+   ],
+   [
+    "She must have left early.",
+    "أكيد مشيت بدري."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Who is that tall woman with the freckles?",
+   "ar": "مين الست الطويلة اللي عندها نمش؟"
+  },
+  {
+   "spk": "B",
+   "text": "She must be the new manager.",
+   "ar": "أكيد هي المديرة الجديدة."
+  },
+  {
+   "spk": "A",
+   "text": "She can't be the manager, she looks too young.",
+   "ar": "مش ممكن تكون المديرة، شكلها صغيرة أوي."
+  },
+  {
+   "spk": "B",
+   "text": "She might be petite, but she has an athletic build.",
+   "ar": "ممكن تكون صغيرة الحجم، بس جسمها رياضي."
+  },
+  {
+   "spk": "A",
+   "text": "She glanced at us a moment ago.",
+   "ar": "بصّت علينا من لحظة."
+  },
+  {
+   "spk": "B",
+   "text": "She must have noticed us staring.",
+   "ar": "أكيد لاحظتنا بنحدق."
+  },
+  {
+   "spk": "A",
+   "text": "Her appearance is so confident.",
+   "ar": "مظهرها واثق جداً."
+  },
+  {
+   "spk": "B",
+   "text": "Let's stop staring and say hello.",
+   "ar": "يلا نبطل نحدق ونسلم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He has been working all night. He ___ be exhausted.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't",
+    "needn't"
+   ],
+   "answer": 0,
+   "why": "must = متأكد."
+  },
+  {
+   "type": "mcq",
+   "q": "That ___ be Sara. She is in Paris.",
+   "options": [
+    "can't",
+    "must",
+    "might",
+    "should"
+   ],
+   "answer": 0,
+   "why": "can't = مستحيل."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm not sure, but he ___ be at home.",
+   "options": [
+    "might",
+    "must",
+    "can't",
+    "has"
+   ],
+   "answer": 0,
+   "why": "might = احتمال."
+  },
+  {
+   "type": "mcq",
+   "q": "The lights are off. They ___ have gone to bed.",
+   "options": [
+    "must",
+    "can",
+    "may to",
+    "should to"
+   ],
+   "answer": 0,
+   "why": "must have + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to look at someone angrily?",
+   "options": [
+    "glare",
+    "wink",
+    "nod",
+    "yawn"
+   ],
+   "answer": 0,
+   "why": "glare = يحدق بغضب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"razor\" mean?",
+   "options": [
+    "شارب",
+    "ماكينة حلاقة",
+    "تسريحة شعر",
+    "قصة شعر"
+   ],
+   "answer": 1,
+   "why": "razor = ماكينة حلاقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"wrinkle\" mean?",
+   "options": [
+    "لون البشرة",
+    "قصير ومكتنز",
+    "ممتلئ",
+    "تجعيدة"
+   ],
+   "answer": 3,
+   "why": "wrinkle = تجعيدة"
+  },
+  {
+   "type": "fill",
+   "q": "She doesn't wear much ___.",
+   "answers": [
+    "makeup"
+   ],
+   "why": "الكلمة المناسبة هنا: makeup (مكياج)"
+  },
+  {
+   "type": "fill",
+   "q": "You need a ___.",
+   "answers": [
+    "haircut"
+   ],
+   "why": "الكلمة المناسبة هنا: haircut (قصة شعر)"
+  },
+  {
+   "type": "fill",
+   "q": "Her new ___ suits her.",
+   "answers": [
+    "hairstyle"
+   ],
+   "why": "الكلمة المناسبة هنا: hairstyle (تسريحة شعر)"
+  },
+  {
+   "type": "fill",
+   "q": "She's ___, so she buys small sizes.",
+   "answers": [
+    "petite"
+   ],
+   "why": "الكلمة المناسبة هنا: petite (صغيرة الحجم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"shampoo\" mean?",
+   "options": [
+    "ممتلئ",
+    "نمشة",
+    "تسريحة شعر",
+    "شامبو"
+   ],
+   "answer": 3,
+   "why": "shampoo = شامبو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"wig\" mean?",
+   "options": [
+    "باروكة",
+    "تجعيدة",
+    "صغيرة الحجم",
+    "مظهر"
+   ],
+   "answer": 0,
+   "why": "wig = باروكة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stocky\" mean?",
+   "options": [
+    "قصير ومكتنز",
+    "ماكينة حلاقة",
+    "نحيف وعظمي",
+    "نظرة سريعة"
+   ],
+   "answer": 0,
+   "why": "stocky = قصير ومكتنز"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"muscular\" mean?",
+   "options": [
+    "ماكينة حلاقة",
+    "عضلي",
+    "باروكة",
+    "نظرة سريعة"
+   ],
+   "answer": 1,
+   "why": "muscular = عضلي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stare\" mean?",
+   "options": [
+    "ماكينة حلاقة",
+    "يحدّق",
+    "باروكة",
+    "لون البشرة"
+   ],
+   "answer": 1,
+   "why": "stare = يحدّق"
+  }
+ ]
+}

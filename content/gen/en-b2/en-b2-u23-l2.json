@@ -1,0 +1,537 @@
+{
+ "id": "en-b2-u23-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 23,
+ "unit_title": "People and feelings",
+ "order": 2,
+ "title": "Personality and feelings: wish and if only",
+ "goal": "Describe character and emotions, and express wishes and regrets.",
+ "explain_ar": "الدرس ده عن الشخصية والمشاعر: arrogant, sincere, humble, bossy, lazy, childish, sociable, outgoing, introvert, easygoing, hardworking, sympathetic, modest, thoughtful, reserved, delighted, puzzled, irritated, overwhelmed, frustrated. وفي القواعد: wish و if only للأمنيات والندم.",
+ "vocab": [
+  {
+   "w": "arrogant",
+   "ipa": "/ˈærəɡənt/",
+   "pron": "أروجَنت",
+   "pos": "adjective",
+   "ar": "متكبر",
+   "ex": "He is too arrogant to ask for help.",
+   "ex_ar": "هو متكبر أوي على إنه يطلب مساعدة.",
+   "use": "arrogant = شايف نفسه أحسن من غيره.",
+   "ex2": "Her arrogant attitude annoyed everyone.",
+   "ex2_ar": "موقفها المتكبر ضايق الكل.",
+   "rel": "conceited (مغرور) · proud (فخور)",
+   "ant": "humble (متواضع)"
+  },
+  {
+   "w": "sincere",
+   "ipa": "/sɪnˈsɪə/",
+   "pron": "سينسير",
+   "pos": "adjective",
+   "ar": "مخلص وصادق",
+   "ex": "Please accept my sincere apologies.",
+   "ex_ar": "من فضلك اقبل اعتذاري الصادق.",
+   "use": "sincere = بيقصد اللي بيقوله فعلاً.",
+   "ex2": "She gave a sincere smile.",
+   "ex2_ar": "ابتسمت ابتسامة صادقة.",
+   "rel": "genuine (حقيقي) · honest (أمين)",
+   "ant": "insincere (غير صادق)"
+  },
+  {
+   "w": "humble",
+   "ipa": "/ˈhʌmbl/",
+   "pron": "هامبل",
+   "pos": "adjective",
+   "ar": "متواضع",
+   "ex": "Despite his success, he stayed humble.",
+   "ex_ar": "رغم نجاحه فضل متواضع.",
+   "use": "humble = مابيتكبرش. وكمان: بسيط.",
+   "ex2": "He grew up in a humble home.",
+   "ex2_ar": "اتربى في بيت بسيط.",
+   "rel": "modest (متواضع) · simple (بسيط)",
+   "ant": "arrogant (متكبر)"
+  },
+  {
+   "w": "bossy",
+   "ipa": "/ˈbɒsi/",
+   "pron": "بوسي",
+   "pos": "adjective",
+   "ar": "متسلط",
+   "ex": "My bossy sister tells everyone what to do.",
+   "ex_ar": "أختي المتسلطة بتقول للكل يعملوا إيه.",
+   "use": "bossy = بيحب يأمر الناس.",
+   "ex2": "Don't be so bossy.",
+   "ex2_ar": "بلاش تبقى متسلط أوي.",
+   "rel": "domineering (مسيطر) · controlling (متحكم)",
+   "ant": "easygoing (سهل)"
+  },
+  {
+   "w": "lazy",
+   "ipa": "/ˈleɪzi/",
+   "pron": "ليزي",
+   "pos": "adjective",
+   "ar": "كسول",
+   "ex": "I felt lazy on Sunday morning.",
+   "ex_ar": "حسيت بكسل صباح الأحد.",
+   "use": "lazy = مابيحبش يشتغل أو يتعب.",
+   "ex2": "A lazy student rarely does homework.",
+   "ex2_ar": "الطالب الكسول نادراً ما بيحل واجب.",
+   "rel": "idle (متكاسل) · slack (مهمل)",
+   "ant": "hardworking (مجتهد)"
+  },
+  {
+   "w": "childish",
+   "ipa": "/ˈtʃaɪldɪʃ/",
+   "pron": "تشايلديش",
+   "pos": "adjective",
+   "ar": "طفولي",
+   "ex": "Stop being so childish!",
+   "ex_ar": "كفاية تصرفات أطفال!",
+   "use": "childish = بيتصرف زي طفل. بتتقال كنقد.",
+   "ex2": "It was a childish argument.",
+   "ex2_ar": "كان جدال طفولي.",
+   "rel": "immature (غير ناضج)",
+   "ant": "mature (ناضج)"
+  },
+  {
+   "w": "sociable",
+   "ipa": "/ˈsəʊʃəbl/",
+   "pron": "سوشابل",
+   "pos": "adjective",
+   "ar": "اجتماعي",
+   "ex": "He is a sociable person who loves parties.",
+   "ex_ar": "هو شخص اجتماعي بيحب الحفلات.",
+   "use": "sociable = بيحب يقابل ناس.",
+   "ex2": "Our neighbours are very sociable.",
+   "ex2_ar": "جيراننا اجتماعيين جداً.",
+   "rel": "friendly (ودود) · outgoing (منفتح)",
+   "ant": "unsociable (انطوائي)"
+  },
+  {
+   "w": "outgoing",
+   "ipa": "/ˌaʊtˈɡəʊɪŋ/",
+   "pron": "آوتجوينج",
+   "pos": "adjective",
+   "ar": "منفتح",
+   "ex": "She is outgoing and makes friends easily.",
+   "ex_ar": "هي منفتحة وبتكوّن صداقات بسهولة.",
+   "use": "outgoing = اجتماعي وواثق. وكمان: المغادر.",
+   "ex2": "The outgoing manager gave a speech.",
+   "ex2_ar": "المدير المغادر ألقى كلمة.",
+   "rel": "extrovert (منبسط) · friendly (ودود)",
+   "ant": "reserved (متحفظ)"
+  },
+  {
+   "w": "introvert",
+   "ipa": "/ˈɪntrəvɜːt/",
+   "pron": "إنتروڤرت",
+   "pos": "noun",
+   "ar": "انطوائي",
+   "ex": "As an introvert, I need time alone.",
+   "ex_ar": "كشخص انطوائي أحتاج وقت لوحدي.",
+   "use": "introvert = بيشحن طاقته لما يبقى لوحده.",
+   "ex2": "The introvert preferred a quiet evening.",
+   "ex2_ar": "الانطوائي فضّل مساء هادي.",
+   "rel": "loner (منعزل)",
+   "ant": "extrovert (منبسط)"
+  },
+  {
+   "w": "easygoing",
+   "ipa": "/ˌiːziˈɡəʊɪŋ/",
+   "pron": "إيزيجوينج",
+   "pos": "adjective",
+   "ar": "سهل المعشر",
+   "ex": "My boss is easygoing and relaxed.",
+   "ex_ar": "مديري سهل المعشر ومرتاح.",
+   "use": "easygoing = مابيتضايقش بسهولة.",
+   "ex2": "He has an easygoing attitude to life.",
+   "ex2_ar": "عنده موقف سهل من الحياة.",
+   "rel": "relaxed (مرتاح) · laid-back (هادي)",
+   "ant": "uptight (متوتر)"
+  },
+  {
+   "w": "hardworking",
+   "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+   "pron": "هاردووركينج",
+   "pos": "adjective",
+   "ar": "مجتهد",
+   "ex": "She is a hardworking student.",
+   "ex_ar": "هي طالبة مجتهدة.",
+   "use": "hardworking = بيشتغل بجد ومن غير كسل.",
+   "ex2": "Hardworking people deserve respect.",
+   "ex2_ar": "الناس المجتهدة تستاهل الاحترام.",
+   "rel": "diligent (مثابر) · industrious (دؤوب)",
+   "ant": "lazy (كسول)"
+  },
+  {
+   "w": "sympathetic",
+   "ipa": "/ˌsɪmpəˈθetɪk/",
+   "pron": "سيمپاثيتيك",
+   "pos": "adjective",
+   "ar": "متعاطف",
+   "ex": "The nurse was kind and sympathetic.",
+   "ex_ar": "الممرضة كانت طيبة ومتعاطفة.",
+   "use": "sympathetic = بيفهم ألمك. مش بمعنى \"لطيف\" بس.",
+   "ex2": "He gave me a sympathetic look.",
+   "ex2_ar": "ادّاني نظرة متعاطفة.",
+   "rel": "understanding (متفهم) · caring (حنون)",
+   "ant": "unsympathetic (غير متعاطف)"
+  },
+  {
+   "w": "modest",
+   "ipa": "/ˈmɒdɪst/",
+   "pron": "موديست",
+   "pos": "adjective",
+   "ar": "متواضع",
+   "ex": "She is modest about her success.",
+   "ex_ar": "هي متواضعة بخصوص نجاحها.",
+   "use": "modest = مابيتفاخرش. وكمان: قليل.",
+   "ex2": "He lives on a modest income.",
+   "ex2_ar": "بيعيش على دخل متواضع.",
+   "rel": "humble (متواضع) · unassuming (بسيط)",
+   "ant": "boastful (متفاخر)"
+  },
+  {
+   "w": "thoughtful",
+   "ipa": "/ˈθɔːtfl/",
+   "pron": "ثوتفل",
+   "pos": "adjective",
+   "ar": "مراعٍ ومفكر",
+   "ex": "It was thoughtful of you to call.",
+   "ex_ar": "كان من ذوقك إنك تتصل.",
+   "use": "thoughtful = بيفكر في غيره. وكمان: غارق في التفكير.",
+   "ex2": "He gave me a thoughtful gift.",
+   "ex2_ar": "ادّاني هدية مفكر فيها.",
+   "rel": "considerate (مراعي) · kind (طيب)",
+   "ant": "thoughtless (قليل الإحساس)"
+  },
+  {
+   "w": "reserved",
+   "ipa": "/rɪˈzɜːvd/",
+   "pron": "ريزرفد",
+   "pos": "adjective",
+   "ar": "متحفظ",
+   "ex": "He is shy and reserved with strangers.",
+   "ex_ar": "هو خجول ومتحفظ مع الغرباء.",
+   "use": "reserved = مابيظهرش مشاعره. وكمان: محجوز.",
+   "ex2": "I booked a reserved table.",
+   "ex2_ar": "حجزت ترابيزة محجوزة.",
+   "rel": "quiet (هادي) · distant (بعيد)",
+   "ant": "outgoing (منفتح)"
+  },
+  {
+   "w": "delighted",
+   "ipa": "/dɪˈlaɪtɪd/",
+   "pron": "ديلايتد",
+   "pos": "adjective",
+   "ar": "مسرور جداً",
+   "ex": "I'm delighted to meet you.",
+   "ex_ar": "مسرور جداً بمقابلتك.",
+   "use": "delighted = أسعد من happy. بتتقال رسمي.",
+   "ex2": "She was delighted with the news.",
+   "ex2_ar": "كانت مسرورة جداً بالخبر.",
+   "rel": "thrilled (مبسوط جداً) · pleased (مسرور)",
+   "ant": "disappointed (محبط)"
+  },
+  {
+   "w": "puzzled",
+   "ipa": "/ˈpʌzld/",
+   "pron": "پازلد",
+   "pos": "adjective",
+   "ar": "محتار",
+   "ex": "He looked puzzled by the question.",
+   "ex_ar": "بان محتار من السؤال.",
+   "use": "puzzled = مش فاهم حاجة ومحتار.",
+   "ex2": "A puzzled customer asked for help.",
+   "ex2_ar": "زبون محتار طلب مساعدة.",
+   "rel": "confused (مرتبك) · baffled (حيران)",
+   "ant": "clear (واضح)"
+  },
+  {
+   "w": "irritated",
+   "ipa": "/ˈɪrɪteɪtɪd/",
+   "pron": "إيريتيتد",
+   "pos": "adjective",
+   "ar": "منزعج",
+   "ex": "I was irritated by the noise.",
+   "ex_ar": "انزعجت من الدوشة.",
+   "use": "irritated = زعلان بسبب حاجة صغيرة متكررة.",
+   "ex2": "She felt irritated by his questions.",
+   "ex2_ar": "حست بانزعاج من أسئلته.",
+   "rel": "annoyed (متضايق) · bothered (منزعج)",
+   "ant": "calm (هادي)"
+  },
+  {
+   "w": "overwhelmed",
+   "ipa": "/ˌəʊvəˈwelmd/",
+   "pron": "أوڤروِلمد",
+   "pos": "adjective",
+   "ar": "مغمور ومرهق",
+   "ex": "She felt overwhelmed by the workload.",
+   "ex_ar": "حست إنها غرقانة في الشغل.",
+   "use": "overwhelmed = أكتر من اللي تقدر تتحمله، أو مشاعر قوية.",
+   "ex2": "I was overwhelmed by their kindness.",
+   "ex2_ar": "اتأثرت جداً بطيبتهم.",
+   "rel": "swamped (غرقان) · flooded (غارق)",
+   "ant": "calm (هادي)"
+  },
+  {
+   "w": "frustrated",
+   "ipa": "/frʌˈstreɪtɪd/",
+   "pron": "فراستريتد",
+   "pos": "adjective",
+   "ar": "محبط ومتضايق",
+   "ex": "He felt frustrated by the slow progress.",
+   "ex_ar": "حس بالإحباط من البطء.",
+   "use": "frustrated = متضايق عشان مش قادر تعمل اللي عايزه.",
+   "ex2": "The frustrated driver honked his horn.",
+   "ex2_ar": "السواق المحبط زمّر.",
+   "rel": "annoyed (متضايق) · discouraged (محبط)",
+   "ant": "satisfied (راضي)"
+  }
+ ],
+ "grammar": {
+  "title": "Wish and if only",
+  "ar": "نستخدم wish للتعبير عن أمنية أو ندم. للحاضر: wish + past simple: I wish I were taller. (بنستخدم were مع كل الضمائر في الرسمي). للماضي (ندم): wish + past perfect: I wish I had studied harder. للتذمر من حاجة بتحصل: wish + would: I wish he would stop shouting. و if only بنفس المعنى بس أقوى.",
+  "examples": [
+   [
+    "I wish I were more outgoing.",
+    "ياريتني كنت منفتح أكتر."
+   ],
+   [
+    "She wishes she had been more honest.",
+    "ياريتها كانت أصدق."
+   ],
+   [
+    "I wish you would stop being so bossy.",
+    "ياريتك تبطل تسلط."
+   ],
+   [
+    "If only he were more sympathetic.",
+    "ياريته كان أكتر تعاطف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I wish I were more outgoing, I'm too reserved.",
+   "ar": "ياريتني كنت منفتح أكتر، أنا متحفظ أوي."
+  },
+  {
+   "spk": "B",
+   "text": "You're thoughtful and sincere, that matters more.",
+   "ar": "انت مراعي وصادق، وده أهم."
+  },
+  {
+   "spk": "A",
+   "text": "I wish my brother would stop being so bossy.",
+   "ar": "ياريت أخويا يبطل تسلط."
+  },
+  {
+   "spk": "B",
+   "text": "He's hardworking, though. Try to be sympathetic.",
+   "ar": "بس هو مجتهد. حاول تكون متعاطف."
+  },
+  {
+   "spk": "A",
+   "text": "If only he were more easygoing.",
+   "ar": "ياريته كان أسهل في التعامل."
+  },
+  {
+   "spk": "B",
+   "text": "I wish I had been less childish at school.",
+   "ar": "ياريتني كنت أقل طفولية في المدرسة."
+  },
+  {
+   "spk": "A",
+   "text": "I'm delighted you say that, I felt overwhelmed.",
+   "ar": "مبسوط إنك بتقول كده، كنت حاسس إني مغمور."
+  },
+  {
+   "spk": "B",
+   "text": "Don't be arrogant about it, stay humble.",
+   "ar": "ماتتكبرش بخصوص ده، خليك متواضع."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I wish I ___ taller.",
+   "options": [
+    "were",
+    "am",
+    "will be",
+    "have been"
+   ],
+   "answer": 0,
+   "why": "wish + past للحاضر."
+  },
+  {
+   "type": "mcq",
+   "q": "She wishes she ___ harder last year.",
+   "options": [
+    "had studied",
+    "studied",
+    "would study",
+    "has studied"
+   ],
+   "answer": 0,
+   "why": "wish + past perfect للندم."
+  },
+  {
+   "type": "mcq",
+   "q": "I wish he ___ stop shouting.",
+   "options": [
+    "would",
+    "will",
+    "did",
+    "had"
+   ],
+   "answer": 0,
+   "why": "wish + would للتذمر."
+  },
+  {
+   "type": "mcq",
+   "q": "If only I ___ the answer!",
+   "options": [
+    "knew",
+    "know",
+    "will know",
+    "have known"
+   ],
+   "answer": 0,
+   "why": "if only + past."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means someone who works with a lot of effort?",
+   "options": [
+    "hardworking",
+    "lazy",
+    "bossy",
+    "reserved"
+   ],
+   "answer": 0,
+   "why": "hardworking = مجتهد."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"humble\" mean?",
+   "options": [
+    "طفولي",
+    "متواضع",
+    "كسول",
+    "متسلط"
+   ],
+   "answer": 1,
+   "why": "humble = متواضع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"easygoing\" mean?",
+   "options": [
+    "مجتهد",
+    "متعاطف",
+    "متواضع",
+    "سهل المعشر"
+   ],
+   "answer": 3,
+   "why": "easygoing = سهل المعشر"
+  },
+  {
+   "type": "fill",
+   "q": "He is too ___ to ask for help.",
+   "answers": [
+    "arrogant"
+   ],
+   "why": "الكلمة المناسبة هنا: arrogant (متكبر)"
+  },
+  {
+   "type": "fill",
+   "q": "My ___ sister tells everyone what to do.",
+   "answers": [
+    "bossy"
+   ],
+   "why": "الكلمة المناسبة هنا: bossy (متسلط)"
+  },
+  {
+   "type": "fill",
+   "q": "I felt ___ on Sunday morning.",
+   "answers": [
+    "lazy"
+   ],
+   "why": "الكلمة المناسبة هنا: lazy (كسول)"
+  },
+  {
+   "type": "fill",
+   "q": "It was ___ of you to call.",
+   "answers": [
+    "thoughtful"
+   ],
+   "why": "الكلمة المناسبة هنا: thoughtful (مراعٍ ومفكر)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"sincere\" mean?",
+   "options": [
+    "متواضع",
+    "انطوائي",
+    "كسول",
+    "مخلص وصادق"
+   ],
+   "answer": 3,
+   "why": "sincere = مخلص وصادق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sociable\" mean?",
+   "options": [
+    "اجتماعي",
+    "سهل المعشر",
+    "مراعٍ ومفكر",
+    "منزعج"
+   ],
+   "answer": 0,
+   "why": "sociable = اجتماعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sympathetic\" mean?",
+   "options": [
+    "متعاطف",
+    "متواضع",
+    "متحفظ",
+    "مغمور ومرهق"
+   ],
+   "answer": 0,
+   "why": "sympathetic = متعاطف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"delighted\" mean?",
+   "options": [
+    "متواضع",
+    "مسرور جداً",
+    "اجتماعي",
+    "مغمور ومرهق"
+   ],
+   "answer": 1,
+   "why": "delighted = مسرور جداً"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"frustrated\" mean?",
+   "options": [
+    "متواضع",
+    "محبط ومتضايق",
+    "اجتماعي",
+    "مجتهد"
+   ],
+   "answer": 1,
+   "why": "frustrated = محبط ومتضايق"
+  }
+ ]
+}
