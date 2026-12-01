@@ -36,3 +36,15 @@ svg.ch{width:100%;height:auto;display:block;overflow:visible}svg.ch text{fill:va
 @media(max-width:860px){.shell{grid-template-columns:1fr}.side{position:fixed;inset-block:0;inset-inline-start:0;width:250px;z-index:40;transform:translateX(-105%);transition:transform .2s}[dir=rtl] .side{transform:translateX(105%)}.side.open{transform:none}.hbtn{display:inline-block}.main{padding:0 12px 40px}.kv{grid-template-columns:1fr}.filters .wide{grid-column:auto}.top input{max-width:none;flex:1 1 140px}}
 
 html,body{max-width:100%;overflow-x:hidden}@media(max-width:860px){.side:not(.open){visibility:hidden;pointer-events:none}.side{transition:transform .2s,visibility 0s .2s}.side.open{visibility:visible;transition:transform .2s}.shell,.main{max-width:100vw;overflow-x:clip}.kpis{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* v2.2.4: one visible Back control on every screen + bigger read/unread tap targets */
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;flex:none;font-weight:600}
+[dir=rtl] .back svg{transform:scaleX(-1)}
+.scrim{position:fixed;inset:0;background:#0006;z-index:39}
+.list .it{align-items:flex-start;padding:14px 12px}
+.it .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.rbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:44px;min-width:44px;padding:0 14px;border-radius:14px;background:var(--card);color:var(--ink);border:1.5px solid var(--line);font-weight:600;font-size:.85rem;cursor:pointer;white-space:nowrap}
+.rbtn:active{transform:scale(.97)}
+.rbtn.is-unread{background:var(--soft);border-color:var(--pri);color:var(--pri)}
+@media(max-width:860px){.back .bl{display:none}.back{min-width:44px;padding:0 10px;justify-content:center}}
+@media(max-width:620px){.list .it{flex-wrap:wrap}.rbtn{flex:1 1 100%;margin-top:8px;min-height:48px;font-size:.95rem}.filters input,.filters select,.filters button{min-height:44px}}
