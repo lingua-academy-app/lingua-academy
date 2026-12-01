@@ -1,0 +1,551 @@
+{
+ "id": "en-b2-u14-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 14,
+ "unit_title": "Technology and innovation",
+ "order": 2,
+ "title": "Digital life and devices: passive gerunds and infinitives",
+ "goal": "Talk about apps, accounts and online safety, and use passive gerunds and infinitives.",
+ "explain_ar": "الدرس ده عن الحياة الرقمية والأجهزة: platform, subscription, download, upload, browser, password, encryption, privacy, notifications, bandwidth, glitch, malware, hacker, backup, update, interface, feature, streaming, account, verify, log in, sign up, sync, user-friendly, connectivity, digital footprint, offline, access, screenshot. وفي القواعد: passive gerunds وinfinitives (being done / to be done / having been done).",
+ "vocab": [
+  {
+   "w": "download",
+   "ipa": "/ˈdaʊnləʊd/",
+   "pron": "داون لُود",
+   "pos": "noun / verb",
+   "ar": "تحميل / ينزل",
+   "ex": "The download took four minutes.",
+   "ex_ar": "التحميل أخد أربع دقايق.",
+   "use": "download = ينزل ملف. upload = يرفع.",
+   "ex2": "He downloaded the update overnight.",
+   "ex2_ar": "هو نزّل التحديث بالليل.",
+   "rel": "transfer (نقل) · save (يحفظ)",
+   "ant": "upload (رفع)"
+  },
+  {
+   "w": "upload",
+   "ipa": "/ˈʌpləʊd/",
+   "pron": "أب لُود",
+   "pos": "noun / verb",
+   "ar": "رفع / يرفع",
+   "ex": "Upload the photos to the folder.",
+   "ex_ar": "ارفع الصور على الفولدر.",
+   "use": "upload = يرفع ملف للإنترنت.",
+   "ex2": "The upload failed twice.",
+   "ex2_ar": "الرفع فشل مرتين.",
+   "rel": "send (يبعت) · post (ينشر)",
+   "ant": "download (تحميل)"
+  },
+  {
+   "w": "password",
+   "ipa": "/ˈpɑːswɜːd/",
+   "pron": "باس وُورد",
+   "pos": "noun",
+   "ar": "كلمة سر",
+   "ex": "Use a different password for every account.",
+   "ex_ar": "استخدم كلمة سر مختلفة لكل حساب.",
+   "use": "password = كلمة السر.",
+   "ex2": "He changed his password after the warning.",
+   "ex2_ar": "هو غيّر كلمة سره بعد التحذير.",
+   "rel": "passcode (رمز) · PIN (رقم سري)"
+  },
+  {
+   "w": "encryption",
+   "ipa": "/ɪnˈkrɪpʃn/",
+   "pron": "إنكرِبشَن",
+   "pos": "noun",
+   "ar": "تشفير",
+   "ex": "Encryption keeps the messages private.",
+   "ex_ar": "التشفير بيخلي الرسايل خاصة.",
+   "use": "encryption = تشفير. encrypt = يشفر.",
+   "ex2": "The app uses end-to-end encryption.",
+   "ex2_ar": "التطبيق بيستخدم تشفير كامل.",
+   "rel": "security (أمان) · coding (ترميز)",
+   "ant": "decryption (فك تشفير)"
+  },
+  {
+   "w": "privacy",
+   "ipa": "/ˈprɪvəsi/",
+   "pron": "برِڤَسي",
+   "pos": "noun",
+   "ar": "خصوصية",
+   "ex": "Privacy settings are easy to change.",
+   "ex_ar": "إعدادات الخصوصية سهلة التغيير.",
+   "use": "privacy = خصوصية. private = خاص.",
+   "ex2": "Users worry about their privacy.",
+   "ex2_ar": "المستخدمين قلقانين على خصوصيتهم.",
+   "rel": "confidentiality (سرية) · secrecy (سرية)",
+   "ant": "exposure (كشف)"
+  },
+  {
+   "w": "notifications",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃnz/",
+   "pron": "نُوتِفِكِيشَنز",
+   "pos": "noun",
+   "ar": "إشعارات",
+   "ex": "Turn off notifications while you study.",
+   "ex_ar": "اقفل الإشعارات وانت بتدرس.",
+   "use": "notification = إشعار. notify = يبلغ.",
+   "ex2": "The app sends three notifications a day.",
+   "ex2_ar": "التطبيق بيبعت تلات إشعارات في اليوم.",
+   "rel": "alerts (تنبيهات) · messages (رسائل)"
+  },
+  {
+   "w": "bandwidth",
+   "ipa": "/ˈbændwɪdθ/",
+   "pron": "باند وِدث",
+   "pos": "noun",
+   "ar": "سعة الشبكة",
+   "ex": "Video calls need more bandwidth.",
+   "ex_ar": "مكالمات الفيديو محتاجة سعة أكبر.",
+   "use": "bandwidth = سعة نقل البيانات، أو وقت وطاقة.",
+   "ex2": "The office has enough bandwidth for everyone.",
+   "ex2_ar": "المكتب عنده سعة كفاية للكل.",
+   "rel": "capacity (سعة) · speed (سرعة)"
+  },
+  {
+   "w": "glitch",
+   "ipa": "/ɡlɪtʃ/",
+   "pron": "جلِتش",
+   "pos": "noun",
+   "ar": "خلل مؤقت",
+   "ex": "A glitch deleted the last message.",
+   "ex_ar": "خلل مؤقت مسح آخر رسالة.",
+   "use": "glitch = خلل صغير مؤقت في النظام.",
+   "ex2": "The app had a glitch after the update.",
+   "ex2_ar": "التطبيق كان فيه خلل بعد التحديث.",
+   "rel": "bug (خطأ) · fault (عيب)"
+  },
+  {
+   "w": "malware",
+   "ipa": "/ˈmælweə/",
+   "pron": "مال وير",
+   "pos": "noun",
+   "ar": "برمجيات خبيثة",
+   "ex": "Malware was found in the download.",
+   "ex_ar": "برمجيات خبيثة اتلقت في التحميل.",
+   "use": "malware = برامج ضارة.",
+   "ex2": "Malware can steal passwords.",
+   "ex2_ar": "البرمجيات الخبيثة بتسرق كلمات السر.",
+   "rel": "virus (فيروس) · spyware (برامج تجسس)"
+  },
+  {
+   "w": "hacker",
+   "ipa": "/ˈhækə/",
+   "pron": "هاكَر",
+   "pos": "noun",
+   "ar": "مخترق",
+   "ex": "A hacker tried to access the accounts.",
+   "ex_ar": "مخترق حاول يدخل على الحسابات.",
+   "use": "hacker = مخترق. hack = يخترق.",
+   "ex2": "Hackers target weak passwords.",
+   "ex2_ar": "المخترقين بيستهدفوا كلمات السر الضعيفة.",
+   "rel": "intruder (متسلل) · attacker (مهاجم)"
+  },
+  {
+   "w": "backup",
+   "ipa": "/ˈbækʌp/",
+   "pron": "باك آب",
+   "pos": "noun",
+   "ar": "نسخة احتياطية",
+   "ex": "Keep a backup on a second drive.",
+   "ex_ar": "خلي نسخة احتياطية على درايف تاني.",
+   "use": "backup = نسخة احتياطية.",
+   "ex2": "The backup saved all the photos.",
+   "ex2_ar": "النسخة الاحتياطية نجّت كل الصور.",
+   "rel": "copy (نسخة) · reserve (احتياطي)"
+  },
+  {
+   "w": "update",
+   "ipa": "/ˌʌpˈdeɪt/",
+   "pron": "أب ديت",
+   "pos": "noun / verb",
+   "ar": "تحديث",
+   "ex": "The update fixed three bugs.",
+   "ex_ar": "التحديث صلّح تلات أخطاء.",
+   "use": "update = تحديث، والفعل يحدّث.",
+   "ex2": "They update the app every month.",
+   "ex2_ar": "هما بيحدثوا التطبيق كل شهر.",
+   "rel": "upgrade (ترقية) · patch (رقعة)"
+  },
+  {
+   "w": "streaming",
+   "ipa": "/ˈstriːmɪŋ/",
+   "pron": "سترِيمِنغ",
+   "pos": "noun",
+   "ar": "بث مباشر",
+   "ex": "Streaming uses a lot of data.",
+   "ex_ar": "البث بيستهلك بيانات كتير.",
+   "use": "streaming = بث فيديو أو صوت. stream = يبث.",
+   "ex2": "Streaming replaced DVDs quickly.",
+   "ex2_ar": "البث حل محل الأقراص بسرعة.",
+   "rel": "broadcasting (بث) · playback (تشغيل)"
+  },
+  {
+   "w": "log in",
+   "ipa": "/lɒɡ ɪn/",
+   "pron": "لوج إن",
+   "pos": "phrase",
+   "ar": "يسجل الدخول",
+   "ex": "Log in with your email address.",
+   "ex_ar": "سجل الدخول ببريدك.",
+   "use": "log in = يسجل الدخول. log out = يخرج.",
+   "ex2": "She could not log in after the update.",
+   "ex2_ar": "هي مقدرتش تدخل بعد التحديث.",
+   "rel": "sign in (يدخل) · access (يدخل)",
+   "ant": "log out (يخرج)"
+  },
+  {
+   "w": "sync",
+   "ipa": "/sɪŋk/",
+   "pron": "سينك",
+   "pos": "verb / noun",
+   "ar": "يزامن",
+   "ex": "The app syncs your notes automatically.",
+   "ex_ar": "التطبيق بيزامن ملاحظاتك تلقائيًا.",
+   "use": "sync = مزامنة بين أجهزة.",
+   "ex2": "The files did not sync overnight.",
+   "ex2_ar": "الملفات ماتزامنتش بالليل.",
+   "rel": "synchronise (يزامن) · update (يحدث)",
+   "ant": "desync (يفقد التزامن)"
+  },
+  {
+   "w": "user-friendly",
+   "ipa": "/ˌjuːzə ˈfrendli/",
+   "pron": "يُوزَر فرِندلي",
+   "pos": "adjective",
+   "ar": "سهل الاستخدام",
+   "ex": "The new version is more user-friendly.",
+   "ex_ar": "النسخة الجديدة أسهل في الاستخدام.",
+   "use": "user-friendly = سهل للمستخدم.",
+   "ex2": "A user-friendly design reduced complaints.",
+   "ex2_ar": "تصميم سهل الاستخدام قلل الشكاوى.",
+   "rel": "intuitive (بديهي) · simple (بسيط)",
+   "ant": "complicated (معقد)"
+  },
+  {
+   "w": "connectivity",
+   "ipa": "/kəˌnekˈtɪvəti/",
+   "pron": "كُنِكتِڤِتي",
+   "pos": "noun",
+   "ar": "اتصال بالشبكة",
+   "ex": "Connectivity is poor in the village.",
+   "ex_ar": "الاتصال ضعيف في القرية.",
+   "use": "connectivity = القدرة على الاتصال بالشبكة.",
+   "ex2": "They improved connectivity in schools.",
+   "ex2_ar": "هما حسّنوا الاتصال في المدارس.",
+   "rel": "connection (اتصال) · coverage (تغطية)",
+   "ant": "disconnection (انقطاع)"
+  },
+  {
+   "w": "digital footprint",
+   "ipa": "/ˈdɪdʒɪtl ˈfʊtprɪnt/",
+   "pron": "دِجِتَل فُوتبرِنت",
+   "pos": "noun",
+   "ar": "الأثر الرقمي",
+   "ex": "Your digital footprint lasts for years.",
+   "ex_ar": "أثرك الرقمي بيفضل سنين.",
+   "use": "digital footprint = كل حاجة سبتها أونلاين.",
+   "ex2": "Employers check your digital footprint.",
+   "ex2_ar": "أصحاب العمل بيراجعوا أثرك الرقمي.",
+   "rel": "trace (أثر) · history (سجل)"
+  },
+  {
+   "w": "offline",
+   "ipa": "/ˌɒfˈlaɪn/",
+   "pron": "أُوفلاين",
+   "pos": "adjective / adverb",
+   "ar": "بدون اتصال",
+   "ex": "Notes work offline and sync later.",
+   "ex_ar": "الملاحظات بتشتغل بدون اتصال وتتزامن بعدين.",
+   "use": "offline = بدون إنترنت. عكسها online.",
+   "ex2": "The video is available offline.",
+   "ex2_ar": "الفيديو متاح بدون اتصال.",
+   "rel": "disconnected (غير متصل) · local (محلي)",
+   "ant": "online (متصل)"
+  },
+  {
+   "w": "screenshot",
+   "ipa": "/ˈskriːnʃɒt/",
+   "pron": "سكرين شُوت",
+   "pos": "noun",
+   "ar": "لقطة شاشة",
+   "ex": "Send a screenshot of the error.",
+   "ex_ar": "ابعت لقطة شاشة للخطأ.",
+   "use": "screenshot = صورة للشاشة.",
+   "ex2": "He took a screenshot before deleting it.",
+   "ex2_ar": "هو أخد لقطة شاشة قبل ما يمسحه.",
+   "rel": "image (صورة) · capture (التقاط)"
+  }
+ ],
+ "grammar": {
+  "title": "Passive gerunds and infinitives",
+  "ar": "بنستخدم being + تصريف تالت بعد حروف الجر وبعض الأفعال: I don't like being interrupted. وبعد أفعال زي avoid, remember, mind: She avoids being seen online. وبنستخدم to be + تصريف تالت بعد أفعال زي expect, want, need, hope: The app needs to be updated. وperfect passive: having been + تصريف تالت: Having been warned, he changed his password.",
+  "examples": [
+   [
+    "I hate being interrupted during a call.",
+    "أنا بكره إني أتقاطع في المكالمة."
+   ],
+   [
+    "The app needs to be updated before Friday.",
+    "التطبيق محتاج يتحدث قبل الجمعة."
+   ],
+   [
+    "She avoids being tracked by advertisers.",
+    "هي بتتجنب إن المعلنين يتتبعوها."
+   ],
+   [
+    "Nobody likes being asked for a password twice.",
+    "محدش بيحب إنه يتطلب منه كلمة السر مرتين."
+   ],
+   [
+    "The data must be encrypted before being stored.",
+    "البيانات لازم تتشفر قبل ما تتخزن."
+   ],
+   [
+    "Having been hacked once, he now uses two-step verification.",
+    "بعد ما اتهكر مرة، بقى بيستخدم تحقق بخطوتين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The app needs to update before Friday.",
+    "The app needs to be updated before Friday.",
+    "لما الحاجة هي اللي بتتحدث: to be + تصريف تالت."
+   ],
+   [
+    "I don't like to be interrupt.",
+    "I don't like being interrupted.",
+    "being + تصريف تالت."
+   ],
+   [
+    "She avoids to be seen online.",
+    "She avoids being seen online.",
+    "avoid + ing (being)."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The platform keeps logging me out.",
+   "ar": "المنصة بتخرجني من الحساب كل شوية."
+  },
+  {
+   "spk": "B",
+   "text": "It probably needs to be updated. Did you install the last update?",
+   "ar": "أكيد محتاج يتحدث. نصبت آخر تحديث؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, but I hate being asked for my password every time.",
+   "ar": "أيوه، بس بكره إنهم يطلبوا كلمة السر كل مرة."
+  },
+  {
+   "spk": "B",
+   "text": "Turn on two-step verification and you will not mind being checked once.",
+   "ar": "شغّل التحقق بخطوتين وهتبقى مش مشكلة إنك تتحقق مرة."
+  },
+  {
+   "spk": "A",
+   "text": "Is my data encrypted when it is uploaded?",
+   "ar": "بياناتي بتتشفر وهي بتترفع؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. Nothing should be stored before being encrypted.",
+   "ar": "أيوه. مفيش حاجة المفروض تتخزن قبل ما تتشفر."
+  },
+  {
+   "spk": "A",
+   "text": "And my privacy settings? They reset after the glitch.",
+   "ar": "وإعدادات الخصوصية؟ رجعت لوضعها بعد الخلل."
+  },
+  {
+   "spk": "B",
+   "text": "They need to be set again, and then your account will sync fine offline.",
+   "ar": "لازم تتظبط تاني، وبعدها حسابك هيتزامن كويس بدون اتصال."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I hate ___ during a call.",
+   "options": [
+    "being interrupted",
+    "to be interrupt",
+    "be interrupted",
+    "interrupting"
+   ],
+   "answer": 0,
+   "why": "being + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The app needs ___ before Friday.",
+   "options": [
+    "to be updated",
+    "to update",
+    "updating it",
+    "be updated"
+   ],
+   "answer": 0,
+   "why": "needs to be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The data must be encrypted before ___ stored.",
+   "options": [
+    "being",
+    "be",
+    "to be",
+    "been"
+   ],
+   "answer": 0,
+   "why": "before + being + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a small temporary fault in software\"?",
+   "options": [
+    "glitch",
+    "backup",
+    "bandwidth",
+    "interface"
+   ],
+   "answer": 0,
+   "why": "glitch = خلل مؤقت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a copy of data kept in case of loss\"?",
+   "options": [
+    "backup",
+    "update",
+    "upload",
+    "access"
+   ],
+   "answer": 0,
+   "why": "backup = نسخة احتياطية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"password\" mean?",
+   "options": [
+    "إشعارات",
+    "كلمة سر",
+    "خصوصية",
+    "تشفير"
+   ],
+   "answer": 1,
+   "why": "password = كلمة سر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hacker\" mean?",
+   "options": [
+    "نسخة احتياطية",
+    "تحديث",
+    "بث مباشر",
+    "مخترق"
+   ],
+   "answer": 3,
+   "why": "hacker = مخترق"
+  },
+  {
+   "type": "fill",
+   "q": "___ settings are easy to change.",
+   "answers": [
+    "Privacy"
+   ],
+   "why": "الكلمة المناسبة هنا: privacy (خصوصية)"
+  },
+  {
+   "type": "fill",
+   "q": "Keep a ___ on a second drive.",
+   "answers": [
+    "backup"
+   ],
+   "why": "الكلمة المناسبة هنا: backup (نسخة احتياطية)"
+  },
+  {
+   "type": "fill",
+   "q": "___ is poor in the village.",
+   "answers": [
+    "Connectivity"
+   ],
+   "why": "الكلمة المناسبة هنا: connectivity (اتصال بالشبكة)"
+  },
+  {
+   "type": "fill",
+   "q": "Send a ___ of the error.",
+   "answers": [
+    "screenshot"
+   ],
+   "why": "الكلمة المناسبة هنا: screenshot (لقطة شاشة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"upload\" mean?",
+   "options": [
+    "بث مباشر",
+    "برمجيات خبيثة",
+    "خصوصية",
+    "رفع / يرفع"
+   ],
+   "answer": 3,
+   "why": "upload = رفع / يرفع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"notifications\" mean?",
+   "options": [
+    "اتصال بالشبكة",
+    "بث مباشر",
+    "برمجيات خبيثة",
+    "إشعارات"
+   ],
+   "answer": 3,
+   "why": "notifications = إشعارات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hacker\" mean?",
+   "options": [
+    "بث مباشر",
+    "تحميل / ينزل",
+    "اتصال بالشبكة",
+    "مخترق"
+   ],
+   "answer": 3,
+   "why": "hacker = مخترق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"log in\" mean?",
+   "options": [
+    "تحميل / ينزل",
+    "خصوصية",
+    "يسجل الدخول",
+    "اتصال بالشبكة"
+   ],
+   "answer": 2,
+   "why": "log in = يسجل الدخول"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"digital footprint\" mean?",
+   "options": [
+    "برمجيات خبيثة",
+    "خصوصية",
+    "الأثر الرقمي",
+    "تحميل / ينزل"
+   ],
+   "answer": 2,
+   "why": "digital footprint = الأثر الرقمي"
+  }
+ ]
+}

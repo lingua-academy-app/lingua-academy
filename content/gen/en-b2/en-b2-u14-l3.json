@@ -1,0 +1,552 @@
+{
+ "id": "en-b2-u14-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 14,
+ "unit_title": "Technology and innovation",
+ "order": 3,
+ "title": "Automation and the future of work: inversion",
+ "goal": "Discuss automation and its effects on work, and use inverted word order for emphasis.",
+ "explain_ar": "الدرس ده عن الأتمتة ومستقبل الشغل: robot, artificial intelligence, machine learning, chatbot, drone, self-driving, cybercrime, workforce, displacement, reskill, upskill, unemployment, gig economy, repetitive, manual, precision, output, capacity, malfunction, maintenance, technician, override, ethical, regulation, dependency, monitor, deploy, labour, skill gap, productivity gain. وفي القواعد: القلب (inversion) بعد الظروف السلبية زي Rarely وNot only وUnder no circumstances وOnly after.",
+ "vocab": [
+  {
+   "w": "robot",
+   "ipa": "/ˈrəʊbɒt/",
+   "pron": "رُوبُوت",
+   "pos": "noun",
+   "ar": "روبوت",
+   "ex": "A robot moves the boxes in the warehouse.",
+   "ex_ar": "روبوت بينقل الصناديق في المخزن.",
+   "use": "robot = إنسان آلي. robotics = علم الروبوتات.",
+   "ex2": "Robots now pick fruit in some farms.",
+   "ex2_ar": "الروبوتات بقت تجمع الفاكهة في مزارع.",
+   "rel": "machine (آلة) · automaton (آلة ذاتية)"
+  },
+  {
+   "w": "artificial intelligence",
+   "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+   "pron": "آتِفِشَل إنتِلِجِنس",
+   "pos": "noun",
+   "ar": "الذكاء الاصطناعي",
+   "ex": "Artificial intelligence helps doctors read scans.",
+   "ex_ar": "الذكاء الاصطناعي بيساعد الدكاترة يقرأوا الأشعة.",
+   "use": "artificial intelligence = ذكاء اصطناعي (AI).",
+   "ex2": "Artificial intelligence is used in translation.",
+   "ex2_ar": "الذكاء الاصطناعي مستخدم في الترجمة.",
+   "rel": "AI (ذكاء اصطناعي) · machine learning (تعلم آلي)"
+  },
+  {
+   "w": "machine learning",
+   "ipa": "/məˈʃiːn ˈlɜːnɪŋ/",
+   "pron": "مَشِين ليرنِنغ",
+   "pos": "noun",
+   "ar": "التعلم الآلي",
+   "ex": "Machine learning improves with more data.",
+   "ex_ar": "التعلم الآلي بيتحسن ببيانات أكتر.",
+   "use": "machine learning = فرع من الذكاء الاصطناعي بيتعلم من البيانات.",
+   "ex2": "Machine learning predicts traffic jams.",
+   "ex2_ar": "التعلم الآلي بيتوقع زحمة المرور.",
+   "rel": "AI (ذكاء اصطناعي) · modelling (نمذجة)"
+  },
+  {
+   "w": "chatbot",
+   "ipa": "/ˈtʃætbɒt/",
+   "pron": "تشات بُوت",
+   "pos": "noun",
+   "ar": "روبوت محادثة",
+   "ex": "The chatbot answers simple questions.",
+   "ex_ar": "روبوت المحادثة بيجاوب على أسئلة بسيطة.",
+   "use": "chatbot = برنامج بيرد على العملاء تلقائيًا.",
+   "ex2": "A chatbot handled half the messages.",
+   "ex2_ar": "روبوت محادثة تعامل مع نص الرسايل.",
+   "rel": "assistant (مساعد) · bot (بوت)"
+  },
+  {
+   "w": "drone",
+   "ipa": "/drəʊn/",
+   "pron": "درُون",
+   "pos": "noun",
+   "ar": "طائرة بدون طيار",
+   "ex": "A drone delivered the medicine.",
+   "ex_ar": "طائرة بدون طيار وصلت الدوا.",
+   "use": "drone = طائرة مسيّرة.",
+   "ex2": "Drones check the power lines.",
+   "ex2_ar": "الطائرات المسيّرة بتفحص خطوط الكهربا.",
+   "rel": "aircraft (طائرة) · UAV (طائرة مسيّرة)"
+  },
+  {
+   "w": "self-driving",
+   "ipa": "/ˌself ˈdraɪvɪŋ/",
+   "pron": "سِلف درايفِنغ",
+   "pos": "adjective",
+   "ar": "ذاتي القيادة",
+   "ex": "Self-driving cars still make mistakes.",
+   "ex_ar": "العربيات ذاتية القيادة لسه بتغلط.",
+   "use": "self-driving = بيقود نفسه.",
+   "ex2": "Self-driving trucks are being tested.",
+   "ex2_ar": "الشاحنات ذاتية القيادة بتتجرب.",
+   "rel": "automatic (تلقائي) · driverless (بدون سائق)",
+   "ant": "manual (يدوي)"
+  },
+  {
+   "w": "cybercrime",
+   "ipa": "/ˈsaɪbəkraɪm/",
+   "pron": "سايبَر كرايم",
+   "pos": "noun",
+   "ar": "جريمة إلكترونية",
+   "ex": "Cybercrime costs companies billions.",
+   "ex_ar": "الجرائم الإلكترونية بتكلف الشركات مليارات.",
+   "use": "cybercrime = جرائم الإنترنت.",
+   "ex2": "Police created a cybercrime unit.",
+   "ex2_ar": "الشرطة عملت وحدة جرائم إلكترونية.",
+   "rel": "fraud (نصب) · hacking (اختراق)"
+  },
+  {
+   "w": "displacement",
+   "ipa": "/dɪsˈpleɪsmənt/",
+   "pron": "دِسبلِيسمَنت",
+   "pos": "noun",
+   "ar": "إزاحة / فقدان وظائف",
+   "ex": "Automation caused displacement in the sector.",
+   "ex_ar": "الأتمتة سببت إزاحة في القطاع.",
+   "use": "displacement = إزاحة الناس من وظايفهم.",
+   "ex2": "The report measures job displacement.",
+   "ex2_ar": "التقرير بيقيس فقدان الوظايف.",
+   "rel": "replacement (إحلال) · removal (إزالة)"
+  },
+  {
+   "w": "reskill",
+   "ipa": "/ˌriːˈskɪl/",
+   "pron": "رِيسكِل",
+   "pos": "verb",
+   "ar": "يعيد التأهيل",
+   "ex": "Workers must reskill every few years.",
+   "ex_ar": "العمال لازم يعيدوا تأهيلهم كل كام سنة.",
+   "use": "reskill = يتعلم مهارات جديدة لوظيفة جديدة.",
+   "ex2": "The company paid for staff to reskill.",
+   "ex2_ar": "الشركة دفعت للموظفين يعيدوا تأهيلهم.",
+   "rel": "retrain (يعيد التدريب) · upskill (يطور مهارات)",
+   "ant": "deskill (يفقد مهارة)"
+  },
+  {
+   "w": "upskill",
+   "ipa": "/ˈʌpskɪl/",
+   "pron": "أب سكِل",
+   "pos": "verb",
+   "ar": "يطوّر مهاراته",
+   "ex": "She upskilled to move into data work.",
+   "ex_ar": "هي طورت مهاراتها تنتقل لشغل البيانات.",
+   "use": "upskill = يزود مهاراته في نفس المجال.",
+   "ex2": "Managers upskill their teams yearly.",
+   "ex2_ar": "المديرين بيطوروا مهارات فرقهم سنويًا.",
+   "rel": "improve (يحسن) · train (يدرب)",
+   "ant": "stagnate (يركد)"
+  },
+  {
+   "w": "gig economy",
+   "ipa": "/ɡɪɡ ɪˈkɒnəmi/",
+   "pron": "جِج إكُونَمي",
+   "pos": "noun",
+   "ar": "اقتصاد العمل الحر",
+   "ex": "The gig economy offers flexibility but no security.",
+   "ex_ar": "اقتصاد العمل الحر بيدي مرونة بس بدون أمان.",
+   "use": "gig economy = شغل مؤقت ومستقل كتير.",
+   "ex2": "Drivers are central to the gig economy.",
+   "ex2_ar": "السواقين أساسيين في اقتصاد العمل الحر.",
+   "rel": "freelance work (عمل حر) · contract work (عمل بعقد)"
+  },
+  {
+   "w": "repetitive",
+   "ipa": "/rɪˈpetətɪv/",
+   "pron": "رِبِتَتِف",
+   "pos": "adjective",
+   "ar": "متكرر / روتيني",
+   "ex": "Robots do the repetitive tasks now.",
+   "ex_ar": "الروبوتات بتعمل المهام المتكررة دلوقتي.",
+   "use": "repetitive = متكرر وممل.",
+   "ex2": "Repetitive work causes injuries.",
+   "ex2_ar": "الشغل المتكرر بيسبب إصابات.",
+   "rel": "routine (روتيني) · monotonous (ممل)",
+   "ant": "varied (متنوع)"
+  },
+  {
+   "w": "manual",
+   "ipa": "/ˈmænjuəl/",
+   "pron": "مانيُوَل",
+   "pos": "adjective",
+   "ar": "يدوي",
+   "ex": "Manual work is slower but flexible.",
+   "ex_ar": "الشغل اليدوي أبطأ بس مرن.",
+   "use": "manual = يدوي، أو دليل استخدام.",
+   "ex2": "Read the manual before using the drone.",
+   "ex2_ar": "اقرا الدليل قبل ما تستخدم الطيارة.",
+   "rel": "physical (بدني) · hand-operated (يدوي)",
+   "ant": "automatic (تلقائي)"
+  },
+  {
+   "w": "precision",
+   "ipa": "/prɪˈsɪʒn/",
+   "pron": "برِسِجَن",
+   "pos": "noun",
+   "ar": "دقة",
+   "ex": "The robot works with great precision.",
+   "ex_ar": "الروبوت بيشتغل بدقة عالية.",
+   "use": "precision = دقة عالية. precise = دقيق.",
+   "ex2": "Surgery needs precision and patience.",
+   "ex2_ar": "الجراحة محتاجة دقة وصبر.",
+   "rel": "accuracy (دقة) · exactness (إحكام)",
+   "ant": "roughness (خشونة)"
+  },
+  {
+   "w": "malfunction",
+   "ipa": "/ˌmælˈfʌŋkʃn/",
+   "pron": "مالفَنكشَن",
+   "pos": "noun / verb",
+   "ar": "خلل في التشغيل",
+   "ex": "A malfunction stopped the production line.",
+   "ex_ar": "خلل وقف خط الإنتاج.",
+   "use": "malfunction = عطل في الجهاز.",
+   "ex2": "The drone malfunctioned over the field.",
+   "ex2_ar": "الطيارة المسيّرة عطلت فوق الأرض.",
+   "rel": "failure (فشل) · breakdown (عطل)",
+   "ant": "functioning (عمل)"
+  },
+  {
+   "w": "technician",
+   "ipa": "/tekˈnɪʃn/",
+   "pron": "تِكنِشَن",
+   "pos": "noun",
+   "ar": "فني",
+   "ex": "A technician repaired the sensor.",
+   "ex_ar": "فني صلّح الحساس.",
+   "use": "technician = فني متخصص.",
+   "ex2": "Technicians monitor the machines.",
+   "ex2_ar": "الفنيين بيراقبوا الماكينات.",
+   "rel": "engineer (مهندس) · mechanic (ميكانيكي)"
+  },
+  {
+   "w": "override",
+   "ipa": "/ˌəʊvəˈraɪd/",
+   "pron": "أُوفَرايد",
+   "pos": "verb",
+   "ar": "يتجاوز / يلغي",
+   "ex": "A human can override the automatic decision.",
+   "ex_ar": "الإنسان يقدر يتجاوز القرار التلقائي.",
+   "use": "override = يلغي قرار أو تحكم آلي.",
+   "ex2": "The pilot overrode the system manually.",
+   "ex2_ar": "الطيار تجاوز النظام يدويًا.",
+   "rel": "cancel (يلغي) · overrule (يبطل)",
+   "ant": "accept (يقبل)"
+  },
+  {
+   "w": "regulation",
+   "ipa": "/ˌreɡjuˈleɪʃn/",
+   "pron": "رِجيُولِيشَن",
+   "pos": "noun",
+   "ar": "لائحة / تنظيم",
+   "ex": "New regulations control self-driving cars.",
+   "ex_ar": "لوائح جديدة بتنظم العربيات ذاتية القيادة.",
+   "use": "regulation = لائحة أو تنظيم. regulate = ينظم.",
+   "ex2": "The industry needs clearer regulation.",
+   "ex2_ar": "الصناعة محتاجة تنظيم أوضح.",
+   "rel": "rule (قاعدة) · law (قانون)",
+   "ant": "deregulation (تحرير)"
+  },
+  {
+   "w": "dependency",
+   "ipa": "/dɪˈpendənsi/",
+   "pron": "دِبِندَنسي",
+   "pos": "noun",
+   "ar": "اعتماد / تبعية",
+   "ex": "Dependency on one supplier is risky.",
+   "ex_ar": "الاعتماد على مورد واحد خطر.",
+   "use": "dependency = اعتماد على حاجة. depend = يعتمد.",
+   "ex2": "Our dependency on machines keeps growing.",
+   "ex2_ar": "اعتمادنا على الماكينات بيكبر.",
+   "rel": "reliance (اعتماد) · dependence (تبعية)",
+   "ant": "independence (استقلال)"
+  },
+  {
+   "w": "monitor",
+   "ipa": "/ˈmɒnɪtə/",
+   "pron": "مُونِتَر",
+   "pos": "verb",
+   "ar": "يراقب",
+   "ex": "Sensors monitor the machines all night.",
+   "ex_ar": "الحساسات بتراقب الماكينات الليل كله.",
+   "use": "monitor = يراقب باستمرار.",
+   "ex2": "The team monitors the output hourly.",
+   "ex2_ar": "الفريق بيراقب الناتج كل ساعة.",
+   "rel": "observe (يرصد) · track (يتتبع)"
+  }
+ ],
+ "grammar": {
+  "title": "Inversion after negative adverbials",
+  "ar": "لما نبدأ الجملة بظرف نفي أو تحديد، بنقلب ترتيب الفعل والضمير (زي السؤال): Rarely have I seen such a fast machine. Not only did they cut costs, but they also improved quality. Never before has automation moved this fast. Under no circumstances should you override the system. Only after the test did we deploy it. Hardly had we started when the alarm rang.",
+  "examples": [
+   [
+    "Rarely have I seen such a precise robot.",
+    "نادرًا ما شفت روبوت بالدقة دي."
+   ],
+   [
+    "Not only did automation cut costs, but it also improved safety.",
+    "الأتمتة مش بس قلت التكاليف، لكن كمان حسنت السلامة."
+   ],
+   [
+    "Never before have workers needed to reskill so quickly.",
+    "ولا مرة قبل كده احتاج العمال يعيدوا تأهيلهم بالسرعة دي."
+   ],
+   [
+    "Under no circumstances should you override the safety system.",
+    "تحت أي ظرف مايصحش تتجاوز نظام السلامة."
+   ],
+   [
+    "Only after the trial did they deploy the technology.",
+    "بعد التجربة بس نشروا التكنولوجيا."
+   ],
+   [
+    "Hardly had the shift started when the machine malfunctioned.",
+    "لسه الوردية بدأت لما الماكينة عطلت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Rarely I have seen such a robot.",
+    "Rarely have I seen such a robot.",
+    "بعد الظرف السلبي بنقلب الترتيب."
+   ],
+   [
+    "Not only they cut costs, but also improved quality.",
+    "Not only did they cut costs, but they also improved quality.",
+    "not only + did + فاعل + مصدر."
+   ],
+   [
+    "Under no circumstances you should override it.",
+    "Under no circumstances should you override it.",
+    "القلب بعد الظرف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Rarely have I seen a factory change this fast.",
+   "ar": "نادرًا ما شفت مصنع بيتغير بالسرعة دي."
+  },
+  {
+   "spk": "B",
+   "text": "Not only did they deploy robots, but they also reskilled the whole workforce.",
+   "ar": "مش بس نشروا روبوتات، لكن كمان أعادوا تأهيل القوى العاملة كلها."
+  },
+  {
+   "spk": "A",
+   "text": "What about the repetitive tasks?",
+   "ar": "والمهام المتكررة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Robots do them with precision, and output doubled in a year.",
+   "ar": "الروبوتات بتعملها بدقة، والناتج اتضاعف في سنة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the maintenance expensive?",
+   "ar": "الصيانة غالية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Never before has maintenance been so cheap, thanks to sensors.",
+   "ar": "ولا مرة الصيانة كانت رخيصة كده، بفضل الحساسات."
+  },
+  {
+   "spk": "A",
+   "text": "And the ethical side? Under no circumstances should a machine decide alone.",
+   "ar": "والجانب الأخلاقي؟ تحت أي ظرف مايصحش ماكينة تقرر لوحدها."
+  },
+  {
+   "spk": "B",
+   "text": "Agreed. Only after a technician checks the data do we act on it.",
+   "ar": "متفقين. بعد ما الفني يراجع البيانات بس بنتصرف."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Rarely ___ such a precise robot.",
+   "options": [
+    "have I seen",
+    "I have seen",
+    "I saw have",
+    "seen I have"
+   ],
+   "answer": 0,
+   "why": "بعد rarely بنقلب الترتيب."
+  },
+  {
+   "type": "mcq",
+   "q": "Not only ___ costs, but they also improved safety.",
+   "options": [
+    "did they cut",
+    "they cut",
+    "they did cut",
+    "cut they"
+   ],
+   "answer": 0,
+   "why": "not only + did + فاعل + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Under no circumstances ___ the safety system.",
+   "options": [
+    "should you override",
+    "you should override",
+    "you override should",
+    "should override you"
+   ],
+   "answer": 0,
+   "why": "القلب بعد الظرف السلبي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a fault that stops a machine working\"?",
+   "options": [
+    "malfunction",
+    "maintenance",
+    "precision",
+    "output"
+   ],
+   "answer": 0,
+   "why": "malfunction = عطل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the total number of workers\"?",
+   "options": [
+    "workforce",
+    "output",
+    "capacity",
+    "labour cost"
+   ],
+   "answer": 0,
+   "why": "workforce = القوى العاملة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"machine learning\" mean?",
+   "options": [
+    "ذاتي القيادة",
+    "التعلم الآلي",
+    "طائرة بدون طيار",
+    "روبوت محادثة"
+   ],
+   "answer": 1,
+   "why": "machine learning = التعلم الآلي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"upskill\" mean?",
+   "options": [
+    "اقتصاد العمل الحر",
+    "متكرر / روتيني",
+    "يدوي",
+    "يطوّر مهاراته"
+   ],
+   "answer": 3,
+   "why": "upskill = يطوّر مهاراته"
+  },
+  {
+   "type": "fill",
+   "q": "___ helps doctors read scans.",
+   "answers": [
+    "Artificial intelligence"
+   ],
+   "why": "الكلمة المناسبة هنا: artificial intelligence (الذكاء الاصطناعي)"
+  },
+  {
+   "type": "fill",
+   "q": "Automation caused ___ in the sector.",
+   "answers": [
+    "displacement"
+   ],
+   "why": "الكلمة المناسبة هنا: displacement (إزاحة / فقدان وظائف)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ stopped the production line.",
+   "answers": [
+    "malfunction"
+   ],
+   "why": "الكلمة المناسبة هنا: malfunction (خلل في التشغيل)"
+  },
+  {
+   "type": "fill",
+   "q": "___ on one supplier is risky.",
+   "answers": [
+    "Dependency"
+   ],
+   "why": "الكلمة المناسبة هنا: dependency (اعتماد / تبعية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"robot\" mean?",
+   "options": [
+    "روبوت",
+    "روبوت محادثة",
+    "متكرر / روتيني",
+    "إزاحة / فقدان وظائف"
+   ],
+   "answer": 0,
+   "why": "robot = روبوت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"drone\" mean?",
+   "options": [
+    "طائرة بدون طيار",
+    "إزاحة / فقدان وظائف",
+    "متكرر / روتيني",
+    "فني"
+   ],
+   "answer": 0,
+   "why": "drone = طائرة بدون طيار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reskill\" mean?",
+   "options": [
+    "يراقب",
+    "يعيد التأهيل",
+    "متكرر / روتيني",
+    "فني"
+   ],
+   "answer": 1,
+   "why": "reskill = يعيد التأهيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"manual\" mean?",
+   "options": [
+    "يدوي",
+    "يراقب",
+    "فني",
+    "روبوت محادثة"
+   ],
+   "answer": 0,
+   "why": "manual = يدوي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"override\" mean?",
+   "options": [
+    "يتجاوز / يلغي",
+    "روبوت محادثة",
+    "إزاحة / فقدان وظائف",
+    "يراقب"
+   ],
+   "answer": 0,
+   "why": "override = يتجاوز / يلغي"
+  }
+ ]
+}

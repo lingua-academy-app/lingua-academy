@@ -1,0 +1,553 @@
+{
+ "id": "en-b2-u14-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 14,
+ "unit_title": "Technology and innovation",
+ "order": 1,
+ "title": "Innovation and invention: mixed conditionals",
+ "goal": "Talk about innovation, prototypes and funding, and mix past and present in conditionals.",
+ "explain_ar": "الوحدة الجديدة عن التكنولوجيا والابتكار: innovation, breakthrough, prototype, patent, invent, develop, launch, automation, algorithm, device, obsolete, upgrade, efficient, feasible, funding, research, trial, sensor, efficiency, inventive, scalable, digital, hardware, software, data, test, innovative, developing, field. وفي القواعد: mixed conditionals (شرط ماضي ونتيجة حاضر، أو شرط حاضر ونتيجة ماضي).",
+ "vocab": [
+  {
+   "w": "innovation",
+   "ipa": "/ˌɪnəˈveɪʃn/",
+   "pron": "إنُوفِيشَن",
+   "pos": "noun",
+   "ar": "ابتكار",
+   "ex": "Innovation needs both money and patience.",
+   "ex_ar": "الابتكار محتاج فلوس وصبر.",
+   "use": "innovation = ابتكار أو تجديد. innovative = مبتكر.",
+   "ex2": "The company is famous for innovation.",
+   "ex2_ar": "الشركة مشهورة بالابتكار.",
+   "rel": "invention (اختراع) · creativity (إبداع)",
+   "ant": "stagnation (ركود)"
+  },
+  {
+   "w": "breakthrough",
+   "ipa": "/ˈbreɪkθruː/",
+   "pron": "بريك ثرُو",
+   "pos": "noun",
+   "ar": "اختراق علمي",
+   "ex": "The vaccine was a major breakthrough.",
+   "ex_ar": "اللقاح كان اختراق كبير.",
+   "use": "breakthrough = تقدم كبير مفاجئ.",
+   "ex2": "Researchers announced a breakthrough in batteries.",
+   "ex2_ar": "الباحثين أعلنوا اختراق في البطاريات.",
+   "rel": "advance (تقدم) · discovery (اكتشاف)",
+   "ant": "setback (انتكاسة)"
+  },
+  {
+   "w": "prototype",
+   "ipa": "/ˈprəʊtətaɪp/",
+   "pron": "برُوتُوتايب",
+   "pos": "noun",
+   "ar": "نموذج أولي",
+   "ex": "They built three prototypes before the launch.",
+   "ex_ar": "هما عملوا تلات نماذج أولية قبل الإطلاق.",
+   "use": "prototype = نسخة تجريبية أولى.",
+   "ex2": "The prototype failed the safety test.",
+   "ex2_ar": "النموذج الأولي فشل في اختبار السلامة.",
+   "rel": "model (نموذج) · sample (عينة)"
+  },
+  {
+   "w": "patent",
+   "ipa": "/ˈpætnt/",
+   "pron": "باتَنت",
+   "pos": "noun / verb",
+   "ar": "براءة اختراع",
+   "ex": "They filed a patent for the design.",
+   "ex_ar": "هما قدموا براءة اختراع للتصميم.",
+   "use": "patent = براءة اختراع، والفعل يسجلها.",
+   "ex2": "The patent protects the invention for twenty years.",
+   "ex2_ar": "البراءة بتحمي الاختراع عشرين سنة.",
+   "rel": "copyright (حقوق نشر) · licence (ترخيص)"
+  },
+  {
+   "w": "launch",
+   "ipa": "/lɔːntʃ/",
+   "pron": "لُونش",
+   "pos": "verb / noun",
+   "ar": "يطلق / إطلاق",
+   "ex": "They will launch the product in May.",
+   "ex_ar": "هما هيطلقوا المنتج في مايو.",
+   "use": "launch = يطلق منتج أو مشروع.",
+   "ex2": "The launch attracted a lot of press.",
+   "ex2_ar": "الإطلاق جذب صحافة كتير.",
+   "rel": "release (إصدار) · introduce (يقدم)",
+   "ant": "withdraw (يسحب)"
+  },
+  {
+   "w": "automation",
+   "ipa": "/ˌɔːtəˈmeɪʃn/",
+   "pron": "أُوتُمِيشَن",
+   "pos": "noun",
+   "ar": "أتمتة",
+   "ex": "Automation reduced the number of mistakes.",
+   "ex_ar": "الأتمتة قلت عدد الأخطاء.",
+   "use": "automation = تشغيل آلي. automate = يؤتمت.",
+   "ex2": "Automation changed the whole factory.",
+   "ex2_ar": "الأتمتة غيرت المصنع كله.",
+   "rel": "mechanisation (مكننة) · robotisation (روبوتة)",
+   "ant": "manual work (عمل يدوي)"
+  },
+  {
+   "w": "algorithm",
+   "ipa": "/ˈælɡərɪðəm/",
+   "pron": "آلجُرِذَم",
+   "pos": "noun",
+   "ar": "خوارزمية",
+   "ex": "The algorithm chooses what you see next.",
+   "ex_ar": "الخوارزمية بتختار اللي هتشوفه بعد كده.",
+   "use": "algorithm = مجموعة خطوات حسابية.",
+   "ex2": "A better algorithm cut delivery time.",
+   "ex2_ar": "خوارزمية أحسن قلت وقت التوصيل.",
+   "rel": "formula (صيغة) · procedure (إجراء)"
+  },
+  {
+   "w": "device",
+   "ipa": "/dɪˈvaɪs/",
+   "pron": "دِڤايس",
+   "pos": "noun",
+   "ar": "جهاز",
+   "ex": "The device works without a battery.",
+   "ex_ar": "الجهاز بيشتغل من غير بطارية.",
+   "use": "device = جهاز أو أداة.",
+   "ex2": "Connect the device to the network.",
+   "ex2_ar": "وصّل الجهاز بالشبكة.",
+   "rel": "gadget (أداة) · tool (أداة)"
+  },
+  {
+   "w": "obsolete",
+   "ipa": "/ˈɒbsəliːt/",
+   "pron": "أُوبسُلِيت",
+   "pos": "adjective",
+   "ar": "عفا عليه الزمن",
+   "ex": "That software became obsolete in two years.",
+   "ex_ar": "البرنامج ده بقى قديم في سنتين.",
+   "use": "obsolete = مابقتش مستخدمة لأن فيه أحدث.",
+   "ex2": "Paper maps are almost obsolete.",
+   "ex2_ar": "خرايط الورق بقت شبه قديمة.",
+   "rel": "outdated (قديم) · old-fashioned (قديم الطراز)",
+   "ant": "modern (حديث)"
+  },
+  {
+   "w": "upgrade",
+   "ipa": "/ˈʌpɡreɪd/",
+   "pron": "أبجريد",
+   "pos": "noun / verb",
+   "ar": "ترقية",
+   "ex": "The upgrade fixed the security problem.",
+   "ex_ar": "الترقية صلّحت مشكلة الأمان.",
+   "use": "upgrade = ترقية نظام أو جهاز.",
+   "ex2": "We upgraded the servers last night.",
+   "ex2_ar": "رقّينا السيرفرات امبارح بالليل.",
+   "rel": "improvement (تحسين) · update (تحديث)",
+   "ant": "downgrade (تخفيض)"
+  },
+  {
+   "w": "sensor",
+   "ipa": "/ˈsensə/",
+   "pron": "سِنسَر",
+   "pos": "noun",
+   "ar": "حساس",
+   "ex": "A small sensor measures the temperature.",
+   "ex_ar": "حساس صغير بيقيس الحرارة.",
+   "use": "sensor = جهاز استشعار.",
+   "ex2": "The sensors send data every minute.",
+   "ex2_ar": "الحساسات بتبعت بيانات كل دقيقة.",
+   "rel": "detector (كاشف) · probe (مسبار)"
+  },
+  {
+   "w": "efficiency",
+   "ipa": "/ɪˈfɪʃnsi/",
+   "pron": "إفِشَنسي",
+   "pos": "noun",
+   "ar": "كفاءة",
+   "ex": "Efficiency improved by thirty percent.",
+   "ex_ar": "الكفاءة اتحسنت تلاتين في المية.",
+   "use": "efficiency = كفاءة في استخدام الوقت أو الطاقة.",
+   "ex2": "Fuel efficiency matters for long trips.",
+   "ex2_ar": "كفاءة الوقود مهمة للرحلات الطويلة.",
+   "rel": "productivity (إنتاجية) · performance (أداء)",
+   "ant": "waste (إهدار)"
+  },
+  {
+   "w": "inventive",
+   "ipa": "/ɪnˈventɪv/",
+   "pron": "إنفِنتِف",
+   "pos": "adjective",
+   "ar": "خلاق / مبتكر",
+   "ex": "She found an inventive solution.",
+   "ex_ar": "هي لقت حل مبتكر.",
+   "use": "inventive = عنده قدرة على الابتكار.",
+   "ex2": "The team is very inventive with cheap materials.",
+   "ex2_ar": "الفريق مبتكر جدًا في المواد الرخيصة.",
+   "rel": "creative (خلاق) · original (أصيل)",
+   "ant": "unimaginative (بلا خيال)"
+  },
+  {
+   "w": "scalable",
+   "ipa": "/ˈskeɪləbl/",
+   "pron": "سكيلَبَل",
+   "pos": "adjective",
+   "ar": "قابل للتوسع",
+   "ex": "The design is cheap and scalable.",
+   "ex_ar": "التصميم رخيص وقابل للتوسع.",
+   "use": "scalable = يقدر يكبر بدون مشاكل.",
+   "ex2": "They built a scalable system for schools.",
+   "ex2_ar": "هما بنوا نظام قابل للتوسع للمدارس.",
+   "rel": "expandable (قابل للتوسع) · flexible (مرن)",
+   "ant": "limited (محدود)"
+  },
+  {
+   "w": "digital",
+   "ipa": "/ˈdɪdʒɪtl/",
+   "pron": "دِجِتَل",
+   "pos": "adjective",
+   "ar": "رقمي",
+   "ex": "Digital tools changed the classroom.",
+   "ex_ar": "الأدوات الرقمية غيرت الفصل.",
+   "use": "digital = رقمي. digitalise = يحول لرقمي.",
+   "ex2": "The library moved to a digital system.",
+   "ex2_ar": "المكتبة انتقلت لنظام رقمي.",
+   "rel": "electronic (إلكتروني) · online (أونلاين)",
+   "ant": "analogue (تناظري)"
+  },
+  {
+   "w": "data",
+   "ipa": "/ˈdeɪtə/",
+   "pron": "ديتَ",
+   "pos": "noun",
+   "ar": "بيانات",
+   "ex": "The data shows a clear pattern.",
+   "ex_ar": "البيانات بتوضح نمط واضح.",
+   "use": "data = بيانات (غير معدودة في الاستخدام الحديث).",
+   "ex2": "They collect data from every device.",
+   "ex2_ar": "هما بيجمعوا بيانات من كل جهاز.",
+   "rel": "information (معلومات) · figures (أرقام)"
+  },
+  {
+   "w": "test",
+   "ipa": "/test/",
+   "pron": "تيست",
+   "pos": "noun / verb",
+   "ar": "اختبار / يختبر",
+   "ex": "Every unit goes through a test.",
+   "ex_ar": "كل وحدة بتعدي على اختبار.",
+   "use": "test = اختبار، والفعل يختبر.",
+   "ex2": "They tested the device in the desert.",
+   "ex2_ar": "هما اختبروا الجهاز في الصحرا.",
+   "rel": "check (فحص) · trial (تجربة)"
+  },
+  {
+   "w": "innovative",
+   "ipa": "/ˈɪnəveɪtɪv/",
+   "pron": "إنُوفِيتِف",
+   "pos": "adjective",
+   "ar": "مبتكر",
+   "ex": "Their approach is genuinely innovative.",
+   "ex_ar": "طريقتهم مبتكرة فعلاً.",
+   "use": "innovative = جديد ومبتكر.",
+   "ex2": "An innovative design saved half the cost.",
+   "ex2_ar": "تصميم مبتكر وفر نص التكلفة.",
+   "rel": "original (أصيل) · inventive (خلاق)",
+   "ant": "conventional (تقليدي)"
+  },
+  {
+   "w": "field",
+   "ipa": "/fiːld/",
+   "pron": "فيلد",
+   "pos": "noun",
+   "ar": "مجال",
+   "ex": "She is a leader in her field.",
+   "ex_ar": "هي رائدة في مجالها.",
+   "use": "field = مجال عمل أو دراسة، أو حقل.",
+   "ex2": "The field of robotics is growing fast.",
+   "ex2_ar": "مجال الروبوتات بينمو بسرعة.",
+   "rel": "area (مجال) · domain (نطاق)"
+  },
+  {
+   "w": "gadget",
+   "ipa": "/ˈɡædʒɪt/",
+   "pron": "جادجِت",
+   "pos": "noun",
+   "ar": "أداة صغيرة",
+   "ex": "The kitchen is full of clever gadgets.",
+   "ex_ar": "المطبخ مليان أدوات صغيرة ذكية.",
+   "use": "gadget = جهاز صغير عملي.",
+   "ex2": "He bought a gadget that measures sleep.",
+   "ex2_ar": "هو اشترى أداة بتقيس النوم.",
+   "rel": "device (جهاز) · tool (أداة)"
+  }
+ ],
+ "grammar": {
+  "title": "Mixed conditionals",
+  "ar": "الـ mixed conditional بيخلط بين زمنين: شرط في الماضي ونتيجة في الحاضر، أو شرط في الحاضر ونتيجة في الماضي. النوع الأول: If I had studied engineering, I would be an engineer now = لو كنت درست هندسة كنت مهندس دلوقتي. النوع الثاني: If she were more organised, she would have finished the prototype = لو كانت أكتر تنظيمًا كانت خلصت النموذج. الفكرة: جزء had + تصريف تالت، والجزء التاني either would + مصدر (للحاضر) أو would have + تصريف تالت (للماضي).",
+  "examples": [
+   [
+    "If they had funded the research, the device would be on sale now.",
+    "لو كانوا مولوا البحث، الجهاز كان اتباع دلوقتي."
+   ],
+   [
+    "If I were the manager, I would have approved the prototype.",
+    "لو كنت المدير، كنت وافقت على النموذج الأولي."
+   ],
+   [
+    "If she had taken the patent, she would be rich today.",
+    "لو كانت أخدت براءة الاختراع، كانت غنية النهاردة."
+   ],
+   [
+    "If the software were better, we would have launched in June.",
+    "لو البرنامج كان أحسن، كنا أطلقنا في يونيو."
+   ],
+   [
+    "If he had learned programming, he would work in this field now.",
+    "لو كان اتعلم برمجة، كان بيشتغل في المجال ده دلوقتي."
+   ],
+   [
+    "If the algorithm were more accurate, they would not have lost the client.",
+    "لو الخوارزمية كانت أدق، مكانوش خسروا العميل."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If I had studied, I would be an engineer. (ok) / If I had studied, I will be an engineer.",
+    "If I had studied, I would be an engineer.",
+    "النتيجة في الحاضر بـ would + مصدر."
+   ],
+   [
+    "If she was more organised, she would have finished.",
+    "If she were more organised, she would have finished.",
+    "في الحالة الافتراضية بنستخدم were."
+   ],
+   [
+    "If they had funded it, the device would have be on sale now.",
+    "If they had funded it, the device would be on sale now.",
+    "نتيجة في الحاضر: would + مصدر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did the team get funding for the sensor?",
+   "ar": "الفريق أخد تمويل للحساس؟"
+  },
+  {
+   "spk": "B",
+   "text": "No. If they had got funding, the prototype would be ready now.",
+   "ar": "لأ. لو كانوا أخدوا تمويل، النموذج الأولي كان بقى جاهز دلوقتي."
+  },
+  {
+   "spk": "A",
+   "text": "What about the patent?",
+   "ar": "وبراءة الاختراع؟"
+  },
+  {
+   "spk": "B",
+   "text": "They filed it late. If they had filed earlier, they would be safer today.",
+   "ar": "قدموها متأخر. لو كانوا قدموا بدري، كانوا أكتر أمانًا النهاردة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the technology scalable?",
+   "ar": "التكنولوجيا قابلة للتوسع؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is, but the hardware is nearly obsolete.",
+   "ar": "أيوه، بس العتاد شبه قديم."
+  },
+  {
+   "spk": "A",
+   "text": "And the algorithm? Any breakthrough?",
+   "ar": "والخوارزمية؟ فيه اختراق؟"
+  },
+  {
+   "spk": "B",
+   "text": "If the algorithm were faster, we would have won the contract in March.",
+   "ar": "لو كانت الخوارزمية أسرع، كنا كسبنا العقد في مارس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If they had funded the research, the device ___ on sale now.",
+   "options": [
+    "would be",
+    "would have been",
+    "will be",
+    "is"
+   ],
+   "answer": 0,
+   "why": "شرط ماضي + نتيجة حاضر: would + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "If I ___ the manager, I would have approved it.",
+   "options": [
+    "were",
+    "was being",
+    "had been being",
+    "am"
+   ],
+   "answer": 0,
+   "why": "were في الحالة الافتراضية."
+  },
+  {
+   "type": "mcq",
+   "q": "If she had taken the patent, she ___ rich today.",
+   "options": [
+    "would be",
+    "would have be",
+    "will be",
+    "is"
+   ],
+   "answer": 0,
+   "why": "نتيجة في الحاضر: would + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a first working version of a product\"?",
+   "options": [
+    "prototype",
+    "patent",
+    "sensor",
+    "field"
+   ],
+   "answer": 0,
+   "why": "prototype = نموذج أولي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"out of date and no longer useful\"?",
+   "options": [
+    "obsolete",
+    "scalable",
+    "feasible",
+    "efficient"
+   ],
+   "answer": 0,
+   "why": "obsolete = قديم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"prototype\" mean?",
+   "options": [
+    "أتمتة",
+    "نموذج أولي",
+    "يطلق / إطلاق",
+    "براءة اختراع"
+   ],
+   "answer": 1,
+   "why": "prototype = نموذج أولي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"upgrade\" mean?",
+   "options": [
+    "حساس",
+    "كفاءة",
+    "خلاق / مبتكر",
+    "ترقية"
+   ],
+   "answer": 3,
+   "why": "upgrade = ترقية"
+  },
+  {
+   "type": "fill",
+   "q": "They filed a ___ for the design.",
+   "answers": [
+    "patent"
+   ],
+   "why": "الكلمة المناسبة هنا: patent (براءة اختراع)"
+  },
+  {
+   "type": "fill",
+   "q": "That software became ___ in two years.",
+   "answers": [
+    "obsolete"
+   ],
+   "why": "الكلمة المناسبة هنا: obsolete (عفا عليه الزمن)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ shows a clear pattern.",
+   "answers": [
+    "data"
+   ],
+   "why": "الكلمة المناسبة هنا: data (بيانات)"
+  },
+  {
+   "type": "fill",
+   "q": "The kitchen is full of clever ___.",
+   "answers": [
+    "gadgets"
+   ],
+   "why": "الكلمة المناسبة هنا: gadget (أداة صغيرة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"innovation\" mean?",
+   "options": [
+    "ابتكار",
+    "براءة اختراع",
+    "كفاءة",
+    "جهاز"
+   ],
+   "answer": 0,
+   "why": "innovation = ابتكار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"launch\" mean?",
+   "options": [
+    "يطلق / إطلاق",
+    "جهاز",
+    "كفاءة",
+    "بيانات"
+   ],
+   "answer": 0,
+   "why": "launch = يطلق / إطلاق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"obsolete\" mean?",
+   "options": [
+    "أداة صغيرة",
+    "عفا عليه الزمن",
+    "كفاءة",
+    "بيانات"
+   ],
+   "answer": 1,
+   "why": "obsolete = عفا عليه الزمن"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inventive\" mean?",
+   "options": [
+    "خلاق / مبتكر",
+    "أداة صغيرة",
+    "بيانات",
+    "براءة اختراع"
+   ],
+   "answer": 0,
+   "why": "inventive = خلاق / مبتكر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"test\" mean?",
+   "options": [
+    "اختبار / يختبر",
+    "براءة اختراع",
+    "جهاز",
+    "أداة صغيرة"
+   ],
+   "answer": 0,
+   "why": "test = اختبار / يختبر"
+  }
+ ]
+}

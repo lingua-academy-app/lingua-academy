@@ -21020,5 +21020,2110 @@
    }
   ],
   "rev": 2026120155
+ },
+ {
+  "id": "en-b2-u14-l1",
+  "lang": "en",
+  "level": "B2",
+  "unit": 14,
+  "unit_title": "Technology and innovation",
+  "order": 1,
+  "title": "Innovation and invention: mixed conditionals",
+  "goal": "Talk about innovation, prototypes and funding, and mix past and present in conditionals.",
+  "explain_ar": "الوحدة الجديدة عن التكنولوجيا والابتكار: innovation, breakthrough, prototype, patent, invent, develop, launch, automation, algorithm, device, obsolete, upgrade, efficient, feasible, funding, research, trial, sensor, efficiency, inventive, scalable, digital, hardware, software, data, test, innovative, developing, field. وفي القواعد: mixed conditionals (شرط ماضي ونتيجة حاضر، أو شرط حاضر ونتيجة ماضي).",
+  "vocab": [
+   {
+    "w": "innovation",
+    "ipa": "/ˌɪnəˈveɪʃn/",
+    "pron": "إنُوفِيشَن",
+    "pos": "noun",
+    "ar": "ابتكار",
+    "ex": "Innovation needs both money and patience.",
+    "ex_ar": "الابتكار محتاج فلوس وصبر.",
+    "use": "innovation = ابتكار أو تجديد. innovative = مبتكر.",
+    "ex2": "The company is famous for innovation.",
+    "ex2_ar": "الشركة مشهورة بالابتكار.",
+    "rel": "invention (اختراع) · creativity (إبداع)",
+    "ant": "stagnation (ركود)"
+   },
+   {
+    "w": "breakthrough",
+    "ipa": "/ˈbreɪkθruː/",
+    "pron": "بريك ثرُو",
+    "pos": "noun",
+    "ar": "اختراق علمي",
+    "ex": "The vaccine was a major breakthrough.",
+    "ex_ar": "اللقاح كان اختراق كبير.",
+    "use": "breakthrough = تقدم كبير مفاجئ.",
+    "ex2": "Researchers announced a breakthrough in batteries.",
+    "ex2_ar": "الباحثين أعلنوا اختراق في البطاريات.",
+    "rel": "advance (تقدم) · discovery (اكتشاف)",
+    "ant": "setback (انتكاسة)"
+   },
+   {
+    "w": "prototype",
+    "ipa": "/ˈprəʊtətaɪp/",
+    "pron": "برُوتُوتايب",
+    "pos": "noun",
+    "ar": "نموذج أولي",
+    "ex": "They built three prototypes before the launch.",
+    "ex_ar": "هما عملوا تلات نماذج أولية قبل الإطلاق.",
+    "use": "prototype = نسخة تجريبية أولى.",
+    "ex2": "The prototype failed the safety test.",
+    "ex2_ar": "النموذج الأولي فشل في اختبار السلامة.",
+    "rel": "model (نموذج) · sample (عينة)"
+   },
+   {
+    "w": "patent",
+    "ipa": "/ˈpætnt/",
+    "pron": "باتَنت",
+    "pos": "noun / verb",
+    "ar": "براءة اختراع",
+    "ex": "They filed a patent for the design.",
+    "ex_ar": "هما قدموا براءة اختراع للتصميم.",
+    "use": "patent = براءة اختراع، والفعل يسجلها.",
+    "ex2": "The patent protects the invention for twenty years.",
+    "ex2_ar": "البراءة بتحمي الاختراع عشرين سنة.",
+    "rel": "copyright (حقوق نشر) · licence (ترخيص)"
+   },
+   {
+    "w": "launch",
+    "ipa": "/lɔːntʃ/",
+    "pron": "لُونش",
+    "pos": "verb / noun",
+    "ar": "يطلق / إطلاق",
+    "ex": "They will launch the product in May.",
+    "ex_ar": "هما هيطلقوا المنتج في مايو.",
+    "use": "launch = يطلق منتج أو مشروع.",
+    "ex2": "The launch attracted a lot of press.",
+    "ex2_ar": "الإطلاق جذب صحافة كتير.",
+    "rel": "release (إصدار) · introduce (يقدم)",
+    "ant": "withdraw (يسحب)"
+   },
+   {
+    "w": "automation",
+    "ipa": "/ˌɔːtəˈmeɪʃn/",
+    "pron": "أُوتُمِيشَن",
+    "pos": "noun",
+    "ar": "أتمتة",
+    "ex": "Automation reduced the number of mistakes.",
+    "ex_ar": "الأتمتة قلت عدد الأخطاء.",
+    "use": "automation = تشغيل آلي. automate = يؤتمت.",
+    "ex2": "Automation changed the whole factory.",
+    "ex2_ar": "الأتمتة غيرت المصنع كله.",
+    "rel": "mechanisation (مكننة) · robotisation (روبوتة)",
+    "ant": "manual work (عمل يدوي)"
+   },
+   {
+    "w": "algorithm",
+    "ipa": "/ˈælɡərɪðəm/",
+    "pron": "آلجُرِذَم",
+    "pos": "noun",
+    "ar": "خوارزمية",
+    "ex": "The algorithm chooses what you see next.",
+    "ex_ar": "الخوارزمية بتختار اللي هتشوفه بعد كده.",
+    "use": "algorithm = مجموعة خطوات حسابية.",
+    "ex2": "A better algorithm cut delivery time.",
+    "ex2_ar": "خوارزمية أحسن قلت وقت التوصيل.",
+    "rel": "formula (صيغة) · procedure (إجراء)"
+   },
+   {
+    "w": "device",
+    "ipa": "/dɪˈvaɪs/",
+    "pron": "دِڤايس",
+    "pos": "noun",
+    "ar": "جهاز",
+    "ex": "The device works without a battery.",
+    "ex_ar": "الجهاز بيشتغل من غير بطارية.",
+    "use": "device = جهاز أو أداة.",
+    "ex2": "Connect the device to the network.",
+    "ex2_ar": "وصّل الجهاز بالشبكة.",
+    "rel": "gadget (أداة) · tool (أداة)"
+   },
+   {
+    "w": "obsolete",
+    "ipa": "/ˈɒbsəliːt/",
+    "pron": "أُوبسُلِيت",
+    "pos": "adjective",
+    "ar": "عفا عليه الزمن",
+    "ex": "That software became obsolete in two years.",
+    "ex_ar": "البرنامج ده بقى قديم في سنتين.",
+    "use": "obsolete = مابقتش مستخدمة لأن فيه أحدث.",
+    "ex2": "Paper maps are almost obsolete.",
+    "ex2_ar": "خرايط الورق بقت شبه قديمة.",
+    "rel": "outdated (قديم) · old-fashioned (قديم الطراز)",
+    "ant": "modern (حديث)"
+   },
+   {
+    "w": "upgrade",
+    "ipa": "/ˈʌpɡreɪd/",
+    "pron": "أبجريد",
+    "pos": "noun / verb",
+    "ar": "ترقية",
+    "ex": "The upgrade fixed the security problem.",
+    "ex_ar": "الترقية صلّحت مشكلة الأمان.",
+    "use": "upgrade = ترقية نظام أو جهاز.",
+    "ex2": "We upgraded the servers last night.",
+    "ex2_ar": "رقّينا السيرفرات امبارح بالليل.",
+    "rel": "improvement (تحسين) · update (تحديث)",
+    "ant": "downgrade (تخفيض)"
+   },
+   {
+    "w": "sensor",
+    "ipa": "/ˈsensə/",
+    "pron": "سِنسَر",
+    "pos": "noun",
+    "ar": "حساس",
+    "ex": "A small sensor measures the temperature.",
+    "ex_ar": "حساس صغير بيقيس الحرارة.",
+    "use": "sensor = جهاز استشعار.",
+    "ex2": "The sensors send data every minute.",
+    "ex2_ar": "الحساسات بتبعت بيانات كل دقيقة.",
+    "rel": "detector (كاشف) · probe (مسبار)"
+   },
+   {
+    "w": "efficiency",
+    "ipa": "/ɪˈfɪʃnsi/",
+    "pron": "إفِشَنسي",
+    "pos": "noun",
+    "ar": "كفاءة",
+    "ex": "Efficiency improved by thirty percent.",
+    "ex_ar": "الكفاءة اتحسنت تلاتين في المية.",
+    "use": "efficiency = كفاءة في استخدام الوقت أو الطاقة.",
+    "ex2": "Fuel efficiency matters for long trips.",
+    "ex2_ar": "كفاءة الوقود مهمة للرحلات الطويلة.",
+    "rel": "productivity (إنتاجية) · performance (أداء)",
+    "ant": "waste (إهدار)"
+   },
+   {
+    "w": "inventive",
+    "ipa": "/ɪnˈventɪv/",
+    "pron": "إنفِنتِف",
+    "pos": "adjective",
+    "ar": "خلاق / مبتكر",
+    "ex": "She found an inventive solution.",
+    "ex_ar": "هي لقت حل مبتكر.",
+    "use": "inventive = عنده قدرة على الابتكار.",
+    "ex2": "The team is very inventive with cheap materials.",
+    "ex2_ar": "الفريق مبتكر جدًا في المواد الرخيصة.",
+    "rel": "creative (خلاق) · original (أصيل)",
+    "ant": "unimaginative (بلا خيال)"
+   },
+   {
+    "w": "scalable",
+    "ipa": "/ˈskeɪləbl/",
+    "pron": "سكيلَبَل",
+    "pos": "adjective",
+    "ar": "قابل للتوسع",
+    "ex": "The design is cheap and scalable.",
+    "ex_ar": "التصميم رخيص وقابل للتوسع.",
+    "use": "scalable = يقدر يكبر بدون مشاكل.",
+    "ex2": "They built a scalable system for schools.",
+    "ex2_ar": "هما بنوا نظام قابل للتوسع للمدارس.",
+    "rel": "expandable (قابل للتوسع) · flexible (مرن)",
+    "ant": "limited (محدود)"
+   },
+   {
+    "w": "digital",
+    "ipa": "/ˈdɪdʒɪtl/",
+    "pron": "دِجِتَل",
+    "pos": "adjective",
+    "ar": "رقمي",
+    "ex": "Digital tools changed the classroom.",
+    "ex_ar": "الأدوات الرقمية غيرت الفصل.",
+    "use": "digital = رقمي. digitalise = يحول لرقمي.",
+    "ex2": "The library moved to a digital system.",
+    "ex2_ar": "المكتبة انتقلت لنظام رقمي.",
+    "rel": "electronic (إلكتروني) · online (أونلاين)",
+    "ant": "analogue (تناظري)"
+   },
+   {
+    "w": "data",
+    "ipa": "/ˈdeɪtə/",
+    "pron": "ديتَ",
+    "pos": "noun",
+    "ar": "بيانات",
+    "ex": "The data shows a clear pattern.",
+    "ex_ar": "البيانات بتوضح نمط واضح.",
+    "use": "data = بيانات (غير معدودة في الاستخدام الحديث).",
+    "ex2": "They collect data from every device.",
+    "ex2_ar": "هما بيجمعوا بيانات من كل جهاز.",
+    "rel": "information (معلومات) · figures (أرقام)"
+   },
+   {
+    "w": "test",
+    "ipa": "/test/",
+    "pron": "تيست",
+    "pos": "noun / verb",
+    "ar": "اختبار / يختبر",
+    "ex": "Every unit goes through a test.",
+    "ex_ar": "كل وحدة بتعدي على اختبار.",
+    "use": "test = اختبار، والفعل يختبر.",
+    "ex2": "They tested the device in the desert.",
+    "ex2_ar": "هما اختبروا الجهاز في الصحرا.",
+    "rel": "check (فحص) · trial (تجربة)"
+   },
+   {
+    "w": "innovative",
+    "ipa": "/ˈɪnəveɪtɪv/",
+    "pron": "إنُوفِيتِف",
+    "pos": "adjective",
+    "ar": "مبتكر",
+    "ex": "Their approach is genuinely innovative.",
+    "ex_ar": "طريقتهم مبتكرة فعلاً.",
+    "use": "innovative = جديد ومبتكر.",
+    "ex2": "An innovative design saved half the cost.",
+    "ex2_ar": "تصميم مبتكر وفر نص التكلفة.",
+    "rel": "original (أصيل) · inventive (خلاق)",
+    "ant": "conventional (تقليدي)"
+   },
+   {
+    "w": "field",
+    "ipa": "/fiːld/",
+    "pron": "فيلد",
+    "pos": "noun",
+    "ar": "مجال",
+    "ex": "She is a leader in her field.",
+    "ex_ar": "هي رائدة في مجالها.",
+    "use": "field = مجال عمل أو دراسة، أو حقل.",
+    "ex2": "The field of robotics is growing fast.",
+    "ex2_ar": "مجال الروبوتات بينمو بسرعة.",
+    "rel": "area (مجال) · domain (نطاق)"
+   },
+   {
+    "w": "gadget",
+    "ipa": "/ˈɡædʒɪt/",
+    "pron": "جادجِت",
+    "pos": "noun",
+    "ar": "أداة صغيرة",
+    "ex": "The kitchen is full of clever gadgets.",
+    "ex_ar": "المطبخ مليان أدوات صغيرة ذكية.",
+    "use": "gadget = جهاز صغير عملي.",
+    "ex2": "He bought a gadget that measures sleep.",
+    "ex2_ar": "هو اشترى أداة بتقيس النوم.",
+    "rel": "device (جهاز) · tool (أداة)"
+   }
+  ],
+  "grammar": {
+   "title": "Mixed conditionals",
+   "ar": "الـ mixed conditional بيخلط بين زمنين: شرط في الماضي ونتيجة في الحاضر، أو شرط في الحاضر ونتيجة في الماضي. النوع الأول: If I had studied engineering, I would be an engineer now = لو كنت درست هندسة كنت مهندس دلوقتي. النوع الثاني: If she were more organised, she would have finished the prototype = لو كانت أكتر تنظيمًا كانت خلصت النموذج. الفكرة: جزء had + تصريف تالت، والجزء التاني either would + مصدر (للحاضر) أو would have + تصريف تالت (للماضي).",
+   "examples": [
+    [
+     "If they had funded the research, the device would be on sale now.",
+     "لو كانوا مولوا البحث، الجهاز كان اتباع دلوقتي."
+    ],
+    [
+     "If I were the manager, I would have approved the prototype.",
+     "لو كنت المدير، كنت وافقت على النموذج الأولي."
+    ],
+    [
+     "If she had taken the patent, she would be rich today.",
+     "لو كانت أخدت براءة الاختراع، كانت غنية النهاردة."
+    ],
+    [
+     "If the software were better, we would have launched in June.",
+     "لو البرنامج كان أحسن، كنا أطلقنا في يونيو."
+    ],
+    [
+     "If he had learned programming, he would work in this field now.",
+     "لو كان اتعلم برمجة، كان بيشتغل في المجال ده دلوقتي."
+    ],
+    [
+     "If the algorithm were more accurate, they would not have lost the client.",
+     "لو الخوارزمية كانت أدق، مكانوش خسروا العميل."
+    ]
+   ],
+   "mistakes": [
+    [
+     "If I had studied, I would be an engineer. (ok) / If I had studied, I will be an engineer.",
+     "If I had studied, I would be an engineer.",
+     "النتيجة في الحاضر بـ would + مصدر."
+    ],
+    [
+     "If she was more organised, she would have finished.",
+     "If she were more organised, she would have finished.",
+     "في الحالة الافتراضية بنستخدم were."
+    ],
+    [
+     "If they had funded it, the device would have be on sale now.",
+     "If they had funded it, the device would be on sale now.",
+     "نتيجة في الحاضر: would + مصدر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Did the team get funding for the sensor?",
+    "ar": "الفريق أخد تمويل للحساس؟"
+   },
+   {
+    "spk": "B",
+    "text": "No. If they had got funding, the prototype would be ready now.",
+    "ar": "لأ. لو كانوا أخدوا تمويل، النموذج الأولي كان بقى جاهز دلوقتي."
+   },
+   {
+    "spk": "A",
+    "text": "What about the patent?",
+    "ar": "وبراءة الاختراع؟"
+   },
+   {
+    "spk": "B",
+    "text": "They filed it late. If they had filed earlier, they would be safer today.",
+    "ar": "قدموها متأخر. لو كانوا قدموا بدري، كانوا أكتر أمانًا النهاردة."
+   },
+   {
+    "spk": "A",
+    "text": "Is the technology scalable?",
+    "ar": "التكنولوجيا قابلة للتوسع؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is, but the hardware is nearly obsolete.",
+    "ar": "أيوه، بس العتاد شبه قديم."
+   },
+   {
+    "spk": "A",
+    "text": "And the algorithm? Any breakthrough?",
+    "ar": "والخوارزمية؟ فيه اختراق؟"
+   },
+   {
+    "spk": "B",
+    "text": "If the algorithm were faster, we would have won the contract in March.",
+    "ar": "لو كانت الخوارزمية أسرع، كنا كسبنا العقد في مارس."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "If they had funded the research, the device ___ on sale now.",
+    "options": [
+     "would be",
+     "would have been",
+     "will be",
+     "is"
+    ],
+    "answer": 0,
+    "why": "شرط ماضي + نتيجة حاضر: would + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "If I ___ the manager, I would have approved it.",
+    "options": [
+     "were",
+     "was being",
+     "had been being",
+     "am"
+    ],
+    "answer": 0,
+    "why": "were في الحالة الافتراضية."
+   },
+   {
+    "type": "mcq",
+    "q": "If she had taken the patent, she ___ rich today.",
+    "options": [
+     "would be",
+     "would have be",
+     "will be",
+     "is"
+    ],
+    "answer": 0,
+    "why": "نتيجة في الحاضر: would + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a first working version of a product\"?",
+    "options": [
+     "prototype",
+     "patent",
+     "sensor",
+     "field"
+    ],
+    "answer": 0,
+    "why": "prototype = نموذج أولي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"out of date and no longer useful\"?",
+    "options": [
+     "obsolete",
+     "scalable",
+     "feasible",
+     "efficient"
+    ],
+    "answer": 0,
+    "why": "obsolete = قديم."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"prototype\" mean?",
+    "options": [
+     "أتمتة",
+     "نموذج أولي",
+     "يطلق / إطلاق",
+     "براءة اختراع"
+    ],
+    "answer": 1,
+    "why": "prototype = نموذج أولي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"upgrade\" mean?",
+    "options": [
+     "حساس",
+     "كفاءة",
+     "خلاق / مبتكر",
+     "ترقية"
+    ],
+    "answer": 3,
+    "why": "upgrade = ترقية"
+   },
+   {
+    "type": "fill",
+    "q": "They filed a ___ for the design.",
+    "answers": [
+     "patent"
+    ],
+    "why": "الكلمة المناسبة هنا: patent (براءة اختراع)"
+   },
+   {
+    "type": "fill",
+    "q": "That software became ___ in two years.",
+    "answers": [
+     "obsolete"
+    ],
+    "why": "الكلمة المناسبة هنا: obsolete (عفا عليه الزمن)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ shows a clear pattern.",
+    "answers": [
+     "data"
+    ],
+    "why": "الكلمة المناسبة هنا: data (بيانات)"
+   },
+   {
+    "type": "fill",
+    "q": "The kitchen is full of clever ___.",
+    "answers": [
+     "gadgets"
+    ],
+    "why": "الكلمة المناسبة هنا: gadget (أداة صغيرة)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"innovation\" mean?",
+    "options": [
+     "ابتكار",
+     "براءة اختراع",
+     "كفاءة",
+     "جهاز"
+    ],
+    "answer": 0,
+    "why": "innovation = ابتكار"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"launch\" mean?",
+    "options": [
+     "يطلق / إطلاق",
+     "جهاز",
+     "كفاءة",
+     "بيانات"
+    ],
+    "answer": 0,
+    "why": "launch = يطلق / إطلاق"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"obsolete\" mean?",
+    "options": [
+     "أداة صغيرة",
+     "عفا عليه الزمن",
+     "كفاءة",
+     "بيانات"
+    ],
+    "answer": 1,
+    "why": "obsolete = عفا عليه الزمن"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"inventive\" mean?",
+    "options": [
+     "خلاق / مبتكر",
+     "أداة صغيرة",
+     "بيانات",
+     "براءة اختراع"
+    ],
+    "answer": 0,
+    "why": "inventive = خلاق / مبتكر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"test\" mean?",
+    "options": [
+     "اختبار / يختبر",
+     "براءة اختراع",
+     "جهاز",
+     "أداة صغيرة"
+    ],
+    "answer": 0,
+    "why": "test = اختبار / يختبر"
+   }
+  ],
+  "rev": 2026120156
+ },
+ {
+  "id": "en-b2-u14-l2",
+  "lang": "en",
+  "level": "B2",
+  "unit": 14,
+  "unit_title": "Technology and innovation",
+  "order": 2,
+  "title": "Digital life and devices: passive gerunds and infinitives",
+  "goal": "Talk about apps, accounts and online safety, and use passive gerunds and infinitives.",
+  "explain_ar": "الدرس ده عن الحياة الرقمية والأجهزة: platform, subscription, download, upload, browser, password, encryption, privacy, notifications, bandwidth, glitch, malware, hacker, backup, update, interface, feature, streaming, account, verify, log in, sign up, sync, user-friendly, connectivity, digital footprint, offline, access, screenshot. وفي القواعد: passive gerunds وinfinitives (being done / to be done / having been done).",
+  "vocab": [
+   {
+    "w": "download",
+    "ipa": "/ˈdaʊnləʊd/",
+    "pron": "داون لُود",
+    "pos": "noun / verb",
+    "ar": "تحميل / ينزل",
+    "ex": "The download took four minutes.",
+    "ex_ar": "التحميل أخد أربع دقايق.",
+    "use": "download = ينزل ملف. upload = يرفع.",
+    "ex2": "He downloaded the update overnight.",
+    "ex2_ar": "هو نزّل التحديث بالليل.",
+    "rel": "transfer (نقل) · save (يحفظ)",
+    "ant": "upload (رفع)"
+   },
+   {
+    "w": "upload",
+    "ipa": "/ˈʌpləʊd/",
+    "pron": "أب لُود",
+    "pos": "noun / verb",
+    "ar": "رفع / يرفع",
+    "ex": "Upload the photos to the folder.",
+    "ex_ar": "ارفع الصور على الفولدر.",
+    "use": "upload = يرفع ملف للإنترنت.",
+    "ex2": "The upload failed twice.",
+    "ex2_ar": "الرفع فشل مرتين.",
+    "rel": "send (يبعت) · post (ينشر)",
+    "ant": "download (تحميل)"
+   },
+   {
+    "w": "password",
+    "ipa": "/ˈpɑːswɜːd/",
+    "pron": "باس وُورد",
+    "pos": "noun",
+    "ar": "كلمة سر",
+    "ex": "Use a different password for every account.",
+    "ex_ar": "استخدم كلمة سر مختلفة لكل حساب.",
+    "use": "password = كلمة السر.",
+    "ex2": "He changed his password after the warning.",
+    "ex2_ar": "هو غيّر كلمة سره بعد التحذير.",
+    "rel": "passcode (رمز) · PIN (رقم سري)"
+   },
+   {
+    "w": "encryption",
+    "ipa": "/ɪnˈkrɪpʃn/",
+    "pron": "إنكرِبشَن",
+    "pos": "noun",
+    "ar": "تشفير",
+    "ex": "Encryption keeps the messages private.",
+    "ex_ar": "التشفير بيخلي الرسايل خاصة.",
+    "use": "encryption = تشفير. encrypt = يشفر.",
+    "ex2": "The app uses end-to-end encryption.",
+    "ex2_ar": "التطبيق بيستخدم تشفير كامل.",
+    "rel": "security (أمان) · coding (ترميز)",
+    "ant": "decryption (فك تشفير)"
+   },
+   {
+    "w": "privacy",
+    "ipa": "/ˈprɪvəsi/",
+    "pron": "برِڤَسي",
+    "pos": "noun",
+    "ar": "خصوصية",
+    "ex": "Privacy settings are easy to change.",
+    "ex_ar": "إعدادات الخصوصية سهلة التغيير.",
+    "use": "privacy = خصوصية. private = خاص.",
+    "ex2": "Users worry about their privacy.",
+    "ex2_ar": "المستخدمين قلقانين على خصوصيتهم.",
+    "rel": "confidentiality (سرية) · secrecy (سرية)",
+    "ant": "exposure (كشف)"
+   },
+   {
+    "w": "notifications",
+    "ipa": "/ˌnəʊtɪfɪˈkeɪʃnz/",
+    "pron": "نُوتِفِكِيشَنز",
+    "pos": "noun",
+    "ar": "إشعارات",
+    "ex": "Turn off notifications while you study.",
+    "ex_ar": "اقفل الإشعارات وانت بتدرس.",
+    "use": "notification = إشعار. notify = يبلغ.",
+    "ex2": "The app sends three notifications a day.",
+    "ex2_ar": "التطبيق بيبعت تلات إشعارات في اليوم.",
+    "rel": "alerts (تنبيهات) · messages (رسائل)"
+   },
+   {
+    "w": "bandwidth",
+    "ipa": "/ˈbændwɪdθ/",
+    "pron": "باند وِدث",
+    "pos": "noun",
+    "ar": "سعة الشبكة",
+    "ex": "Video calls need more bandwidth.",
+    "ex_ar": "مكالمات الفيديو محتاجة سعة أكبر.",
+    "use": "bandwidth = سعة نقل البيانات، أو وقت وطاقة.",
+    "ex2": "The office has enough bandwidth for everyone.",
+    "ex2_ar": "المكتب عنده سعة كفاية للكل.",
+    "rel": "capacity (سعة) · speed (سرعة)"
+   },
+   {
+    "w": "glitch",
+    "ipa": "/ɡlɪtʃ/",
+    "pron": "جلِتش",
+    "pos": "noun",
+    "ar": "خلل مؤقت",
+    "ex": "A glitch deleted the last message.",
+    "ex_ar": "خلل مؤقت مسح آخر رسالة.",
+    "use": "glitch = خلل صغير مؤقت في النظام.",
+    "ex2": "The app had a glitch after the update.",
+    "ex2_ar": "التطبيق كان فيه خلل بعد التحديث.",
+    "rel": "bug (خطأ) · fault (عيب)"
+   },
+   {
+    "w": "malware",
+    "ipa": "/ˈmælweə/",
+    "pron": "مال وير",
+    "pos": "noun",
+    "ar": "برمجيات خبيثة",
+    "ex": "Malware was found in the download.",
+    "ex_ar": "برمجيات خبيثة اتلقت في التحميل.",
+    "use": "malware = برامج ضارة.",
+    "ex2": "Malware can steal passwords.",
+    "ex2_ar": "البرمجيات الخبيثة بتسرق كلمات السر.",
+    "rel": "virus (فيروس) · spyware (برامج تجسس)"
+   },
+   {
+    "w": "hacker",
+    "ipa": "/ˈhækə/",
+    "pron": "هاكَر",
+    "pos": "noun",
+    "ar": "مخترق",
+    "ex": "A hacker tried to access the accounts.",
+    "ex_ar": "مخترق حاول يدخل على الحسابات.",
+    "use": "hacker = مخترق. hack = يخترق.",
+    "ex2": "Hackers target weak passwords.",
+    "ex2_ar": "المخترقين بيستهدفوا كلمات السر الضعيفة.",
+    "rel": "intruder (متسلل) · attacker (مهاجم)"
+   },
+   {
+    "w": "backup",
+    "ipa": "/ˈbækʌp/",
+    "pron": "باك آب",
+    "pos": "noun",
+    "ar": "نسخة احتياطية",
+    "ex": "Keep a backup on a second drive.",
+    "ex_ar": "خلي نسخة احتياطية على درايف تاني.",
+    "use": "backup = نسخة احتياطية.",
+    "ex2": "The backup saved all the photos.",
+    "ex2_ar": "النسخة الاحتياطية نجّت كل الصور.",
+    "rel": "copy (نسخة) · reserve (احتياطي)"
+   },
+   {
+    "w": "update",
+    "ipa": "/ˌʌpˈdeɪt/",
+    "pron": "أب ديت",
+    "pos": "noun / verb",
+    "ar": "تحديث",
+    "ex": "The update fixed three bugs.",
+    "ex_ar": "التحديث صلّح تلات أخطاء.",
+    "use": "update = تحديث، والفعل يحدّث.",
+    "ex2": "They update the app every month.",
+    "ex2_ar": "هما بيحدثوا التطبيق كل شهر.",
+    "rel": "upgrade (ترقية) · patch (رقعة)"
+   },
+   {
+    "w": "streaming",
+    "ipa": "/ˈstriːmɪŋ/",
+    "pron": "سترِيمِنغ",
+    "pos": "noun",
+    "ar": "بث مباشر",
+    "ex": "Streaming uses a lot of data.",
+    "ex_ar": "البث بيستهلك بيانات كتير.",
+    "use": "streaming = بث فيديو أو صوت. stream = يبث.",
+    "ex2": "Streaming replaced DVDs quickly.",
+    "ex2_ar": "البث حل محل الأقراص بسرعة.",
+    "rel": "broadcasting (بث) · playback (تشغيل)"
+   },
+   {
+    "w": "log in",
+    "ipa": "/lɒɡ ɪn/",
+    "pron": "لوج إن",
+    "pos": "phrase",
+    "ar": "يسجل الدخول",
+    "ex": "Log in with your email address.",
+    "ex_ar": "سجل الدخول ببريدك.",
+    "use": "log in = يسجل الدخول. log out = يخرج.",
+    "ex2": "She could not log in after the update.",
+    "ex2_ar": "هي مقدرتش تدخل بعد التحديث.",
+    "rel": "sign in (يدخل) · access (يدخل)",
+    "ant": "log out (يخرج)"
+   },
+   {
+    "w": "sync",
+    "ipa": "/sɪŋk/",
+    "pron": "سينك",
+    "pos": "verb / noun",
+    "ar": "يزامن",
+    "ex": "The app syncs your notes automatically.",
+    "ex_ar": "التطبيق بيزامن ملاحظاتك تلقائيًا.",
+    "use": "sync = مزامنة بين أجهزة.",
+    "ex2": "The files did not sync overnight.",
+    "ex2_ar": "الملفات ماتزامنتش بالليل.",
+    "rel": "synchronise (يزامن) · update (يحدث)",
+    "ant": "desync (يفقد التزامن)"
+   },
+   {
+    "w": "user-friendly",
+    "ipa": "/ˌjuːzə ˈfrendli/",
+    "pron": "يُوزَر فرِندلي",
+    "pos": "adjective",
+    "ar": "سهل الاستخدام",
+    "ex": "The new version is more user-friendly.",
+    "ex_ar": "النسخة الجديدة أسهل في الاستخدام.",
+    "use": "user-friendly = سهل للمستخدم.",
+    "ex2": "A user-friendly design reduced complaints.",
+    "ex2_ar": "تصميم سهل الاستخدام قلل الشكاوى.",
+    "rel": "intuitive (بديهي) · simple (بسيط)",
+    "ant": "complicated (معقد)"
+   },
+   {
+    "w": "connectivity",
+    "ipa": "/kəˌnekˈtɪvəti/",
+    "pron": "كُنِكتِڤِتي",
+    "pos": "noun",
+    "ar": "اتصال بالشبكة",
+    "ex": "Connectivity is poor in the village.",
+    "ex_ar": "الاتصال ضعيف في القرية.",
+    "use": "connectivity = القدرة على الاتصال بالشبكة.",
+    "ex2": "They improved connectivity in schools.",
+    "ex2_ar": "هما حسّنوا الاتصال في المدارس.",
+    "rel": "connection (اتصال) · coverage (تغطية)",
+    "ant": "disconnection (انقطاع)"
+   },
+   {
+    "w": "digital footprint",
+    "ipa": "/ˈdɪdʒɪtl ˈfʊtprɪnt/",
+    "pron": "دِجِتَل فُوتبرِنت",
+    "pos": "noun",
+    "ar": "الأثر الرقمي",
+    "ex": "Your digital footprint lasts for years.",
+    "ex_ar": "أثرك الرقمي بيفضل سنين.",
+    "use": "digital footprint = كل حاجة سبتها أونلاين.",
+    "ex2": "Employers check your digital footprint.",
+    "ex2_ar": "أصحاب العمل بيراجعوا أثرك الرقمي.",
+    "rel": "trace (أثر) · history (سجل)"
+   },
+   {
+    "w": "offline",
+    "ipa": "/ˌɒfˈlaɪn/",
+    "pron": "أُوفلاين",
+    "pos": "adjective / adverb",
+    "ar": "بدون اتصال",
+    "ex": "Notes work offline and sync later.",
+    "ex_ar": "الملاحظات بتشتغل بدون اتصال وتتزامن بعدين.",
+    "use": "offline = بدون إنترنت. عكسها online.",
+    "ex2": "The video is available offline.",
+    "ex2_ar": "الفيديو متاح بدون اتصال.",
+    "rel": "disconnected (غير متصل) · local (محلي)",
+    "ant": "online (متصل)"
+   },
+   {
+    "w": "screenshot",
+    "ipa": "/ˈskriːnʃɒt/",
+    "pron": "سكرين شُوت",
+    "pos": "noun",
+    "ar": "لقطة شاشة",
+    "ex": "Send a screenshot of the error.",
+    "ex_ar": "ابعت لقطة شاشة للخطأ.",
+    "use": "screenshot = صورة للشاشة.",
+    "ex2": "He took a screenshot before deleting it.",
+    "ex2_ar": "هو أخد لقطة شاشة قبل ما يمسحه.",
+    "rel": "image (صورة) · capture (التقاط)"
+   }
+  ],
+  "grammar": {
+   "title": "Passive gerunds and infinitives",
+   "ar": "بنستخدم being + تصريف تالت بعد حروف الجر وبعض الأفعال: I don't like being interrupted. وبعد أفعال زي avoid, remember, mind: She avoids being seen online. وبنستخدم to be + تصريف تالت بعد أفعال زي expect, want, need, hope: The app needs to be updated. وperfect passive: having been + تصريف تالت: Having been warned, he changed his password.",
+   "examples": [
+    [
+     "I hate being interrupted during a call.",
+     "أنا بكره إني أتقاطع في المكالمة."
+    ],
+    [
+     "The app needs to be updated before Friday.",
+     "التطبيق محتاج يتحدث قبل الجمعة."
+    ],
+    [
+     "She avoids being tracked by advertisers.",
+     "هي بتتجنب إن المعلنين يتتبعوها."
+    ],
+    [
+     "Nobody likes being asked for a password twice.",
+     "محدش بيحب إنه يتطلب منه كلمة السر مرتين."
+    ],
+    [
+     "The data must be encrypted before being stored.",
+     "البيانات لازم تتشفر قبل ما تتخزن."
+    ],
+    [
+     "Having been hacked once, he now uses two-step verification.",
+     "بعد ما اتهكر مرة، بقى بيستخدم تحقق بخطوتين."
+    ]
+   ],
+   "mistakes": [
+    [
+     "The app needs to update before Friday.",
+     "The app needs to be updated before Friday.",
+     "لما الحاجة هي اللي بتتحدث: to be + تصريف تالت."
+    ],
+    [
+     "I don't like to be interrupt.",
+     "I don't like being interrupted.",
+     "being + تصريف تالت."
+    ],
+    [
+     "She avoids to be seen online.",
+     "She avoids being seen online.",
+     "avoid + ing (being)."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The platform keeps logging me out.",
+    "ar": "المنصة بتخرجني من الحساب كل شوية."
+   },
+   {
+    "spk": "B",
+    "text": "It probably needs to be updated. Did you install the last update?",
+    "ar": "أكيد محتاج يتحدث. نصبت آخر تحديث؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, but I hate being asked for my password every time.",
+    "ar": "أيوه، بس بكره إنهم يطلبوا كلمة السر كل مرة."
+   },
+   {
+    "spk": "B",
+    "text": "Turn on two-step verification and you will not mind being checked once.",
+    "ar": "شغّل التحقق بخطوتين وهتبقى مش مشكلة إنك تتحقق مرة."
+   },
+   {
+    "spk": "A",
+    "text": "Is my data encrypted when it is uploaded?",
+    "ar": "بياناتي بتتشفر وهي بتترفع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. Nothing should be stored before being encrypted.",
+    "ar": "أيوه. مفيش حاجة المفروض تتخزن قبل ما تتشفر."
+   },
+   {
+    "spk": "A",
+    "text": "And my privacy settings? They reset after the glitch.",
+    "ar": "وإعدادات الخصوصية؟ رجعت لوضعها بعد الخلل."
+   },
+   {
+    "spk": "B",
+    "text": "They need to be set again, and then your account will sync fine offline.",
+    "ar": "لازم تتظبط تاني، وبعدها حسابك هيتزامن كويس بدون اتصال."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I hate ___ during a call.",
+    "options": [
+     "being interrupted",
+     "to be interrupt",
+     "be interrupted",
+     "interrupting"
+    ],
+    "answer": 0,
+    "why": "being + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "The app needs ___ before Friday.",
+    "options": [
+     "to be updated",
+     "to update",
+     "updating it",
+     "be updated"
+    ],
+    "answer": 0,
+    "why": "needs to be + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "The data must be encrypted before ___ stored.",
+    "options": [
+     "being",
+     "be",
+     "to be",
+     "been"
+    ],
+    "answer": 0,
+    "why": "before + being + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a small temporary fault in software\"?",
+    "options": [
+     "glitch",
+     "backup",
+     "bandwidth",
+     "interface"
+    ],
+    "answer": 0,
+    "why": "glitch = خلل مؤقت."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a copy of data kept in case of loss\"?",
+    "options": [
+     "backup",
+     "update",
+     "upload",
+     "access"
+    ],
+    "answer": 0,
+    "why": "backup = نسخة احتياطية."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"password\" mean?",
+    "options": [
+     "إشعارات",
+     "كلمة سر",
+     "خصوصية",
+     "تشفير"
+    ],
+    "answer": 1,
+    "why": "password = كلمة سر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"hacker\" mean?",
+    "options": [
+     "نسخة احتياطية",
+     "تحديث",
+     "بث مباشر",
+     "مخترق"
+    ],
+    "answer": 3,
+    "why": "hacker = مخترق"
+   },
+   {
+    "type": "fill",
+    "q": "___ settings are easy to change.",
+    "answers": [
+     "Privacy"
+    ],
+    "why": "الكلمة المناسبة هنا: privacy (خصوصية)"
+   },
+   {
+    "type": "fill",
+    "q": "Keep a ___ on a second drive.",
+    "answers": [
+     "backup"
+    ],
+    "why": "الكلمة المناسبة هنا: backup (نسخة احتياطية)"
+   },
+   {
+    "type": "fill",
+    "q": "___ is poor in the village.",
+    "answers": [
+     "Connectivity"
+    ],
+    "why": "الكلمة المناسبة هنا: connectivity (اتصال بالشبكة)"
+   },
+   {
+    "type": "fill",
+    "q": "Send a ___ of the error.",
+    "answers": [
+     "screenshot"
+    ],
+    "why": "الكلمة المناسبة هنا: screenshot (لقطة شاشة)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"upload\" mean?",
+    "options": [
+     "بث مباشر",
+     "برمجيات خبيثة",
+     "خصوصية",
+     "رفع / يرفع"
+    ],
+    "answer": 3,
+    "why": "upload = رفع / يرفع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"notifications\" mean?",
+    "options": [
+     "اتصال بالشبكة",
+     "بث مباشر",
+     "برمجيات خبيثة",
+     "إشعارات"
+    ],
+    "answer": 3,
+    "why": "notifications = إشعارات"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"hacker\" mean?",
+    "options": [
+     "بث مباشر",
+     "تحميل / ينزل",
+     "اتصال بالشبكة",
+     "مخترق"
+    ],
+    "answer": 3,
+    "why": "hacker = مخترق"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"log in\" mean?",
+    "options": [
+     "تحميل / ينزل",
+     "خصوصية",
+     "يسجل الدخول",
+     "اتصال بالشبكة"
+    ],
+    "answer": 2,
+    "why": "log in = يسجل الدخول"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"digital footprint\" mean?",
+    "options": [
+     "برمجيات خبيثة",
+     "خصوصية",
+     "الأثر الرقمي",
+     "تحميل / ينزل"
+    ],
+    "answer": 2,
+    "why": "digital footprint = الأثر الرقمي"
+   }
+  ],
+  "rev": 2026120156
+ },
+ {
+  "id": "en-b2-u14-l3",
+  "lang": "en",
+  "level": "B2",
+  "unit": 14,
+  "unit_title": "Technology and innovation",
+  "order": 3,
+  "title": "Automation and the future of work: inversion",
+  "goal": "Discuss automation and its effects on work, and use inverted word order for emphasis.",
+  "explain_ar": "الدرس ده عن الأتمتة ومستقبل الشغل: robot, artificial intelligence, machine learning, chatbot, drone, self-driving, cybercrime, workforce, displacement, reskill, upskill, unemployment, gig economy, repetitive, manual, precision, output, capacity, malfunction, maintenance, technician, override, ethical, regulation, dependency, monitor, deploy, labour, skill gap, productivity gain. وفي القواعد: القلب (inversion) بعد الظروف السلبية زي Rarely وNot only وUnder no circumstances وOnly after.",
+  "vocab": [
+   {
+    "w": "robot",
+    "ipa": "/ˈrəʊbɒt/",
+    "pron": "رُوبُوت",
+    "pos": "noun",
+    "ar": "روبوت",
+    "ex": "A robot moves the boxes in the warehouse.",
+    "ex_ar": "روبوت بينقل الصناديق في المخزن.",
+    "use": "robot = إنسان آلي. robotics = علم الروبوتات.",
+    "ex2": "Robots now pick fruit in some farms.",
+    "ex2_ar": "الروبوتات بقت تجمع الفاكهة في مزارع.",
+    "rel": "machine (آلة) · automaton (آلة ذاتية)"
+   },
+   {
+    "w": "artificial intelligence",
+    "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+    "pron": "آتِفِشَل إنتِلِجِنس",
+    "pos": "noun",
+    "ar": "الذكاء الاصطناعي",
+    "ex": "Artificial intelligence helps doctors read scans.",
+    "ex_ar": "الذكاء الاصطناعي بيساعد الدكاترة يقرأوا الأشعة.",
+    "use": "artificial intelligence = ذكاء اصطناعي (AI).",
+    "ex2": "Artificial intelligence is used in translation.",
+    "ex2_ar": "الذكاء الاصطناعي مستخدم في الترجمة.",
+    "rel": "AI (ذكاء اصطناعي) · machine learning (تعلم آلي)"
+   },
+   {
+    "w": "machine learning",
+    "ipa": "/məˈʃiːn ˈlɜːnɪŋ/",
+    "pron": "مَشِين ليرنِنغ",
+    "pos": "noun",
+    "ar": "التعلم الآلي",
+    "ex": "Machine learning improves with more data.",
+    "ex_ar": "التعلم الآلي بيتحسن ببيانات أكتر.",
+    "use": "machine learning = فرع من الذكاء الاصطناعي بيتعلم من البيانات.",
+    "ex2": "Machine learning predicts traffic jams.",
+    "ex2_ar": "التعلم الآلي بيتوقع زحمة المرور.",
+    "rel": "AI (ذكاء اصطناعي) · modelling (نمذجة)"
+   },
+   {
+    "w": "chatbot",
+    "ipa": "/ˈtʃætbɒt/",
+    "pron": "تشات بُوت",
+    "pos": "noun",
+    "ar": "روبوت محادثة",
+    "ex": "The chatbot answers simple questions.",
+    "ex_ar": "روبوت المحادثة بيجاوب على أسئلة بسيطة.",
+    "use": "chatbot = برنامج بيرد على العملاء تلقائيًا.",
+    "ex2": "A chatbot handled half the messages.",
+    "ex2_ar": "روبوت محادثة تعامل مع نص الرسايل.",
+    "rel": "assistant (مساعد) · bot (بوت)"
+   },
+   {
+    "w": "drone",
+    "ipa": "/drəʊn/",
+    "pron": "درُون",
+    "pos": "noun",
+    "ar": "طائرة بدون طيار",
+    "ex": "A drone delivered the medicine.",
+    "ex_ar": "طائرة بدون طيار وصلت الدوا.",
+    "use": "drone = طائرة مسيّرة.",
+    "ex2": "Drones check the power lines.",
+    "ex2_ar": "الطائرات المسيّرة بتفحص خطوط الكهربا.",
+    "rel": "aircraft (طائرة) · UAV (طائرة مسيّرة)"
+   },
+   {
+    "w": "self-driving",
+    "ipa": "/ˌself ˈdraɪvɪŋ/",
+    "pron": "سِلف درايفِنغ",
+    "pos": "adjective",
+    "ar": "ذاتي القيادة",
+    "ex": "Self-driving cars still make mistakes.",
+    "ex_ar": "العربيات ذاتية القيادة لسه بتغلط.",
+    "use": "self-driving = بيقود نفسه.",
+    "ex2": "Self-driving trucks are being tested.",
+    "ex2_ar": "الشاحنات ذاتية القيادة بتتجرب.",
+    "rel": "automatic (تلقائي) · driverless (بدون سائق)",
+    "ant": "manual (يدوي)"
+   },
+   {
+    "w": "cybercrime",
+    "ipa": "/ˈsaɪbəkraɪm/",
+    "pron": "سايبَر كرايم",
+    "pos": "noun",
+    "ar": "جريمة إلكترونية",
+    "ex": "Cybercrime costs companies billions.",
+    "ex_ar": "الجرائم الإلكترونية بتكلف الشركات مليارات.",
+    "use": "cybercrime = جرائم الإنترنت.",
+    "ex2": "Police created a cybercrime unit.",
+    "ex2_ar": "الشرطة عملت وحدة جرائم إلكترونية.",
+    "rel": "fraud (نصب) · hacking (اختراق)"
+   },
+   {
+    "w": "displacement",
+    "ipa": "/dɪsˈpleɪsmənt/",
+    "pron": "دِسبلِيسمَنت",
+    "pos": "noun",
+    "ar": "إزاحة / فقدان وظائف",
+    "ex": "Automation caused displacement in the sector.",
+    "ex_ar": "الأتمتة سببت إزاحة في القطاع.",
+    "use": "displacement = إزاحة الناس من وظايفهم.",
+    "ex2": "The report measures job displacement.",
+    "ex2_ar": "التقرير بيقيس فقدان الوظايف.",
+    "rel": "replacement (إحلال) · removal (إزالة)"
+   },
+   {
+    "w": "reskill",
+    "ipa": "/ˌriːˈskɪl/",
+    "pron": "رِيسكِل",
+    "pos": "verb",
+    "ar": "يعيد التأهيل",
+    "ex": "Workers must reskill every few years.",
+    "ex_ar": "العمال لازم يعيدوا تأهيلهم كل كام سنة.",
+    "use": "reskill = يتعلم مهارات جديدة لوظيفة جديدة.",
+    "ex2": "The company paid for staff to reskill.",
+    "ex2_ar": "الشركة دفعت للموظفين يعيدوا تأهيلهم.",
+    "rel": "retrain (يعيد التدريب) · upskill (يطور مهارات)",
+    "ant": "deskill (يفقد مهارة)"
+   },
+   {
+    "w": "upskill",
+    "ipa": "/ˈʌpskɪl/",
+    "pron": "أب سكِل",
+    "pos": "verb",
+    "ar": "يطوّر مهاراته",
+    "ex": "She upskilled to move into data work.",
+    "ex_ar": "هي طورت مهاراتها تنتقل لشغل البيانات.",
+    "use": "upskill = يزود مهاراته في نفس المجال.",
+    "ex2": "Managers upskill their teams yearly.",
+    "ex2_ar": "المديرين بيطوروا مهارات فرقهم سنويًا.",
+    "rel": "improve (يحسن) · train (يدرب)",
+    "ant": "stagnate (يركد)"
+   },
+   {
+    "w": "gig economy",
+    "ipa": "/ɡɪɡ ɪˈkɒnəmi/",
+    "pron": "جِج إكُونَمي",
+    "pos": "noun",
+    "ar": "اقتصاد العمل الحر",
+    "ex": "The gig economy offers flexibility but no security.",
+    "ex_ar": "اقتصاد العمل الحر بيدي مرونة بس بدون أمان.",
+    "use": "gig economy = شغل مؤقت ومستقل كتير.",
+    "ex2": "Drivers are central to the gig economy.",
+    "ex2_ar": "السواقين أساسيين في اقتصاد العمل الحر.",
+    "rel": "freelance work (عمل حر) · contract work (عمل بعقد)"
+   },
+   {
+    "w": "repetitive",
+    "ipa": "/rɪˈpetətɪv/",
+    "pron": "رِبِتَتِف",
+    "pos": "adjective",
+    "ar": "متكرر / روتيني",
+    "ex": "Robots do the repetitive tasks now.",
+    "ex_ar": "الروبوتات بتعمل المهام المتكررة دلوقتي.",
+    "use": "repetitive = متكرر وممل.",
+    "ex2": "Repetitive work causes injuries.",
+    "ex2_ar": "الشغل المتكرر بيسبب إصابات.",
+    "rel": "routine (روتيني) · monotonous (ممل)",
+    "ant": "varied (متنوع)"
+   },
+   {
+    "w": "manual",
+    "ipa": "/ˈmænjuəl/",
+    "pron": "مانيُوَل",
+    "pos": "adjective",
+    "ar": "يدوي",
+    "ex": "Manual work is slower but flexible.",
+    "ex_ar": "الشغل اليدوي أبطأ بس مرن.",
+    "use": "manual = يدوي، أو دليل استخدام.",
+    "ex2": "Read the manual before using the drone.",
+    "ex2_ar": "اقرا الدليل قبل ما تستخدم الطيارة.",
+    "rel": "physical (بدني) · hand-operated (يدوي)",
+    "ant": "automatic (تلقائي)"
+   },
+   {
+    "w": "precision",
+    "ipa": "/prɪˈsɪʒn/",
+    "pron": "برِسِجَن",
+    "pos": "noun",
+    "ar": "دقة",
+    "ex": "The robot works with great precision.",
+    "ex_ar": "الروبوت بيشتغل بدقة عالية.",
+    "use": "precision = دقة عالية. precise = دقيق.",
+    "ex2": "Surgery needs precision and patience.",
+    "ex2_ar": "الجراحة محتاجة دقة وصبر.",
+    "rel": "accuracy (دقة) · exactness (إحكام)",
+    "ant": "roughness (خشونة)"
+   },
+   {
+    "w": "malfunction",
+    "ipa": "/ˌmælˈfʌŋkʃn/",
+    "pron": "مالفَنكشَن",
+    "pos": "noun / verb",
+    "ar": "خلل في التشغيل",
+    "ex": "A malfunction stopped the production line.",
+    "ex_ar": "خلل وقف خط الإنتاج.",
+    "use": "malfunction = عطل في الجهاز.",
+    "ex2": "The drone malfunctioned over the field.",
+    "ex2_ar": "الطيارة المسيّرة عطلت فوق الأرض.",
+    "rel": "failure (فشل) · breakdown (عطل)",
+    "ant": "functioning (عمل)"
+   },
+   {
+    "w": "technician",
+    "ipa": "/tekˈnɪʃn/",
+    "pron": "تِكنِشَن",
+    "pos": "noun",
+    "ar": "فني",
+    "ex": "A technician repaired the sensor.",
+    "ex_ar": "فني صلّح الحساس.",
+    "use": "technician = فني متخصص.",
+    "ex2": "Technicians monitor the machines.",
+    "ex2_ar": "الفنيين بيراقبوا الماكينات.",
+    "rel": "engineer (مهندس) · mechanic (ميكانيكي)"
+   },
+   {
+    "w": "override",
+    "ipa": "/ˌəʊvəˈraɪd/",
+    "pron": "أُوفَرايد",
+    "pos": "verb",
+    "ar": "يتجاوز / يلغي",
+    "ex": "A human can override the automatic decision.",
+    "ex_ar": "الإنسان يقدر يتجاوز القرار التلقائي.",
+    "use": "override = يلغي قرار أو تحكم آلي.",
+    "ex2": "The pilot overrode the system manually.",
+    "ex2_ar": "الطيار تجاوز النظام يدويًا.",
+    "rel": "cancel (يلغي) · overrule (يبطل)",
+    "ant": "accept (يقبل)"
+   },
+   {
+    "w": "regulation",
+    "ipa": "/ˌreɡjuˈleɪʃn/",
+    "pron": "رِجيُولِيشَن",
+    "pos": "noun",
+    "ar": "لائحة / تنظيم",
+    "ex": "New regulations control self-driving cars.",
+    "ex_ar": "لوائح جديدة بتنظم العربيات ذاتية القيادة.",
+    "use": "regulation = لائحة أو تنظيم. regulate = ينظم.",
+    "ex2": "The industry needs clearer regulation.",
+    "ex2_ar": "الصناعة محتاجة تنظيم أوضح.",
+    "rel": "rule (قاعدة) · law (قانون)",
+    "ant": "deregulation (تحرير)"
+   },
+   {
+    "w": "dependency",
+    "ipa": "/dɪˈpendənsi/",
+    "pron": "دِبِندَنسي",
+    "pos": "noun",
+    "ar": "اعتماد / تبعية",
+    "ex": "Dependency on one supplier is risky.",
+    "ex_ar": "الاعتماد على مورد واحد خطر.",
+    "use": "dependency = اعتماد على حاجة. depend = يعتمد.",
+    "ex2": "Our dependency on machines keeps growing.",
+    "ex2_ar": "اعتمادنا على الماكينات بيكبر.",
+    "rel": "reliance (اعتماد) · dependence (تبعية)",
+    "ant": "independence (استقلال)"
+   },
+   {
+    "w": "monitor",
+    "ipa": "/ˈmɒnɪtə/",
+    "pron": "مُونِتَر",
+    "pos": "verb",
+    "ar": "يراقب",
+    "ex": "Sensors monitor the machines all night.",
+    "ex_ar": "الحساسات بتراقب الماكينات الليل كله.",
+    "use": "monitor = يراقب باستمرار.",
+    "ex2": "The team monitors the output hourly.",
+    "ex2_ar": "الفريق بيراقب الناتج كل ساعة.",
+    "rel": "observe (يرصد) · track (يتتبع)"
+   }
+  ],
+  "grammar": {
+   "title": "Inversion after negative adverbials",
+   "ar": "لما نبدأ الجملة بظرف نفي أو تحديد، بنقلب ترتيب الفعل والضمير (زي السؤال): Rarely have I seen such a fast machine. Not only did they cut costs, but they also improved quality. Never before has automation moved this fast. Under no circumstances should you override the system. Only after the test did we deploy it. Hardly had we started when the alarm rang.",
+   "examples": [
+    [
+     "Rarely have I seen such a precise robot.",
+     "نادرًا ما شفت روبوت بالدقة دي."
+    ],
+    [
+     "Not only did automation cut costs, but it also improved safety.",
+     "الأتمتة مش بس قلت التكاليف، لكن كمان حسنت السلامة."
+    ],
+    [
+     "Never before have workers needed to reskill so quickly.",
+     "ولا مرة قبل كده احتاج العمال يعيدوا تأهيلهم بالسرعة دي."
+    ],
+    [
+     "Under no circumstances should you override the safety system.",
+     "تحت أي ظرف مايصحش تتجاوز نظام السلامة."
+    ],
+    [
+     "Only after the trial did they deploy the technology.",
+     "بعد التجربة بس نشروا التكنولوجيا."
+    ],
+    [
+     "Hardly had the shift started when the machine malfunctioned.",
+     "لسه الوردية بدأت لما الماكينة عطلت."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Rarely I have seen such a robot.",
+     "Rarely have I seen such a robot.",
+     "بعد الظرف السلبي بنقلب الترتيب."
+    ],
+    [
+     "Not only they cut costs, but also improved quality.",
+     "Not only did they cut costs, but they also improved quality.",
+     "not only + did + فاعل + مصدر."
+    ],
+    [
+     "Under no circumstances you should override it.",
+     "Under no circumstances should you override it.",
+     "القلب بعد الظرف."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Rarely have I seen a factory change this fast.",
+    "ar": "نادرًا ما شفت مصنع بيتغير بالسرعة دي."
+   },
+   {
+    "spk": "B",
+    "text": "Not only did they deploy robots, but they also reskilled the whole workforce.",
+    "ar": "مش بس نشروا روبوتات، لكن كمان أعادوا تأهيل القوى العاملة كلها."
+   },
+   {
+    "spk": "A",
+    "text": "What about the repetitive tasks?",
+    "ar": "والمهام المتكررة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Robots do them with precision, and output doubled in a year.",
+    "ar": "الروبوتات بتعملها بدقة، والناتج اتضاعف في سنة."
+   },
+   {
+    "spk": "A",
+    "text": "Is the maintenance expensive?",
+    "ar": "الصيانة غالية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Never before has maintenance been so cheap, thanks to sensors.",
+    "ar": "ولا مرة الصيانة كانت رخيصة كده، بفضل الحساسات."
+   },
+   {
+    "spk": "A",
+    "text": "And the ethical side? Under no circumstances should a machine decide alone.",
+    "ar": "والجانب الأخلاقي؟ تحت أي ظرف مايصحش ماكينة تقرر لوحدها."
+   },
+   {
+    "spk": "B",
+    "text": "Agreed. Only after a technician checks the data do we act on it.",
+    "ar": "متفقين. بعد ما الفني يراجع البيانات بس بنتصرف."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Rarely ___ such a precise robot.",
+    "options": [
+     "have I seen",
+     "I have seen",
+     "I saw have",
+     "seen I have"
+    ],
+    "answer": 0,
+    "why": "بعد rarely بنقلب الترتيب."
+   },
+   {
+    "type": "mcq",
+    "q": "Not only ___ costs, but they also improved safety.",
+    "options": [
+     "did they cut",
+     "they cut",
+     "they did cut",
+     "cut they"
+    ],
+    "answer": 0,
+    "why": "not only + did + فاعل + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "Under no circumstances ___ the safety system.",
+    "options": [
+     "should you override",
+     "you should override",
+     "you override should",
+     "should override you"
+    ],
+    "answer": 0,
+    "why": "القلب بعد الظرف السلبي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a fault that stops a machine working\"?",
+    "options": [
+     "malfunction",
+     "maintenance",
+     "precision",
+     "output"
+    ],
+    "answer": 0,
+    "why": "malfunction = عطل."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"the total number of workers\"?",
+    "options": [
+     "workforce",
+     "output",
+     "capacity",
+     "labour cost"
+    ],
+    "answer": 0,
+    "why": "workforce = القوى العاملة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"machine learning\" mean?",
+    "options": [
+     "ذاتي القيادة",
+     "التعلم الآلي",
+     "طائرة بدون طيار",
+     "روبوت محادثة"
+    ],
+    "answer": 1,
+    "why": "machine learning = التعلم الآلي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"upskill\" mean?",
+    "options": [
+     "اقتصاد العمل الحر",
+     "متكرر / روتيني",
+     "يدوي",
+     "يطوّر مهاراته"
+    ],
+    "answer": 3,
+    "why": "upskill = يطوّر مهاراته"
+   },
+   {
+    "type": "fill",
+    "q": "___ helps doctors read scans.",
+    "answers": [
+     "Artificial intelligence"
+    ],
+    "why": "الكلمة المناسبة هنا: artificial intelligence (الذكاء الاصطناعي)"
+   },
+   {
+    "type": "fill",
+    "q": "Automation caused ___ in the sector.",
+    "answers": [
+     "displacement"
+    ],
+    "why": "الكلمة المناسبة هنا: displacement (إزاحة / فقدان وظائف)"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ stopped the production line.",
+    "answers": [
+     "malfunction"
+    ],
+    "why": "الكلمة المناسبة هنا: malfunction (خلل في التشغيل)"
+   },
+   {
+    "type": "fill",
+    "q": "___ on one supplier is risky.",
+    "answers": [
+     "Dependency"
+    ],
+    "why": "الكلمة المناسبة هنا: dependency (اعتماد / تبعية)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"robot\" mean?",
+    "options": [
+     "روبوت",
+     "روبوت محادثة",
+     "متكرر / روتيني",
+     "إزاحة / فقدان وظائف"
+    ],
+    "answer": 0,
+    "why": "robot = روبوت"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"drone\" mean?",
+    "options": [
+     "طائرة بدون طيار",
+     "إزاحة / فقدان وظائف",
+     "متكرر / روتيني",
+     "فني"
+    ],
+    "answer": 0,
+    "why": "drone = طائرة بدون طيار"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"reskill\" mean?",
+    "options": [
+     "يراقب",
+     "يعيد التأهيل",
+     "متكرر / روتيني",
+     "فني"
+    ],
+    "answer": 1,
+    "why": "reskill = يعيد التأهيل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"manual\" mean?",
+    "options": [
+     "يدوي",
+     "يراقب",
+     "فني",
+     "روبوت محادثة"
+    ],
+    "answer": 0,
+    "why": "manual = يدوي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"override\" mean?",
+    "options": [
+     "يتجاوز / يلغي",
+     "روبوت محادثة",
+     "إزاحة / فقدان وظائف",
+     "يراقب"
+    ],
+    "answer": 0,
+    "why": "override = يتجاوز / يلغي"
+   }
+  ],
+  "rev": 2026120156
+ },
+ {
+  "id": "en-b2-u14-test",
+  "lang": "en",
+  "level": "B2",
+  "unit": 14,
+  "unit_title": "Technology and innovation",
+  "order": 4,
+  "title": "Unit 14 review test: Technology and innovation",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة الرابعة عشر: كلمات الابتكار والحياة الرقمية والأتمتة، وقواعد الوحدة (mixed conditionals، passive gerunds وinfinitives، والقلب بعد الظروف السلبية). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "upskill",
+    "ipa": "/ˈʌpskɪl/",
+    "pron": "أب سكِل",
+    "pos": "verb",
+    "ar": "يطوّر مهاراته",
+    "ex": "She upskilled to move into data work.",
+    "ex_ar": "هي طورت مهاراتها تنتقل لشغل البيانات.",
+    "use": "upskill = يزود مهاراته في نفس المجال.",
+    "ex2": "Managers upskill their teams yearly.",
+    "ex2_ar": "المديرين بيطوروا مهارات فرقهم سنويًا.",
+    "rel": "improve (يحسن) · train (يدرب)",
+    "ant": "stagnate (يركد)"
+   },
+   {
+    "w": "device",
+    "ipa": "/dɪˈvaɪs/",
+    "pron": "دِڤايس",
+    "pos": "noun",
+    "ar": "جهاز",
+    "ex": "The device works without a battery.",
+    "ex_ar": "الجهاز بيشتغل من غير بطارية.",
+    "use": "device = جهاز أو أداة.",
+    "ex2": "Connect the device to the network.",
+    "ex2_ar": "وصّل الجهاز بالشبكة.",
+    "rel": "gadget (أداة) · tool (أداة)"
+   },
+   {
+    "w": "upgrade",
+    "ipa": "/ˈʌpɡreɪd/",
+    "pron": "أبجريد",
+    "pos": "noun / verb",
+    "ar": "ترقية",
+    "ex": "The upgrade fixed the security problem.",
+    "ex_ar": "الترقية صلّحت مشكلة الأمان.",
+    "use": "upgrade = ترقية نظام أو جهاز.",
+    "ex2": "We upgraded the servers last night.",
+    "ex2_ar": "رقّينا السيرفرات امبارح بالليل.",
+    "rel": "improvement (تحسين) · update (تحديث)",
+    "ant": "downgrade (تخفيض)"
+   },
+   {
+    "w": "algorithm",
+    "ipa": "/ˈælɡərɪðəm/",
+    "pron": "آلجُرِذَم",
+    "pos": "noun",
+    "ar": "خوارزمية",
+    "ex": "The algorithm chooses what you see next.",
+    "ex_ar": "الخوارزمية بتختار اللي هتشوفه بعد كده.",
+    "use": "algorithm = مجموعة خطوات حسابية.",
+    "ex2": "A better algorithm cut delivery time.",
+    "ex2_ar": "خوارزمية أحسن قلت وقت التوصيل.",
+    "rel": "formula (صيغة) · procedure (إجراء)"
+   },
+   {
+    "w": "innovative",
+    "ipa": "/ˈɪnəveɪtɪv/",
+    "pron": "إنُوفِيتِف",
+    "pos": "adjective",
+    "ar": "مبتكر",
+    "ex": "Their approach is genuinely innovative.",
+    "ex_ar": "طريقتهم مبتكرة فعلاً.",
+    "use": "innovative = جديد ومبتكر.",
+    "ex2": "An innovative design saved half the cost.",
+    "ex2_ar": "تصميم مبتكر وفر نص التكلفة.",
+    "rel": "original (أصيل) · inventive (خلاق)",
+    "ant": "conventional (تقليدي)"
+   },
+   {
+    "w": "hacker",
+    "ipa": "/ˈhækə/",
+    "pron": "هاكَر",
+    "pos": "noun",
+    "ar": "مخترق",
+    "ex": "A hacker tried to access the accounts.",
+    "ex_ar": "مخترق حاول يدخل على الحسابات.",
+    "use": "hacker = مخترق. hack = يخترق.",
+    "ex2": "Hackers target weak passwords.",
+    "ex2_ar": "المخترقين بيستهدفوا كلمات السر الضعيفة.",
+    "rel": "intruder (متسلل) · attacker (مهاجم)"
+   },
+   {
+    "w": "screenshot",
+    "ipa": "/ˈskriːnʃɒt/",
+    "pron": "سكرين شُوت",
+    "pos": "noun",
+    "ar": "لقطة شاشة",
+    "ex": "Send a screenshot of the error.",
+    "ex_ar": "ابعت لقطة شاشة للخطأ.",
+    "use": "screenshot = صورة للشاشة.",
+    "ex2": "He took a screenshot before deleting it.",
+    "ex2_ar": "هو أخد لقطة شاشة قبل ما يمسحه.",
+    "rel": "image (صورة) · capture (التقاط)"
+   },
+   {
+    "w": "efficiency",
+    "ipa": "/ɪˈfɪʃnsi/",
+    "pron": "إفِشَنسي",
+    "pos": "noun",
+    "ar": "كفاءة",
+    "ex": "Efficiency improved by thirty percent.",
+    "ex_ar": "الكفاءة اتحسنت تلاتين في المية.",
+    "use": "efficiency = كفاءة في استخدام الوقت أو الطاقة.",
+    "ex2": "Fuel efficiency matters for long trips.",
+    "ex2_ar": "كفاءة الوقود مهمة للرحلات الطويلة.",
+    "rel": "productivity (إنتاجية) · performance (أداء)",
+    "ant": "waste (إهدار)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 14 review",
+   "ar": "مراجعة قواعد الوحدة: mixed conditionals، passive gerunds وinfinitives، والقلب (inversion) بعد الظروف السلبية.",
+   "examples": [
+    [
+     "If they had funded the research, the device would be on sale now.",
+     "لو كانوا مولوا البحث، الجهاز كان اتباع دلوقتي."
+    ],
+    [
+     "The app needs to be updated before Friday.",
+     "التطبيق محتاج يتحدث قبل الجمعة."
+    ],
+    [
+     "Rarely have I seen such a precise robot.",
+     "نادرًا ما شفت روبوت بالدقة دي."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The prototype works, but the sensor keeps failing.",
+    "ar": "النموذج الأولي شغال، بس الحساس بيفضل يعطل."
+   },
+   {
+    "spk": "B",
+    "text": "If we had tested it earlier, we would be ready now.",
+    "ar": "لو كنا جربناه بدري، كنا بقينا جاهزين دلوقتي."
+   },
+   {
+    "spk": "A",
+    "text": "The app also needs to be updated before the launch.",
+    "ar": "التطبيق كمان محتاج يتحدث قبل الإطلاق."
+   },
+   {
+    "spk": "B",
+    "text": "Rarely have I seen a team move this fast, honestly.",
+    "ar": "نادرًا ما شفت فريق بيتحرك بالسرعة دي بصراحة."
+   },
+   {
+    "spk": "A",
+    "text": "Under no circumstances should we deploy it without a backup.",
+    "ar": "تحت أي ظرف مايصحش ننشره من غير نسخة احتياطية."
+   },
+   {
+    "spk": "B",
+    "text": "Agreed. Only after the trial do we touch the main system.",
+    "ar": "متفقين. بعد التجربة بس بنلمس النظام الأساسي."
+   },
+   {
+    "spk": "A",
+    "text": "And the patent? Did the lawyer send it?",
+    "ar": "وبراءة الاختراع؟ المحامي بعتها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Not only did he send it, but he also booked the filing date.",
+    "ar": "مش بس بعتها، لكن كمان حجز تاريخ التقديم."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "If they had funded the research, the device ___ on sale now.",
+    "options": [
+     "would be",
+     "would have been",
+     "will be",
+     "is"
+    ],
+    "answer": 0,
+    "why": "شرط ماضي ونتيجة حاضر: would + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "If I ___ the manager, I would have approved it.",
+    "options": [
+     "were",
+     "was",
+     "am",
+     "had been being"
+    ],
+    "answer": 0,
+    "why": "were في الحالة الافتراضية."
+   },
+   {
+    "type": "mcq",
+    "q": "I hate ___ during a call.",
+    "options": [
+     "being interrupted",
+     "to be interrupt",
+     "be interrupted",
+     "interrupt"
+    ],
+    "answer": 0,
+    "why": "being + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "The app needs ___ before Friday.",
+    "options": [
+     "to be updated",
+     "to update",
+     "updating it",
+     "be updated"
+    ],
+    "answer": 0,
+    "why": "needs to be + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "Rarely ___ such a precise robot.",
+    "options": [
+     "have I seen",
+     "I have seen",
+     "seen I have",
+     "I saw"
+    ],
+    "answer": 0,
+    "why": "inversion بعد rarely."
+   },
+   {
+    "type": "mcq",
+    "q": "Under no circumstances ___ the safety system.",
+    "options": [
+     "should you override",
+     "you should override",
+     "you override",
+     "override you"
+    ],
+    "answer": 0,
+    "why": "inversion بعد الظرف السلبي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means a first working version of a product?",
+    "options": [
+     "prototype",
+     "patent",
+     "sensor",
+     "field"
+    ],
+    "answer": 0,
+    "why": "prototype = نموذج أولي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means a small temporary fault in software?",
+    "options": [
+     "glitch",
+     "backup",
+     "bandwidth",
+     "interface"
+    ],
+    "answer": 0,
+    "why": "glitch = خلل مؤقت."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"upskill\" mean?",
+    "options": [
+     "نموذج أولي",
+     "اختراق علمي",
+     "ابتكار",
+     "يطوّر مهاراته"
+    ],
+    "answer": 3,
+    "why": "upskill = يطوّر مهاراته"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"device\" mean?",
+    "options": [
+     "جهاز",
+     "براءة اختراع",
+     "يطلق / إطلاق",
+     "أتمتة"
+    ],
+    "answer": 0,
+    "why": "device = جهاز"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ fixed the security problem.",
+    "answers": [
+     "upgrade"
+    ],
+    "why": "الكلمة المناسبة هنا: upgrade (ترقية)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ chooses what you see next.",
+    "answers": [
+     "algorithm"
+    ],
+    "why": "الكلمة المناسبة هنا: algorithm (خوارزمية)"
+   },
+   {
+    "type": "fill",
+    "q": "Their approach is genuinely ___.",
+    "answers": [
+     "innovative"
+    ],
+    "why": "الكلمة المناسبة هنا: innovative (مبتكر)"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ tried to access the accounts.",
+    "answers": [
+     "hacker"
+    ],
+    "why": "الكلمة المناسبة هنا: hacker (مخترق)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"screenshot\" mean?",
+    "options": [
+     "عفا عليه الزمن",
+     "لقطة شاشة",
+     "خلاق / مبتكر",
+     "حساس"
+    ],
+    "answer": 1,
+    "why": "screenshot = لقطة شاشة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"efficiency\" mean?",
+    "options": [
+     "رقمي",
+     "بيانات",
+     "قابل للتوسع",
+     "كفاءة"
+    ],
+    "answer": 3,
+    "why": "efficiency = كفاءة"
+   },
+   {
+    "type": "fill",
+    "q": "She ___ to move into data work.",
+    "answers": [
+     "upskilled"
+    ],
+    "why": "الكلمة المناسبة هنا: upskill (يطوّر مهاراته)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ works without a battery.",
+    "answers": [
+     "device"
+    ],
+    "why": "الكلمة المناسبة هنا: device (جهاز)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ fixed the security problem.",
+    "answers": [
+     "upgrade"
+    ],
+    "why": "الكلمة المناسبة هنا: upgrade (ترقية)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"upskill\" mean?",
+    "options": [
+     "يطوّر مهاراته",
+     "رقمي",
+     "قابل للتوسع",
+     "بيانات"
+    ],
+    "answer": 0,
+    "why": "upskill = يطوّر مهاراته"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"device\" mean?",
+    "options": [
+     "أداة صغيرة",
+     "جهاز",
+     "مجال",
+     "اختبار / يختبر"
+    ],
+    "answer": 1,
+    "why": "device = جهاز"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"upgrade\" mean?",
+    "options": [
+     "كلمة سر",
+     "تحميل / ينزل",
+     "ترقية",
+     "رفع / يرفع"
+    ],
+    "answer": 2,
+    "why": "upgrade = ترقية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"algorithm\" mean?",
+    "options": [
+     "خوارزمية",
+     "خصوصية",
+     "إشعارات",
+     "تشفير"
+    ],
+    "answer": 0,
+    "why": "algorithm = خوارزمية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"innovative\" mean?",
+    "options": [
+     "مبتكر",
+     "خلل مؤقت",
+     "برمجيات خبيثة",
+     "سعة الشبكة"
+    ],
+    "answer": 0,
+    "why": "innovative = مبتكر"
+   }
+  ],
+  "rev": 2026120156
  }
 ]
