@@ -1,0 +1,464 @@
+{
+ "id": "en-a2-u9-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 9,
+ "unit_title": "Technology and Communication",
+ "order": 3,
+ "title": "Technology will change our lives: predictions with will",
+ "goal": "Make predictions about technology with will, won't, probably and I think.",
+ "explain_ar": "عشان تتوقع حاجة في المستقبل من غير خطة: will / won't + فعل مجرد. I think robots will do more housework. وبنضيف probably أو maybe للاحتمال: Probably people will pay with their phones. and I think... / I don't think... مهم: I think he will come (صح) / I don't think he will come (أفضل من I think he won't). وكلمات التكنولوجيا: robot (روبوت)، device (جهاز)، invention (اختراع)، digital (رقمي)، automatic (أوتوماتيك)، remote control (ريموت)، smart home (بيت ذكي)، electric car (عربية كهربا)، solar panel (خلية شمسية)، satellite (قمر صناعي)، GPS، cashless (بدون كاش)، contactless (بدون لمس)، screen time (وقت الشاشة)، efficient (فعّال)، replace (يستبدل)، rely on (يعتمد على).",
+ "vocab": [
+  {
+   "w": "robot",
+   "ipa": "/ˈrəʊbɒt/",
+   "ar": "روبوت",
+   "pron": "روبوت",
+   "pos": "noun",
+   "ex": "Some factories use robots to build cars.",
+   "ex_ar": "بعض المصانع بتستخدم روبوتات في بناء العربيات.",
+   "rel": "machine (ماكينة) · human (إنسان)",
+   "use": "الجمع robots."
+  },
+  {
+   "w": "device",
+   "ipa": "/dɪˈvaɪs/",
+   "ar": "جهاز",
+   "pron": "ديڤايس",
+   "pos": "noun",
+   "ex": "A phone is a small device with a big screen.",
+   "ex_ar": "الموبايل جهاز صغير بشاشة كبيرة.",
+   "rel": "machine (ماكينة) · app (تطبيق)",
+   "use": "الجمع devices. mobile devices."
+  },
+  {
+   "w": "invention",
+   "ipa": "/ɪnˈvenʃn/",
+   "ar": "اختراع",
+   "pron": "إنڤенشِن",
+   "pos": "noun",
+   "ex": "The internet is a great invention.",
+   "ex_ar": "الإنترنت اختراع عظيم.",
+   "rel": "discovery (اكتشاف) · inventor (مخترع)",
+   "use": "الجمع inventions. invent = يخترع."
+  },
+  {
+   "w": "digital",
+   "ipa": "/ˈdɪdʒɪtl/",
+   "ar": "رقمي",
+   "pron": "ديجيتَل",
+   "pos": "adjective",
+   "ex": "Most people read digital news now.",
+   "ex_ar": "معظم الناس بتقرأ أخبار رقمية دلوقتي.",
+   "rel": "paper (ورقي) · online (أونلاين)",
+   "use": "digital money / digital camera."
+  },
+  {
+   "w": "automatic",
+   "ipa": "/ˌɔːtəˈmætɪk/",
+   "ar": "أوتوماتيك / تلقائي",
+   "pron": "أوتومَتِك",
+   "pos": "adjective",
+   "ex": "The door is automatic, so it opens by itself.",
+   "ex_ar": "الباب أوتوماتيك، فبيفتح لوحده.",
+   "rel": "manual (يدوي) · by hand (بالإيد)",
+   "use": "automatic doors / payments."
+  },
+  {
+   "w": "remote control",
+   "ipa": "/rɪˌməʊt kənˈtrəʊl/",
+   "ar": "ريموت كنترول",
+   "pron": "ريموت كونترول",
+   "pos": "noun",
+   "ex": "Where is the remote control for the TV?",
+   "ex_ar": "فين ريموت التلفزيون؟",
+   "rel": "button (زر) · switch (مفتاح)",
+   "use": "الجمع remote controls. on remote control."
+  },
+  {
+   "w": "smart home",
+   "ipa": "/ˌsmɑːt ˈhəʊm/",
+   "ar": "بيت ذكي",
+   "pron": "سمارت هوم",
+   "pos": "noun",
+   "ex": "In a smart home, lights turn on with your voice.",
+   "ex_ar": "في البيت الذكي، النور بيشتغل بصوتك.",
+   "rel": "device (جهاز) · automatic (أوتوماتيك)",
+   "use": "الجمع smart homes."
+  },
+  {
+   "w": "electric car",
+   "ipa": "/ɪˌlektrɪk ˈkɑː/",
+   "ar": "عربية كهربائية",
+   "pron": "إليكتريك كار",
+   "pos": "noun",
+   "ex": "Electric cars are quiet and cheap to run.",
+   "ex_ar": "العربيات الكهربا هادية ورخيصة في التشغيل.",
+   "rel": "petrol (بنزين) · charger (شاحن)",
+   "use": "الجمع electric cars."
+  },
+  {
+   "w": "solar panel",
+   "ipa": "/ˈsəʊlə ˌpænl/",
+   "ar": "خلية شمسية",
+   "pron": "سولَر پانِل",
+   "pos": "noun",
+   "ex": "They put solar panels on the roof.",
+   "ex_ar": "حطوا خلايا شمسية على السطح.",
+   "rel": "sun (شمس) · electricity (كهربا)",
+   "use": "الجمع solar panels."
+  },
+  {
+   "w": "satellite",
+   "ipa": "/ˈsætəlaɪt/",
+   "ar": "قمر صناعي",
+   "pron": "ساتِلايت",
+   "pos": "noun",
+   "ex": "The satellite sends the TV signal.",
+   "ex_ar": "القمر الصناعي بيبعت إشارة التلفزيون.",
+   "rel": "signal (إشارة) · space (فضاء)",
+   "use": "الجمع satellites."
+  },
+  {
+   "w": "GPS",
+   "ipa": "/ˌdʒiː piː ˈes/",
+   "ar": "نظام تحديد المواقع",
+   "pron": "جي بي إس",
+   "pos": "noun",
+   "ex": "The GPS took us through a small street.",
+   "ex_ar": "الـ GPS ودّانا من شارع صغير.",
+   "rel": "map (خريطة) · direction (اتجاه)",
+   "use": "use the GPS. غير معدود."
+  },
+  {
+   "w": "cashless",
+   "ipa": "/ˈkæʃləs/",
+   "ar": "بدون كاش",
+   "pron": "كاشلِس",
+   "pos": "adjective",
+   "ex": "Some shops are cashless and only take cards.",
+   "ex_ar": "بعض المحلات بدون كاش وبتاخد كروت بس.",
+   "rel": "cash (كاش) · card (كارت)",
+   "use": "a cashless society."
+  },
+  {
+   "w": "contactless",
+   "ipa": "/ˈkɒntæktləs/",
+   "ar": "بدون لمس (دفع)",
+   "pron": "كونتاكتلِس",
+   "pos": "adjective",
+   "ex": "You can pay contactless with your phone.",
+   "ex_ar": "تقدر تدفع من غير لمس بموبايلك.",
+   "rel": "card (كارت) · cash (كاش)",
+   "use": "contactless payment."
+  },
+  {
+   "w": "screen time",
+   "ipa": "/ˈskriːn taɪm/",
+   "ar": "وقت الشاشة",
+   "pron": "سكرين تايم",
+   "pos": "noun",
+   "ex": "Parents limit their children's screen time.",
+   "ex_ar": "الأهل بيحددوا وقت الشاشة للأطفال.",
+   "rel": "phone (موبايل) · break (استراحة)",
+   "use": "غير معدود. too much screen time."
+  },
+  {
+   "w": "efficient",
+   "ipa": "/ɪˈfɪʃnt/",
+   "ar": "فعّال / بكفاءة",
+   "pron": "إفيشِنت",
+   "pos": "adjective",
+   "ex": "New machines are more efficient than old ones.",
+   "ex_ar": "الماكينات الجديدة أكتر كفاءة من القديمة.",
+   "rel": "fast (سريع) · slow (بطيء)",
+   "use": "an efficient system."
+  },
+  {
+   "w": "replace",
+   "ipa": "/rɪˈpleɪs/",
+   "ar": "يستبدل",
+   "pron": "ريپليس",
+   "pos": "verb",
+   "ex": "Robots will replace people in some jobs.",
+   "ex_ar": "الروبوتات هتستبدل الناس في بعض الشغلات.",
+   "rel": "change (يغير) · keep (يحتفظ)",
+   "use": "replace + القديم + with + الجديد."
+  },
+  {
+   "w": "rely on",
+   "ipa": "/rɪˈlaɪ ɒn/",
+   "ar": "يعتمد على",
+   "pron": "ريلاي أون",
+   "pos": "verb",
+   "ex": "We rely on the internet for work and study.",
+   "ex_ar": "بنعتمد على الإنترنت في الشغل والدراسة.",
+   "rel": "depend on (مرادف) · avoid (يتجنب)",
+   "use": "rely on + حاجة أو شخص."
+  }
+ ],
+ "grammar": {
+  "title": "Predictions with will and won't",
+  "ar": "للتوقع عن المستقبل: will / won't + فعل مجرد. I think robots will do more work. Prices won't go down. وبنضيف probably أو maybe: People will probably pay by phone. و I don't think... أكتر طبيعية من I think... won't: I don't think cars will fly soon. خد بالك: will للتنبؤ والوعود والقرارات اللحظية، لكن be going to للخطط اللي قررتها قبل كده (A1).",
+  "examples": [
+   [
+    "I think robots will do more housework.",
+    "أعتقد الروبوتات هتعمل شغل بيت أكتر."
+   ],
+   [
+    "People will probably pay with their phones.",
+    "الناس غالباً هتدفع بموبايلاتها."
+   ],
+   [
+    "I don't think cars will fly soon.",
+    "مش متوقع إن العربيات تطير قريب."
+   ],
+   [
+    "Electric cars won't need petrol.",
+    "العربيات الكهربا مش هتحتاج بنزين."
+   ],
+   [
+    "Smart homes will save energy, I think.",
+    "البيوت الذكية هتوفر طاقة، على ما أعتقد."
+   ],
+   [
+    "Maybe we will rely on GPS for everything.",
+    "يمكن نعتمد على الـ GPS في كل حاجة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I think robots will can do it.",
+    "I think robots will be able to do it.",
+    "بعد will بنحط فعل مجرد، ومفيش will can."
+   ],
+   [
+    "I don't think he willn't come.",
+    "I don't think he will come.",
+    "بنستخدم don't think + will، مش willn't."
+   ],
+   [
+    "People will probably to pay by phone.",
+    "People will probably pay by phone.",
+    "بعد will بنحط فعل مجرد بدون to."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Do you think we will still use cash in twenty years?",
+   "ar": "تفتكر هنستخدم كاش بعد عشرين سنة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I don't think so. Probably everything will be cashless.",
+   "ar": "مش أظن. غالباً كل حاجة هتبقى بدون كاش."
+  },
+  {
+   "spk": "A",
+   "text": "And robots? Will they replace teachers?",
+   "ar": "والروبوتات؟ هتستبدل المدرسين؟"
+  },
+  {
+   "spk": "B",
+   "text": "They will help, but they won't replace people completely.",
+   "ar": "هيساعدوا، بس مش هيستبدلوا الناس خالص."
+  },
+  {
+   "spk": "A",
+   "text": "My children will grow up with smart homes.",
+   "ar": "ولادي هيكبروا مع بيوت ذكية."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and solar panels will make electricity cheaper.",
+   "ar": "أيوه، والخلايا الشمسية هتخلي الكهربا أرخص."
+  },
+  {
+   "spk": "A",
+   "text": "I hope we won't rely on screens more than now.",
+   "ar": "أتمنى مش نعتمد على الشاشات أكتر من دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "Maybe screen time will go down when people get tired of it.",
+   "ar": "يمكن وقت الشاشة يقل لما الناس تزهق منه."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I think robots ___ more work in the future.",
+   "options": [
+    "will do",
+    "will doing",
+    "do will",
+    "will to do"
+   ],
+   "answer": 0,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ think cars will fly soon.",
+   "options": [
+    "not",
+    "don't",
+    "doesn't",
+    "won't"
+   ],
+   "answer": 1,
+   "why": "I don't think + will."
+  },
+  {
+   "type": "mcq",
+   "q": "Prices ___ go down next year, I think.",
+   "options": [
+    "willn't",
+    "won't",
+    "don't",
+    "not will"
+   ],
+   "answer": 1,
+   "why": "النفي: won't."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: cashless",
+   "options": [
+    "بدون كاش",
+    "غالي",
+    "بدون لمس",
+    "رقمي"
+   ],
+   "answer": 0,
+   "why": "cashless = بدون كاش."
+  },
+  {
+   "type": "tf",
+   "q": "'Will' is followed by the base form of the verb.",
+   "answer": true,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "tf",
+   "q": "'I don't think he will come' is more natural than 'I think he won't come'.",
+   "answer": true,
+   "why": "الأول أكتر طبيعية في الإنجليزي."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ on the internet for work and study.",
+   "answers": [
+    "rely"
+   ],
+   "why": "rely on = يعتمد على."
+  },
+  {
+   "type": "fill",
+   "q": "Parents limit their children's ___ time.",
+   "answers": [
+    "screen"
+   ],
+   "why": "screen time = وقت الشاشة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "robots",
+    "will",
+    "think",
+    "help",
+    "us",
+    "I"
+   ],
+   "answer": "I think robots will help us",
+   "why": "I think + will + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أعتقد إن العربيات الكهربا هتبقى أرخص.",
+   "answers": [
+    "I think electric cars will be cheaper",
+    "I think electric cars will be cheaper.",
+    "I think that electric cars will be cheaper"
+   ],
+   "why": "I think + will + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "They won't replace teachers completely.",
+   "answers": [
+    "مش هيستبدلوا المدرسين خالص",
+    "مش هيستبدلوا المدرسين خالص.",
+    "هما مش هيستبدلوا المدرسين تماماً"
+   ],
+   "why": "won't = مش هـ."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "People will ___ pay with their phones.",
+   "options": [
+    "probably",
+    "probable",
+    "may be",
+    "perhaps to"
+   ],
+   "answer": 0,
+   "why": "probably بعد will وقبل الفعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a machine that works by itself?",
+   "options": [
+    "robot",
+    "device",
+    "satellite",
+    "invention"
+   ],
+   "answer": 0,
+   "why": "robot = روبوت."
+  },
+  {
+   "type": "mcq",
+   "q": "Electric cars ___ need petrol.",
+   "options": [
+    "won't",
+    "don't will",
+    "not will",
+    "willn't"
+   ],
+   "answer": 0,
+   "why": "won't = will not."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "homes",
+    "smart",
+    "energy",
+    "save"
+   ],
+   "answer": "smart homes will save energy",
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ shows your position on a map.",
+   "options": [
+    "GPS",
+    "remote control",
+    "solar panel",
+    "charger"
+   ],
+   "answer": 0,
+   "why": "GPS = تحديد المواقع."
+  }
+ ]
+}

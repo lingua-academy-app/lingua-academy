@@ -1,0 +1,424 @@
+{
+ "id": "en-a2-u9-test",
+ "lang": "en",
+ "level": "A2",
+ "unit": 9,
+ "unit_title": "Technology and Communication",
+ "order": 4,
+ "title": "Unit 9 test: technology and conditions",
+ "goal": "Check that you can talk about devices, messages and future predictions.",
+ "explain_ar": "اختبار الوحدة التاسعة. بيراجع: الشرط الأول (if + مضارع، will + فعل)، unless (= if not)، when، والتوقعات بـ will / won't و probably. وكلمات التكنولوجيا والتواصل. راجع: مبنستخدمش will بعد if / when / unless.",
+ "vocab": [
+  {
+   "w": "notification",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "ar": "إشعار",
+   "pron": "نوتيفيكيشن",
+   "pos": "noun",
+   "ex": "Turn off notifications when you study.",
+   "ex_ar": "اقفل الإشعارات لما تذاكر.",
+   "rel": "alert (تنبيه) · silence (سكوت)",
+   "use": "turn notifications off."
+  },
+  {
+   "w": "attachment",
+   "ipa": "/əˈtætʃmənt/",
+   "ar": "مرفق",
+   "pron": "أتاتشمِنت",
+   "pos": "noun",
+   "ex": "The attachment is too big to send by email.",
+   "ex_ar": "المرفق كبير أوي على الإيميل.",
+   "rel": "file (ملف) · link (رابط)",
+   "use": "open an attachment."
+  },
+  {
+   "w": "subscription",
+   "ipa": "/səbˈskrɪpʃn/",
+   "ar": "اشتراك",
+   "pron": "سَبسكريپشِن",
+   "pos": "noun",
+   "ex": "I cancelled my subscription to save money.",
+   "ex_ar": "لغيت اشتراكي عشان أوفر فلوس.",
+   "rel": "payment (دفع) · free (مجاني)",
+   "use": "cancel a subscription."
+  },
+  {
+   "w": "log in",
+   "ipa": "/ˌlɒɡ ˈɪn/",
+   "ar": "يسجل دخول",
+   "pron": "لوج إن",
+   "pos": "verb",
+   "ex": "Log in again if the page closes.",
+   "ex_ar": "سجل دخول تاني لو الصفحة قفلت.",
+   "rel": "log out (يخرج) · sign up (يسجل جديد)",
+   "use": "log in to + الموقع."
+  },
+  {
+   "w": "privacy",
+   "ipa": "/ˈprɪvəsi/",
+   "ar": "خصوصية",
+   "pron": "پريڤَسي",
+   "pos": "noun",
+   "ex": "Privacy is important when you post photos.",
+   "ex_ar": "الخصوصية مهمة لما تنشر صور.",
+   "rel": "security (أمان) · public (عام)",
+   "use": "privacy settings."
+  },
+  {
+   "w": "video call",
+   "ipa": "/ˈvɪdiəʊ kɔːl/",
+   "ar": "مكالمة فيديو",
+   "pron": "ڤيديو كول",
+   "pos": "noun",
+   "ex": "We will have a video call at seven.",
+   "ex_ar": "عندنا مكالمة فيديو الساعة سبعة.",
+   "rel": "phone call (مكالمة صوت) · message (رسالة)",
+   "use": "on a video call."
+  },
+  {
+   "w": "device",
+   "ipa": "/dɪˈvaɪs/",
+   "ar": "جهاز",
+   "pron": "ديڤايس",
+   "pos": "noun",
+   "ex": "This device needs a charger every day.",
+   "ex_ar": "الجهاز ده محتاج شاحن كل يوم.",
+   "rel": "machine (ماكينة) · app (تطبيق)",
+   "use": "mobile devices."
+  },
+  {
+   "w": "efficient",
+   "ipa": "/ɪˈfɪʃnt/",
+   "ar": "فعّال",
+   "pron": "إفيشِنت",
+   "pos": "adjective",
+   "ex": "New phones are more efficient and use less battery.",
+   "ex_ar": "الموبايلات الجديدة أكتر كفاءة وبتاخد بطارية أقل.",
+   "rel": "fast (سريع) · wasteful (مسرف)",
+   "use": "an efficient device."
+  }
+ ],
+ "grammar": {
+  "title": "Unit 9 grammar review",
+  "ar": "ملخص الوحدة: الشرط الأول = If / When / Unless + مضارع بسيط، وبعدها will + فعل مجرد. unless = if not. when = لما (مؤكد). will / won't للتنبؤ، و probably للاحتمال. ومبنستخدمش will بعد if / when / unless.",
+  "examples": [
+   [
+    "If you click that link, it will open a new page.",
+    "لو ضغطت على الرابط، هيفتح صفحة جديدة."
+   ],
+   [
+    "Unless you reply, nobody will know.",
+    "لو مردتش، محدش هيعرف."
+   ],
+   [
+    "When the call starts, mute your microphone.",
+    "لما المكالمة تبدأ، اكتم المايك."
+   ],
+   [
+    "I think robots will help us at home.",
+    "أعتقد الروبوتات هتساعدنا في البيت."
+   ],
+   [
+    "People won't use cash in the future, I think.",
+    "الناس مش هتستخدم كاش في المستقبل، على ما أعتقد."
+   ],
+   [
+    "If you don't back up your phone, you will lose your photos.",
+    "لو مخدتش نسخة احتياطية، هتضيع صورك."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If you will update the app, it will work.",
+    "If you update the app, it will work.",
+    "مفيش will بعد if."
+   ],
+   [
+    "Unless you don't reply, nobody will know.",
+    "Unless you reply, nobody will know.",
+    "unless فيها النفي."
+   ],
+   [
+    "I think he won't come probably.",
+    "I don't think he will come, probably.",
+    "الترتيب: I don't think + will."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "My laptop is very slow. What should I do?",
+   "ar": "اللابتوب بتاعي بطيء جداً. أعمل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "If you delete old files, it will work faster.",
+   "ar": "لو مسحت الملفات القديمة، هيشتغل أسرع."
+  },
+  {
+   "spk": "A",
+   "text": "And if I install the new update?",
+   "ar": "ولو نزلت التحديث الجديد؟"
+  },
+  {
+   "spk": "B",
+   "text": "It will be more efficient, but back up first.",
+   "ar": "هيبقى أكتر كفاءة، بس خد نسخة الأول."
+  },
+  {
+   "spk": "A",
+   "text": "Do you think laptops will disappear one day?",
+   "ar": "تفتكر اللابتوبات هتختفي يوم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Maybe. Phones will probably do everything.",
+   "ar": "يمكن. الموبايلات غالباً هتعمل كل حاجة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If you install the update, the app ___ faster.",
+   "options": [
+    "will run",
+    "runs will",
+    "run",
+    "running"
+   ],
+   "answer": 0,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you back up your data, you will lose it.",
+   "options": [
+    "If",
+    "Unless",
+    "When",
+    "Because"
+   ],
+   "answer": 1,
+   "why": "unless = إلا لو."
+  },
+  {
+   "type": "mcq",
+   "q": "When the video call ___, mute your microphone.",
+   "options": [
+    "will start",
+    "starts",
+    "started",
+    "starting"
+   ],
+   "answer": 1,
+   "why": "بعد when مضارع بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ think robots will replace teachers.",
+   "options": [
+    "not",
+    "don't",
+    "won't",
+    "doesn't"
+   ],
+   "answer": 1,
+   "why": "I don't think + will."
+  },
+  {
+   "type": "mcq",
+   "q": "Prices ___ go down next year.",
+   "options": [
+    "won't",
+    "willn't",
+    "don't will",
+    "not will"
+   ],
+   "answer": 0,
+   "why": "won't = will not."
+  },
+  {
+   "type": "tf",
+   "q": "We use the present simple after 'if' in the first conditional.",
+   "answer": true,
+   "why": "if + مضارع بسيط."
+  },
+  {
+   "type": "tf",
+   "q": "'Unless' and 'if not' have the same meaning.",
+   "answer": true,
+   "why": "unless = if not."
+  },
+  {
+   "type": "fill",
+   "q": "You have to ___ in with your password.",
+   "answers": [
+    "log"
+   ],
+   "why": "log in = يسجل دخول."
+  },
+  {
+   "type": "fill",
+   "q": "Turn off ___ when you want to concentrate.",
+   "answers": [
+    "notifications"
+   ],
+   "why": "notifications = إشعارات."
+  },
+  {
+   "type": "fill",
+   "q": "This phone is more ___ and uses less battery.",
+   "answers": [
+    "efficient"
+   ],
+   "why": "efficient = فعّال."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "if",
+    "you",
+    "it",
+    "click",
+    "open"
+   ],
+   "answer": "it will open if you click",
+   "why": "النتيجة + الشرط."
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "unless",
+    "reply",
+    "nobody",
+    "will",
+    "know"
+   ],
+   "answer": "unless you reply nobody will know",
+   "why": "unless + مضارع."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لو مسحت الملفات، اللابتوب هيشتغل أسرع.",
+   "answers": [
+    "If you delete the files, the laptop will work faster",
+    "If you delete the files, the laptop will work faster.",
+    "If you delete the files the laptop will work faster"
+   ],
+   "why": "if + مضارع، will + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لو مش هتحوّل الإيميل، أنا هعمله.",
+   "answers": [
+    "Unless you forward the email, I will do it",
+    "Unless you forward the email, I will do it.",
+    "If you don't forward the email, I will do it"
+   ],
+   "why": "unless = if not."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means an update you install on a device?",
+   "options": [
+    "update",
+    "charger",
+    "follower",
+    "emoji"
+   ],
+   "answer": 0,
+   "why": "update = تحديث."
+  },
+  {
+   "type": "mcq",
+   "q": "She left a long ___ under my photo.",
+   "options": [
+    "comment",
+    "status",
+    "voice note",
+    "speaker"
+   ],
+   "answer": 0,
+   "why": "comment = تعليق."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the connection is bad, the video will stop.",
+   "options": [
+    "If",
+    "Unless",
+    "When",
+    "Although"
+   ],
+   "answer": 0,
+   "why": "if = لو (ممكن)."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "People will ___ use cashless payments.",
+   "options": [
+    "probably",
+    "probable",
+    "may",
+    "perhaps to"
+   ],
+   "answer": 0,
+   "why": "probably بعد will."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a machine that does work by itself?",
+   "options": [
+    "robot",
+    "charger",
+    "profile",
+    "keyboard"
+   ],
+   "answer": 0,
+   "why": "robot = روبوت."
+  },
+  {
+   "type": "mcq",
+   "q": "I will block him ___ he sends another message.",
+   "options": [
+    "if",
+    "unless",
+    "when",
+    "because"
+   ],
+   "answer": 0,
+   "why": "if = لو."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "smart",
+    "homes",
+    "save",
+    "energy"
+   ],
+   "answer": "smart homes will save energy",
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ sends the TV signal.",
+   "options": [
+    "satellite",
+    "keyboard",
+    "charger",
+    "emoji"
+   ],
+   "answer": 0,
+   "why": "satellite = قمر صناعي."
+  }
+ ]
+}

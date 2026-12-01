@@ -1,0 +1,467 @@
+{
+ "id": "en-a2-u9-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 9,
+ "unit_title": "Technology and Communication",
+ "order": 1,
+ "title": "If you click that, it will open: first conditional",
+ "goal": "Give instructions and warnings about phones and computers with if + present, will.",
+ "explain_ar": "عشان تقول \"لو عملت كذا، هيحصل كذا\" بنستخدم الشرط الأول: If + مضارع بسيط، وبعدين will + فعل مجرد. مثال: If you click that link, it will open a new page. و If you don't back up your photos, you will lose them. مهم: في الجزء اللي بعد if مبنستخدمش will أبداً: If you will click (غلط). والشرط ممكن ييجي في الأول أو في الآخر: It will open a new page if you click that link. وكلمات التكنولوجيا: notification (إشعار)، update (تحديث)، upload (يرفع)، back up (ياخد نسخة احتياطية)، attachment (مرفق)، link (رابط)، log in (يسجل دخول)، subscription (اشتراك)، virus (فيروس)، scam (نصب).",
+ "vocab": [
+  {
+   "w": "notification",
+   "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+   "ar": "إشعار",
+   "pron": "نوتيفيكيشن",
+   "pos": "noun",
+   "ex": "I get a notification when someone sends me a message.",
+   "ex_ar": "بيجيلي إشعار لما حد يبعتلي رسالة.",
+   "rel": "alert (تنبيه) · silence (سكوت)",
+   "use": "الجمع notifications. turn notifications off."
+  },
+  {
+   "w": "update",
+   "ipa": "/ˌʌpˈdeɪt/",
+   "ar": "تحديث / يحدّث",
+   "pron": "أپديت",
+   "pos": "noun / verb",
+   "ex": "Install the update tonight; it fixes the app.",
+   "ex_ar": "نزّل التحديث النهاردة بالليل؛ بيصلح التطبيق.",
+   "rel": "upgrade (ترقية) · old version (نسخة قديمة)",
+   "use": "an update for + التطبيق. الفعل update."
+  },
+  {
+   "w": "upload",
+   "ipa": "/ˌʌpˈləʊd/",
+   "ar": "يرفع ملف",
+   "pron": "أپلود",
+   "pos": "verb",
+   "ex": "Upload the photos before you close the page.",
+   "ex_ar": "ارفع الصور قبل ما تقفل الصفحة.",
+   "rel": "download (ينزّل) · delete (يمسح)",
+   "use": "upload + ملف + to + مكان."
+  },
+  {
+   "w": "back up",
+   "ipa": "/ˌbæk ˈʌp/",
+   "ar": "ياخد نسخة احتياطية",
+   "pron": "باك أب",
+   "pos": "verb",
+   "ex": "Back up your phone every week.",
+   "ex_ar": "خد نسخة احتياطية من موبايلك كل أسبوع.",
+   "rel": "save (يحفظ) · lose (يضيع)",
+   "use": "back up + الجهاز. الاسم backup كلمة واحدة."
+  },
+  {
+   "w": "attachment",
+   "ipa": "/əˈtætʃmənt/",
+   "ar": "مرفق",
+   "pron": "أتاتشمِنت",
+   "pos": "noun",
+   "ex": "I can't open the attachment in your email.",
+   "ex_ar": "مش قادر أفتح المرفق في إيميلك.",
+   "rel": "file (ملف) · link (رابط)",
+   "use": "الجمع attachments. attach a file = يرفق ملف."
+  },
+  {
+   "w": "link",
+   "ipa": "/lɪŋk/",
+   "ar": "رابط",
+   "pron": "لينك",
+   "pos": "noun",
+   "ex": "Do not click a link from someone you don't know.",
+   "ex_ar": "متضغطش على رابط من حد متعرفهوش.",
+   "rel": "website (موقع) · button (زر)",
+   "use": "الجمع links. click a link."
+  },
+  {
+   "w": "log in",
+   "ipa": "/ˌlɒɡ ˈɪn/",
+   "ar": "يسجل دخول",
+   "pron": "لوج إن",
+   "pos": "verb",
+   "ex": "You have to log in with your email and password.",
+   "ex_ar": "لازم تسجل دخول بإيميلك والباسورد.",
+   "rel": "log out (يخرج) · sign up (يسجل جديد)",
+   "use": "log in to + الموقع."
+  },
+  {
+   "w": "log out",
+   "ipa": "/ˌlɒɡ ˈaʊt/",
+   "ar": "يخرج من الحساب",
+   "pron": "لوج أوت",
+   "pos": "verb",
+   "ex": "Log out when you use a public computer.",
+   "ex_ar": "اخرج من الحساب لو بتستخدم كمبيوتر عام.",
+   "rel": "log in (يسجل دخول) · stay (يفضل)",
+   "use": "log out of + الحساب."
+  },
+  {
+   "w": "subscription",
+   "ipa": "/səbˈskrɪpʃn/",
+   "ar": "اشتراك",
+   "pron": "سَبسكريپشِن",
+   "pos": "noun",
+   "ex": "My subscription ends next month, so I will renew it.",
+   "ex_ar": "اشتراكي بيخلص الشهر الجاي، فهجدده.",
+   "rel": "free (مجاني) · payment (دفع)",
+   "use": "الجمع subscriptions. cancel a subscription."
+  },
+  {
+   "w": "charger",
+   "ipa": "/ˈtʃɑːdʒə/",
+   "ar": "شاحن",
+   "pron": "تشارجَر",
+   "pos": "noun",
+   "ex": "I forgot my charger at home.",
+   "ex_ar": "نسيت الشاحن في البيت.",
+   "rel": "battery (بطارية) · cable (كابل)",
+   "use": "الجمع chargers. phone charger."
+  },
+  {
+   "w": "headphones",
+   "ipa": "/ˈhedfəʊnz/",
+   "ar": "سماعة راس",
+   "pron": "هيدفونز",
+   "pos": "noun",
+   "ex": "I listen to podcasts with headphones on the bus.",
+   "ex_ar": "بسمع بودكاست بالسماعة في الباص.",
+   "rel": "speaker (سماعة صوت) · ear (ودن)",
+   "use": "دايماً جمع. a pair of headphones."
+  },
+  {
+   "w": "keyboard",
+   "ipa": "/ˈkiːbɔːd/",
+   "ar": "كيبورد",
+   "pron": "كيبورد",
+   "pos": "noun",
+   "ex": "My keyboard has Arabic letters too.",
+   "ex_ar": "الكيبورد بتاعي فيه حروف عربي كمان.",
+   "rel": "screen (شاشة) · mouse (ماوس)",
+   "use": "الجمع keyboards."
+  },
+  {
+   "w": "data",
+   "ipa": "/ˈdeɪtə/",
+   "ar": "بيانات",
+   "pron": "ديتا",
+   "pos": "noun",
+   "ex": "I have no data left on my phone this month.",
+   "ex_ar": "مبقاش عندي بيانات على الموبايل الشهر ده.",
+   "rel": "internet (إنترنت) · wifi",
+   "use": "غير معدود. mobile data."
+  },
+  {
+   "w": "connection",
+   "ipa": "/kəˈnekʃn/",
+   "ar": "اتصال",
+   "pron": "كونيكشِن",
+   "pos": "noun",
+   "ex": "The connection is slow in this building.",
+   "ex_ar": "الاتصال بطيء في المبنى ده.",
+   "rel": "wifi · signal (إشارة)",
+   "use": "a good / bad connection."
+  },
+  {
+   "w": "virus",
+   "ipa": "/ˈvaɪrəs/",
+   "ar": "فيروس",
+   "pron": "ڤايرَس",
+   "pos": "noun",
+   "ex": "That file has a virus, so don't open it.",
+   "ex_ar": "الملف ده فيه فيروس، فمتفتحهوش.",
+   "rel": "virus protection (حماية) · safe (آمن)",
+   "use": "الجمع viruses. catch a virus."
+  },
+  {
+   "w": "spam",
+   "ipa": "/spæm/",
+   "ar": "رسايل مزعجة / سبام",
+   "pron": "سپام",
+   "pos": "noun",
+   "ex": "My inbox is full of spam.",
+   "ex_ar": "الإنبوكس بتاعي مليان سبام.",
+   "rel": "junk (خردة) · important (مهم)",
+   "use": "غير معدود. spam folder = مجلد السبام."
+  },
+  {
+   "w": "scam",
+   "ipa": "/skæm/",
+   "ar": "نصب / عملية نصب",
+   "pron": "سكام",
+   "pos": "noun",
+   "ex": "If it looks too cheap, it is probably a scam.",
+   "ex_ar": "لو السعر رخيص أوي، غالباً ده نصب.",
+   "rel": "fraud (احتيال) · honest (أمين)",
+   "use": "الجمع scams. a scam email."
+  }
+ ],
+ "grammar": {
+  "title": "First conditional: if + present, will",
+  "ar": "الشرط الأول بيتكلم عن حاجة ممكن تحصل في المستقبل: If + مضارع بسيط، will + فعل مجرد. If you click that link, it will open a new page. النفي: If you don't back up your photos, you will lose them. الشرط ممكن ييجي بعد النتيجة: It will open a new page if you click that link. غلط كبير: مبنستخدمش will بعد if: If you will click (غلط) → If you click. وبنستخدم الشرط الأول للأوامر والتحذيرات: If you see a strange email, don't open the attachment.",
+  "examples": [
+   [
+    "If you click that link, it will open a new page.",
+    "لو ضغطت على الرابط ده، هيفتح صفحة جديدة."
+   ],
+   [
+    "If you don't back up your phone, you will lose your photos.",
+    "لو مخدتش نسخة احتياطية، هتضيع صورك."
+   ],
+   [
+    "If the update fails, the app will ask you again.",
+    "لو التحديث فشل، التطبيق هيطلب منك تاني."
+   ],
+   [
+    "I will send you the file if you give me your email.",
+    "هبعتلك الملف لو أديتني إيميلك."
+   ],
+   [
+    "If you log out, nobody will see your messages.",
+    "لو خرجت من الحساب، محدش هيشوف رسايلك."
+   ],
+   [
+    "If my subscription ends, I will use the free version.",
+    "لو اشتراكي خلص، هستخدم النسخة المجانية."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If you will click here, it will open.",
+    "If you click here, it will open.",
+    "مبنستخدمش will بعد if."
+   ],
+   [
+    "If you click here, it opens a new page will.",
+    "If you click here, it will open a new page.",
+    "will + فعل مجرد في الجزء التاني."
+   ],
+   [
+    "If I will have time, I will call you.",
+    "If I have time, I will call you.",
+    "بعد if بنستخدم المضارع البسيط."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "My phone is very slow today.",
+   "ar": "موبايلي بطيء جداً النهاردة."
+  },
+  {
+   "spk": "B",
+   "text": "If you have a software update, install it.",
+   "ar": "لو عندك تحديث للسيستم، نزّله."
+  },
+  {
+   "spk": "A",
+   "text": "Will I lose my photos if I update it?",
+   "ar": "هضيع صوري لو عملت التحديث؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but back up first. If you don't back up, you will worry.",
+   "ar": "لأ، بس خد نسخة الأول. لو مخدتش، هتقلق."
+  },
+  {
+   "spk": "A",
+   "text": "I have a lot of spam and notifications too.",
+   "ar": "عندي سبام وإشعارات كتير كمان."
+  },
+  {
+   "spk": "B",
+   "text": "If you turn notifications off, the battery will last longer.",
+   "ar": "لو قفلت الإشعارات، البطارية هتعيش أكتر."
+  },
+  {
+   "spk": "A",
+   "text": "And if I get a strange email with an attachment?",
+   "ar": "ولو جالي إيميل غريب فيه مرفق؟"
+  },
+  {
+   "spk": "B",
+   "text": "Don't open it. If you open the attachment, you will get a virus.",
+   "ar": "مفتحهوش. لو فتحت المرفق، هتاخد فيروس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If you click that link, it ___ a new page.",
+   "options": [
+    "opens will",
+    "will open",
+    "open",
+    "opened"
+   ],
+   "answer": 1,
+   "why": "النتيجة: will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "If you ___ your phone, you will lose your photos.",
+   "options": [
+    "won't back up",
+    "don't back up",
+    "not back up",
+    "didn't back up"
+   ],
+   "answer": 1,
+   "why": "بعد if بنستخدم المضارع البسيط في النفي."
+  },
+  {
+   "type": "mcq",
+   "q": "I will send the file if you ___ me your email.",
+   "options": [
+    "will give",
+    "give",
+    "gave",
+    "giving"
+   ],
+   "answer": 1,
+   "why": "مبنستخدمش will بعد if."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: an attachment",
+   "options": [
+    "مرفق",
+    "رابط",
+    "إشعار",
+    "تحديث"
+   ],
+   "answer": 0,
+   "why": "attachment = مرفق."
+  },
+  {
+   "type": "tf",
+   "q": "After 'if' we use will for the future.",
+   "answer": false,
+   "why": "بعد if بنستخدم المضارع البسيط، مش will."
+  },
+  {
+   "type": "tf",
+   "q": "'Log out' means to close your account session.",
+   "answer": true,
+   "why": "log out = يخرج من الحساب."
+  },
+  {
+   "type": "fill",
+   "q": "You have to ___ in with your password first.",
+   "answers": [
+    "log"
+   ],
+   "why": "log in = يسجل دخول."
+  },
+  {
+   "type": "fill",
+   "q": "That email is a ___, so never send money to them.",
+   "answers": [
+    "scam"
+   ],
+   "why": "scam = نصب."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "if",
+    "it",
+    "you",
+    "click",
+    "open"
+   ],
+   "answer": "it will open if you click",
+   "why": "النتيجة الأول وبعدها الشرط."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لو عملت تحديث، التطبيق هيشتغل أحسن.",
+   "answers": [
+    "If you update it, the app will work better",
+    "If you update it, the app will work better.",
+    "If you do the update, the app will work better"
+   ],
+   "why": "if + مضارع، will + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "If you don't back up your data, you will lose it.",
+   "answers": [
+    "لو مخدتش نسخة احتياطية من بياناتك هتضيع",
+    "لو مخدتش نسخة احتياطية من بياناتك، هتضيع.",
+    "لو مخدتش نسخة من بياناتك هتضيع"
+   ],
+   "why": "الشرط المنفي: don't + فعل."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "If the connection is bad, the video ___ stop.",
+   "options": [
+    "will",
+    "wills",
+    "is will",
+    "will to"
+   ],
+   "answer": 0,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a warning message on your phone?",
+   "options": [
+    "notification",
+    "charger",
+    "keyboard",
+    "link"
+   ],
+   "answer": 0,
+   "why": "notification = إشعار."
+  },
+  {
+   "type": "mcq",
+   "q": "If you ___ your password, you can reset it.",
+   "options": [
+    "will forget",
+    "forget",
+    "forgot",
+    "forgetting"
+   ],
+   "answer": 1,
+   "why": "بعد if مضارع بسيط."
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "if",
+    "the",
+    "update",
+    "install",
+    "will",
+    "work",
+    "it"
+   ],
+   "answer": "if you install the update it will work",
+   "why": "الشرط الأول وبعدها النتيجة."
+  },
+  {
+   "type": "mcq",
+   "q": "My ___ ends next month, so I will cancel it.",
+   "options": [
+    "subscription",
+    "charger",
+    "keyboard",
+    "virus"
+   ],
+   "answer": 0,
+   "why": "subscription = اشتراك."
+  }
+ ]
+}
