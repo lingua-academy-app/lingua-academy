@@ -573,6 +573,28 @@ R('POST', '/api/ai/chat', async (req, res) => {
 });
 // Voice turn: audio -> Gemini transcribes and listens for pronunciation -> the normal teacher turn answers the transcript.
 const AUDIO_OK = /^audio\/(webm|ogg|mp4|mpeg|mp3|wav|x-wav|aac|x-m4a|m4a|flac)(;.*)?$/i;
+// Say-the-sentence check inside lessons: Gemini transcribes the audio, the score blends a text similarity with the AI's own match score.
+const normSpeech = (x, lang) => { let t = String(x || '').normalize('NFKC').toLowerCase().replace(/[\s\u3000]+/g, ' ').replace(/[.,!?;:"'`´’“”()\[\]{}。、！？「」…・~\-–—_]/g, '').trim(); if (lang === 'ja') t = t.replace(/ /g, ''); return t; };
+const lev = (a, b) => { const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; };
+export const speechSimilarity = (heard, target, lang) => { const a = normSpeech(heard, lang), b = normSpeech(target, lang); if (!b) return 0; if (!a) return 0; return Math.max(0, Math.round((1 - lev(a, b) / Math.max(a.length, b.length)) * 100)); };
+R('POST', '/api/speak/check', async (req, res) => {
+  const u = authUser(req); const b = await body(req); need(b, 'lang', 'audio', 'mime', 'target'); if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang');
+  const target = String(b.target).trim(); if (target.length < 1 || target.length > 200) throw new HttpErr(400, 'bad target');
+  if (!CFG.geminiKey) throw new HttpErr(503, 'AI teacher is not configured on this server yet (GEMINI_API_KEY missing)');
+  if (!AUDIO_OK.test(String(b.mime))) throw new HttpErr(400, 'Unsupported audio type');
+  const data = String(b.audio); if (data.length < 800) throw new HttpErr(400, 'Recording too short'); if (data.length > 6e5) throw new HttpErr(413, 'Recording too long');
+  if (!/^[A-Za-z0-9+/=]+$/.test(data)) throw new HttpErr(400, 'Bad audio data');
+  if (limited('speak' + u.id, 20, 60e3)) throw new HttpErr(429, 'Slow down a little');
+  const L = LNAME_EN[b.lang]; let heard;
+  try {
+    heard = await geminiJSON(`You check a language learner's pronunciation. The Arabic-speaking learner was asked to say this ${L} sentence: "${target}". Listen to the audio and return JSON: {"transcript": exactly what was said, written in the same script as the target sentence when it is the same sentence, "" if nothing intelligible, never corrected towards the target; "match": integer 0-100, how closely what was said matches the target sentence (0 if silent or another language; do not score accent, only whether the right words were said clearly); "wrong_words": array of up to 4 words from the target that were missing, wrong or unclear; "tip_ar": one short, kind tip in Egyptian Arabic about the most important pronunciation problem you actually heard, "" if it was fine}. Never invent words that were not said.`, [{ role: 'user', parts: [{ inlineData: { mimeType: String(b.mime).split(';')[0], data } }, { text: 'Audio of the learner.' }] }]);
+  } catch (e) { console.error('speak check error', e.message); throw new HttpErr(502, 'Could not check the recording right now. Try again or skip.'); }
+  const transcript = String(heard?.transcript || '').trim().slice(0, 300);
+  if (!transcript) return json(res, 200, { transcript: '', score: 0, pass: false, unclear: true, wrong_words: [], tip_ar: '', message: 'لم أسمع صوتًا واضحًا. قرّب الميكروفون وجرّب تاني.' });
+  const sim = speechSimilarity(transcript, target, b.lang), ai = Number.isFinite(+heard.match) ? Math.max(0, Math.min(100, Math.round(+heard.match))) : sim;
+  const score = Math.round((sim + ai) / 2);
+  json(res, 200, { transcript, score, similarity: sim, pass: score >= 70, wrong_words: Array.isArray(heard.wrong_words) ? heard.wrong_words.slice(0, 4).map(x => String(x).slice(0, 40)) : [], tip_ar: String(heard.tip_ar || '').slice(0, 300), aiNote: 'AI-checked' });
+});
 R('POST', '/api/ai/voice', async (req, res) => {
   const u = authUser(req); const b = await body(req); need(b, 'lang', 'audio', 'mime'); if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang');
   if (!CFG.geminiKey) throw new HttpErr(503, 'AI teacher is not configured on this server yet (GEMINI_API_KEY missing)');

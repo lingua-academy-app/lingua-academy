@@ -7,7 +7,7 @@ const I18N = {
   de: { progress:'Fortschritt',curLevel:'Aktuelles Niveau',unitL:'Einheit',lessonL:'Lektion',lastDone:'Zuletzt abgeschlossen',left:'Verbleibende Lektionen',levelPct:'Niveau-Fortschritt',wordsLearned:'Gelernte Wörter',wordsMastered:'Beherrschte Wörter',grammarStudied:'Grammatik gelernt',grammarNot:'Grammatik offen',examsH:'Prüfungsergebnisse',skillsH:'Fertigkeiten',strong:'Am stärksten',weak:'Übungsbedarf',studyTime:'Lernzeit',map:'Fortschrittskarte',contin:'Dort weitermachen, wo du aufgehört hast',noExams:'Noch keine Prüfungen',cmp:'Abgeschlossen',inp:'Begonnen',nst:'Nicht begonnen',rev:'Wiederholen',fld:'Nicht bestanden',lvlExam:'Die Abschlussprüfung des Niveaus gibt es noch nicht, daher gilt kein Niveau als bestanden.',notAssessed:'Noch nicht bewertet',min:'Min',hr:'Std',unitWord:'Einheit',levelWord:'Niveau',allDone:'Alle verfügbaren Lektionen sind erledigt', home: 'Start', learn: 'Lernen', words: 'Wörter', me: 'Ich', admin: 'Admin', login: 'Anmelden', register: 'Konto erstellen', email: 'E-Mail', password: 'Passwort', name: 'Name', forgot: 'Passwort vergessen?', continue: 'Weiter', start: 'Start', next: 'Weiter', check: 'Prüfen', xp: 'XP', streak: 'Tage in Folge', lessons: 'Lektionen', due: 'Fällige Wörter', teacher: 'Lehrer', female: 'Weibliche Stimme', male: 'Männliche Stimme', speed: 'Tempo', slow: 'Langsam', normal: 'Normal', fast: 'Schnell', theme: 'Design', uiLang: 'Oberflächensprache', learning: 'Lernsprache', logout: 'Abmelden', correct: 'Richtig!', wrong: 'Nicht ganz', answer: 'Richtige Antwort', vocab: 'Wortschatz', grammar: 'Grammatik', dialogue: 'Dialog', practice: 'Übung', quiz: 'Lektionstest', finish: 'Fertig', score: 'Dein Ergebnis', passed: 'Bestanden! Nächste Lektion frei', failed: 'Mindestens 70 % nötig. Nochmal', retry: 'Wiederholen', addWord: 'Zum Wörterbuch', saved: 'Gespeichert', again: 'Nochmal', hard: 'Schwer', good: 'Gut', easy: 'Leicht', noDue: 'Keine fälligen Wörter.', daily: 'Heute', explain: 'Erklärung', offline: 'Offline. Nur gespeicherte Inhalte.', hear: 'Anhören', type: 'Antwort eingeben', ordHint: 'Wörter ordnen', reset: 'Zurücksetzen', send: 'Senden', newpw: 'Neues Passwort', sent: 'Falls die E-Mail existiert, wurde ein Link gesendet.', show: 'Übersetzung zeigen', hide: 'Übersetzung verbergen', fav: 'Favorit', locked: 'Gesperrt' , chat:'Lehrer',placement:'Einstufungstest',plan:'Dein Plan',planTitle:'Lernplan',goal:'Dein Ziel',minutes:'Minuten pro Tag',g_travel:'Reisen',g_study:'Studium',g_work:'Beruf',g_conversation:'Gespräch',make:'Plan erstellen',yourLevel:'Dein Niveau',notif:'Benachrichtigungen',notifTime:'Erinnerungszeit',enableNotif:'Erinnerungen aktivieren',notifOn:'An',notifBlocked:'Benachrichtigungen sind blockiert',notifUnsupported:'Hier nicht unterstützt',typeMsg:'Nachricht eingeben...',aiOff:'Der KI-Lehrer ist auf dem Server noch nicht eingerichtet (Gemini-Schlüssel nötig).',scenario:'Situation',clear:'Chat löschen',corr:'Korrektur',better:'Natürlicher',notes:'Hinweis',placementIntro:'Ein kurzer Test (Lesen, Grammatik, Hören). Raten verfälscht das Ergebnis, antworte ehrlich.',submit:'Abgeben',daily2:'Heute',tip:'Sprechen und Schreiben werden später bewertet',remaining:'heute übrig' }
 };
 const ICON = { home: 'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z', learn: 'M12 3L1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z', chat: 'M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', words: 'M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM20 7v13H8', me: 'M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 6v2h18v-2c0-3.5-4-6-9-6z', admin: 'M22.7 19l-9.1-9.1a6 6 0 0 0-7.5-7.5l3.5 3.5-2.8 2.8L3.3 5.2a6 6 0 0 0 7.5 7.5l9.1 9.1z', sound: 'M3 9v6h4l5 4V5L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z', slow: 'M4 14c0-4 3-7 7-7s7 3 7 7zM2 17h20M19 9l2-2', plus: 'M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z', fire: 'M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z', star: 'M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z', book: 'M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM8 8h6', mic: 'M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z', bell: 'M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6V11a6 6 0 0 0-5-5.9V4a1 1 0 0 0-2 0v1.1A6 6 0 0 0 6 11v5l-2 2v1h16v-1z', female: 'M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm-1 11v3H8v2h3v4h2v-4h3v-2h-3v-3z', male: 'M14 2v2h4.6l-5.1 5.1a6 6 0 1 0 1.4 1.4L20 5.4V10h2V2zM9 20a4 4 0 1 1 0-8 4 4 0 0 1 0 8z' };
-const ic = (n, sz = 20) => `<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="currentColor" stroke="none" aria-hidden="true" style="vertical-align:middle"><path d="${ICON[n]}"/></svg>`;
+const ic = (n, sz = 20) => n === 'slow' ? `<span class="slowt">${t('slow')}</span>` : `<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="currentColor" stroke="none" aria-hidden="true" style="vertical-align:middle"><path d="${ICON[n]}"/></svg>`;
 const S = { token: localStorage.getItem('tok'), user: null, stats: null, ui: localStorage.getItem('ui') || 'ar' };
 const t = k => (I18N[S.ui] || I18N.en)[k] ?? I18N.en[k] ?? k;
 function applyUi() { document.documentElement.lang = S.ui; document.documentElement.dir = S.ui === 'ar' ? 'rtl' : 'ltr'; const th = localStorage.getItem('theme') || S.user?.settings.theme || 'auto'; document.documentElement.dataset.theme = th === 'auto' ? (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light') : th; renderTop(); const tc = document.querySelector('meta[name=theme-color]'); if (tc) tc.content = document.documentElement.dataset.theme === 'dark' ? '#12132a' : '#4f46e5'; }
@@ -92,6 +92,8 @@ async function speak(text, lang, opts = {}, btn) {
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) { e.preventDefault(); speak(b.dataset.say, b.dataset.lang, { voice: b.dataset.voice, speed: b.dataset.speed }, b.classList.contains('play') ? b : null); } });
 const playBtn = (text, lang, extra = '') => `<button class="play" aria-label="${t('hear')}" data-say="${esc(text)}" data-lang="${lang}" ${extra}>${ic('sound')}</button>`;
+const slowBtn = (text, lang) => `<button class="play slow" aria-label="${t('slow')}" data-say="${esc(text)}" data-lang="${lang}" data-speed="slow">${ic('slow')}</button>`;
+const sentBtn = (text, lang) => playBtn(text, lang) + slowBtn(text, lang);
 const wordsSpan = (txt, lang) => esc(txt).split(/(\s+)/).map(w => /\S/.test(w) ? `<span class="tw" data-say="${w.replace(/[.,!?;:]/g, '')}" data-lang="${lang}" data-speed="slow">${w}</span>` : w).join('');
 // ---------- layout ----------
 const G = {
@@ -201,7 +203,7 @@ const norm = s => { let t = String(s).toLowerCase().normalize('NFC').replace(/[.
 
 // Duolingo-style leave sheet: shown when leaving a lesson midway. Quit = lesson discarded.
 function leaveSheet(go) {
-  const L = { ar: ['لو خرجت دلوقتي، تقدم الدرس ده مش هيتحفظ.', 'كمّل تعلّم', 'خروج'], en: ["If you leave now, this lesson's progress won't be saved.", 'Keep learning', 'Quit'], de: ['Wenn du jetzt gehst, wird der Fortschritt dieser Lektion nicht gespeichert.', 'Weiterlernen', 'Beenden'] }[S.ui] || {};
+  const L = { ar: ['هتخرج فعلًا؟ لازم تخلّص الدرس كله عشان يتحسب مكتمل. لو خرجت دلوقتي، تقدّم الدرس ده مش هيتحفظ وهتبدأه من الأول (دروسك اللي خلصتها قبل كده زي ما هي).', 'كمّل الدرس', 'خروج'], en: ["Leave for real? You have to finish the whole lesson for it to count as completed. If you leave now, this lesson's progress is not saved and you will start it again from the beginning (lessons you already finished stay as they are).", 'Continue lesson', 'Exit'], de: ['Wirklich beenden? Du musst die ganze Lektion abschließen, damit sie als erledigt zählt. Wenn du jetzt gehst, wird der Fortschritt dieser Lektion nicht gespeichert und du beginnst sie von vorn (bereits abgeschlossene Lektionen bleiben erhalten).', 'Lektion fortsetzen', 'Beenden'] }[S.ui] || {};
   const d = document.createElement('div'); d.id = 'leave'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
   d.innerHTML = `<div class="sheet-bg"></div><div class="sheet">${mascot('sad', L[0])}<button id="lk" style="width:100%;margin-top:14px">${esc(L[1])}</button><button id="lq" class="ghost" style="width:100%;margin-top:8px;color:var(--bad);border-color:var(--bad)">${esc(L[2])}</button></div>`;
   document.body.appendChild(d); $('#lk').focus();
@@ -214,9 +216,39 @@ document.addEventListener('click', e => {
   e.preventDefault(); e.stopPropagation(); leaveSheet(() => { location.hash = a.getAttribute('href'); });
 }, true);
 addEventListener('beforeunload', e => { if (S.leaveGuard && S.leaveGuard() && /^#\/lesson\//.test(location.hash)) { e.preventDefault(); e.returnValue = ''; } });
+// Say-the-sentence practice (English and Japanese for now). Practice only: it never changes the lesson score and can always be skipped.
+// Meaning pictures (web/vis.js). A word with no good picture simply has none.
+const picOf = (lang, w) => { const n = ((window.VIS || {})[lang] || {})[String(w).split('（')[0].trim()]; return n === undefined ? '' : '/pic/' + n + '.webp'; };
+const picImg = (u, c = '') => u ? `<img class="pimg ${c}" src="${u}" alt="" draggable="false" decoding="async">` : '';
+// Picture practice: picture -> word, word -> picture, sound -> picture. Practice only (never changes the lesson score); wrong answers come back and go to mistake review. Japanese gets more of it.
+function picSteps(L, lang) {
+  const withPic = (L.vocab || []).filter(v => picOf(lang, v.w)); if (withPic.length < 2) return [];
+  const pool = Object.keys((window.VIS || {})[lang] || {}); const shuf = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
+  const maxN = lang === 'ja' ? 5 : 3; const kinds = ['A', 'B', 'C', 'B', 'A']; const out = [];
+  shuf(withPic).slice(0, maxN).forEach((v, n) => {
+    const k = kinds[n % kinds.length], pic = picOf(lang, v.w), baseK = String(v.w).split('（')[0].trim();
+    let others = shuf(withPic.filter(x => x !== v).map(x => x.w)); if (others.length < 3) others = others.concat(shuf(pool.filter(w => w !== baseK && !others.includes(w)))); others = others.slice(0, 3);
+    const wl = w => { const lv = (L.vocab || []).find(x => x.w === w); const pr = lv ? lv.pron : ''; return lang === 'ja' ? `${String(w).split('（')[0]}${pr ? ' · ' + pr : ''}` : String(w); };
+    const ws = shuf([v.w, ...others]); const ps = shuf([v.w, ...others]);
+    let e;
+    if (k === 'A') e = { type: 'mcq', q: pic, bigq: true, options: ws.map(wl), answer: ws.indexOf(v.w), why: `${v.w} = ${v.ar}`, vref: v };
+    else e = { type: 'mcq', q: k === 'B' ? v.w : '🔊', say: k === 'C' ? v.w : '', options: ps.map(w => picOf(lang, w) || '❔'), answer: ps.indexOf(v.w), big: true, why: `${v.w} = ${v.ar}`, vref: v, sound: k === 'C' };
+    out.push({ k: 'ex', e, quiz: false, noscore: true });
+  });
+  return out;
+}
+const SPEAK_LANGS = ['en', 'ja', 'de'];
+function speakSteps(L, lang) {
+  if (!SPEAK_LANGS.includes(lang)) return [];
+  const c = (L.vocab || []).filter(v => v.ex && String(v.ex).length >= 3 && String(v.ex).length <= 90);
+  if (!c.length) return [];
+  const pickIdx = c.length <= 3 ? c.map((_, n) => n) : [0, Math.floor(c.length / 2), c.length - 1];
+  return pickIdx.map(n => ({ k: 'speak', v: c[n], text: c[n].ex }));
+}
+const speakHtml = (s, lang) => `<div class="card"><span class="chip">🎤 ${S.ui === 'ar' ? 'قول الجملة' : 'Say it'}</span>${s.again ? ' <span class="chip">🔁 ' + (S.ui === 'ar' ? 'محاولة تانية' : 'Try again') + '</span>' : ''}<p class="mut">${S.ui === 'ar' ? 'اسمع الجملة وبعدين قولها بصوتك. اضغط الميكروفون، اتكلم، واضغط تاني.' : 'Listen, then say the sentence. Tap the mic, speak, tap again.'}</p>${picOf(lang, s.v.w) ? `<div class="vbig">${picImg(picOf(lang, s.v.w), 'bigimg')}</div>` : ''}<h3 class="ltr" style="direction:ltr">${esc(s.text)}</h3><p class="mut">${esc(s.v.ar || '')}${s.v.ex_ar ? ' · ' + esc(s.v.ex_ar) : ''}</p><div class="row">${sentBtn(s.text, lang)}<button id="mic" class="mic" aria-label="mic">🎤</button></div><div id="micst" class="mut"></div><div id="spres"></div><div class="row" style="margin-top:10px"><button class="ghost" id="skp">${S.ui === 'ar' ? 'تخطي' : 'Skip'}</button><button id="spnx" style="display:none">${t('next')}</button></div></div>`;
 async function pLesson(id) {
   loading(); const { lesson: L } = await api('/lessons/' + id); await loadMe(); const lang = L.lang;
-  const steps = [{ k: 'explain' }, { k: 'vocab' }, ...(L.grammar ? [{ k: 'grammar' }] : []), ...(L.dialogue ? [{ k: 'dialogue' }] : []), ...L.exercises.map((e, i) => ({ k: 'ex', e, quiz: false })), ...(L.quiz || []).map(e => ({ k: 'ex', e, quiz: true })), { k: 'result' }];
+  const steps = [{ k: 'explain' }, { k: 'vocab' }, ...(L.grammar ? [{ k: 'grammar' }] : []), ...(L.dialogue ? [{ k: 'dialogue' }] : []), ...picSteps(L, lang), ...L.exercises.map((e, i) => ({ k: 'ex', e, quiz: false })), ...(L.quiz || []).map(e => ({ k: 'ex', e, quiz: true })), ...speakSteps(L, lang), { k: 'result' }];
   let i = 0, right = 0, total = 0, showAr = true; const wrong = []; const missed = new Map();
   const baseW = w => String(w).split('（')[0].trim();
   // Which lesson word did this exercise test? (used to put mistakes into the word review)
@@ -230,34 +262,73 @@ async function pLesson(id) {
   function render() {
     const s = steps[i]; let h = ''; saveState();
     if (s.k === 'explain') h = `<div class="card"><h2 class="ltr">${esc(L.title)}</h2><p class="mut">${esc(L.goal)}</p><h3>${t('explain')}</h3><p style="line-height:1.9">${esc(L.explain_ar)}</p><button id="nx">${t('next')}</button></div>`;
-    if (s.k === 'vocab') h = `<div class="card"><h3>${t('vocab')}</h3>${L.vocab.map((v, n) => `<div class="vw">${playBtn(v.w, lang)}<div class="sp"><div class="t ltr">${esc(v.w)} <span class="mut" style="font-weight:400;font-size:.8em">${esc(v.pos)}</span></div><div>${esc(v.ar)} · <span class="mut">${esc(v.pron)}</span></div><div class="ltr mut">${wordsSpan(v.ex, lang)}${showAr ? `<br><span class="mut">${esc(v.ex_ar)}</span>` : ''}</div></div><button class="sm ghost" data-add="${n}">${ic('plus',16)}</button><button class="sm ghost" data-say="${esc(v.w)}" data-lang="${lang}" data-speed="slow">${ic('slow')}</button></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
-    if (s.k === 'grammar') h = `<div class="card"><h3>${t('grammar')}: <span class="ltr">${esc(L.grammar.title)}</span></h3><p style="line-height:1.9">${esc(L.grammar.ar)}</p>${L.grammar.examples.map(([a, b]) => `<div class="vw">${playBtn(a, lang)}<div><div class="ltr"><b>${wordsSpan(a, lang)}</b></div><div class="mut">${esc(b)}</div></div></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
+    if (s.k === 'vocab') h = `<div class="card"><h3>${t('vocab')}</h3>${L.vocab.map((v, n) => `<div class="vw">${picImg(picOf(lang, v.w), 'vpic')}${playBtn(v.w, lang)}<div class="sp"><div class="t ltr">${esc(v.w)} <span class="mut" style="font-weight:400;font-size:.8em">${esc(v.pos)}</span></div><div>${esc(v.ar)} · <span class="mut">${esc(v.pron)}</span></div></div><button class="sm ghost" data-add="${n}">${ic('plus',16)}</button><button class="sm ghost" data-say="${esc(v.w)}" data-lang="${lang}" data-speed="slow">${ic('slow')}</button><div class="ltr mut vex">${sentBtn(v.ex, lang)} ${wordsSpan(v.ex, lang)}${showAr ? `<br><span class="mut">${esc(v.ex_ar)}</span>` : ''}</div></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
+    if (s.k === 'grammar') h = `<div class="card"><h3>${t('grammar')}: <span class="ltr">${esc(L.grammar.title)}</span></h3><p style="line-height:1.9">${esc(L.grammar.ar)}</p>${L.grammar.examples.map(([a, b]) => `<div class="vw">${sentBtn(a, lang)}<div><div class="ltr"><b>${wordsSpan(a, lang)}</b></div><div class="mut">${esc(b)}</div></div></div>`).join('')}<button id="nx" style="margin-top:10px">${t('next')}</button></div>`;
     if (s.k === 'dialogue') h = `<div class="card"><div class="row"><h3 class="sp">${t('dialogue')}</h3><button class="sm ghost" id="tg">${showAr ? t('hide') : t('show')}</button></div>${L.dialogue.map(d => `<div class="bubble ${d.spk === 'B' ? 'b' : ''}"><div class="row"><button class="play sm" data-say="${esc(d.text)}" data-lang="${lang}" data-voice="${d.spk === 'B' ? 'male' : 'female'}">${ic('sound')}</button><div class="ltr">${wordsSpan(d.text, lang)}</div></div>${showAr ? `<div class="mut" style="margin-top:4px">${esc(d.ar)}</div>` : ''}</div>`).join('')}<p class="mut">A = ${t('female')} · B = ${t('male')}</p><button id="nx">${t('next')}</button></div>`;
     if (s.k === 'ex') h = exHtml(s.e, s.quiz, s.retry);
+    if (s.k === 'speak') h = speakHtml(s, lang);
     if (s.k === 'result') { const sc = total ? Math.round(right / total * 100) : 100; h = `<div class="card" id="res"><span class="spin"></span></div>`; finish(sc); }
     app.innerHTML = head() + h + `<div style="height:20px"></div>`;
     if (s.k === 'ex') bindEx(s);
+    if (s.k === 'speak') bindSpeak(s, lang);
     $('#nx') && ($('#nx').onclick = () => { i++; render(); window.scrollTo(0, 0); });
     $('#tg') && ($('#tg').onclick = () => { showAr = !showAr; render(); });
     app.querySelectorAll('[data-add]').forEach(b => b.onclick = async () => { const v = L.vocab[+b.dataset.add]; try { await api('/vocab/add', { method: 'POST', body: { lang, word: v.w, ar: v.ar, pron: v.pron, pos: v.pos, ex: v.ex, ex_ar: v.ex_ar } }); b.textContent = '✓'; b.disabled = true; toast(t('saved')); } catch (e) { toast(e.message); } });
   }
+  function bindSpeak(s, lang) {
+    let rec = null, stream = null, chunks = [], timer = null; const st = $('#micst'), mic = $('#mic');
+    $('#skp').onclick = () => { i++; render(); window.scrollTo(0, 0); };
+    $('#spnx').onclick = () => { i++; render(); window.scrollTo(0, 0); };
+    mic.onclick = async () => {
+      if (rec && rec.state === 'recording') { clearTimeout(timer); return rec.stop(); }
+      if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { st.textContent = S.ui === 'ar' ? 'الجهاز ده مش بيسجل صوت. اضغط تخطي.' : 'This device cannot record audio. Tap Skip.'; return; }
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = S.ui === 'ar' ? 'الميكروفون مقفول. فعّله من إعدادات الإذن أو اضغط تخطي.' : 'Microphone blocked. Allow it in settings or tap Skip.'; return; }
+      const mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'].find(m => MediaRecorder.isTypeSupported?.(m)) || ''; chunks = [];
+      rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined); rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+      rec.onstop = async () => {
+        stream.getTracks().forEach(x => x.stop()); mic.textContent = '🎤'; mic.classList.remove('rec');
+        const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+        if (blob.size < 1500) { st.textContent = S.ui === 'ar' ? 'التسجيل قصير جدًا، جرّب تاني.' : 'Too short, try again.'; return; }
+        const buf = new Uint8Array(await blob.arrayBuffer()); let bin = ''; for (let k = 0; k < buf.length; k += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(k, k + 0x8000));
+        st.innerHTML = '<span class="spin"></span>'; mic.disabled = true;
+        try {
+          const r = await api('/speak/check', { method: 'POST', body: { lang, target: s.text, audio: btoa(bin), mime: blob.type || 'audio/webm' } });
+          if (r.unclear) { st.textContent = r.message; mic.disabled = false; return; }
+          st.textContent = '';
+          if (!s.tried) { s.tried = true; if (!r.pass) missed.set(s.v.w, s.v); }
+          const ar = S.ui === 'ar';
+          $('#spres').innerHTML = mascot(r.pass ? 'happy' : 'sad', pick((r.pass ? CHEER : OOPS)[ar ? 'ar' : 'en'])) + `<div class="fb ${r.pass ? 'ok' : 'bad'}"><b>${r.pass ? (ar ? 'نطق كويس ✓' : 'Good ✓') : (ar ? 'قربت، جرّب تاني' : 'Close, try again')} · ${r.score}%</b><div class="ltr mut" style="direction:ltr">${ar ? 'سمعتك: ' : 'Heard: '}${esc(r.transcript)}</div>${r.wrong_words.length ? `<div class="ltr">${ar ? 'راجع: ' : 'Check: '}${r.wrong_words.map(esc).join(' · ')}</div>` : ''}${r.tip_ar ? `<div>${esc(r.tip_ar)}</div>` : ''}</div>`;
+          try { LinguaFX.play(r.pass ? 'ok' : 'bad'); } catch { }
+          if (r.pass) { $('#spnx').style.display = ''; $('#skp').style.display = 'none'; $('#spnx').focus(); }
+          mic.disabled = false;
+        } catch (e) { st.textContent = e.message + (S.ui === 'ar' ? ' (تقدر تضغط تخطي)' : ' (you can tap Skip)'); mic.disabled = false; }
+      };
+      rec.start(); mic.textContent = '⏹'; mic.classList.add('rec'); st.textContent = S.ui === 'ar' ? 'بسجّل... اضغط تاني لما تخلّص' : 'Recording... tap again when done'; timer = setTimeout(() => rec.state === 'recording' && rec.stop(), 15000);
+    };
+  }
+  const isTarget = x => { x = String(x || ''); return x.length > 1 && !/[\u0600-\u06FF]/.test(x) && /[A-Za-z\u00C0-\u024F\u3040-\u30FF\u4E00-\u9FFF]/.test(x); };
+  // Listen-first: sentences in the target language always have a play button (before the answer for questions, after the answer for the full correct sentence).
+  const saySrc = e => e.say ? e.say : e.vref && e.bigq ? '' : e.type === 'mcq' || e.type === 'tf' ? (isTarget(e.q) ? String(e.q).replace(/_{2,}/g, ' ') : '') : e.type === 'translate' && e.dir !== 'ar2t' ? (isTarget(e.prompt) ? e.prompt : '') : '';
+  const fullSentence = e => e.vref ? '' : e.type === 'order' ? e.answer : e.type === 'fill' ? String(e.q).replace(/_{2,}/, e.answers[0]) : e.type === 'translate' && e.dir === 'ar2t' ? e.answers[0] : e.type === 'mcq' && isTarget(e.options[e.answer]) && String(e.options[e.answer]).length > 8 ? e.options[e.answer] : '';
+  const exPic = e => { if (e.vref) return null; const mv = matchVocab(e); const u = mv && picOf(lang, mv.w); return u ? { u, viaQ: (() => { const b = baseW(mv.w); return b.length >= 3 && String(e.q || e.prompt || '').includes(b); })() } : null; };
   function exHtml(e, quiz, retryNow) {
-    const tag = `<span class="chip">${quiz ? t('quiz') : t('practice')}</span>` + (retryNow ? ` <span class="chip">🔁 ${S.ui === 'ar' ? 'محاولة تانية' : S.ui === 'de' ? 'Nochmal' : 'Try again'}</span>` : '');
-    if (e.type === 'mcq') return `<div class="card">${tag}<h3 class="ltr" style="direction:auto">${esc(e.q)}</h3>${e.options.map((o, n) => `<button class="opt" data-o="${n}">${esc(o)}</button>`).join('')}<div id="fb"></div></div>`;
-    if (e.type === 'tf') return `<div class="card">${tag}<h3>${esc(e.q)}</h3><button class="opt" data-o="1">✔ True / صح</button><button class="opt" data-o="0">✘ False / خطأ</button><div id="fb"></div></div>`;
-    if (e.type === 'fill') return `<div class="card">${tag}<h3 class="ltr">${esc(e.q)}</h3><input id="in" class="ltr" autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button><div id="fb"></div></div>`;
-    if (e.type === 'translate') return `<div class="card">${tag}<h3 style="direction:auto">${esc(e.prompt)}</h3><input id="in" ${e.dir === 'ar2t' ? 'class="ltr"' : ''} autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button><div id="fb"></div></div>`;
-    if (e.type === 'order') return `<div class="card">${tag}<h3>${t('ordHint')}</h3><p class="mut">${esc(e.hint || '')}</p><div class="words ltr" id="ans"></div><div class="words ltr" id="bank"></div><div class="row"><button id="ck">${t('check')}</button><button class="ghost" id="rs">${t('reset')}</button></div><div id="fb"></div></div>`;
+    const xp = exPic(e); const qpic = xp && xp.viaQ ? `<div class="vbig sm">${picImg(xp.u, 'bigimg')}</div>` : '';
+    const tag = `<span class="chip">${quiz ? t('quiz') : t('practice')}</span>` + (saySrc(e) ? ' ' + sentBtn(saySrc(e), lang) : '') + (retryNow ? ` <span class="chip">🔁 ${S.ui === 'ar' ? 'محاولة تانية' : S.ui === 'de' ? 'Nochmal' : 'Try again'}</span>` : '');
+    if (e.type === 'mcq') return `<div class="card">${tag}${qpic}${e.sound ? `<p class="mut">${S.ui === 'ar' ? 'اسمع واختار الصورة الصح' : 'Listen and pick the picture'}</p>` : e.vref && e.bigq ? `<p class="mut">${S.ui === 'ar' ? 'إيه الكلمة المناسبة للصورة؟' : 'Which word matches the picture?'}</p>` : e.vref ? `<p class="mut">${S.ui === 'ar' ? 'اختار الصورة المناسبة للكلمة' : 'Pick the picture for this word'}</p>` : ''}${e.bigq ? `<div class="vbig">${picImg(e.q, 'bigimg')}</div>` : e.sound ? '' : `<h3 class="ltr" style="direction:auto">${esc(e.q)}</h3>`}<div class="${e.big ? 'optgrid' : ''}">${e.options.map((o, n) => `<button class="opt ${e.big ? 'big' : ''}" data-o="${n}">${e.big ? picImg(o, 'optimg') : esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+    if (e.type === 'tf') return `<div class="card">${tag}${qpic}<h3>${esc(e.q)}</h3><button class="opt" data-o="1">✔ True / صح</button><button class="opt" data-o="0">✘ False / خطأ</button><div id="fb"></div></div>`;
+    if (e.type === 'fill') return `<div class="card">${tag}${qpic}<h3 class="ltr">${esc(e.q)}</h3><input id="in" class="ltr" autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button><div id="fb"></div></div>`;
+    if (e.type === 'translate') return `<div class="card">${tag}${qpic}<h3 style="direction:auto">${esc(e.prompt)}</h3><input id="in" ${e.dir === 'ar2t' ? 'class="ltr"' : ''} autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button><div id="fb"></div></div>`;
+    if (e.type === 'order') return `<div class="card">${tag}${qpic}<h3>${t('ordHint')}</h3><p class="mut">${esc(e.hint || '')}</p><div class="words ltr" id="ans"></div><div class="words ltr" id="bank"></div><div class="row"><button id="ck">${t('check')}</button><button class="ghost" id="rs">${t('reset')}</button></div><div id="fb"></div></div>`;
   }
   function bindEx(s) {
     const e = s.e; let done = false;
     const grade = (ok, ans) => {
       if (done) return; done = true;
       // First try decides the score. A wrong item comes back a few steps later (and again) until it is answered right; retries never change the score.
-      if (!s.retry) { total++; if (ok) right++; else { wrong.push(e.q || e.prompt || e.answer); const mv = matchVocab(e); if (mv) missed.set(mv.w, mv); } }
-      if (!ok) { const at = Math.min(i + 4, steps.length - 1); steps.splice(at, 0, { k: 'ex', e, quiz: s.quiz, retry: true }); }
+      if (!s.retry && s.noscore) { if (!ok && e.vref) missed.set(e.vref.w, e.vref); } else if (!s.retry) { total++; if (ok) right++; else { wrong.push(e.q || e.prompt || e.answer); const mv = matchVocab(e); if (mv) missed.set(mv.w, mv); } }
+      if (!ok) { const at = Math.min(i + 4, steps.length - 1); steps.splice(at, 0, { k: 'ex', e, quiz: s.quiz, retry: true, noscore: s.noscore }); }
       try { LinguaFX.play(ok ? 'ok' : 'bad'); } catch { }
-      $('#fb').innerHTML = mascot(ok ? 'happy' : 'sad', pick((ok ? CHEER : OOPS)[S.ui === 'ar' ? 'ar' : 'en'])) + `<div class="fb ${ok ? 'ok' : 'bad'}"><b>${ok ? t('correct') : t('wrong')}</b>${ok ? '' : `<div>${t('answer')}: <span class="ltr">${esc(ans)}</span></div>`}<div>${esc(e.why || '')}</div></div><button id="nx2" style="margin-top:10px">${t('next')}</button>`;
+      $('#fb').innerHTML = mascot(ok ? 'happy' : 'sad', pick((ok ? CHEER : OOPS)[S.ui === 'ar' ? 'ar' : 'en'])) + `<div class="fb ${ok ? 'ok' : 'bad'}"><b>${ok ? t('correct') : t('wrong')}</b>${ok ? '' : `<div>${t('answer')}: <span class="ltr">${esc(ans)}</span></div>`}${exPic(e) ? `<div class="vbig sm">${picImg(exPic(e).u, 'bigimg')}</div>` : ''}<div>${esc(e.why || '')}</div>${fullSentence(e) ? `<div class="row" style="margin-top:6px">${sentBtn(fullSentence(e), lang)}<span class="ltr" style="direction:ltr">${esc(fullSentence(e))}</span></div>` : ''}</div><button id="nx2" style="margin-top:10px">${t('next')}</button>`;
       $('#nx2').onclick = () => { i++; render(); window.scrollTo(0, 0); }; $('#nx2').focus();
       if (lang && (e.type === 'order' || e.type === 'fill' || e.type === 'mcq') && ok) { /* audio of full correct sentence on demand via word taps */ }
     };
@@ -559,6 +630,7 @@ S.idx = 0; try { history.replaceState({ i: 0 }, '', location.href); } catch { }
 const TX = (o) => o[S.ui] || o.en;
 function goBack() {
   if (document.getElementById('leave')) { document.getElementById('leave').remove(); return; }
+  if (S.leaveGuard && S.leaveGuard() && /^#\/lesson\//.test(location.hash)) { leaveSheet(() => { if (S.idx > 0) history.back(); else location.hash = '#/'; }); return; }
   if (S.idx > 0) history.back(); else location.hash = '#/';
 }
 let skipRoute = 0;
