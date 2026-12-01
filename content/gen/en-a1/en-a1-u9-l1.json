@@ -1,0 +1,460 @@
+{
+ "id": "en-a1-u9-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 9,
+ "unit_title": "Travel and Transport",
+ "order": 1,
+ "title": "Travel: by train, by bus, by plane",
+ "goal": "Talk about travel and say how you go from place to place.",
+ "explain_ar": "الدرس ده عن السفر والمواصلات. travel يسافر، trip رحلة، ticket تذكرة، train قطر، bus أتوبيس، plane طيارة، flight رحلة جوية، airport مطار، station محطة، platform رصيف، seat كرسي، passport جواز سفر، luggage شنط، map خريطة، taxi تاكسي، hotel فندق، journey الرحلة نفسها. وقول إزاي بتسافر: by train / by bus / by plane / by taxi، لكن on foot (ماشي) — مش by foot.",
+ "vocab": [
+  {
+   "w": "travel",
+   "ipa": "/ˈtrævl/",
+   "ar": "يسافر / السفر",
+   "pron": "ترافل",
+   "pos": "verb",
+   "ex": "I travel to Alexandria every month.",
+   "ex_ar": "بسافر إسكندرية كل شهر.",
+   "rel": "trip · journey",
+   "use": "travel (فعل عام)، trip (رحلة محددة)."
+  },
+  {
+   "w": "trip",
+   "ipa": "/trɪp/",
+   "ar": "رحلة",
+   "pron": "تريب",
+   "pos": "noun",
+   "ex": "We had a nice trip to Luxor.",
+   "ex_ar": "عملنا رحلة حلوة للأقصر.",
+   "rel": "travel · journey",
+   "use": "a trip to + مكان."
+  },
+  {
+   "w": "ticket",
+   "ipa": "/ˈtɪkɪt/",
+   "ar": "تذكرة",
+   "pron": "تيكِت",
+   "pos": "noun",
+   "ex": "I bought two tickets.",
+   "ex_ar": "اشتريت تذكرتين.",
+   "rel": "train · book",
+   "use": "a ticket for the train."
+  },
+  {
+   "w": "train",
+   "ipa": "/treɪn/",
+   "ar": "قطر",
+   "pron": "ترين",
+   "pos": "noun",
+   "ex": "The train leaves at nine.",
+   "ex_ar": "القطر بيقوم الساعة تسعة.",
+   "rel": "station · platform",
+   "use": "by train = بالقطر."
+  },
+  {
+   "w": "bus",
+   "ipa": "/bʌs/",
+   "ar": "أتوبيس",
+   "pron": "باص",
+   "pos": "noun",
+   "ex": "I take the bus to work.",
+   "ex_ar": "بركب الأتوبيس للشغل.",
+   "rel": "stop · taxi",
+   "use": "by bus / take the bus."
+  },
+  {
+   "w": "plane",
+   "ipa": "/pleɪn/",
+   "ar": "طيارة",
+   "pron": "بلين",
+   "pos": "noun",
+   "ex": "The plane is late today.",
+   "ex_ar": "الطيارة متأخرة النهاردة.",
+   "rel": "airport · flight",
+   "use": "by plane = بالطيارة."
+  },
+  {
+   "w": "airport",
+   "ipa": "/ˈeəpɔːt/",
+   "ar": "مطار",
+   "pron": "إيربورت",
+   "pos": "noun",
+   "ex": "The airport is far from the city.",
+   "ex_ar": "المطار بعيد عن المدينة.",
+   "rel": "plane · flight",
+   "use": "at the airport."
+  },
+  {
+   "w": "station",
+   "ipa": "/ˈsteɪʃn/",
+   "ar": "محطة",
+   "pron": "ستيشن",
+   "pos": "noun",
+   "ex": "The station is near my house.",
+   "ex_ar": "المحطة قريبة من بيتي.",
+   "rel": "train · platform",
+   "use": "train station / bus station."
+  },
+  {
+   "w": "passport",
+   "ipa": "/ˈpɑːspɔːt/",
+   "ar": "جواز سفر",
+   "pron": "باسبورت",
+   "pos": "noun",
+   "ex": "Don't forget your passport.",
+   "ex_ar": "متنساش جواز سفرك.",
+   "rel": "visa · travel",
+   "use": "passport للخارج."
+  },
+  {
+   "w": "luggage",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "ar": "شنط السفر",
+   "pron": "لاجِج",
+   "pos": "noun",
+   "ex": "My luggage is very heavy.",
+   "ex_ar": "شنط سفري تقيلة جداً.",
+   "rel": "suitcase · airport",
+   "use": "luggage غير معدودة."
+  },
+  {
+   "w": "map",
+   "ipa": "/mæp/",
+   "ar": "خريطة",
+   "pron": "ماب",
+   "pos": "noun",
+   "ex": "Look at the map.",
+   "ex_ar": "بص على الخريطة.",
+   "rel": "direction · city",
+   "use": "on the map."
+  },
+  {
+   "w": "taxi",
+   "ipa": "/ˈtæksi/",
+   "ar": "تاكسي",
+   "pron": "تاكسي",
+   "pos": "noun",
+   "ex": "We took a taxi to the hotel.",
+   "ex_ar": "أخدنا تاكسي للفندق.",
+   "rel": "bus · drive",
+   "use": "take a taxi."
+  },
+  {
+   "w": "hotel",
+   "ipa": "/həʊˈtel/",
+   "ar": "فندق",
+   "pron": "هوتيل",
+   "pos": "noun",
+   "ex": "The hotel is near the beach.",
+   "ex_ar": "الفندق قريب من البحر.",
+   "rel": "room · stay",
+   "use": "stay at a hotel."
+  },
+  {
+   "w": "journey",
+   "ipa": "/ˈdʒɜːni/",
+   "ar": "رحلة (المسافة نفسها)",
+   "pron": "جيرني",
+   "pos": "noun",
+   "ex": "The journey takes three hours.",
+   "ex_ar": "الرحلة بتاخد تلات ساعات.",
+   "rel": "trip · travel",
+   "use": "journey = الطريق نفسه."
+  },
+  {
+   "w": "platform",
+   "ipa": "/ˈplætfɔːm/",
+   "ar": "رصيف المحطة",
+   "pron": "بلاتفورم",
+   "pos": "noun",
+   "ex": "The train leaves from platform 4.",
+   "ex_ar": "القطر بيقوم من رصيف 4.",
+   "rel": "train · station",
+   "use": "on platform 4."
+  },
+  {
+   "w": "seat",
+   "ipa": "/siːt/",
+   "ar": "كرسي / مقعد",
+   "pron": "سيت",
+   "pos": "noun",
+   "ex": "Is this seat free?",
+   "ex_ar": "الكرسي ده فاضي؟",
+   "rel": "train · ticket",
+   "use": "a window seat = كرسي جنب الشباك."
+  },
+  {
+   "w": "flight",
+   "ipa": "/flaɪt/",
+   "ar": "رحلة جوية",
+   "pron": "فلايت",
+   "pos": "noun",
+   "ex": "My flight is at six in the morning.",
+   "ex_ar": "رحلتي الساعة ستة الصبح.",
+   "rel": "plane · airport",
+   "use": "a flight to + مكان."
+  }
+ ],
+ "grammar": {
+  "title": "by + transport, and travel verbs",
+  "ar": "بنقول by train / by bus / by car / by plane / by taxi — بدون a أو the. لكن on foot (ماشي على رجليه). الأفعال: take a bus / take a taxi / take the train، catch a train (تلحق القطر)، miss a train (تفوّت القطر)، get on (تركب)، get off (تنزل). والسؤال: How do you go to work? — I go by bus. أهم غلطة: by foot غلط، الصح on foot؛ و I go to work with bus غلط، الصح by bus.",
+  "examples": [
+   [
+    "I go to work by bus.",
+    "بروح الشغل بالأتوبيس."
+   ],
+   [
+    "She travels to Cairo by train.",
+    "هي بتسافر القاهرة بالقطر."
+   ],
+   [
+    "We went to the airport by taxi.",
+    "رُحنا المطار بالتاكسي."
+   ],
+   [
+    "The journey takes two hours.",
+    "الرحلة بتاخد ساعتين."
+   ],
+   [
+    "I always walk to the shop on foot.",
+    "أنا دايماً بروح المحل ماشي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I go by foot.",
+    "I go on foot.",
+    "ماشي = on foot."
+   ],
+   [
+    "I go to work with bus.",
+    "I go to work by bus.",
+    "المواصلة بـ by."
+   ],
+   [
+    "I take the train from the airport.",
+    "I take the train from the station.",
+    "القطر من المحطة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How do you travel to Alexandria?",
+   "ar": "بتسافر إسكندرية إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "By train. It's faster than the bus.",
+   "ar": "بالقطر. أسرع من الأتوبيس."
+  },
+  {
+   "spk": "A",
+   "text": "How long is the journey?",
+   "ar": "الرحلة بتاخد قد إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "About two hours.",
+   "ar": "حوالي ساعتين."
+  },
+  {
+   "spk": "A",
+   "text": "Do you need a passport?",
+   "ar": "محتاج جواز سفر؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, only for a flight outside the country.",
+   "ar": "لأ، بس للطيارة بره البلد."
+  },
+  {
+   "spk": "A",
+   "text": "Which platform does the train leave from?",
+   "ar": "القطر بيقوم من أنهي رصيف؟"
+  },
+  {
+   "spk": "B",
+   "text": "Platform 3, and I have a window seat.",
+   "ar": "رصيف 3، وعندي كرسي جنب الشباك."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I go to work ___ bus.",
+   "options": [
+    "by",
+    "with",
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "why": "by bus."
+  },
+  {
+   "type": "mcq",
+   "q": "We went to the shop ___ foot.",
+   "options": [
+    "by",
+    "on",
+    "with",
+    "in"
+   ],
+   "answer": 1,
+   "why": "on foot = ماشي."
+  },
+  {
+   "type": "mcq",
+   "q": "The plane leaves from the ___.",
+   "options": [
+    "station",
+    "airport",
+    "platform",
+    "hotel"
+   ],
+   "answer": 1,
+   "why": "الطيارة من المطار."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I go by foot.",
+   "answer": false,
+   "why": "الصح on foot."
+  },
+  {
+   "type": "fill",
+   "q": "Don't forget your ___ when you travel abroad. (جواز سفر)",
+   "answers": [
+    "passport"
+   ],
+   "why": "passport = جواز سفر."
+  },
+  {
+   "type": "fill",
+   "q": "The train leaves from platform ___. (رقم)",
+   "answers": [
+    "four",
+    "4"
+   ],
+   "why": "platform + رقم."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "take",
+    "to",
+    "I",
+    "taxi",
+    "the",
+    "airport"
+   ],
+   "answer": "I take a taxi to the airport",
+   "hint": "باخد تاكسي للمطار"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Is",
+    "seat",
+    "this",
+    "free"
+   ],
+   "answer": "Is this seat free",
+   "hint": "الكرسي ده فاضي؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بسافر القاهرة بالقطر كل أسبوع",
+   "answers": [
+    "I travel to Cairo by train every week",
+    "I go to Cairo by train every week"
+   ],
+   "why": "by + مواصلة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "How long is the journey?",
+   "answers": [
+    "الرحلة بتاخد قد إيه؟",
+    "كم تستغرق الرحلة؟",
+    "الرحلة قد إيه؟"
+   ],
+   "why": "How long = قد إيه (مدة)."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "My ___ is at six in the morning.",
+   "options": [
+    "flight",
+    "platform",
+    "map",
+    "seat"
+   ],
+   "answer": 0,
+   "why": "flight = رحلة جوية."
+  },
+  {
+   "type": "mcq",
+   "q": "I go to school ___ foot every day.",
+   "options": [
+    "by",
+    "on",
+    "with",
+    "at"
+   ],
+   "answer": 1,
+   "why": "on foot."
+  },
+  {
+   "type": "order",
+   "words": [
+    "two",
+    "bought",
+    "I",
+    "tickets"
+   ],
+   "answer": "I bought two tickets",
+   "hint": "اشتريت تذكرتين"
+  },
+  {
+   "type": "order",
+   "words": [
+    "near",
+    "hotel",
+    "The",
+    "is",
+    "beach",
+    "the"
+   ],
+   "answer": "The hotel is near the beach",
+   "hint": "الفندق قريب من البحر"
+  },
+  {
+   "type": "mcq",
+   "q": "My ___ is very heavy — two big bags.",
+   "options": [
+    "luggage",
+    "ticket",
+    "seat",
+    "map"
+   ],
+   "answer": 0,
+   "why": "luggage = شنط السفر."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

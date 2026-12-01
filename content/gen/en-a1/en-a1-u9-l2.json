@@ -1,0 +1,460 @@
+{
+ "id": "en-a1-u9-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 9,
+ "unit_title": "Travel and Transport",
+ "order": 2,
+ "title": "Directions: How do I get to...?",
+ "goal": "Ask for and give directions in a city.",
+ "explain_ar": "الدرس ده عن الاتجاهات. left شمال، right يمين، straight على طول، turn يلف، corner ناصية، traffic lights إشارة المرور، cross يعدّي، bridge كوبري، museum متحف، park حديقة، beach بحر، restaurant مطعم، pharmacy صيدلية، hospital مستشفى، road طريق، far بعيد، lost تايه. السؤال: How do I get to the museum? والرد بالأمر: Go straight, turn left at the corner, cross the road, it's on your right. و next to / opposite / between لوصف المكان.",
+ "vocab": [
+  {
+   "w": "left",
+   "ipa": "/left/",
+   "ar": "شمال / يسار",
+   "pron": "ليفت",
+   "pos": "noun",
+   "ex": "Turn left at the corner.",
+   "ex_ar": "خد شمال عند الناصية.",
+   "rel": "right · turn",
+   "use": "on the left = على الشمال."
+  },
+  {
+   "w": "right",
+   "ipa": "/raɪt/",
+   "ar": "يمين",
+   "pron": "رايت",
+   "pos": "noun",
+   "ex": "The bank is on the right.",
+   "ex_ar": "البنك على اليمين.",
+   "rel": "left · turn",
+   "use": "on the right."
+  },
+  {
+   "w": "straight",
+   "ipa": "/streɪt/",
+   "ar": "على طول",
+   "pron": "ستريت",
+   "pos": "adverb",
+   "ex": "Go straight for 200 metres.",
+   "ex_ar": "امشي على طول 200 متر.",
+   "rel": "turn · road",
+   "use": "go straight ahead."
+  },
+  {
+   "w": "turn",
+   "ipa": "/tɜːn/",
+   "ar": "يلف / يلفّ",
+   "pron": "تيرن",
+   "pos": "verb",
+   "ex": "Turn right after the bridge.",
+   "ex_ar": "خد يمين بعد الكوبري.",
+   "rel": "left · right",
+   "use": "turn left / turn right."
+  },
+  {
+   "w": "corner",
+   "ipa": "/ˈkɔːnə(r)/",
+   "ar": "ناصية / ركن",
+   "pron": "كورنَر",
+   "pos": "noun",
+   "ex": "The shop is on the corner.",
+   "ex_ar": "المحل على الناصية.",
+   "rel": "street · turn",
+   "use": "at the corner."
+  },
+  {
+   "w": "traffic lights",
+   "ipa": "/ˈtræfɪk laɪts/",
+   "ar": "إشارة المرور",
+   "pron": "ترافيك لايتس",
+   "pos": "noun",
+   "ex": "Stop at the traffic lights.",
+   "ex_ar": "قف عند إشارة المرور.",
+   "rel": "road · stop",
+   "use": "at the traffic lights."
+  },
+  {
+   "w": "cross",
+   "ipa": "/krɒs/",
+   "ar": "يعدّي / يعبر",
+   "pron": "كروس",
+   "pos": "verb",
+   "ex": "Cross the road carefully.",
+   "ex_ar": "عدّي الشارع بحرص.",
+   "rel": "road · walk",
+   "use": "cross the street."
+  },
+  {
+   "w": "bridge",
+   "ipa": "/brɪdʒ/",
+   "ar": "كوبري",
+   "pron": "بريدج",
+   "pos": "noun",
+   "ex": "The museum is after the bridge.",
+   "ex_ar": "المتحف بعد الكوبري.",
+   "rel": "river · road",
+   "use": "cross the bridge."
+  },
+  {
+   "w": "museum",
+   "ipa": "/mjuˈziːəm/",
+   "ar": "متحف",
+   "pron": "ميوزيام",
+   "pos": "noun",
+   "ex": "The museum opens at nine.",
+   "ex_ar": "المتحف بيفتح الساعة تسعة.",
+   "rel": "history · visit",
+   "use": "visit a museum."
+  },
+  {
+   "w": "park",
+   "ipa": "/pɑːk/",
+   "ar": "حديقة عامة",
+   "pron": "بارك",
+   "pos": "noun",
+   "ex": "We walk in the park.",
+   "ex_ar": "بنتمشى في الحديقة.",
+   "rel": "garden · trees",
+   "use": "in the park."
+  },
+  {
+   "w": "beach",
+   "ipa": "/biːtʃ/",
+   "ar": "بحر / شاطئ",
+   "pron": "بيتش",
+   "pos": "noun",
+   "ex": "The beach is near the hotel.",
+   "ex_ar": "البحر قريب من الفندق.",
+   "rel": "sea · sand",
+   "use": "on the beach."
+  },
+  {
+   "w": "restaurant",
+   "ipa": "/ˈrestrɒnt/",
+   "ar": "مطعم",
+   "pron": "ريستورانت",
+   "pos": "noun",
+   "ex": "There is a good restaurant here.",
+   "ex_ar": "في مطعم حلو هنا.",
+   "rel": "food · waiter",
+   "use": "at a restaurant."
+  },
+  {
+   "w": "pharmacy",
+   "ipa": "/ˈfɑːməsi/",
+   "ar": "صيدلية",
+   "pron": "فارماسي",
+   "pos": "noun",
+   "ex": "The pharmacy is open until ten.",
+   "ex_ar": "الصيدلية فاتحة لغاية عشرة.",
+   "rel": "medicine · doctor",
+   "use": "at the pharmacy."
+  },
+  {
+   "w": "hospital",
+   "ipa": "/ˈhɒspɪtl/",
+   "ar": "مستشفى",
+   "pron": "هوسبيتل",
+   "pos": "noun",
+   "ex": "The hospital is on this street.",
+   "ex_ar": "المستشفى في الشارع ده.",
+   "rel": "doctor · nurse",
+   "use": "in hospital = في المستشفى (مريض)."
+  },
+  {
+   "w": "road",
+   "ipa": "/rəʊd/",
+   "ar": "طريق / شارع",
+   "pron": "رود",
+   "pos": "noun",
+   "ex": "This road goes to the airport.",
+   "ex_ar": "الطريق ده بيروح المطار.",
+   "rel": "street · cross",
+   "use": "on the road."
+  },
+  {
+   "w": "far",
+   "ipa": "/fɑː(r)/",
+   "ar": "بعيد",
+   "pron": "فار",
+   "pos": "adjective",
+   "ex": "The station is not far from here.",
+   "ex_ar": "المحطة مش بعيدة من هنا.",
+   "rel": "near · distance",
+   "use": "far from = بعيد عن."
+  },
+  {
+   "w": "lost",
+   "ipa": "/lɒst/",
+   "ar": "تايه",
+   "pron": "لوست",
+   "pos": "adjective",
+   "ex": "I'm lost. Can you help me?",
+   "ex_ar": "أنا تايه. ممكن تساعدني؟",
+   "rel": "map · find",
+   "use": "get lost = يتوه."
+  }
+ ],
+ "grammar": {
+  "title": "Imperatives for directions + How do I get to...?",
+  "ar": "الأمر في الإنجليزي بيبقى الفعل لوحده بدون to: Go straight. Turn left. Cross the road. Take the first street. والنفي: Don't turn right. السؤال: How do I get to the station? / Where is the pharmacy? والرد: It's on the left / next to the bank / opposite the mosque / between the shop and the café. أهم غلطة: نسيان on قبل left/right (It's on the left، مش It's in left)، واستخدام go to straight بدل go straight.",
+  "examples": [
+   [
+    "How do I get to the museum?",
+    "أوصل للمتحف إزاي؟"
+   ],
+   [
+    "Go straight and turn left at the traffic lights.",
+    "امشي على طول وخد شمال عند الإشارة."
+   ],
+   [
+    "Cross the bridge, then take the first street on the right.",
+    "عدّي الكوبري، وبعدين خد أول شارع على اليمين."
+   ],
+   [
+    "The pharmacy is opposite the hospital.",
+    "الصيدلية قصاد المستشفى."
+   ],
+   [
+    "I'm lost. Is the beach far from here?",
+    "أنا تايه. البحر بعيد من هنا؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "Go to straight.",
+    "Go straight.",
+    "straight بدون to."
+   ],
+   [
+    "It's in the left.",
+    "It's on the left.",
+    "on the left."
+   ],
+   [
+    "How I get to the station?",
+    "How do I get to the station?",
+    "السؤال محتاج do."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Excuse me, how do I get to the museum?",
+   "ar": "لو سمحت، أوصل للمتحف إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Go straight for two minutes, then turn left at the traffic lights.",
+   "ar": "امشي على طول دقيقتين، وبعدين خد شمال عند الإشارة."
+  },
+  {
+   "spk": "A",
+   "text": "Is it far?",
+   "ar": "بعيد؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it's near the park.",
+   "ar": "لأ، قريب من الحديقة."
+  },
+  {
+   "spk": "A",
+   "text": "And is there a pharmacy near here?",
+   "ar": "وفي صيدلية قريبة من هنا؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, opposite the hospital, on the right.",
+   "ar": "أيوه، قصاد المستشفى، على اليمين."
+  },
+  {
+   "spk": "A",
+   "text": "Thank you. And the beach?",
+   "ar": "شكراً. والبحر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Cross the bridge and go straight — it's not far.",
+   "ar": "عدّي الكوبري وامشي على طول — مش بعيد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ left at the corner.",
+   "options": [
+    "Turn",
+    "Turning",
+    "To turn",
+    "Turns"
+   ],
+   "answer": 0,
+   "why": "الأمر بالفعل الأساسي."
+  },
+  {
+   "type": "mcq",
+   "q": "The bank is ___ the right.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": 0,
+   "why": "on the right."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the road carefully.",
+   "options": [
+    "Cross",
+    "Across",
+    "Crossing",
+    "Crossed"
+   ],
+   "answer": 0,
+   "why": "الأمر: Cross."
+  },
+  {
+   "type": "tf",
+   "q": "We say: Go to straight.",
+   "answer": false,
+   "why": "الصح Go straight."
+  },
+  {
+   "type": "fill",
+   "q": "Stop at the traffic ___. (إشارة المرور)",
+   "answers": [
+    "lights"
+   ],
+   "why": "traffic lights."
+  },
+  {
+   "type": "fill",
+   "q": "The museum is ___ from here. (بعيد)",
+   "answers": [
+    "far"
+   ],
+   "why": "far from = بعيد عن."
+  },
+  {
+   "type": "order",
+   "words": [
+    "left",
+    "Turn",
+    "the",
+    "at",
+    "corner"
+   ],
+   "answer": "Turn left at the corner",
+   "hint": "خد شمال عند الناصية"
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "The",
+    "the",
+    "pharmacy",
+    "opposite",
+    "hospital"
+   ],
+   "answer": "The pharmacy is opposite the hospital",
+   "hint": "الصيدلية قصاد المستشفى"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "امشي على طول وخد يمين بعد الكوبري",
+   "answers": [
+    "Go straight and turn right after the bridge",
+    "Go straight and take a right after the bridge"
+   ],
+   "why": "الأمر + after."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "How do I get to the beach?",
+   "answers": [
+    "أوصل للبحر إزاي؟",
+    "إزاي أروح البحر؟",
+    "كيف أصل إلى الشاطئ؟"
+   ],
+   "why": "How do I get to...?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The park is ___ the museum. (جنب)",
+   "options": [
+    "next to",
+    "next",
+    "in next",
+    "on next"
+   ],
+   "answer": 0,
+   "why": "next to = جنب."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm ___. Can you help me?",
+   "options": [
+    "lost",
+    "far",
+    "left",
+    "turn"
+   ],
+   "answer": 0,
+   "why": "lost = تايه."
+  },
+  {
+   "type": "order",
+   "words": [
+    "straight",
+    "Go",
+    "the",
+    "to",
+    "station"
+   ],
+   "answer": "Go straight to the station",
+   "hint": "امشي على طول للمحطة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "There",
+    "restaurant",
+    "is",
+    "near",
+    "here"
+   ],
+   "answer": "There is a restaurant near here",
+   "hint": "في مطعم قريب من هنا"
+  },
+  {
+   "type": "mcq",
+   "q": "Turn ___ after the bridge. (يمين)",
+   "options": [
+    "right",
+    "left",
+    "straight",
+    "corner"
+   ],
+   "answer": 0,
+   "why": "turn right."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
