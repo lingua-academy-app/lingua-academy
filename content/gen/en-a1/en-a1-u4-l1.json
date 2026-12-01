@@ -1,0 +1,447 @@
+{
+ "id": "en-a1-u4-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 4,
+ "unit_title": "Home and Food",
+ "order": 1,
+ "title": "Rooms and furniture: there is / there are",
+ "goal": "Name the rooms and furniture in a home and say what is in a room.",
+ "explain_ar": "الدرس ده عن البيت. room أوضة، bedroom أوضة نوم، kitchen مطبخ، bathroom حمام، living room أوضة الجلوس. والأثاث: bed سرير، table ترابيزة، chair كرسي، sofa كنبة. عشان تقول إن في حاجة موجودة بنستخدم there is للمفرد و there are للجمع: There is a bed in my room / There are two chairs. النفي: There isn't a TV / There aren't any chairs. والسؤال: Is there a lift? Are there any shops? والرد: Yes, there is / No, there aren't.",
+ "vocab": [
+  {
+   "w": "room",
+   "ipa": "/ruːm/",
+   "ar": "أوضة",
+   "pron": "روم",
+   "pos": "noun",
+   "ex": "My room is small but nice.",
+   "ex_ar": "أوضتي صغيرة بس حلوة.",
+   "rel": "bedroom · living room · space (مساحة)",
+   "use": "room كمان معناها مساحة: There is room for two."
+  },
+  {
+   "w": "bedroom",
+   "ipa": "/ˈbedruːm/",
+   "ar": "أوضة نوم",
+   "pron": "بيدروم",
+   "pos": "noun",
+   "ex": "We have two bedrooms.",
+   "ex_ar": "عندنا أوضتين نوم.",
+   "rel": "bed · room",
+   "use": "a two-bedroom flat = شقة أوضتين."
+  },
+  {
+   "w": "kitchen",
+   "ipa": "/ˈkɪtʃɪn/",
+   "ar": "مطبخ",
+   "pron": "كيتشن",
+   "pos": "noun",
+   "ex": "My mother is in the kitchen.",
+   "ex_ar": "أمي في المطبخ.",
+   "rel": "cook · fridge",
+   "use": "in the kitchen دايما."
+  },
+  {
+   "w": "bathroom",
+   "ipa": "/ˈbɑːθruːm/",
+   "ar": "حمام",
+   "pron": "باثروم",
+   "pos": "noun",
+   "ex": "The bathroom is next to my bedroom.",
+   "ex_ar": "الحمام جنب أوضة نومي.",
+   "rel": "shower · toilet",
+   "use": "في أمريكا بيقولوا bathroom أو restroom."
+  },
+  {
+   "w": "living room",
+   "ipa": "/ˈlɪvɪŋ ruːm/",
+   "ar": "أوضة الجلوس",
+   "pron": "ليفينج روم",
+   "pos": "noun",
+   "ex": "We watch TV in the living room.",
+   "ex_ar": "بنشوف تلفزيون في أوضة الجلوس.",
+   "rel": "sofa · TV",
+   "use": "أوضة الجلوس والضيوف. في أمريكا: living room أو family room."
+  },
+  {
+   "w": "table",
+   "ipa": "/ˈteɪbl/",
+   "ar": "ترابيزة",
+   "pron": "تيبل",
+   "pos": "noun",
+   "ex": "The food is on the table.",
+   "ex_ar": "الأكل على الترابيزة.",
+   "rel": "chair · desk (مكتب)",
+   "use": "at the table = قاعد على الترابيزة."
+  },
+  {
+   "w": "chair",
+   "ipa": "/tʃeə/",
+   "ar": "كرسي",
+   "pron": "تشير",
+   "pos": "noun",
+   "ex": "There are four chairs.",
+   "ex_ar": "في أربع كراسي.",
+   "rel": "sit (يقعد) · armchair",
+   "use": "sit on a chair (بتقعد على)."
+  },
+  {
+   "w": "bed",
+   "ipa": "/bed/",
+   "ar": "سرير",
+   "pron": "بيد",
+   "pos": "noun",
+   "ex": "My bed is next to the window.",
+   "ex_ar": "سريري جنب الشباك.",
+   "rel": "sleep (ينام) · bedroom",
+   "use": "in bed = في السرير (نايم). go to bed = يروح ينام."
+  },
+  {
+   "w": "sofa",
+   "ipa": "/ˈsəʊfə/",
+   "ar": "كنبة",
+   "pron": "صوفا",
+   "pos": "noun",
+   "ex": "The cat is on the sofa.",
+   "ex_ar": "القطة على الكنبة.",
+   "rel": "armchair · couch (أمريكي)",
+   "use": "في أمريكا بيقولوا couch أكتر."
+  },
+  {
+   "w": "window",
+   "ipa": "/ˈwɪndəʊ/",
+   "ar": "شباك",
+   "pron": "ويندو",
+   "pos": "noun",
+   "ex": "Open the window, please.",
+   "ex_ar": "افتح الشباك من فضلك.",
+   "rel": "door · light",
+   "use": "by the window = جنب الشباك."
+  },
+  {
+   "w": "door",
+   "ipa": "/dɔː/",
+   "ar": "باب",
+   "pron": "دور",
+   "pos": "noun",
+   "ex": "Close the door, please.",
+   "ex_ar": "اقفل الباب من فضلك.",
+   "rel": "window · gate (بوابة)",
+   "use": "at the door = على الباب. next door = البيت اللي جنب."
+  },
+  {
+   "w": "wall",
+   "ipa": "/wɔːl/",
+   "ar": "حيطة",
+   "pron": "وول",
+   "pos": "noun",
+   "ex": "There is a picture on the wall.",
+   "ex_ar": "في صورة على الحيطة.",
+   "rel": "floor · ceiling",
+   "use": "on the wall (معلقة على الحيطة)."
+  },
+  {
+   "w": "floor",
+   "ipa": "/flɔː/",
+   "ar": "أرضية / دور",
+   "pron": "فلور",
+   "pos": "noun",
+   "ex": "The keys are on the floor.",
+   "ex_ar": "المفاتيح على الأرض.",
+   "rel": "wall · ground",
+   "use": "floor كمان معناها الدور: on the third floor."
+  },
+  {
+   "w": "lamp",
+   "ipa": "/læmp/",
+   "ar": "لمبة / أباجورة",
+   "pron": "لامب",
+   "pos": "noun",
+   "ex": "There is a lamp next to my bed.",
+   "ex_ar": "في أباجورة جنب سريري.",
+   "rel": "light · dark",
+   "use": "turn on the lamp = يشغّل النور."
+  },
+  {
+   "w": "mirror",
+   "ipa": "/ˈmɪrə/",
+   "ar": "مراية",
+   "pron": "ميرا",
+   "pos": "noun",
+   "ex": "The mirror is in the bathroom.",
+   "ex_ar": "المراية في الحمام.",
+   "rel": "look at · glass",
+   "use": "look in the mirror = يبص في المراية."
+  },
+  {
+   "w": "cupboard",
+   "ipa": "/ˈkʌbəd/",
+   "ar": "دولاب",
+   "pron": "كابرد",
+   "pos": "noun",
+   "ex": "The cups are in the cupboard.",
+   "ex_ar": "الكوبايات في الدولاب.",
+   "rel": "wardrobe (دولاب هدوم) · shelf (رف)",
+   "use": "cupboard للمطبخ، wardrobe للهدوم. الـ p مش منطوقة."
+  },
+  {
+   "w": "flat",
+   "ipa": "/flæt/",
+   "ar": "شقة",
+   "pron": "فلات",
+   "pos": "noun",
+   "ex": "I live in a small flat.",
+   "ex_ar": "ساكن في شقة صغيرة.",
+   "rel": "apartment (أمريكي) · house (بيت)",
+   "use": "flat بريطاني، apartment أمريكي."
+  }
+ ],
+ "grammar": {
+  "title": "there is / there are",
+  "ar": "there is و there are معناهم (في / يوجد). بنستخدم there is مع المفرد أو غير المعدود: There is a table in the kitchen. و there are مع الجمع: There are two chairs. النفي: There isn't a TV / There aren't any chairs. السؤال: Is there a lift? Are there any shops near here? والرد القصير: Yes, there is / No, there isn't / Yes, there are / No, there aren't. أهم غلطة: مابنقولش It has a table في الوصف، ولا بنستخدم have مع الأماكن في الوصف ده.",
+  "examples": [
+   [
+    "There is a bed and a desk in my room.",
+    "في سرير ومكتب في أوضتي."
+   ],
+   [
+    "There are three rooms in my flat.",
+    "في تلات أوض في شقتي."
+   ],
+   [
+    "There isn't a lift in our building.",
+    "مفيش أسنسير في عمارتنا."
+   ],
+   [
+    "Is there a bathroom upstairs? — Yes, there is.",
+    "في حمام فوق؟ — أيوه."
+   ],
+   [
+    "Are there any shops near your house?",
+    "في محلات قريبة من بيتك؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "There is two chairs.",
+    "There are two chairs.",
+    "الجمع ياخد are."
+   ],
+   [
+    "It has a big kitchen in my flat.",
+    "There is a big kitchen in my flat.",
+    "في وصف المكان بنستخدم there is/are."
+   ],
+   [
+    "There are a bed in my room.",
+    "There is a bed in my room.",
+    "المفرد ياخد is."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is your new flat big?",
+   "ar": "شقتك الجديدة كبيرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's small. There are two rooms and a kitchen.",
+   "ar": "صغيرة. في أوضتين ومطبخ."
+  },
+  {
+   "spk": "A",
+   "text": "Is there a balcony?",
+   "ar": "في بلكونة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, there is. It's next to the living room.",
+   "ar": "أيوه. جنب أوضة الجلوس."
+  },
+  {
+   "spk": "A",
+   "text": "And what is in your bedroom?",
+   "ar": "وفي أوضة نومك إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "There is a bed, a cupboard and a small table.",
+   "ar": "في سرير ودولاب وترابيزة صغيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Are there any chairs?",
+   "ar": "في كراسي؟"
+  },
+  {
+   "spk": "B",
+   "text": "There aren't any chairs, but there's a sofa.",
+   "ar": "مفيش كراسي، بس في كنبة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ two beds in my room.",
+   "options": [
+    "There is",
+    "There are",
+    "It is",
+    "They is"
+   ],
+   "answer": 1,
+   "why": "الجمع (two beds) ياخد There are."
+  },
+  {
+   "type": "mcq",
+   "q": "___ a lamp next to the bed.",
+   "options": [
+    "There is",
+    "There are",
+    "There have",
+    "It has"
+   ],
+   "answer": 0,
+   "why": "المفرد ياخد There is."
+  },
+  {
+   "type": "mcq",
+   "q": "You cook in the ___.",
+   "options": [
+    "bedroom",
+    "kitchen",
+    "bathroom",
+    "living room"
+   ],
+   "answer": 1,
+   "why": "المطبخ = kitchen."
+  },
+  {
+   "type": "tf",
+   "q": "We sleep in the kitchen.",
+   "answer": false,
+   "why": "بننام في bedroom."
+  },
+  {
+   "type": "fill",
+   "q": "There ___ a table in the kitchen.",
+   "answers": [
+    "is"
+   ],
+   "why": "مفرد: There is."
+  },
+  {
+   "type": "fill",
+   "q": "The cups are in the ___ (دولاب).",
+   "answers": [
+    "cupboard"
+   ],
+   "why": "الدولاب = cupboard."
+  },
+  {
+   "type": "order",
+   "words": [
+    "are",
+    "There",
+    "chairs",
+    "two"
+   ],
+   "answer": "There are two chairs",
+   "hint": "في كرسيين"
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "bedroom",
+    "There",
+    "bed",
+    "a",
+    "my",
+    "in"
+   ],
+   "answer": "There is a bed in my bedroom",
+   "hint": "في سرير في أوضة نومي"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "في مطبخ كبير في شقتي",
+   "answers": [
+    "There is a big kitchen in my flat",
+    "There's a big kitchen in my flat",
+    "There is a big kitchen in my apartment"
+   ],
+   "why": "There is + a big kitchen."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "There aren't any chairs in the room.",
+   "answers": [
+    "مفيش كراسي في الأوضة",
+    "مفيش كراسي في الاوضة",
+    "لا توجد كراسي في الغرفة"
+   ],
+   "why": "There aren't any = مفيش."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ any shops near your house?",
+   "options": [
+    "Is there",
+    "Are there",
+    "There are",
+    "Have there"
+   ],
+   "answer": 1,
+   "why": "السؤال عن الجمع: Are there any...?"
+  },
+  {
+   "type": "mcq",
+   "q": "The food is ___ the table.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 1,
+   "why": "على الترابيزة = on the table."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "There",
+    "is",
+    "window",
+    "big"
+   ],
+   "answer": "There is a big window",
+   "hint": "في شباك كبير"
+  },
+  {
+   "type": "order",
+   "words": [
+    "isn't",
+    "There",
+    "lift",
+    "a"
+   ],
+   "answer": "There isn't a lift",
+   "hint": "مفيش أسنسير"
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

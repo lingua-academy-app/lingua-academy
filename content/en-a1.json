@@ -5188,280 +5188,446 @@
   "unit": 4,
   "unit_title": "Home and Food",
   "order": 1,
-  "title": "Rooms and furniture",
-  "goal": "Learn how to talk about rooms in a house and use 'there is' and 'there are' to describe furniture.",
-  "explain_ar": "أهلاً بيكم يا شباب في درس النهاردة! هنتكلم عن البيت وأوض البيت (rooms) زي المطبخ ووضة النوم. ولما نعوز نقول إن فيه حاجة جوه الأوضة، بنستخدم قاعدة مهمة أوي: there is للمفرد (حاجة واحدة زي a bed) و there are للجمع (حاجة كتيرة زي two chairs). يعني مثلاً بنقول: There is a table in the kitchen, وفي الأوضة بنقول: There are two beds in the bedroom. يلا بينا نتعلم الكلمات الجديدة ونتدرب عليها سوا عشان نعرف نوصف بيوتنا بكل سهولة!",
+  "title": "Rooms and furniture: there is / there are",
+  "goal": "Name the rooms and furniture in a home and say what is in a room.",
+  "explain_ar": "الدرس ده عن البيت. room أوضة، bedroom أوضة نوم، kitchen مطبخ، bathroom حمام، living room أوضة الجلوس. والأثاث: bed سرير، table ترابيزة، chair كرسي، sofa كنبة. عشان تقول إن في حاجة موجودة بنستخدم there is للمفرد و there are للجمع: There is a bed in my room / There are two chairs. النفي: There isn't a TV / There aren't any chairs. والسؤال: Is there a lift? Are there any shops? والرد: Yes, there is / No, there aren't.",
   "vocab": [
    {
+    "w": "room",
+    "ipa": "/ruːm/",
+    "ar": "أوضة",
+    "pron": "روم",
+    "pos": "noun",
+    "ex": "My room is small but nice.",
+    "ex_ar": "أوضتي صغيرة بس حلوة.",
+    "rel": "bedroom · living room · space (مساحة)",
+    "use": "room كمان معناها مساحة: There is room for two."
+   },
+   {
     "w": "bedroom",
-    "ar": "غرفة نوم",
+    "ipa": "/ˈbedruːm/",
+    "ar": "أوضة نوم",
     "pron": "بيدروم",
     "pos": "noun",
-    "ex": "My bedroom is very big.",
-    "ex_ar": "غرفة نومي كبيرة جداً."
+    "ex": "We have two bedrooms.",
+    "ex_ar": "عندنا أوضتين نوم.",
+    "rel": "bed · room",
+    "use": "a two-bedroom flat = شقة أوضتين."
    },
    {
     "w": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
     "ar": "مطبخ",
     "pron": "كيتشن",
     "pos": "noun",
-    "ex": "There is a table in the kitchen.",
-    "ex_ar": "فيه ترابيزة في المطبخ."
-   },
-   {
-    "w": "living room",
-    "ar": "غرفة المعيشة",
-    "pron": "ليفنج روم",
-    "pos": "noun",
-    "ex": "We sit in the living room.",
-    "ex_ar": "إحنا بنقعد في غرفة المعيشة."
+    "ex": "My mother is in the kitchen.",
+    "ex_ar": "أمي في المطبخ.",
+    "rel": "cook · fridge",
+    "use": "in the kitchen دايما."
    },
    {
     "w": "bathroom",
+    "ipa": "/ˈbɑːθruːm/",
     "ar": "حمام",
     "pron": "باثروم",
     "pos": "noun",
-    "ex": "The bathroom is clean.",
-    "ex_ar": "الحمام نظيف."
+    "ex": "The bathroom is next to my bedroom.",
+    "ex_ar": "الحمام جنب أوضة نومي.",
+    "rel": "shower · toilet",
+    "use": "في أمريكا بيقولوا bathroom أو restroom."
    },
    {
-    "w": "bed",
-    "ar": "سرير",
-    "pron": "بيد",
+    "w": "living room",
+    "ipa": "/ˈlɪvɪŋ ruːm/",
+    "ar": "أوضة الجلوس",
+    "pron": "ليفينج روم",
     "pos": "noun",
-    "ex": "There is a bed in my bedroom.",
-    "ex_ar": "فيه سرير في غرفة نومي."
-   },
-   {
-    "w": "chair",
-    "ar": "كرسي",
-    "pron": "شير",
-    "pos": "noun",
-    "ex": "There is a chair near the desk.",
-    "ex_ar": "فيه كرسي جنب المكتب."
+    "ex": "We watch TV in the living room.",
+    "ex_ar": "بنشوف تلفزيون في أوضة الجلوس.",
+    "rel": "sofa · TV",
+    "use": "أوضة الجلوس والضيوف. في أمريكا: living room أو family room."
    },
    {
     "w": "table",
+    "ipa": "/ˈteɪbl/",
     "ar": "ترابيزة",
     "pron": "تيبل",
     "pos": "noun",
-    "ex": "There are four chairs at the table.",
-    "ex_ar": "فيه أربع كراسي على الترابيزة."
+    "ex": "The food is on the table.",
+    "ex_ar": "الأكل على الترابيزة.",
+    "rel": "chair · desk (مكتب)",
+    "use": "at the table = قاعد على الترابيزة."
+   },
+   {
+    "w": "chair",
+    "ipa": "/tʃeə/",
+    "ar": "كرسي",
+    "pron": "تشير",
+    "pos": "noun",
+    "ex": "There are four chairs.",
+    "ex_ar": "في أربع كراسي.",
+    "rel": "sit (يقعد) · armchair",
+    "use": "sit on a chair (بتقعد على)."
+   },
+   {
+    "w": "bed",
+    "ipa": "/bed/",
+    "ar": "سرير",
+    "pron": "بيد",
+    "pos": "noun",
+    "ex": "My bed is next to the window.",
+    "ex_ar": "سريري جنب الشباك.",
+    "rel": "sleep (ينام) · bedroom",
+    "use": "in bed = في السرير (نايم). go to bed = يروح ينام."
    },
    {
     "w": "sofa",
+    "ipa": "/ˈsəʊfə/",
     "ar": "كنبة",
-    "pron": "سوفا",
+    "pron": "صوفا",
     "pos": "noun",
-    "ex": "There is a red sofa in the living room.",
-    "ex_ar": "فيه كنبة حمراء في غرفة المعيشة."
+    "ex": "The cat is on the sofa.",
+    "ex_ar": "القطة على الكنبة.",
+    "rel": "armchair · couch (أمريكي)",
+    "use": "في أمريكا بيقولوا couch أكتر."
+   },
+   {
+    "w": "window",
+    "ipa": "/ˈwɪndəʊ/",
+    "ar": "شباك",
+    "pron": "ويندو",
+    "pos": "noun",
+    "ex": "Open the window, please.",
+    "ex_ar": "افتح الشباك من فضلك.",
+    "rel": "door · light",
+    "use": "by the window = جنب الشباك."
+   },
+   {
+    "w": "door",
+    "ipa": "/dɔː/",
+    "ar": "باب",
+    "pron": "دور",
+    "pos": "noun",
+    "ex": "Close the door, please.",
+    "ex_ar": "اقفل الباب من فضلك.",
+    "rel": "window · gate (بوابة)",
+    "use": "at the door = على الباب. next door = البيت اللي جنب."
+   },
+   {
+    "w": "wall",
+    "ipa": "/wɔːl/",
+    "ar": "حيطة",
+    "pron": "وول",
+    "pos": "noun",
+    "ex": "There is a picture on the wall.",
+    "ex_ar": "في صورة على الحيطة.",
+    "rel": "floor · ceiling",
+    "use": "on the wall (معلقة على الحيطة)."
+   },
+   {
+    "w": "floor",
+    "ipa": "/flɔː/",
+    "ar": "أرضية / دور",
+    "pron": "فلور",
+    "pos": "noun",
+    "ex": "The keys are on the floor.",
+    "ex_ar": "المفاتيح على الأرض.",
+    "rel": "wall · ground",
+    "use": "floor كمان معناها الدور: on the third floor."
+   },
+   {
+    "w": "lamp",
+    "ipa": "/læmp/",
+    "ar": "لمبة / أباجورة",
+    "pron": "لامب",
+    "pos": "noun",
+    "ex": "There is a lamp next to my bed.",
+    "ex_ar": "في أباجورة جنب سريري.",
+    "rel": "light · dark",
+    "use": "turn on the lamp = يشغّل النور."
+   },
+   {
+    "w": "mirror",
+    "ipa": "/ˈmɪrə/",
+    "ar": "مراية",
+    "pron": "ميرا",
+    "pos": "noun",
+    "ex": "The mirror is in the bathroom.",
+    "ex_ar": "المراية في الحمام.",
+    "rel": "look at · glass",
+    "use": "look in the mirror = يبص في المراية."
+   },
+   {
+    "w": "cupboard",
+    "ipa": "/ˈkʌbəd/",
+    "ar": "دولاب",
+    "pron": "كابرد",
+    "pos": "noun",
+    "ex": "The cups are in the cupboard.",
+    "ex_ar": "الكوبايات في الدولاب.",
+    "rel": "wardrobe (دولاب هدوم) · shelf (رف)",
+    "use": "cupboard للمطبخ، wardrobe للهدوم. الـ p مش منطوقة."
+   },
+   {
+    "w": "flat",
+    "ipa": "/flæt/",
+    "ar": "شقة",
+    "pron": "فلات",
+    "pos": "noun",
+    "ex": "I live in a small flat.",
+    "ex_ar": "ساكن في شقة صغيرة.",
+    "rel": "apartment (أمريكي) · house (بيت)",
+    "use": "flat بريطاني، apartment أمريكي."
    }
   ],
   "grammar": {
-   "title": "There is / There are",
-   "ar": "بنستخدم There is مع الاسم المفرد (حاجة واحدة وقبلها a أو an)، وبنستخدم There are مع الاسم الجمع (حاجة كتيرة وآخرها s الجمع).",
+   "title": "there is / there are",
+   "ar": "there is و there are معناهم (في / يوجد). بنستخدم there is مع المفرد أو غير المعدود: There is a table in the kitchen. و there are مع الجمع: There are two chairs. النفي: There isn't a TV / There aren't any chairs. السؤال: Is there a lift? Are there any shops near here? والرد القصير: Yes, there is / No, there isn't / Yes, there are / No, there aren't. أهم غلطة: مابنقولش It has a table في الوصف، ولا بنستخدم have مع الأماكن في الوصف ده.",
    "examples": [
     [
-     "There is a bed in the bedroom.",
-     "فيه سرير في غرفة النوم."
+     "There is a bed and a desk in my room.",
+     "في سرير ومكتب في أوضتي."
     ],
     [
-     "There are two chairs in the kitchen.",
-     "فيه كرسيين في المطبخ."
+     "There are three rooms in my flat.",
+     "في تلات أوض في شقتي."
     ],
     [
-     "There is a sofa in the living room.",
-     "فيه كنبة في غرفة المعيشة."
+     "There isn't a lift in our building.",
+     "مفيش أسنسير في عمارتنا."
     ],
     [
-     "There are three windows in the room.",
-     "فيه تلات شبابيك في الغرفة."
+     "Is there a bathroom upstairs? — Yes, there is.",
+     "في حمام فوق؟ — أيوه."
+    ],
+    [
+     "Are there any shops near your house?",
+     "في محلات قريبة من بيتك؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "There is two chairs.",
+     "There are two chairs.",
+     "الجمع ياخد are."
+    ],
+    [
+     "It has a big kitchen in my flat.",
+     "There is a big kitchen in my flat.",
+     "في وصف المكان بنستخدم there is/are."
+    ],
+    [
+     "There are a bed in my room.",
+     "There is a bed in my room.",
+     "المفرد ياخد is."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Welcome to my new house!",
-    "ar": "أهلاً بيك في بيتي الجديد!"
+    "text": "Is your new flat big?",
+    "ar": "شقتك الجديدة كبيرة؟"
    },
    {
     "spk": "B",
-    "text": "Thank you! It is very nice.",
-    "ar": "شكراً ليك! البيت جميل جداً."
+    "text": "It's small. There are two rooms and a kitchen.",
+    "ar": "صغيرة. في أوضتين ومطبخ."
    },
    {
     "spk": "A",
-    "text": "This is the living room. There is a big sofa here.",
-    "ar": "دي غرفة المعيشة. فيه كنبة كبيرة هنا."
+    "text": "Is there a balcony?",
+    "ar": "في بلكونة؟"
    },
    {
     "spk": "B",
-    "text": "And is that the kitchen?",
-    "ar": "وهو ده المطبخ؟"
+    "text": "Yes, there is. It's next to the living room.",
+    "ar": "أيوه. جنب أوضة الجلوس."
    },
    {
     "spk": "A",
-    "text": "Yes, there is a table and four chairs in the kitchen.",
-    "ar": "أيوه، فيه ترابيزة وأربع كراسي في المطبخ."
+    "text": "And what is in your bedroom?",
+    "ar": "وفي أوضة نومك إيه؟"
    },
    {
     "spk": "B",
-    "text": "Great! Where is the bedroom?",
-    "ar": "عظيم! فين غرفة النوم؟"
+    "text": "There is a bed, a cupboard and a small table.",
+    "ar": "في سرير ودولاب وترابيزة صغيرة."
    },
    {
     "spk": "A",
-    "text": "There is one bedroom upstairs with a comfortable bed.",
-    "ar": "فيه غرفة نوم واحدة فوق السلم ومعاها سرير مريح."
+    "text": "Are there any chairs?",
+    "ar": "في كراسي؟"
+   },
+   {
+    "spk": "B",
+    "text": "There aren't any chairs, but there's a sofa.",
+    "ar": "مفيش كراسي، بس في كنبة."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Choose the correct option: ___ a bed in my bedroom.",
+    "q": "___ two beds in my room.",
     "options": [
      "There is",
      "There are",
-     "Are there",
-     "Is there"
+     "It is",
+     "They is"
+    ],
+    "answer": 1,
+    "why": "الجمع (two beds) ياخد There are."
+   },
+   {
+    "type": "mcq",
+    "q": "___ a lamp next to the bed.",
+    "options": [
+     "There is",
+     "There are",
+     "There have",
+     "It has"
     ],
     "answer": 0,
-    "why": "لأن bed مفرد وبتاخد There is."
+    "why": "المفرد ياخد There is."
    },
    {
     "type": "mcq",
-    "q": "Choose the correct option: ___ three chairs in the kitchen.",
+    "q": "You cook in the ___.",
     "options": [
-     "There be",
-     "There am",
-     "There is",
-     "There are"
-    ],
-    "answer": 3,
-    "why": "لأن three chairs جمع وبتاخد There are."
-   },
-   {
-    "type": "tf",
-    "q": "We use 'There is' for singular nouns.",
-    "answer": true,
-    "why": "صح، بنستخدم There is مع المفرد زي a book أو a bed."
-   },
-   {
-    "type": "tf",
-    "q": "We use 'There are' for one chair.",
-    "answer": false,
-    "why": "غلط، كرسي واحد مفرد وبياخد There is مش There are."
-   },
-   {
-    "type": "fill",
-    "q": "___ is a red sofa in the living room.",
-    "answers": [
-     "There"
-    ],
-    "why": "بنكمل الجملة بقاعدة There is."
-   },
-   {
-    "type": "fill",
-    "q": "There ___ two beds in the bedroom.",
-    "answers": [
-     "are"
-    ],
-    "why": "عشان two beds جمع فلازم نستخدم are."
-   },
-   {
-    "type": "order",
-    "words": [
-     "is",
-     "There",
+     "bedroom",
      "kitchen",
-     "the",
-     "in",
-     "table",
-     "a"
+     "bathroom",
+     "living room"
     ],
-    "answer": "There is a table in the kitchen",
-    "hint": "رتب الكلمات عشان تقول 'فيه ترابيزة في المطبخ'"
+    "answer": 1,
+    "why": "المطبخ = kitchen."
    },
    {
-    "type": "translate",
-    "dir": "ar2t",
-    "prompt": "ترجم: فيه سرير في غرفة النوم.",
+    "type": "tf",
+    "q": "We sleep in the kitchen.",
+    "answer": false,
+    "why": "بننام في bedroom."
+   },
+   {
+    "type": "fill",
+    "q": "There ___ a table in the kitchen.",
     "answers": [
-     "There is a bed in the bedroom"
+     "is"
     ],
-    "why": "الترجمة الصح بتبدأ بـ There is عشان سرير مفرد."
+    "why": "مفرد: There is."
    },
    {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "Translate: There are two chairs.",
+    "type": "fill",
+    "q": "The cups are in the ___ (دولاب).",
     "answers": [
-     "فيه كراسي اثنين",
-     "فيه كرسيين",
-     "يوجد كرسيان"
+     "cupboard"
     ],
-    "why": "Two chairs معناه كراسي اثنين أو كرسيين."
-   }
-  ],
-  "quiz": [
-   {
-    "type": "mcq",
-    "q": "Choose the correct phrase: ___ a big kitchen in my house.",
-    "options": [
-     "There am",
-     "There be",
-     "There is",
-     "There are"
-    ],
-    "answer": 2,
-    "why": "kitchen مفرد وبتاخد There is."
-   },
-   {
-    "type": "mcq",
-    "q": "Choose the correct phrase: ___ four windows in the living room.",
-    "options": [
-     "Are",
-     "There is",
-     "There are",
-     "Is there"
-    ],
-    "answer": 2,
-    "why": "four windows جمع وبتاخد There are."
+    "why": "الدولاب = cupboard."
    },
    {
     "type": "order",
     "words": [
      "are",
      "There",
-     "bedroom",
-     "the",
-     "in",
-     "beds",
+     "chairs",
      "two"
     ],
-    "answer": "There are two beds in the bedroom",
-    "hint": "رتب الكلمات عشان تقول 'فيه سريرين في غرفة النوم'"
+    "answer": "There are two chairs",
+    "hint": "في كرسيين"
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "bedroom",
+     "There",
+     "bed",
+     "a",
+     "my",
+     "in"
+    ],
+    "answer": "There is a bed in my bedroom",
+    "hint": "في سرير في أوضة نومي"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في مطبخ كبير في شقتي",
+    "answers": [
+     "There is a big kitchen in my flat",
+     "There's a big kitchen in my flat",
+     "There is a big kitchen in my apartment"
+    ],
+    "why": "There is + a big kitchen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "There aren't any chairs in the room.",
+    "answers": [
+     "مفيش كراسي في الأوضة",
+     "مفيش كراسي في الاوضة",
+     "لا توجد كراسي في الغرفة"
+    ],
+    "why": "There aren't any = مفيش."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "___ any shops near your house?",
+    "options": [
+     "Is there",
+     "Are there",
+     "There are",
+     "Have there"
+    ],
+    "answer": 1,
+    "why": "السؤال عن الجمع: Are there any...?"
    },
    {
     "type": "mcq",
-    "q": "Which room do we usually cook food in?",
+    "q": "The food is ___ the table.",
     "options": [
-     "bathroom",
-     "bedroom",
-     "living room",
-     "kitchen"
+     "in",
+     "on",
+     "at",
+     "to"
     ],
-    "answer": 3,
-    "why": "المطبخ (kitchen) هو المكان اللي بنطبخ فيه."
+    "answer": 1,
+    "why": "على الترابيزة = on the table."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "There",
+     "is",
+     "window",
+     "big"
+    ],
+    "answer": "There is a big window",
+    "hint": "في شباك كبير"
+   },
+   {
+    "type": "order",
+    "words": [
+     "isn't",
+     "There",
+     "lift",
+     "a"
+    ],
+    "answer": "There isn't a lift",
+    "hint": "مفيش أسنسير"
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
+   "by": "authored-in-session",
    "changes": [],
-   "at": "2026-11-30",
+   "at": "2026-12-01",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u4-l2",
@@ -5470,263 +5636,1242 @@
   "unit": 4,
   "unit_title": "Home and Food",
   "order": 2,
-  "title": "Food and drink: I like / I would like",
-  "goal": "Learn how to talk about food preferences using 'I like' and polite requests using 'I would like'.",
-  "explain_ar": "النهارده هنتعلم الفرق بين جملتين مهمين جداً في الأكل والشرب. الأولى هي (I like) ودي بنستخدمها عشان نقول الحاجات اللي بنحبها بشكل عام، زي مثلاً (I like apples). التانية هي (I would like) أو (I'd like) ودي بنستخدمها لما نكون في مطعم وعايزين نطلب حاجة بشكل مؤدب، زي لما تقول (I would like some water, please). ركز في الفرق: I like يعني بحب، و I would like يعني عايز أو أود.",
+  "title": "Food and drink: countable and uncountable",
+  "goal": "Talk about food and drink, and use some, any and a with them correctly.",
+  "explain_ar": "الأكل والشرب في الإنجليزي نوعين: countable (بيتعد) زي egg و apple و sandwich، و uncountable (مابيتعدش) زي water و bread و rice و milk. عشان كده بنقول an egg و two eggs، لكن مابنقولش two breads — بنقول some bread أو a piece of bread. مع الجمع وغير المعدود بنستخدم some في الموجب: some apples, some water، و any في النفي والسؤال: There isn't any milk. Is there any bread? ولما نطلب في مطعم: I'd like a coffee, please.",
   "vocab": [
    {
-    "w": "apple",
-    "ar": "تفاحة",
-    "pron": "أَبْل",
+    "w": "food",
+    "ipa": "/fuːd/",
+    "ar": "أكل",
+    "pron": "فود",
     "pos": "noun",
-    "ex": "I like an apple every day.",
-    "ex_ar": "أنا بحب تفاحة كل يوم."
+    "ex": "Egyptian food is delicious.",
+    "ex_ar": "الأكل المصري لذيذ.",
+    "rel": "meal (وجبة) · drink (شرب)",
+    "use": "food غير معدود: some food، مش a food."
+   },
+   {
+    "w": "drink",
+    "ipa": "/drɪŋk/",
+    "ar": "يشرب / مشروب",
+    "pron": "درينك",
+    "pos": "noun",
+    "ex": "Would you like a drink?",
+    "ex_ar": "تحب تشرب حاجة؟",
+    "rel": "water · juice",
+    "use": "a drink = مشروب واحد. drink كفعل: I drink tea."
    },
    {
     "w": "water",
-    "ar": "مياه",
-    "pron": "وُوتر",
+    "ipa": "/ˈwɔːtə/",
+    "ar": "ميه",
+    "pron": "ووتر",
     "pos": "noun",
-    "ex": "I would like some water, please.",
-    "ex_ar": "أنا عايز شوية مياه، لو سمحت."
+    "ex": "Can I have some water, please?",
+    "ex_ar": "ممكن ميه من فضلك؟",
+    "rel": "juice · bottle",
+    "use": "غير معدود: some water. و a bottle of water للزجاجة."
    },
    {
     "w": "tea",
+    "ipa": "/tiː/",
     "ar": "شاي",
-    "pron": "تِي",
+    "pron": "تي",
     "pos": "noun",
-    "ex": "Do you like tea?",
-    "ex_ar": "هل تحب الشاي؟"
+    "ex": "I drink tea in the morning.",
+    "ex_ar": "بشرب شاي في الصبح.",
+    "rel": "coffee · cup",
+    "use": "a cup of tea. في مصر الشاي تقيل: strong tea."
    },
    {
     "w": "coffee",
+    "ipa": "/ˈkɒfi/",
     "ar": "قهوة",
-    "pron": "كُوفِي",
+    "pron": "كوفي",
     "pos": "noun",
-    "ex": "I would like a cup of coffee.",
-    "ex_ar": "أود كوباً من القهوة."
+    "ex": "Two coffees, please.",
+    "ex_ar": "قهوتين من فضلك.",
+    "rel": "tea · cup",
+    "use": "في الكافيه بنقول a coffee (كوباية)، وفي البيت some coffee."
    },
    {
-    "w": "rice",
-    "ar": "أرز",
-    "pron": "رَايْس",
+    "w": "milk",
+    "ipa": "/mɪlk/",
+    "ar": "لبن",
+    "pron": "ميلك",
     "pos": "noun",
-    "ex": "I like chicken and rice.",
-    "ex_ar": "أنا بحب الفراخ والرز."
-   },
-   {
-    "w": "chicken",
-    "ar": "دجاج",
-    "pron": "تشِيكِن",
-    "pos": "noun",
-    "ex": "I would like chicken for lunch.",
-    "ex_ar": "أنا عايز دجاج على الغداء."
+    "ex": "There is some milk in the fridge.",
+    "ex_ar": "في لبن في التلاجة.",
+    "rel": "cheese · fridge",
+    "use": "غير معدود: some milk. a glass of milk."
    },
    {
     "w": "bread",
-    "ar": "خبز",
-    "pron": "بْريد",
+    "ipa": "/bred/",
+    "ar": "عيش",
+    "pron": "بريد",
     "pos": "noun",
-    "ex": "I like fresh bread.",
-    "ex_ar": "أنا بحب الخبز الطازج."
+    "ex": "We buy bread every day.",
+    "ex_ar": "بنشتري عيش كل يوم.",
+    "rel": "toast · sandwich",
+    "use": "غير معدود: some bread، ومفيش breads. a loaf of bread = رغيف."
    },
    {
-    "w": "juice",
-    "ar": "عصير",
-    "pron": "جُوس",
+    "w": "rice",
+    "ipa": "/raɪs/",
+    "ar": "رز",
+    "pron": "رايس",
     "pos": "noun",
-    "ex": "I would like orange juice.",
-    "ex_ar": "أنا أود عصير برتقال."
+    "ex": "We eat rice with chicken.",
+    "ex_ar": "بنأكل رز مع فراخ.",
+    "rel": "pasta · meat",
+    "use": "غير معدود: some rice. a bowl of rice."
+   },
+   {
+    "w": "meat",
+    "ipa": "/miːt/",
+    "ar": "لحمة",
+    "pron": "ميت",
+    "pos": "noun",
+    "ex": "I don't eat meat.",
+    "ex_ar": "أنا ماباكلش لحمة.",
+    "rel": "chicken · fish · vegetarian",
+    "use": "غير معدود. نفس نطق meet."
+   },
+   {
+    "w": "chicken",
+    "ipa": "/ˈtʃɪkɪn/",
+    "ar": "فراخ",
+    "pron": "تشيكن",
+    "pos": "noun",
+    "ex": "I'd like chicken and rice.",
+    "ex_ar": "عايز فراخ ورز.",
+    "rel": "meat · fish",
+    "use": "كأكل غير معدود: some chicken. والطير نفسه countable: a chicken."
+   },
+   {
+    "w": "fish",
+    "ipa": "/fɪʃ/",
+    "ar": "سمك",
+    "pron": "فيش",
+    "pos": "noun",
+    "ex": "We have fish on Fridays.",
+    "ex_ar": "بنأكل سمك يوم الجمعة.",
+    "rel": "meat · sea",
+    "use": "الجمع fish (مش fishes في العادي)."
+   },
+   {
+    "w": "egg",
+    "ipa": "/eɡ/",
+    "ar": "بيضة",
+    "pron": "إيج",
+    "pos": "noun",
+    "ex": "I have two eggs for breakfast.",
+    "ex_ar": "بفطر بيضتين.",
+    "rel": "cheese · breakfast",
+    "use": "معدود: an egg، two eggs."
+   },
+   {
+    "w": "cheese",
+    "ipa": "/tʃiːz/",
+    "ar": "جبنة",
+    "pron": "شيز",
+    "pos": "noun",
+    "ex": "There is some cheese in the fridge.",
+    "ex_ar": "في جبنة في التلاجة.",
+    "rel": "milk · sandwich",
+    "use": "غير معدود: some cheese."
+   },
+   {
+    "w": "fruit",
+    "ipa": "/fruːt/",
+    "ar": "فاكهة",
+    "pron": "فروت",
+    "pos": "noun",
+    "ex": "I eat fruit every day.",
+    "ex_ar": "باكل فاكهة كل يوم.",
+    "rel": "apple · vegetable",
+    "use": "غير معدود في العادي: some fruit. والجمع fruits للأنواع."
+   },
+   {
+    "w": "apple",
+    "ipa": "/ˈæpl/",
+    "ar": "تفاحة",
+    "pron": "آبل",
+    "pos": "noun",
+    "ex": "I'd like an apple, please.",
+    "ex_ar": "عايز تفاحة من فضلك.",
+    "rel": "fruit · orange",
+    "use": "معدود: an apple، two apples."
+   },
+   {
+    "w": "vegetable",
+    "ipa": "/ˈvedʒtəbl/",
+    "ar": "خضار",
+    "pron": "فيجتبل",
+    "pos": "noun",
+    "ex": "Vegetables are good for you.",
+    "ex_ar": "الخضار مفيد لك.",
+    "rel": "fruit · salad",
+    "use": "معدود في الجمع: vegetables. بتتنطق بـ 3 مقاطع تقريبا."
+   },
+   {
+    "w": "sugar",
+    "ipa": "/ˈʃʊɡə/",
+    "ar": "سكر",
+    "pron": "شوجر",
+    "pos": "noun",
+    "ex": "No sugar in my tea, please.",
+    "ex_ar": "من غير سكر في الشاي من فضلك.",
+    "rel": "sweet (حلو) · salt (ملح)",
+    "use": "غير معدود: some sugar. a spoon of sugar."
    }
   ],
   "grammar": {
-   "title": "I like vs. I would like",
-   "ar": "نستخدم (I like) للتعبير عن تفضيلاتنا العامة، ونستخدم (I would like / I'd like) لطلب شيء بشكل مؤدب في مطعم أو كافيه.",
+   "title": "some / any + countable and uncountable",
+   "ar": "الأسماء المعدودة (countable) ليها مفرد وجمع: an egg / eggs, an apple / apples. وغير المعدودة (uncountable) مالهاش جمع ومابتاخدش a: water, bread, rice, milk, cheese. عشان كده: some water، مش a water، و some bread، مش breads. some في الموجب (بعض): I have some apples. any في النفي والسؤال: I don't have any milk. Do you have any bread? وفي الطلب المؤدب بنستخدم some حتى في السؤال: Can I have some water? ولو عايز تحدد كمية استخدم وحدة: a glass of water, a cup of tea, a piece of cheese, a bottle of milk.",
    "examples": [
     [
-     "I like coffee.",
-     "أنا أحب القهوة."
+     "There is some milk in the fridge.",
+     "في لبن في التلاجة."
     ],
     [
-     "I would like some coffee.",
-     "أود بعض القهوة."
+     "There aren't any eggs.",
+     "مفيش بيض."
     ],
     [
-     "I like apples.",
-     "أنا أحب التفاح."
+     "Is there any bread? — Yes, some.",
+     "في عيش؟ — أيوه شوية."
     ],
     [
-     "I would like an apple.",
-     "أود تفاحة."
+     "Can I have a glass of water, please?",
+     "ممكن كوباية ميه من فضلك؟"
+    ],
+    [
+     "I'd like an apple and some cheese.",
+     "عايز تفاحة وشوية جبنة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "a water",
+     "some water / a glass of water",
+     "water غير معدود، مابياخدش a."
+    ],
+    [
+     "two breads",
+     "some bread / two loaves of bread",
+     "bread غير معدود."
+    ],
+    [
+     "I don't have some milk.",
+     "I don't have any milk.",
+     "في النفي بنستخدم any."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Good evening. What would you like?",
-    "ar": "مساء الخير. ماذا تفضل أن تطلب؟"
+    "text": "What's for breakfast?",
+    "ar": "الفطار إيه؟"
    },
    {
     "spk": "B",
-    "text": "Good evening. I would like some chicken and rice, please.",
-    "ar": "مساء الخير. أريد بعض الدجاج والأرز، لو سمحت."
+    "text": "There are eggs, bread and some cheese.",
+    "ar": "في بيض وعيش وشوية جبنة."
    },
    {
     "spk": "A",
-    "text": "Sure. And to drink?",
-    "ar": "بالتأكيد. وللشراب؟"
+    "text": "Is there any milk?",
+    "ar": "في لبن؟"
    },
    {
     "spk": "B",
-    "text": "I would like apple juice.",
-    "ar": "أود عصير تفاح."
+    "text": "No, there isn't any milk. Do you want tea?",
+    "ar": "لا، مفيش لبن. تحب شاي؟"
    },
    {
     "spk": "A",
-    "text": "Do you like tea too?",
-    "ar": "هل تحب الشاي أيضاً؟"
+    "text": "Yes, please. Two cups of tea.",
+    "ar": "أيوه من فضلك. كوبايتين شاي."
    },
    {
     "spk": "B",
-    "text": "No, I don't like tea. I like coffee.",
-    "ar": "لا، أنا لا أحب الشاي. أنا أحب القهوة."
+    "text": "Do you want some fruit too? There are apples.",
+    "ar": "تحب فاكهة كمان؟ في تفاح."
+   },
+   {
+    "spk": "A",
+    "text": "Just one apple, please. I don't eat much in the morning.",
+    "ar": "تفاحة واحدة بس. ماباكلش كتير في الصبح."
+   },
+   {
+    "spk": "B",
+    "text": "OK. Breakfast is ready in five minutes.",
+    "ar": "تمام. الفطار جاهز في خمس دقايق."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Choose the correct polite request:",
+    "q": "There is ___ milk in the fridge.",
     "options": [
-     "I like water, please.",
-     "I would like some water, please.",
-     "I want water now.",
-     "Water I like."
+     "a",
+     "some",
+     "any",
+     "many"
     ],
     "answer": 1,
-    "why": "لطلب شيء بشكل مؤدب نستخدم I would like وليس I like."
+    "why": "موجب وغير معدود: some."
+   },
+   {
+    "type": "mcq",
+    "q": "There aren't ___ eggs.",
+    "options": [
+     "some",
+     "any",
+     "a",
+     "much"
+    ],
+    "answer": 1,
+    "why": "نفي: any."
+   },
+   {
+    "type": "mcq",
+    "q": "Which is countable?",
+    "options": [
+     "water",
+     "rice",
+     "egg",
+     "bread"
+    ],
+    "answer": 2,
+    "why": "egg بيتعد: an egg، two eggs."
    },
    {
     "type": "tf",
-    "q": "We use 'I like' to talk about things we generally enjoy.",
-    "answer": true,
-    "why": "نعم، I like تستخدم للتعبير عن التفضيلات العامة."
+    "q": "We say 'a bread'.",
+    "answer": false,
+    "why": "bread غير معدود: some bread."
    },
    {
     "type": "fill",
-    "q": "I ___ like an apple, please.",
+    "q": "Can I have ___ water, please? (some / any)",
     "answers": [
-     "would",
-     "'d"
+     "some"
     ],
-    "why": "الجملة طلب مؤدب فنستخدم would like أو 'd like."
+    "why": "في الطلب بنستخدم some."
+   },
+   {
+    "type": "fill",
+    "q": "I'd like ___ apple. (a / an)",
+    "answers": [
+     "an"
+    ],
+    "why": "apple بتبدأ بصوت متحرك: an apple."
    },
    {
     "type": "order",
     "words": [
-     "like",
-     "I",
-     "coffee",
-     "don't"
+     "some",
+     "There",
+     "is",
+     "cheese"
     ],
-    "answer": "I don't like coffee",
-    "hint": "رتب الجملة لنفي حب القهوة"
+    "answer": "There is some cheese",
+    "hint": "في شوية جبنة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "like",
+     "I'd",
+     "coffee"
+    ],
+    "answer": "I'd like a coffee",
+    "hint": "عايز قهوة"
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "أنا أود بعض الشاي، لو سمحت.",
+    "prompt": "في بيض وعيش على الترابيزة",
     "answers": [
-     "I would like some tea, please.",
-     "I'd like some tea, please."
+     "There are eggs and bread on the table",
+     "There is eggs and bread on the table"
     ],
-    "why": "الترجمة الصحيحة للطلب المؤدب هي I would like some tea, please."
+    "why": "There are eggs + and bread."
    },
    {
-    "type": "mcq",
-    "q": "Which sentence shows a general preference?",
-    "options": [
-     "I like tea.",
-     "Give me tea.",
-     "I would like tea now.",
-     "Tea I want."
-    ],
-    "answer": 0,
-    "why": "I like tea تعبر عن تفضيل عام."
-   },
-   {
-    "type": "fill",
-    "q": "Do you ___ chicken?",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Is there any milk?",
     "answers": [
-     "like"
+     "في لبن",
+     "في لبن؟",
+     "هل يوجد حليب"
     ],
-    "why": "في السؤال عن التفضيل نستخدم الفعل like في المصدر."
-   },
-   {
-    "type": "tf",
-    "q": "'I'd like' is the short form of 'I would like'.",
-    "answer": true,
-    "why": "نعم، I'd like هي الاختصار الشائع لـ I would like."
+    "why": "Is there any milk? = في لبن؟"
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Choose the correct sentence for ordering in a restaurant:",
+    "q": "We need ___ bread.",
     "options": [
-     "Burger I like.",
-     "I would like a burger, please.",
-     "I want burger now.",
-     "I like a burger."
+     "a",
+     "some",
+     "any",
+     "an"
     ],
     "answer": 1,
-    "why": "I would like تستخدم للطلب المؤدب في المطاعم."
+    "why": "bread غير معدود: some bread."
+   },
+   {
+    "type": "mcq",
+    "q": "Do you have ___ tea?",
+    "options": [
+     "some",
+     "any",
+     "a",
+     "an"
+    ],
+    "answer": 1,
+    "why": "في السؤال العادي: any."
    },
    {
     "type": "order",
     "words": [
-     "would",
+     "is",
+     "any",
+     "There",
+     "not",
+     "rice"
+    ],
+    "answer": "There is not any rice",
+    "hint": "مفيش رز"
+   },
+   {
+    "type": "order",
+    "words": [
+     "two",
      "like",
-     "I",
-     "juice",
-     "orange"
+     "I'd",
+     "eggs"
     ],
-    "answer": "I would like orange juice",
-    "hint": "رتب الكلمات لتكوين طلب عصير برتقال"
-   },
-   {
-    "type": "mcq",
-    "q": "What is the short form of 'I would like'?",
-    "options": [
-     "I like",
-     "I'm like",
-     "I'll like",
-     "I'd like"
-    ],
-    "answer": 3,
-    "why": "الاختصار الصحيح هو I'd like."
-   },
-   {
-    "type": "mcq",
-    "q": "Choose the correct general statement:",
-    "options": [
-     "I like apples.",
-     "I like would apples.",
-     "I would like apples right now in my hand.",
-     "I would like apples every day."
-    ],
-    "answer": 0,
-    "why": "للتعبير عن تفضيل عام للتفاح نستخدم I like apples."
+    "answer": "I'd like two eggs",
+    "hint": "عايز بيضتين"
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [
-    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
-   ],
-   "at": "2026-11-30",
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u4-l3",
+  "lang": "en",
+  "level": "A1",
+  "unit": 4,
+  "unit_title": "Home and Food",
+  "order": 3,
+  "title": "Where is it? Prepositions of place",
+  "goal": "Say where things and places are, using in, on, under, next to, between and more.",
+  "explain_ar": "عشان تقول حاجة فين بنستخدم حروف المكان: in (جوه)، on (على)، under (تحت)، next to (جنب)، between (بين)، behind (ورا)، in front of (قدام)، near (قريب من)، opposite (قصاد). السؤال: Where is the key? والرد: It's on the table. ولو أكتر من حاجة: They're under the bed. خد بالك: in للجوه (in the box)، on للسطح (on the table)، at للمكان كنقطة (at the door, at school). وكلمات المكان اللي هتتعلمها: garden, balcony, building, street, key, light.",
+  "vocab": [
+   {
+    "w": "in",
+    "ipa": "/ɪn/",
+    "ar": "في / جوه",
+    "pron": "إن",
+    "pos": "preposition",
+    "ex": "The milk is in the fridge.",
+    "ex_ar": "اللبن في التلاجة.",
+    "rel": "on · under · inside",
+    "use": "in للجوه والأماكن الكبيرة: in the box, in Cairo, in the kitchen."
+   },
+   {
+    "w": "on",
+    "ipa": "/ɒn/",
+    "ar": "على",
+    "pron": "أون",
+    "pos": "preposition",
+    "ex": "The book is on the table.",
+    "ex_ar": "الكتاب على الترابيزة.",
+    "rel": "in · under",
+    "use": "on للسطح، وكمان للأيام: on Monday."
+   },
+   {
+    "w": "under",
+    "ipa": "/ˈʌndə/",
+    "ar": "تحت",
+    "pron": "أندر",
+    "pos": "preposition",
+    "ex": "The cat is under the chair.",
+    "ex_ar": "القطة تحت الكرسي.",
+    "rel": "on · above (فوق)",
+    "use": "under = تحته بالظبط، و below للترتيب أو المستوى."
+   },
+   {
+    "w": "next to",
+    "ipa": "/ˈnekst tuː/",
+    "ar": "جنب",
+    "pron": "نيكست تو",
+    "pos": "preposition",
+    "ex": "The bank is next to the pharmacy.",
+    "ex_ar": "البنك جنب الصيدلية.",
+    "rel": "beside (مرادف) · between",
+    "use": "next to = beside، جنب على طول."
+   },
+   {
+    "w": "between",
+    "ipa": "/bɪˈtwiːn/",
+    "ar": "بين",
+    "pron": "بتوين",
+    "pos": "preposition",
+    "ex": "The shop is between the bank and the café.",
+    "ex_ar": "المحل بين البنك والكافيه.",
+    "rel": "next to · among",
+    "use": "between + حاجتين: between A and B."
+   },
+   {
+    "w": "behind",
+    "ipa": "/bɪˈhaɪnd/",
+    "ar": "ورا",
+    "pron": "بهايند",
+    "pos": "preposition",
+    "ex": "The car is behind the building.",
+    "ex_ar": "العربية ورا العمارة.",
+    "rel": "in front of (عكس) · after",
+    "use": "behind للمكان، و after للوقت والترتيب."
+   },
+   {
+    "w": "in front of",
+    "ipa": "/ɪn ˈfrʌnt əv/",
+    "ar": "قدام",
+    "pron": "إن فرانت أوف",
+    "pos": "preposition",
+    "ex": "I wait in front of the school.",
+    "ex_ar": "بستنى قدام المدرسة.",
+    "rel": "behind (عكس) · opposite",
+    "use": "in front of = قدام بالوش. opposite = قصاد في الناحية التانية."
+   },
+   {
+    "w": "near",
+    "ipa": "/nɪə/",
+    "ar": "قريب من",
+    "pron": "نير",
+    "pos": "preposition",
+    "ex": "My house is near the metro.",
+    "ex_ar": "بيتي قريب من المترو.",
+    "rel": "next to · far from (عكس)",
+    "use": "near = قريب، next to = جنب بالظبط."
+   },
+   {
+    "w": "opposite",
+    "ipa": "/ˈɒpəzɪt/",
+    "ar": "قصاد",
+    "pron": "أوبوزيت",
+    "pos": "preposition",
+    "ex": "The café is opposite the school.",
+    "ex_ar": "الكافيه قصاد المدرسة.",
+    "rel": "in front of · across from (أمريكي)",
+    "use": "opposite = في الناحية المقابلة من الشارع."
+   },
+   {
+    "w": "garden",
+    "ipa": "/ˈɡɑːdn/",
+    "ar": "حديقة (جنينة البيت)",
+    "pron": "جاردن",
+    "pos": "noun",
+    "ex": "There are flowers in our garden.",
+    "ex_ar": "في ورد في جنينتنا.",
+    "rel": "park (حديقة عامة) · balcony",
+    "use": "garden للبيت، park للحديقة العامة."
+   },
+   {
+    "w": "balcony",
+    "ipa": "/ˈbælkəni/",
+    "ar": "بلكونة",
+    "pron": "بالكوني",
+    "pos": "noun",
+    "ex": "We have coffee on the balcony.",
+    "ex_ar": "بنشرب قهوة على البلكونة.",
+    "rel": "garden · window",
+    "use": "on the balcony (على البلكونة)."
+   },
+   {
+    "w": "building",
+    "ipa": "/ˈbɪldɪŋ/",
+    "ar": "عمارة / مبنى",
+    "pron": "بيلدينج",
+    "pos": "noun",
+    "ex": "My building has six floors.",
+    "ex_ar": "عمارتي فيها ست أدوار.",
+    "rel": "build (يبني) · flat · house",
+    "use": "building أي مبنى، و block of flats عمارة سكنية."
+   },
+   {
+    "w": "street",
+    "ipa": "/striːt/",
+    "ar": "شارع",
+    "pron": "ستريت",
+    "pos": "noun",
+    "ex": "I live on a quiet street.",
+    "ex_ar": "ساكن في شارع هادي.",
+    "rel": "road (طريق) · avenue (شارع كبير)",
+    "use": "in the street (بريطاني) أو on the street (أمريكي)."
+   },
+   {
+    "w": "key",
+    "ipa": "/kiː/",
+    "ar": "مفتاح",
+    "pron": "كي",
+    "pos": "noun",
+    "ex": "Where is my key? — It's on the table.",
+    "ex_ar": "فين مفتاحي؟ — على الترابيزة.",
+    "rel": "door · lock (قفل)",
+    "use": "الجمع keys. the key to the door."
+   },
+   {
+    "w": "light",
+    "ipa": "/laɪt/",
+    "ar": "نور / خفيف",
+    "pron": "لايت",
+    "pos": "noun",
+    "ex": "Turn on the light, please.",
+    "ex_ar": "شغّل النور من فضلك.",
+    "rel": "lamp · dark (عكس)",
+    "use": "turn on / turn off the light. و light كصفة معناها خفيف."
+   },
+   {
+    "w": "clean",
+    "ipa": "/kliːn/",
+    "ar": "نضيف / ينضف",
+    "pron": "كلين",
+    "pos": "adjective",
+    "ex": "The kitchen is very clean.",
+    "ex_ar": "المطبخ نضيف جدا.",
+    "rel": "dirty (عكس) · wash (يغسل)",
+    "use": "clean كصفة وكفعل: I clean my room."
+   },
+   {
+    "w": "dirty",
+    "ipa": "/ˈdɜːti/",
+    "ar": "وسخ",
+    "pron": "ديرتي",
+    "pos": "adjective",
+    "ex": "My shoes are dirty.",
+    "ex_ar": "جزماني وسخين.",
+    "rel": "clean (عكس) · wash",
+    "use": "dirty للهدوم والأماكن. وللأكل بنقول bad أو off."
+   }
+  ],
+  "grammar": {
+   "title": "Prepositions of place + Where is / Where are",
+   "ar": "حروف المكان بتجاوب على سؤال Where. السؤال: Where is the key? والرد: It's on the table. ولو الجمع: Where are the keys? — They're under the book. أهم الحروف: in (جوه)، on (على)، under (تحت)، next to (جنب)، between (بين حاجتين)، behind (ورا)، in front of (قدام)، near (قريب من)، opposite (قصاد). الترتيب: الحاجة الأول وبعدها حرف المكان وبعده المكان: The cat is under the chair. ولاحظ الفرق: in the box (جوه)، on the table (على)، at the door (على الباب كنقطة).",
+   "examples": [
+    [
+     "Where is my phone? — It's on the bed.",
+     "فين موبايلي؟ — على السرير."
+    ],
+    [
+     "The keys are in my bag.",
+     "المفاتيح في شنطتي."
+    ],
+    [
+     "The bank is between the school and the café.",
+     "البنك بين المدرسة والكافيه."
+    ],
+    [
+     "There is a garden behind the building.",
+     "في جنينة ورا العمارة."
+    ],
+    [
+     "My flat is near the metro station.",
+     "شقتي قريبة من محطة المترو."
+    ]
+   ],
+   "mistakes": [
+    [
+     "The book is in the table.",
+     "The book is on the table.",
+     "على السطح = on، مش in."
+    ],
+    [
+     "The shop is between the bank.",
+     "The shop is between the bank and the café.",
+     "between محتاجة حاجتين و and."
+    ],
+    [
+     "Where is the keys?",
+     "Where are the keys?",
+     "الجمع ياخد are."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Excuse me, where is my key?",
+    "ar": "لو سمحت، فين مفتاحي؟"
+   },
+   {
+    "spk": "B",
+    "text": "It's on the table, next to the lamp.",
+    "ar": "على الترابيزة، جنب الأباجورة."
+   },
+   {
+    "spk": "A",
+    "text": "I can't see it. Is it under the newspaper?",
+    "ar": "مش شايفه. هو تحت الجرنال؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes! It's between the newspaper and the cup.",
+    "ar": "أيوه! بين الجرنال والكوباية."
+   },
+   {
+    "spk": "A",
+    "text": "Thank you. And where is the bathroom?",
+    "ar": "شكرا. وفين الحمام؟"
+   },
+   {
+    "spk": "B",
+    "text": "It's in front of the bedroom, opposite the kitchen.",
+    "ar": "قدام أوضة النوم، قصاد المطبخ."
+   },
+   {
+    "spk": "A",
+    "text": "Is the kitchen clean?",
+    "ar": "المطبخ نضيف؟"
+   },
+   {
+    "spk": "B",
+    "text": "It's a bit dirty, sorry. I clean it in the evening.",
+    "ar": "وسخ شوية، آسف. بنضفه بالليل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The milk is ___ the fridge.",
+    "options": [
+     "on",
+     "in",
+     "under",
+     "between"
+    ],
+    "answer": 1,
+    "why": "جوه التلاجة = in."
+   },
+   {
+    "type": "mcq",
+    "q": "The cat is ___ the table. (تحت)",
+    "options": [
+     "on",
+     "in",
+     "under",
+     "next to"
+    ],
+    "answer": 2,
+    "why": "تحت = under."
+   },
+   {
+    "type": "mcq",
+    "q": "The bank is ___ the school and the café.",
+    "options": [
+     "between",
+     "next",
+     "near",
+     "behind"
+    ],
+    "answer": 0,
+    "why": "بين حاجتين = between."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'on the table' for something on the surface.",
+    "answer": true,
+    "why": "on للسطح."
+   },
+   {
+    "type": "fill",
+    "q": "My house is ___ to the metro. (جنب)",
+    "answers": [
+     "next"
+    ],
+    "why": "next to = جنب."
+   },
+   {
+    "type": "fill",
+    "q": "The car is ___ the building. (ورا)",
+    "answers": [
+     "behind"
+    ],
+    "why": "ورا = behind."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "Where",
+     "key",
+     "my"
+    ],
+    "answer": "Where is my key",
+    "hint": "فين مفتاحي؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "on",
+     "It's",
+     "table",
+     "the"
+    ],
+    "answer": "It's on the table",
+    "hint": "على الترابيزة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المفاتيح تحت السرير",
+    "answers": [
+     "The keys are under the bed",
+     "the keys are under the bed"
+    ],
+    "why": "The keys are + under the bed."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "The kitchen is next to the bathroom.",
+    "answers": [
+     "المطبخ جنب الحمام",
+     "المطبخ جانب الحمام",
+     "المطبخ جنب الحمامة"
+    ],
+    "why": "next to = جنب."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Where ___ the keys?",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "answer": 1,
+    "why": "keys جمع: Where are...?"
+   },
+   {
+    "type": "mcq",
+    "q": "The café is ___ the school. (قصاد)",
+    "options": [
+     "opposite",
+     "under",
+     "in",
+     "on"
+    ],
+    "answer": 0,
+    "why": "قصاد = opposite."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "The",
+     "in",
+     "garden",
+     "cat",
+     "the"
+    ],
+    "answer": "The cat is in the garden",
+    "hint": "القطة في الجنينة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "behind",
+     "is",
+     "The",
+     "door",
+     "window",
+     "the"
+    ],
+    "answer": "The window is behind the door",
+    "hint": "الشباك ورا الباب"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u4-test",
+  "lang": "en",
+  "level": "A1",
+  "unit": 4,
+  "unit_title": "Home and Food",
+  "order": 4,
+  "title": "Unit 4 review test: home, food, there is and place words",
+  "goal": "Check rooms, furniture, food words, there is/are, some/any and prepositions of place.",
+  "explain_ar": "اختبار مراجعة الوحدة الرابعة: أوض البيت والأثاث، والأكل والشرب، و there is / there are، و some / any، وحروف المكان (in, on, under, next to, between). محتاج 70% عشان الدرس يتحسب مكتمل.",
+  "vocab": [
+   {
+    "w": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
+    "ar": "مطبخ",
+    "pron": "كيتشن",
+    "pos": "noun",
+    "ex": "The kitchen is small.",
+    "ex_ar": "المطبخ صغير.",
+    "rel": "cook · fridge",
+    "use": "مراجعة."
+   },
+   {
+    "w": "bed",
+    "ipa": "/bed/",
+    "ar": "سرير",
+    "pron": "بيد",
+    "pos": "noun",
+    "ex": "My bed is next to the window.",
+    "ex_ar": "سريري جنب الشباك.",
+    "rel": "bedroom · sleep",
+    "use": "مراجعة."
+   },
+   {
+    "w": "cupboard",
+    "ipa": "/ˈkʌbəd/",
+    "ar": "دولاب",
+    "pron": "كابرد",
+    "pos": "noun",
+    "ex": "The plates are in the cupboard.",
+    "ex_ar": "الأطباق في الدولاب.",
+    "rel": "wardrobe · shelf",
+    "use": "مراجعة."
+   },
+   {
+    "w": "table",
+    "ipa": "/ˈteɪbl/",
+    "ar": "ترابيزة",
+    "pron": "تيبل",
+    "pos": "noun",
+    "ex": "The food is on the table.",
+    "ex_ar": "الأكل على الترابيزة.",
+    "rel": "chair · desk",
+    "use": "مراجعة."
+   },
+   {
+    "w": "water",
+    "ipa": "/ˈwɔːtə/",
+    "ar": "ميه",
+    "pron": "ووتر",
+    "pos": "noun",
+    "ex": "Can I have some water?",
+    "ex_ar": "ممكن ميه؟",
+    "rel": "juice · bottle",
+    "use": "مراجعة: غير معدود."
+   },
+   {
+    "w": "bread",
+    "ipa": "/bred/",
+    "ar": "عيش",
+    "pron": "بريد",
+    "pos": "noun",
+    "ex": "We need some bread.",
+    "ex_ar": "محتاجين عيش.",
+    "rel": "toast · sandwich",
+    "use": "مراجعة: some bread."
+   },
+   {
+    "w": "egg",
+    "ipa": "/eɡ/",
+    "ar": "بيضة",
+    "pron": "إيج",
+    "pos": "noun",
+    "ex": "I have two eggs.",
+    "ex_ar": "عندي بيضتين.",
+    "rel": "cheese · breakfast",
+    "use": "مراجعة: معدود."
+   },
+   {
+    "w": "cheese",
+    "ipa": "/tʃiːz/",
+    "ar": "جبنة",
+    "pron": "شيز",
+    "pos": "noun",
+    "ex": "There is some cheese.",
+    "ex_ar": "في شوية جبنة.",
+    "rel": "milk · sandwich",
+    "use": "مراجعة: غير معدود."
+   }
+  ],
+  "grammar": {
+   "title": "Unit 4 grammar in one place",
+   "ar": "ملخص الوحدة: there is للمفرد و there are للجمع، والنفي isn't / aren't، والسؤال Is there / Are there. الأسماء المعدودة (egg, apple) وغير المعدودة (water, bread, rice, cheese, milk). some في الموجب والطلب، any في النفي والسؤال. حروف المكان: in, on, under, next to, between, behind, in front of, near, opposite.",
+   "examples": [
+    [
+     "There is a table and there are four chairs in the kitchen.",
+     "في ترابيزة وأربع كراسي في المطبخ."
+    ],
+    [
+     "There isn't any milk, but there is some cheese.",
+     "مفيش لبن، بس في جبنة."
+    ],
+    [
+     "The keys are between the lamp and the cup.",
+     "المفاتيح بين الأباجورة والكوباية."
+    ],
+    [
+     "Is there a garden behind the building?",
+     "في جنينة ورا العمارة؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "There is two rooms.",
+     "There are two rooms.",
+     "الجمع ياخد are."
+    ],
+    [
+     "a bread",
+     "some bread",
+     "bread غير معدود."
+    ],
+    [
+     "The book is in the table.",
+     "The book is on the table.",
+     "on للسطح."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Is your flat near the metro?",
+    "ar": "شقتك قريبة من المترو؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, it's opposite the station.",
+    "ar": "أيوه، قصاد المحطة."
+   },
+   {
+    "spk": "A",
+    "text": "How many rooms are there?",
+    "ar": "في كام أوضة؟"
+   },
+   {
+    "spk": "B",
+    "text": "There are two bedrooms and a small kitchen.",
+    "ar": "في أوضتين نوم ومطبخ صغير."
+   },
+   {
+    "spk": "A",
+    "text": "Is there any food in the kitchen?",
+    "ar": "في أكل في المطبخ؟"
+   },
+   {
+    "spk": "B",
+    "text": "There are some eggs and bread, but there isn't any milk.",
+    "ar": "في بيض وعيش، بس مفيش لبن."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ four chairs in the kitchen.",
+    "options": [
+     "There is",
+     "There are",
+     "It is",
+     "There have"
+    ],
+    "answer": 1,
+    "why": "الجمع: There are."
+   },
+   {
+    "type": "mcq",
+    "q": "There isn't ___ milk.",
+    "options": [
+     "some",
+     "any",
+     "a",
+     "many"
+    ],
+    "answer": 1,
+    "why": "نفي: any."
+   },
+   {
+    "type": "mcq",
+    "q": "The book is ___ the table.",
+    "options": [
+     "in",
+     "on",
+     "under",
+     "between"
+    ],
+    "answer": 1,
+    "why": "on للسطح."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word is uncountable?",
+    "options": [
+     "egg",
+     "apple",
+     "bread",
+     "chair"
+    ],
+    "answer": 2,
+    "why": "bread غير معدود."
+   },
+   {
+    "type": "tf",
+    "q": "We sleep in the bathroom.",
+    "answer": false,
+    "why": "بننام في bedroom."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'some water'.",
+    "answer": true,
+    "why": "water غير معدود: some water."
+   },
+   {
+    "type": "fill",
+    "q": "The cat is ___ the chair. (تحت)",
+    "answers": [
+     "under"
+    ],
+    "why": "under = تحت."
+   },
+   {
+    "type": "fill",
+    "q": "Is there ___ bread? (some / any)",
+    "answers": [
+     "any"
+    ],
+    "why": "في السؤال: any."
+   },
+   {
+    "type": "order",
+    "words": [
+     "are",
+     "There",
+     "rooms",
+     "two"
+    ],
+    "answer": "There are two rooms",
+    "hint": "في أوضتين"
+   },
+   {
+    "type": "order",
+    "words": [
+     "next",
+     "is",
+     "The",
+     "to",
+     "bank",
+     "the",
+     "café"
+    ],
+    "answer": "The bank is next to the café",
+    "hint": "البنك جنب الكافيه"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في جبنة في التلاجة",
+    "answers": [
+     "There is some cheese in the fridge",
+     "There's some cheese in the fridge"
+    ],
+    "why": "There is some cheese + in the fridge."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "There aren't any eggs.",
+    "answers": [
+     "مفيش بيض",
+     "لا يوجد بيض",
+     "مفيش بيضه"
+    ],
+    "why": "There aren't any = مفيش."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "___ a lamp next to the bed?",
+    "options": [
+     "Is there",
+     "Are there",
+     "There is",
+     "Has there"
+    ],
+    "answer": 0,
+    "why": "مفرد في السؤال: Is there...?"
+   },
+   {
+    "type": "mcq",
+    "q": "I'd like ___ apple.",
+    "options": [
+     "a",
+     "an",
+     "some",
+     "any"
+    ],
+    "answer": 1,
+    "why": "an apple."
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "is",
+     "milk",
+     "The",
+     "fridge",
+     "the"
+    ],
+    "answer": "The milk is in the fridge",
+    "hint": "اللبن في التلاجة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "some",
+     "like",
+     "I'd",
+     "rice"
+    ],
+    "answer": "I'd like some rice",
+    "hint": "عايز شوية رز"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u5-l1",

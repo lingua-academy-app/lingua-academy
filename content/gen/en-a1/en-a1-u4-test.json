@@ -1,0 +1,65 @@
+{
+ "id": "en-a1-u4-test",
+ "lang": "en",
+ "level": "A1",
+ "unit": 4,
+ "unit_title": "Home and Food",
+ "order": 4,
+ "title": "Unit 4 review test: home, food, there is and place words",
+ "goal": "Check rooms, furniture, food words, there is/are, some/any and prepositions of place.",
+ "explain_ar": "اختبار مراجعة الوحدة الرابعة: أوض البيت والأثاث، والأكل والشرب، و there is / there are، و some / any، وحروف المكان (in, on, under, next to, between). محتاج 70% عشان الدرس يتحسب مكتمل.",
+ "vocab": [
+  {"w": "kitchen", "ipa": "/ˈkɪtʃɪn/", "ar": "مطبخ", "pron": "كيتشن", "pos": "noun", "ex": "The kitchen is small.", "ex_ar": "المطبخ صغير.", "rel": "cook · fridge", "use": "مراجعة."},
+  {"w": "bed", "ipa": "/bed/", "ar": "سرير", "pron": "بيد", "pos": "noun", "ex": "My bed is next to the window.", "ex_ar": "سريري جنب الشباك.", "rel": "bedroom · sleep", "use": "مراجعة."},
+  {"w": "cupboard", "ipa": "/ˈkʌbəd/", "ar": "دولاب", "pron": "كابرد", "pos": "noun", "ex": "The plates are in the cupboard.", "ex_ar": "الأطباق في الدولاب.", "rel": "wardrobe · shelf", "use": "مراجعة."},
+  {"w": "table", "ipa": "/ˈteɪbl/", "ar": "ترابيزة", "pron": "تيبل", "pos": "noun", "ex": "The food is on the table.", "ex_ar": "الأكل على الترابيزة.", "rel": "chair · desk", "use": "مراجعة."},
+  {"w": "water", "ipa": "/ˈwɔːtə/", "ar": "ميه", "pron": "ووتر", "pos": "noun", "ex": "Can I have some water?", "ex_ar": "ممكن ميه؟", "rel": "juice · bottle", "use": "مراجعة: غير معدود."},
+  {"w": "bread", "ipa": "/bred/", "ar": "عيش", "pron": "بريد", "pos": "noun", "ex": "We need some bread.", "ex_ar": "محتاجين عيش.", "rel": "toast · sandwich", "use": "مراجعة: some bread."},
+  {"w": "egg", "ipa": "/eɡ/", "ar": "بيضة", "pron": "إيج", "pos": "noun", "ex": "I have two eggs.", "ex_ar": "عندي بيضتين.", "rel": "cheese · breakfast", "use": "مراجعة: معدود."},
+  {"w": "cheese", "ipa": "/tʃiːz/", "ar": "جبنة", "pron": "شيز", "pos": "noun", "ex": "There is some cheese.", "ex_ar": "في شوية جبنة.", "rel": "milk · sandwich", "use": "مراجعة: غير معدود."}
+ ],
+ "grammar": {
+  "title": "Unit 4 grammar in one place",
+  "ar": "ملخص الوحدة: there is للمفرد و there are للجمع، والنفي isn't / aren't، والسؤال Is there / Are there. الأسماء المعدودة (egg, apple) وغير المعدودة (water, bread, rice, cheese, milk). some في الموجب والطلب، any في النفي والسؤال. حروف المكان: in, on, under, next to, between, behind, in front of, near, opposite.",
+  "examples": [
+   ["There is a table and there are four chairs in the kitchen.", "في ترابيزة وأربع كراسي في المطبخ."],
+   ["There isn't any milk, but there is some cheese.", "مفيش لبن، بس في جبنة."],
+   ["The keys are between the lamp and the cup.", "المفاتيح بين الأباجورة والكوباية."],
+   ["Is there a garden behind the building?", "في جنينة ورا العمارة؟"]
+  ],
+  "mistakes": [
+   ["There is two rooms.", "There are two rooms.", "الجمع ياخد are."],
+   ["a bread", "some bread", "bread غير معدود."],
+   ["The book is in the table.", "The book is on the table.", "on للسطح."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Is your flat near the metro?", "ar": "شقتك قريبة من المترو؟"},
+  {"spk": "B", "text": "Yes, it's opposite the station.", "ar": "أيوه، قصاد المحطة."},
+  {"spk": "A", "text": "How many rooms are there?", "ar": "في كام أوضة؟"},
+  {"spk": "B", "text": "There are two bedrooms and a small kitchen.", "ar": "في أوضتين نوم ومطبخ صغير."},
+  {"spk": "A", "text": "Is there any food in the kitchen?", "ar": "في أكل في المطبخ؟"},
+  {"spk": "B", "text": "There are some eggs and bread, but there isn't any milk.", "ar": "في بيض وعيش، بس مفيش لبن."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "___ four chairs in the kitchen.", "options": ["There is", "There are", "It is", "There have"], "answer": 1, "why": "الجمع: There are."},
+  {"type": "mcq", "q": "There isn't ___ milk.", "options": ["some", "any", "a", "many"], "answer": 1, "why": "نفي: any."},
+  {"type": "mcq", "q": "The book is ___ the table.", "options": ["in", "on", "under", "between"], "answer": 1, "why": "on للسطح."},
+  {"type": "mcq", "q": "Which word is uncountable?", "options": ["egg", "apple", "bread", "chair"], "answer": 2, "why": "bread غير معدود."},
+  {"type": "tf", "q": "We sleep in the bathroom.", "answer": false, "why": "بننام في bedroom."},
+  {"type": "tf", "q": "We say 'some water'.", "answer": true, "why": "water غير معدود: some water."},
+  {"type": "fill", "q": "The cat is ___ the chair. (تحت)", "answers": ["under"], "why": "under = تحت."},
+  {"type": "fill", "q": "Is there ___ bread? (some / any)", "answers": ["any"], "why": "في السؤال: any."},
+  {"type": "order", "words": ["are", "There", "rooms", "two"], "answer": "There are two rooms", "hint": "في أوضتين"},
+  {"type": "order", "words": ["next", "is", "The", "to", "bank", "the", "café"], "answer": "The bank is next to the café", "hint": "البنك جنب الكافيه"},
+  {"type": "translate", "dir": "ar2t", "prompt": "في جبنة في التلاجة", "answers": ["There is some cheese in the fridge", "There's some cheese in the fridge"], "why": "There is some cheese + in the fridge."},
+  {"type": "translate", "dir": "t2ar", "prompt": "There aren't any eggs.", "answers": ["مفيش بيض", "لا يوجد بيض", "مفيش بيضه"], "why": "There aren't any = مفيش."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "___ a lamp next to the bed?", "options": ["Is there", "Are there", "There is", "Has there"], "answer": 0, "why": "مفرد في السؤال: Is there...?"},
+  {"type": "mcq", "q": "I'd like ___ apple.", "options": ["a", "an", "some", "any"], "answer": 1, "why": "an apple."},
+  {"type": "order", "words": ["in", "is", "milk", "The", "fridge", "the"], "answer": "The milk is in the fridge", "hint": "اللبن في التلاجة"},
+  {"type": "order", "words": ["some", "like", "I'd", "rice"], "answer": "I'd like some rice", "hint": "عايز شوية رز"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}
