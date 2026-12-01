@@ -1,0 +1,548 @@
+{
+ "id": "en-b2-u13-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 13,
+ "unit_title": "Work and careers",
+ "order": 1,
+ "title": "Job hunting: third conditional",
+ "goal": "Talk about applying for jobs and interviews, and imagine different past outcomes.",
+ "explain_ar": "الوحدة الجديدة عن الشغل والمهن: vacancy, recruit, applicant, candidate, CV, cover letter, shortlist, interview, reference, skill, competence, portfolio, internship, salary, wage, benefits, negotiate, offer, deadline, apply, headhunter, recruitment agency, experience, qualification, advert, probation period, turn down, follow up, stand out. وفي القواعد: third conditional (If I had applied, I would have got it) للتخيل عن الماضي اللي مش ممكن يتغير.",
+ "vocab": [
+  {
+   "w": "CV",
+   "ipa": "/ˌsiː ˈviː/",
+   "pron": "سي في",
+   "pos": "noun",
+   "ar": "سيرة ذاتية",
+   "ex": "Keep your CV to two pages.",
+   "ex_ar": "خلي سيرتك الذاتية في صفحتين.",
+   "use": "CV = سيرة ذاتية (أمريكي: resume).",
+   "ex2": "He updated his CV before applying.",
+   "ex2_ar": "هو حدّث سيرته الذاتية قبل ما يقدم.",
+   "rel": "resume (سيرة ذاتية) · profile (ملف)"
+  },
+  {
+   "w": "cover letter",
+   "ipa": "/ˈkʌvə letə/",
+   "pron": "كَفَر لِتَر",
+   "pos": "noun",
+   "ar": "خطاب تقديم",
+   "ex": "Write a short cover letter for each job.",
+   "ex_ar": "اكتب خطاب تقديم قصير لكل وظيفة.",
+   "use": "cover letter = الخطاب اللي بيتبعت مع السيرة.",
+   "ex2": "Her cover letter mentioned the company's project.",
+   "ex2_ar": "خطاب التقديم بتاعها ذكر مشروع الشركة.",
+   "rel": "application (طلب) · letter (خطاب)"
+  },
+  {
+   "w": "shortlist",
+   "ipa": "/ˈʃɔːtlɪst/",
+   "pron": "شُورت لِست",
+   "pos": "noun / verb",
+   "ar": "قائمة مختصرة",
+   "ex": "He is on the shortlist for the interview.",
+   "ex_ar": "هو في القائمة المختصرة للمقابلة.",
+   "use": "shortlist = قائمة المرشحين النهائية، والفعل يختار.",
+   "ex2": "They shortlisted three people.",
+   "ex2_ar": "هما اختاروا تلاتة في القائمة القصيرة.",
+   "rel": "finalists (متأهلون) · selection (اختيار)"
+  },
+  {
+   "w": "reference",
+   "ipa": "/ˈrefrəns/",
+   "pron": "رِفرَنس",
+   "pos": "noun",
+   "ar": "توصية / مرجع",
+   "ex": "They asked for two references.",
+   "ex_ar": "هما طلبوا توصيتين.",
+   "use": "reference = توصية من مدير سابق، أو مرجع.",
+   "ex2": "His old manager wrote a strong reference.",
+   "ex2_ar": "مديره القديم كتب توصية قوية.",
+   "rel": "recommendation (توصية) · testimonial (شهادة)"
+  },
+  {
+   "w": "skill",
+   "ipa": "/skɪl/",
+   "pron": "سكِل",
+   "pos": "noun",
+   "ar": "مهارة",
+   "ex": "Communication is the skill they need most.",
+   "ex_ar": "التواصل هو المهارة اللي محتاجينها أكتر.",
+   "use": "skill = مهارة. skilled = ماهر.",
+   "ex2": "He listed his skills clearly.",
+   "ex2_ar": "هو كتب مهاراته بوضوح.",
+   "rel": "ability (قدرة) · competence (كفاءة)",
+   "ant": "weakness (ضعف)"
+  },
+  {
+   "w": "competence",
+   "ipa": "/ˈkɒmpɪtəns/",
+   "pron": "كُومبِتِنس",
+   "pos": "noun",
+   "ar": "كفاءة",
+   "ex": "The test measures technical competence.",
+   "ex_ar": "الاختبار بيقيس الكفاءة الفنية.",
+   "use": "competence = كفاءة. competent = كفء.",
+   "ex2": "Nobody doubted her competence.",
+   "ex2_ar": "محدش شك في كفاءتها.",
+   "rel": "ability (قدرة) · skill (مهارة)",
+   "ant": "incompetence (عدم كفاءة)"
+  },
+  {
+   "w": "portfolio",
+   "ipa": "/pɔːtˈfəʊliəʊ/",
+   "pron": "بُورت فُوليُو",
+   "pos": "noun",
+   "ar": "ملف أعمال",
+   "ex": "Designers must show a portfolio.",
+   "ex_ar": "المصممين لازم يعرضوا ملف أعمال.",
+   "use": "portfolio = ملف أعمال، أو محفظة استثمار.",
+   "ex2": "Her portfolio includes three apps.",
+   "ex2_ar": "ملف أعمالها فيه تلات تطبيقات.",
+   "rel": "showcase (عرض) · collection (مجموعة)"
+  },
+  {
+   "w": "offer",
+   "ipa": "/ˈɒfə/",
+   "pron": "أُوفَر",
+   "pos": "noun / verb",
+   "ar": "عرض عمل / يعرض",
+   "ex": "She accepted the offer on the phone.",
+   "ex_ar": "هي قبلت عرض العمل على التليفون.",
+   "use": "offer = عرض (عمل أو سعر).",
+   "ex2": "They offered him a training contract.",
+   "ex2_ar": "هما عرضوا عليه عقد تدريب.",
+   "rel": "proposal (عرض) · bid (عرض)"
+  },
+  {
+   "w": "headhunter",
+   "ipa": "/ˈhedhʌntə/",
+   "pron": "هِد هَنتَر",
+   "pos": "noun",
+   "ar": "مسؤول بحث عن كفاءات",
+   "ex": "A headhunter called him about a role.",
+   "ex_ar": "مسؤول توظيف كلمه عن وظيفة.",
+   "use": "headhunter = حد بيدور على كفاءات لشركات.",
+   "ex2": "Headhunters often work with senior staff.",
+   "ex2_ar": "مسؤولو التوظيف بيشتغلوا مع الكبار.",
+   "rel": "recruiter (موظف توظيف) · agent (وكيل)"
+  },
+  {
+   "w": "recruitment agency",
+   "ipa": "/rɪˈkruːtmənt ˈeɪdʒənsi/",
+   "pron": "رِكروتمَنت إيجَنسي",
+   "pos": "noun",
+   "ar": "شركة توظيف",
+   "ex": "The recruitment agency found him a job.",
+   "ex_ar": "شركة التوظيف لقتله شغل.",
+   "use": "recruitment agency = وسيط بين الشركات والباحثين عن عمل.",
+   "ex2": "Register with a recruitment agency first.",
+   "ex2_ar": "سجل في شركة توظيف الأول.",
+   "rel": "agency (وكالة) · firm (شركة)"
+  },
+  {
+   "w": "advert",
+   "ipa": "/ˈædvɜːt/",
+   "pron": "آدفيرت",
+   "pos": "noun",
+   "ar": "إعلان وظيفة",
+   "ex": "The advert says the job is remote.",
+   "ex_ar": "الإعلان بيقول إن الوظيفة عن بعد.",
+   "use": "advert = إعلان (وظيفة أو منتج).",
+   "ex2": "He found the advert on a website.",
+   "ex2_ar": "هو لقى الإعلان على موقع.",
+   "rel": "advertisement (إعلان) · posting (إعلان)"
+  },
+  {
+   "w": "probation period",
+   "ipa": "/prəˈbeɪʃn ˈpɪəriəd/",
+   "pron": "برُوبِيشَن بيريَد",
+   "pos": "noun",
+   "ar": "فترة تجربة",
+   "ex": "The probation period is three months.",
+   "ex_ar": "فترة التجربة تلات شهور.",
+   "use": "probation period = فترة تجربة في أول الشغل.",
+   "ex2": "They extended his probation period.",
+   "ex2_ar": "هما مددوا فترة تجربته.",
+   "rel": "trial period (فترة تجربة) · test (اختبار)"
+  },
+  {
+   "w": "turn down",
+   "ipa": "/tɜːn daʊn/",
+   "pron": "تيرن داون",
+   "pos": "phrase",
+   "ar": "يرفض",
+   "ex": "He turned down the offer politely.",
+   "ex_ar": "هو رفض العرض بأدب.",
+   "use": "turn down = يرفض عرض، أو يخفض الصوت.",
+   "ex2": "She turned down two jobs last month.",
+   "ex2_ar": "هي رفضت وظيفتين الشهر اللي فات.",
+   "rel": "refuse (يرفض) · decline (يرفض)",
+   "ant": "accept (يقبل)"
+  },
+  {
+   "w": "follow up",
+   "ipa": "/ˈfɒləʊ ʌp/",
+   "pron": "فُولُو آب",
+   "pos": "phrase",
+   "ar": "يتابع",
+   "ex": "Follow up your application by email.",
+   "ex_ar": "تابع طلبك بالإيميل.",
+   "use": "follow up = يتابع بعد خطوة أولى.",
+   "ex2": "He followed up after the interview.",
+   "ex2_ar": "هو تابع بعد المقابلة.",
+   "rel": "check (يتأكد) · pursue (يتابع)",
+   "ant": "ignore (يتجاهل)"
+  },
+  {
+   "w": "stand out",
+   "ipa": "/stænd aʊt/",
+   "pron": "ستاند آوت",
+   "pos": "phrase",
+   "ar": "يتميز / يبرز",
+   "ex": "A clear CV helps you stand out.",
+   "ex_ar": "سيرة ذاتية واضحة بتساعدك تتميز.",
+   "use": "stand out = يبرز بين الآخرين.",
+   "ex2": "Her portfolio made her stand out.",
+   "ex2_ar": "ملف أعمالها خلاها تبرز.",
+   "rel": "excel (يتفوق) · impress (يبهر)",
+   "ant": "blend in (يندمج)"
+  },
+  {
+   "w": "job description",
+   "ipa": "/dʒɒb dɪˈskrɪpʃn/",
+   "pron": "جوب دِسكرِبشَن",
+   "pos": "noun",
+   "ar": "وصف الوظيفة",
+   "ex": "The job description lists the main duties.",
+   "ex_ar": "وصف الوظيفة بيسرد المهام الأساسية.",
+   "use": "job description = وصف المهام والمسؤوليات.",
+   "ex2": "Read the job description before applying.",
+   "ex2_ar": "اقرا وصف الوظيفة قبل التقديم.",
+   "rel": "specification (مواصفات) · role (دور)"
+  },
+  {
+   "w": "onboarding",
+   "ipa": "/ˈɒnbɔːdɪŋ/",
+   "pron": "أُون بُوردِنغ",
+   "pos": "noun",
+   "ar": "تأهيل الموظف الجديد",
+   "ex": "Onboarding takes two weeks here.",
+   "ex_ar": "تأهيل الموظف الجديد بياخد أسبوعين هنا.",
+   "use": "onboarding = تدريب وتأهيل أول فترة.",
+   "ex2": "The onboarding process is well organised.",
+   "ex2_ar": "عملية التأهيل منظمة كويس.",
+   "rel": "induction (تعريف) · training (تدريب)"
+  },
+  {
+   "w": "screening",
+   "ipa": "/ˈskriːnɪŋ/",
+   "pron": "سكرِينِنغ",
+   "pos": "noun",
+   "ar": "فرز أولي",
+   "ex": "Screening removes half the applications.",
+   "ex_ar": "الفرز الأولي بيشيل نص الطلبات.",
+   "use": "screening = فرز أولي للمتقدمين أو فحص طبي.",
+   "ex2": "The first screening is by phone.",
+   "ex2_ar": "الفرز الأول بالتليفون.",
+   "rel": "filtering (فلترة) · shortlisting (اختيار)"
+  },
+  {
+   "w": "remuneration",
+   "ipa": "/rɪˌmjuːnəˈreɪʃn/",
+   "pron": "رِميُونِرِيشَن",
+   "pos": "noun",
+   "ar": "مكافأة مالية / أجر",
+   "ex": "Remuneration is reviewed every year.",
+   "ex_ar": "الأجر بيتراجع كل سنة.",
+   "use": "remuneration = الأجر الكامل (راتب + مزايا) بشكل رسمي.",
+   "ex2": "The role offers generous remuneration.",
+   "ex2_ar": "الوظيفة بتقدم أجر سخي.",
+   "rel": "pay (أجر) · compensation (تعويض)"
+  },
+  {
+   "w": "incentive",
+   "ipa": "/ɪnˈsentɪv/",
+   "pron": "إنسِنتِف",
+   "pos": "noun",
+   "ar": "حافز",
+   "ex": "Bonuses are an incentive to work harder.",
+   "ex_ar": "المكافآت حافز للشغل أكتر.",
+   "use": "incentive = حافز يشجعك تعمل حاجة.",
+   "ex2": "The company offers a travel incentive.",
+   "ex2_ar": "الشركة بتقدم حافز سفر.",
+   "rel": "motivation (حافز) · reward (مكافأة)",
+   "ant": "deterrent (رادع)"
+  }
+ ],
+ "grammar": {
+  "title": "Third conditional: If I had applied, I would have got it",
+  "ar": "التالت conditional عن الماضي اللي مش ممكن يتغير: If + had + تصريف تالت، would have + تصريف تالت. If I had applied earlier, I would have got the job = لو كنت قدمت بدري كنت أخدت الوظيفة (ومقدمتش). وممكن نستخدم could have / might have بدل would have: If she had prepared, she could have passed. ولاحظ: مش بنستخدم would في جزء الـ if.",
+  "examples": [
+   [
+    "If I had sent my CV earlier, I would have got an interview.",
+    "لو كنت بعت سيرتي بدري كنت أخدت مقابلة."
+   ],
+   [
+    "If she had negotiated, she would have earned more.",
+    "لو كانت فاوضت كانت كسبت أكتر."
+   ],
+   [
+    "If they had shortlisted him, he could have started in May.",
+    "لو كانوا حطوه في القائمة القصيرة كان ممكن يبدأ في مايو."
+   ],
+   [
+    "If he had read the advert, he would not have applied.",
+    "لو كان قري الإعلان مكانش قدم."
+   ],
+   [
+    "I would have accepted the offer if the salary had been higher.",
+    "كنت هقبل العرض لو الراتب كان أعلى."
+   ],
+   [
+    "If we had hired her, the project might have finished on time.",
+    "لو كنا وظفناها كان المشروع ممكن يخلص في الوقت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If I would have applied, I would have got it.",
+    "If I had applied, I would have got it.",
+    "مفيش would في جزء if."
+   ],
+   [
+    "If she had prepared, she would passed.",
+    "If she had prepared, she would have passed.",
+    "would have + تصريف تالت."
+   ],
+   [
+    "If he applied earlier, he would have got it.",
+    "If he had applied earlier, he would have got it.",
+    "التالت conditional بياخد had + تصريف تالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you see the vacancy in the marketing team?",
+   "ar": "شفت الوظيفة الشاغرة في فريق التسويق؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, but the deadline passed. If I had seen it earlier, I would have applied.",
+   "ar": "أيوه، بس الموعد النهائي فات. لو كنت شفتها بدري كنت قدمت."
+  },
+  {
+   "spk": "A",
+   "text": "They shortlisted five candidates from two hundred applicants.",
+   "ar": "هما اختاروا خمسة من ميتين متقدم."
+  },
+  {
+   "spk": "B",
+   "text": "My friend was on the shortlist. If he had prepared more, he could have got the offer.",
+   "ar": "صاحبي كان في القائمة القصيرة. لو كان جهز أكتر كان ممكن ياخد العرض."
+  },
+  {
+   "spk": "A",
+   "text": "What did they ask in the interview?",
+   "ar": "سألوا إيه في المقابلة؟"
+  },
+  {
+   "spk": "B",
+   "text": "About skills, experience and competence, and they wanted two references.",
+   "ar": "عن المهارات والخبرة والكفاءة، وطلبوا توصيتين."
+  },
+  {
+   "spk": "A",
+   "text": "A recruitment agency told me they recruit ten graduates a year.",
+   "ar": "شركة توظيف قالتلي إنهم بيوظفوا عشرة خريجين في السنة."
+  },
+  {
+   "spk": "B",
+   "text": "Then follow up quickly and make your portfolio stand out.",
+   "ar": "يبقى تابع بسرعة وخلّي ملف أعمالك يبرز."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If I ___ my CV earlier, I would have got an interview.",
+   "options": [
+    "had sent",
+    "sent",
+    "would send",
+    "have sent"
+   ],
+   "answer": 0,
+   "why": "التالت conditional: had + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "If she had negotiated, she ___ more.",
+   "options": [
+    "would have earned",
+    "would earned",
+    "will earn",
+    "earns"
+   ],
+   "answer": 0,
+   "why": "would have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "If they had shortlisted him, he ___ started in May.",
+   "options": [
+    "could have",
+    "could",
+    "can have",
+    "would"
+   ],
+   "answer": 0,
+   "why": "could have + تصريف تالت للاحتمال."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a job that is available\"?",
+   "options": [
+    "vacancy",
+    "salary",
+    "reference",
+    "portfolio"
+   ],
+   "answer": 0,
+   "why": "vacancy = وظيفة شاغرة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the list of the best candidates\"?",
+   "options": [
+    "shortlist",
+    "advert",
+    "internship",
+    "benefits"
+   ],
+   "answer": 0,
+   "why": "shortlist = قائمة مختصرة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shortlist\" mean?",
+   "options": [
+    "كفاءة",
+    "قائمة مختصرة",
+    "مهارة",
+    "توصية / مرجع"
+   ],
+   "answer": 1,
+   "why": "shortlist = قائمة مختصرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"recruitment agency\" mean?",
+   "options": [
+    "إعلان وظيفة",
+    "فترة تجربة",
+    "يرفض",
+    "شركة توظيف"
+   ],
+   "answer": 3,
+   "why": "recruitment agency = شركة توظيف"
+  },
+  {
+   "type": "fill",
+   "q": "He is on the ___ for the interview.",
+   "answers": [
+    "shortlist"
+   ],
+   "why": "الكلمة المناسبة هنا: shortlist (قائمة مختصرة)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ called him about a role.",
+   "answers": [
+    "headhunter"
+   ],
+   "why": "الكلمة المناسبة هنا: headhunter (مسؤول بحث عن كفاءات)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ lists the main duties.",
+   "answers": [
+    "job description"
+   ],
+   "why": "الكلمة المناسبة هنا: job description (وصف الوظيفة)"
+  },
+  {
+   "type": "fill",
+   "q": "Bonuses are an ___ to work harder.",
+   "answers": [
+    "incentive"
+   ],
+   "why": "الكلمة المناسبة هنا: incentive (حافز)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"CV\" mean?",
+   "options": [
+    "سيرة ذاتية",
+    "توصية / مرجع",
+    "فترة تجربة",
+    "عرض عمل / يعرض"
+   ],
+   "answer": 0,
+   "why": "CV = سيرة ذاتية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"skill\" mean?",
+   "options": [
+    "مهارة",
+    "عرض عمل / يعرض",
+    "فترة تجربة",
+    "وصف الوظيفة"
+   ],
+   "answer": 0,
+   "why": "skill = مهارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"headhunter\" mean?",
+   "options": [
+    "حافز",
+    "مسؤول بحث عن كفاءات",
+    "فترة تجربة",
+    "وصف الوظيفة"
+   ],
+   "answer": 1,
+   "why": "headhunter = مسؤول بحث عن كفاءات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"turn down\" mean?",
+   "options": [
+    "يرفض",
+    "حافز",
+    "وصف الوظيفة",
+    "توصية / مرجع"
+   ],
+   "answer": 0,
+   "why": "turn down = يرفض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"onboarding\" mean?",
+   "options": [
+    "تأهيل الموظف الجديد",
+    "توصية / مرجع",
+    "عرض عمل / يعرض",
+    "حافز"
+   ],
+   "answer": 0,
+   "why": "onboarding = تأهيل الموظف الجديد"
+  }
+ ]
+}

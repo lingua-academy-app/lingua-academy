@@ -1,0 +1,553 @@
+{
+ "id": "en-b2-u13-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 13,
+ "unit_title": "Work and careers",
+ "order": 3,
+ "title": "Pay, careers and balance: gerund or infinitive",
+ "goal": "Talk about pay, career plans and balance, and use gerunds and infinitives correctly.",
+ "explain_ar": "الدرس ده عن الأجر والمسار المهني والتوازن: income, earnings, bonus, commission, pension, tax, deduction, expense, reimbursement, invoice, freelance, self-employed, entrepreneur, startup, client, raise, minimum wage, cost of living, financial security, career path, mentor, networking, productivity, work-life balance, achievement, ambition, opportunity, permanent, temporary, resilience. وفي القواعد: الأفعال اللي بيتبعها ing (avoid, consider, enjoy, mind) والأفعال اللي بيتبعها to + مصدر (manage, refuse, afford, promise, decide).",
+ "vocab": [
+  {
+   "w": "expense",
+   "ipa": "/ɪkˈspens/",
+   "pron": "إكسبِنس",
+   "pos": "noun",
+   "ar": "مصروف / نفقة",
+   "ex": "Travel is the main expense of the job.",
+   "ex_ar": "السفر هو المصروف الأساسي للوظيفة.",
+   "use": "expense = مصروف. expensive = غالي.",
+   "ex2": "The company covers all expenses.",
+   "ex2_ar": "الشركة بتغطي كل المصاريف.",
+   "rel": "cost (تكلفة) · spending (إنفاق)",
+   "ant": "income (دخل)"
+  },
+  {
+   "w": "reimbursement",
+   "ipa": "/ˌriːɪmˈbɜːsmənt/",
+   "pron": "رِيإمبيرسمَنت",
+   "pos": "noun",
+   "ar": "استرداد مصاريف",
+   "ex": "Reimbursement takes two weeks.",
+   "ex_ar": "استرداد المصاريف بياخد أسبوعين.",
+   "use": "reimbursement = استرداد فلوس صرفتها للشغل. reimburse = يرد.",
+   "ex2": "Ask for reimbursement of the train ticket.",
+   "ex2_ar": "اطلب استرداد تذكرة القطر.",
+   "rel": "refund (استرداد) · repayment (سداد)"
+  },
+  {
+   "w": "self-employed",
+   "ipa": "/ˌself ɪmˈplɔɪd/",
+   "pron": "سِلف إمبلويد",
+   "pos": "adjective",
+   "ar": "يعمل لحسابه",
+   "ex": "Self-employed people pay their own tax.",
+   "ex_ar": "اللي بيشتغلوا لحسابهم بيدفعوا ضرايبهم بنفسهم.",
+   "use": "self-employed = لحسابك مش موظف عند حد.",
+   "ex2": "He became self-employed last year.",
+   "ex2_ar": "هو بقى يشتغل لحسابه السنة اللي فاتت.",
+   "rel": "freelance (مستقل) · independent (مستقل)",
+   "ant": "employed (موظف)"
+  },
+  {
+   "w": "entrepreneur",
+   "ipa": "/ˌɒntrəprəˈnɜː/",
+   "pron": "أُونترَبرُنير",
+   "pos": "noun",
+   "ar": "رائد أعمال",
+   "ex": "The entrepreneur started with one shop.",
+   "ex_ar": "رائد الأعمال بدأ بمحل واحد.",
+   "use": "entrepreneur = صاحب مشروع خاص.",
+   "ex2": "Young entrepreneurs need cheap loans.",
+   "ex2_ar": "رواد الأعمال الشباب محتاجين قروض رخيصة.",
+   "rel": "founder (مؤسس) · business owner (صاحب عمل)"
+  },
+  {
+   "w": "startup",
+   "ipa": "/ˈstɑːtʌp/",
+   "pron": "ستارت آب",
+   "pos": "noun",
+   "ar": "شركة ناشئة",
+   "ex": "The startup hired five people.",
+   "ex_ar": "الشركة الناشئة وظفت خمسة.",
+   "use": "startup = شركة جديدة سريعة النمو.",
+   "ex2": "Startups often fail in the first year.",
+   "ex2_ar": "الشركات الناشئة كتير بتفشل في السنة الأولى.",
+   "rel": "new business (مشروع جديد) · venture (مشروع)"
+  },
+  {
+   "w": "client",
+   "ipa": "/ˈklaɪənt/",
+   "pron": "كلايَنت",
+   "pos": "noun",
+   "ar": "عميل",
+   "ex": "The client wants the report on Monday.",
+   "ex_ar": "العميل عايز التقرير الاثنين.",
+   "use": "client = عميل بياخد خدمة.",
+   "ex2": "Two clients left last month.",
+   "ex2_ar": "اتنين عملاء سابوا الشهر اللي فات.",
+   "rel": "customer (زبون) · buyer (مشترى)"
+  },
+  {
+   "w": "raise",
+   "ipa": "/reɪz/",
+   "pron": "ريز",
+   "pos": "noun",
+   "ar": "زيادة راتب",
+   "ex": "She asked for a raise after the appraisal.",
+   "ex_ar": "هي طلبت زيادة راتب بعد التقييم.",
+   "use": "raise = زيادة راتب (أمريكي). بريطاني: pay rise.",
+   "ex2": "He got a small raise this year.",
+   "ex2_ar": "هو أخد زيادة صغيرة السنة دي.",
+   "rel": "increase (زيادة) · pay rise (زيادة)"
+  },
+  {
+   "w": "minimum wage",
+   "ipa": "/ˈmɪnɪməm weɪdʒ/",
+   "pron": "مِنِمَم ويج",
+   "pos": "noun",
+   "ar": "الحد الأدنى للأجر",
+   "ex": "The minimum wage covers basic needs only.",
+   "ex_ar": "الحد الأدنى للأجر بيغطي الأساسيات بس.",
+   "use": "minimum wage = أقل أجر قانوني.",
+   "ex2": "Some workers earn below the minimum wage.",
+   "ex2_ar": "بعض العمال بياخدوا أقل من الحد الأدنى.",
+   "rel": "base pay (أجر أساسي) · floor (حد أدنى)"
+  },
+  {
+   "w": "cost of living",
+   "ipa": "/kɒst əv ˈlɪvɪŋ/",
+   "pron": "كُوست أوف لِيفِنغ",
+   "pos": "noun",
+   "ar": "تكلفة المعيشة",
+   "ex": "The cost of living rose sharply.",
+   "ex_ar": "تكلفة المعيشة زادت بحدة.",
+   "use": "cost of living = مصاريف الحياة اليومية.",
+   "ex2": "Salaries did not follow the cost of living.",
+   "ex2_ar": "الرواتب مالحقتش تكلفة المعيشة.",
+   "rel": "expenses (مصاريف) · prices (أسعار)"
+  },
+  {
+   "w": "financial security",
+   "ipa": "/faɪˈnænʃl sɪˈkjʊərəti/",
+   "pron": "فاينانشَل سِكيُورِتي",
+   "pos": "noun",
+   "ar": "أمان مالي",
+   "ex": "Savings give her financial security.",
+   "ex_ar": "المدخرات بتديها أمان مالي.",
+   "use": "financial security = إحساس بالأمان المالي.",
+   "ex2": "He changed jobs for financial security.",
+   "ex2_ar": "هو غير شغله عشان الأمان المالي.",
+   "rel": "stability (استقرار) · safety (أمان)",
+   "ant": "insecurity (عدم أمان)"
+  },
+  {
+   "w": "career path",
+   "ipa": "/kəˈrɪə pɑːθ/",
+   "pron": "كَرير باث",
+   "pos": "noun",
+   "ar": "مسار مهني",
+   "ex": "Teaching became her career path.",
+   "ex_ar": "التدريس بقى مسارها المهني.",
+   "use": "career path = خطة أو اتجاه مهنتك.",
+   "ex2": "He changed his career path at thirty.",
+   "ex2_ar": "هو غيّر مساره المهني عند التلاتين.",
+   "rel": "career route (مسار) · track (مسار)"
+  },
+  {
+   "w": "productivity",
+   "ipa": "/ˌprɒdʌkˈtɪvəti/",
+   "pron": "برُودَكْتِڤِتي",
+   "pos": "noun",
+   "ar": "إنتاجية",
+   "ex": "Productivity rose after the new system.",
+   "ex_ar": "الإنتاجية زادت بعد النظام الجديد.",
+   "use": "productivity = الإنتاجية. productive = منتج.",
+   "ex2": "Meetings reduce productivity here.",
+   "ex2_ar": "الاجتماعات بتقلل الإنتاجية هنا.",
+   "rel": "efficiency (كفاءة) · output (ناتج)",
+   "ant": "inefficiency (عدم كفاءة)"
+  },
+  {
+   "w": "work-life balance",
+   "ipa": "/wɜːk laɪf ˈbæləns/",
+   "pron": "وُورك لايف بالَنس",
+   "pos": "noun",
+   "ar": "توازن العمل والحياة",
+   "ex": "Remote work improved his work-life balance.",
+   "ex_ar": "العمل عن بعد حسّن توازنه بين الشغل والحياة.",
+   "use": "work-life balance = التوازن بين الشغل والحياة.",
+   "ex2": "She protects her work-life balance.",
+   "ex2_ar": "هي بتحافظ على توازنها.",
+   "rel": "balance (توازن) · wellbeing (رفاهية)",
+   "ant": "overwork (إفراط في العمل)"
+  },
+  {
+   "w": "achievement",
+   "ipa": "/əˈtʃiːvmənt/",
+   "pron": "أتشِيفمَنت",
+   "pos": "noun",
+   "ar": "إنجاز",
+   "ex": "Finishing the project was a real achievement.",
+   "ex_ar": "إكمال المشروع كان إنجاز حقيقي.",
+   "use": "achievement = إنجاز. achieve = يحقق.",
+   "ex2": "List your achievements on the CV.",
+   "ex2_ar": "اكتب إنجازاتك في السيرة الذاتية.",
+   "rel": "success (نجاح) · accomplishment (إنجاز)",
+   "ant": "failure (فشل)"
+  },
+  {
+   "w": "opportunity",
+   "ipa": "/ˌɒpəˈtjuːnəti/",
+   "pron": "أُوبُوتيُونِتي",
+   "pos": "noun",
+   "ar": "فرصة",
+   "ex": "The internship was a great opportunity.",
+   "ex_ar": "التدريب كان فرصة عظيمة.",
+   "use": "opportunity = فرصة.",
+   "ex2": "She took every opportunity to learn.",
+   "ex2_ar": "هي أخدت كل فرصة تتعلم.",
+   "rel": "chance (فرصة) · opening (فرصة)"
+  },
+  {
+   "w": "permanent",
+   "ipa": "/ˈpɜːmənənt/",
+   "pron": "بيرمَنَنت",
+   "pos": "adjective",
+   "ar": "دائم",
+   "ex": "He finally got a permanent contract.",
+   "ex_ar": "هو أخيرًا أخد عقد دائم.",
+   "use": "permanent = دائم. عكسها temporary.",
+   "ex2": "The job is permanent after probation.",
+   "ex2_ar": "الوظيفة دائمة بعد فترة التجربة.",
+   "rel": "long-term (طويل المدى) · stable (مستقر)",
+   "ant": "temporary (مؤقت)"
+  },
+  {
+   "w": "temporary",
+   "ipa": "/ˈtemprəri/",
+   "pron": "تِمبِرَري",
+   "pos": "adjective",
+   "ar": "مؤقت",
+   "ex": "She took a temporary role for six months.",
+   "ex_ar": "هي أخدت وظيفة مؤقتة ست شهور.",
+   "use": "temporary = مؤقت. temporarily = مؤقتًا.",
+   "ex2": "Temporary staff earn less here.",
+   "ex2_ar": "الموظفين المؤقتين بياخدوا أقل هنا.",
+   "rel": "short-term (قصير المدى) · interim (مؤقت)",
+   "ant": "permanent (دائم)"
+  },
+  {
+   "w": "resilience",
+   "ipa": "/rɪˈzɪliəns/",
+   "pron": "رِزِليَنس",
+   "pos": "noun",
+   "ar": "مرونة نفسية / تحمل",
+   "ex": "Resilience matters in a changing job market.",
+   "ex_ar": "المرونة النفسية مهمة في سوق شغل متغير.",
+   "use": "resilience = قدرة على الرجوع بعد صعوبة.",
+   "ex2": "She showed resilience after the redundancy.",
+   "ex2_ar": "هي أظهرت مرونة بعد التسريح.",
+   "rel": "toughness (صلابة) · grit (إصرار)",
+   "ant": "fragility (هشاشة)"
+  },
+  {
+   "w": "pay gap",
+   "ipa": "/peɪ ɡæp/",
+   "pron": "بي جاب",
+   "pos": "noun",
+   "ar": "فجوة الأجور",
+   "ex": "The pay gap between the two roles is wide.",
+   "ex_ar": "فجوة الأجور بين الوظيفتين كبيرة.",
+   "use": "pay gap = فرق الأجور بين مجموعتين.",
+   "ex2": "They published a report on the pay gap.",
+   "ex2_ar": "هما نشروا تقرير عن فجوة الأجور.",
+   "rel": "inequality (تفاوت) · difference (فرق)",
+   "ant": "equality (مساواة)"
+  },
+  {
+   "w": "job security",
+   "ipa": "/dʒɒb sɪˈkjʊərəti/",
+   "pron": "جوب سِكيُورِتي",
+   "pos": "noun",
+   "ar": "أمان وظيفي",
+   "ex": "Job security matters more than a bonus.",
+   "ex_ar": "الأمان الوظيفي أهم من المكافأة.",
+   "use": "job security = ضمان استمرار الشغل.",
+   "ex2": "Temporary contracts reduce job security.",
+   "ex2_ar": "العقود المؤقتة بتقلل الأمان الوظيفي.",
+   "rel": "stability (استقرار) · certainty (يقين)",
+   "ant": "insecurity (عدم استقرار)"
+  }
+ ],
+ "grammar": {
+  "title": "Verb + gerund or infinitive: avoid, manage, refuse, afford",
+  "ar": "بعض الأفعال بيتبعها gerund (ing): avoid, enjoy, mind, consider, suggest, finish, keep. وبعضها بيتبعها to + مصدر: manage, refuse, afford, decide, expect, promise, hope, plan. وفي أفعال بتاخد الاتنين بمعنى واحد زي start وbegin، وأفعال بتتغير (stop/remember/regret - درسناها قبل كده). القاعدة العملية: احفظ الفعل بالشكل اللي بياخده.",
+  "examples": [
+   [
+    "She avoided answering the salary question.",
+    "هي تجنبت تجاوب على سؤال الراتب."
+   ],
+   [
+    "He managed to finish the report before the deadline.",
+    "هو قدر يخلص التقرير قبل الموعد."
+   ],
+   [
+    "They refused to sign the contract.",
+    "هما رفضوا يوقعوا العقد."
+   ],
+   [
+    "I cannot afford to take unpaid leave.",
+    "مش قادر أتحمل إجازة بدون أجر."
+   ],
+   [
+    "We are considering moving to remote work.",
+    "إحنا بنفكر نتحول للعمل عن بعد."
+   ],
+   [
+    "She promised to send the invoice today.",
+    "هي وعدت تبعت الفاتورة النهاردة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He managed finishing the report.",
+    "He managed to finish the report.",
+    "manage + to + مصدر."
+   ],
+   [
+    "She avoided to answer.",
+    "She avoided answering.",
+    "avoid + ing."
+   ],
+   [
+    "They refused signing the contract.",
+    "They refused to sign the contract.",
+    "refuse + to + مصدر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Are you considering asking for a raise?",
+   "ar": "بتفكر تطلب زيادة راتب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, but I want to avoid sounding rude.",
+   "ar": "أيوه، بس عايز أتجنب إني أبان قليل الأدب."
+  },
+  {
+   "spk": "A",
+   "text": "Did you manage to finish the appraisal form?",
+   "ar": "قدرت تخلص نموذج التقييم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not yet. I refused to sign it before the meeting.",
+   "ar": "لسه. أنا رفضت أمضيه قبل الاجتماع."
+  },
+  {
+   "spk": "A",
+   "text": "What about the pension and the tax deduction?",
+   "ar": "والمعاش وخصم الضريبة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The company promised to explain the deductions this week.",
+   "ar": "الشركة وعدت تشرح الخصومات الأسبوع ده."
+  },
+  {
+   "spk": "A",
+   "text": "And the freelance client? Is the invoice paid?",
+   "ar": "والعميل المستقل؟ الفاتورة اتدفعت؟"
+  },
+  {
+   "spk": "B",
+   "text": "He agreed to pay after the reimbursement, so my work-life balance is fine.",
+   "ar": "هو وافق يدفع بعد استرداد المصاريف، فتوازني كويس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She avoided ___ the salary question.",
+   "options": [
+    "answering",
+    "to answer",
+    "answer",
+    "answered"
+   ],
+   "answer": 0,
+   "why": "avoid + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "He managed ___ the report before the deadline.",
+   "options": [
+    "to finish",
+    "finishing",
+    "finish",
+    "finished"
+   ],
+   "answer": 0,
+   "why": "manage + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "They refused ___ the contract.",
+   "options": [
+    "to sign",
+    "signing",
+    "sign",
+    "signed"
+   ],
+   "answer": 0,
+   "why": "refuse + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money taken off your salary\"?",
+   "options": [
+    "deduction",
+    "bonus",
+    "commission",
+    "income"
+   ],
+   "answer": 0,
+   "why": "deduction = خصم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"working for yourself, not for one employer\"?",
+   "options": [
+    "self-employed",
+    "permanent",
+    "temporary",
+    "productive"
+   ],
+   "answer": 0,
+   "why": "self-employed = لحسابه."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"self-employed\" mean?",
+   "options": [
+    "عميل",
+    "يعمل لحسابه",
+    "شركة ناشئة",
+    "رائد أعمال"
+   ],
+   "answer": 1,
+   "why": "self-employed = يعمل لحسابه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"financial security\" mean?",
+   "options": [
+    "مسار مهني",
+    "إنتاجية",
+    "توازن العمل والحياة",
+    "أمان مالي"
+   ],
+   "answer": 3,
+   "why": "financial security = أمان مالي"
+  },
+  {
+   "type": "fill",
+   "q": "___ takes two weeks.",
+   "answers": [
+    "Reimbursement"
+   ],
+   "why": "الكلمة المناسبة هنا: reimbursement (استرداد مصاريف)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ covers basic needs only.",
+   "answers": [
+    "minimum wage"
+   ],
+   "why": "الكلمة المناسبة هنا: minimum wage (الحد الأدنى للأجر)"
+  },
+  {
+   "type": "fill",
+   "q": "The internship was a great ___.",
+   "answers": [
+    "opportunity"
+   ],
+   "why": "الكلمة المناسبة هنا: opportunity (فرصة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ between the two roles is wide.",
+   "answers": [
+    "pay gap"
+   ],
+   "why": "الكلمة المناسبة هنا: pay gap (فجوة الأجور)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"expense\" mean?",
+   "options": [
+    "مصروف / نفقة",
+    "رائد أعمال",
+    "إنتاجية",
+    "الحد الأدنى للأجر"
+   ],
+   "answer": 0,
+   "why": "expense = مصروف / نفقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"startup\" mean?",
+   "options": [
+    "شركة ناشئة",
+    "الحد الأدنى للأجر",
+    "إنتاجية",
+    "دائم"
+   ],
+   "answer": 0,
+   "why": "startup = شركة ناشئة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cost of living\" mean?",
+   "options": [
+    "أمان وظيفي",
+    "تكلفة المعيشة",
+    "إنتاجية",
+    "دائم"
+   ],
+   "answer": 1,
+   "why": "cost of living = تكلفة المعيشة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"work-life balance\" mean?",
+   "options": [
+    "توازن العمل والحياة",
+    "أمان وظيفي",
+    "دائم",
+    "رائد أعمال"
+   ],
+   "answer": 0,
+   "why": "work-life balance = توازن العمل والحياة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"temporary\" mean?",
+   "options": [
+    "مؤقت",
+    "رائد أعمال",
+    "الحد الأدنى للأجر",
+    "أمان وظيفي"
+   ],
+   "answer": 0,
+   "why": "temporary = مؤقت"
+  }
+ ]
+}

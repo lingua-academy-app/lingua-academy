@@ -1,0 +1,549 @@
+{
+ "id": "en-b2-u13-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 13,
+ "unit_title": "Work and careers",
+ "order": 2,
+ "title": "Workplace and conditions: have something done",
+ "goal": "Describe workplace conditions and rights, and say that someone else does something for you.",
+ "explain_ar": "الدرس ده عن مكان العمل وشروطه: colleague, supervisor, shift, overtime, workload, promotion, redundancy, resign, dismiss, notice period, union, strike, grievance, appraisal, feedback, teamwork, delegate, remote work, flexible hours, commute, workplace, harassment, bullying, safety, break, promote, staff, handle, deadline pressure. وفي القواعد: causative (have/get something done) لما حد تاني بيعمل لك حاجة.",
+ "vocab": [
+  {
+   "w": "workload",
+   "ipa": "/ˈwɜːkləʊd/",
+   "pron": "وُوركلُود",
+   "pos": "noun",
+   "ar": "حجم العمل",
+   "ex": "His workload doubled after the merger.",
+   "ex_ar": "حجم شغله اتضاعف بعد الاندماج.",
+   "use": "workload = كمية الشغل المطلوبة.",
+   "ex2": "The team shared the workload fairly.",
+   "ex2_ar": "الفريق قسم حجم الشغل بعدل.",
+   "rel": "burden (عبء) · load (حمل)"
+  },
+  {
+   "w": "dismiss",
+   "ipa": "/dɪsˈmɪs/",
+   "pron": "دِسمِس",
+   "pos": "verb",
+   "ar": "يفصل من العمل",
+   "ex": "They dismissed him for breaking the rules.",
+   "ex_ar": "هما فصلوه لأنه خالف القواعد.",
+   "use": "dismiss = يفصل من الشغل رسميًا.",
+   "ex2": "Two staff were dismissed last week.",
+   "ex2_ar": "اتنين من الموظفين اتفصلوا الأسبوع اللي فات.",
+   "rel": "fire (يفصل) · sack (يفصل)",
+   "ant": "hire (يوظف)"
+  },
+  {
+   "w": "notice period",
+   "ipa": "/ˈnəʊtɪs pɪəriəd/",
+   "pron": "نُوتِس بيريَد",
+   "pos": "noun",
+   "ar": "فترة الإخطار",
+   "ex": "The notice period is one month.",
+   "ex_ar": "فترة الإخطار شهر.",
+   "use": "notice period = المدة اللي لازم تعملها بعد الاستقالة.",
+   "ex2": "He worked his notice period fully.",
+   "ex2_ar": "هو كمّل فترة الإخطار كاملة.",
+   "rel": "warning period (فترة إنذار) · term (مدة)"
+  },
+  {
+   "w": "strike",
+   "ipa": "/straɪk/",
+   "pron": "سترايك",
+   "pos": "noun / verb",
+   "ar": "إضراب / يضرب عن العمل",
+   "ex": "The strike lasted three days.",
+   "ex_ar": "الإضراب استمر تلات أيام.",
+   "use": "strike = إضراب عن العمل، والفعل يضرب.",
+   "ex2": "Workers struck over safety conditions.",
+   "ex2_ar": "العمال أضربوا على شروط السلامة.",
+   "rel": "walkout (انسحاب) · protest (احتجاج)"
+  },
+  {
+   "w": "grievance",
+   "ipa": "/ˈɡriːvəns/",
+   "pron": "جرِيڤَنس",
+   "pos": "noun",
+   "ar": "شكوى رسمية",
+   "ex": "She filed a grievance against her manager.",
+   "ex_ar": "هي قدمت شكوى رسمية ضد مديرها.",
+   "use": "grievance = شكوى رسمية في الشغل.",
+   "ex2": "The grievance was resolved quickly.",
+   "ex2_ar": "الشكوى اتحلت بسرعة.",
+   "rel": "complaint (شكوى) · objection (اعتراض)"
+  },
+  {
+   "w": "appraisal",
+   "ipa": "/əˈpreɪzl/",
+   "pron": "أبرِيزَل",
+   "pos": "noun",
+   "ar": "تقييم أداء",
+   "ex": "The annual appraisal is in December.",
+   "ex_ar": "تقييم الأداء السنوي في ديسمبر.",
+   "use": "appraisal = تقييم أداء رسمي.",
+   "ex2": "His appraisal was very positive.",
+   "ex2_ar": "تقييمه كان إيجابي جدًا.",
+   "rel": "review (مراجعة) · assessment (تقييم)"
+  },
+  {
+   "w": "teamwork",
+   "ipa": "/ˈtiːmwɜːk/",
+   "pron": "تِيم وُورك",
+   "pos": "noun",
+   "ar": "عمل جماعي",
+   "ex": "Teamwork matters more than speed.",
+   "ex_ar": "العمل الجماعي أهم من السرعة.",
+   "use": "teamwork = التعاون في فريق.",
+   "ex2": "The project needed real teamwork.",
+   "ex2_ar": "المشروع كان محتاج عمل جماعي حقيقي.",
+   "rel": "cooperation (تعاون) · collaboration (تعاون)",
+   "ant": "competition (منافسة)"
+  },
+  {
+   "w": "delegate",
+   "ipa": "/ˈdelɪɡeɪt/",
+   "pron": "دِلِجِيت",
+   "pos": "verb",
+   "ar": "يفوّض",
+   "ex": "A good manager delegates tasks clearly.",
+   "ex_ar": "المدير الكويس بيفوض المهام بوضوح.",
+   "use": "delegate = يفوّض شغل لحد.",
+   "ex2": "She delegated the report to her assistant.",
+   "ex2_ar": "هي فوضت التقرير لمساعدها.",
+   "rel": "assign (يكلف) · entrust (يعهد)",
+   "ant": "micromanage (يدقق في كل حاجة)"
+  },
+  {
+   "w": "remote work",
+   "ipa": "/rɪˈməʊt wɜːk/",
+   "pron": "رِمُوت وُورك",
+   "pos": "noun",
+   "ar": "عمل عن بعد",
+   "ex": "Remote work suits parents well.",
+   "ex_ar": "العمل عن بعد بيناسب الآباء والأمهات.",
+   "use": "remote work = شغل من البيت أو مكان بعيد.",
+   "ex2": "The company allows remote work twice a week.",
+   "ex2_ar": "الشركة بتسمح بعمل عن بعد مرتين في الأسبوع.",
+   "rel": "telework (عمل عن بعد) · home working (شغل من البيت)",
+   "ant": "office work (شغل مكتبي)"
+  },
+  {
+   "w": "flexible hours",
+   "ipa": "/ˈfleksəbl ˈaʊəz/",
+   "pron": "فليكسِبَل آوَرز",
+   "pos": "noun",
+   "ar": "ساعات مرنة",
+   "ex": "Flexible hours helped her finish her degree.",
+   "ex_ar": "الساعات المرنة ساعدتها تخلص شهادتها.",
+   "use": "flexible hours = مواعيد شغل مرنة.",
+   "ex2": "They offer flexible hours for students.",
+   "ex2_ar": "هما بيعرضوا ساعات مرنة للطلبة.",
+   "rel": "flexitime (وقت مرن) · adaptable (مرن)",
+   "ant": "fixed hours (مواعيد ثابتة)"
+  },
+  {
+   "w": "workplace",
+   "ipa": "/ˈwɜːkpleɪs/",
+   "pron": "وُوركبلِيس",
+   "pos": "noun",
+   "ar": "مكان العمل",
+   "ex": "The workplace must be safe for everyone.",
+   "ex_ar": "مكان العمل لازم يكون آمن للكل.",
+   "use": "workplace = مكان الشغل.",
+   "ex2": "They improved the workplace last year.",
+   "ex2_ar": "هما حسّنوا مكان العمل السنة اللي فاتت.",
+   "rel": "office (مكتب) · site (موقع)"
+  },
+  {
+   "w": "harassment",
+   "ipa": "/həˈræsmənt/",
+   "pron": "هَراسمَنت",
+   "pos": "noun",
+   "ar": "تحرش / مضايقة",
+   "ex": "The company has a strict policy on harassment.",
+   "ex_ar": "الشركة عندها سياسة صارمة ضد التحرش.",
+   "use": "harassment = مضايقة أو تحرش في الشغل.",
+   "ex2": "She reported harassment to the union.",
+   "ex2_ar": "هي بلّغت عن التحرش للنقابة.",
+   "rel": "bullying (تنمر) · abuse (إساءة)"
+  },
+  {
+   "w": "bullying",
+   "ipa": "/ˈbʊliɪŋ/",
+   "pron": "بُوليينغ",
+   "pos": "noun",
+   "ar": "تنمر",
+   "ex": "Bullying at work affects mental health.",
+   "ex_ar": "التنمر في الشغل بيأثر على الصحة النفسية.",
+   "use": "bullying = تنمر. bully = يتنمر.",
+   "ex2": "The manager was warned about bullying.",
+   "ex2_ar": "المدير اتحذر بسبب التنمر.",
+   "rel": "harassment (مضايقة) · intimidation (ترهيب)"
+  },
+  {
+   "w": "safety",
+   "ipa": "/ˈseɪfti/",
+   "pron": "سيفتي",
+   "pos": "noun",
+   "ar": "سلامة",
+   "ex": "Safety training is compulsory here.",
+   "ex_ar": "تدريب السلامة إجباري هنا.",
+   "use": "safety = سلامة. safe = آمن.",
+   "ex2": "Safety rules are checked every month.",
+   "ex2_ar": "قواعد السلامة بتتراجع كل شهر.",
+   "rel": "security (أمن) · protection (حماية)",
+   "ant": "danger (خطر)"
+  },
+  {
+   "w": "break",
+   "ipa": "/breɪk/",
+   "pron": "بريك",
+   "pos": "noun",
+   "ar": "استراحة",
+   "ex": "Take a short break every two hours.",
+   "ex_ar": "خد استراحة قصيرة كل ساعتين.",
+   "use": "break = استراحة، أو يكسر.",
+   "ex2": "The team takes a break at noon.",
+   "ex2_ar": "الفريق بياخد استراحة الضهر.",
+   "rel": "pause (توقف) · rest (راحة)"
+  },
+  {
+   "w": "handle",
+   "ipa": "/ˈhændl/",
+   "pron": "هاندل",
+   "pos": "verb",
+   "ar": "يتعامل مع",
+   "ex": "She handles complaints calmly.",
+   "ex_ar": "هي بتتعامل مع الشكاوى بهدوء.",
+   "use": "handle = يتعامل مع موقف، أو يمسك.",
+   "ex2": "He handled the crisis well.",
+   "ex2_ar": "هو تعامل مع الأزمة كويس.",
+   "rel": "manage (يدير) · deal with (يتعامل)"
+  },
+  {
+   "w": "deadline pressure",
+   "ipa": "/ˈdedlaɪn ˈpreʃə/",
+   "pron": "دِدلاين برِشَر",
+   "pos": "noun",
+   "ar": "ضغط المواعيد",
+   "ex": "Deadline pressure causes mistakes.",
+   "ex_ar": "ضغط المواعيد بيسبب أخطاء.",
+   "use": "deadline pressure = ضغط بسبب مواعيد التسليم.",
+   "ex2": "They work well under deadline pressure.",
+   "ex2_ar": "هما بيشتغلوا كويس تحت ضغط المواعيد.",
+   "rel": "stress (توتر) · urgency (إلحاح)",
+   "ant": "calm (هدوء)"
+  },
+  {
+   "w": "timesheet",
+   "ipa": "/ˈtaɪmʃiːt/",
+   "pron": "تايم شِيت",
+   "pos": "noun",
+   "ar": "كشف ساعات العمل",
+   "ex": "Submit your timesheet every Friday.",
+   "ex_ar": "قدّم كشف ساعاتك كل جمعة.",
+   "use": "timesheet = ورقة تسجيل ساعات الشغل.",
+   "ex2": "The timesheet shows twelve extra hours.",
+   "ex2_ar": "الكشف بيوضح اتناشر ساعة زيادة.",
+   "rel": "record (سجل) · log (سجل)"
+  },
+  {
+   "w": "handover",
+   "ipa": "/ˈhændəʊvə/",
+   "pron": "هاندُوفَر",
+   "pos": "noun",
+   "ar": "تسليم عمل / نقل مهام",
+   "ex": "The handover to the new manager took a week.",
+   "ex_ar": "تسليم العمل للمدير الجديد أخد أسبوع.",
+   "use": "handover = تسليم مهام لحد تاني.",
+   "ex2": "Write a short handover before you leave.",
+   "ex2_ar": "اكتب تسليم قصير قبل ما تمشي.",
+   "rel": "transfer (نقل) · handoff (تسليم)"
+  },
+  {
+   "w": "workstation",
+   "ipa": "/ˈwɜːksteɪʃn/",
+   "pron": "وُوركستِيشَن",
+   "pos": "noun",
+   "ar": "مكان عمل مجهز",
+   "ex": "Each workstation has two screens.",
+   "ex_ar": "كل مكان عمل فيه شاشتين.",
+   "use": "workstation = مكتب أو جهاز مخصص للشغل.",
+   "ex2": "The workstation is too small for the equipment.",
+   "ex2_ar": "مكان العمل صغير على المعدات.",
+   "rel": "desk (مكتب) · station (محطة)"
+  }
+ ],
+ "grammar": {
+  "title": "Causative: have / get something done",
+  "ar": "لما حد تاني بيعمل لك حاجة، بنقول have something done أو get something done: I had my car repaired = حد صلّحلي العربية. She got her CV checked = حد راجع سيرتها. الترتيب دايمًا: have/get + المفعول + تصريف تالت. ولما تكون انت اللي عملت الحاجة بنقول I repaired my car. وget أكتر غير رسمي من have.",
+  "examples": [
+   [
+    "I had my CV checked by a professional.",
+    "خلّيت محترف يراجع سيرتي الذاتية."
+   ],
+   [
+    "She got her office painted last month.",
+    "هي خلّت مكتبها يتدهن الشهر اللي فات."
+   ],
+   [
+    "We had the contract reviewed before signing.",
+    "خلّينا حد يراجع العقد قبل التوقيع."
+   ],
+   [
+    "He gets his reports translated into Arabic.",
+    "هو بيخلّي تقاريره تتترجم للعربي."
+   ],
+   [
+    "They had their workplace inspected last week.",
+    "هما خلّوا مكان شغلهم يتفتش الأسبوع اللي فات."
+   ],
+   [
+    "You should get your laptop fixed before Monday.",
+    "لازم تخلي حد يصلح لابتوبك قبل الاثنين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I had repaired my car by a mechanic.",
+    "I had my car repaired by a mechanic.",
+    "have + مفعول + تصريف تالت."
+   ],
+   [
+    "She got her CV check.",
+    "She got her CV checked.",
+    "لازم تصريف تالت."
+   ],
+   [
+    "I have my car repair yesterday.",
+    "I had my car repaired yesterday.",
+    "الماضي: had + تصريف تالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How is the new workplace?",
+   "ar": "مكان الشغل الجديد عامل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Better. I have flexible hours, and my commute is shorter.",
+   "ar": "أحسن. عندي ساعات مرنة، ورحلتي بقت أقصر."
+  },
+  {
+   "spk": "A",
+   "text": "Do you work shifts or normal days?",
+   "ar": "بتشتغل ورديات ولا أيام عادية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Normal days, but the workload is heavy and overtime is common.",
+   "ar": "أيام عادية، بس حجم الشغل تقيل والعمل الإضافي كتير."
+  },
+  {
+   "spk": "A",
+   "text": "Has anyone talked about promotion?",
+   "ar": "حد اتكلم عن ترقية؟"
+  },
+  {
+   "spk": "B",
+   "text": "My supervisor promised feedback after the appraisal.",
+   "ar": "المشرف وعدني بملاحظات بعد تقييم الأداء."
+  },
+  {
+   "spk": "A",
+   "text": "And the union? Any news about redundancy?",
+   "ar": "والنقابة؟ فيه أخبار عن تسريح؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but they filed a grievance about deadline pressure.",
+   "ar": "لأ، بس قدموا شكوى رسمية عن ضغط المواعيد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ my CV checked by a professional.",
+   "options": [
+    "had",
+    "have had repaired",
+    "did",
+    "made"
+   ],
+   "answer": 0,
+   "why": "have + مفعول + تصريف تالت = causative."
+  },
+  {
+   "type": "mcq",
+   "q": "She got her office ___ last month.",
+   "options": [
+    "painted",
+    "paint",
+    "painting",
+    "to paint"
+   ],
+   "answer": 0,
+   "why": "get + مفعول + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "They had their workplace ___ last week.",
+   "options": [
+    "inspected",
+    "inspect",
+    "inspecting",
+    "inspects"
+   ],
+   "answer": 0,
+   "why": "had + مفعول + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"work hours beyond the normal day\"?",
+   "options": [
+    "overtime",
+    "shift",
+    "commute",
+    "appraisal"
+   ],
+   "answer": 0,
+   "why": "overtime = عمل إضافي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"losing a job because it is no longer needed\"?",
+   "options": [
+    "redundancy",
+    "promotion",
+    "grievance",
+    "notice"
+   ],
+   "answer": 0,
+   "why": "redundancy = تسريح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"notice period\" mean?",
+   "options": [
+    "تقييم أداء",
+    "فترة الإخطار",
+    "شكوى رسمية",
+    "إضراب / يضرب عن العمل"
+   ],
+   "answer": 1,
+   "why": "notice period = فترة الإخطار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flexible hours\" mean?",
+   "options": [
+    "مكان العمل",
+    "تحرش / مضايقة",
+    "تنمر",
+    "ساعات مرنة"
+   ],
+   "answer": 3,
+   "why": "flexible hours = ساعات مرنة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ lasted three days.",
+   "answers": [
+    "strike"
+   ],
+   "why": "الكلمة المناسبة هنا: strike (إضراب / يضرب عن العمل)"
+  },
+  {
+   "type": "fill",
+   "q": "___ helped her finish her degree.",
+   "answers": [
+    "Flexible hours"
+   ],
+   "why": "الكلمة المناسبة هنا: flexible hours (ساعات مرنة)"
+  },
+  {
+   "type": "fill",
+   "q": "___ causes mistakes.",
+   "answers": [
+    "Deadline pressure"
+   ],
+   "why": "الكلمة المناسبة هنا: deadline pressure (ضغط المواعيد)"
+  },
+  {
+   "type": "fill",
+   "q": "Each ___ has two screens.",
+   "answers": [
+    "workstation"
+   ],
+   "why": "الكلمة المناسبة هنا: workstation (مكان عمل مجهز)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"dismiss\" mean?",
+   "options": [
+    "تنمر",
+    "عمل عن بعد",
+    "شكوى رسمية",
+    "يفصل من العمل"
+   ],
+   "answer": 3,
+   "why": "dismiss = يفصل من العمل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appraisal\" mean?",
+   "options": [
+    "ضغط المواعيد",
+    "تنمر",
+    "عمل عن بعد",
+    "تقييم أداء"
+   ],
+   "answer": 3,
+   "why": "appraisal = تقييم أداء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flexible hours\" mean?",
+   "options": [
+    "تنمر",
+    "حجم العمل",
+    "ضغط المواعيد",
+    "ساعات مرنة"
+   ],
+   "answer": 3,
+   "why": "flexible hours = ساعات مرنة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"safety\" mean?",
+   "options": [
+    "حجم العمل",
+    "شكوى رسمية",
+    "سلامة",
+    "ضغط المواعيد"
+   ],
+   "answer": 2,
+   "why": "safety = سلامة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"timesheet\" mean?",
+   "options": [
+    "عمل عن بعد",
+    "شكوى رسمية",
+    "كشف ساعات العمل",
+    "حجم العمل"
+   ],
+   "answer": 2,
+   "why": "timesheet = كشف ساعات العمل"
+  }
+ ]
+}
