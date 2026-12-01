@@ -1,0 +1,589 @@
+{
+ "id": "en-b2-u5-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 5,
+ "unit_title": "Science and research",
+ "order": 1,
+ "title": "Research and discovery: passive reporting",
+ "goal": "Talk about research, trials and evidence at an academic level, using passive reporting structures.",
+ "explain_ar": "الدرس ده عن البحث والتجارب: trial, testing, evaluation, procedures, guidelines, established, significant, potential, approach, ensure, valid, unique, capacity, scale, critical, relevant, foundation, institute, publications, abstract, components, processing, detailed — وقاعدة التقارير المبنية للمجهول.",
+ "vocab": [
+  {
+   "w": "trial",
+   "ipa": "/ˈtraɪəl/",
+   "pron": "ترايَل",
+   "pos": "noun",
+   "ar": "تجربة / محاكمة",
+   "ex": "The trial showed that the treatment works.",
+   "ex_ar": "التجربة بينت إن العلاج بيشتغل.",
+   "use": "trial = تجربة علمية أو محاكمة. clinical trial = تجربة سريرية.",
+   "ex2": "They ran a trial with two hundred patients.",
+   "ex2_ar": "عملوا تجربة مع ميتين مريض.",
+   "rel": "test (اختبار) · experiment (تجربة)"
+  },
+  {
+   "w": "testing",
+   "ipa": "/ˈtestɪŋ/",
+   "pron": "تيستينج",
+   "pos": "noun",
+   "ar": "اختبار",
+   "ex": "Testing the software takes three days.",
+   "ex_ar": "اختبار البرنامج بياخد ثلاث أيام.",
+   "use": "testing = اختبار (عملية). test = يختبر.",
+   "ex2": "Random testing found two problems.",
+   "ex2_ar": "الاختبار العشوائي لقى مشكلتين.",
+   "rel": "checking (فحص) · examining (فحص)"
+  },
+  {
+   "w": "evaluation",
+   "ipa": "/ɪˌvæljuˈeɪʃn/",
+   "pron": "إڤاليويشِن",
+   "pos": "noun",
+   "ar": "تقييم",
+   "ex": "The evaluation of the results took a week.",
+   "ex_ar": "تقييم النتايج خد أسبوع.",
+   "use": "evaluation = تقييم. evaluate = يقيّم.",
+   "ex2": "We need a fair evaluation of the method.",
+   "ex2_ar": "محتاجين تقييم عادل للطريقة.",
+   "rel": "assessment (تقييم) · review (مراجعة)"
+  },
+  {
+   "w": "procedures",
+   "ipa": "/prəˈsiːdʒərz/",
+   "pron": "پرِسيجَرز",
+   "pos": "noun",
+   "ar": "إجراءات",
+   "ex": "The lab follows strict safety procedures.",
+   "ex_ar": "المعمل بيتبع إجراءات أمان صارمة.",
+   "use": "procedures = إجراءات (جمع procedure).",
+   "ex2": "The procedures are written in the manual.",
+   "ex2_ar": "الإجراءات مكتوبة في الدليل.",
+   "rel": "processes (عمليات) · steps (خطوات)"
+  },
+  {
+   "w": "guidelines",
+   "ipa": "/ˈɡaɪdlaɪnz/",
+   "pron": "گايدلاينز",
+   "pos": "noun",
+   "ar": "إرشادات",
+   "ex": "The guidelines explain how to report results.",
+   "ex_ar": "الإرشادات بتشرح إزاي تبلغ بالنتايج.",
+   "use": "guidelines = إرشادات رسمية (جمع guideline).",
+   "ex2": "Follow the guidelines when you write.",
+   "ex2_ar": "اتبع الإرشادات وقت الكتابة.",
+   "rel": "rules (قواعد) · instructions (تعليمات)"
+  },
+  {
+   "w": "established",
+   "ipa": "/ɪˈstæblɪʃt/",
+   "pron": "إستابليشت",
+   "pos": "adjective / verb",
+   "ar": "راسخ / أسس",
+   "ex": "It is an established fact that sleep helps memory.",
+   "ex_ar": "دي حقيقة راسخة إن النوم بيساعد الذاكرة.",
+   "use": "established = راسخ أو أسس (ماضي establish).",
+   "ex2": "They established a research centre in 2019.",
+   "ex2_ar": "أسسوا مركز بحث في 2019.",
+   "rel": "proven (مثبت) · founded (أسس)",
+   "ant": "new (جديد)"
+  },
+  {
+   "w": "significant",
+   "ipa": "/sɪɡˈnɪfɪkənt/",
+   "pron": "سيجنيفِكِنت",
+   "pos": "adjective",
+   "ar": "مهم / ملحوظ",
+   "ex": "There was a significant change in the results.",
+   "ex_ar": "كان في تغير ملحوظ في النتايج.",
+   "use": "significant = مهم أو ملحوظ. significance = أهمية.",
+   "ex2": "The difference is not significant.",
+   "ex2_ar": "الفرق مش مهم إحصائيًا.",
+   "rel": "important (مهم) · notable (ملحوظ)",
+   "ant": "minor (بسيط)"
+  },
+  {
+   "w": "potential",
+   "ipa": "/pəˈtenʃl/",
+   "pron": "پِتينشِل",
+   "pos": "noun / adjective",
+   "ar": "إمكانية / محتمل",
+   "ex": "The method has great potential.",
+   "ex_ar": "الطريقة ليها إمكانيات كبيرة.",
+   "use": "potential = إمكانية (اسم) أو محتمل (صفة).",
+   "ex2": "We studied potential problems before launch.",
+   "ex2_ar": "درسنا المشاكل المحتملة قبل الإطلاق.",
+   "rel": "possibility (احتمال) · promise (وعد)"
+  },
+  {
+   "w": "approach",
+   "ipa": "/əˈproʊtʃ/",
+   "pron": "أپروتش",
+   "pos": "noun / verb",
+   "ar": "نهج / يقترب",
+   "ex": "Their approach is simple but effective.",
+   "ex_ar": "نهجهم بسيط لكن فعّال.",
+   "use": "approach = نهج أو يقترب. approach to = نهج لـ.",
+   "ex2": "She approached the problem differently.",
+   "ex2_ar": "هي اقتربت من المشكلة بشكل مختلف.",
+   "rel": "method (طريقة) · way (طريقة)"
+  },
+  {
+   "w": "ensure",
+   "ipa": "/ɪnˈʃʊr/",
+   "pron": "إنشور",
+   "pos": "verb",
+   "ar": "يضمن",
+   "ex": "Check the file to ensure the data is correct.",
+   "ex_ar": "راجع الملف عشان تضمن إن البيانات صح.",
+   "use": "ensure = يضمن (إن حاجة تحصل).",
+   "ex2": "The tests ensure that nothing breaks.",
+   "ex2_ar": "الاختبارات بتضمن إن مفيش حاجة تتكسر.",
+   "rel": "guarantee (يضمن) · make sure (يتأكد)"
+  },
+  {
+   "w": "valid",
+   "ipa": "/ˈvælɪd/",
+   "pron": "ڤالِد",
+   "pos": "adjective",
+   "ar": "صحيح / ساري",
+   "ex": "The results are valid for this group only.",
+   "ex_ar": "النتايج صحيحة للمجموعة دي بس.",
+   "use": "valid = صحيح أو ساري (تذكرة/رأي). validity = صلاحية.",
+   "ex2": "Your ticket is valid for one month.",
+   "ex2_ar": "تذكرتك سارية شهر.",
+   "rel": "correct (صحيح) · accepted (مقبول)",
+   "ant": "invalid (غير صحيح)"
+  },
+  {
+   "w": "unique",
+   "ipa": "/juˈniːk/",
+   "pron": "يونيك",
+   "pos": "adjective",
+   "ar": "فريد",
+   "ex": "Every patient has a unique case.",
+   "ex_ar": "كل مريض عنده حالة فريدة.",
+   "use": "unique = فريد، مفيش زيه.",
+   "ex2": "The design is unique to this app.",
+   "ex2_ar": "التصميم فريد للتطبيق ده.",
+   "rel": "special (خاص) · one of a kind (فريد)",
+   "ant": "common (شائع)"
+  },
+  {
+   "w": "capacity",
+   "ipa": "/kəˈpæsəti/",
+   "pron": "كِپاسِتي",
+   "pos": "noun",
+   "ar": "سعة / قدرة",
+   "ex": "The lab has a capacity of fifty people.",
+   "ex_ar": "المعمل سعته خمسين شخص.",
+   "use": "capacity = سعة أو قدرة إنتاجية.",
+   "ex2": "The server reached its full capacity.",
+   "ex2_ar": "السيرفر وصل لسعته الكاملة.",
+   "rel": "space (مساحة) · ability (قدرة)"
+  },
+  {
+   "w": "scale",
+   "ipa": "/skeɪl/",
+   "pron": "سكيل",
+   "pos": "noun",
+   "ar": "حجم / مقياس",
+   "ex": "The project is small in scale.",
+   "ex_ar": "المشروع صغير في الحجم.",
+   "use": "scale = حجم أو مقياس. large-scale = واسع النطاق.",
+   "ex2": "They tested it on a large scale.",
+   "ex2_ar": "اختبروه على نطاق واسع.",
+   "rel": "size (حجم) · level (مستوى)"
+  },
+  {
+   "w": "critical",
+   "ipa": "/ˈkrɪtɪkl/",
+   "pron": "كريتيكَل",
+   "pos": "adjective",
+   "ar": "حرج / نقدي",
+   "ex": "This is a critical step in the process.",
+   "ex_ar": "دي خطوة حرجة في العملية.",
+   "use": "critical = حرج أو نقدي. critically = بشكل حرج.",
+   "ex2": "The report was critical of the method.",
+   "ex2_ar": "التقرير كان نقدي للطريقة.",
+   "rel": "crucial (حاسم) · essential (أساسي)",
+   "ant": "minor (بسيط)"
+  },
+  {
+   "w": "relevant",
+   "ipa": "/ˈreləvənt/",
+   "pron": "ريلِڤِنت",
+   "pos": "adjective",
+   "ar": "ذو صلة",
+   "ex": "Only relevant data should be included.",
+   "ex_ar": "المفروض ندخل البيانات اللي ليها صلة بس.",
+   "use": "relevant = ذو صلة. relevance = صلة.",
+   "ex2": "Her question was highly relevant.",
+   "ex2_ar": "سؤالها كان ليه صلة كبيرة.",
+   "rel": "related (مرتبط) · connected (متصل)",
+   "ant": "irrelevant (غير ذي صلة)"
+  },
+  {
+   "w": "foundation",
+   "ipa": "/faʊnˈdeɪʃn/",
+   "pron": "فاونديشِن",
+   "pos": "noun",
+   "ar": "أساس / مؤسسة",
+   "ex": "The theory rests on a solid foundation.",
+   "ex_ar": "النظرية قايمة على أساس متين.",
+   "use": "foundation = أساس أو مؤسسة خيرية.",
+   "ex2": "The foundation funds medical research.",
+   "ex2_ar": "المؤسسة بتمول بحث طبي.",
+   "rel": "base (قاعدة) · basis (أساس)"
+  },
+  {
+   "w": "institute",
+   "ipa": "/ˈɪnstɪtuːt/",
+   "pron": "إنستيتوت",
+   "pos": "noun",
+   "ar": "معهد",
+   "ex": "She works at a research institute.",
+   "ex_ar": "هي بتشتغل في معهد بحث.",
+   "use": "institute = معهد. institution = مؤسسة.",
+   "ex2": "The institute published two studies.",
+   "ex2_ar": "المعهد نشر دراستين.",
+   "rel": "centre (مركز) · academy (أكاديمية)"
+  },
+  {
+   "w": "publications",
+   "ipa": "/ˌpʌblɪˈkeɪʃnz/",
+   "pron": "پَبليكيشِنز",
+   "pos": "noun",
+   "ar": "منشورات",
+   "ex": "The team has twenty publications.",
+   "ex_ar": "الفريق عنده عشرين منشور.",
+   "use": "publications = منشورات (جمع publication).",
+   "ex2": "Read the publications before you cite them.",
+   "ex2_ar": "اقرا المنشورات قبل ما تستشهد بيها.",
+   "rel": "papers (أوراق) · articles (مقالات)"
+  },
+  {
+   "w": "abstract",
+   "ipa": "/ˈæbstrækt/",
+   "pron": "آبستراكـت",
+   "pos": "noun / adjective",
+   "ar": "ملخص بحث / مجرد",
+   "ex": "The abstract summarises the whole study.",
+   "ex_ar": "الملخص بيلخص الدراسة كلها.",
+   "use": "abstract = ملخص بحث أو فكرة مجردة.",
+   "ex2": "The idea is too abstract for beginners.",
+   "ex2_ar": "الفكرة مجردة أوي للمبتدئين.",
+   "rel": "summary (ملخص) · theoretical (نظري)",
+   "ant": "concrete (ملموس)"
+  },
+  {
+   "w": "components",
+   "ipa": "/kəmˈpoʊnənts/",
+   "pron": "كَمپونِنتس",
+   "pos": "noun",
+   "ar": "مكونات",
+   "ex": "The device has three main components.",
+   "ex_ar": "الجهاز فيه ثلاث مكونات أساسية.",
+   "use": "components = مكونات (جمع component).",
+   "ex2": "Each component was tested alone.",
+   "ex2_ar": "كل مكون اتختبر لوحده.",
+   "rel": "parts (أجزاء) · elements (عناصر)"
+  },
+  {
+   "w": "detailed",
+   "ipa": "/ˈdiːteɪld/",
+   "pron": "ديتيلد",
+   "pos": "adjective",
+   "ar": "مفصل",
+   "ex": "Write a detailed report of the trial.",
+   "ex_ar": "اكتب تقرير مفصل عن التجربة.",
+   "use": "detailed = مفصل. detail = تفصيل.",
+   "ex2": "The guidelines give detailed examples.",
+   "ex2_ar": "الإرشادات بتدي أمثلة مفصلة.",
+   "rel": "thorough (شامل) · full (كامل)",
+   "ant": "brief (مختصر)"
+  },
+  {
+   "w": "processing",
+   "ipa": "/ˈprɑːsesɪŋ/",
+   "pron": "پراسيسينج",
+   "pos": "noun",
+   "ar": "معالجة",
+   "ex": "Data processing takes a few seconds.",
+   "ex_ar": "معالجة البيانات بتاخد كام ثانية.",
+   "use": "processing = معالجة. process = يعالج.",
+   "ex2": "The processing unit is very fast.",
+   "ex2_ar": "وحدة المعالجة سريعة جدًا.",
+   "rel": "handling (معالجة) · analysis (تحليل)"
+  }
+ ],
+ "grammar": {
+  "title": "Passive reporting: It is said that, He is believed to",
+  "ar": "في الكتابة الأكاديمية بنحكي كلام الناس بطريقة محايدة: It is said that the method works. / The method is said to work. / He is believed to have left. الصيغة: it + is/was + said/believed/reported/thought + that + جملة، أو الفاعل + is/was + said + to + مصدر. لو الكلام عن الماضي: is said to have + تصريف تالت.",
+  "examples": [
+   [
+    "It is believed that the trial was successful.",
+    "يُعتقد إن التجربة نجحت."
+   ],
+   [
+    "The new approach is said to be cheaper.",
+    "بيقال إن النهج الجديد أرخص."
+   ],
+   [
+    "The results are reported to have improved.",
+    "بيتبلغ إن النتايج اتحسنت."
+   ],
+   [
+    "It is thought that the data is not valid.",
+    "يُعتقد إن البيانات مش صحيحة."
+   ],
+   [
+    "She is known to work on similar trials.",
+    "معروف إنها بتشتغل على تجارب مشابهة."
+   ],
+   [
+    "It was reported that the institute closed two labs.",
+    "اتبلغ إن المعهد قفل معملين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It is said that the method is said to work.",
+    "It is said that the method works.",
+    "صيغة واحدة بس."
+   ],
+   [
+    "He is believed to left.",
+    "He is believed to have left.",
+    "الماضي: to have + تصريف تالت."
+   ],
+   [
+    "It believed that the data is valid.",
+    "It is believed that the data is valid.",
+    "لازم is."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "It is said that the trial produced significant results.",
+   "ar": "بيقال إن التجربة طلعت نتايج مهمة."
+  },
+  {
+   "spk": "B",
+   "text": "The results are reported to have improved, but the sample was small.",
+   "ar": "بيتبلغ إن النتايج اتحسنت، لكن العينة كانت صغيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Are the procedures in the guidelines detailed enough?",
+   "ar": "الإجراءات في الإرشادات مفصلة كفاية؟"
+  },
+  {
+   "spk": "B",
+   "text": "They are. Each component has its own testing steps.",
+   "ar": "أيوه. كل مكون ليه خطوات اختبار."
+  },
+  {
+   "spk": "A",
+   "text": "What is the capacity of the institute lab?",
+   "ar": "سعة معمل المعهد قد إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Fifty people, which is not enough for a large-scale evaluation.",
+   "ar": "خمسين شخص، وده مش كفاية لتقييم واسع النطاق."
+  },
+  {
+   "spk": "A",
+   "text": "It is believed that the approach has great potential.",
+   "ar": "يُعتقد إن النهج ليه إمكانيات كبيرة."
+  },
+  {
+   "spk": "B",
+   "text": "True, but we must ensure the data is valid and relevant.",
+   "ar": "صح، لكن لازم نضمن إن البيانات صحيحة وليها صلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It ___ believed that the trial was successful.",
+   "options": [
+    "is",
+    "are",
+    "be",
+    "has"
+   ],
+   "answer": 0,
+   "why": "It is believed that."
+  },
+  {
+   "type": "mcq",
+   "q": "The approach is said ___ cheaper.",
+   "options": [
+    "to be",
+    "be",
+    "being",
+    "been"
+   ],
+   "answer": 0,
+   "why": "is said to be."
+  },
+  {
+   "type": "mcq",
+   "q": "He is believed ___ left.",
+   "options": [
+    "to have",
+    "to",
+    "have",
+    "having"
+   ],
+   "answer": 0,
+   "why": "to have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the size or extent of something\"?",
+   "options": [
+    "scale",
+    "trial",
+    "abstract",
+    "capacity"
+   ],
+   "answer": 0,
+   "why": "scale = حجم/نطاق."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"guidelines\" mean?",
+   "options": [
+    "أساس / مؤسسة",
+    "ملخص بحث / مجرد",
+    "إرشادات",
+    "مكونات"
+   ],
+   "answer": 2,
+   "why": "guidelines = إرشادات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"significant\" mean?",
+   "options": [
+    "فريد",
+    "تجربة / محاكمة",
+    "مهم / ملحوظ",
+    "مفصل"
+   ],
+   "answer": 2,
+   "why": "significant = مهم / ملحوظ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"detailed\" mean?",
+   "options": [
+    "أساس / مؤسسة",
+    "يضمن",
+    "ملخص بحث / مجرد",
+    "مفصل"
+   ],
+   "answer": 3,
+   "why": "detailed = مفصل"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ showed that the treatment works.",
+   "answers": [
+    "trial"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: trial"
+  },
+  {
+   "type": "fill",
+   "q": "___ the software takes three days.",
+   "answers": [
+    "Testing"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Testing"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the results took a week.",
+   "answers": [
+    "evaluation"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: evaluation"
+  },
+  {
+   "type": "fill",
+   "q": "The lab follows strict safety ___.",
+   "answers": [
+    "procedures"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: procedures"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"to make certain that something happens\"?",
+   "options": [
+    "ensure",
+    "evaluate",
+    "approach",
+    "establish"
+   ],
+   "answer": 0,
+   "why": "ensure = يضمن."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"approach\" mean?",
+   "options": [
+    "صحيح / ساري",
+    "إمكانية / محتمل",
+    "راسخ / أسس",
+    "نهج / يقترب"
+   ],
+   "answer": 3,
+   "why": "approach = نهج / يقترب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"established\" mean?",
+   "options": [
+    "ذو صلة",
+    "صحيح / ساري",
+    "راسخ / أسس",
+    "حرج / نقدي"
+   ],
+   "answer": 2,
+   "why": "established = راسخ / أسس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"components\" mean?",
+   "options": [
+    "مهم / ملحوظ",
+    "منشورات",
+    "مفصل",
+    "مكونات"
+   ],
+   "answer": 3,
+   "why": "components = مكونات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"processing\" mean?",
+   "options": [
+    "صحيح / ساري",
+    "مكونات",
+    "معالجة",
+    "حجم / مقياس"
+   ],
+   "answer": 2,
+   "why": "processing = معالجة"
+  }
+ ]
+}
