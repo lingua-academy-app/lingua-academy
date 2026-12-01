@@ -1,0 +1,553 @@
+{
+ "id": "en-b2-u9-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 9,
+ "unit_title": "Education and learning",
+ "order": 3,
+ "title": "Classroom life and academic writing: nominalisation",
+ "goal": "Talk about study habits and assessment, and write more formally with nominalisation.",
+ "explain_ar": "الدرس ده بيكمل وحدة التعليم: punctuality, discipline, motivation, curious, critical, debate, essay, grade, feedback, workshop, collaborate, inquiry, admission, timetable, optional, compulsory, outline, summarise, progress, graduation, internship, mentor. وفي القواعد هنتعلم الاسمية (nominalisation): إزاي تحوّل الفعل لاسم عشان الجملة تبقى رسمية وأكاديمية: The improvement in attendance was clear. / The analysis of the data took three weeks. القاعدة دي مهمة في المقالات والتقارير، والمحادثة عن مشروع نهائي وورشة اختيارية وتدريب بعد التخرج.",
+ "vocab": [
+  {
+   "w": "punctuality",
+   "ipa": "/ˌpʌŋktʃuˈæləti/",
+   "pron": "بَنكتشُوالِتي",
+   "pos": "noun",
+   "ar": "الالتزام بالمواعيد",
+   "ex": "Punctuality matters in every workplace.",
+   "ex_ar": "الالتزام بالمواعيد مهم في كل شغل.",
+   "use": "punctuality = الالتزام بالمواعيد. punctual = دقيق.",
+   "ex2": "The school rewards punctuality.",
+   "ex2_ar": "المدرسة بتكافئ الالتزام بالمواعيد.",
+   "rel": "discipline (انتظام) · reliability (موثوقية)",
+   "ant": "lateness (تأخير)"
+  },
+  {
+   "w": "discipline",
+   "ipa": "/ˈdɪsəplɪn/",
+   "pron": "دِسِبلِن",
+   "pos": "noun",
+   "ar": "انضباط / مادة دراسية",
+   "ex": "Good discipline makes learning easier.",
+   "ex_ar": "الانضباط الكويس بيخلي التعلم أسهل.",
+   "use": "discipline = انضباط، أو فرع علمي.",
+   "ex2": "Economics is a social discipline.",
+   "ex2_ar": "الاقتصاد فرع من العلوم الاجتماعية.",
+   "rel": "order (نظام) · subject (مادة)",
+   "ant": "chaos (فوضى)"
+  },
+  {
+   "w": "motivation",
+   "ipa": "/ˌməʊtɪˈveɪʃn/",
+   "pron": "مُوتِفِيشَن",
+   "pos": "noun",
+   "ar": "حافز / دافع",
+   "ex": "Praise raises student motivation.",
+   "ex_ar": "التشجيع بيرفع دافع الطلبة.",
+   "use": "motivation = الدافع للعمل. motivate = يحفّز.",
+   "ex2": "He lost motivation after failing once.",
+   "ex2_ar": "هو خسر دافعه بعد ما رسب مرة.",
+   "rel": "drive (دافع) · encouragement (تشجيع)",
+   "ant": "apathy (فتور)"
+  },
+  {
+   "w": "curious",
+   "ipa": "/ˈkjʊəriəs/",
+   "pron": "كيُوريَس",
+   "pos": "adjective",
+   "ar": "فضولي / مهتم بالمعرفة",
+   "ex": "Curious students ask better questions.",
+   "ex_ar": "الطلبة الفضوليين بيسألوا أسئلة أحسن.",
+   "use": "curious = عايز يعرف. curiosity = فضول.",
+   "ex2": "She is curious about how machines work.",
+   "ex2_ar": "هي فضولية تعرف الماكينات بتشتغل إزاي.",
+   "rel": "interested (مهتم) · eager (متلهف)",
+   "ant": "indifferent (غير مهتم)"
+  },
+  {
+   "w": "debate",
+   "ipa": "/dɪˈbeɪt/",
+   "pron": "دِبيت",
+   "pos": "noun / verb",
+   "ar": "مناظرة / يناقش",
+   "ex": "The class held a debate on online learning.",
+   "ex_ar": "الفصل عمل مناظرة عن التعلم أونلاين.",
+   "use": "debate = مناظرة منظمة أو نقاش. debatable = قابل للجدل.",
+   "ex2": "They debated the new assessment rules.",
+   "ex2_ar": "اتناقشوا قواعد التقييم الجديدة.",
+   "rel": "discussion (نقاش) · argument (جدال)"
+  },
+  {
+   "w": "essay",
+   "ipa": "/ˈeseɪ/",
+   "pron": "إسَي",
+   "pos": "noun",
+   "ar": "مقال",
+   "ex": "The essay must be a thousand words.",
+   "ex_ar": "المقال لازم يكون ألف كلمة.",
+   "use": "essay = مقال قصير لأغراض دراسية.",
+   "ex2": "He wrote the essay in two hours.",
+   "ex2_ar": "هو كتب المقال في ساعتين.",
+   "rel": "composition (إنشاء) · paper (ورقة)"
+  },
+  {
+   "w": "grade",
+   "ipa": "/ɡreɪd/",
+   "pron": "جريد",
+   "pos": "noun / verb",
+   "ar": "درجة / يقيّم",
+   "ex": "She got the highest grade in the class.",
+   "ex_ar": "هي أخدت أعلى درجة في الفصل.",
+   "use": "grade = درجة أو صف دراسي. grading = تصحيح.",
+   "ex2": "The tutor graded twenty essays.",
+   "ex2_ar": "المدرّس صحح عشرين مقال.",
+   "rel": "mark (درجة) · score (نتيجة)"
+  },
+  {
+   "w": "workshop",
+   "ipa": "/ˈwɜːkʃɒp/",
+   "pron": "وِركشُوب",
+   "pos": "noun",
+   "ar": "ورشة عمل",
+   "ex": "The workshop runs for two hours.",
+   "ex_ar": "الورشة بتستمر ساعتين.",
+   "use": "workshop = ورشة تدريب عملية.",
+   "ex2": "She led a writing workshop.",
+   "ex2_ar": "هي قادت ورشة كتابة.",
+   "rel": "seminar (ندوة) · training (تدريب)"
+  },
+  {
+   "w": "collaborate",
+   "ipa": "/kəˈlæbəreɪt/",
+   "pron": "كُلابُوريت",
+   "pos": "verb",
+   "ar": "يتعاون",
+   "ex": "Students collaborate on the final project.",
+   "ex_ar": "الطلبة بيتعاونوا في المشروع النهائي.",
+   "use": "collaborate = يتعاون على شغل. collaboration = تعاون.",
+   "ex2": "Two faculties collaborated on the course.",
+   "ex2_ar": "كليتين تعاونوا في الكورس.",
+   "rel": "cooperate (يتعاون) · team up (يتشارك)",
+   "ant": "compete (ينافس)"
+  },
+  {
+   "w": "inquiry",
+   "ipa": "/ɪnˈkwaɪəri/",
+   "pron": "إنكوايري",
+   "pos": "noun",
+   "ar": "استفسار / تحقيق",
+   "ex": "Send an inquiry to the admissions office.",
+   "ex_ar": "ابعت استفسار لمكتب القبول.",
+   "use": "inquiry = سؤال رسمي أو تحقيق. inquire = يستفسر.",
+   "ex2": "The inquiry into the exam results is open.",
+   "ex2_ar": "التحقيق في نتايج الامتحان مفتوح.",
+   "rel": "question (سؤال) · investigation (تحقيق)"
+  },
+  {
+   "w": "admission",
+   "ipa": "/ədˈmɪʃn/",
+   "pron": "أدميشَن",
+   "pos": "noun",
+   "ar": "قبول / دخول",
+   "ex": "Admission depends on the entrance test.",
+   "ex_ar": "القبول بيعتمد على اختبار القبول.",
+   "use": "admission = قبول في جامعة أو مكان. admit = يقبل.",
+   "ex2": "Admission is free for students.",
+   "ex2_ar": "الدخول مجاني للطلبة.",
+   "rel": "entry (دخول) · acceptance (قبول)",
+   "ant": "rejection (رفض)"
+  },
+  {
+   "w": "optional",
+   "ipa": "/ˈɒpʃənl/",
+   "pron": "أُبشَنَل",
+   "pos": "adjective",
+   "ar": "اختياري",
+   "ex": "The evening seminar is optional.",
+   "ex_ar": "ندوة المسا اختيارية.",
+   "use": "optional = اختياري. option = خيار.",
+   "ex2": "Two optional courses are offered.",
+   "ex2_ar": "في كورسين اختياريين.",
+   "rel": "voluntary (تطوعي) · elective (اختياري)",
+   "ant": "compulsory (إجباري)"
+  },
+  {
+   "w": "compulsory",
+   "ipa": "/kəmˈpʌlsəri/",
+   "pron": "كُمبَلسَري",
+   "pos": "adjective",
+   "ar": "إجباري",
+   "ex": "Attendance at the laboratory is compulsory.",
+   "ex_ar": "الحضور في المعمل إجباري.",
+   "use": "compulsory = إجباري (بريطاني). mandatory = إجباري.",
+   "ex2": "Maths is compulsory until year ten.",
+   "ex2_ar": "الرياضيات إجبارية لحد السنة العاشرة.",
+   "rel": "mandatory (إجباري) · required (مطلوب)",
+   "ant": "optional (اختياري)"
+  },
+  {
+   "w": "outline",
+   "ipa": "/ˈaʊtlaɪn/",
+   "pron": "آوتلاين",
+   "pos": "noun / verb",
+   "ar": "مخطط / يوضح بإيجاز",
+   "ex": "Write an outline before the essay.",
+   "ex_ar": "اكتب مخطط قبل المقال.",
+   "use": "outline = مخطط عام، أو يشرح باختصار.",
+   "ex2": "The tutor outlined the assessment rules.",
+   "ex2_ar": "المدرّس شرح قواعد التقييم بإيجاز.",
+   "rel": "plan (خطة) · summary (ملخص)"
+  },
+  {
+   "w": "summarise",
+   "ipa": "/ˈsʌməraɪz/",
+   "pron": "سَمَرايز",
+   "pos": "verb",
+   "ar": "يلخص",
+   "ex": "Summarise the article in five lines.",
+   "ex_ar": "لخص المقال في خمس سطور.",
+   "use": "summarise = يلخص (أمريكي: summarize). summary = ملخص.",
+   "ex2": "She summarised the lecture for absent students.",
+   "ex2_ar": "هي لخصت المحاضرة للطلبة الغايبين.",
+   "rel": "condense (يختصر) · outline (يوضح)",
+   "ant": "expand (يوسع)"
+  },
+  {
+   "w": "progress",
+   "ipa": "/ˈprəʊɡres/",
+   "pron": "برُوجرِس",
+   "pos": "noun",
+   "ar": "تقدم",
+   "ex": "Your progress is checked every month.",
+   "ex_ar": "تقدمك بيتقيّم كل شهر.",
+   "use": "progress = تقدم (غير معدود). في الفعل النطق بيتغير: prəˈɡres.",
+   "ex2": "He made progress in reading speed.",
+   "ex2_ar": "هو عمل تقدم في سرعة القراءة.",
+   "rel": "improvement (تحسن) · advance (تقدم)",
+   "ant": "decline (تراجع)"
+  },
+  {
+   "w": "graduation",
+   "ipa": "/ˌɡrædʒuˈeɪʃn/",
+   "pron": "جرادجوُيِيشَن",
+   "pos": "noun",
+   "ar": "تخرج",
+   "ex": "The graduation ceremony is in June.",
+   "ex_ar": "حفل التخرج في يونيو.",
+   "use": "graduation = التخرج. graduate = يتخرج.",
+   "ex2": "Her family came for the graduation.",
+   "ex2_ar": "عيلتها جت للتخرج.",
+   "rel": "completion (إتمام) · ceremony (حفل)"
+  },
+  {
+   "w": "internship",
+   "ipa": "/ˈɪntɜːnʃɪp/",
+   "pron": "إنتِرنشِيب",
+   "pos": "noun",
+   "ar": "تدريب عملي",
+   "ex": "The internship lasts three months.",
+   "ex_ar": "التدريب العملي بيستمر تلات شهور.",
+   "use": "internship = تدريب عملي في شركة. intern = متدرب.",
+   "ex2": "She found an internship at a bank.",
+   "ex2_ar": "هي لقيت تدريب عملي في بنك.",
+   "rel": "placement (تدريب) · apprenticeship (تدريب مهني)"
+  },
+  {
+   "w": "mentor",
+   "ipa": "/ˈmentɔː/",
+   "pron": "مِنتُور",
+   "pos": "noun",
+   "ar": "مرشد / موجّه",
+   "ex": "A mentor can save you months of mistakes.",
+   "ex_ar": "المرشد ممكن يوفر عليك شهور من الأخطاء.",
+   "use": "mentor = شخص خبير بيرشد حد أقل خبرة.",
+   "ex2": "My mentor reads every draft.",
+   "ex2_ar": "المرشد بتاعي بيقرا كل مسودة.",
+   "rel": "adviser (مستشار) · coach (مدرب)"
+  },
+  {
+   "w": "diligent",
+   "ipa": "/ˈdɪlɪdʒənt/",
+   "pron": "دِلِجَنت",
+   "pos": "adjective",
+   "ar": "مجتهد",
+   "ex": "A diligent student reads the outline first.",
+   "ex_ar": "الطالب المجتهد بيقرا المخطط الأول.",
+   "use": "diligent = مجتهد ومثابر. diligence = اجتهاد.",
+   "ex2": "She is diligent with her assignments.",
+   "ex2_ar": "هي مجتهدة في واجباتها.",
+   "rel": "hard-working (مجتهد) · careful (حريص)",
+   "ant": "lazy (كسول)"
+  }
+ ],
+ "grammar": {
+  "title": "Nominalisation: turning verbs into nouns for academic writing",
+  "ar": "في الكتابة الأكاديمية بنحوّل الأفعال والأسماء لأسماء مجردة عشان الجملة تبقى أضيق وأكتر رسمية: decide → decision، improve → improvement، assess → assessment، analyse → analysis، fail → failure. مثال: Students improved quickly → The improvement in students' results was rapid. وبنستخدم صيغة زي: The assessment of progress / The analysis of the data. ومهم إننا منبالغش، لأن الاسمية الزيادة بتخلي الكلام جاف ومش مفهوم.",
+  "examples": [
+   [
+    "The assessment of progress happens every month.",
+    "تقييم التقدم بيحصل كل شهر."
+   ],
+   [
+    "The improvement in attendance was clear.",
+    "التحسن في الحضور كان واضح."
+   ],
+   [
+    "The analysis of the data took three weeks.",
+    "تحليل البيانات أخد تلات أسابيع."
+   ],
+   [
+    "Their decision to cancel the workshop surprised us.",
+    "قرارهم بإلغاء الورشة فاجأنا."
+   ],
+   [
+    "The failure of the first draft taught him a lot.",
+    "فشل المسودة الأولى علّمه كتير."
+   ],
+   [
+    "The summary of the lecture is on the website.",
+    "ملخص المحاضرة على الموقع."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The students improved was rapid.",
+    "The improvement of the students was rapid.",
+    "لازم اسم مش فعل في المكان ده."
+   ],
+   [
+    "The analyse of data took weeks.",
+    "The analysis of the data took weeks.",
+    "analyse فعل، analysis اسم."
+   ],
+   [
+    "His decide surprised us.",
+    "His decision surprised us.",
+    "decide فعل، decision اسم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The assessment of the final project is next week.",
+   "ar": "تقييم المشروع النهائي الأسبوع الجاي."
+  },
+  {
+   "spk": "B",
+   "text": "My mentor suggested an outline before the essay.",
+   "ar": "المرشد بتاعي اقترح مخطط قبل المقال."
+  },
+  {
+   "spk": "A",
+   "text": "Good. The summary of the lecture will help you too.",
+   "ar": "كويس. ملخص المحاضرة هيساعدك كمان."
+  },
+  {
+   "spk": "B",
+   "text": "Is the workshop optional or compulsory?",
+   "ar": "الورشة اختيارية ولا إجبارية؟"
+  },
+  {
+   "spk": "A",
+   "text": "Optional, but attendance improves your grade.",
+   "ar": "اختيارية، بس الحضور بيحسن درجتك."
+  },
+  {
+   "spk": "B",
+   "text": "Then I will collaborate with two classmates on the debate.",
+   "ar": "يبقى هتعاون مع زميلين في المناظرة."
+  },
+  {
+   "spk": "A",
+   "text": "Curious students always do better. Feedback helps as well.",
+   "ar": "الطلبة الفضوليين دايمًا أحسن. والملاحظات بتساعد كمان."
+  },
+  {
+   "spk": "B",
+   "text": "After graduation I want an internship, then a master's degree.",
+   "ar": "بعد التخرج عايز تدريب عملي، وبعدها ماجستير."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The ___ of the data took three weeks.",
+   "options": [
+    "analysis",
+    "analyse",
+    "analysing",
+    "analysed"
+   ],
+   "answer": 0,
+   "why": "analysis = اسم، analyse = فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "His ___ surprised the whole faculty.",
+   "options": [
+    "decision",
+    "decide",
+    "deciding",
+    "decided"
+   ],
+   "answer": 0,
+   "why": "decision = اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ in attendance was clear.",
+   "options": [
+    "improvement",
+    "improve",
+    "improving",
+    "improved"
+   ],
+   "answer": 0,
+   "why": "improvement = اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a class where people practise a skill together\"?",
+   "options": [
+    "workshop",
+    "essay",
+    "grade",
+    "outline"
+   ],
+   "answer": 0,
+   "why": "workshop = ورشة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"required, not a choice\"?",
+   "options": [
+    "compulsory",
+    "optional",
+    "curious",
+    "critical"
+   ],
+   "answer": 0,
+   "why": "compulsory = إجباري."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"motivation\" mean?",
+   "options": [
+    "مقال",
+    "حافز / دافع",
+    "مناظرة / يناقش",
+    "فضولي / مهتم بالمعرفة"
+   ],
+   "answer": 1,
+   "why": "motivation = حافز / دافع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inquiry\" mean?",
+   "options": [
+    "قبول / دخول",
+    "اختياري",
+    "إجباري",
+    "استفسار / تحقيق"
+   ],
+   "answer": 3,
+   "why": "inquiry = استفسار / تحقيق"
+  },
+  {
+   "type": "fill",
+   "q": "Good ___ makes learning easier.",
+   "answers": [
+    "discipline"
+   ],
+   "why": "الكلمة المناسبة هنا: discipline (انضباط / مادة دراسية)"
+  },
+  {
+   "type": "fill",
+   "q": "She got the highest ___ in the class.",
+   "answers": [
+    "grade"
+   ],
+   "why": "الكلمة المناسبة هنا: grade (درجة / يقيّم)"
+  },
+  {
+   "type": "fill",
+   "q": "Write an ___ before the essay.",
+   "answers": [
+    "outline"
+   ],
+   "why": "الكلمة المناسبة هنا: outline (مخطط / يوضح بإيجاز)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ lasts three months.",
+   "answers": [
+    "internship"
+   ],
+   "why": "الكلمة المناسبة هنا: internship (تدريب عملي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"punctuality\" mean?",
+   "options": [
+    "الالتزام بالمواعيد",
+    "فضولي / مهتم بالمعرفة",
+    "اختياري",
+    "ورشة عمل"
+   ],
+   "answer": 0,
+   "why": "punctuality = الالتزام بالمواعيد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"debate\" mean?",
+   "options": [
+    "مناظرة / يناقش",
+    "ورشة عمل",
+    "اختياري",
+    "تقدم"
+   ],
+   "answer": 0,
+   "why": "debate = مناظرة / يناقش"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"collaborate\" mean?",
+   "options": [
+    "مجتهد",
+    "يتعاون",
+    "اختياري",
+    "تقدم"
+   ],
+   "answer": 1,
+   "why": "collaborate = يتعاون"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"compulsory\" mean?",
+   "options": [
+    "إجباري",
+    "مجتهد",
+    "تقدم",
+    "فضولي / مهتم بالمعرفة"
+   ],
+   "answer": 0,
+   "why": "compulsory = إجباري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"graduation\" mean?",
+   "options": [
+    "تخرج",
+    "فضولي / مهتم بالمعرفة",
+    "ورشة عمل",
+    "مجتهد"
+   ],
+   "answer": 0,
+   "why": "graduation = تخرج"
+  }
+ ]
+}

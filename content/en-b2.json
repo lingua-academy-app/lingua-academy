@@ -9052,8 +9052,7 @@
     "answer": 0,
     "why": "delay = تأخير / يؤخر"
    }
-  ],
-  "rev": 2026120150
+  ]
  },
  {
   "id": "en-b2-u8-l2",
@@ -9601,8 +9600,7 @@
     "answer": 2,
     "why": "inspection = تفتيش / فحص"
    }
-  ],
-  "rev": 2026120150
+  ]
  },
  {
   "id": "en-b2-u8-l3",
@@ -10152,8 +10150,7 @@
     "answer": 0,
     "why": "community = مجتمع محلي"
    }
-  ],
-  "rev": 2026120150
+  ]
  },
  {
   "id": "en-b2-u8-test",
@@ -10572,7 +10569,2071 @@
     "answer": 0,
     "why": "terminal = محطة رئيسية / صالة"
    }
+  ]
+ },
+ {
+  "id": "en-b2-u9-l1",
+  "lang": "en",
+  "level": "B2",
+  "unit": 9,
+  "unit_title": "Education and learning",
+  "order": 1,
+  "title": "Courses and study: past perfect continuous",
+  "goal": "Talk about courses, enrolment and study habits, and describe longer past actions with the past perfect continuous.",
+  "explain_ar": "الوحدة الجديدة عن التعليم: curriculum, lecture, seminar, tuition, scholarship, enrolment, graduate, qualification, assessment, syllabus, tutor, campus, faculty, semester, assignment, revision, distinction, literacy, vocational, apprenticeship, attendance, academic. وفي القواعد هنتعلم had been + ing للحاجات اللي كانت مستمرة قبل حدث تاني في الماضي: He had been revising for weeks before the exam. القاعدة دي مهمة في الحكي عن الدراسة والتجهيز، والمحادثة عن مراجعة ليلية وتسجيل ومنحة.",
+  "vocab": [
+   {
+    "w": "curriculum",
+    "ipa": "/kəˈrɪkjələm/",
+    "pron": "كَرِكيُولَم",
+    "pos": "noun",
+    "ar": "منهج دراسي",
+    "ex": "The school changed its science curriculum.",
+    "ex_ar": "المدرسة غيّرت منهج العلوم.",
+    "use": "curriculum = المنهج كله (المواد اللي بتتدرس).",
+    "ex2": "The curriculum includes two languages.",
+    "ex2_ar": "المنهج فيه لغتين.",
+    "rel": "syllabus (خطة المادة) · programme (برنامج)"
+   },
+   {
+    "w": "lecture",
+    "ipa": "/ˈlektʃə/",
+    "pron": "لِكتشَر",
+    "pos": "noun",
+    "ar": "محاضرة",
+    "ex": "The lecture lasted ninety minutes.",
+    "ex_ar": "المحاضرة استمرت تسعين دقيقة.",
+    "use": "lecture = محاضرة جامعية. lecturer = محاضر.",
+    "ex2": "I recorded the lecture on my phone.",
+    "ex2_ar": "سجلت المحاضرة على موبايلي.",
+    "rel": "talk (كلام) · class (درس)"
+   },
+   {
+    "w": "seminar",
+    "ipa": "/ˈsemɪnɑː/",
+    "pron": "سِمِنار",
+    "pos": "noun",
+    "ar": "حلقة دراسية / ندوة",
+    "ex": "The seminar had only twelve students.",
+    "ex_ar": "الندوة كان فيها اتناشر طالب بس.",
+    "use": "seminar = حلقة نقاش صغيرة. مش زي lecture اللي فيها ناس كتير.",
+    "ex2": "Each seminar ends with questions.",
+    "ex2_ar": "كل ندوة بتنتهي بأسئلة.",
+    "rel": "workshop (ورشة) · discussion (مناقشة)"
+   },
+   {
+    "w": "tuition",
+    "ipa": "/tjuˈɪʃn/",
+    "pron": "تيُوِيشَن",
+    "pos": "noun",
+    "ar": "رسوم دراسية / تعليم",
+    "ex": "Tuition costs more for international students.",
+    "ex_ar": "الرسوم الدراسية أغلى للطلبة الأجانب.",
+    "use": "tuition = رسوم الدراسة، أو التدريس نفسه.",
+    "ex2": "He pays his tuition in instalments.",
+    "ex2_ar": "هو بيدفع رسوم الدراسة بأقساط.",
+    "rel": "fees (رسوم) · teaching (تدريس)"
+   },
+   {
+    "w": "scholarship",
+    "ipa": "/ˈskɒləʃɪp/",
+    "pron": "سكُولَرشِيب",
+    "pos": "noun",
+    "ar": "منحة دراسية",
+    "ex": "She won a scholarship to study abroad.",
+    "ex_ar": "هي كسبت منحة دراسية تدرس برا.",
+    "use": "scholarship = منحة دراسية كاملة أو جزئية.",
+    "ex2": "The scholarship covers tuition and housing.",
+    "ex2_ar": "المنحة بتغطي الرسوم والسكن.",
+    "rel": "grant (منحة) · bursary (منحة)"
+   },
+   {
+    "w": "enrolment",
+    "ipa": "/ɪnˈrəʊlmənt/",
+    "pron": "إنرُولمَنت",
+    "pos": "noun",
+    "ar": "تسجيل / التحاق",
+    "ex": "Enrolment closes on Thursday.",
+    "ex_ar": "التسجيل بيقفل يوم الخميس.",
+    "use": "enrolment = التسجيل في كورس أو جامعة. enrol = يسجل.",
+    "ex2": "Enrolment numbers rose this year.",
+    "ex2_ar": "أعداد المسجلين زادت السنة دي.",
+    "rel": "registration (تسجيل) · admission (قبول)"
+   },
+   {
+    "w": "graduate",
+    "ipa": "/ˈɡrædʒuət/",
+    "pron": "جرادجوُت",
+    "pos": "noun / verb",
+    "ar": "خريج / يتخرج",
+    "ex": "She is a graduate of Cairo University.",
+    "ex_ar": "هي خريجة جامعة القاهرة.",
+    "use": "graduate = خريج، والفعل يتخرج. graduation = تخرج.",
+    "ex2": "He graduated two years ago.",
+    "ex2_ar": "هو اتخرج من سنتين.",
+    "rel": "alumnus (خريج) · former student (طالب سابق)"
+   },
+   {
+    "w": "assessment",
+    "ipa": "/əˈsesmənt/",
+    "pron": "أسيسمَنت",
+    "pos": "noun",
+    "ar": "تقييم",
+    "ex": "The assessment includes a written test.",
+    "ex_ar": "التقييم فيه اختبار تحريري.",
+    "use": "assessment = تقييم للطالب أو للمشروع. assess = يقيّم.",
+    "ex2": "Continuous assessment counts for half the grade.",
+    "ex2_ar": "التقييم المستمر بيحسب نص الدرجة.",
+    "rel": "evaluation (تقييم) · testing (اختبار)"
+   },
+   {
+    "w": "syllabus",
+    "ipa": "/ˈsɪləbəs/",
+    "pron": "سِيلَبَس",
+    "pos": "noun",
+    "ar": "خطة المادة الدراسية",
+    "ex": "The syllabus lists every topic for the term.",
+    "ex_ar": "خطة المادة فيها كل موضوعات الترم.",
+    "use": "syllabus = خطة مادة واحدة. curriculum = المنهج كله.",
+    "ex2": "Read the syllabus before the first class.",
+    "ex2_ar": "اقرا خطة المادة قبل أول حصة.",
+    "rel": "curriculum (منهج) · plan (خطة)"
+   },
+   {
+    "w": "tutor",
+    "ipa": "/ˈtjuːtə/",
+    "pron": "تيُوتَر",
+    "pos": "noun / verb",
+    "ar": "مدرّس خصوصي / يدرّس",
+    "ex": "My tutor explains grammar slowly.",
+    "ex_ar": "المدرّس الخصوصي بتاعي بيشرح القواعد بهدوء.",
+    "use": "tutor = مدرّس فردي أو مساعد جامعي. tutorial = حصة صغيرة.",
+    "ex2": "She tutors two students every evening.",
+    "ex2_ar": "هي بتدرّس طالبين كل مسا.",
+    "rel": "teacher (مدرّس) · instructor (مدرب)"
+   },
+   {
+    "w": "campus",
+    "ipa": "/ˈkæmpəs/",
+    "pron": "كامبَس",
+    "pos": "noun",
+    "ar": "حرم جامعي",
+    "ex": "The campus has three libraries.",
+    "ex_ar": "الحرم الجامعي فيه تلات مكتبات.",
+    "use": "campus = أرض الجامعة ومبانيها. on campus = جوه الجامعة.",
+    "ex2": "Most students live on campus.",
+    "ex2_ar": "معظم الطلبة ساكنين جوه الجامعة.",
+    "rel": "grounds (أرض) · site (موقع)"
+   },
+   {
+    "w": "faculty",
+    "ipa": "/ˈfækəlti/",
+    "pron": "فاكَلتي",
+    "pos": "noun",
+    "ar": "كلية / هيئة تدريس",
+    "ex": "She teaches in the faculty of engineering.",
+    "ex_ar": "هي بتدرّس في كلية الهندسة.",
+    "use": "faculty = كلية، أو هيئة التدريس.",
+    "ex2": "The faculty approved the new syllabus.",
+    "ex2_ar": "هيئة التدريس وافقت على خطة المادة الجديدة.",
+    "rel": "department (قسم) · school (كلية)"
+   },
+   {
+    "w": "semester",
+    "ipa": "/sɪˈmestə/",
+    "pron": "سِمِستَر",
+    "pos": "noun",
+    "ar": "فصل دراسي",
+    "ex": "The first semester starts in September.",
+    "ex_ar": "الفصل الدراسي الأول بيبدأ في سبتمبر.",
+    "use": "semester = فصل دراسي (نص سنة).",
+    "ex2": "He failed one course last semester.",
+    "ex2_ar": "هو رسب في مادة واحدة الترم اللي فات.",
+    "rel": "term (ترم) · session (فصل)"
+   },
+   {
+    "w": "assignment",
+    "ipa": "/əˈsaɪnmənt/",
+    "pron": "أساينمَنت",
+    "pos": "noun",
+    "ar": "واجب / تكليف",
+    "ex": "The assignment is due next Monday.",
+    "ex_ar": "الواجب مستحق الاثنين الجاي.",
+    "use": "assignment = تكليف دراسي بيتسلم.",
+    "ex2": "I finished the assignment in one night.",
+    "ex2_ar": "خلصت الواجب في ليلة.",
+    "rel": "task (مهمة) · homework (واجب)"
+   },
+   {
+    "w": "revision",
+    "ipa": "/rɪˈvɪʒn/",
+    "pron": "رِيفِجَن",
+    "pos": "noun",
+    "ar": "مراجعة",
+    "ex": "Revision is easier with short notes.",
+    "ex_ar": "المراجعة أسهل بملاحظات قصيرة.",
+    "use": "revision = مراجعة قبل الامتحان (أمريكي: review). revise = يراجع.",
+    "ex2": "They organised a revision session online.",
+    "ex2_ar": "عملوا حصة مراجعة أونلاين.",
+    "rel": "review (مراجعة) · study (دراسة)"
+   },
+   {
+    "w": "distinction",
+    "ipa": "/dɪˈstɪŋkʃn/",
+    "pron": "دِستِنكشَن",
+    "pos": "noun",
+    "ar": "امتياز / تمييز",
+    "ex": "She passed with distinction.",
+    "ex_ar": "هي نجحت بامتياز.",
+    "use": "distinction = أعلى تقدير، أو فرق واضح.",
+    "ex2": "The course draws a clear distinction between theory and practice.",
+    "ex2_ar": "الكورس بيفرق بوضوح بين النظرية والتطبيق.",
+    "rel": "honour (تقدير) · excellence (تفوق)",
+    "ant": "failure (فشل)"
+   },
+   {
+    "w": "literacy",
+    "ipa": "/ˈlɪtərəsi/",
+    "pron": "لِتَرَسي",
+    "pos": "noun",
+    "ar": "معرفة القراءة والكتابة",
+    "ex": "Adult literacy classes run every evening.",
+    "ex_ar": "دروس محو الأمية للكبار بتشتغل كل مسا.",
+    "use": "literacy = القدرة على القراءة والكتابة. illiteracy = أمية.",
+    "ex2": "Digital literacy is now part of the curriculum.",
+    "ex2_ar": "المعرفة الرقمية بقت جزء من المنهج.",
+    "rel": "education (تعليم) · learning (تعلم)",
+    "ant": "illiteracy (أمية)"
+   },
+   {
+    "w": "vocational",
+    "ipa": "/vəʊˈkeɪʃənl/",
+    "pron": "فُوكيشَنَل",
+    "pos": "adjective",
+    "ar": "مهني / حرفي",
+    "ex": "He took a vocational course in electrical work.",
+    "ex_ar": "هو أخد كورس مهني في الكهربا.",
+    "use": "vocational = تدريب مهني عملي مش نظري.",
+    "ex2": "Vocational training finds jobs faster.",
+    "ex2_ar": "التدريب المهني بيلاقي شغل أسرع.",
+    "rel": "professional (مهني) · practical (عملي)",
+    "ant": "academic (أكاديمي)"
+   },
+   {
+    "w": "apprenticeship",
+    "ipa": "/əˈprentɪʃɪp/",
+    "pron": "أبرِنتِشِيب",
+    "pos": "noun",
+    "ar": "تدريب مهني عند صنايعي",
+    "ex": "She started an apprenticeship with a carpenter.",
+    "ex_ar": "هي بدأت تدريب مهني عند نجار.",
+    "use": "apprenticeship = تتعلم مهنة وانت بتشتغل. apprentice = متدرب.",
+    "ex2": "The apprenticeship lasts three years.",
+    "ex2_ar": "التدريب المهني بيستمر تلات سنين.",
+    "rel": "training (تدريب) · internship (تدريب عملي)"
+   },
+   {
+    "w": "attendance",
+    "ipa": "/əˈtendəns/",
+    "pron": "أتِندَنس",
+    "pos": "noun",
+    "ar": "حضور",
+    "ex": "Attendance is checked every lecture.",
+    "ex_ar": "الحضور بيتسجل في كل محاضرة.",
+    "use": "attendance = الحضور. attend = يحضر.",
+    "ex2": "Low attendance worried the tutor.",
+    "ex2_ar": "الحضور القليل قلق المدرّس.",
+    "rel": "presence (وجود) · turnout (إقبال)",
+    "ant": "absence (غياب)"
+   }
   ],
-  "rev": 2026120150
+  "grammar": {
+   "title": "Past perfect continuous: had been studying for hours",
+   "ar": "بنستخدم had been + ing عشان نتكلم عن حاجة كانت مستمرة قبل حدث تاني في الماضي: She had been studying for three hours when the exam started. التركيز هنا على المدة أو الاستمرارية، مش على النتيجة. ومهم: لو ركزنا على النتيجة بنستخدم had + تصريف تالت (She had finished the assignment).",
+   "examples": [
+    [
+     "He had been revising for weeks before the exam.",
+     "هو كان بيراجع لأسابيع قبل الامتحان."
+    ],
+    [
+     "They had been waiting for enrolment to open.",
+     "هما كانوا مستنيين التسجيل يفتح."
+    ],
+    [
+     "She had been teaching at the faculty for ten years.",
+     "هي كانت بتدرّس في الكلية عشر سنين."
+    ],
+    [
+     "I had been reading the syllabus when the tutor called.",
+     "كنت بقرا خطة المادة لما المدرّس كلمني."
+    ],
+    [
+     "The students had been preparing the seminar all week.",
+     "الطلبة كانوا بيجهزوا الندوة الأسبوع كله."
+    ],
+    [
+     "We had not been attending lectures regularly.",
+     "إحنا مكاناش بنحضر المحاضرات بانتظام."
+    ]
+   ],
+   "mistakes": [
+    [
+     "He had revising for weeks.",
+     "He had been revising for weeks.",
+     "had been + ing."
+    ],
+    [
+     "She had been teach there.",
+     "She had been teaching there.",
+     "بعد been بنستخدم ing."
+    ],
+    [
+     "They had been waited for an hour.",
+     "They had been waiting for an hour.",
+     "been + ing مش تصريف تالت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "You look tired. Have you been revising all night?",
+    "ar": "شكلك تعبان. كنت بتراجع طول الليل؟"
+   },
+   {
+    "spk": "B",
+    "text": "I had been working on the assignment until three.",
+    "ar": "كنت شغال على الواجب لحد تلاتة."
+   },
+   {
+    "spk": "A",
+    "text": "The syllabus says the assessment is next Monday.",
+    "ar": "خطة المادة بتقول إن التقييم الاثنين الجاي."
+   },
+   {
+    "spk": "B",
+    "text": "I know. My tutor had been warning us about the deadline.",
+    "ar": "عارف. المدرّس بتاعي كان بينبهنا على الموعد النهائي."
+   },
+   {
+    "spk": "A",
+    "text": "Did you apply for the scholarship before enrolment closed?",
+    "ar": "قدمت على المنحة قبل ما التسجيل يقفل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. I had been preparing the papers for two weeks.",
+    "ar": "أيوه. كنت بجهز الورق لمدة أسبوعين."
+   },
+   {
+    "spk": "A",
+    "text": "Good. Attendance is checked, so do not miss the seminar.",
+    "ar": "كويس. الحضور بيتسجل، فمتغيبش عن الندوة."
+   },
+   {
+    "spk": "B",
+    "text": "I will be there. After graduation I want to teach at a faculty.",
+    "ar": "هكون موجود. بعد التخرج عايز أدرّس في كلية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "He ___ been revising for weeks before the exam.",
+    "options": [
+     "had",
+     "has",
+     "have",
+     "having"
+    ],
+    "answer": 0,
+    "why": "had been + ing للماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "She had been ___ at the faculty for ten years.",
+    "options": [
+     "teaching",
+     "teach",
+     "taught",
+     "teaches"
+    ],
+    "answer": 0,
+    "why": "been + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "They had not been ___ lectures regularly.",
+    "options": [
+     "attending",
+     "attend",
+     "attended",
+     "attends"
+    ],
+    "answer": 0,
+    "why": "been + ing في النفي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"the plan of topics for one course\"?",
+    "options": [
+     "syllabus",
+     "campus",
+     "faculty",
+     "tuition"
+    ],
+    "answer": 0,
+    "why": "syllabus = خطة المادة."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a payment for teaching\"?",
+    "options": [
+     "tuition",
+     "scholarship",
+     "distinction",
+     "revision"
+    ],
+    "answer": 0,
+    "why": "tuition = رسوم الدراسة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"seminar\" mean?",
+    "options": [
+     "تسجيل / التحاق",
+     "حلقة دراسية / ندوة",
+     "منحة دراسية",
+     "رسوم دراسية / تعليم"
+    ],
+    "answer": 1,
+    "why": "seminar = حلقة دراسية / ندوة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"tutor\" mean?",
+    "options": [
+     "حرم جامعي",
+     "كلية / هيئة تدريس",
+     "فصل دراسي",
+     "مدرّس خصوصي / يدرّس"
+    ],
+    "answer": 3,
+    "why": "tutor = مدرّس خصوصي / يدرّس"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ lasted ninety minutes.",
+    "answers": [
+     "lecture"
+    ],
+    "why": "الكلمة المناسبة هنا: lecture (محاضرة)"
+   },
+   {
+    "type": "fill",
+    "q": "She is a ___ of Cairo University.",
+    "answers": [
+     "graduate"
+    ],
+    "why": "الكلمة المناسبة هنا: graduate (خريج / يتخرج)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ is due next Monday.",
+    "answers": [
+     "assignment"
+    ],
+    "why": "الكلمة المناسبة هنا: assignment (واجب / تكليف)"
+   },
+   {
+    "type": "fill",
+    "q": "He took a ___ course in electrical work.",
+    "answers": [
+     "vocational"
+    ],
+    "why": "الكلمة المناسبة هنا: vocational (مهني / حرفي)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"curriculum\" mean?",
+    "options": [
+     "منهج دراسي",
+     "رسوم دراسية / تعليم",
+     "كلية / هيئة تدريس",
+     "تقييم"
+    ],
+    "answer": 0,
+    "why": "curriculum = منهج دراسي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"scholarship\" mean?",
+    "options": [
+     "منحة دراسية",
+     "تقييم",
+     "كلية / هيئة تدريس",
+     "امتياز / تمييز"
+    ],
+    "answer": 0,
+    "why": "scholarship = منحة دراسية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"syllabus\" mean?",
+    "options": [
+     "حضور",
+     "خطة المادة الدراسية",
+     "كلية / هيئة تدريس",
+     "امتياز / تمييز"
+    ],
+    "answer": 1,
+    "why": "syllabus = خطة المادة الدراسية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"semester\" mean?",
+    "options": [
+     "فصل دراسي",
+     "حضور",
+     "امتياز / تمييز",
+     "رسوم دراسية / تعليم"
+    ],
+    "answer": 0,
+    "why": "semester = فصل دراسي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"literacy\" mean?",
+    "options": [
+     "معرفة القراءة والكتابة",
+     "رسوم دراسية / تعليم",
+     "تقييم",
+     "حضور"
+    ],
+    "answer": 0,
+    "why": "literacy = معرفة القراءة والكتابة"
+   }
+  ],
+  "rev": 2026120151
+ },
+ {
+  "id": "en-b2-u9-l2",
+  "lang": "en",
+  "level": "B2",
+  "unit": 9,
+  "unit_title": "Education and learning",
+  "order": 2,
+  "title": "Research and evidence: reporting verbs",
+  "goal": "Discuss research, evidence and publications, and report what people said with admit, deny, suggest and claim.",
+  "explain_ar": "الدرس ده بيكمل وحدة التعليم بجزء البحث: research, evidence, hypothesis, methodology, questionnaire, sample, finding, analysis, conclusion, citation, journal, peer, publication, draft, abstract, plagiarism, ethical, participant, reliable, framework, statistics, outcome. وفي القواعد هنتعلم أفعال النقل: admit وdeny + ing، suggest + ing، claim that. Examples: He admitted copying the paragraph without a citation. / They suggested testing a bigger sample. القاعدة دي أساسية في الكتابة الأكاديمية والكلام عن دراسات، والمحادثة عن مقال ضعيف الأدلة.",
+  "vocab": [
+   {
+    "w": "research",
+    "ipa": "/rɪˈsɜːtʃ/",
+    "pron": "رِيسِرش",
+    "pos": "noun / verb",
+    "ar": "بحث",
+    "ex": "Her research focuses on early literacy.",
+    "ex_ar": "بحثها بيركز على القراءة المبكرة.",
+    "use": "research = بحث علمي (غير معدود). researcher = باحث.",
+    "ex2": "He is researching vocational training.",
+    "ex2_ar": "هو بيعمل بحث في التدريب المهني.",
+    "rel": "study (دراسة) · investigation (تحقيق)"
+   },
+   {
+    "w": "hypothesis",
+    "ipa": "/haɪˈpɒθəsɪs/",
+    "pron": "هايبُوثِسِس",
+    "pos": "noun",
+    "ar": "فرضية",
+    "ex": "The hypothesis was tested twice.",
+    "ex_ar": "الفرضية اتجرّبت مرتين.",
+    "use": "hypothesis = فرضية علمية (جمعها hypotheses).",
+    "ex2": "Their hypothesis failed the test.",
+    "ex2_ar": "فرضيتهم فشلت في الاختبار.",
+    "rel": "theory (نظرية) · assumption (افتراض)"
+   },
+   {
+    "w": "methodology",
+    "ipa": "/ˌmeθəˈdɒlədʒi/",
+    "pron": "مِثُودُولُوجي",
+    "pos": "noun",
+    "ar": "منهجية",
+    "ex": "The methodology is described in chapter two.",
+    "ex_ar": "المنهجية موصوفة في الفصل التاني.",
+    "use": "methodology = طريقة البحث العلمي. method = طريقة.",
+    "ex2": "A clear methodology makes results reliable.",
+    "ex2_ar": "المنهجية الواضحة بتخلي النتايج موثوقة.",
+    "rel": "method (طريقة) · approach (منهج)"
+   },
+   {
+    "w": "questionnaire",
+    "ipa": "/ˌkwestʃəˈneə/",
+    "pron": "كوِستشَنيَر",
+    "pos": "noun",
+    "ar": "استبيان",
+    "ex": "Two hundred students filled in the questionnaire.",
+    "ex_ar": "ميتين طالب ملّوا الاستبيان.",
+    "use": "questionnaire = استبيان ورقي أو إلكتروني.",
+    "ex2": "The questionnaire had twenty questions.",
+    "ex2_ar": "الاستبيان كان فيه عشرين سؤال.",
+    "rel": "survey (استبيان) · form (استمارة)"
+   },
+   {
+    "w": "finding",
+    "ipa": "/ˈfaɪndɪŋ/",
+    "pron": "فايندِنج",
+    "pos": "noun",
+    "ar": "نتيجة بحثية",
+    "ex": "The main finding surprised the team.",
+    "ex_ar": "النتيجة الأساسية فاجأت الفريق.",
+    "use": "finding = نتيجة بحث (دايمًا findings في التقارير).",
+    "ex2": "The findings were published last month.",
+    "ex2_ar": "النتايج اتنشرت الشهر اللي فات.",
+    "rel": "result (نتيجة) · conclusion (استنتاج)"
+   },
+   {
+    "w": "citation",
+    "ipa": "/saɪˈteɪʃn/",
+    "pron": "سايتيشَن",
+    "pos": "noun",
+    "ar": "اقتباس مرجعي / إشارة لمرجع",
+    "ex": "Every claim needs a citation.",
+    "ex_ar": "كل ادعاء محتاج مرجع.",
+    "use": "citation = ذكر المصدر في البحث. cite = يستشهد بـ.",
+    "ex2": "The citations are listed at the end.",
+    "ex2_ar": "المراجع مكتوبة في الآخر.",
+    "rel": "reference (مرجع) · quote (اقتباس)"
+   },
+   {
+    "w": "peer",
+    "ipa": "/pɪə/",
+    "pron": "بير",
+    "pos": "noun",
+    "ar": "زميل / نظير",
+    "ex": "The article was read by two peers.",
+    "ex_ar": "المقال اقراه زميلين.",
+    "use": "peer = زميل في نفس المستوى. peer review = مراجعة الأقران.",
+    "ex2": "Peer review improves research quality.",
+    "ex2_ar": "مراجعة الأقران بتحسن جودة البحث.",
+    "rel": "colleague (زميل) · equal (نظير)"
+   },
+   {
+    "w": "publication",
+    "ipa": "/ˌpʌblɪˈkeɪʃn/",
+    "pron": "بَابلكيشَن",
+    "pos": "noun",
+    "ar": "نشر / منشور",
+    "ex": "Publication usually takes a year.",
+    "ex_ar": "النشر عادة بياخد سنة.",
+    "use": "publication = عملية النشر أو المنشور نفسه.",
+    "ex2": "The publication date was moved.",
+    "ex2_ar": "تاريخ النشر اتأجل.",
+    "rel": "printing (طباعة) · issue (إصدار)"
+   },
+   {
+    "w": "draft",
+    "ipa": "/drɑːft/",
+    "pron": "درافت",
+    "pos": "noun / verb",
+    "ar": "مسودة / يكتب مسودة",
+    "ex": "Send me the first draft by Friday.",
+    "ex_ar": "ابعتلي المسودة الأولى يوم الجمعة.",
+    "use": "draft = مسودة. redraft = يكتب مسودة تانية.",
+    "ex2": "She drafted the introduction twice.",
+    "ex2_ar": "هي كتبت المقدمة مرتين.",
+    "rel": "version (نسخة) · outline (مخطط)"
+   },
+   {
+    "w": "ethical",
+    "ipa": "/ˈeθɪkl/",
+    "pron": "إثِكَل",
+    "pos": "adjective",
+    "ar": "أخلاقي",
+    "ex": "The study needed ethical approval.",
+    "ex_ar": "الدراسة كانت محتاجة موافقة أخلاقية.",
+    "use": "ethical = مطابق لأخلاقيات المهنة. ethics = أخلاقيات.",
+    "ex2": "Ethical rules protect participants.",
+    "ex2_ar": "القواعد الأخلاقية بتحمي المشاركين.",
+    "rel": "moral (أخلاقي) · proper (لائق)",
+    "ant": "unethical (غير أخلاقي)"
+   },
+   {
+    "w": "participant",
+    "ipa": "/pɑːˈtɪsɪpənt/",
+    "pron": "باتِسِبَنت",
+    "pos": "noun",
+    "ar": "مشارك",
+    "ex": "Each participant signed a form.",
+    "ex_ar": "كل مشارك مضى استمارة.",
+    "use": "participant = مشارك في بحث أو نشاط. participate = يشارك.",
+    "ex2": "Fifty participants joined the study.",
+    "ex2_ar": "خمسين مشارك انضموا للدراسة.",
+    "rel": "volunteer (متطوع) · subject (مفحوص)"
+   },
+   {
+    "w": "framework",
+    "ipa": "/ˈfreɪmwɜːk/",
+    "pron": "فريم وِرك",
+    "pos": "noun",
+    "ar": "إطار عمل",
+    "ex": "The paper offers a framework for assessment.",
+    "ex_ar": "البحث بيقدم إطار عمل للتقييم.",
+    "use": "framework = إطار أو هيكل تنظيمي للأفكار.",
+    "ex2": "They built the course on a simple framework.",
+    "ex2_ar": "بنوا الكورس على إطار بسيط.",
+    "rel": "structure (هيكل) · model (نموذج)"
+   },
+   {
+    "w": "dataset",
+    "ipa": "/ˈdeɪtəset/",
+    "pron": "ديتَاسِت",
+    "pos": "noun",
+    "ar": "مجموعة بيانات",
+    "ex": "The dataset covers ten years of results.",
+    "ex_ar": "مجموعة البيانات بتغطي عشر سنين نتايج.",
+    "use": "dataset = مجموعة بيانات مرتبة للتحليل.",
+    "ex2": "They shared the dataset online.",
+    "ex2_ar": "نشروا مجموعة البيانات على النت.",
+    "rel": "data (بيانات) · records (سجلات)"
+   },
+   {
+    "w": "variable",
+    "ipa": "/ˈveəriəbl/",
+    "pron": "فيريَبَل",
+    "pos": "noun",
+    "ar": "متغير",
+    "ex": "Age was the strongest variable in the study.",
+    "ex_ar": "السن كان أقوى متغير في الدراسة.",
+    "use": "variable = عامل بيتغير في البحث أو البرمجة.",
+    "ex2": "Control every variable before testing.",
+    "ex2_ar": "اضبط كل متغير قبل الاختبار.",
+    "rel": "factor (عامل) · element (عنصر)",
+    "ant": "constant (ثابت)"
+   },
+   {
+    "w": "correlation",
+    "ipa": "/ˌkɒrəˈleɪʃn/",
+    "pron": "كُورِلِيشَن",
+    "pos": "noun",
+    "ar": "ارتباط",
+    "ex": "There is a correlation between attendance and results.",
+    "ex_ar": "في ارتباط بين الحضور والنتايج.",
+    "use": "correlation = علاقة بين متغيرين (مش بالضرورة سبب).",
+    "ex2": "The correlation was weak.",
+    "ex2_ar": "الارتباط كان ضعيف.",
+    "rel": "link (ربط) · relation (علاقة)"
+   },
+   {
+    "w": "validity",
+    "ipa": "/vəˈlɪdəti/",
+    "pron": "فَلِدِتي",
+    "pos": "noun",
+    "ar": "صلاحية / صحة",
+    "ex": "The validity of the test was questioned.",
+    "ex_ar": "صحة الاختبار اتشكك فيها.",
+    "use": "validity = مدى صحة الأداة أو النتيجة. valid = صحيح.",
+    "ex2": "A small sample weakens validity.",
+    "ex2_ar": "العينة الصغيرة بتضعف الصلاحية.",
+    "rel": "accuracy (دقة) · soundness (سلامة)",
+    "ant": "invalidity (بطلان)"
+   },
+   {
+    "w": "experiment",
+    "ipa": "/ɪkˈsperɪmənt/",
+    "pron": "إكسبِرِمَنت",
+    "pos": "noun",
+    "ar": "تجربة",
+    "ex": "The experiment was repeated three times.",
+    "ex_ar": "التجربة اتكررت تلات مرات.",
+    "use": "experiment = تجربة علمية. experimental = تجريبي.",
+    "ex2": "They ran the experiment in a lab.",
+    "ex2_ar": "عملوا التجربة في معمل.",
+    "rel": "test (اختبار) · trial (تجربة)"
+   },
+   {
+    "w": "observe",
+    "ipa": "/əbˈzɜːv/",
+    "pron": "أبزِرف",
+    "pos": "verb",
+    "ar": "يراقب / يلاحظ",
+    "ex": "They observed the class for two weeks.",
+    "ex_ar": "هما راقبوا الفصل لمدة أسبوعين.",
+    "use": "observe = يراقب أو يلاحظ. observation = ملاحظة.",
+    "ex2": "The team observed a clear pattern.",
+    "ex2_ar": "الفريق لاحظ نمط واضح.",
+    "rel": "watch (يراقب) · notice (يلاحظ)"
+   },
+   {
+    "w": "measure",
+    "ipa": "/ˈmeʒə/",
+    "pron": "مِجَر",
+    "pos": "verb / noun",
+    "ar": "يقيس / مقياس",
+    "ex": "We measure progress every month.",
+    "ex_ar": "إحنا بنقيس التقدم كل شهر.",
+    "use": "measure = يقيس، أو إجراء. measurement = قياس.",
+    "ex2": "The study measured reading speed.",
+    "ex2_ar": "الدراسة قاست سرعة القراءة.",
+    "rel": "assess (يقيّم) · gauge (يقيس)"
+   },
+   {
+    "w": "reviewer",
+    "ipa": "/rɪˈvjuːə/",
+    "pron": "رِيفيُوَر",
+    "pos": "noun",
+    "ar": "مراجع",
+    "ex": "One reviewer asked for more evidence.",
+    "ex_ar": "مراجع واحد طلب أدلة أكتر.",
+    "use": "reviewer = اللي بيراجع البحث أو المنتج. review = مراجعة.",
+    "ex2": "Two reviewers approved the paper.",
+    "ex2_ar": "مراجعين وافقوا على البحث.",
+    "rel": "critic (ناقد) · editor (محرر)"
+   }
+  ],
+  "grammar": {
+   "title": "Reporting verbs: admit, deny, suggest, claim",
+   "ar": "أفعال النقل بتحدد شكل الفعل اللي بعدها: admit / deny + ing (He admitted copying the text. He denied copying it)، suggest + ing أو that (She suggested testing the sample again)، claim + that أو to + مصدر (They claim that the data is reliable)، argue + that، recommend + ing. ومهم إننا نختار الفعل اللي يناسب المعنى: deny عكس admit، وclaim معناها بيقول من غير دليل.",
+   "examples": [
+    [
+     "He admitted copying the paragraph without a citation.",
+     "هو اعترف إنه نسخ الفقرة من غير مرجع."
+    ],
+    [
+     "She denied changing the data.",
+     "هي أنكرت إنها غيّرت البيانات."
+    ],
+    [
+     "They suggested testing a bigger sample.",
+     "هما اقترحوا تجربة عينة أكبر."
+    ],
+    [
+     "The authors claim that the method is reliable.",
+     "المؤلفين بيدّعوا إن الطريقة موثوقة."
+    ],
+    [
+     "The tutor recommended reading the abstract first.",
+     "المدرّس نصح بقراءة الملخص الأول."
+    ],
+    [
+     "The journal argued that the study lacked evidence.",
+     "المجلة رأت إن الدراسة ناقصة أدلة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "He admitted to copy the text.",
+     "He admitted copying the text.",
+     "admit + ing."
+    ],
+    [
+     "She denied to change the data.",
+     "She denied changing the data.",
+     "deny + ing."
+    ],
+    [
+     "They suggested to test a bigger sample.",
+     "They suggested testing a bigger sample.",
+     "suggest + ing."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Did you read the abstract of that journal article?",
+    "ar": "قريت ملخص المقال في المجلة دي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. The authors claim that the methodology is reliable.",
+    "ar": "أيوه. المؤلفين بيدّعوا إن المنهجية موثوقة."
+   },
+   {
+    "spk": "A",
+    "text": "The sample was small, so the findings are weak.",
+    "ar": "العينة كانت صغيرة، فالنتايج ضعيفة."
+   },
+   {
+    "spk": "B",
+    "text": "They admitted using only one questionnaire.",
+    "ar": "هما اعترفوا إنهم استخدموا استبيان واحد بس."
+   },
+   {
+    "spk": "A",
+    "text": "And the analysis has no citation for the statistics.",
+    "ar": "والتحليل مفيهوش مرجع للإحصاءات."
+   },
+   {
+    "spk": "B",
+    "text": "My tutor suggested writing a response with more evidence.",
+    "ar": "المدرّس بتاعي اقترح نكتب رد بأدلة أكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Good. Peer review will catch any plagiarism anyway.",
+    "ar": "كويس. مراجعة الأقران هتكشف أي انتحال على أي حال."
+   },
+   {
+    "spk": "B",
+    "text": "True, and the ethical rules require a bigger sample next time.",
+    "ar": "صح، والقواعد الأخلاقية بتطلب عينة أكبر المرة الجاية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "He admitted ___ the paragraph without a citation.",
+    "options": [
+     "copying",
+     "to copy",
+     "copy",
+     "copied"
+    ],
+    "answer": 0,
+    "why": "admit + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "She denied ___ the data.",
+    "options": [
+     "changing",
+     "to change",
+     "change",
+     "changed"
+    ],
+    "answer": 0,
+    "why": "deny + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "They suggested ___ a bigger sample.",
+    "options": [
+     "testing",
+     "to test",
+     "test",
+     "tested"
+    ],
+    "answer": 0,
+    "why": "suggest + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a short summary at the start of a paper\"?",
+    "options": [
+     "abstract",
+     "draft",
+     "citation",
+     "finding"
+    ],
+    "answer": 0,
+    "why": "abstract = ملخص البحث."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"using someone else's words as your own\"?",
+    "options": [
+     "plagiarism",
+     "citation",
+     "publication",
+     "peer review"
+    ],
+    "answer": 0,
+    "why": "plagiarism = انتحال."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"methodology\" mean?",
+    "options": [
+     "اقتباس مرجعي / إشارة لمرجع",
+     "منهجية",
+     "نتيجة بحثية",
+     "استبيان"
+    ],
+    "answer": 1,
+    "why": "methodology = منهجية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"ethical\" mean?",
+    "options": [
+     "مشارك",
+     "إطار عمل",
+     "مجموعة بيانات",
+     "أخلاقي"
+    ],
+    "answer": 3,
+    "why": "ethical = أخلاقي"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ was tested twice.",
+    "answers": [
+     "hypothesis"
+    ],
+    "why": "الكلمة المناسبة هنا: hypothesis (فرضية)"
+   },
+   {
+    "type": "fill",
+    "q": "The article was read by two ___.",
+    "answers": [
+     "peers"
+    ],
+    "why": "الكلمة المناسبة هنا: peer (زميل / نظير)"
+   },
+   {
+    "type": "fill",
+    "q": "Age was the strongest ___ in the study.",
+    "answers": [
+     "variable"
+    ],
+    "why": "الكلمة المناسبة هنا: variable (متغير)"
+   },
+   {
+    "type": "fill",
+    "q": "They ___ the class for two weeks.",
+    "answers": [
+     "observed"
+    ],
+    "why": "الكلمة المناسبة هنا: observe (يراقب / يلاحظ)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"research\" mean?",
+    "options": [
+     "بحث",
+     "استبيان",
+     "إطار عمل",
+     "نشر / منشور"
+    ],
+    "answer": 0,
+    "why": "research = بحث"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"finding\" mean?",
+    "options": [
+     "نتيجة بحثية",
+     "نشر / منشور",
+     "إطار عمل",
+     "صلاحية / صحة"
+    ],
+    "answer": 0,
+    "why": "finding = نتيجة بحثية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"draft\" mean?",
+    "options": [
+     "مراجع",
+     "مسودة / يكتب مسودة",
+     "إطار عمل",
+     "صلاحية / صحة"
+    ],
+    "answer": 1,
+    "why": "draft = مسودة / يكتب مسودة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"dataset\" mean?",
+    "options": [
+     "مجموعة بيانات",
+     "مراجع",
+     "صلاحية / صحة",
+     "استبيان"
+    ],
+    "answer": 0,
+    "why": "dataset = مجموعة بيانات"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"experiment\" mean?",
+    "options": [
+     "تجربة",
+     "استبيان",
+     "نشر / منشور",
+     "مراجع"
+    ],
+    "answer": 0,
+    "why": "experiment = تجربة"
+   }
+  ],
+  "rev": 2026120151
+ },
+ {
+  "id": "en-b2-u9-l3",
+  "lang": "en",
+  "level": "B2",
+  "unit": 9,
+  "unit_title": "Education and learning",
+  "order": 3,
+  "title": "Classroom life and academic writing: nominalisation",
+  "goal": "Talk about study habits and assessment, and write more formally with nominalisation.",
+  "explain_ar": "الدرس ده بيكمل وحدة التعليم: punctuality, discipline, motivation, curious, critical, debate, essay, grade, feedback, workshop, collaborate, inquiry, admission, timetable, optional, compulsory, outline, summarise, progress, graduation, internship, mentor. وفي القواعد هنتعلم الاسمية (nominalisation): إزاي تحوّل الفعل لاسم عشان الجملة تبقى رسمية وأكاديمية: The improvement in attendance was clear. / The analysis of the data took three weeks. القاعدة دي مهمة في المقالات والتقارير، والمحادثة عن مشروع نهائي وورشة اختيارية وتدريب بعد التخرج.",
+  "vocab": [
+   {
+    "w": "punctuality",
+    "ipa": "/ˌpʌŋktʃuˈæləti/",
+    "pron": "بَنكتشُوالِتي",
+    "pos": "noun",
+    "ar": "الالتزام بالمواعيد",
+    "ex": "Punctuality matters in every workplace.",
+    "ex_ar": "الالتزام بالمواعيد مهم في كل شغل.",
+    "use": "punctuality = الالتزام بالمواعيد. punctual = دقيق.",
+    "ex2": "The school rewards punctuality.",
+    "ex2_ar": "المدرسة بتكافئ الالتزام بالمواعيد.",
+    "rel": "discipline (انتظام) · reliability (موثوقية)",
+    "ant": "lateness (تأخير)"
+   },
+   {
+    "w": "discipline",
+    "ipa": "/ˈdɪsəplɪn/",
+    "pron": "دِسِبلِن",
+    "pos": "noun",
+    "ar": "انضباط / مادة دراسية",
+    "ex": "Good discipline makes learning easier.",
+    "ex_ar": "الانضباط الكويس بيخلي التعلم أسهل.",
+    "use": "discipline = انضباط، أو فرع علمي.",
+    "ex2": "Economics is a social discipline.",
+    "ex2_ar": "الاقتصاد فرع من العلوم الاجتماعية.",
+    "rel": "order (نظام) · subject (مادة)",
+    "ant": "chaos (فوضى)"
+   },
+   {
+    "w": "motivation",
+    "ipa": "/ˌməʊtɪˈveɪʃn/",
+    "pron": "مُوتِفِيشَن",
+    "pos": "noun",
+    "ar": "حافز / دافع",
+    "ex": "Praise raises student motivation.",
+    "ex_ar": "التشجيع بيرفع دافع الطلبة.",
+    "use": "motivation = الدافع للعمل. motivate = يحفّز.",
+    "ex2": "He lost motivation after failing once.",
+    "ex2_ar": "هو خسر دافعه بعد ما رسب مرة.",
+    "rel": "drive (دافع) · encouragement (تشجيع)",
+    "ant": "apathy (فتور)"
+   },
+   {
+    "w": "curious",
+    "ipa": "/ˈkjʊəriəs/",
+    "pron": "كيُوريَس",
+    "pos": "adjective",
+    "ar": "فضولي / مهتم بالمعرفة",
+    "ex": "Curious students ask better questions.",
+    "ex_ar": "الطلبة الفضوليين بيسألوا أسئلة أحسن.",
+    "use": "curious = عايز يعرف. curiosity = فضول.",
+    "ex2": "She is curious about how machines work.",
+    "ex2_ar": "هي فضولية تعرف الماكينات بتشتغل إزاي.",
+    "rel": "interested (مهتم) · eager (متلهف)",
+    "ant": "indifferent (غير مهتم)"
+   },
+   {
+    "w": "debate",
+    "ipa": "/dɪˈbeɪt/",
+    "pron": "دِبيت",
+    "pos": "noun / verb",
+    "ar": "مناظرة / يناقش",
+    "ex": "The class held a debate on online learning.",
+    "ex_ar": "الفصل عمل مناظرة عن التعلم أونلاين.",
+    "use": "debate = مناظرة منظمة أو نقاش. debatable = قابل للجدل.",
+    "ex2": "They debated the new assessment rules.",
+    "ex2_ar": "اتناقشوا قواعد التقييم الجديدة.",
+    "rel": "discussion (نقاش) · argument (جدال)"
+   },
+   {
+    "w": "essay",
+    "ipa": "/ˈeseɪ/",
+    "pron": "إسَي",
+    "pos": "noun",
+    "ar": "مقال",
+    "ex": "The essay must be a thousand words.",
+    "ex_ar": "المقال لازم يكون ألف كلمة.",
+    "use": "essay = مقال قصير لأغراض دراسية.",
+    "ex2": "He wrote the essay in two hours.",
+    "ex2_ar": "هو كتب المقال في ساعتين.",
+    "rel": "composition (إنشاء) · paper (ورقة)"
+   },
+   {
+    "w": "grade",
+    "ipa": "/ɡreɪd/",
+    "pron": "جريد",
+    "pos": "noun / verb",
+    "ar": "درجة / يقيّم",
+    "ex": "She got the highest grade in the class.",
+    "ex_ar": "هي أخدت أعلى درجة في الفصل.",
+    "use": "grade = درجة أو صف دراسي. grading = تصحيح.",
+    "ex2": "The tutor graded twenty essays.",
+    "ex2_ar": "المدرّس صحح عشرين مقال.",
+    "rel": "mark (درجة) · score (نتيجة)"
+   },
+   {
+    "w": "workshop",
+    "ipa": "/ˈwɜːkʃɒp/",
+    "pron": "وِركشُوب",
+    "pos": "noun",
+    "ar": "ورشة عمل",
+    "ex": "The workshop runs for two hours.",
+    "ex_ar": "الورشة بتستمر ساعتين.",
+    "use": "workshop = ورشة تدريب عملية.",
+    "ex2": "She led a writing workshop.",
+    "ex2_ar": "هي قادت ورشة كتابة.",
+    "rel": "seminar (ندوة) · training (تدريب)"
+   },
+   {
+    "w": "collaborate",
+    "ipa": "/kəˈlæbəreɪt/",
+    "pron": "كُلابُوريت",
+    "pos": "verb",
+    "ar": "يتعاون",
+    "ex": "Students collaborate on the final project.",
+    "ex_ar": "الطلبة بيتعاونوا في المشروع النهائي.",
+    "use": "collaborate = يتعاون على شغل. collaboration = تعاون.",
+    "ex2": "Two faculties collaborated on the course.",
+    "ex2_ar": "كليتين تعاونوا في الكورس.",
+    "rel": "cooperate (يتعاون) · team up (يتشارك)",
+    "ant": "compete (ينافس)"
+   },
+   {
+    "w": "inquiry",
+    "ipa": "/ɪnˈkwaɪəri/",
+    "pron": "إنكوايري",
+    "pos": "noun",
+    "ar": "استفسار / تحقيق",
+    "ex": "Send an inquiry to the admissions office.",
+    "ex_ar": "ابعت استفسار لمكتب القبول.",
+    "use": "inquiry = سؤال رسمي أو تحقيق. inquire = يستفسر.",
+    "ex2": "The inquiry into the exam results is open.",
+    "ex2_ar": "التحقيق في نتايج الامتحان مفتوح.",
+    "rel": "question (سؤال) · investigation (تحقيق)"
+   },
+   {
+    "w": "admission",
+    "ipa": "/ədˈmɪʃn/",
+    "pron": "أدميشَن",
+    "pos": "noun",
+    "ar": "قبول / دخول",
+    "ex": "Admission depends on the entrance test.",
+    "ex_ar": "القبول بيعتمد على اختبار القبول.",
+    "use": "admission = قبول في جامعة أو مكان. admit = يقبل.",
+    "ex2": "Admission is free for students.",
+    "ex2_ar": "الدخول مجاني للطلبة.",
+    "rel": "entry (دخول) · acceptance (قبول)",
+    "ant": "rejection (رفض)"
+   },
+   {
+    "w": "optional",
+    "ipa": "/ˈɒpʃənl/",
+    "pron": "أُبشَنَل",
+    "pos": "adjective",
+    "ar": "اختياري",
+    "ex": "The evening seminar is optional.",
+    "ex_ar": "ندوة المسا اختيارية.",
+    "use": "optional = اختياري. option = خيار.",
+    "ex2": "Two optional courses are offered.",
+    "ex2_ar": "في كورسين اختياريين.",
+    "rel": "voluntary (تطوعي) · elective (اختياري)",
+    "ant": "compulsory (إجباري)"
+   },
+   {
+    "w": "compulsory",
+    "ipa": "/kəmˈpʌlsəri/",
+    "pron": "كُمبَلسَري",
+    "pos": "adjective",
+    "ar": "إجباري",
+    "ex": "Attendance at the laboratory is compulsory.",
+    "ex_ar": "الحضور في المعمل إجباري.",
+    "use": "compulsory = إجباري (بريطاني). mandatory = إجباري.",
+    "ex2": "Maths is compulsory until year ten.",
+    "ex2_ar": "الرياضيات إجبارية لحد السنة العاشرة.",
+    "rel": "mandatory (إجباري) · required (مطلوب)",
+    "ant": "optional (اختياري)"
+   },
+   {
+    "w": "outline",
+    "ipa": "/ˈaʊtlaɪn/",
+    "pron": "آوتلاين",
+    "pos": "noun / verb",
+    "ar": "مخطط / يوضح بإيجاز",
+    "ex": "Write an outline before the essay.",
+    "ex_ar": "اكتب مخطط قبل المقال.",
+    "use": "outline = مخطط عام، أو يشرح باختصار.",
+    "ex2": "The tutor outlined the assessment rules.",
+    "ex2_ar": "المدرّس شرح قواعد التقييم بإيجاز.",
+    "rel": "plan (خطة) · summary (ملخص)"
+   },
+   {
+    "w": "summarise",
+    "ipa": "/ˈsʌməraɪz/",
+    "pron": "سَمَرايز",
+    "pos": "verb",
+    "ar": "يلخص",
+    "ex": "Summarise the article in five lines.",
+    "ex_ar": "لخص المقال في خمس سطور.",
+    "use": "summarise = يلخص (أمريكي: summarize). summary = ملخص.",
+    "ex2": "She summarised the lecture for absent students.",
+    "ex2_ar": "هي لخصت المحاضرة للطلبة الغايبين.",
+    "rel": "condense (يختصر) · outline (يوضح)",
+    "ant": "expand (يوسع)"
+   },
+   {
+    "w": "progress",
+    "ipa": "/ˈprəʊɡres/",
+    "pron": "برُوجرِس",
+    "pos": "noun",
+    "ar": "تقدم",
+    "ex": "Your progress is checked every month.",
+    "ex_ar": "تقدمك بيتقيّم كل شهر.",
+    "use": "progress = تقدم (غير معدود). في الفعل النطق بيتغير: prəˈɡres.",
+    "ex2": "He made progress in reading speed.",
+    "ex2_ar": "هو عمل تقدم في سرعة القراءة.",
+    "rel": "improvement (تحسن) · advance (تقدم)",
+    "ant": "decline (تراجع)"
+   },
+   {
+    "w": "graduation",
+    "ipa": "/ˌɡrædʒuˈeɪʃn/",
+    "pron": "جرادجوُيِيشَن",
+    "pos": "noun",
+    "ar": "تخرج",
+    "ex": "The graduation ceremony is in June.",
+    "ex_ar": "حفل التخرج في يونيو.",
+    "use": "graduation = التخرج. graduate = يتخرج.",
+    "ex2": "Her family came for the graduation.",
+    "ex2_ar": "عيلتها جت للتخرج.",
+    "rel": "completion (إتمام) · ceremony (حفل)"
+   },
+   {
+    "w": "internship",
+    "ipa": "/ˈɪntɜːnʃɪp/",
+    "pron": "إنتِرنشِيب",
+    "pos": "noun",
+    "ar": "تدريب عملي",
+    "ex": "The internship lasts three months.",
+    "ex_ar": "التدريب العملي بيستمر تلات شهور.",
+    "use": "internship = تدريب عملي في شركة. intern = متدرب.",
+    "ex2": "She found an internship at a bank.",
+    "ex2_ar": "هي لقيت تدريب عملي في بنك.",
+    "rel": "placement (تدريب) · apprenticeship (تدريب مهني)"
+   },
+   {
+    "w": "mentor",
+    "ipa": "/ˈmentɔː/",
+    "pron": "مِنتُور",
+    "pos": "noun",
+    "ar": "مرشد / موجّه",
+    "ex": "A mentor can save you months of mistakes.",
+    "ex_ar": "المرشد ممكن يوفر عليك شهور من الأخطاء.",
+    "use": "mentor = شخص خبير بيرشد حد أقل خبرة.",
+    "ex2": "My mentor reads every draft.",
+    "ex2_ar": "المرشد بتاعي بيقرا كل مسودة.",
+    "rel": "adviser (مستشار) · coach (مدرب)"
+   },
+   {
+    "w": "diligent",
+    "ipa": "/ˈdɪlɪdʒənt/",
+    "pron": "دِلِجَنت",
+    "pos": "adjective",
+    "ar": "مجتهد",
+    "ex": "A diligent student reads the outline first.",
+    "ex_ar": "الطالب المجتهد بيقرا المخطط الأول.",
+    "use": "diligent = مجتهد ومثابر. diligence = اجتهاد.",
+    "ex2": "She is diligent with her assignments.",
+    "ex2_ar": "هي مجتهدة في واجباتها.",
+    "rel": "hard-working (مجتهد) · careful (حريص)",
+    "ant": "lazy (كسول)"
+   }
+  ],
+  "grammar": {
+   "title": "Nominalisation: turning verbs into nouns for academic writing",
+   "ar": "في الكتابة الأكاديمية بنحوّل الأفعال والأسماء لأسماء مجردة عشان الجملة تبقى أضيق وأكتر رسمية: decide → decision، improve → improvement، assess → assessment، analyse → analysis، fail → failure. مثال: Students improved quickly → The improvement in students' results was rapid. وبنستخدم صيغة زي: The assessment of progress / The analysis of the data. ومهم إننا منبالغش، لأن الاسمية الزيادة بتخلي الكلام جاف ومش مفهوم.",
+   "examples": [
+    [
+     "The assessment of progress happens every month.",
+     "تقييم التقدم بيحصل كل شهر."
+    ],
+    [
+     "The improvement in attendance was clear.",
+     "التحسن في الحضور كان واضح."
+    ],
+    [
+     "The analysis of the data took three weeks.",
+     "تحليل البيانات أخد تلات أسابيع."
+    ],
+    [
+     "Their decision to cancel the workshop surprised us.",
+     "قرارهم بإلغاء الورشة فاجأنا."
+    ],
+    [
+     "The failure of the first draft taught him a lot.",
+     "فشل المسودة الأولى علّمه كتير."
+    ],
+    [
+     "The summary of the lecture is on the website.",
+     "ملخص المحاضرة على الموقع."
+    ]
+   ],
+   "mistakes": [
+    [
+     "The students improved was rapid.",
+     "The improvement of the students was rapid.",
+     "لازم اسم مش فعل في المكان ده."
+    ],
+    [
+     "The analyse of data took weeks.",
+     "The analysis of the data took weeks.",
+     "analyse فعل، analysis اسم."
+    ],
+    [
+     "His decide surprised us.",
+     "His decision surprised us.",
+     "decide فعل، decision اسم."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The assessment of the final project is next week.",
+    "ar": "تقييم المشروع النهائي الأسبوع الجاي."
+   },
+   {
+    "spk": "B",
+    "text": "My mentor suggested an outline before the essay.",
+    "ar": "المرشد بتاعي اقترح مخطط قبل المقال."
+   },
+   {
+    "spk": "A",
+    "text": "Good. The summary of the lecture will help you too.",
+    "ar": "كويس. ملخص المحاضرة هيساعدك كمان."
+   },
+   {
+    "spk": "B",
+    "text": "Is the workshop optional or compulsory?",
+    "ar": "الورشة اختيارية ولا إجبارية؟"
+   },
+   {
+    "spk": "A",
+    "text": "Optional, but attendance improves your grade.",
+    "ar": "اختيارية، بس الحضور بيحسن درجتك."
+   },
+   {
+    "spk": "B",
+    "text": "Then I will collaborate with two classmates on the debate.",
+    "ar": "يبقى هتعاون مع زميلين في المناظرة."
+   },
+   {
+    "spk": "A",
+    "text": "Curious students always do better. Feedback helps as well.",
+    "ar": "الطلبة الفضوليين دايمًا أحسن. والملاحظات بتساعد كمان."
+   },
+   {
+    "spk": "B",
+    "text": "After graduation I want an internship, then a master's degree.",
+    "ar": "بعد التخرج عايز تدريب عملي، وبعدها ماجستير."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The ___ of the data took three weeks.",
+    "options": [
+     "analysis",
+     "analyse",
+     "analysing",
+     "analysed"
+    ],
+    "answer": 0,
+    "why": "analysis = اسم، analyse = فعل."
+   },
+   {
+    "type": "mcq",
+    "q": "His ___ surprised the whole faculty.",
+    "options": [
+     "decision",
+     "decide",
+     "deciding",
+     "decided"
+    ],
+    "answer": 0,
+    "why": "decision = اسم."
+   },
+   {
+    "type": "mcq",
+    "q": "The ___ in attendance was clear.",
+    "options": [
+     "improvement",
+     "improve",
+     "improving",
+     "improved"
+    ],
+    "answer": 0,
+    "why": "improvement = اسم."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a class where people practise a skill together\"?",
+    "options": [
+     "workshop",
+     "essay",
+     "grade",
+     "outline"
+    ],
+    "answer": 0,
+    "why": "workshop = ورشة."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"required, not a choice\"?",
+    "options": [
+     "compulsory",
+     "optional",
+     "curious",
+     "critical"
+    ],
+    "answer": 0,
+    "why": "compulsory = إجباري."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"motivation\" mean?",
+    "options": [
+     "مقال",
+     "حافز / دافع",
+     "مناظرة / يناقش",
+     "فضولي / مهتم بالمعرفة"
+    ],
+    "answer": 1,
+    "why": "motivation = حافز / دافع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"inquiry\" mean?",
+    "options": [
+     "قبول / دخول",
+     "اختياري",
+     "إجباري",
+     "استفسار / تحقيق"
+    ],
+    "answer": 3,
+    "why": "inquiry = استفسار / تحقيق"
+   },
+   {
+    "type": "fill",
+    "q": "Good ___ makes learning easier.",
+    "answers": [
+     "discipline"
+    ],
+    "why": "الكلمة المناسبة هنا: discipline (انضباط / مادة دراسية)"
+   },
+   {
+    "type": "fill",
+    "q": "She got the highest ___ in the class.",
+    "answers": [
+     "grade"
+    ],
+    "why": "الكلمة المناسبة هنا: grade (درجة / يقيّم)"
+   },
+   {
+    "type": "fill",
+    "q": "Write an ___ before the essay.",
+    "answers": [
+     "outline"
+    ],
+    "why": "الكلمة المناسبة هنا: outline (مخطط / يوضح بإيجاز)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ lasts three months.",
+    "answers": [
+     "internship"
+    ],
+    "why": "الكلمة المناسبة هنا: internship (تدريب عملي)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"punctuality\" mean?",
+    "options": [
+     "الالتزام بالمواعيد",
+     "فضولي / مهتم بالمعرفة",
+     "اختياري",
+     "ورشة عمل"
+    ],
+    "answer": 0,
+    "why": "punctuality = الالتزام بالمواعيد"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"debate\" mean?",
+    "options": [
+     "مناظرة / يناقش",
+     "ورشة عمل",
+     "اختياري",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "debate = مناظرة / يناقش"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"collaborate\" mean?",
+    "options": [
+     "مجتهد",
+     "يتعاون",
+     "اختياري",
+     "تقدم"
+    ],
+    "answer": 1,
+    "why": "collaborate = يتعاون"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"compulsory\" mean?",
+    "options": [
+     "إجباري",
+     "مجتهد",
+     "تقدم",
+     "فضولي / مهتم بالمعرفة"
+    ],
+    "answer": 0,
+    "why": "compulsory = إجباري"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"graduation\" mean?",
+    "options": [
+     "تخرج",
+     "فضولي / مهتم بالمعرفة",
+     "ورشة عمل",
+     "مجتهد"
+    ],
+    "answer": 0,
+    "why": "graduation = تخرج"
+   }
+  ],
+  "rev": 2026120151
+ },
+ {
+  "id": "en-b2-u9-test",
+  "lang": "en",
+  "level": "B2",
+  "unit": 9,
+  "unit_title": "Education and learning",
+  "order": 4,
+  "title": "Unit 8 review test: Education and learning",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة التاسعة: كلمات التعليم والبحث، وقواعد الوحدة (past perfect continuous، أفعال النقل admit/deny/suggest/claim، والاسمية nominalisation). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "essay",
+    "ipa": "/ˈeseɪ/",
+    "pron": "إسَي",
+    "pos": "noun",
+    "ar": "مقال",
+    "ex": "The essay must be a thousand words.",
+    "ex_ar": "المقال لازم يكون ألف كلمة.",
+    "use": "essay = مقال قصير لأغراض دراسية.",
+    "ex2": "He wrote the essay in two hours.",
+    "ex2_ar": "هو كتب المقال في ساعتين.",
+    "rel": "composition (إنشاء) · paper (ورقة)"
+   },
+   {
+    "w": "internship",
+    "ipa": "/ˈɪntɜːnʃɪp/",
+    "pron": "إنتِرنشِيب",
+    "pos": "noun",
+    "ar": "تدريب عملي",
+    "ex": "The internship lasts three months.",
+    "ex_ar": "التدريب العملي بيستمر تلات شهور.",
+    "use": "internship = تدريب عملي في شركة. intern = متدرب.",
+    "ex2": "She found an internship at a bank.",
+    "ex2_ar": "هي لقيت تدريب عملي في بنك.",
+    "rel": "placement (تدريب) · apprenticeship (تدريب مهني)"
+   },
+   {
+    "w": "mentor",
+    "ipa": "/ˈmentɔː/",
+    "pron": "مِنتُور",
+    "pos": "noun",
+    "ar": "مرشد / موجّه",
+    "ex": "A mentor can save you months of mistakes.",
+    "ex_ar": "المرشد ممكن يوفر عليك شهور من الأخطاء.",
+    "use": "mentor = شخص خبير بيرشد حد أقل خبرة.",
+    "ex2": "My mentor reads every draft.",
+    "ex2_ar": "المرشد بتاعي بيقرا كل مسودة.",
+    "rel": "adviser (مستشار) · coach (مدرب)"
+   },
+   {
+    "w": "measure",
+    "ipa": "/ˈmeʒə/",
+    "pron": "مِجَر",
+    "pos": "verb / noun",
+    "ar": "يقيس / مقياس",
+    "ex": "We measure progress every month.",
+    "ex_ar": "إحنا بنقيس التقدم كل شهر.",
+    "use": "measure = يقيس، أو إجراء. measurement = قياس.",
+    "ex2": "The study measured reading speed.",
+    "ex2_ar": "الدراسة قاست سرعة القراءة.",
+    "rel": "assess (يقيّم) · gauge (يقيس)"
+   },
+   {
+    "w": "apprenticeship",
+    "ipa": "/əˈprentɪʃɪp/",
+    "pron": "أبرِنتِشِيب",
+    "pos": "noun",
+    "ar": "تدريب مهني عند صنايعي",
+    "ex": "She started an apprenticeship with a carpenter.",
+    "ex_ar": "هي بدأت تدريب مهني عند نجار.",
+    "use": "apprenticeship = تتعلم مهنة وانت بتشتغل. apprentice = متدرب.",
+    "ex2": "The apprenticeship lasts three years.",
+    "ex2_ar": "التدريب المهني بيستمر تلات سنين.",
+    "rel": "training (تدريب) · internship (تدريب عملي)"
+   },
+   {
+    "w": "dataset",
+    "ipa": "/ˈdeɪtəset/",
+    "pron": "ديتَاسِت",
+    "pos": "noun",
+    "ar": "مجموعة بيانات",
+    "ex": "The dataset covers ten years of results.",
+    "ex_ar": "مجموعة البيانات بتغطي عشر سنين نتايج.",
+    "use": "dataset = مجموعة بيانات مرتبة للتحليل.",
+    "ex2": "They shared the dataset online.",
+    "ex2_ar": "نشروا مجموعة البيانات على النت.",
+    "rel": "data (بيانات) · records (سجلات)"
+   },
+   {
+    "w": "citation",
+    "ipa": "/saɪˈteɪʃn/",
+    "pron": "سايتيشَن",
+    "pos": "noun",
+    "ar": "اقتباس مرجعي / إشارة لمرجع",
+    "ex": "Every claim needs a citation.",
+    "ex_ar": "كل ادعاء محتاج مرجع.",
+    "use": "citation = ذكر المصدر في البحث. cite = يستشهد بـ.",
+    "ex2": "The citations are listed at the end.",
+    "ex2_ar": "المراجع مكتوبة في الآخر.",
+    "rel": "reference (مرجع) · quote (اقتباس)"
+   },
+   {
+    "w": "graduation",
+    "ipa": "/ˌɡrædʒuˈeɪʃn/",
+    "pron": "جرادجوُيِيشَن",
+    "pos": "noun",
+    "ar": "تخرج",
+    "ex": "The graduation ceremony is in June.",
+    "ex_ar": "حفل التخرج في يونيو.",
+    "use": "graduation = التخرج. graduate = يتخرج.",
+    "ex2": "Her family came for the graduation.",
+    "ex2_ar": "عيلتها جت للتخرج.",
+    "rel": "completion (إتمام) · ceremony (حفل)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 9 review",
+   "ar": "مراجعة قواعد الوحدة: past perfect continuous، أفعال النقل، والاسمية في الكتابة الأكاديمية.",
+   "examples": [
+    [
+     "He had been revising for weeks before the exam.",
+     "هو كان بيراجع لأسابيع قبل الامتحان."
+    ],
+    [
+     "They suggested testing a bigger sample.",
+     "هما اقترحوا تجربة عينة أكبر."
+    ],
+    [
+     "The analysis of the data took three weeks.",
+     "تحليل البيانات أخد تلات أسابيع."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The assessment of the seminar is next Monday.",
+    "ar": "تقييم الحلقة الدراسية الاثنين الجاي."
+   },
+   {
+    "spk": "B",
+    "text": "I had been preparing the outline for two weeks.",
+    "ar": "كنت بجهز المخطط لمدة أسبوعين."
+   },
+   {
+    "spk": "A",
+    "text": "Good. The tutor suggested summarising each lecture.",
+    "ar": "كويس. المدرّس اقترح تلخيص كل محاضرة."
+   },
+   {
+    "spk": "B",
+    "text": "Is attendance at the workshop compulsory?",
+    "ar": "الحضور في الورشة إجباري؟"
+   },
+   {
+    "spk": "A",
+    "text": "Optional, but the feedback helps your grade.",
+    "ar": "اختياري، بس الملاحظات بتساعد درجتك."
+   },
+   {
+    "spk": "B",
+    "text": "I denied copying anything, and the reviewer agreed.",
+    "ar": "أنا أنكرت إني نسخت أي حاجة، والمراجع وافق."
+   },
+   {
+    "spk": "A",
+    "text": "Then the improvement in your progress is clear.",
+    "ar": "يبقى التحسن في تقدمك واضح."
+   },
+   {
+    "spk": "B",
+    "text": "After graduation I want an internship, then a thesis.",
+    "ar": "بعد التخرج عايز تدريب عملي، وبعدها أطروحة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "He ___ been revising for weeks before the exam.",
+    "options": [
+     "had",
+     "has",
+     "have",
+     "having"
+    ],
+    "answer": 0,
+    "why": "had been + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "She had been ___ at the faculty for ten years.",
+    "options": [
+     "teaching",
+     "teach",
+     "taught",
+     "teaches"
+    ],
+    "answer": 0,
+    "why": "been + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "He admitted ___ the paragraph without a citation.",
+    "options": [
+     "copying",
+     "to copy",
+     "copy",
+     "copied"
+    ],
+    "answer": 0,
+    "why": "admit + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "They suggested ___ a bigger sample.",
+    "options": [
+     "testing",
+     "to test",
+     "test",
+     "tested"
+    ],
+    "answer": 0,
+    "why": "suggest + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "The ___ of the data took three weeks.",
+    "options": [
+     "analysis",
+     "analyse",
+     "analysing",
+     "analysed"
+    ],
+    "answer": 0,
+    "why": "analysis = اسم."
+   },
+   {
+    "type": "mcq",
+    "q": "His ___ surprised the whole faculty.",
+    "options": [
+     "decision",
+     "decide",
+     "deciding",
+     "decided"
+    ],
+    "answer": 0,
+    "why": "decision = اسم."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"essay\" mean?",
+    "options": [
+     "حلقة دراسية / ندوة",
+     "محاضرة",
+     "منهج دراسي",
+     "مقال"
+    ],
+    "answer": 3,
+    "why": "essay = مقال"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"internship\" mean?",
+    "options": [
+     "تدريب عملي",
+     "رسوم دراسية / تعليم",
+     "منحة دراسية",
+     "تسجيل / التحاق"
+    ],
+    "answer": 0,
+    "why": "internship = تدريب عملي"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ can save you months of mistakes.",
+    "answers": [
+     "mentor"
+    ],
+    "why": "الكلمة المناسبة هنا: mentor (مرشد / موجّه)"
+   },
+   {
+    "type": "fill",
+    "q": "We ___ progress every month.",
+    "answers": [
+     "measure"
+    ],
+    "why": "الكلمة المناسبة هنا: measure (يقيس / مقياس)"
+   },
+   {
+    "type": "fill",
+    "q": "She started an ___ with a carpenter.",
+    "answers": [
+     "apprenticeship"
+    ],
+    "why": "الكلمة المناسبة هنا: apprenticeship (تدريب مهني عند صنايعي)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ covers ten years of results.",
+    "answers": [
+     "dataset"
+    ],
+    "why": "الكلمة المناسبة هنا: dataset (مجموعة بيانات)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"citation\" mean?",
+    "options": [
+     "خريج / يتخرج",
+     "اقتباس مرجعي / إشارة لمرجع",
+     "خطة المادة الدراسية",
+     "تقييم"
+    ],
+    "answer": 1,
+    "why": "citation = اقتباس مرجعي / إشارة لمرجع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"graduation\" mean?",
+    "options": [
+     "حرم جامعي",
+     "كلية / هيئة تدريس",
+     "مدرّس خصوصي / يدرّس",
+     "تخرج"
+    ],
+    "answer": 3,
+    "why": "graduation = تخرج"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ must be a thousand words.",
+    "answers": [
+     "essay"
+    ],
+    "why": "الكلمة المناسبة هنا: essay (مقال)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ lasts three months.",
+    "answers": [
+     "internship"
+    ],
+    "why": "الكلمة المناسبة هنا: internship (تدريب عملي)"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ can save you months of mistakes.",
+    "answers": [
+     "mentor"
+    ],
+    "why": "الكلمة المناسبة هنا: mentor (مرشد / موجّه)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"essay\" mean?",
+    "options": [
+     "مقال",
+     "حرم جامعي",
+     "مدرّس خصوصي / يدرّس",
+     "كلية / هيئة تدريس"
+    ],
+    "answer": 0,
+    "why": "essay = مقال"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"internship\" mean?",
+    "options": [
+     "مراجعة",
+     "تدريب عملي",
+     "واجب / تكليف",
+     "فصل دراسي"
+    ],
+    "answer": 1,
+    "why": "internship = تدريب عملي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"mentor\" mean?",
+    "options": [
+     "مهني / حرفي",
+     "امتياز / تمييز",
+     "مرشد / موجّه",
+     "معرفة القراءة والكتابة"
+    ],
+    "answer": 2,
+    "why": "mentor = مرشد / موجّه"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"measure\" mean?",
+    "options": [
+     "يقيس / مقياس",
+     "بحث",
+     "فرضية",
+     "حضور"
+    ],
+    "answer": 0,
+    "why": "measure = يقيس / مقياس"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"apprenticeship\" mean?",
+    "options": [
+     "تدريب مهني عند صنايعي",
+     "استبيان",
+     "نتيجة بحثية",
+     "منهجية"
+    ],
+    "answer": 0,
+    "why": "apprenticeship = تدريب مهني عند صنايعي"
+   }
+  ],
+  "rev": 2026120151
  }
 ]
