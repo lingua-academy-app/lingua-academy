@@ -1,0 +1,550 @@
+{
+ "id": "en-b2-u6-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 6,
+ "unit_title": "Industry and public life",
+ "order": 2,
+ "title": "Products, health and official processes: hedging",
+ "goal": "Talk about products, health and official processes, and soften claims with tend to, may well, arguably and appear to.",
+ "explain_ar": "الدرس ده بيكمل وحدة الصناعة والحياة العامة. هنتعلم كلمات عن المنتجات والصحة والإجراءات الرسمية زي approved, submitted, registered, specified, resolution. وفي القواعد هنتعلم الـ hedging: إزاي تقول رأي أو معلومة بحذر بدل ما تجزم، بـ tend to و may well و arguably و appear to. ده أسلوب مهم جدًا في التقارير والمقالات والكلام الرسمي، لأنك لما تجزم بزيادة بتضعف مصداقيتك. Examples: The results appear to support our plan. / Prices tend to rise before holidays. هتلاقي كمان محادثة قصيرة عن حجز وموافقات، وتمارين على الكلمات والقواعد.",
+ "vocab": [
+  {
+   "w": "protein",
+   "ipa": "/ˈprəʊtiːn/",
+   "pron": "بروتين",
+   "pos": "noun",
+   "ar": "بروتين",
+   "ex": "Athletes need protein after training.",
+   "ex_ar": "الرياضيين محتاجين بروتين بعد التمرين.",
+   "use": "protein = بروتين، زي اللي في اللحمة والبيض واللبن.",
+   "ex2": "Beans are a cheap source of protein.",
+   "ex2_ar": "الفاصوليا مصدر رخيص للبروتين.",
+   "rel": "nutrition (تغذية) · diet (نظام غذائي)"
+  },
+  {
+   "w": "cancer",
+   "ipa": "/ˈkænsə/",
+   "pron": "كانسَر",
+   "pos": "noun",
+   "ar": "سرطان",
+   "ex": "Smoking increases the risk of cancer.",
+   "ex_ar": "التدخين بيزود خطر السرطان.",
+   "use": "cancer = سرطان. بنقول lung cancer = سرطان الرئة.",
+   "ex2": "She recovered from cancer last year.",
+   "ex2_ar": "هي خفت من السرطان السنة اللي فاتت.",
+   "rel": "tumour (ورم) · illness (مرض)"
+  },
+  {
+   "w": "mature",
+   "ipa": "/məˈtʃʊə/",
+   "pron": "مَتشُوَر",
+   "pos": "adjective / verb",
+   "ar": "ناضج / ينضج",
+   "ex": "He is very mature for his age.",
+   "ex_ar": "هو ناضج جدًا بالنسبة لسنه.",
+   "use": "mature = ناضج، أو ينضج (للفواكه والجبن كمان).",
+   "ex2": "The plan is not mature enough yet.",
+   "ex2_ar": "الخطة لسه مش ناضجة كفاية.",
+   "rel": "adult (بالغ) · sensible (عاقل)",
+   "ant": "childish (طفولي)"
+  },
+  {
+   "w": "additional",
+   "ipa": "/əˈdɪʃənl/",
+   "pron": "أدِيشَنَل",
+   "pos": "adjective",
+   "ar": "إضافي",
+   "ex": "We need additional staff in summer.",
+   "ex_ar": "محتاجين موظفين إضافيين في الصيف.",
+   "use": "additional = إضافي، زي extra بس أكتر رسمية.",
+   "ex2": "There is an additional charge for delivery.",
+   "ex2_ar": "في رسوم إضافية للتوصيل.",
+   "rel": "extra (زيادة) · further (إضافي)",
+   "ant": "basic (أساسي)"
+  },
+  {
+   "w": "limited",
+   "ipa": "/ˈlɪmɪtɪd/",
+   "pron": "لِيمِتِد",
+   "pos": "adjective",
+   "ar": "محدود",
+   "ex": "Seats are limited, so book early.",
+   "ex_ar": "الأماكن محدودة، فاحجز بدري.",
+   "use": "limited = محدود. limited company = شركة مساهمة محدودة.",
+   "ex2": "My free time is very limited this month.",
+   "ex2_ar": "وقت فراغي محدود جدًا الشهر ده.",
+   "rel": "restricted (مقيّد) · small (صغير)",
+   "ant": "unlimited (غير محدود)"
+  },
+  {
+   "w": "means",
+   "ipa": "/miːnz/",
+   "pron": "مينز",
+   "pos": "noun",
+   "ar": "وسيلة / وسائل",
+   "ex": "Public transport is the cheapest means of travel.",
+   "ex_ar": "المواصلات العامة أرخص وسيلة للسفر.",
+   "use": "means = وسيلة (جمعها برضه means). means of payment = وسيلة دفع.",
+   "ex2": "The family has limited means.",
+   "ex2_ar": "موارد العيلة محدودة.",
+   "rel": "method (طريقة) · way (طريقة)"
+  },
+  {
+   "w": "electronics",
+   "ipa": "/ɪlekˈtrɒnɪks/",
+   "pron": "إلِكترُونِكس",
+   "pos": "noun",
+   "ar": "إلكترونيات",
+   "ex": "The shop sells cheap electronics.",
+   "ex_ar": "المحل بيبيع إلكترونيات رخيصة.",
+   "use": "electronics = إلكترونيات، ودايمًا جمع.",
+   "ex2": "Electronics must be switched off during take-off.",
+   "ex2_ar": "الأجهزة الإلكترونية لازم تتقفل وقت الإقلاع.",
+   "rel": "devices (أجهزة) · technology (تكنولوجيا)"
+  },
+  {
+   "w": "cable",
+   "ipa": "/ˈkeɪbl/",
+   "pron": "كِيبَل",
+   "pos": "noun",
+   "ar": "كابل / سلك",
+   "ex": "The cable is too short for this socket.",
+   "ex_ar": "الكابل قصير أوي على المقبس ده.",
+   "use": "cable = كابل أو سلك. cable TV = تلفزيون كابل.",
+   "ex2": "They laid a new cable under the road.",
+   "ex2_ar": "مدّوا كابل جديد تحت الطريق.",
+   "rel": "wire (سلك) · connection (وصلة)"
+  },
+  {
+   "w": "resolution",
+   "ipa": "/ˌrezəˈluːʃn/",
+   "pron": "رِيزَلُوشَن",
+   "pos": "noun",
+   "ar": "دقة / قرار",
+   "ex": "The photo has a very high resolution.",
+   "ex_ar": "الصورة دقتها عالية جدًا.",
+   "use": "resolution = دقة (للشاشة أو الصورة) أو قرار رسمي.",
+   "ex2": "The committee passed a resolution against the plan.",
+   "ex2_ar": "اللجنة عدّت قرار ضد الخطة.",
+   "rel": "decision (قرار) · quality (جودة)"
+  },
+  {
+   "w": "secure",
+   "ipa": "/sɪˈkjʊə/",
+   "pron": "سِيكيُور",
+   "pos": "adjective / verb",
+   "ar": "آمن / يأمّن",
+   "ex": "The website is secure for payments.",
+   "ex_ar": "الموقع آمن للدفع.",
+   "use": "secure = آمن، أو يأمّن/يضمن حاجة.",
+   "ex2": "She secured a place on the course.",
+   "ex2_ar": "هي ضمنت مكان في الكورس.",
+   "rel": "safe (آمن) · protected (محمي)",
+   "ant": "unsafe (غير آمن)"
+  },
+  {
+   "w": "otherwise",
+   "ipa": "/ˈʌðəwaɪz/",
+   "pron": "أَذَروايز",
+   "pos": "adverb",
+   "ar": "وإلا / غير كده",
+   "ex": "Leave now, otherwise you will be late.",
+   "ex_ar": "امشي دلوقتي، وإلا هتتأخر.",
+   "use": "otherwise = وإلا، أو «غير كده» لما نتكلم عن صفة تانية.",
+   "ex2": "He is a little quiet, but otherwise fine.",
+   "ex2_ar": "هو هادي شوية، لكن غير كده تمام.",
+   "rel": "or else (وإلا) · differently (بشكل مختلف)"
+  },
+  {
+   "w": "beyond",
+   "ipa": "/bɪˈjɒnd/",
+   "pron": "بِيوند",
+   "pos": "preposition",
+   "ar": "بعد / خارج نطاق",
+   "ex": "The village is beyond those hills.",
+   "ex_ar": "القرية بعد التلال دي.",
+   "use": "beyond = بعد (مكان) أو خارج حدود حاجة. beyond doubt = بلا شك.",
+   "ex2": "The cost is beyond what we planned.",
+   "ex2_ar": "التكلفة أكتر من اللي خططنا له.",
+   "rel": "past (بعد) · outside (خارج)"
+  },
+  {
+   "w": "fully",
+   "ipa": "/ˈfʊli/",
+   "pron": "فُولي",
+   "pos": "adverb",
+   "ar": "بالكامل",
+   "ex": "The system is not fully ready.",
+   "ex_ar": "النظام مش جاهز بالكامل.",
+   "use": "fully = بالكامل، تمامًا.",
+   "ex2": "I fully agree with you.",
+   "ex2_ar": "أنا موافق معاك تمامًا.",
+   "rel": "completely (تمامًا) · totally (كليًا)",
+   "ant": "partly (جزئيًا)"
+  },
+  {
+   "w": "unknown",
+   "ipa": "/ʌnˈnəʊn/",
+   "pron": "أنوُن",
+   "pos": "adjective",
+   "ar": "غير معروف",
+   "ex": "The cause of the fire is still unknown.",
+   "ex_ar": "سبب الحريق لسه غير معروف.",
+   "use": "unknown = غير معروف. the unknown = المجهول.",
+   "ex2": "An unknown number called me twice.",
+   "ex2_ar": "رقم غير معروف كلمني مرتين.",
+   "rel": "unclear (غير واضح) · mysterious (غامض)",
+   "ant": "known (معروف)"
+  },
+  {
+   "w": "specified",
+   "ipa": "/ˈspesɪfaɪd/",
+   "pron": "سبِيسِفايد",
+   "pos": "adjective",
+   "ar": "محدد / مذكور",
+   "ex": "Use the tools specified in the manual.",
+   "ex_ar": "استخدم الأدوات المذكورة في الدليل.",
+   "use": "specified = محدد أو مذكور بالتفصيل. الفعل specify = يحدد.",
+   "ex2": "Deliver it to the address specified on the form.",
+   "ex2_ar": "وصّله للعنوان المحدد في الاستمارة.",
+   "rel": "stated (مذكور) · fixed (ثابت)",
+   "ant": "unspecified (غير محدد)"
+  },
+  {
+   "w": "proposed",
+   "ipa": "/prəˈpəʊzd/",
+   "pron": "برُوبوزد",
+   "pos": "adjective / verb",
+   "ar": "مقترح / اقترح",
+   "ex": "The proposed budget is too high.",
+   "ex_ar": "الميزانية المقترحة عالية أوي.",
+   "use": "proposed = مقترح، من الفعل propose = يقترح.",
+   "ex2": "They proposed a new meeting time.",
+   "ex2_ar": "اقترحوا ميعاد جديد للاجتماع.",
+   "rel": "suggested (مقترح) · planned (مخطط)"
+  },
+  {
+   "w": "approved",
+   "ipa": "/əˈpruːvd/",
+   "pron": "أبرُوفد",
+   "pos": "adjective / verb",
+   "ar": "معتمد / وافق على",
+   "ex": "The approved plan starts in June.",
+   "ex_ar": "الخطة المعتمدة بتبدأ في يونيو.",
+   "use": "approved = معتمد. approve of = يوافق على.",
+   "ex2": "The manager approved the request.",
+   "ex2_ar": "المدير وافق على الطلب.",
+   "rel": "accepted (مقبول) · confirmed (مؤكد)",
+   "ant": "rejected (مرفوض)"
+  },
+  {
+   "w": "submitted",
+   "ipa": "/səbˈmɪtɪd/",
+   "pron": "سَابمِتِد",
+   "pos": "verb / adjective",
+   "ar": "قدّم / مقدم",
+   "ex": "She submitted the form on time.",
+   "ex_ar": "هي قدمت الاستمارة في الميعاد.",
+   "use": "submitted = قدّم ورق أو طلب. submit = يقدم.",
+   "ex2": "All submitted applications are checked twice.",
+   "ex2_ar": "كل الطلبات المقدمة بتتراجع مرتين.",
+   "rel": "handed in (سلّم) · sent (أرسل)"
+  },
+  {
+   "w": "registered",
+   "ipa": "/ˈredʒɪstəd/",
+   "pron": "رِيجِستَرد",
+   "pos": "adjective / verb",
+   "ar": "مسجل / سجّل",
+   "ex": "Only registered users can post comments.",
+   "ex_ar": "المستخدمين المسجلين بس اللي يقدروا يكتبوا تعليقات.",
+   "use": "registered = مسجل. register = يسجل.",
+   "ex2": "I registered for the exam last week.",
+   "ex2_ar": "سجلت في الامتحان الأسبوع اللي فات.",
+   "rel": "signed up (سجل) · enrolled (التحق)"
+  },
+  {
+   "w": "sponsored",
+   "ipa": "/ˈspɒnsəd/",
+   "pron": "سبونسَرد",
+   "pos": "adjective / verb",
+   "ar": "مدعوم / رعى",
+   "ex": "The event is sponsored by a local bank.",
+   "ex_ar": "الحدث مدعوم من بنك محلي.",
+   "use": "sponsored = مدعوم ماليًا من راعي. sponsor = يرعى أو راعي.",
+   "ex2": "A company sponsored her training.",
+   "ex2_ar": "شركة رعت تدريبها.",
+   "rel": "funded (ممول) · backed (مدعوم)"
+  }
+ ],
+ "grammar": {
+  "title": "Hedging: tend to, may well, arguably, appear to",
+  "ar": "الـ hedging معناها إنك تقول رأي أو معلومة بحذر بدل ما تجزم. tend to = غالبًا أو بيميل لـ (Prices tend to rise). may well = ممكن جدًا (It may well be true). arguably = من الممكن القول إن، وده رأي قوي بس مش حقيقة مؤكدة (Arguably, this is the best solution). appear to / seem to = يبدو إن (The company appears to be growing). بنستخدمها كتير في المقالات والتقارير والكلام الرسمي.",
+  "examples": [
+   [
+    "Prices tend to rise before holidays.",
+    "الأسعار غالبًا بتزيد قبل الأعياد."
+   ],
+   [
+    "The delay may well be caused by the storm.",
+    "التأخير ممكن جدًا يكون سببه العاصفة."
+   ],
+   [
+    "Arguably, this is the safest means of payment.",
+    "من الممكن القول إن دي أأمن وسيلة دفع."
+   ],
+   [
+    "The results appear to support our plan.",
+    "يبدو إن النتايج بتدعم خطتنا."
+   ],
+   [
+    "Consumers tend to trust approved products.",
+    "المستهلكين غالبًا بيثقوا في المنتجات المعتمدة."
+   ],
+   [
+    "The data may well be incomplete.",
+    "البيانات ممكن جدًا تكون ناقصة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Prices tends to rise.",
+    "Prices tend to rise.",
+    "مع الجمع بنقول tend مش tends."
+   ],
+   [
+    "It may well be true, arguably it is true for sure.",
+    "It may well be true.",
+    "arguably رأي، مش تأكيد."
+   ],
+   [
+    "The company appear to be growing.",
+    "The company appears to be growing.",
+    "مع المفرد الغائب بنزود s: appears."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The proposed budget looks too high to me.",
+   "ar": "الميزانية المقترحة شكلها عالية أوي بالنسبة لي."
+  },
+  {
+   "spk": "B",
+   "text": "Arguably, yes, but the additional costs are justified.",
+   "ar": "من الممكن القول إن ده صح، بس التكاليف الإضافية مبررة."
+  },
+  {
+   "spk": "A",
+   "text": "Seats at the launch are limited, so we should register now.",
+   "ar": "الأماكن في الإطلاق محدودة، فلازم نسجل دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "I have already submitted our names, and the manager approved them.",
+   "ar": "أنا قدمت أسماءنا خلاص، والمدير وافق عليها."
+  },
+  {
+   "spk": "A",
+   "text": "Is the booking page secure? I do not want to pay on an unknown site.",
+   "ar": "صفحة الحجز آمنة؟ مش عايز أدفع على موقع غير معروف."
+  },
+  {
+   "spk": "B",
+   "text": "It appears to be secure, and the resolution of the screen is clear enough to check.",
+   "ar": "يبدو إنها آمنة، ودقة الشاشة واضحة كفاية للمراجعة."
+  },
+  {
+   "spk": "A",
+   "text": "Good. Otherwise we can use the cable and pay at the office.",
+   "ar": "كويس. وإلا نقدر نستخدم الكابل وندفع في المكتب."
+  },
+  {
+   "spk": "B",
+   "text": "That works. The office is just beyond the electronics shop.",
+   "ar": "ده ينفع. المكتب بعد محل الإلكترونيات على طول."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Prices ___ to rise in winter.",
+   "options": [
+    "tend",
+    "tends",
+    "tending",
+    "tended"
+   ],
+   "answer": 0,
+   "why": "بعد فاعل جمع بنقول tend to."
+  },
+  {
+   "type": "mcq",
+   "q": "The delay ___ well be caused by the storm.",
+   "options": [
+    "may",
+    "can",
+    "must",
+    "should"
+   ],
+   "answer": 0,
+   "why": "may well = ممكن جدًا."
+  },
+  {
+   "type": "mcq",
+   "q": "The company ___ to be losing customers.",
+   "options": [
+    "appears",
+    "appear",
+    "appearing",
+    "appeared to"
+   ],
+   "answer": 0,
+   "why": "appear to + مصدر، ومع المفرد appears."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a way of doing or achieving something\"?",
+   "options": [
+    "means",
+    "cable",
+    "resolution",
+    "electronics"
+   ],
+   "answer": 0,
+   "why": "means = وسيلة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"completely\"?",
+   "options": [
+    "fully",
+    "otherwise",
+    "beyond",
+    "limited"
+   ],
+   "answer": 0,
+   "why": "fully = بالكامل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"approved\" mean?",
+   "options": [
+    "مدعوم / رعى",
+    "معتمد / وافق على",
+    "مسجل / سجّل",
+    "قدّم / مقدم"
+   ],
+   "answer": 1,
+   "why": "approved = معتمد / وافق على"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"unknown\" mean?",
+   "options": [
+    "آمن / يأمّن",
+    "ناضج / ينضج",
+    "إضافي",
+    "غير معروف"
+   ],
+   "answer": 3,
+   "why": "unknown = غير معروف"
+  },
+  {
+   "type": "fill",
+   "q": "Seats are ___, so book early.",
+   "answers": [
+    "limited"
+   ],
+   "why": "الكلمة المناسبة هنا: limited (محدود)"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ the form on time.",
+   "answers": [
+    "submitted"
+   ],
+   "why": "الكلمة المناسبة هنا: submitted (قدّم / مقدم)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ plan starts in June.",
+   "answers": [
+    "approved"
+   ],
+   "why": "الكلمة المناسبة هنا: approved (معتمد / وافق على)"
+  },
+  {
+   "type": "fill",
+   "q": "Leave now, ___ you will be late.",
+   "answers": [
+    "otherwise"
+   ],
+   "why": "الكلمة المناسبة هنا: otherwise (وإلا / غير كده)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"resolution\" mean?",
+   "options": [
+    "دقة / قرار",
+    "كابل / سلك",
+    "سرطان",
+    "بروتين"
+   ],
+   "answer": 0,
+   "why": "resolution = دقة / قرار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"specified\" mean?",
+   "options": [
+    "محدد / مذكور",
+    "مقترح / اقترح",
+    "بعد / خارج نطاق",
+    "ناضج / ينضج"
+   ],
+   "answer": 0,
+   "why": "specified = محدد / مذكور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sponsored\" mean?",
+   "options": [
+    "مدعوم / رعى",
+    "بالكامل",
+    "مسجل / سجّل",
+    "غير معروف"
+   ],
+   "answer": 0,
+   "why": "sponsored = مدعوم / رعى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"additional\" mean?",
+   "options": [
+    "إضافي",
+    "آمن / يأمّن",
+    "إلكترونيات",
+    "وسيلة / وسائل"
+   ],
+   "answer": 0,
+   "why": "additional = إضافي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"proposed\" mean?",
+   "options": [
+    "مقترح / اقترح",
+    "قدّم / مقدم",
+    "سرطان",
+    "معتمد / وافق على"
+   ],
+   "answer": 0,
+   "why": "proposed = مقترح / اقترح"
+  }
+ ]
+}
