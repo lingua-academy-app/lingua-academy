@@ -1,0 +1,540 @@
+{
+ "id": "en-a2-u10-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 10,
+ "unit_title": "Plans, Predictions and Weather",
+ "order": 1,
+ "title": "It will probably rain: weather and predictions",
+ "goal": "Describe the weather and say how sure you are about tomorrow with will and probably.",
+ "explain_ar": "لما نتوقع حاجة في المستقبل بنستخدم will + فعل، وبنحط كلمة بتوضح درجة التأكد: definitely (بالتأكيد) أقوى من probably (على الأرجح). It will definitely rain tonight / It will probably be hot tomorrow. والنفي won't. مع الطقس بنقول It will be + صفة (It will be cold) أو It will rain (فعل). وكلمات الطقس: humid (رطب)، breeze (نسيم)، chilly (برد خفيف)، freezing (برد قارص)، mild (معتدل)، drizzle (رشة مطر)، hail (برد متجمد)، lightning (برق)، flood (فيضان)، heatwave (موجة حر)، frost (صقيع)، mist (شبورة)، climate (مناخ)، drought (جفاف)، thermometer (ترمومتر)، rainfall (كمية المطر)، alert (تنبيه)، sudden (مفاجئ)، expected (متوقع)، unusual (غير عادي).",
+ "vocab": [
+  {
+   "w": "humid",
+   "ipa": "/ˈhjuːmɪd/",
+   "ar": "رطب (جو)",
+   "pron": "هيومِد",
+   "pos": "adjective",
+   "ex": "It is very humid today, so I am drinking a lot of water.",
+   "ex_ar": "الجو رطب جداً النهاردة، فبشرب ميه كتير.",
+   "rel": "dry (ناشف) · damp (رطب خفيف)",
+   "use": "humid weather. الاسم humidity."
+  },
+  {
+   "w": "breeze",
+   "ipa": "/briːz/",
+   "ar": "نسيم",
+   "pron": "بريز",
+   "pos": "noun",
+   "ex": "There was a cool breeze from the sea.",
+   "ex_ar": "كان في نسيم بارد من البحر.",
+   "rel": "wind (ريح) · still (ساكن)",
+   "use": "a light / cool breeze. الجمع breezes."
+  },
+  {
+   "w": "chilly",
+   "ipa": "/ˈtʃɪli/",
+   "ar": "برد خفيف",
+   "pron": "تشيلي",
+   "pos": "adjective",
+   "ex": "It gets chilly in the evening in October.",
+   "ex_ar": "الجو ببرد شوية بالليل في أكتوبر.",
+   "rel": "warm (دافي) · freezing (قارص)",
+   "use": "feel chilly. أخف من cold."
+  },
+  {
+   "w": "freezing",
+   "ipa": "/ˈfriːzɪŋ/",
+   "ar": "برد قارص",
+   "pron": "فريزينج",
+   "pos": "adjective",
+   "ex": "It was freezing at the bus stop this morning.",
+   "ex_ar": "كان برد قارص في موقف الباص الصبح.",
+   "rel": "hot (حر) · chilly (برد خفيف)",
+   "use": "It's freezing! للمبالغة في البرد."
+  },
+  {
+   "w": "mild",
+   "ipa": "/maɪld/",
+   "ar": "معتدل (جو)",
+   "pron": "مايلد",
+   "pos": "adjective",
+   "ex": "Winter here is mild, so we don't need heavy coats.",
+   "ex_ar": "الشتا هنا معتدل، فمش محتاجين جواكت تقيلة.",
+   "rel": "harsh (قاسي) · extreme (متطرف)",
+   "use": "mild weather / a mild winter."
+  },
+  {
+   "w": "drizzle",
+   "ipa": "/ˈdrɪzl/",
+   "ar": "رشة مطر خفيفة",
+   "pron": "دريزِل",
+   "pos": "noun / verb",
+   "ex": "There was a light drizzle all morning.",
+   "ex_ar": "كان في رشة مطر خفيفة طول الصبح.",
+   "rel": "pour (تسقط بغزارة) · downpour (مطر غزير)",
+   "use": "light drizzle. الفعل drizzle."
+  },
+  {
+   "w": "hail",
+   "ipa": "/heɪl/",
+   "ar": "برد (مطر متجمد)",
+   "pron": "هيل",
+   "pos": "noun",
+   "ex": "The hail broke a window in our building.",
+   "ex_ar": "البرد كسر شباك في عمارتنا.",
+   "rel": "snow (تلج) · rain (مطر)",
+   "use": "غير معدود. hailstorm = عاصفة برد."
+  },
+  {
+   "w": "lightning",
+   "ipa": "/ˈlaɪtnɪŋ/",
+   "ar": "برق",
+   "pron": "لايتنينج",
+   "pos": "noun",
+   "ex": "We saw lightning far away, then heard thunder.",
+   "ex_ar": "شفنا برق بعيد، وبعدها سمعنا رعد.",
+   "rel": "thunder (رعد) · storm (عاصفة)",
+   "use": "غير معدود. a flash of lightning."
+  },
+  {
+   "w": "flood",
+   "ipa": "/flʌd/",
+   "ar": "فيضان",
+   "pron": "فلود",
+   "pos": "noun / verb",
+   "ex": "The heavy rain caused a flood in the street.",
+   "ex_ar": "المطر الغزير عمل فيضان في الشارع.",
+   "rel": "drought (جفاف) · dry (ناشف)",
+   "use": "الجمع floods. الفعل flood = يغرق."
+  },
+  {
+   "w": "heatwave",
+   "ipa": "/ˈhiːtweɪv/",
+   "ar": "موجة حر",
+   "pron": "هيت ويف",
+   "pos": "noun",
+   "ex": "A heatwave is expected next week.",
+   "ex_ar": "موجة حر متوقعة الأسبوع الجاي.",
+   "rel": "cold spell (موجة برد) · mild (معتدل)",
+   "use": "الجمع heatwaves."
+  },
+  {
+   "w": "frost",
+   "ipa": "/frɒst/",
+   "ar": "صقيع",
+   "pron": "فروست",
+   "pos": "noun",
+   "ex": "There was frost on the car this morning.",
+   "ex_ar": "كان في صقيع على العربية الصبح.",
+   "rel": "ice (تلج) · heat (حر)",
+   "use": "غير معدود. a frosty morning."
+  },
+  {
+   "w": "mist",
+   "ipa": "/mɪst/",
+   "ar": "شبورة خفيفة",
+   "pron": "ميست",
+   "pos": "noun",
+   "ex": "There is mist over the fields early in the morning.",
+   "ex_ar": "في شبورة على الحقول بدري الصبح.",
+   "rel": "fog (شبورة كثيفة) · clear (صافي)",
+   "use": "غير معدود. misty = فيه شبورة."
+  },
+  {
+   "w": "climate",
+   "ipa": "/ˈklaɪmət/",
+   "ar": "مناخ",
+   "pron": "كلايمِت",
+   "pos": "noun",
+   "ex": "Egypt has a hot and dry climate.",
+   "ex_ar": "مصر عندها مناخ حر وناشف.",
+   "rel": "weather (الطقس اليوم) · season (فصل)",
+   "use": "الجمع climates. climate change."
+  },
+  {
+   "w": "drought",
+   "ipa": "/draʊt/",
+   "ar": "جفاف",
+   "pron": "دراوت",
+   "pos": "noun",
+   "ex": "The drought lasted three years and the crops died.",
+   "ex_ar": "الجفاف استمر تلات سنين والمحاصيل ماتت.",
+   "rel": "flood (فيضان) · rain (مطر)",
+   "use": "الجمع droughts."
+  },
+  {
+   "w": "thermometer",
+   "ipa": "/θəˈmɒmɪtə/",
+   "ar": "ترمومتر",
+   "pron": "ثيرموميتَر",
+   "pos": "noun",
+   "ex": "The thermometer shows thirty-eight degrees.",
+   "ex_ar": "الترمومتر بيقول تمانية وتلاتين درجة.",
+   "rel": "temperature (درجة الحرارة) · degree (درجة)",
+   "use": "الجمع thermometers."
+  },
+  {
+   "w": "rainfall",
+   "ipa": "/ˈreɪnfɔːl/",
+   "ar": "كمية المطر",
+   "pron": "رين فول",
+   "pos": "noun",
+   "ex": "The rainfall this winter was higher than usual.",
+   "ex_ar": "كمية المطر الشتا دي كانت أعلى من العادي.",
+   "rel": "rain (مطر) · drought (جفاف)",
+   "use": "غير معدود. heavy rainfall."
+  },
+  {
+   "w": "probably",
+   "ipa": "/ˈprɒbəbli/",
+   "ar": "على الأرجح",
+   "pron": "پروبَبلي",
+   "pos": "adverb",
+   "ex": "It will probably rain in the afternoon.",
+   "ex_ar": "على الأرجح هتمطر بعد الضهر.",
+   "rel": "definitely (بالتأكيد) · unlikely (مستبعد)",
+   "use": "probably بعد will وقبل الفعل."
+  },
+  {
+   "w": "definitely",
+   "ipa": "/ˈdefɪnətli/",
+   "ar": "بالتأكيد",
+   "pron": "ديفينِتلي",
+   "pos": "adverb",
+   "ex": "Take an umbrella; it will definitely rain.",
+   "ex_ar": "خد شمسية؛ هتمطر بالتأكيد.",
+   "rel": "probably (على الأرجح) · maybe (يمكن)",
+   "use": "أقوى من probably."
+  },
+  {
+   "w": "possible",
+   "ipa": "/ˈpɒsəbl/",
+   "ar": "ممكن / محتمل",
+   "pron": "پوسِبِل",
+   "pos": "adjective",
+   "ex": "Snow is possible in the mountains tonight.",
+   "ex_ar": "التلج ممكن في الجبال النهاردة بالليل.",
+   "rel": "impossible (مستحيل) · certain (مؤكد)",
+   "use": "it is possible that + جملة."
+  },
+  {
+   "w": "certain",
+   "ipa": "/ˈsɜːtn/",
+   "ar": "مؤكد",
+   "pron": "سِرتِن",
+   "pos": "adjective",
+   "ex": "It is certain that the heat will continue.",
+   "ex_ar": "مؤكد إن الحر هيكمل.",
+   "rel": "unsure (مش متأكد) · possible (ممكن)",
+   "use": "it is certain that + جملة."
+  },
+  {
+   "w": "alert",
+   "ipa": "/əˈlɜːt/",
+   "ar": "تنبيه / إنذار",
+   "pron": "ألِرت",
+   "pos": "noun",
+   "ex": "The weather alert says to stay at home.",
+   "ex_ar": "إنذار الطقس بيقول اقعد في البيت.",
+   "rel": "warning (تحذير) · silence (سكوت)",
+   "use": "الجمع alerts. a weather alert."
+  },
+  {
+   "w": "sudden",
+   "ipa": "/ˈsʌdn/",
+   "ar": "مفاجئ",
+   "pron": "سَدِن",
+   "pos": "adjective",
+   "ex": "There was a sudden change in the weather.",
+   "ex_ar": "كان في تغير مفاجئ في الطقس.",
+   "rel": "expected (متوقع) · slow (بطيء)",
+   "use": "a sudden change / a sudden storm."
+  },
+  {
+   "w": "expected",
+   "ipa": "/ɪkˈspektɪd/",
+   "ar": "متوقع",
+   "pron": "إكسپيكتِد",
+   "pos": "adjective",
+   "ex": "Heavy rain is expected on Friday.",
+   "ex_ar": "مطر غزير متوقع يوم الجمعة.",
+   "rel": "unexpected (غير متوقع) · sure (مؤكد)",
+   "use": "be expected = متوقع. الفعل expect."
+  },
+  {
+   "w": "unusual",
+   "ipa": "/ʌnˈjuːʒuəl/",
+   "ar": "غير عادي",
+   "pron": "أنيوجوَل",
+   "pos": "adjective",
+   "ex": "It is unusual to have snow in Cairo.",
+   "ex_ar": "غير عادي إن التلج ينزل في القاهرة.",
+   "rel": "normal (عادي) · usual (معتاد)",
+   "use": "unusual weather. عكس usual."
+  }
+ ],
+ "grammar": {
+  "title": "Predictions: will + probably / definitely",
+  "ar": "للتوقع في المستقبل: will + فعل مجرد، و won't للنفي. وبنحط كلمة التأكيد بين will والفعل: It will probably rain. / It will definitely be cold. probably = على الأرجح (احتمال قوي)، definitely = بالتأكيد (شبه مؤكد). مع الطقس بنستخدم it: It will be hot. It won't be cold. ولما نتكلم عن إحساسنا: I will probably stay at home. مهم: بعد will بنحط الفعل المجرد دايماً، ومبنقولش will to rain.",
+  "examples": [
+   [
+    "It will probably rain this evening.",
+    "على الأرجح هتمطر المسا."
+   ],
+   [
+    "It will definitely be hot at the weekend.",
+    "هيبقى حر بالتأكيد في الويك إند."
+   ],
+   [
+    "It won't be cold tomorrow; the forecast says twenty-five degrees.",
+    "مش هيبرد بكرة؛ التوقعات بتقول خمسة وعشرين درجة."
+   ],
+   [
+    "We will probably stay at home because of the storm.",
+    "على الأرجح هنقعد في البيت بسبب العاصفة."
+   ],
+   [
+    "The heatwave will last three more days.",
+    "موجة الحر هتكمل تلات أيام كمان."
+   ],
+   [
+    "There will be heavy rain in the north.",
+    "هيبقى في مطر غزير في الشمال."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It will probably to rain.",
+    "It will probably rain.",
+    "بعد will بنحط الفعل المجرد بدون to."
+   ],
+   [
+    "It probably will rain? No: It will probably rain.",
+    "It will probably rain.",
+    "probably بتجي بعد will مش قبلها."
+   ],
+   [
+    "It will be hotly tomorrow.",
+    "It will be hot tomorrow.",
+    "بنستخدم الصفة مش الظرف مع be."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you seen the weather app today?",
+   "ar": "شفت تطبيق الطقس النهاردة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it will probably rain in the afternoon.",
+   "ar": "أيوه، على الأرجح هتمطر بعد الضهر."
+  },
+  {
+   "spk": "A",
+   "text": "And it is very humid now.",
+   "ar": "والجو رطب جداً دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "There is a weather alert for heavy rain tonight.",
+   "ar": "في إنذار طقس لمطر غزير النهاردة بالليل."
+  },
+  {
+   "spk": "A",
+   "text": "Will it flood near the market again?",
+   "ar": "هيحصل فيضان جنب السوق تاني؟"
+  },
+  {
+   "spk": "B",
+   "text": "It might. The rainfall last week was unusual.",
+   "ar": "يمكن. كمية المطر الأسبوع اللي فات كانت غير عادية."
+  },
+  {
+   "spk": "A",
+   "text": "I will definitely take the bus, not my bike.",
+   "ar": "هاخد الباص بالتأكيد، مش العجلة."
+  },
+  {
+   "spk": "B",
+   "text": "Good idea. It will be chilly after the rain too.",
+   "ar": "فكرة كويسة. هيبرد شوية بعد المطر كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It ___ probably rain tonight.",
+   "options": [
+    "will",
+    "wills",
+    "is will",
+    "will to"
+   ],
+   "answer": 0,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "Take a coat; it will ___ be cold.",
+   "options": [
+    "probably",
+    "probable",
+    "may be",
+    "perhaps to"
+   ],
+   "answer": 0,
+   "why": "probably بعد will."
+  },
+  {
+   "type": "mcq",
+   "q": "It won't ___ hot tomorrow.",
+   "options": [
+    "to be",
+    "be",
+    "being",
+    "is"
+   ],
+   "answer": 1,
+   "why": "بعد won't بنحط الفعل المجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: humid",
+   "options": [
+    "رطب",
+    "بارد",
+    "ممطر",
+    "جاف"
+   ],
+   "answer": 0,
+   "why": "humid = رطب."
+  },
+  {
+   "type": "tf",
+   "q": "'Definitely' is stronger than 'probably'.",
+   "answer": true,
+   "why": "بالتأكيد أقوى من على الأرجح."
+  },
+  {
+   "type": "tf",
+   "q": "We say 'It will probably to rain'.",
+   "answer": false,
+   "why": "بعد will الفعل المجرد بدون to."
+  },
+  {
+   "type": "fill",
+   "q": "There was a heavy ___ and the street was under water.",
+   "answers": [
+    "flood"
+   ],
+   "why": "flood = فيضان."
+  },
+  {
+   "type": "fill",
+   "q": "The ___ shows thirty-nine degrees today.",
+   "answers": [
+    "thermometer"
+   ],
+   "why": "thermometer = ترمومتر."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "it",
+    "probably",
+    "rain",
+    "tomorrow"
+   ],
+   "answer": "it will probably rain tomorrow",
+   "why": "will + probably + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "على الأرجح هيبقى حر بكرة.",
+   "answers": [
+    "It will probably be hot tomorrow",
+    "It will probably be hot tomorrow.",
+    "It'll probably be hot tomorrow"
+   ],
+   "why": "will + probably + be."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "There will be heavy rain in the north.",
+   "answers": [
+    "هيبقى في مطر غزير في الشمال",
+    "هيبقى في مطر غزير في الشمال.",
+    "هينزل مطر غزير في الشمال"
+   ],
+   "why": "There will be + اسم."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Snow is ___ in the mountains tonight.",
+   "options": [
+    "possible",
+    "possibly",
+    "probable to",
+    "maybe"
+   ],
+   "answer": 0,
+   "why": "possible صفة بعد is."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a long period with no rain?",
+   "options": [
+    "drought",
+    "flood",
+    "breeze",
+    "hail"
+   ],
+   "answer": 0,
+   "why": "drought = جفاف."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ says to stay at home today.",
+   "options": [
+    "weather alert",
+    "thermometer",
+    "breeze",
+    "frost"
+   ],
+   "answer": 0,
+   "why": "weather alert = إنذار طقس."
+  },
+  {
+   "type": "order",
+   "words": [
+    "definitely",
+    "it",
+    "will",
+    "be",
+    "cold"
+   ],
+   "answer": "it will definitely be cold",
+   "why": "will + definitely + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "It was ___ this morning: only five degrees.",
+   "options": [
+    "freezing",
+    "humid",
+    "mild",
+    "dry"
+   ],
+   "answer": 0,
+   "why": "freezing = برد قارص."
+  }
+ ]
+}

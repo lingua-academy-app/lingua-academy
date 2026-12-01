@@ -1,0 +1,423 @@
+{
+ "id": "en-a2-u10-test",
+ "lang": "en",
+ "level": "A2",
+ "unit": 10,
+ "unit_title": "Plans, Predictions and Weather",
+ "order": 4,
+ "title": "Unit 10 test: predictions, plans and weather",
+ "goal": "Check that you can talk about the weather, uncertain plans and quick decisions.",
+ "explain_ar": "اختبار الوحدة العاشرة. بيراجع: will / won't مع probably و definitely، و might / might not للاحتمال، و will للعروض والقرارات اللحظية، وكلمات الطقس والطوارئ. راجع الفرق: will = شبه مؤكد، might = يمكن.",
+ "vocab": [
+  {
+   "w": "humid",
+   "ipa": "/ˈhjuːmɪd/",
+   "ar": "رطب",
+   "pron": "هيومِد",
+   "pos": "adjective",
+   "ex": "It is so humid that I cannot sleep.",
+   "ex_ar": "الجو رطب لدرجة إني مش قادر أنام.",
+   "rel": "dry (ناشف) · damp (رطب خفيف)",
+   "use": "humid weather."
+  },
+  {
+   "w": "flood",
+   "ipa": "/flʌd/",
+   "ar": "فيضان",
+   "pron": "فلود",
+   "pos": "noun",
+   "ex": "The flood closed the main road for two days.",
+   "ex_ar": "الفيضان قفل الطريق الرئيسي يومين.",
+   "rel": "drought (جفاف) · dry (ناشف)",
+   "use": "الجمع floods."
+  },
+  {
+   "w": "drought",
+   "ipa": "/draʊt/",
+   "ar": "جفاف",
+   "pron": "دراوت",
+   "pos": "noun",
+   "ex": "Farmers lose money in a long drought.",
+   "ex_ar": "المزارعين بيخسروا في الجفاف الطويل.",
+   "rel": "flood (فيضان) · rain (مطر)",
+   "use": "الجمع droughts."
+  },
+  {
+   "w": "probably",
+   "ipa": "/ˈprɒbəbli/",
+   "ar": "على الأرجح",
+   "pron": "پروبَبلي",
+   "pos": "adverb",
+   "ex": "It will probably be windy tomorrow.",
+   "ex_ar": "على الأرجح هيبقى في هوا بكرة.",
+   "rel": "definitely (بالتأكيد) · unlikely (مستبعد)",
+   "use": "بعد will وقبل الفعل."
+  },
+  {
+   "w": "postpone",
+   "ipa": "/pəˈspəʊn/",
+   "ar": "يؤجل",
+   "pron": "پوسپون",
+   "pos": "verb",
+   "ex": "We postponed the picnic because of the heatwave.",
+   "ex_ar": "أجلنا الفسحة بسبب موجة الحر.",
+   "rel": "put off (يأجل) · bring forward (يقدّم)",
+   "use": "postpone + حاجة + until."
+  },
+  {
+   "w": "confirm",
+   "ipa": "/kənˈfɜːm/",
+   "ar": "يؤكد",
+   "pron": "كونفِرм",
+   "pos": "verb",
+   "ex": "Please confirm the booking before Friday.",
+   "ex_ar": "أكد الحجز قبل الجمعة لو سمحت.",
+   "rel": "cancel (يلغي) · doubt (يشك)",
+   "use": "confirm a booking."
+  },
+  {
+   "w": "power cut",
+   "ipa": "/ˈpaʊə kʌt/",
+   "ar": "قطع الكهربا",
+   "pron": "پاوَر كات",
+   "pos": "noun",
+   "ex": "The power cut lasted all evening.",
+   "ex_ar": "قطع الكهربا استمر طول المسا.",
+   "rel": "blackout (انقطاع شامل) · light (نور)",
+   "use": "الجمع power cuts."
+  },
+  {
+   "w": "helpline",
+   "ipa": "/ˈhelplaɪn/",
+   "ar": "خط مساعدة",
+   "pron": "هيلپ لاين",
+   "pos": "noun",
+   "ex": "The helpline answered in two minutes.",
+   "ex_ar": "خط المساعدة رد في دقيقتين.",
+   "rel": "hotline (مرادف) · emergency (طوارئ)",
+   "use": "call the helpline."
+  }
+ ],
+ "grammar": {
+  "title": "Unit 10 grammar review",
+  "ar": "ملخص الوحدة: will + فعل = توقع شبه مؤكد أو قرار لحظي أو وعد أو عرض. probably / definitely بعد will. might + فعل = احتمال (مش متأكد)، والنفي might not. be going to = خطة قررتها قبل كده. ولما تتكلم عن الطقس: It will be cold / It might rain. وللعرض: Shall I...?",
+  "examples": [
+   [
+    "It will probably rain in the afternoon.",
+    "على الأرجح هتمطر بعد الضهر."
+   ],
+   [
+    "We might go to the beach on Friday.",
+    "يمكن نروح البحر يوم الجمعة."
+   ],
+   [
+    "I might not finish work before two.",
+    "يمكن مخلصش الشغل قبل اتنين."
+   ],
+   [
+    "It's cold, so I'll close the window.",
+    "الجو بارد، فهقفل الشباك."
+   ],
+   [
+    "Shall I call the helpline?",
+    "أتصل بخط المساعدة؟"
+   ],
+   [
+    "The storm will cause damage to the roof.",
+    "العاصفة هتعمل ضرر في السطح."
+   ]
+  ],
+  "mistakes": [
+   [
+    "We might to go tomorrow.",
+    "We might go tomorrow.",
+    "بعد might فعل مجرد."
+   ],
+   [
+    "It will probably to be cold.",
+    "It will probably be cold.",
+    "بعد will فعل مجرد."
+   ],
+   [
+    "I'll to check on them.",
+    "I'll check on them.",
+    "بعد will فعل مجرد."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Will it rain at the weekend?",
+   "ar": "هتمطر في الويك إند؟"
+  },
+  {
+   "spk": "B",
+   "text": "It will probably rain on Saturday, and it might be windy.",
+   "ar": "على الأرجح هتمطر السبت، ويمكن يكون في هوا."
+  },
+  {
+   "spk": "A",
+   "text": "Then we might postpone the trip.",
+   "ar": "يبقى يمكن نأجل الرحلة."
+  },
+  {
+   "spk": "B",
+   "text": "Let me know tonight and I'll confirm the booking.",
+   "ar": "قوللي النهاردة بالليل وأنا هأكد الحجز."
+  },
+  {
+   "spk": "A",
+   "text": "If the storm is bad, we should stay indoors.",
+   "ar": "لو العاصفة شديدة، لازم نقعد جوة."
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I'll check on the old neighbour upstairs too.",
+   "ar": "أيوه. وهطمن على الجار الكبير اللي فوق كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It ___ probably be cold tonight.",
+   "options": [
+    "will",
+    "is",
+    "will to",
+    "wills"
+   ],
+   "answer": 0,
+   "why": "will + probably + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ go to the beach, but we are not sure.",
+   "options": [
+    "might",
+    "must",
+    "have to",
+    "will definitely"
+   ],
+   "answer": 0,
+   "why": "احتمال = might."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ not have time to book the tickets.",
+   "options": [
+    "might",
+    "don't",
+    "am",
+    "will to"
+   ],
+   "answer": 0,
+   "why": "النفي: might not."
+  },
+  {
+   "type": "mcq",
+   "q": "It's hot. I ___ open the window.",
+   "options": [
+    "will",
+    "am",
+    "might to",
+    "shall to"
+   ],
+   "answer": 0,
+   "why": "قرار لحظي = will."
+  },
+  {
+   "type": "mcq",
+   "q": "___ I help you with the bags?",
+   "options": [
+    "Shall",
+    "Will",
+    "Am",
+    "Do"
+   ],
+   "answer": 0,
+   "why": "عرض: Shall I."
+  },
+  {
+   "type": "tf",
+   "q": "'Might' shows a stronger certainty than 'will'.",
+   "answer": false,
+   "why": "might أضعف من will."
+  },
+  {
+   "type": "tf",
+   "q": "After 'will' we use the base verb without 'to'.",
+   "answer": true,
+   "why": "will + فعل مجرد."
+  },
+  {
+   "type": "fill",
+   "q": "The heavy rain caused a ___ in the street.",
+   "answers": [
+    "flood"
+   ],
+   "why": "flood = فيضان."
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ the booking by email.",
+   "answers": [
+    "confirm"
+   ],
+   "why": "confirm = يؤكد."
+  },
+  {
+   "type": "fill",
+   "q": "The road was ___ by a fallen tree.",
+   "answers": [
+    "blocked"
+   ],
+   "why": "blocked = مسدود."
+  },
+  {
+   "type": "order",
+   "words": [
+    "will",
+    "it",
+    "probably",
+    "rain",
+    "tonight"
+   ],
+   "answer": "it will probably rain tonight",
+   "why": "will + probably + فعل."
+  },
+  {
+   "type": "order",
+   "words": [
+    "might",
+    "we",
+    "the",
+    "trip",
+    "postpone"
+   ],
+   "answer": "we might postpone the trip",
+   "why": "might + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "يمكن نأجل الرحلة للسبت.",
+   "answers": [
+    "We might postpone the trip to Saturday",
+    "We might postpone the trip to Saturday.",
+    "We might put off the trip to Saturday"
+   ],
+   "why": "might + فعل."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "هتصل بخط المساعدة حالاً.",
+   "answers": [
+    "I will call the helpline now",
+    "I'll call the helpline now",
+    "I will call the helpline now."
+   ],
+   "why": "will + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a long time with no rain?",
+   "options": [
+    "drought",
+    "flood",
+    "breeze",
+    "hail"
+   ],
+   "answer": 0,
+   "why": "drought = جفاف."
+  },
+  {
+   "type": "mcq",
+   "q": "The car ___ down on the motorway.",
+   "options": [
+    "broke",
+    "break",
+    "breaking",
+    "breaks"
+   ],
+   "answer": 0,
+   "why": "الماضي broke down."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to move people out of a dangerous place?",
+   "options": [
+    "evacuate",
+    "repair",
+    "survive",
+    "confirm"
+   ],
+   "answer": 0,
+   "why": "evacuate = يجلي."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "It was ___ this morning: two degrees below zero.",
+   "options": [
+    "freezing",
+    "mild",
+    "humid",
+    "dry"
+   ],
+   "answer": 0,
+   "why": "freezing = برد قارص."
+  },
+  {
+   "type": "mcq",
+   "q": "Book in ___ to get a cheaper ticket.",
+   "options": [
+    "advance",
+    "option",
+    "mind",
+    "safety"
+   ],
+   "answer": 0,
+   "why": "in advance = مقدماً."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ come later, she is not sure yet.",
+   "options": [
+    "might",
+    "must",
+    "has to",
+    "will definitely"
+   ],
+   "answer": 0,
+   "why": "احتمال = might."
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "the",
+    "check",
+    "on",
+    "neighbours"
+   ],
+   "answer": "I will check on the neighbours",
+   "why": "will + check on."
+  },
+  {
+   "type": "mcq",
+   "q": "The storm caused a lot of ___ to the roof.",
+   "options": [
+    "damage",
+    "safety",
+    "shelter",
+    "supply"
+   ],
+   "answer": 0,
+   "why": "damage = ضرر."
+  }
+ ]
+}
