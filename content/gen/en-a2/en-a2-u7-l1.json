@@ -1,0 +1,465 @@
+{
+ "id": "en-a2-u7-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 7,
+ "unit_title": "Health and the Body",
+ "order": 1,
+ "title": "At the doctor's: have to and don't have to",
+ "goal": "Talk about health problems at the clinic and say what you have to do.",
+ "explain_ar": "في العيادة بنقول المشكلة: I have a sore throat. وبنشرح إيه اللي لازم نعمله بـ have to. have to = لازم، لأن حد برة بيطلبها (الدكتور، الشغل، القانون): I have to take this medicine twice a day. النفي don't have to = مش لازم، يعني مسموح تسيبها: You don't have to come early. و he / she / it بتاخد has to. والماضي had to. السؤال: Do you have to ...? / Does she have to ...? وكلمات مهمة: symptom (عرض)، check-up (فحص دوري)، painkiller (مسكن)، dose (جرعة)، recover (يتعافى)، injury (إصابة).",
+ "vocab": [
+  {
+   "w": "sore throat",
+   "ipa": "/ˌsɔː ˈθrəʊt/",
+   "ar": "التهاب في الزور",
+   "pron": "سور ثروت",
+   "pos": "noun",
+   "ex": "I have a sore throat and it hurts when I swallow.",
+   "ex_ar": "عندي التهاب في الزور وبيوجعني لما أبلع.",
+   "rel": "throat (الزور) · cold (برد)",
+   "use": "have a sore throat. بنقولها بالمفعول a sore throat."
+  },
+  {
+   "w": "symptom",
+   "ipa": "/ˈsɪmptəm/",
+   "ar": "عرض (من أعراض المرض)",
+   "pron": "سيمپتِم",
+   "pos": "noun",
+   "ex": "A sore throat is a common symptom of a cold.",
+   "ex_ar": "التهاب الزور عرض شائع للبرد.",
+   "rel": "sign (علامة) · disease (مرض)",
+   "use": "الجمع symptoms. بنقول a symptom of + المرض."
+  },
+  {
+   "w": "clinic",
+   "ipa": "/ˈklɪnɪk/",
+   "ar": "عيادة",
+   "pron": "كلينِك",
+   "pos": "noun",
+   "ex": "The clinic opens at nine in the morning.",
+   "ex_ar": "العيادة بتفتح الساعة تسعة الصبح.",
+   "rel": "hospital (أكبر منها) · doctor (اللي فيها)",
+   "use": "at the clinic. الجمع clinics."
+  },
+  {
+   "w": "patient",
+   "ipa": "/ˈpeɪʃnt/",
+   "ar": "مريض (تحت العلاج)",
+   "pron": "پيشِنت",
+   "pos": "noun",
+   "ex": "The patient is waiting to see the doctor.",
+   "ex_ar": "المريض مستني يشوف الدكتور.",
+   "rel": "doctor (الطبيب) · healthy (سليم)",
+   "use": "الجمع patients. خد بالك: patient كصفة = صبور."
+  },
+  {
+   "w": "check-up",
+   "ipa": "/ˈtʃek ʌp/",
+   "ar": "فحص دوري",
+   "pron": "تشيك أب",
+   "pos": "noun",
+   "ex": "I have a check-up every year in June.",
+   "ex_ar": "بعمل فحص دوري كل سنة في يونيو.",
+   "rel": "test (تحليل) · appointment (ميعاد)",
+   "use": "have a check-up. الفعل check up بيتكتب بمسافة."
+  },
+  {
+   "w": "dizzy",
+   "ipa": "/ˈdɪzi/",
+   "ar": "دايخ",
+   "pron": "ديزي",
+   "pos": "adjective",
+   "ex": "I felt dizzy when I stood up quickly.",
+   "ex_ar": "دوخت لما وقفت بسرعة.",
+   "rel": "faint (يفقد الوعي) · steady (ثابت)",
+   "use": "feel dizzy. صفة بتوصف الشخص مش المكان."
+  },
+  {
+   "w": "sneeze",
+   "ipa": "/sniːz/",
+   "ar": "يعطس",
+   "pron": "سنيز",
+   "pos": "verb",
+   "ex": "He sneezes a lot in spring because of the dust.",
+   "ex_ar": "بيعطس كتير في الربيع بسبب التراب.",
+   "rel": "cough (يكح) · cold (برد)",
+   "use": "sneeze فعل. وبرضه اسم: a sneeze."
+  },
+  {
+   "w": "rash",
+   "ipa": "/ræʃ/",
+   "ar": "طفح جلدي",
+   "pron": "راش",
+   "pos": "noun",
+   "ex": "She got a rash on her arm after the injection.",
+   "ex_ar": "طلع لها طفح جلدي على دراعها بعد الحقنة.",
+   "rel": "skin (جلد) · allergy (حساسية)",
+   "use": "a rash on + المكان. الجمع rashes."
+  },
+  {
+   "w": "painkiller",
+   "ipa": "/ˈpeɪnkɪlə/",
+   "ar": "مسكن",
+   "pron": "پين كيلَر",
+   "pos": "noun",
+   "ex": "Take a painkiller if your head hurts.",
+   "ex_ar": "خد مسكن لو دماغك بتوجعك.",
+   "rel": "medicine (دوا) · pill (حبة)",
+   "use": "الجمع painkillers. بنقول take مش eat."
+  },
+  {
+   "w": "pill",
+   "ipa": "/pɪl/",
+   "ar": "حبة دواء",
+   "pron": "پيل",
+   "pos": "noun",
+   "ex": "Take one pill after lunch every day.",
+   "ex_ar": "خد حبة واحدة بعد الغدا كل يوم.",
+   "rel": "tablet (مرادف) · syrup (شراب)",
+   "use": "take a pill. الجمع pills."
+  },
+  {
+   "w": "dose",
+   "ipa": "/dəʊs/",
+   "ar": "جرعة",
+   "pron": "دوز",
+   "pos": "noun",
+   "ex": "Do not take more than the dose on the box.",
+   "ex_ar": "متاخدش أكتر من الجرعة اللي على العلبة.",
+   "rel": "amount (كمية) · pill (حبة)",
+   "use": "a dose of + الدوا. الجمع doses."
+  },
+  {
+   "w": "allergic",
+   "ipa": "/əˈlɜːdʒɪk/",
+   "ar": "عنده حساسية",
+   "pron": "أليرجيك",
+   "pos": "adjective",
+   "ex": "I am allergic to penicillin.",
+   "ex_ar": "عندي حساسية من البنسلين.",
+   "rel": "allergy (حساسية) · safe (آمن)",
+   "use": "allergic to + الحاجة. مش allergic of."
+  },
+  {
+   "w": "recover",
+   "ipa": "/rɪˈkʌvə/",
+   "ar": "يتعافى",
+   "pron": "ريكَڤَر",
+   "pos": "verb",
+   "ex": "It took him two weeks to recover from the flu.",
+   "ex_ar": "خد أسبوعين لحد ما يتعافى من الأنفلونزا.",
+   "rel": "get better (يتحسن) · get worse (يسوء)",
+   "use": "recover from + المرض."
+  },
+  {
+   "w": "cure",
+   "ipa": "/kjʊə/",
+   "ar": "يعالج / علاج",
+   "pron": "كيور",
+   "pos": "verb / noun",
+   "ex": "There is no cure for a cold, but rest helps.",
+   "ex_ar": "مفيش علاج للبرد، بس الراحة بتساعد.",
+   "rel": "treat (يعالج) · prevent (يمنع)",
+   "use": "a cure for + المرض. الفعل cure = يشفي."
+  },
+  {
+   "w": "injury",
+   "ipa": "/ˈɪndʒəri/",
+   "ar": "إصابة",
+   "pron": "إنجَري",
+   "pos": "noun",
+   "ex": "He has a knee injury from football.",
+   "ex_ar": "عنده إصابة في الركبة من الكورة.",
+   "rel": "hurt (يوجع) · accident (حادثة)",
+   "use": "الجمع injuries. a knee injury."
+  },
+  {
+   "w": "lie down",
+   "ipa": "/ˌlaɪ ˈdaʊn/",
+   "ar": "يستلقي",
+   "pron": "لاي داون",
+   "pos": "verb",
+   "ex": "You should lie down for an hour after the injection.",
+   "ex_ar": "لازم تستلقي ساعة بعد الحقنة.",
+   "rel": "sit down (يقعد) · stand up (يقف)",
+   "use": "lie down = يستلقي. lie بمعنى يكذب فعل مختلف."
+  },
+  {
+   "w": "waiting room",
+   "ipa": "/ˈweɪtɪŋ ruːm/",
+   "ar": "غرفة الانتظار",
+   "pron": "ويتينج روم",
+   "pos": "noun",
+   "ex": "The waiting room was full of patients.",
+   "ex_ar": "غرفة الانتظار كانت مليانة مرضى.",
+   "rel": "clinic (عيادة) · queue (طابور)",
+   "use": "in the waiting room. الجمع waiting rooms."
+  }
+ ],
+ "grammar": {
+  "title": "have to / don't have to",
+  "ar": "have to = لازم، لأن حد برة طالبها (دكتور، شغل، قانون): I have to take this medicine twice a day. التصريف: I / you / we / they have to، و he / she / it has to. النفي don't have to = مش لازم، يعني مسموح متعملهاش: You don't have to come early. الماضي had to لكل الضمائر: I had to stay in bed. السؤال: Do you have to work today? / Does she have to take it? ورد قصير: Yes, I do / No, I don't.",
+  "examples": [
+   [
+    "I have to take this medicine twice a day.",
+    "لازم آخد الدوا ده مرتين في اليوم."
+   ],
+   [
+    "She has to see the dentist on Thursday.",
+    "لازم تشوف دكتور الأسنان يوم الخميس."
+   ],
+   [
+    "You don't have to come early; ten o'clock is fine.",
+    "مش لازم تيجي بدري؛ عشرة كويس."
+   ],
+   [
+    "We had to wait two hours at the clinic.",
+    "اضطرينا نستنى ساعتين في العيادة."
+   ],
+   [
+    "Do I have to stay in bed after the injection?",
+    "لازم أستلقي بعد الحقنة؟"
+   ],
+   [
+    "He doesn't have to pay; the check-up is free.",
+    "مش لازم يدفع؛ الفحص الدوري مجاني."
+   ]
+  ],
+  "mistakes": [
+   [
+    "She have to take a pill every day.",
+    "She has to take a pill every day.",
+    "he / she / it بتاخد has to."
+   ],
+   [
+    "You don't have to worry, it means you must worry.",
+    "You don't have to worry, it means it is not necessary.",
+    "don't have to = مش لازم، مش ممنوع."
+   ],
+   [
+    "I have to taking this medicine.",
+    "I have to take this medicine.",
+    "بعد have to بنحط الفعل المجرد."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Good morning, doctor. I have a sore throat and a headache.",
+   "ar": "صباح الخير يا دكتور. عندي التهاب في الزور وصداع."
+  },
+  {
+   "spk": "B",
+   "text": "How long have you had these symptoms?",
+   "ar": "بقالك قد إيه عندك الأعراض دي؟"
+  },
+  {
+   "spk": "A",
+   "text": "Since Monday. And I feel dizzy when I stand up.",
+   "ar": "من يوم الاتنين. وكمان بدوخ لما أقف."
+  },
+  {
+   "spk": "B",
+   "text": "Do you have to work this week?",
+   "ar": "لازم تشتغل الأسبوع ده؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, I do. I can't take a day off.",
+   "ar": "أيوه لازم. مش قادر آخد يوم أجازة."
+  },
+  {
+   "spk": "B",
+   "text": "Then you have to rest in the evening, and take one pill after dinner.",
+   "ar": "يبقى لازم ترتاح بالليل، وتاخد حبة واحدة بعد العشا."
+  },
+  {
+   "spk": "A",
+   "text": "Do I have to come back for a check-up?",
+   "ar": "لازم أرجع لفحص تاني؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, you don't have to. But call the clinic if you get a fever.",
+   "ar": "لأ، مش لازم. بس اتصل بالعيادة لو جالك سخونية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ take this medicine twice a day.",
+   "options": [
+    "have to",
+    "has to",
+    "having to",
+    "am have to"
+   ],
+   "answer": 0,
+   "why": "مع I بنستخدم have to."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ stay at home today.",
+   "options": [
+    "have to",
+    "has to",
+    "have",
+    "has"
+   ],
+   "answer": 1,
+   "why": "she بتاخد has to."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ come early. Ten o'clock is fine.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "why": "don't have to = مش لازم."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: a painkiller",
+   "options": [
+    "مسكن",
+    "مضاد حيوي",
+    "ضمادة",
+    "جرعة"
+   ],
+   "answer": 0,
+   "why": "painkiller = مسكن للألم."
+  },
+  {
+   "type": "tf",
+   "q": "'Don't have to' means it is forbidden.",
+   "answer": false,
+   "why": "لأ، معناها مش لازم (مسموح تسيبها). الممنوع mustn't."
+  },
+  {
+   "type": "tf",
+   "q": "We use 'has to' with he, she and it.",
+   "answer": true,
+   "why": "he / she / it + has to."
+  },
+  {
+   "type": "fill",
+   "q": "The doctor gave me a ___ of this syrup: 5 ml three times a day.",
+   "answers": [
+    "dose"
+   ],
+   "why": "dose = جرعة، يعني الكمية المحددة."
+  },
+  {
+   "type": "fill",
+   "q": "I am ___ to nuts, so I never eat them.",
+   "answers": [
+    "allergic"
+   ],
+   "why": "allergic to + الحاجة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "have",
+    "to",
+    "I",
+    "the",
+    "wait",
+    "in",
+    "room"
+   ],
+   "answer": "I have to wait in the room",
+   "why": "الترتيب: I have to + فعل + باقي الجملة."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لازم آخد حبة بعد الغدا.",
+   "answers": [
+    "I have to take a pill after lunch",
+    "I have to take a pill after lunch.",
+    "I have to take a tablet after lunch"
+   ],
+   "why": "have to + take a pill."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "She doesn't have to come to the clinic today.",
+   "answers": [
+    "مش لازم تيجي العيادة النهاردة",
+    "مش لازم تيجي العيادة النهاردة.",
+    "هي مش لازم تيجي العيادة النهاردة"
+   ],
+   "why": "doesn't have to = مش لازم."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "My brother ___ wear glasses for reading.",
+   "options": [
+    "have to",
+    "has to",
+    "having to",
+    "is have to"
+   ],
+   "answer": 1,
+   "why": "brother = he، يبقى has to."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a sign of illness?",
+   "options": [
+    "symptom",
+    "clinic",
+    "dose",
+    "pill"
+   ],
+   "answer": 0,
+   "why": "symptom = عرض من أعراض المرض."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you have to work on Friday?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Have"
+   ],
+   "answer": 0,
+   "why": "مع you بنسأل بـ Do."
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "you",
+    "don't",
+    "have",
+    "pay"
+   ],
+   "answer": "you don't have to pay",
+   "why": "النفي: don't have to + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "It hurts when I swallow. I have a ___.",
+   "options": [
+    "sore throat",
+    "rash",
+    "injury",
+    "cough"
+   ],
+   "answer": 0,
+   "why": "sore throat = التهاب في الزور."
+  }
+ ]
+}

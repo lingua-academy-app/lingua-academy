@@ -1,0 +1,465 @@
+{
+ "id": "en-a2-u7-l2",
+ "lang": "en",
+ "level": "A2",
+ "unit": 7,
+ "unit_title": "Health and the Body",
+ "order": 2,
+ "title": "Healthy habits: mustn't and don't have to",
+ "goal": "Talk about healthy habits and tell the difference between something forbidden and something not necessary.",
+ "explain_ar": "في الوحدة دي بنفرق بين حاجتين الناس بتلخبطهم: mustn't = ممنوع (الدكتور بيقولك متعملش كذا). و don't have to = مش لازم (مسموح تعملها أو تسيبها). مثال: You mustn't smoke here = التدخين ممنوع هنا. You don't have to go to the gym = مش لازم تروح الجيم، لو عايز روح. وكلمات الصحة: weight (وزن)، lose weight (تخس)، muscle (عضلة)، stretch (تمدد)، warm up (تسخين)، workout (تمرين)، cut down on (قلل من)، quit (يبطل)، posture (وقفة الجسم).",
+ "vocab": [
+  {
+   "w": "weight",
+   "ipa": "/weɪt/",
+   "ar": "وزن",
+   "pron": "وِيت",
+   "pos": "noun",
+   "ex": "My weight is the same as last year.",
+   "ex_ar": "وزني زي السنة اللي فاتت.",
+   "rel": "heavy (تقيل) · light (خفيف)",
+   "use": "put on weight = يزيد وزنه. lose weight = يخس."
+  },
+  {
+   "w": "lose weight",
+   "ipa": "/ˌluːz ˈweɪt/",
+   "ar": "يخس وزن",
+   "pron": "لوز وِيت",
+   "pos": "verb",
+   "ex": "He wants to lose weight before the summer.",
+   "ex_ar": "عايز يخس قبل الصيف.",
+   "rel": "put on weight (يزيد) · diet (نظام أكل)",
+   "use": "lose weight من غير to. الماضي lost weight."
+  },
+  {
+   "w": "muscle",
+   "ipa": "/ˈmʌsl/",
+   "ar": "عضلة",
+   "pron": "مَسِل",
+   "pos": "noun",
+   "ex": "Swimming builds the muscles in your back.",
+   "ex_ar": "السباحة بتبني عضلات ضهرك.",
+   "rel": "bone (عظمة) · strength (قوة)",
+   "use": "الجمع muscles. حرف c مش بينطق."
+  },
+  {
+   "w": "skin",
+   "ipa": "/skɪn/",
+   "ar": "جلد",
+   "pron": "سكين",
+   "pos": "noun",
+   "ex": "Too much sun is bad for your skin.",
+   "ex_ar": "الشمس الكتير وحشة للجلد.",
+   "rel": "rash (طفح) · body (الجسم)",
+   "use": "غير معدود. dry skin = جلد ناشف."
+  },
+  {
+   "w": "bone",
+   "ipa": "/bəʊn/",
+   "ar": "عظمة",
+   "pron": "بون",
+   "pos": "noun",
+   "ex": "Milk is good for your bones.",
+   "ex_ar": "اللبن كويس للعضم.",
+   "rel": "muscle (عضلة) · broken (مكسور)",
+   "use": "الجمع bones."
+  },
+  {
+   "w": "heart",
+   "ipa": "/hɑːt/",
+   "ar": "قلب",
+   "pron": "هارت",
+   "pos": "noun",
+   "ex": "Walking every day is good for your heart.",
+   "ex_ar": "المشي كل يوم كويس للقلب.",
+   "rel": "lung (رئة) · blood (دم)",
+   "use": "by heart = عن ظهر قلب (معنى مختلف)."
+  },
+  {
+   "w": "lung",
+   "ipa": "/lʌŋ/",
+   "ar": "رئة",
+   "pron": "لانج",
+   "pos": "noun",
+   "ex": "Smoking damages your lungs.",
+   "ex_ar": "التدخين بيضر الرئتين.",
+   "rel": "heart (قلب) · breathe (يتنفس)",
+   "use": "غالباً بنستخدمها جمع lungs."
+  },
+  {
+   "w": "stretch",
+   "ipa": "/stretʃ/",
+   "ar": "يتمدد",
+   "pron": "ستريتش",
+   "pos": "verb",
+   "ex": "Stretch for five minutes before you run.",
+   "ex_ar": "اتمدد خمس دقايق قبل ما تجري.",
+   "rel": "warm up (تسخين) · relax (يرتاح)",
+   "use": "الجمع stretches كاسم = تمارين تمدد."
+  },
+  {
+   "w": "warm up",
+   "ipa": "/ˌwɔːm ˈʌp/",
+   "ar": "تسخين قبل الرياضة",
+   "pron": "وورم أب",
+   "pos": "verb",
+   "ex": "You must warm up before football.",
+   "ex_ar": "لازم تعمل تسخين قبل الكورة.",
+   "rel": "stretch (يتمدد) · cool down (تبريد بعد الرياضة)",
+   "use": "warm up = تسخين. warm-up كاسم."
+  },
+  {
+   "w": "workout",
+   "ipa": "/ˈwɜːkaʊt/",
+   "ar": "تمرين (جلسة رياضة)",
+   "pron": "ووركاوت",
+   "pos": "noun",
+   "ex": "My workout takes about forty minutes.",
+   "ex_ar": "تمريني بياخد حوالي أربعين دقيقة.",
+   "rel": "exercise (تمرين) · gym (جيم)",
+   "use": "الجمع workouts. الفعل work out بمسافة."
+  },
+  {
+   "w": "gym",
+   "ipa": "/dʒɪm/",
+   "ar": "جيم / صالة رياضة",
+   "pron": "جيم",
+   "pos": "noun",
+   "ex": "I go to the gym three times a week.",
+   "ex_ar": "بروح الجيم تلات مرات في الأسبوع.",
+   "rel": "workout (تمرين) · stadium (ملعب)",
+   "use": "go to the gym. الجمع gyms."
+  },
+  {
+   "w": "fizzy drink",
+   "ipa": "/ˈfɪzi drɪŋk/",
+   "ar": "مشروب غازي",
+   "pron": "فيزي درينك",
+   "pos": "noun",
+   "ex": "Fizzy drinks have a lot of sugar.",
+   "ex_ar": "المشروبات الغازية فيها سكر كتير.",
+   "rel": "water (ميه) · juice (عصير)",
+   "use": "الجمع fizzy drinks. أمريكي: soda."
+  },
+  {
+   "w": "cut down on",
+   "ipa": "/ˌkʌt ˈdaʊn ɒn/",
+   "ar": "يقلل من",
+   "pron": "كات داون أون",
+   "pos": "verb",
+   "ex": "I am trying to cut down on coffee.",
+   "ex_ar": "بحاول أقلل من القهوة.",
+   "rel": "quit (يبطل تماماً) · increase (يزيد)",
+   "use": "cut down on + الحاجة. الماضي cut."
+  },
+  {
+   "w": "quit",
+   "ipa": "/kwɪt/",
+   "ar": "يبطل (عادة)",
+   "pron": "كويت",
+   "pos": "verb",
+   "ex": "She quit smoking last year.",
+   "ex_ar": "بطلت السجاير السنة اللي فاتت.",
+   "rel": "stop (يوقف) · start (يبدأ)",
+   "use": "quit + فعل بـ -ing: quit smoking."
+  },
+  {
+   "w": "smoking",
+   "ipa": "/ˈsməʊkɪŋ/",
+   "ar": "تدخين",
+   "pron": "سموكينج",
+   "pos": "noun",
+   "ex": "Smoking is not allowed inside the building.",
+   "ex_ar": "التدخين ممنوع جوة المبنى.",
+   "rel": "smoke (يدخن) · healthy (صحي)",
+   "use": "غير معدود. no smoking = ممنوع التدخين."
+  },
+  {
+   "w": "posture",
+   "ipa": "/ˈpɒstʃə/",
+   "ar": "وقفة الجسم",
+   "pron": "پوستشَر",
+   "pos": "noun",
+   "ex": "Sitting all day is bad for your posture.",
+   "ex_ar": "القعدة طول اليوم وحشة لوقفة جسمك.",
+   "rel": "back (ضهر) · chair (كرسي)",
+   "use": "غير معدود. good / bad posture."
+  },
+  {
+   "w": "plenty of",
+   "ipa": "/ˈplenti əv/",
+   "ar": "كمية كبيرة من",
+   "pron": "پلينتي أوف",
+   "pos": "determiner",
+   "ex": "Drink plenty of water in summer.",
+   "ex_ar": "اشرب ميه كتير في الصيف.",
+   "rel": "a lot of (مرادف) · a few (قليل)",
+   "use": "plenty of + اسم معدود أو غير معدود."
+  }
+ ],
+ "grammar": {
+  "title": "mustn't vs don't have to",
+  "ar": "mustn't = ممنوع، متعملهاش خالص: You mustn't smoke here. don't have to = مش لازم، مسموح تعملها لو حبيت: You don't have to go to the gym, but you can. الفرق مهم: mustn't بتمنع، و don't have to بتشيل الإجبار بس. و must (الإثبات) = لازم، قريبة من have to، بس have to أكتر استخداماً في الكلام عن قواعد من برة. تذكر: mustn't ≠ don't have to.",
+  "examples": [
+   [
+    "You mustn't eat before the blood test.",
+    "ممنوع تاكل قبل تحليل الدم."
+   ],
+   [
+    "You don't have to finish the whole workout.",
+    "مش لازم تخلص التمرين كله."
+   ],
+   [
+    "We mustn't use the lift during a fire.",
+    "ممنوع نستخدم الأسانسير وقت الحريق."
+   ],
+   [
+    "She doesn't have to cut down on rice; she is healthy.",
+    "مش لازم تقلل الرز؛ هي صحتها كويسة."
+   ],
+   [
+    "You must warm up, or you will get an injury.",
+    "لازم تعمل تسخين، وإلا هتتعرض لإصابة."
+   ],
+   [
+    "You don't have to quit coffee, just drink less.",
+    "مش لازم تبطل القهوة، بس اشرب أقل."
+   ]
+  ],
+  "mistakes": [
+   [
+    "You mustn't come early, ten is fine.",
+    "You don't have to come early, ten is fine.",
+    "مش لازم = don't have to. mustn't معناها ممنوع."
+   ],
+   [
+    "You don't have to smoke here.",
+    "You mustn't smoke here.",
+    "التدخين هنا ممنوع، مش \"مش لازم\"."
+   ],
+   [
+    "He must to warm up before running.",
+    "He must warm up before running.",
+    "بعد must بنحط الفعل المجرد بدون to."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "My doctor says I have to lose weight.",
+   "ar": "الدكتور بيقولي لازم أخس."
+  },
+  {
+   "spk": "B",
+   "text": "Do you have to give up rice completely?",
+   "ar": "لازم تبطل الرز خالص؟"
+  },
+  {
+   "spk": "A",
+   "text": "No, I don't have to. But I mustn't eat late at night.",
+   "ar": "لأ، مش لازم. بس ممنوع آكل بالليل."
+  },
+  {
+   "spk": "B",
+   "text": "That's not too hard. Do you have to go to the gym?",
+   "ar": "ده مش صعب أوي. لازم تروح الجيم؟"
+  },
+  {
+   "spk": "A",
+   "text": "I don't have to, but I want to build muscle.",
+   "ar": "مش لازم، بس عايز أبني عضل."
+  },
+  {
+   "spk": "B",
+   "text": "Then start slowly. You mustn't do a hard workout on day one.",
+   "ar": "يبقى ابدأ بالراحة. ممنوع تعمل تمرين تقيل أول يوم."
+  },
+  {
+   "spk": "A",
+   "text": "And I have to drink plenty of water, he said.",
+   "ar": "وكمان قال لازم أشرب ميه كتير."
+  },
+  {
+   "spk": "B",
+   "text": "Good. You don't have to change everything this week.",
+   "ar": "تمام. مش لازم تغير كل حاجة الأسبوع ده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "You ___ smoke inside the hospital. It is forbidden.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "why": "ممنوع = mustn't."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ finish the whole workout today; half is enough.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "why": "مش لازم = don't have to."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a session of exercise?",
+   "options": [
+    "workout",
+    "weight",
+    "posture",
+    "lung"
+   ],
+   "answer": 0,
+   "why": "workout = جلسة تمرين."
+  },
+  {
+   "type": "mcq",
+   "q": "I am trying to ___ on sugar.",
+   "options": [
+    "cut down",
+    "cut up",
+    "cut off",
+    "cut in"
+   ],
+   "answer": 0,
+   "why": "cut down on = يقلل من."
+  },
+  {
+   "type": "tf",
+   "q": "'Mustn't' and 'don't have to' mean the same thing.",
+   "answer": false,
+   "why": "mustn't = ممنوع، don't have to = مش لازم."
+  },
+  {
+   "type": "tf",
+   "q": "We say 'quit smoking', not 'quit to smoke'.",
+   "answer": true,
+   "why": "quit + فعل بـ -ing."
+  },
+  {
+   "type": "fill",
+   "q": "Drink ___ of water when it is hot.",
+   "answers": [
+    "plenty"
+   ],
+   "why": "plenty of = كمية كبيرة من."
+  },
+  {
+   "type": "fill",
+   "q": "Sitting badly all day is bad for your ___.",
+   "answers": [
+    "posture"
+   ],
+   "why": "posture = وقفة الجسم."
+  },
+  {
+   "type": "order",
+   "words": [
+    "must",
+    "you",
+    "before",
+    "warm",
+    "up",
+    "running"
+   ],
+   "answer": "you must warm up before running",
+   "why": "must + فعل مجرد."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ممنوع تأكل قبل التحليل.",
+   "answers": [
+    "You mustn't eat before the test",
+    "You mustn't eat before the test.",
+    "You must not eat before the test"
+   ],
+   "why": "ممنوع = mustn't."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "You don't have to go to the gym every day.",
+   "answers": [
+    "مش لازم تروح الجيم كل يوم",
+    "مش لازم تروح الجيم كل يوم.",
+    "أنت مش لازم تروح الجيم كل يوم"
+   ],
+   "why": "don't have to = مش لازم."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "She ___ eat late at night; the doctor said it is bad for her.",
+   "options": [
+    "doesn't have to",
+    "mustn't",
+    "don't have to",
+    "not have to"
+   ],
+   "answer": 1,
+   "why": "ممنوع عليها = mustn't."
+  },
+  {
+   "type": "mcq",
+   "q": "Which one is good for your heart?",
+   "options": [
+    "walking every day",
+    "smoking",
+    "fizzy drinks",
+    "sitting all day"
+   ],
+   "answer": 0,
+   "why": "المشي اليومي كويس للقلب."
+  },
+  {
+   "type": "mcq",
+   "q": "He wants to ___ weight, so he runs every morning.",
+   "options": [
+    "put on",
+    "lose",
+    "cut",
+    "quit"
+   ],
+   "answer": 1,
+   "why": "lose weight = يخس."
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "you",
+    "have",
+    "don't",
+    "up",
+    "warm"
+   ],
+   "answer": "you don't have to warm up",
+   "why": "النفي: don't have to + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "___ of fruit is good for you.",
+   "options": [
+    "Plenty",
+    "Much",
+    "Many",
+    "A lot"
+   ],
+   "answer": 0,
+   "why": "plenty of + اسم."
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "en-a2-u7-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 7,
+ "unit_title": "Health and the Body",
+ "order": 3,
+ "title": "Emergencies and giving advice",
+ "goal": "Describe a small accident and give advice with why don't you and try + -ing.",
+ "explain_ar": "لو حصلت حادثة صغيرة، بنحكيها بالماضي: He fell and broke his arm. وبعدها بندي نصيحة. طرق النصيحة في A2: Why don't you + فعل؟ (Why don't you sit down?) / Try + فعل بـ -ing (Try putting ice on it.) / You should + فعل (You should see a doctor.) / Maybe you should... وكلمات الطوارئ: accident (حادثة)، bleed (ينزف)، bandage (ضمادة)، first aid (إسعافات أولية)، faint (يفقد الوعي)، choke (يشرق)، unconscious (فاقد الوعي)، slippery (زلق)، seat belt (حزام الأمان)، helmet (خوذة).",
+ "vocab": [
+  {
+   "w": "accident",
+   "ipa": "/ˈæksɪdənt/",
+   "ar": "حادثة",
+   "pron": "أكسيدِنت",
+   "pos": "noun",
+   "ex": "There was an accident near the school this morning.",
+   "ex_ar": "كان في حادثة جنب المدرسة الصبح.",
+   "rel": "emergency (طوارئ) · injury (إصابة)",
+   "use": "by accident = بالغلط. الجمع accidents."
+  },
+  {
+   "w": "broken",
+   "ipa": "/ˈbrəʊkən/",
+   "ar": "مكسور",
+   "pron": "بروكن",
+   "pos": "adjective",
+   "ex": "He has a broken finger and cannot write.",
+   "ex_ar": "عنده صباع مكسور ومش قادر يكتب.",
+   "rel": "break (يكسر) · fixed (متصلح)",
+   "use": "broken arm / broken leg. الفعل break."
+  },
+  {
+   "w": "bleed",
+   "ipa": "/bliːd/",
+   "ar": "ينزف",
+   "pron": "بليد",
+   "pos": "verb",
+   "ex": "The cut is bleeding, so put a bandage on it.",
+   "ex_ar": "الجرح بينزف، حط عليه ضمادة.",
+   "rel": "blood (دم) · cut (جرح)",
+   "use": "الماضي bled. الاسم blood."
+  },
+  {
+   "w": "bandage",
+   "ipa": "/ˈbændɪdʒ/",
+   "ar": "ضمادة / رباط",
+   "pron": "باندِج",
+   "pos": "noun",
+   "ex": "The nurse put a clean bandage on his hand.",
+   "ex_ar": "الممرضة حطت ضمادة نضيفة على إيده.",
+   "rel": "first aid (إسعافات أولية) · cut (جرح)",
+   "use": "الجمع bandages. والفعل bandage = يربط."
+  },
+  {
+   "w": "first aid",
+   "ipa": "/ˌfɜːst ˈeɪd/",
+   "ar": "إسعافات أولية",
+   "pron": "فيرست إيد",
+   "pos": "noun",
+   "ex": "Do you know any first aid?",
+   "ex_ar": "تعرف إسعافات أولية؟",
+   "rel": "emergency room (طوارئ) · doctor (دكتور)",
+   "use": "غير معدود. first-aid kit = شنطة إسعافات."
+  },
+  {
+   "w": "emergency room",
+   "ipa": "/ɪˈmɜːdʒənsi ruːm/",
+   "ar": "قسم الطوارئ",
+   "pron": "إميرجنسي روم",
+   "pos": "noun",
+   "ex": "They took him to the emergency room at once.",
+   "ex_ar": "ودّوه قسم الطوارئ على طول.",
+   "rel": "hospital (مستشفى) · clinic (عيادة)",
+   "use": "في أمريكا بيقولوا ER اختصاراً."
+  },
+  {
+   "w": "faint",
+   "ipa": "/feɪnt/",
+   "ar": "يفقد الوعي",
+   "pron": "فِينت",
+   "pos": "verb",
+   "ex": "She fainted in the heat and we called an ambulance.",
+   "ex_ar": "هي غاب عن الوعي من الحر واتصلنا بإسعاف.",
+   "rel": "unconscious (فاقد الوعي) · dizzy (دايخ)",
+   "use": "faint = يفقد الوعي لحظات. ملهاش علاقة بـ faint = باهت."
+  },
+  {
+   "w": "burn",
+   "ipa": "/bɜːn/",
+   "ar": "يحرق / حرق",
+   "pron": "بِرن",
+   "pos": "verb / noun",
+   "ex": "He burned his hand on the oven.",
+   "ex_ar": "حرق إيده في الفرن.",
+   "rel": "hot (سخن) · cool (بارد)",
+   "use": "الماضي burned أو burnt. الاسم a burn = حرق."
+  },
+  {
+   "w": "choke",
+   "ipa": "/tʃəʊk/",
+   "ar": "يشرق (حاجة في زوره)",
+   "pron": "تشوك",
+   "pos": "verb",
+   "ex": "Babies can choke on small pieces of food.",
+   "ex_ar": "الأطفال ممكن يشرقوا بقطع أكل صغيرة.",
+   "rel": "cough (يكح) · breathe (يتنفس)",
+   "use": "choke on + الحاجة."
+  },
+  {
+   "w": "unconscious",
+   "ipa": "/ʌnˈkɒnʃəs/",
+   "ar": "فاقد الوعي",
+   "pron": "أنكونشِس",
+   "pos": "adjective",
+   "ex": "He was unconscious for two minutes after the fall.",
+   "ex_ar": "كان فاقد الوعي دقيقتين بعد الوقعة.",
+   "rel": "conscious (واعي) · awake (صاحي)",
+   "use": "unconscious ≠ dead. conscious = واعي."
+  },
+  {
+   "w": "warn",
+   "ipa": "/wɔːn/",
+   "ar": "يحذر",
+   "pron": "وورن",
+   "pos": "verb",
+   "ex": "The sign warns people about the wet floor.",
+   "ex_ar": "اللافتة بتحذر الناس من الأرضية المبلولة.",
+   "rel": "tell (يقول) · danger (خطر)",
+   "use": "warn somebody about + حاجة."
+  },
+  {
+   "w": "helmet",
+   "ipa": "/ˈhelmɪt/",
+   "ar": "خوذة",
+   "pron": "هلمِت",
+   "pos": "noun",
+   "ex": "You must wear a helmet when you ride a motorbike.",
+   "ex_ar": "لازم تلبس خوذة لما تسوق موتوسيكل.",
+   "rel": "seat belt (حزام) · safe (آمن)",
+   "use": "الجمع helmets."
+  },
+  {
+   "w": "seat belt",
+   "ipa": "/ˈsiːt belt/",
+   "ar": "حزام الأمان",
+   "pron": "سيت بيلت",
+   "pos": "noun",
+   "ex": "Fasten your seat belt before the car moves.",
+   "ex_ar": "اربط حزام الأمان قبل ما العربية تتحرك.",
+   "rel": "helmet (خوذة) · car (عربية)",
+   "use": "fasten / wear a seat belt."
+  },
+  {
+   "w": "slippery",
+   "ipa": "/ˈslɪpəri/",
+   "ar": "زلق",
+   "pron": "سليپَري",
+   "pos": "adjective",
+   "ex": "The floor is slippery after the rain.",
+   "ex_ar": "الأرضية زلقة بعد المطر.",
+   "rel": "wet (مبلول) · dry (ناشف)",
+   "use": "slippery floor / road."
+  },
+  {
+   "w": "spill",
+   "ipa": "/spɪl/",
+   "ar": "يسكب / يوقع سايل",
+   "pron": "سپيل",
+   "pos": "verb",
+   "ex": "Somebody spilled water on the stairs.",
+   "ex_ar": "حد سكب ميه على السلم.",
+   "rel": "drop (يوقع) · clean (ينضف)",
+   "use": "الماضي spilled أو spilt. spill + سايل."
+  },
+  {
+   "w": "pharmacist",
+   "ipa": "/ˈfɑːməsɪst/",
+   "ar": "صيدلي",
+   "pron": "فارمَسِست",
+   "pos": "noun",
+   "ex": "Ask the pharmacist before you take two medicines together.",
+   "ex_ar": "اسأل الصيدلي قبل ما تاخد دواين مع بعض.",
+   "rel": "pharmacy (صيدلية) · doctor (دكتور)",
+   "use": "الجمع pharmacists."
+  },
+  {
+   "w": "risk",
+   "ipa": "/rɪsk/",
+   "ar": "خطر / مخاطرة",
+   "pron": "ريسك",
+   "pos": "noun",
+   "ex": "There is a risk of infection if you don't clean the cut.",
+   "ex_ar": "في خطر عدوى لو منضفتش الجرح.",
+   "rel": "danger (خطر) · safe (آمن)",
+   "use": "a risk of + حاجة. take a risk = يخاطر."
+  }
+ ],
+ "grammar": {
+  "title": "Giving advice: why don't you / try + -ing / you should",
+  "ar": "عشان تدي نصيحة بلطف: Why don't you + فعل؟ = ما تجربش تعمل كذا؟ (Why don't you sit down?) / Try + فعل بـ -ing = جرب تعمل كذا (Try putting ice on it.) / You should + فعل = المفروض تعمل كذا (You should see a doctor.) / Maybe you should... = يمكن الأفضل تعمل كذا. وبعد Why don't you و should بنحط الفعل المجرد، لكن بعد Try بنحط الفعل بـ -ing. وللتحذير: Be careful, it's slippery.",
+  "examples": [
+   [
+    "Why don't you sit down for a minute?",
+    "ما تقعد دقيقة؟"
+   ],
+   [
+    "Try putting a cold bandage on the burn.",
+    "جرب تحط ضمادة باردة على الحرق."
+   ],
+   [
+    "You should see a doctor if the pain gets worse.",
+    "لازم تشوف دكتور لو الألم زاد."
+   ],
+   [
+    "Maybe you should call the pharmacy first.",
+    "يمكن الأفضل تتصل بالصيدلية الأول."
+   ],
+   [
+    "Why don't you ask the pharmacist about the dose?",
+    "ما تسألش الصيدلي عن الجرعة؟"
+   ],
+   [
+    "Try not to move your arm for two days.",
+    "جرب متحركش دراعك يومين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Why don't you to sit down?",
+    "Why don't you sit down?",
+    "بعد Why don't you بنحط فعل مجرد بدون to."
+   ],
+   [
+    "Try to put some ice, it helps.",
+    "Try putting some ice on it, it helps.",
+    "معنى \"جرب الطريقة دي\" = try + -ing."
+   ],
+   [
+    "You should to see a doctor.",
+    "You should see a doctor.",
+    "بعد should بنحط الفعل المجرد."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I had a small accident in the kitchen. I burned my hand.",
+   "ar": "عملت حادثة صغيرة في المطبخ. حرقت إيدي."
+  },
+  {
+   "spk": "B",
+   "text": "Oh no. Is it bleeding?",
+   "ar": "يا خبر. بينزف؟"
+  },
+  {
+   "spk": "A",
+   "text": "No, but it hurts and it looks red.",
+   "ar": "لأ، بس بيوجعني وشكله أحمر."
+  },
+  {
+   "spk": "B",
+   "text": "Try putting it under cold water for ten minutes.",
+   "ar": "جرب تحطها تحت ميه باردة عشر دقايق."
+  },
+  {
+   "spk": "A",
+   "text": "Should I put a bandage on it?",
+   "ar": "أحط عليها ضمادة؟"
+  },
+  {
+   "spk": "B",
+   "text": "A clean bandage is fine, but don't use anything dirty.",
+   "ar": "ضمادة نضيفة كويسة، بس متستخدمش أي حاجة وسخة."
+  },
+  {
+   "spk": "A",
+   "text": "And if it gets worse?",
+   "ar": "ولو ساءت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Why don't you go to the emergency room? It is five minutes from here.",
+   "ar": "ما تروحش قسم الطوارئ؟ قريب خمس دقايق من هنا."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ you ask the pharmacist about the dose?",
+   "options": [
+    "Why don't",
+    "Why not",
+    "Why doesn't",
+    "Why do"
+   ],
+   "answer": 0,
+   "why": "Why don't you + فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Try ___ a cold bandage on the burn.",
+   "options": [
+    "put",
+    "to put",
+    "putting",
+    "puts"
+   ],
+   "answer": 2,
+   "why": "try + فعل بـ -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ see a doctor if the pain gets worse.",
+   "options": [
+    "should",
+    "should to",
+    "are should",
+    "must to"
+   ],
+   "answer": 0,
+   "why": "should + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: slippery",
+   "options": [
+    "زلق",
+    "مبلول",
+    "مكسور",
+    "ساخن"
+   ],
+   "answer": 0,
+   "why": "slippery = زلق."
+  },
+  {
+   "type": "tf",
+   "q": "'Faint' means to become unconscious for a short time.",
+   "answer": true,
+   "why": "faint = يفقد الوعي لحظات."
+  },
+  {
+   "type": "tf",
+   "q": "A helmet protects your hand.",
+   "answer": false,
+   "why": "الخوذة بتحمي الراس، مش الإيد."
+  },
+  {
+   "type": "fill",
+   "q": "Fasten your ___ before the car moves.",
+   "answers": [
+    "seat belt"
+   ],
+   "why": "seat belt = حزام الأمان."
+  },
+  {
+   "type": "fill",
+   "q": "The cut is ___, so put a bandage on it.",
+   "answers": [
+    "bleeding"
+   ],
+   "why": "bleeding = بينزف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "should",
+    "you",
+    "the",
+    "call",
+    "pharmacist"
+   ],
+   "answer": "you should call the pharmacist",
+   "why": "should + فعل مجرد."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "جرب تحط ميه باردة على الحرق.",
+   "answers": [
+    "Try putting cold water on the burn",
+    "Try putting cold water on the burn.",
+    "Try putting some cold water on the burn"
+   ],
+   "why": "try + -ing."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Why don't you sit down for a minute?",
+   "answers": [
+    "ما تقعد دقيقة",
+    "ما تقعد دقيقة؟",
+    "ما تجرب تقعد دقيقة"
+   ],
+   "why": "Why don't you = ما + الفعل."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "He fell off his bike but he was wearing a ___.",
+   "options": [
+    "helmet",
+    "bandage",
+    "seat belt",
+    "dose"
+   ],
+   "answer": 0,
+   "why": "الخوذة بتحمي الراس في العجلة."
+  },
+  {
+   "type": "mcq",
+   "q": "The nurse cleaned the cut and put on a ___.",
+   "options": [
+    "bandage",
+    "helmet",
+    "pill",
+    "rash"
+   ],
+   "answer": 0,
+   "why": "bandage = ضمادة."
+  },
+  {
+   "type": "mcq",
+   "q": "___ not to lift heavy things for a week.",
+   "options": [
+    "Try",
+    "Trying",
+    "Tried",
+    "Tries"
+   ],
+   "answer": 0,
+   "why": "Try not to + فعل = جرب متعملش."
+  },
+  {
+   "type": "order",
+   "words": [
+    "careful",
+    "be",
+    "the",
+    "floor",
+    "is",
+    "slippery"
+   ],
+   "answer": "be careful the floor is slippery",
+   "why": "تحذير: Be careful + الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "There is a ___ of infection if you don't clean it.",
+   "options": [
+    "risk",
+    "first aid",
+    "warning",
+    "helmet"
+   ],
+   "answer": 0,
+   "why": "a risk of + حاجة."
+  }
+ ]
+}
