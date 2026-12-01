@@ -12635,5 +12635,2101 @@
    }
   ],
   "rev": 2026120151
+ },
+ {
+  "id": "en-b2-u10-l1",
+  "lang": "en",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Law, crime and justice",
+  "order": 1,
+  "title": "Courts and trials: stop, remember, regret",
+  "goal": "Talk about courts and legal processes, and use verb patterns that change meaning.",
+  "explain_ar": "الوحدة الجديدة عن القانون والجريمة: court, trial, verdict, jury, witness, lawyer, prosecutor, defence, prison, offence, arrest, guilty, innocent, appeal, bail, custody, fraud, theft, investigation, suspect, sentence, legal. وفي القواعد هنتعلم الأفعال اللي معناها بيتغير حسب اللي بعدها: stop/remember/regret + ing أو to. Examples: He stopped talking. / Remember to bring the evidence. القاعدة دي بتفرق في المعنى تمامًا، والمحادثة عن محاكمة وشاهد وكفالة واستئناف.",
+  "vocab": [
+   {
+    "w": "verdict",
+    "ipa": "/ˈvɜːdɪkt/",
+    "pron": "فِردِكت",
+    "pos": "noun",
+    "ar": "حكم / قرار هيئة المحلفين",
+    "ex": "The jury reached a verdict on Friday.",
+    "ex_ar": "هيئة المحلفين وصلت لحكم يوم الجمعة.",
+    "use": "verdict = قرار المحكمة أو المحلفين النهائي.",
+    "ex2": "The verdict surprised everyone.",
+    "ex2_ar": "الحكم فاجأ الكل.",
+    "rel": "decision (قرار) · ruling (حكم)"
+   },
+   {
+    "w": "jury",
+    "ipa": "/ˈdʒʊəri/",
+    "pron": "جُوري",
+    "pos": "noun",
+    "ar": "هيئة محلفين",
+    "ex": "The jury had eight members.",
+    "ex_ar": "هيئة المحلفين كان فيها تمانية أعضاء.",
+    "use": "jury = هيئة محلفين بتقرر في المحاكمة.",
+    "ex2": "The jury listened to both sides.",
+    "ex2_ar": "الهيئة سمعت الطرفين.",
+    "rel": "panel (لجنة) · court (محكمة)"
+   },
+   {
+    "w": "witness",
+    "ipa": "/ˈwɪtnəs/",
+    "pron": "وِتنَس",
+    "pos": "noun / verb",
+    "ar": "شاهد / يشهد",
+    "ex": "A witness described the car clearly.",
+    "ex_ar": "شاهد وصف العربية بوضوح.",
+    "use": "witness = شاهد، أو يشهد على حاجة.",
+    "ex2": "Two witnesses gave statements.",
+    "ex2_ar": "شاهدين أدلوا بأقوالهم.",
+    "rel": "observer (مراقب) · evidence (دليل)"
+   },
+   {
+    "w": "lawyer",
+    "ipa": "/ˈlɔːjə/",
+    "pron": "لويَر",
+    "pos": "noun",
+    "ar": "محامي",
+    "ex": "Her lawyer asked for more time.",
+    "ex_ar": "محاميها طلب وقت أكتر.",
+    "use": "lawyer = محامي. law = قانون.",
+    "ex2": "The lawyer read the documents twice.",
+    "ex2_ar": "المحامي قرا المستندات مرتين.",
+    "rel": "attorney (محامي) · counsel (محامي)"
+   },
+   {
+    "w": "prosecutor",
+    "ipa": "/ˈprɒsɪkjuːtə/",
+    "pron": "برُوسِكيُوتَر",
+    "pos": "noun",
+    "ar": "المدعي العام",
+    "ex": "The prosecutor presented new evidence.",
+    "ex_ar": "المدعي العام قدم دليل جديد.",
+    "use": "prosecutor = من بيتهم في القضية. prosecute = يقاضي.",
+    "ex2": "The prosecutor questioned the witness.",
+    "ex2_ar": "المدعي العام استجوب الشاهد.",
+    "rel": "accuser (متهم) · state lawyer (محامي الدولة)",
+    "ant": "defence (الدفاع)"
+   },
+   {
+    "w": "defence",
+    "ipa": "/dɪˈfens/",
+    "pron": "دِفِنس",
+    "pos": "noun",
+    "ar": "الدفاع",
+    "ex": "The defence asked for a shorter sentence.",
+    "ex_ar": "الدفاع طلب حكم أخف.",
+    "use": "defence = الدفاع في القضية، أو حماية (أمريكي: defense).",
+    "ex2": "The defence lawyer spoke for an hour.",
+    "ex2_ar": "محامي الدفاع اتكلم ساعة.",
+    "rel": "protection (حماية) · argument (حجة)",
+    "ant": "prosecution (الاتهام)"
+   },
+   {
+    "w": "prison",
+    "ipa": "/ˈprɪzn/",
+    "pron": "برِزَن",
+    "pos": "noun",
+    "ar": "سجن",
+    "ex": "He spent two years in prison.",
+    "ex_ar": "هو قضى سنتين في السجن.",
+    "use": "prison = سجن. prisoner = سجين.",
+    "ex2": "The prison is outside the city.",
+    "ex2_ar": "السجن برا المدينة.",
+    "rel": "jail (حبس) · custody (احتجاز)",
+    "ant": "freedom (حرية)"
+   },
+   {
+    "w": "offence",
+    "ipa": "/əˈfens/",
+    "pron": "أفِنس",
+    "pos": "noun",
+    "ar": "جريمة / مخالفة",
+    "ex": "Driving without a licence is an offence.",
+    "ex_ar": "السواقة من غير رخصة مخالفة.",
+    "use": "offence = مخالفة قانونية (أمريكي: offense).",
+    "ex2": "It was his first offence.",
+    "ex2_ar": "كانت أول مخالفة ليه.",
+    "rel": "crime (جريمة) · violation (مخالفة)"
+   },
+   {
+    "w": "appeal",
+    "ipa": "/əˈpiːl/",
+    "pron": "أبيل",
+    "pos": "noun / verb",
+    "ar": "استئناف / يستأنف",
+    "ex": "They filed an appeal against the verdict.",
+    "ex_ar": "قدموا استئناف ضد الحكم.",
+    "use": "appeal = استئناف حكم، أو مناشدة.",
+    "ex2": "The lawyer will appeal next week.",
+    "ex2_ar": "المحامي هيستأنف الأسبوع الجاي.",
+    "rel": "review (مراجعة) · challenge (طعن)"
+   },
+   {
+    "w": "bail",
+    "ipa": "/beɪl/",
+    "pron": "بيل",
+    "pos": "noun",
+    "ar": "كفالة / إفراج بضمان",
+    "ex": "He was released on bail until March.",
+    "ex_ar": "هو اترجّع بكفالة لحد مارس.",
+    "use": "bail = كفالة مالية للإفراج المؤقت.",
+    "ex2": "The judge set bail at ten thousand.",
+    "ex2_ar": "القاضي حدد الكفالة بعشرة آلاف.",
+    "rel": "security (ضمان) · release (إفراج)"
+   },
+   {
+    "w": "custody",
+    "ipa": "/ˈkʌstədi/",
+    "pron": "كَستَدي",
+    "pos": "noun",
+    "ar": "احتجاز / حضانة",
+    "ex": "The suspect is in police custody.",
+    "ex_ar": "المشتبه فيه في احتجاز الشرطة.",
+    "use": "custody = احتجاز، أو حضانة أطفال.",
+    "ex2": "She asked for custody of the children.",
+    "ex2_ar": "هي طلبت حضانة العيال.",
+    "rel": "detention (احتجاز) · care (رعاية)",
+    "ant": "release (إفراج)"
+   },
+   {
+    "w": "fraud",
+    "ipa": "/frɔːd/",
+    "pron": "فرُود",
+    "pos": "noun",
+    "ar": "نصب / احتيال",
+    "ex": "He was charged with bank fraud.",
+    "ex_ar": "هو اتهم بنصب بنكي.",
+    "use": "fraud = احتيال مالي. fraudulent = احتيالي.",
+    "ex2": "The company lost money through fraud.",
+    "ex2_ar": "الشركة خسرت فلوس بسبب نصب.",
+    "rel": "deception (خداع) · scam (نصب)"
+   },
+   {
+    "w": "theft",
+    "ipa": "/θeft/",
+    "pron": "ثِفت",
+    "pos": "noun",
+    "ar": "سرقة",
+    "ex": "Theft from shops rose last year.",
+    "ex_ar": "السرقة من المحلات زادت السنة اللي فاتت.",
+    "use": "theft = سرقة. thief = سارق.",
+    "ex2": "He reported the theft to the police.",
+    "ex2_ar": "هو بلغ الشرطة عن السرقة.",
+    "rel": "stealing (سرقة) · robbery (سطو)"
+   },
+   {
+    "w": "investigation",
+    "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
+    "pron": "إنفِستِجيشَن",
+    "pos": "noun",
+    "ar": "تحقيق",
+    "ex": "The investigation took six months.",
+    "ex_ar": "التحقيق أخد ست شهور.",
+    "use": "investigation = تحقيق رسمي. investigate = يحقق.",
+    "ex2": "A new investigation was opened.",
+    "ex2_ar": "تحقيق جديد اتفتح.",
+    "rel": "inquiry (تحقيق) · research (بحث)"
+   },
+   {
+    "w": "suspect",
+    "ipa": "/ˈsʌspekt/",
+    "pron": "سَسپِكت",
+    "pos": "noun / verb",
+    "ar": "مشتبه فيه / يشتبه",
+    "ex": "The suspect said nothing.",
+    "ex_ar": "المشتبه فيه مقالش حاجة.",
+    "use": "suspect = مشتبه فيه (اسم) أو يشك (فعل: səˈspekt).",
+    "ex2": "Police suspect the same group.",
+    "ex2_ar": "الشرطة بتشتبه في نفس المجموعة.",
+    "rel": "accused (متهم) · doubt (شك)"
+   },
+   {
+    "w": "sentence",
+    "ipa": "/ˈsentəns/",
+    "pron": "سِنتِنس",
+    "pos": "noun / verb",
+    "ar": "حكم / جملة",
+    "ex": "The judge gave him a two-year sentence.",
+    "ex_ar": "القاضي حكم عليه بسنتين.",
+    "use": "sentence = حكم قضائي، أو جملة لغوية.",
+    "ex2": "Write one sentence about the photo.",
+    "ex2_ar": "اكتب جملة واحدة عن الصورة.",
+    "rel": "ruling (حكم) · phrase (عبارة)"
+   },
+   {
+    "w": "accused",
+    "ipa": "/əˈkjuːzd/",
+    "pron": "أكيوزد",
+    "pos": "noun",
+    "ar": "المتهم",
+    "ex": "The accused denied every charge.",
+    "ex_ar": "المتهم أنكر كل التهم.",
+    "use": "the accused = المتهم في المحكمة. accuse = يتهم.",
+    "ex2": "The accused sat quietly with his lawyer.",
+    "ex2_ar": "المتهم قعد بهدوء مع محاميه.",
+    "rel": "suspect (مشتبه فيه) · defendant (مدعى عليه)"
+   },
+   {
+    "w": "parole",
+    "ipa": "/pəˈrəʊl/",
+    "pron": "بَرول",
+    "pos": "noun",
+    "ar": "إفراج مشروط",
+    "ex": "He was released on parole after two years.",
+    "ex_ar": "هو خرج بإفراج مشروط بعد سنتين.",
+    "use": "parole = خروج مبكر بشروط.",
+    "ex2": "Parole is reviewed every six months.",
+    "ex2_ar": "الإفراج المشروط بيتراجع كل ست شهور.",
+    "rel": "early release (إفراج مبكر) · probation (مراقبة)"
+   },
+   {
+    "w": "burglary",
+    "ipa": "/ˈbɜːɡləri/",
+    "pron": "بيرجلَري",
+    "pos": "noun",
+    "ar": "سرقة بالدخول على مكان",
+    "ex": "Burglary rose during the holidays.",
+    "ex_ar": "السرقة بالدخول زادت في الأجازات.",
+    "use": "burglary = سرقة من مكان مسكون. burglar = السارق.",
+    "ex2": "They reported a burglary at the shop.",
+    "ex2_ar": "هما بلّغوا عن سرقة في المحل.",
+    "rel": "theft (سرقة) · break-in (اقتحام)"
+   },
+   {
+    "w": "probation",
+    "ipa": "/prəˈbeɪʃn/",
+    "pron": "بروبيشن",
+    "pos": "noun",
+    "ar": "مراقبة / فترة اختبار",
+    "ex": "The court put him on probation for a year.",
+    "ex_ar": "المحكمة حطته تحت المراقبة لمدة سنة.",
+    "use": "probation = مراقبة قضائية بدل الحبس، أو فترة تجربة في شغل.",
+    "ex2": "New staff spend three months on probation.",
+    "ex2_ar": "الموظفين الجدد بيقضوا تلات شهور فترة تجربة.",
+    "rel": "parole (إفراج مشروط) · trial period (فترة تجربة)"
+   }
+  ],
+  "grammar": {
+   "title": "Verb patterns: stop, remember, regret, try + -ing or to",
+   "ar": "في أفعال بتتغير معناها حسب اللي بعدها. stop + ing = يوقف الحاجة (He stopped smoking). stop + to = يوقف عشان يعمل حاجة (He stopped to smoke). remember + ing = يفتكر حاجة حصلت (I remember locking it). remember + to = يفتكر يعمل حاجة (Remember to lock it). regret + ing = يندم على حاجة عملها. try + ing = يجرب طريقة. try + to = يحاول. mean + ing = يعني/يستلزم، mean + to = ينوي.",
+   "examples": [
+    [
+     "The witness stopped talking when the judge entered.",
+     "الشاهد وقف كلامه لما القاضي دخل."
+    ],
+    [
+     "He stopped to read the verdict again.",
+     "هو وقف عشان يقرا الحكم تاني."
+    ],
+    [
+     "I remember signing the document.",
+     "أنا فاكر إني مضيت المستند."
+    ],
+    [
+     "Remember to bring the evidence tomorrow.",
+     "افتكر تجيب الدليل بكرة."
+    ],
+    [
+     "She regrets not appealing the verdict.",
+     "هي بتندم إنها ماستأنفتش الحكم."
+    ],
+    [
+     "The lawyer tried calling the court twice.",
+     "المحامي جرب يكلم المحكمة مرتين."
+    ]
+   ],
+   "mistakes": [
+    [
+     "He stopped to smoke last year. (meant: quit)",
+     "He stopped smoking last year.",
+     "stop + ing = يبطّل."
+    ],
+    [
+     "I remember to lock the door yesterday.",
+     "I remember locking the door yesterday.",
+     "remember + ing لحاجة حصلت."
+    ],
+    [
+     "She regrets to appeal.",
+     "She regrets not appealing.",
+     "regret + ing للندم."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The trial starts on Monday, and the jury has been chosen.",
+    "ar": "المحاكمة بتبدأ الاثنين، وهيئة المحلفين اتاختارت."
+   },
+   {
+    "spk": "B",
+    "text": "Do you remember meeting the witness last year?",
+    "ar": "فاكر إنك قابلت الشاهد السنة اللي فاتت؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes. He stopped talking when the prosecutor arrived.",
+    "ar": "أيوه. هو وقف كلامه لما المدعي العام وصل."
+   },
+   {
+    "spk": "B",
+    "text": "Remember to bring the legal documents to court.",
+    "ar": "افتكر تجيب المستندات القانونية للمحكمة."
+   },
+   {
+    "spk": "A",
+    "text": "I will. The defence regrets not asking for bail earlier.",
+    "ar": "هجيب. الدفاع بيتندم إنه مطلبش كفالة بدري."
+   },
+   {
+    "spk": "B",
+    "text": "The suspect is still in custody, and the investigation continues.",
+    "ar": "المشتبه فيه لسه في الاحتجاز، والتحقيق مستمر."
+   },
+   {
+    "spk": "A",
+    "text": "If the verdict is guilty, they will appeal immediately.",
+    "ar": "لو الحكم مذنب، هيستأنفوا فورًا."
+   },
+   {
+    "spk": "B",
+    "text": "Fraud and theft cases usually take longer than a year.",
+    "ar": "قضايا النصب والسرقة عادة بتاخد أكتر من سنة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The witness stopped ___ when the judge entered.",
+    "options": [
+     "talking",
+     "to talk",
+     "talk",
+     "talked"
+    ],
+    "answer": 0,
+    "why": "stop + ing = يوقف الحاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "Remember ___ the documents to court.",
+    "options": [
+     "to bring",
+     "bringing",
+     "bring",
+     "brought"
+    ],
+    "answer": 0,
+    "why": "remember + to = يفتكر يعمل حاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "She regrets not ___ the verdict.",
+    "options": [
+     "appealing",
+     "to appeal",
+     "appeal",
+     "appealed"
+    ],
+    "answer": 0,
+    "why": "regret + ing للندم."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"the decision of a court or jury\"?",
+    "options": [
+     "verdict",
+     "bail",
+     "custody",
+     "offence"
+    ],
+    "answer": 0,
+    "why": "verdict = حكم."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"money paid to be released until the trial\"?",
+    "options": [
+     "bail",
+     "fine",
+     "fraud",
+     "theft"
+    ],
+    "answer": 0,
+    "why": "bail = كفالة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"witness\" mean?",
+    "options": [
+     "الدفاع",
+     "شاهد / يشهد",
+     "المدعي العام",
+     "محامي"
+    ],
+    "answer": 1,
+    "why": "witness = شاهد / يشهد"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"bail\" mean?",
+    "options": [
+     "احتجاز / حضانة",
+     "نصب / احتيال",
+     "سرقة",
+     "كفالة / إفراج بضمان"
+    ],
+    "answer": 3,
+    "why": "bail = كفالة / إفراج بضمان"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ had eight members.",
+    "answers": [
+     "jury"
+    ],
+    "why": "الكلمة المناسبة هنا: jury (هيئة محلفين)"
+   },
+   {
+    "type": "fill",
+    "q": "He spent two years in ___.",
+    "answers": [
+     "prison"
+    ],
+    "why": "الكلمة المناسبة هنا: prison (سجن)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ took six months.",
+    "answers": [
+     "investigation"
+    ],
+    "why": "الكلمة المناسبة هنا: investigation (تحقيق)"
+   },
+   {
+    "type": "fill",
+    "q": "He was released on ___ after two years.",
+    "answers": [
+     "parole"
+    ],
+    "why": "الكلمة المناسبة هنا: parole (إفراج مشروط)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"verdict\" mean?",
+    "options": [
+     "حكم / قرار هيئة المحلفين",
+     "محامي",
+     "نصب / احتيال",
+     "جريمة / مخالفة"
+    ],
+    "answer": 0,
+    "why": "verdict = حكم / قرار هيئة المحلفين"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"prosecutor\" mean?",
+    "options": [
+     "المدعي العام",
+     "جريمة / مخالفة",
+     "نصب / احتيال",
+     "حكم / جملة"
+    ],
+    "answer": 0,
+    "why": "prosecutor = المدعي العام"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"appeal\" mean?",
+    "options": [
+     "مراقبة / فترة اختبار",
+     "استئناف / يستأنف",
+     "نصب / احتيال",
+     "حكم / جملة"
+    ],
+    "answer": 1,
+    "why": "appeal = استئناف / يستأنف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"theft\" mean?",
+    "options": [
+     "سرقة",
+     "مراقبة / فترة اختبار",
+     "حكم / جملة",
+     "محامي"
+    ],
+    "answer": 0,
+    "why": "theft = سرقة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"accused\" mean?",
+    "options": [
+     "المتهم",
+     "محامي",
+     "جريمة / مخالفة",
+     "مراقبة / فترة اختبار"
+    ],
+    "answer": 0,
+    "why": "accused = المتهم"
+   }
+  ],
+  "rev": 2026120152
+ },
+ {
+  "id": "en-b2-u10-l2",
+  "lang": "en",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Law, crime and justice",
+  "order": 2,
+  "title": "Police work and investigation: must have, might have, can't have",
+  "goal": "Describe police work and investigations, and make deductions about the past.",
+  "explain_ar": "الدرس ده عن شغل المباحث والتحقيق: evidence, detective, forensic, clue, alibi, interrogation, confession, raid, patrol, warrant, fingerprint, surveillance, smuggle, counterfeit, blackmail, bribe, charge, detain, release, testify, statement, motive, enforce, inspector, undercover, accomplice, seize, culprit, trace, identify, getaway. وفي القواعد هنتعلم must/might/can't have + تصريف تالت للاستنتاج عن الماضي، ودي بتفرق كتير في الكلام عن جريمة حصلت.",
+  "vocab": [
+   {
+    "w": "detective",
+    "ipa": "/dɪˈtektɪv/",
+    "pron": "دِتِكتِف",
+    "pos": "noun",
+    "ar": "محقق / مباحث",
+    "ex": "A detective interviewed the neighbours.",
+    "ex_ar": "محقق سأل الجيران.",
+    "use": "detective = محقق في المباحث. detect = يكتشف.",
+    "ex2": "The detective worked on the case for months.",
+    "ex2_ar": "المحقق اشتغل على القضية لشهور.",
+    "rel": "investigator (محقق) · officer (ضابط)"
+   },
+   {
+    "w": "forensic",
+    "ipa": "/fəˈrensɪk/",
+    "pron": "فُرِنسِك",
+    "pos": "adjective",
+    "ar": "جنائي / طبي شرعي",
+    "ex": "Forensic tests found his fingerprints.",
+    "ex_ar": "التحاليل الجنائية لقت بصماته.",
+    "use": "forensic = متعلق بالأدلة العلمية في الجريمة.",
+    "ex2": "Forensic evidence decided the case.",
+    "ex2_ar": "الأدلة الجنائية حسمت القضية.",
+    "rel": "scientific (علمي) · legal (قانوني)"
+   },
+   {
+    "w": "alibi",
+    "ipa": "/ˈæləbaɪ/",
+    "pron": "آلَباي",
+    "pos": "noun",
+    "ar": "دليل غياب / عذر",
+    "ex": "His alibi was checked twice.",
+    "ex_ar": "دليل غيابه اتأكد منه مرتين.",
+    "use": "alibi = إثبات إنك كنت في مكان تاني وقت الجريمة.",
+    "ex2": "She has a strong alibi for that night.",
+    "ex2_ar": "عندها دليل غياب قوي لليلة دي.",
+    "rel": "excuse (عذر) · defence (دفاع)"
+   },
+   {
+    "w": "interrogation",
+    "ipa": "/ɪnˌterəˈɡeɪʃn/",
+    "pron": "إنتروجيشَن",
+    "pos": "noun",
+    "ar": "استجواب / تحقيق",
+    "ex": "The interrogation lasted six hours.",
+    "ex_ar": "الاستجواب استمر ست ساعات.",
+    "use": "interrogation = استجواب رسمي. interrogate = يستجوب.",
+    "ex2": "He refused to answer during the interrogation.",
+    "ex2_ar": "هو رفض يجاوب في الاستجواب.",
+    "rel": "questioning (استجواب) · interview (مقابلة)"
+   },
+   {
+    "w": "confession",
+    "ipa": "/kənˈfeʃn/",
+    "pron": "كُنفِشَن",
+    "pos": "noun",
+    "ar": "اعتراف",
+    "ex": "The judge read his confession aloud.",
+    "ex_ar": "القاضي قرا اعترافه بصوت عالي.",
+    "use": "confession = اعتراف. confess = يعترف.",
+    "ex2": "She made a full confession to the police.",
+    "ex2_ar": "هي عملت اعتراف كامل للشرطة.",
+    "rel": "admission (إقرار) · statement (إفادة)",
+    "ant": "denial (إنكار)"
+   },
+   {
+    "w": "raid",
+    "ipa": "/reɪd/",
+    "pron": "ريد",
+    "pos": "noun / verb",
+    "ar": "مداهمة",
+    "ex": "Police raided the warehouse at dawn.",
+    "ex_ar": "الشرطة داهمت المخزن الفجر.",
+    "use": "raid = مداهمة مفاجئة.",
+    "ex2": "The raid uncovered stolen goods.",
+    "ex2_ar": "المداهمة كشفت بضايع مسروقة.",
+    "rel": "search (تفتيش) · swoop (مداهمة)"
+   },
+   {
+    "w": "patrol",
+    "ipa": "/pəˈtrəʊl/",
+    "pron": "بَترُول",
+    "pos": "noun / verb",
+    "ar": "دورية",
+    "ex": "A patrol passes the street every hour.",
+    "ex_ar": "دورية بتعدي الشارع كل ساعة.",
+    "use": "patrol = دورية أو يتمشى للمراقبة.",
+    "ex2": "Officers patrol the market at night.",
+    "ex2_ar": "الضباط بيعملوا دوريات في السوق بالليل.",
+    "rel": "watch (مراقبة) · guard (حراسة)"
+   },
+   {
+    "w": "warrant",
+    "ipa": "/ˈwɒrənt/",
+    "pron": "وُورَنت",
+    "pos": "noun",
+    "ar": "أمر قضائي / تصريح",
+    "ex": "They entered the flat with a warrant.",
+    "ex_ar": "دخلوا الشقة بأمر قضائي.",
+    "use": "warrant = تصريح رسمي من المحكمة.",
+    "ex2": "The warrant allows a search of the car.",
+    "ex2_ar": "الأمر بيسمح بتفتيش العربية.",
+    "rel": "permit (تصريح) · authorisation (تفويض)"
+   },
+   {
+    "w": "fingerprint",
+    "ipa": "/ˈfɪŋɡəprɪnt/",
+    "pron": "فِينجربرِنت",
+    "pos": "noun",
+    "ar": "بصمة إصبع",
+    "ex": "A fingerprint matched the suspect.",
+    "ex_ar": "بصمة طابقت المشتبه فيه.",
+    "use": "fingerprint = بصمة. fingerprinting = أخذ البصمات.",
+    "ex2": "The glass carried three clear fingerprints.",
+    "ex2_ar": "الكوباية كان فيها تلات بصمات واضحة.",
+    "rel": "print (أثر) · mark (علامة)"
+   },
+   {
+    "w": "surveillance",
+    "ipa": "/səˈveɪləns/",
+    "pron": "سُوفيلَنس",
+    "pos": "noun",
+    "ar": "مراقبة",
+    "ex": "The shop is under constant surveillance.",
+    "ex_ar": "المحل تحت مراقبة مستمرة.",
+    "use": "surveillance = مراقبة بالكاميرات أو بالناس.",
+    "ex2": "Surveillance cameras recorded the whole night.",
+    "ex2_ar": "كاميرات المراقبة سجلت الليل كله.",
+    "rel": "monitoring (مراقبة) · observation (رصد)"
+   },
+   {
+    "w": "smuggle",
+    "ipa": "/ˈsmʌɡl/",
+    "pron": "سمَاجل",
+    "pos": "verb",
+    "ar": "يهرّب",
+    "ex": "They tried to smuggle phones into the prison.",
+    "ex_ar": "هما حاولوا يهرّبوا موبايلات جوه السجن.",
+    "use": "smuggle = يهرّب حاجة سرًا. smuggler = مهرب.",
+    "ex2": "Gold was smuggled across the border.",
+    "ex2_ar": "الدهب اتهرّب عبر الحدود.",
+    "rel": "traffic (يتاجر) · sneak (يدس)"
+   },
+   {
+    "w": "counterfeit",
+    "ipa": "/ˈkaʊntəfɪt/",
+    "pron": "كاونتَفِت",
+    "pos": "adjective / verb",
+    "ar": "مزوّر / يزوّر",
+    "ex": "Counterfeit notes were found in the drawer.",
+    "ex_ar": "فلوس مزورة اتلقت في الدرج.",
+    "use": "counterfeit = مقلد بشكل غير قانوني.",
+    "ex2": "He was charged with counterfeiting documents.",
+    "ex2_ar": "اتهم بتزوير مستندات.",
+    "rel": "fake (مزيف) · forged (مزوّر)",
+    "ant": "genuine (أصلي)"
+   },
+   {
+    "w": "blackmail",
+    "ipa": "/ˈblækmeɪl/",
+    "pron": "بلاك ميل",
+    "pos": "noun / verb",
+    "ar": "ابتزاز",
+    "ex": "She reported him for blackmail.",
+    "ex_ar": "هي بلّغت عنه بتهمة الابتزاز.",
+    "use": "blackmail = تهديد لفضح سر مقابل فلوس.",
+    "ex2": "He tried to blackmail his old boss.",
+    "ex2_ar": "هو حاول يبتز مديره القديم.",
+    "rel": "extortion (ابتزاز) · threat (تهديد)"
+   },
+   {
+    "w": "bribe",
+    "ipa": "/braɪb/",
+    "pron": "برايب",
+    "pos": "noun / verb",
+    "ar": "رشوة / يرشي",
+    "ex": "He refused to take a bribe.",
+    "ex_ar": "هو رفض ياخد رشوة.",
+    "use": "bribe = رشوة. bribery = رشوة (الجريمة).",
+    "ex2": "They offered the officer a bribe.",
+    "ex2_ar": "هما عرضوا على الضابط رشوة.",
+    "rel": "payment (دفع) · corruption (فساد)"
+   },
+   {
+    "w": "detain",
+    "ipa": "/dɪˈteɪn/",
+    "pron": "دِتَين",
+    "pos": "verb",
+    "ar": "يحتجز",
+    "ex": "Police can detain someone for questioning.",
+    "ex_ar": "الشرطة تقدر تحتجز حد للاستجواب.",
+    "use": "detain = يحتجز لفترة قصيرة. detention = احتجاز.",
+    "ex2": "Two men were detained at the airport.",
+    "ex2_ar": "اتنين اتحتجزوا في المطار.",
+    "rel": "hold (يحتجز) · arrest (يقبض)",
+    "ant": "release (يفرج)"
+   },
+   {
+    "w": "testify",
+    "ipa": "/ˈtestɪfaɪ/",
+    "pron": "تِستِفاي",
+    "pos": "verb",
+    "ar": "يشهد",
+    "ex": "Two witnesses agreed to testify.",
+    "ex_ar": "شاهدين وافقوا يشهدوا.",
+    "use": "testify = يشهد في المحكمة. testimony = شهادة.",
+    "ex2": "She testified against her own neighbour.",
+    "ex2_ar": "هي شهدت ضد جارها.",
+    "rel": "witness (يشهد) · state (يقرر)"
+   },
+   {
+    "w": "motive",
+    "ipa": "/ˈməʊtɪv/",
+    "pron": "مُوتِف",
+    "pos": "noun",
+    "ar": "دافع",
+    "ex": "Money was the obvious motive.",
+    "ex_ar": "الفلوس كانت الدافع الواضح.",
+    "use": "motive = سبب الجريمة. motivate = يحفز.",
+    "ex2": "Police found no motive for the attack.",
+    "ex2_ar": "الشرطة مالقيتش دافع للهجوم.",
+    "rel": "reason (سبب) · purpose (غرض)"
+   },
+   {
+    "w": "enforce",
+    "ipa": "/ɪnˈfɔːs/",
+    "pron": "إنفُورس",
+    "pos": "verb",
+    "ar": "ينفذ / يطبق",
+    "ex": "Police enforce the speed limit strictly.",
+    "ex_ar": "الشرطة بتطبق حد السرعة بحزم.",
+    "use": "enforce = يطبق القانون. enforcement = تنفيذ.",
+    "ex2": "New rules will be enforced next month.",
+    "ex2_ar": "قواعد جديدة هتتطبق الشهر الجاي.",
+    "rel": "apply (يطبق) · impose (يفرض)"
+   },
+   {
+    "w": "inspector",
+    "ipa": "/ɪnˈspektə/",
+    "pron": "إنسبِكتَر",
+    "pos": "noun",
+    "ar": "مفتش",
+    "ex": "The inspector asked to see the records.",
+    "ex_ar": "المفتش طلب يشوف السجلات.",
+    "use": "inspector = مفتش أو رتبة شرطة. inspect = يفتش.",
+    "ex2": "An inspector visited the factory twice.",
+    "ex2_ar": "مفتش زار المصنع مرتين.",
+    "rel": "officer (ضابط) · examiner (فاحص)"
+   },
+   {
+    "w": "undercover",
+    "ipa": "/ˌʌndəˈkʌvə/",
+    "pron": "أندَكافَر",
+    "pos": "adjective",
+    "ar": "سري / متخفي",
+    "ex": "He worked undercover for six months.",
+    "ex_ar": "هو اشتغل متخفي ست شهور.",
+    "use": "undercover = شغل سري بدون زي رسمي.",
+    "ex2": "Undercover officers watched the flat.",
+    "ex2_ar": "ضباط متخفين راقبوا الشقة.",
+    "rel": "secret (سري) · covert (خفي)",
+    "ant": "open (علني)"
+   }
+  ],
+  "grammar": {
+   "title": "Modals of deduction about the past: must have, might have, can't have",
+   "ar": "بنستخدم must have + تصريف تالت لما نكون متأكدين إن حاجة حصلت: The door was open, so he must have left it. وmight/may have + تصريف تالت لما تكون محتملة: She might have taken the wrong bag. وcan't have + تصريف تالت لما نكون متأكدين إنها مستحيل حصلت: He can't have seen us, it was dark. وcould have = كان ممكن (احتمال أو نقد لطيف). التركيز على التصريف التالت (past participle) مش على الماضي البسيط.",
+   "examples": [
+    [
+     "The window was broken, so someone must have forced it.",
+     "الشباك كان مكسور، يبقى أكيد حد كسره بالقوة."
+    ],
+    [
+     "She might have left her phone at the station.",
+     "ممكن تكون سيبت تليفونها في المحطة."
+    ],
+    [
+     "They can't have arrested him without evidence.",
+     "مستحيل يكونوا قبضوا عليه من غير دليل."
+    ],
+    [
+     "The suspect could have escaped through the garden.",
+     "كان ممكن المشتبه فيه يهرب من الجنينه."
+    ],
+    [
+     "He must have known about the warrant.",
+     "أكيد كان عارف بأمر القبض."
+    ],
+    [
+     "The detective may have missed a small clue.",
+     "ممكن يكون المحقق فاته خيط صغير."
+    ]
+   ],
+   "mistakes": [
+    [
+     "He must has left. ",
+     "He must have left.",
+     "بعد must بنستخدم have مش has."
+    ],
+    [
+     "She can't saw us. ",
+     "She can't have seen us.",
+     "بعد can't بنستخدم have + تصريف تالت."
+    ],
+    [
+     "He must left early. ",
+     "He must have left early.",
+     "لازم have قبل التصريف التالت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The shop was robbed last night, and the window is broken.",
+    "ar": "المحل اتسرق امبارح بالليل، والشباك مكسور."
+   },
+   {
+    "spk": "B",
+    "text": "The thief must have used a tool on the lock.",
+    "ar": "أكيد الحرامي استخدم حاجة على الكالون."
+   },
+   {
+    "spk": "A",
+    "text": "A detective found a fingerprint on the glass.",
+    "ar": "محقق لقى بصمة على الكوباية."
+   },
+   {
+    "spk": "B",
+    "text": "Then he can't have worn gloves all the time.",
+    "ar": "يبقى مستحيل يكون لبس جوانتي طول الوقت."
+   },
+   {
+    "spk": "A",
+    "text": "He might have taken the cash and left the rest.",
+    "ar": "ممكن يكون خد الكاش وساب الباقي."
+   },
+   {
+    "spk": "B",
+    "text": "Do we have a warrant to search the flat?",
+    "ar": "عندنا أمر قضائي نفتش الشقة؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, and officers are already on patrol outside.",
+    "ar": "أيوه، وضباط بالفعل بيعملوا دوريات برا."
+   },
+   {
+    "spk": "B",
+    "text": "His alibi must have been false, so we will detain him tonight.",
+    "ar": "أكيد دليل غيابه كان كدب، فهنحتجزه الليلة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The window was broken, so someone ___ forced it.",
+    "options": [
+     "must have",
+     "must has",
+     "must",
+     "must had"
+    ],
+    "answer": 0,
+    "why": "must have + تصريف تالت للاستنتاج القوي."
+   },
+   {
+    "type": "mcq",
+    "q": "They ___ arrested him without evidence, it is impossible.",
+    "options": [
+     "can't have",
+     "can't has",
+     "can't",
+     "couldn't have been"
+    ],
+    "answer": 0,
+    "why": "can't have + تصريف تالت = مستحيل حصل."
+   },
+   {
+    "type": "mcq",
+    "q": "She ___ taken the wrong bag, it looks similar.",
+    "options": [
+     "might have",
+     "might has",
+     "might to have",
+     "might"
+    ],
+    "answer": 0,
+    "why": "might have + تصريف تالت = احتمال."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"proof that you were somewhere else during a crime\"?",
+    "options": [
+     "alibi",
+     "warrant",
+     "clue",
+     "motive"
+    ],
+    "answer": 0,
+    "why": "alibi = دليل غياب."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a formal paper allowing police to search\"?",
+    "options": [
+     "warrant",
+     "bribe",
+     "patrol",
+     "statement"
+    ],
+    "answer": 0,
+    "why": "warrant = أمر قضائي."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"alibi\" mean?",
+    "options": [
+     "مداهمة",
+     "دليل غياب / عذر",
+     "اعتراف",
+     "استجواب / تحقيق"
+    ],
+    "answer": 1,
+    "why": "alibi = دليل غياب / عذر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"surveillance\" mean?",
+    "options": [
+     "يهرّب",
+     "مزوّر / يزوّر",
+     "ابتزاز",
+     "مراقبة"
+    ],
+    "answer": 3,
+    "why": "surveillance = مراقبة"
+   },
+   {
+    "type": "fill",
+    "q": "___ tests found his fingerprints.",
+    "answers": [
+     "Forensic"
+    ],
+    "why": "الكلمة المناسبة هنا: forensic (جنائي / طبي شرعي)"
+   },
+   {
+    "type": "fill",
+    "q": "Police ___ the warehouse at dawn.",
+    "answers": [
+     "raided"
+    ],
+    "why": "الكلمة المناسبة هنا: raid (مداهمة)"
+   },
+   {
+    "type": "fill",
+    "q": "Police can ___ someone for questioning.",
+    "answers": [
+     "detain"
+    ],
+    "why": "الكلمة المناسبة هنا: detain (يحتجز)"
+   },
+   {
+    "type": "fill",
+    "q": "He worked ___ for six months.",
+    "answers": [
+     "undercover"
+    ],
+    "why": "الكلمة المناسبة هنا: undercover (سري / متخفي)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"detective\" mean?",
+    "options": [
+     "محقق / مباحث",
+     "استجواب / تحقيق",
+     "مزوّر / يزوّر",
+     "أمر قضائي / تصريح"
+    ],
+    "answer": 0,
+    "why": "detective = محقق / مباحث"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"confession\" mean?",
+    "options": [
+     "اعتراف",
+     "أمر قضائي / تصريح",
+     "مزوّر / يزوّر",
+     "يشهد"
+    ],
+    "answer": 0,
+    "why": "confession = اعتراف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"fingerprint\" mean?",
+    "options": [
+     "سري / متخفي",
+     "بصمة إصبع",
+     "مزوّر / يزوّر",
+     "يشهد"
+    ],
+    "answer": 1,
+    "why": "fingerprint = بصمة إصبع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"blackmail\" mean?",
+    "options": [
+     "ابتزاز",
+     "سري / متخفي",
+     "يشهد",
+     "استجواب / تحقيق"
+    ],
+    "answer": 0,
+    "why": "blackmail = ابتزاز"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"motive\" mean?",
+    "options": [
+     "دافع",
+     "استجواب / تحقيق",
+     "أمر قضائي / تصريح",
+     "سري / متخفي"
+    ],
+    "answer": 0,
+    "why": "motive = دافع"
+   }
+  ],
+  "rev": 2026120152
+ },
+ {
+  "id": "en-b2-u10-l3",
+  "lang": "en",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Law, crime and justice",
+  "order": 3,
+  "title": "Justice, rights and punishment: wish, if only, should have",
+  "goal": "Discuss justice, rights and punishment, and express regret or criticism about the past.",
+  "explain_ar": "الدرس ده عن العدالة والحقوق والعقاب: justice, fair, unfair, rights, freedom, equality, discrimination, abuse, victim, compensation, imprisonment, reform, rehabilitate, deterrent, hearing, acquit, convict, blame, apology, forgive, mercy, harsh, lenient, tribunal, plaintiff, sue, damages, injustice, wrongdoing, fairness, accountability, protest. وفي القواعد هنتعلم wish / if only + past perfect للندم، وshould have + تصريف تالت للوم، ودي أهم تركيبات B2 في الكلام عن قرارات قديمة.",
+  "vocab": [
+   {
+    "w": "rights",
+    "ipa": "/raɪts/",
+    "pron": "رايتس",
+    "pos": "noun",
+    "ar": "حقوق",
+    "ex": "Workers have the right to a break.",
+    "ex_ar": "الشغالين لهم حق في راحة.",
+    "use": "rights = حقوق. right = حق أو صح.",
+    "ex2": "The law protects children's rights.",
+    "ex2_ar": "القانون بيحمي حقوق الأطفال.",
+    "rel": "entitlements (استحقاقات) · freedoms (حريات)",
+    "ant": "duties (واجبات)"
+   },
+   {
+    "w": "freedom",
+    "ipa": "/ˈfriːdəm/",
+    "pron": "فرِيدَم",
+    "pos": "noun",
+    "ar": "حرية",
+    "ex": "Freedom of speech has limits.",
+    "ex_ar": "حرية الكلام ليها حدود.",
+    "use": "freedom = حرية. free = حر.",
+    "ex2": "He spent five years without freedom.",
+    "ex2_ar": "هو قضى خمس سنين من غير حرية.",
+    "rel": "liberty (حرية) · independence (استقلال)",
+    "ant": "captivity (أسر)"
+   },
+   {
+    "w": "equality",
+    "ipa": "/iˈkwɒləti/",
+    "pron": "إكوُولِتي",
+    "pos": "noun",
+    "ar": "مساواة",
+    "ex": "The law promises equality before the court.",
+    "ex_ar": "القانون بيوعد بمساواة قدام المحكمة.",
+    "use": "equality = مساواة. equal = متساوي.",
+    "ex2": "They campaigned for equality at work.",
+    "ex2_ar": "هما طالبوا بالمساواة في الشغل.",
+    "rel": "fairness (إنصاف) · parity (تكافؤ)",
+    "ant": "inequality (تفاوت)"
+   },
+   {
+    "w": "discrimination",
+    "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
+    "pron": "دِسكرِمِنِيشَن",
+    "pos": "noun",
+    "ar": "تمييز",
+    "ex": "Discrimination at work is illegal.",
+    "ex_ar": "التمييز في الشغل غير قانوني.",
+    "use": "discrimination = تمييز ضد حد. discriminate = يميز.",
+    "ex2": "She complained about age discrimination.",
+    "ex2_ar": "هي اشتكت من التمييز بسبب السن.",
+    "rel": "bias (تحيز) · prejudice (تعصب)",
+    "ant": "equality (مساواة)"
+   },
+   {
+    "w": "abuse",
+    "ipa": "/əˈbjuːs/",
+    "pron": "أبيُوس",
+    "pos": "noun",
+    "ar": "إساءة / تعسف",
+    "ex": "The report describes abuse of power.",
+    "ex_ar": "التقرير بيوصف تعسف في استخدام السلطة.",
+    "use": "abuse = إساءة (اسم)، والفعل بينطق أبْيُوز.",
+    "ex2": "He was punished for abuse of his position.",
+    "ex2_ar": "اتعاقب على إساءة استخدام منصبه.",
+    "rel": "mistreatment (سوء معاملة) · misuse (سوء استعمال)"
+   },
+   {
+    "w": "compensation",
+    "ipa": "/ˌkɒmpenˈseɪʃn/",
+    "pron": "كُومبِنسِيشَن",
+    "pos": "noun",
+    "ar": "تعويض",
+    "ex": "The court ordered compensation for the damage.",
+    "ex_ar": "المحكمة أمرت بتعويض عن الضرر.",
+    "use": "compensation = تعويض مادي. compensate = يعوض.",
+    "ex2": "He received compensation for lost wages.",
+    "ex2_ar": "هو أخد تعويض عن أجور ضايعة.",
+    "rel": "payment (دفع) · damages (تعويضات)"
+   },
+   {
+    "w": "imprisonment",
+    "ipa": "/ɪmˈprɪznmənt/",
+    "pron": "إمبرِزنمَنت",
+    "pos": "noun",
+    "ar": "سجن / حبس",
+    "ex": "The maximum is ten years' imprisonment.",
+    "ex_ar": "الحد الأقصى عشر سنين حبس.",
+    "use": "imprisonment = الحبس كعقوبة. imprison = يسجن.",
+    "ex2": "He faced life imprisonment.",
+    "ex2_ar": "كان متوقع له حبس مؤبد.",
+    "rel": "jail (حبس) · detention (احتجاز)",
+    "ant": "release (إفراج)"
+   },
+   {
+    "w": "reform",
+    "ipa": "/rɪˈfɔːm/",
+    "pron": "رِفُورم",
+    "pos": "noun / verb",
+    "ar": "إصلاح",
+    "ex": "The prison system needs reform.",
+    "ex_ar": "نظام السجون محتاج إصلاح.",
+    "use": "reform = إصلاح أو يعدل سلوكه.",
+    "ex2": "He promised to reform after release.",
+    "ex2_ar": "هو وعد إنه يتعدل بعد الخروج.",
+    "rel": "improvement (تحسين) · change (تغيير)"
+   },
+   {
+    "w": "rehabilitate",
+    "ipa": "/ˌriːəˈbɪlɪteɪt/",
+    "pron": "رِيَابِلِتِيت",
+    "pos": "verb",
+    "ar": "يؤهل / يعيد تأهيل",
+    "ex": "The programme helps rehabilitate young offenders.",
+    "ex_ar": "البرنامج بيساعد في تأهيل المخالفين الصغيرين.",
+    "use": "rehabilitate = يعيد تأهيل حد للحياة الطبيعية. rehabilitation = تأهيل.",
+    "ex2": "Prisons should rehabilitate, not only punish.",
+    "ex2_ar": "السجون المفروض تأهل مش تعاقب بس.",
+    "rel": "restore (يستعيد) · retrain (يعيد التدريب)"
+   },
+   {
+    "w": "deterrent",
+    "ipa": "/dɪˈterənt/",
+    "pron": "دِتِرَنت",
+    "pos": "noun",
+    "ar": "رادع",
+    "ex": "High fines act as a deterrent.",
+    "ex_ar": "الغرامات العالية بتعمل كرادع.",
+    "use": "deterrent = حاجة تمنع الناس تعمل جريمة. deter = يردع.",
+    "ex2": "Does the death penalty work as a deterrent?",
+    "ex2_ar": "هل عقوبة الإعدام بتشتغل كرادع؟",
+    "rel": "warning (تحذير) · discouragement (تنفير)"
+   },
+   {
+    "w": "hearing",
+    "ipa": "/ˈhɪərɪŋ/",
+    "pron": "هيرِنغ",
+    "pos": "noun",
+    "ar": "جلسة استماع",
+    "ex": "The hearing is set for next Tuesday.",
+    "ex_ar": "الجلسة محددة الثلاثاء الجاي.",
+    "use": "hearing = جلسة قدام المحكمة أو لجنة، أو حاسة السمع.",
+    "ex2": "Both sides spoke at the hearing.",
+    "ex2_ar": "الطرفين اتكلموا في الجلسة.",
+    "rel": "session (جلسة) · trial (محاكمة)"
+   },
+   {
+    "w": "acquit",
+    "ipa": "/əˈkwɪt/",
+    "pron": "أكوِت",
+    "pos": "verb",
+    "ar": "يبرئ",
+    "ex": "The jury acquitted him on all charges.",
+    "ex_ar": "هيئة المحلفين برّأته من كل التهم.",
+    "use": "acquit = يبرئ من التهمة. acquittal = براءة.",
+    "ex2": "She was acquitted after a short trial.",
+    "ex2_ar": "هي اتبرأت بعد محاكمة قصيرة.",
+    "rel": "clear (يبرئ) · absolve (يعفي)",
+    "ant": "convict (يدين)"
+   },
+   {
+    "w": "convict",
+    "ipa": "/kənˈvɪkt/",
+    "pron": "كُنفِكت",
+    "pos": "verb / noun",
+    "ar": "يدين / مدان",
+    "ex": "He was convicted of fraud last year.",
+    "ex_ar": "هو اتأدان بالنصب السنة اللي فاتت.",
+    "use": "convict (فعل) = يدين، و(اسم) = مدان بينطق كُونفِكت.",
+    "ex2": "The court convicted two of the three men.",
+    "ex2_ar": "المحكمة أدانت اتنين من التلاتة.",
+    "rel": "find guilty (يدين) · sentence (يحكم)",
+    "ant": "acquit (يبرئ)"
+   },
+   {
+    "w": "blame",
+    "ipa": "/bleɪm/",
+    "pron": "بليم",
+    "pos": "verb / noun",
+    "ar": "يلوم / لوم",
+    "ex": "Do not blame the victim.",
+    "ex_ar": "متلومش الضحية.",
+    "use": "blame = يلوم أو لوم. to blame = المسؤول.",
+    "ex2": "Who is to blame for the delay?",
+    "ex2_ar": "مين المسؤول عن التأخير؟",
+    "rel": "accuse (يتهم) · criticise (ينتقد)",
+    "ant": "praise (يمدح)"
+   },
+   {
+    "w": "apology",
+    "ipa": "/əˈpɒlədʒi/",
+    "pron": "أبُولُوجي",
+    "pos": "noun",
+    "ar": "اعتذار",
+    "ex": "The company issued a public apology.",
+    "ex_ar": "الشركة أصدرت اعتذار علني.",
+    "use": "apology = اعتذار. apologise = يعتذر.",
+    "ex2": "He accepted her apology and moved on.",
+    "ex2_ar": "هو قبل اعتذارها وكمل حياته.",
+    "rel": "regret (أسف) · excuse (عذر)"
+   },
+   {
+    "w": "forgive",
+    "ipa": "/fəˈɡɪv/",
+    "pron": "فُوجِف",
+    "pos": "verb",
+    "ar": "يسامح",
+    "ex": "The family chose to forgive him.",
+    "ex_ar": "العيلة اختارت تسامحه.",
+    "use": "forgive = يسامح. forgiveness = تسامح.",
+    "ex2": "It is hard to forgive a lie like that.",
+    "ex2_ar": "صعب تسامح كدبة زي دي.",
+    "rel": "pardon (يعفو) · excuse (يعذر)",
+    "ant": "blame (يلوم)"
+   },
+   {
+    "w": "mercy",
+    "ipa": "/ˈmɜːsi/",
+    "pron": "ميرسي",
+    "pos": "noun",
+    "ar": "رحمة",
+    "ex": "The judge showed mercy because of his age.",
+    "ex_ar": "القاضي رحمه بسبب سنه.",
+    "use": "mercy = رحمة أو تخفيف. merciful = رحيم.",
+    "ex2": "They begged for mercy.",
+    "ex2_ar": "هما ترجّوا الرحمة.",
+    "rel": "compassion (تعاطف) · leniency (تساهل)",
+    "ant": "cruelty (قسوة)"
+   },
+   {
+    "w": "harsh",
+    "ipa": "/hɑːʃ/",
+    "pron": "هاش",
+    "pos": "adjective",
+    "ar": "قاسي / قوي",
+    "ex": "The punishment seemed harsh for a first offence.",
+    "ex_ar": "العقاب بان قاسي لأول مخالفة.",
+    "use": "harsh = قاسي (عقاب، كلام، ظروف).",
+    "ex2": "Harsh weather stopped the search.",
+    "ex2_ar": "جو قاسي وقف البحث.",
+    "rel": "severe (صارم) · strict (متشدد)",
+    "ant": "lenient (متساهل)"
+   },
+   {
+    "w": "lenient",
+    "ipa": "/ˈliːniənt/",
+    "pron": "لِينِيَنت",
+    "pos": "adjective",
+    "ar": "متساهل / رحيم",
+    "ex": "The court was lenient with the young driver.",
+    "ex_ar": "المحكمة كانت متساهلة مع السواق الصغير.",
+    "use": "lenient = متساهل في العقاب.",
+    "ex2": "Some people think the sentence was too lenient.",
+    "ex2_ar": "ناس شايفة إن الحكم متساهل أوي.",
+    "rel": "mild (خفيف) · forgiving (مسامح)",
+    "ant": "harsh (قاسي)"
+   },
+   {
+    "w": "tribunal",
+    "ipa": "/traɪˈbjuːnl/",
+    "pron": "ترايبُونَل",
+    "pos": "noun",
+    "ar": "محكمة / هيئة قضائية",
+    "ex": "The case went to an employment tribunal.",
+    "ex_ar": "القضية راحت محكمة عمالية.",
+    "use": "tribunal = هيئة قضائية متخصصة.",
+    "ex2": "The tribunal ruled in her favour.",
+    "ex2_ar": "الهيئة حكمت لصالحها.",
+    "rel": "court (محكمة) · panel (لجنة)"
+   }
+  ],
+  "grammar": {
+   "title": "Regrets and criticism: wish / if only + past perfect, should have",
+   "ar": "wish / if only + past perfect = نتمنى إن حاجة حصلت بشكل تاني في الماضي (ندم): I wish I had appealed. if only they had listened. should have + تصريف تالت = كان المفروض تعمل حاجة ومعملهاش (لوم): You should have told the police. shouldn't have = كان المفروض متعملش: He shouldn't have signed it. وwish + past simple = نتمنى الوضع الحالي يتغير: I wish the system were fairer.",
+   "examples": [
+    [
+     "I wish I had asked for a lawyer earlier.",
+     "كنت أتمنى إني كنت طلبت محامي بدري."
+    ],
+    [
+     "If only the court had listened to the witness.",
+     "يا ريت المحكمة كانت سمعت الشاهد."
+    ],
+    [
+     "You should have reported it immediately.",
+     "كان المفروض تبلغ عنه فورًا."
+    ],
+    [
+     "He shouldn't have paid the fine without a receipt.",
+     "كان المفروض ميدفعش الغرامة من غير إيصال."
+    ],
+    [
+     "I wish the law were clearer about this.",
+     "نفسي القانون يكون أوضح في الموضوع ده."
+    ],
+    [
+     "If only they hadn't destroyed the evidence.",
+     "يا ريتهم مكانوش دمروا الدليل."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I wish I appealed last year.",
+     "I wish I had appealed last year.",
+     "wish + past perfect للماضي."
+    ],
+    [
+     "You should reported it.",
+     "You should have reported it.",
+     "should have + تصريف تالت."
+    ],
+    [
+     "If only he would have listened then.",
+     "If only he had listened then.",
+     "للماضي بنستخدم had + تصريف تالت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The verdict came out yesterday, and it was harsh.",
+    "ar": "الحكم طلع امبارح، وكان قاسي."
+   },
+   {
+    "spk": "B",
+    "text": "I wish we had asked for a better lawyer.",
+    "ar": "كنت أتمنى كنا طلبنا محامي أحسن."
+   },
+   {
+    "spk": "A",
+    "text": "We should have appealed within the deadline.",
+    "ar": "كان المفروض استأنفنا في الميعاد."
+   },
+   {
+    "spk": "B",
+    "text": "If only the judge had shown some mercy.",
+    "ar": "يا ريت القاضي كان رحم شوية."
+   },
+   {
+    "spk": "A",
+    "text": "The victim asked for compensation, not imprisonment.",
+    "ar": "الضحية طلبت تعويض، مش حبس."
+   },
+   {
+    "spk": "B",
+    "text": "He shouldn't have spoken during the hearing.",
+    "ar": "كان المفروض ميتكلمش في الجلسة."
+   },
+   {
+    "spk": "A",
+    "text": "There is a new hearing next month about fairness.",
+    "ar": "فيه جلسة جديدة الشهر الجاي عن الإنصاف."
+   },
+   {
+    "spk": "B",
+    "text": "Then we can sue for damages and demand accountability.",
+    "ar": "يبقى نقدر نرفع قضية تعويضات ونطالب بالمحاسبة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I wish I ___ a lawyer earlier.",
+    "options": [
+     "had asked for",
+     "asked for",
+     "have asked for",
+     "would ask for"
+    ],
+    "answer": 0,
+    "why": "wish + past perfect للندم على الماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "You ___ reported it immediately.",
+    "options": [
+     "should have",
+     "should",
+     "should has",
+     "must"
+    ],
+    "answer": 0,
+    "why": "should have + تصريف تالت = كان المفروض."
+   },
+   {
+    "type": "mcq",
+    "q": "If only the judge ___ some mercy.",
+    "options": [
+     "had shown",
+     "showed",
+     "has shown",
+     "shows"
+    ],
+    "answer": 0,
+    "why": "if only + past perfect للماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a punishment that stops people doing something\"?",
+    "options": [
+     "deterrent",
+     "hearing",
+     "plaintiff",
+     "mercy"
+    ],
+    "answer": 0,
+    "why": "deterrent = رادع."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"money a court orders for damage\"?",
+    "options": [
+     "damages",
+     "fine",
+     "bail",
+     "bribe"
+    ],
+    "answer": 0,
+    "why": "damages = تعويضات."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"equality\" mean?",
+    "options": [
+     "تعويض",
+     "مساواة",
+     "إساءة / تعسف",
+     "تمييز"
+    ],
+    "answer": 1,
+    "why": "equality = مساواة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"deterrent\" mean?",
+    "options": [
+     "جلسة استماع",
+     "يبرئ",
+     "يدين / مدان",
+     "رادع"
+    ],
+    "answer": 3,
+    "why": "deterrent = رادع"
+   },
+   {
+    "type": "fill",
+    "q": "The law promises ___ before the court.",
+    "answers": [
+     "equality"
+    ],
+    "why": "الكلمة المناسبة هنا: equality (مساواة)"
+   },
+   {
+    "type": "fill",
+    "q": "The maximum is ten years' ___.",
+    "answers": [
+     "imprisonment"
+    ],
+    "why": "الكلمة المناسبة هنا: imprisonment (سجن / حبس)"
+   },
+   {
+    "type": "fill",
+    "q": "The jury ___ him on all charges.",
+    "answers": [
+     "acquitted"
+    ],
+    "why": "الكلمة المناسبة هنا: acquit (يبرئ)"
+   },
+   {
+    "type": "fill",
+    "q": "The case went to an employment ___.",
+    "answers": [
+     "tribunal"
+    ],
+    "why": "الكلمة المناسبة هنا: tribunal (محكمة / هيئة قضائية)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"freedom\" mean?",
+    "options": [
+     "يدين / مدان",
+     "يؤهل / يعيد تأهيل",
+     "إساءة / تعسف",
+     "حرية"
+    ],
+    "answer": 3,
+    "why": "freedom = حرية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"compensation\" mean?",
+    "options": [
+     "رحمة",
+     "يدين / مدان",
+     "يؤهل / يعيد تأهيل",
+     "تعويض"
+    ],
+    "answer": 3,
+    "why": "compensation = تعويض"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"deterrent\" mean?",
+    "options": [
+     "يدين / مدان",
+     "حقوق",
+     "رحمة",
+     "رادع"
+    ],
+    "answer": 3,
+    "why": "deterrent = رادع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"blame\" mean?",
+    "options": [
+     "حقوق",
+     "إساءة / تعسف",
+     "يلوم / لوم",
+     "رحمة"
+    ],
+    "answer": 2,
+    "why": "blame = يلوم / لوم"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"harsh\" mean?",
+    "options": [
+     "يؤهل / يعيد تأهيل",
+     "إساءة / تعسف",
+     "قاسي / قوي",
+     "حقوق"
+    ],
+    "answer": 2,
+    "why": "harsh = قاسي / قوي"
+   }
+  ],
+  "rev": 2026120152
+ },
+ {
+  "id": "en-b2-u10-test",
+  "lang": "en",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Law, crime and justice",
+  "order": 4,
+  "title": "Unit 10 review test: Law, crime and justice",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة العاشرة: كلمات القانون والجريمة والتحقيق، وقواعد الوحدة (أفعال stop/remember/regret + ing أو to، الاستنتاج بالماضي must/might/can't have، والندم wish/if only + past perfect وshould have). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "patrol",
+    "ipa": "/pəˈtrəʊl/",
+    "pron": "بَترُول",
+    "pos": "noun / verb",
+    "ar": "دورية",
+    "ex": "A patrol passes the street every hour.",
+    "ex_ar": "دورية بتعدي الشارع كل ساعة.",
+    "use": "patrol = دورية أو يتمشى للمراقبة.",
+    "ex2": "Officers patrol the market at night.",
+    "ex2_ar": "الضباط بيعملوا دوريات في السوق بالليل.",
+    "rel": "watch (مراقبة) · guard (حراسة)"
+   },
+   {
+    "w": "prison",
+    "ipa": "/ˈprɪzn/",
+    "pron": "برِزَن",
+    "pos": "noun",
+    "ar": "سجن",
+    "ex": "He spent two years in prison.",
+    "ex_ar": "هو قضى سنتين في السجن.",
+    "use": "prison = سجن. prisoner = سجين.",
+    "ex2": "The prison is outside the city.",
+    "ex2_ar": "السجن برا المدينة.",
+    "rel": "jail (حبس) · custody (احتجاز)",
+    "ant": "freedom (حرية)"
+   },
+   {
+    "w": "imprisonment",
+    "ipa": "/ɪmˈprɪznmənt/",
+    "pron": "إمبرِزنمَنت",
+    "pos": "noun",
+    "ar": "سجن / حبس",
+    "ex": "The maximum is ten years' imprisonment.",
+    "ex_ar": "الحد الأقصى عشر سنين حبس.",
+    "use": "imprisonment = الحبس كعقوبة. imprison = يسجن.",
+    "ex2": "He faced life imprisonment.",
+    "ex2_ar": "كان متوقع له حبس مؤبد.",
+    "rel": "jail (حبس) · detention (احتجاز)",
+    "ant": "release (إفراج)"
+   },
+   {
+    "w": "undercover",
+    "ipa": "/ˌʌndəˈkʌvə/",
+    "pron": "أندَكافَر",
+    "pos": "adjective",
+    "ar": "سري / متخفي",
+    "ex": "He worked undercover for six months.",
+    "ex_ar": "هو اشتغل متخفي ست شهور.",
+    "use": "undercover = شغل سري بدون زي رسمي.",
+    "ex2": "Undercover officers watched the flat.",
+    "ex2_ar": "ضباط متخفين راقبوا الشقة.",
+    "rel": "secret (سري) · covert (خفي)",
+    "ant": "open (علني)"
+   },
+   {
+    "w": "detain",
+    "ipa": "/dɪˈteɪn/",
+    "pron": "دِتَين",
+    "pos": "verb",
+    "ar": "يحتجز",
+    "ex": "Police can detain someone for questioning.",
+    "ex_ar": "الشرطة تقدر تحتجز حد للاستجواب.",
+    "use": "detain = يحتجز لفترة قصيرة. detention = احتجاز.",
+    "ex2": "Two men were detained at the airport.",
+    "ex2_ar": "اتنين اتحتجزوا في المطار.",
+    "rel": "hold (يحتجز) · arrest (يقبض)",
+    "ant": "release (يفرج)"
+   },
+   {
+    "w": "abuse",
+    "ipa": "/əˈbjuːs/",
+    "pron": "أبيُوس",
+    "pos": "noun",
+    "ar": "إساءة / تعسف",
+    "ex": "The report describes abuse of power.",
+    "ex_ar": "التقرير بيوصف تعسف في استخدام السلطة.",
+    "use": "abuse = إساءة (اسم)، والفعل بينطق أبْيُوز.",
+    "ex2": "He was punished for abuse of his position.",
+    "ex2_ar": "اتعاقب على إساءة استخدام منصبه.",
+    "rel": "mistreatment (سوء معاملة) · misuse (سوء استعمال)"
+   },
+   {
+    "w": "equality",
+    "ipa": "/iˈkwɒləti/",
+    "pron": "إكوُولِتي",
+    "pos": "noun",
+    "ar": "مساواة",
+    "ex": "The law promises equality before the court.",
+    "ex_ar": "القانون بيوعد بمساواة قدام المحكمة.",
+    "use": "equality = مساواة. equal = متساوي.",
+    "ex2": "They campaigned for equality at work.",
+    "ex2_ar": "هما طالبوا بالمساواة في الشغل.",
+    "rel": "fairness (إنصاف) · parity (تكافؤ)",
+    "ant": "inequality (تفاوت)"
+   },
+   {
+    "w": "blackmail",
+    "ipa": "/ˈblækmeɪl/",
+    "pron": "بلاك ميل",
+    "pos": "noun / verb",
+    "ar": "ابتزاز",
+    "ex": "She reported him for blackmail.",
+    "ex_ar": "هي بلّغت عنه بتهمة الابتزاز.",
+    "use": "blackmail = تهديد لفضح سر مقابل فلوس.",
+    "ex2": "He tried to blackmail his old boss.",
+    "ex2_ar": "هو حاول يبتز مديره القديم.",
+    "rel": "extortion (ابتزاز) · threat (تهديد)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 10 review",
+   "ar": "مراجعة قواعد الوحدة: أنماط الأفعال (stop/remember/regret/try + ing أو to)، الاستنتاج عن الماضي بـ must/might/can't have + تصريف تالت، والندم واللوم بـ wish/if only + past perfect وshould have.",
+   "examples": [
+    [
+     "He stopped talking when the judge entered.",
+     "هو وقف كلامه لما القاضي دخل."
+    ],
+    [
+     "The thief must have used a tool on the lock.",
+     "أكيد الحرامي استخدم حاجة على الكالون."
+    ],
+    [
+     "I wish we had asked for a better lawyer.",
+     "كنت أتمنى كنا طلبنا محامي أحسن."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The hearing starts at nine, and the plaintiff is already here.",
+    "ar": "الجلسة بتبدأ الساعة تسعة، والمدعي موجود بالفعل."
+   },
+   {
+    "spk": "B",
+    "text": "Good. The detective must have sent the forensic report.",
+    "ar": "كويس. أكيد المحقق بعت تقرير الطب الشرعي."
+   },
+   {
+    "spk": "A",
+    "text": "He did, and it includes a clear fingerprint.",
+    "ar": "أيوه بعته، وفيه بصمة واضحة."
+   },
+   {
+    "spk": "B",
+    "text": "Then the defence can't have an easy day.",
+    "ar": "يبقى الدفاع مستحيل يكون يومه سهل."
+   },
+   {
+    "spk": "A",
+    "text": "They might have found a new witness overnight.",
+    "ar": "ممكن يكونوا لقوا شاهد جديد بالليل."
+   },
+   {
+    "spk": "B",
+    "text": "I wish we had interviewed him before the trial.",
+    "ar": "كنت أتمنى كنا قابلناه قبل المحاكمة."
+   },
+   {
+    "spk": "A",
+    "text": "We should have checked the street cameras too.",
+    "ar": "كان المفروض شفنا كاميرات الشارع كمان."
+   },
+   {
+    "spk": "B",
+    "text": "If only the sentence were lenient, the family could accept it.",
+    "ar": "يا ريت الحكم يكون متساهل، العيلة كانت تقدر تقبله."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The witness stopped ___ when the judge entered.",
+    "options": [
+     "talking",
+     "to talk",
+     "talk",
+     "talked"
+    ],
+    "answer": 0,
+    "why": "stop + ing = يوقف الحاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "Remember ___ the documents to court.",
+    "options": [
+     "to bring",
+     "bringing",
+     "bring",
+     "brought"
+    ],
+    "answer": 0,
+    "why": "remember + to = يفتكر يعمل حاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "He must ___ left the bag at the station.",
+    "options": [
+     "have",
+     "has",
+     "had",
+     "having"
+    ],
+    "answer": 0,
+    "why": "must have + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "They can't ___ seen us in the dark.",
+    "options": [
+     "have",
+     "has",
+     "had",
+     "having"
+    ],
+    "answer": 0,
+    "why": "can't have + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "I wish I ___ appealed the verdict.",
+    "options": [
+     "had",
+     "have",
+     "would have",
+     "has"
+    ],
+    "answer": 0,
+    "why": "wish + past perfect للندم."
+   },
+   {
+    "type": "mcq",
+    "q": "You should ___ reported the theft immediately.",
+    "options": [
+     "have",
+     "has",
+     "had",
+     "having"
+    ],
+    "answer": 0,
+    "why": "should have + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "The jury ___ him on all charges.",
+    "options": [
+     "acquitted",
+     "acquited",
+     "acquit",
+     "acquitting"
+    ],
+    "answer": 0,
+    "why": "acquit → acquitted (مضاعفة t)."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"proof that you were elsewhere during a crime\"?",
+    "options": [
+     "alibi",
+     "motive",
+     "warrant",
+     "mercy"
+    ],
+    "answer": 0,
+    "why": "alibi = دليل غياب."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"patrol\" mean?",
+    "options": [
+     "شاهد / يشهد",
+     "هيئة محلفين",
+     "حكم / قرار هيئة المحلفين",
+     "دورية"
+    ],
+    "answer": 3,
+    "why": "patrol = دورية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"prison\" mean?",
+    "options": [
+     "سجن",
+     "محامي",
+     "المدعي العام",
+     "الدفاع"
+    ],
+    "answer": 0,
+    "why": "prison = سجن"
+   },
+   {
+    "type": "fill",
+    "q": "The maximum is ten years' ___.",
+    "answers": [
+     "imprisonment"
+    ],
+    "why": "الكلمة المناسبة هنا: imprisonment (سجن / حبس)"
+   },
+   {
+    "type": "fill",
+    "q": "He worked ___ for six months.",
+    "answers": [
+     "undercover"
+    ],
+    "why": "الكلمة المناسبة هنا: undercover (سري / متخفي)"
+   },
+   {
+    "type": "fill",
+    "q": "Police can ___ someone for questioning.",
+    "answers": [
+     "detain"
+    ],
+    "why": "الكلمة المناسبة هنا: detain (يحتجز)"
+   },
+   {
+    "type": "fill",
+    "q": "The report describes ___ of power.",
+    "answers": [
+     "abuse"
+    ],
+    "why": "الكلمة المناسبة هنا: abuse (إساءة / تعسف)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"equality\" mean?",
+    "options": [
+     "جريمة / مخالفة",
+     "مساواة",
+     "كفالة / إفراج بضمان",
+     "استئناف / يستأنف"
+    ],
+    "answer": 1,
+    "why": "equality = مساواة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"blackmail\" mean?",
+    "options": [
+     "نصب / احتيال",
+     "سرقة",
+     "احتجاز / حضانة",
+     "ابتزاز"
+    ],
+    "answer": 3,
+    "why": "blackmail = ابتزاز"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ passes the street every hour.",
+    "answers": [
+     "patrol"
+    ],
+    "why": "الكلمة المناسبة هنا: patrol (دورية)"
+   },
+   {
+    "type": "fill",
+    "q": "He spent two years in ___.",
+    "answers": [
+     "prison"
+    ],
+    "why": "الكلمة المناسبة هنا: prison (سجن)"
+   },
+   {
+    "type": "fill",
+    "q": "The maximum is ten years' ___.",
+    "answers": [
+     "imprisonment"
+    ],
+    "why": "الكلمة المناسبة هنا: imprisonment (سجن / حبس)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"patrol\" mean?",
+    "options": [
+     "دورية",
+     "نصب / احتيال",
+     "احتجاز / حضانة",
+     "سرقة"
+    ],
+    "answer": 0,
+    "why": "patrol = دورية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"prison\" mean?",
+    "options": [
+     "حكم / جملة",
+     "سجن",
+     "مشتبه فيه / يشتبه",
+     "تحقيق"
+    ],
+    "answer": 1,
+    "why": "prison = سجن"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"imprisonment\" mean?",
+    "options": [
+     "سرقة بالدخول على مكان",
+     "المتهم",
+     "سجن / حبس",
+     "إفراج مشروط"
+    ],
+    "answer": 2,
+    "why": "imprisonment = سجن / حبس"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"undercover\" mean?",
+    "options": [
+     "سري / متخفي",
+     "محقق / مباحث",
+     "جنائي / طبي شرعي",
+     "مراقبة / فترة اختبار"
+    ],
+    "answer": 0,
+    "why": "undercover = سري / متخفي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"detain\" mean?",
+    "options": [
+     "يحتجز",
+     "استجواب / تحقيق",
+     "اعتراف",
+     "دليل غياب / عذر"
+    ],
+    "answer": 0,
+    "why": "detain = يحتجز"
+   }
+  ],
+  "rev": 2026120152
  }
 ]

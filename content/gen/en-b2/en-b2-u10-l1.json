@@ -1,0 +1,546 @@
+{
+ "id": "en-b2-u10-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "unit_title": "Law, crime and justice",
+ "order": 1,
+ "title": "Courts and trials: stop, remember, regret",
+ "goal": "Talk about courts and legal processes, and use verb patterns that change meaning.",
+ "explain_ar": "الوحدة الجديدة عن القانون والجريمة: court, trial, verdict, jury, witness, lawyer, prosecutor, defence, prison, offence, arrest, guilty, innocent, appeal, bail, custody, fraud, theft, investigation, suspect, sentence, legal. وفي القواعد هنتعلم الأفعال اللي معناها بيتغير حسب اللي بعدها: stop/remember/regret + ing أو to. Examples: He stopped talking. / Remember to bring the evidence. القاعدة دي بتفرق في المعنى تمامًا، والمحادثة عن محاكمة وشاهد وكفالة واستئناف.",
+ "vocab": [
+  {
+   "w": "verdict",
+   "ipa": "/ˈvɜːdɪkt/",
+   "pron": "فِردِكت",
+   "pos": "noun",
+   "ar": "حكم / قرار هيئة المحلفين",
+   "ex": "The jury reached a verdict on Friday.",
+   "ex_ar": "هيئة المحلفين وصلت لحكم يوم الجمعة.",
+   "use": "verdict = قرار المحكمة أو المحلفين النهائي.",
+   "ex2": "The verdict surprised everyone.",
+   "ex2_ar": "الحكم فاجأ الكل.",
+   "rel": "decision (قرار) · ruling (حكم)"
+  },
+  {
+   "w": "jury",
+   "ipa": "/ˈdʒʊəri/",
+   "pron": "جُوري",
+   "pos": "noun",
+   "ar": "هيئة محلفين",
+   "ex": "The jury had eight members.",
+   "ex_ar": "هيئة المحلفين كان فيها تمانية أعضاء.",
+   "use": "jury = هيئة محلفين بتقرر في المحاكمة.",
+   "ex2": "The jury listened to both sides.",
+   "ex2_ar": "الهيئة سمعت الطرفين.",
+   "rel": "panel (لجنة) · court (محكمة)"
+  },
+  {
+   "w": "witness",
+   "ipa": "/ˈwɪtnəs/",
+   "pron": "وِتنَس",
+   "pos": "noun / verb",
+   "ar": "شاهد / يشهد",
+   "ex": "A witness described the car clearly.",
+   "ex_ar": "شاهد وصف العربية بوضوح.",
+   "use": "witness = شاهد، أو يشهد على حاجة.",
+   "ex2": "Two witnesses gave statements.",
+   "ex2_ar": "شاهدين أدلوا بأقوالهم.",
+   "rel": "observer (مراقب) · evidence (دليل)"
+  },
+  {
+   "w": "lawyer",
+   "ipa": "/ˈlɔːjə/",
+   "pron": "لويَر",
+   "pos": "noun",
+   "ar": "محامي",
+   "ex": "Her lawyer asked for more time.",
+   "ex_ar": "محاميها طلب وقت أكتر.",
+   "use": "lawyer = محامي. law = قانون.",
+   "ex2": "The lawyer read the documents twice.",
+   "ex2_ar": "المحامي قرا المستندات مرتين.",
+   "rel": "attorney (محامي) · counsel (محامي)"
+  },
+  {
+   "w": "prosecutor",
+   "ipa": "/ˈprɒsɪkjuːtə/",
+   "pron": "برُوسِكيُوتَر",
+   "pos": "noun",
+   "ar": "المدعي العام",
+   "ex": "The prosecutor presented new evidence.",
+   "ex_ar": "المدعي العام قدم دليل جديد.",
+   "use": "prosecutor = من بيتهم في القضية. prosecute = يقاضي.",
+   "ex2": "The prosecutor questioned the witness.",
+   "ex2_ar": "المدعي العام استجوب الشاهد.",
+   "rel": "accuser (متهم) · state lawyer (محامي الدولة)",
+   "ant": "defence (الدفاع)"
+  },
+  {
+   "w": "defence",
+   "ipa": "/dɪˈfens/",
+   "pron": "دِفِنس",
+   "pos": "noun",
+   "ar": "الدفاع",
+   "ex": "The defence asked for a shorter sentence.",
+   "ex_ar": "الدفاع طلب حكم أخف.",
+   "use": "defence = الدفاع في القضية، أو حماية (أمريكي: defense).",
+   "ex2": "The defence lawyer spoke for an hour.",
+   "ex2_ar": "محامي الدفاع اتكلم ساعة.",
+   "rel": "protection (حماية) · argument (حجة)",
+   "ant": "prosecution (الاتهام)"
+  },
+  {
+   "w": "prison",
+   "ipa": "/ˈprɪzn/",
+   "pron": "برِزَن",
+   "pos": "noun",
+   "ar": "سجن",
+   "ex": "He spent two years in prison.",
+   "ex_ar": "هو قضى سنتين في السجن.",
+   "use": "prison = سجن. prisoner = سجين.",
+   "ex2": "The prison is outside the city.",
+   "ex2_ar": "السجن برا المدينة.",
+   "rel": "jail (حبس) · custody (احتجاز)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "offence",
+   "ipa": "/əˈfens/",
+   "pron": "أفِنس",
+   "pos": "noun",
+   "ar": "جريمة / مخالفة",
+   "ex": "Driving without a licence is an offence.",
+   "ex_ar": "السواقة من غير رخصة مخالفة.",
+   "use": "offence = مخالفة قانونية (أمريكي: offense).",
+   "ex2": "It was his first offence.",
+   "ex2_ar": "كانت أول مخالفة ليه.",
+   "rel": "crime (جريمة) · violation (مخالفة)"
+  },
+  {
+   "w": "appeal",
+   "ipa": "/əˈpiːl/",
+   "pron": "أبيل",
+   "pos": "noun / verb",
+   "ar": "استئناف / يستأنف",
+   "ex": "They filed an appeal against the verdict.",
+   "ex_ar": "قدموا استئناف ضد الحكم.",
+   "use": "appeal = استئناف حكم، أو مناشدة.",
+   "ex2": "The lawyer will appeal next week.",
+   "ex2_ar": "المحامي هيستأنف الأسبوع الجاي.",
+   "rel": "review (مراجعة) · challenge (طعن)"
+  },
+  {
+   "w": "bail",
+   "ipa": "/beɪl/",
+   "pron": "بيل",
+   "pos": "noun",
+   "ar": "كفالة / إفراج بضمان",
+   "ex": "He was released on bail until March.",
+   "ex_ar": "هو اترجّع بكفالة لحد مارس.",
+   "use": "bail = كفالة مالية للإفراج المؤقت.",
+   "ex2": "The judge set bail at ten thousand.",
+   "ex2_ar": "القاضي حدد الكفالة بعشرة آلاف.",
+   "rel": "security (ضمان) · release (إفراج)"
+  },
+  {
+   "w": "custody",
+   "ipa": "/ˈkʌstədi/",
+   "pron": "كَستَدي",
+   "pos": "noun",
+   "ar": "احتجاز / حضانة",
+   "ex": "The suspect is in police custody.",
+   "ex_ar": "المشتبه فيه في احتجاز الشرطة.",
+   "use": "custody = احتجاز، أو حضانة أطفال.",
+   "ex2": "She asked for custody of the children.",
+   "ex2_ar": "هي طلبت حضانة العيال.",
+   "rel": "detention (احتجاز) · care (رعاية)",
+   "ant": "release (إفراج)"
+  },
+  {
+   "w": "fraud",
+   "ipa": "/frɔːd/",
+   "pron": "فرُود",
+   "pos": "noun",
+   "ar": "نصب / احتيال",
+   "ex": "He was charged with bank fraud.",
+   "ex_ar": "هو اتهم بنصب بنكي.",
+   "use": "fraud = احتيال مالي. fraudulent = احتيالي.",
+   "ex2": "The company lost money through fraud.",
+   "ex2_ar": "الشركة خسرت فلوس بسبب نصب.",
+   "rel": "deception (خداع) · scam (نصب)"
+  },
+  {
+   "w": "theft",
+   "ipa": "/θeft/",
+   "pron": "ثِفت",
+   "pos": "noun",
+   "ar": "سرقة",
+   "ex": "Theft from shops rose last year.",
+   "ex_ar": "السرقة من المحلات زادت السنة اللي فاتت.",
+   "use": "theft = سرقة. thief = سارق.",
+   "ex2": "He reported the theft to the police.",
+   "ex2_ar": "هو بلغ الشرطة عن السرقة.",
+   "rel": "stealing (سرقة) · robbery (سطو)"
+  },
+  {
+   "w": "investigation",
+   "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
+   "pron": "إنفِستِجيشَن",
+   "pos": "noun",
+   "ar": "تحقيق",
+   "ex": "The investigation took six months.",
+   "ex_ar": "التحقيق أخد ست شهور.",
+   "use": "investigation = تحقيق رسمي. investigate = يحقق.",
+   "ex2": "A new investigation was opened.",
+   "ex2_ar": "تحقيق جديد اتفتح.",
+   "rel": "inquiry (تحقيق) · research (بحث)"
+  },
+  {
+   "w": "suspect",
+   "ipa": "/ˈsʌspekt/",
+   "pron": "سَسپِكت",
+   "pos": "noun / verb",
+   "ar": "مشتبه فيه / يشتبه",
+   "ex": "The suspect said nothing.",
+   "ex_ar": "المشتبه فيه مقالش حاجة.",
+   "use": "suspect = مشتبه فيه (اسم) أو يشك (فعل: səˈspekt).",
+   "ex2": "Police suspect the same group.",
+   "ex2_ar": "الشرطة بتشتبه في نفس المجموعة.",
+   "rel": "accused (متهم) · doubt (شك)"
+  },
+  {
+   "w": "sentence",
+   "ipa": "/ˈsentəns/",
+   "pron": "سِنتِنس",
+   "pos": "noun / verb",
+   "ar": "حكم / جملة",
+   "ex": "The judge gave him a two-year sentence.",
+   "ex_ar": "القاضي حكم عليه بسنتين.",
+   "use": "sentence = حكم قضائي، أو جملة لغوية.",
+   "ex2": "Write one sentence about the photo.",
+   "ex2_ar": "اكتب جملة واحدة عن الصورة.",
+   "rel": "ruling (حكم) · phrase (عبارة)"
+  },
+  {
+   "w": "accused",
+   "ipa": "/əˈkjuːzd/",
+   "pron": "أكيوزد",
+   "pos": "noun",
+   "ar": "المتهم",
+   "ex": "The accused denied every charge.",
+   "ex_ar": "المتهم أنكر كل التهم.",
+   "use": "the accused = المتهم في المحكمة. accuse = يتهم.",
+   "ex2": "The accused sat quietly with his lawyer.",
+   "ex2_ar": "المتهم قعد بهدوء مع محاميه.",
+   "rel": "suspect (مشتبه فيه) · defendant (مدعى عليه)"
+  },
+  {
+   "w": "parole",
+   "ipa": "/pəˈrəʊl/",
+   "pron": "بَرول",
+   "pos": "noun",
+   "ar": "إفراج مشروط",
+   "ex": "He was released on parole after two years.",
+   "ex_ar": "هو خرج بإفراج مشروط بعد سنتين.",
+   "use": "parole = خروج مبكر بشروط.",
+   "ex2": "Parole is reviewed every six months.",
+   "ex2_ar": "الإفراج المشروط بيتراجع كل ست شهور.",
+   "rel": "early release (إفراج مبكر) · probation (مراقبة)"
+  },
+  {
+   "w": "burglary",
+   "ipa": "/ˈbɜːɡləri/",
+   "pron": "بيرجلَري",
+   "pos": "noun",
+   "ar": "سرقة بالدخول على مكان",
+   "ex": "Burglary rose during the holidays.",
+   "ex_ar": "السرقة بالدخول زادت في الأجازات.",
+   "use": "burglary = سرقة من مكان مسكون. burglar = السارق.",
+   "ex2": "They reported a burglary at the shop.",
+   "ex2_ar": "هما بلّغوا عن سرقة في المحل.",
+   "rel": "theft (سرقة) · break-in (اقتحام)"
+  },
+  {
+   "w": "probation",
+   "ipa": "/prəˈbeɪʃn/",
+   "pron": "بروبيشن",
+   "pos": "noun",
+   "ar": "مراقبة / فترة اختبار",
+   "ex": "The court put him on probation for a year.",
+   "ex_ar": "المحكمة حطته تحت المراقبة لمدة سنة.",
+   "use": "probation = مراقبة قضائية بدل الحبس، أو فترة تجربة في شغل.",
+   "ex2": "New staff spend three months on probation.",
+   "ex2_ar": "الموظفين الجدد بيقضوا تلات شهور فترة تجربة.",
+   "rel": "parole (إفراج مشروط) · trial period (فترة تجربة)"
+  }
+ ],
+ "grammar": {
+  "title": "Verb patterns: stop, remember, regret, try + -ing or to",
+  "ar": "في أفعال بتتغير معناها حسب اللي بعدها. stop + ing = يوقف الحاجة (He stopped smoking). stop + to = يوقف عشان يعمل حاجة (He stopped to smoke). remember + ing = يفتكر حاجة حصلت (I remember locking it). remember + to = يفتكر يعمل حاجة (Remember to lock it). regret + ing = يندم على حاجة عملها. try + ing = يجرب طريقة. try + to = يحاول. mean + ing = يعني/يستلزم، mean + to = ينوي.",
+  "examples": [
+   [
+    "The witness stopped talking when the judge entered.",
+    "الشاهد وقف كلامه لما القاضي دخل."
+   ],
+   [
+    "He stopped to read the verdict again.",
+    "هو وقف عشان يقرا الحكم تاني."
+   ],
+   [
+    "I remember signing the document.",
+    "أنا فاكر إني مضيت المستند."
+   ],
+   [
+    "Remember to bring the evidence tomorrow.",
+    "افتكر تجيب الدليل بكرة."
+   ],
+   [
+    "She regrets not appealing the verdict.",
+    "هي بتندم إنها ماستأنفتش الحكم."
+   ],
+   [
+    "The lawyer tried calling the court twice.",
+    "المحامي جرب يكلم المحكمة مرتين."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He stopped to smoke last year. (meant: quit)",
+    "He stopped smoking last year.",
+    "stop + ing = يبطّل."
+   ],
+   [
+    "I remember to lock the door yesterday.",
+    "I remember locking the door yesterday.",
+    "remember + ing لحاجة حصلت."
+   ],
+   [
+    "She regrets to appeal.",
+    "She regrets not appealing.",
+    "regret + ing للندم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The trial starts on Monday, and the jury has been chosen.",
+   "ar": "المحاكمة بتبدأ الاثنين، وهيئة المحلفين اتاختارت."
+  },
+  {
+   "spk": "B",
+   "text": "Do you remember meeting the witness last year?",
+   "ar": "فاكر إنك قابلت الشاهد السنة اللي فاتت؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes. He stopped talking when the prosecutor arrived.",
+   "ar": "أيوه. هو وقف كلامه لما المدعي العام وصل."
+  },
+  {
+   "spk": "B",
+   "text": "Remember to bring the legal documents to court.",
+   "ar": "افتكر تجيب المستندات القانونية للمحكمة."
+  },
+  {
+   "spk": "A",
+   "text": "I will. The defence regrets not asking for bail earlier.",
+   "ar": "هجيب. الدفاع بيتندم إنه مطلبش كفالة بدري."
+  },
+  {
+   "spk": "B",
+   "text": "The suspect is still in custody, and the investigation continues.",
+   "ar": "المشتبه فيه لسه في الاحتجاز، والتحقيق مستمر."
+  },
+  {
+   "spk": "A",
+   "text": "If the verdict is guilty, they will appeal immediately.",
+   "ar": "لو الحكم مذنب، هيستأنفوا فورًا."
+  },
+  {
+   "spk": "B",
+   "text": "Fraud and theft cases usually take longer than a year.",
+   "ar": "قضايا النصب والسرقة عادة بتاخد أكتر من سنة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The witness stopped ___ when the judge entered.",
+   "options": [
+    "talking",
+    "to talk",
+    "talk",
+    "talked"
+   ],
+   "answer": 0,
+   "why": "stop + ing = يوقف الحاجة."
+  },
+  {
+   "type": "mcq",
+   "q": "Remember ___ the documents to court.",
+   "options": [
+    "to bring",
+    "bringing",
+    "bring",
+    "brought"
+   ],
+   "answer": 0,
+   "why": "remember + to = يفتكر يعمل حاجة."
+  },
+  {
+   "type": "mcq",
+   "q": "She regrets not ___ the verdict.",
+   "options": [
+    "appealing",
+    "to appeal",
+    "appeal",
+    "appealed"
+   ],
+   "answer": 0,
+   "why": "regret + ing للندم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the decision of a court or jury\"?",
+   "options": [
+    "verdict",
+    "bail",
+    "custody",
+    "offence"
+   ],
+   "answer": 0,
+   "why": "verdict = حكم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money paid to be released until the trial\"?",
+   "options": [
+    "bail",
+    "fine",
+    "fraud",
+    "theft"
+   ],
+   "answer": 0,
+   "why": "bail = كفالة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"witness\" mean?",
+   "options": [
+    "الدفاع",
+    "شاهد / يشهد",
+    "المدعي العام",
+    "محامي"
+   ],
+   "answer": 1,
+   "why": "witness = شاهد / يشهد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bail\" mean?",
+   "options": [
+    "احتجاز / حضانة",
+    "نصب / احتيال",
+    "سرقة",
+    "كفالة / إفراج بضمان"
+   ],
+   "answer": 3,
+   "why": "bail = كفالة / إفراج بضمان"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ had eight members.",
+   "answers": [
+    "jury"
+   ],
+   "why": "الكلمة المناسبة هنا: jury (هيئة محلفين)"
+  },
+  {
+   "type": "fill",
+   "q": "He spent two years in ___.",
+   "answers": [
+    "prison"
+   ],
+   "why": "الكلمة المناسبة هنا: prison (سجن)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ took six months.",
+   "answers": [
+    "investigation"
+   ],
+   "why": "الكلمة المناسبة هنا: investigation (تحقيق)"
+  },
+  {
+   "type": "fill",
+   "q": "He was released on ___ after two years.",
+   "answers": [
+    "parole"
+   ],
+   "why": "الكلمة المناسبة هنا: parole (إفراج مشروط)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"verdict\" mean?",
+   "options": [
+    "حكم / قرار هيئة المحلفين",
+    "محامي",
+    "نصب / احتيال",
+    "جريمة / مخالفة"
+   ],
+   "answer": 0,
+   "why": "verdict = حكم / قرار هيئة المحلفين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"prosecutor\" mean?",
+   "options": [
+    "المدعي العام",
+    "جريمة / مخالفة",
+    "نصب / احتيال",
+    "حكم / جملة"
+   ],
+   "answer": 0,
+   "why": "prosecutor = المدعي العام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appeal\" mean?",
+   "options": [
+    "مراقبة / فترة اختبار",
+    "استئناف / يستأنف",
+    "نصب / احتيال",
+    "حكم / جملة"
+   ],
+   "answer": 1,
+   "why": "appeal = استئناف / يستأنف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"theft\" mean?",
+   "options": [
+    "سرقة",
+    "مراقبة / فترة اختبار",
+    "حكم / جملة",
+    "محامي"
+   ],
+   "answer": 0,
+   "why": "theft = سرقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"accused\" mean?",
+   "options": [
+    "المتهم",
+    "محامي",
+    "جريمة / مخالفة",
+    "مراقبة / فترة اختبار"
+   ],
+   "answer": 0,
+   "why": "accused = المتهم"
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "id": "en-b2-u10-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "unit_title": "Law, crime and justice",
+ "order": 3,
+ "title": "Justice, rights and punishment: wish, if only, should have",
+ "goal": "Discuss justice, rights and punishment, and express regret or criticism about the past.",
+ "explain_ar": "الدرس ده عن العدالة والحقوق والعقاب: justice, fair, unfair, rights, freedom, equality, discrimination, abuse, victim, compensation, imprisonment, reform, rehabilitate, deterrent, hearing, acquit, convict, blame, apology, forgive, mercy, harsh, lenient, tribunal, plaintiff, sue, damages, injustice, wrongdoing, fairness, accountability, protest. وفي القواعد هنتعلم wish / if only + past perfect للندم، وshould have + تصريف تالت للوم، ودي أهم تركيبات B2 في الكلام عن قرارات قديمة.",
+ "vocab": [
+  {
+   "w": "rights",
+   "ipa": "/raɪts/",
+   "pron": "رايتس",
+   "pos": "noun",
+   "ar": "حقوق",
+   "ex": "Workers have the right to a break.",
+   "ex_ar": "الشغالين لهم حق في راحة.",
+   "use": "rights = حقوق. right = حق أو صح.",
+   "ex2": "The law protects children's rights.",
+   "ex2_ar": "القانون بيحمي حقوق الأطفال.",
+   "rel": "entitlements (استحقاقات) · freedoms (حريات)",
+   "ant": "duties (واجبات)"
+  },
+  {
+   "w": "freedom",
+   "ipa": "/ˈfriːdəm/",
+   "pron": "فرِيدَم",
+   "pos": "noun",
+   "ar": "حرية",
+   "ex": "Freedom of speech has limits.",
+   "ex_ar": "حرية الكلام ليها حدود.",
+   "use": "freedom = حرية. free = حر.",
+   "ex2": "He spent five years without freedom.",
+   "ex2_ar": "هو قضى خمس سنين من غير حرية.",
+   "rel": "liberty (حرية) · independence (استقلال)",
+   "ant": "captivity (أسر)"
+  },
+  {
+   "w": "equality",
+   "ipa": "/iˈkwɒləti/",
+   "pron": "إكوُولِتي",
+   "pos": "noun",
+   "ar": "مساواة",
+   "ex": "The law promises equality before the court.",
+   "ex_ar": "القانون بيوعد بمساواة قدام المحكمة.",
+   "use": "equality = مساواة. equal = متساوي.",
+   "ex2": "They campaigned for equality at work.",
+   "ex2_ar": "هما طالبوا بالمساواة في الشغل.",
+   "rel": "fairness (إنصاف) · parity (تكافؤ)",
+   "ant": "inequality (تفاوت)"
+  },
+  {
+   "w": "discrimination",
+   "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
+   "pron": "دِسكرِمِنِيشَن",
+   "pos": "noun",
+   "ar": "تمييز",
+   "ex": "Discrimination at work is illegal.",
+   "ex_ar": "التمييز في الشغل غير قانوني.",
+   "use": "discrimination = تمييز ضد حد. discriminate = يميز.",
+   "ex2": "She complained about age discrimination.",
+   "ex2_ar": "هي اشتكت من التمييز بسبب السن.",
+   "rel": "bias (تحيز) · prejudice (تعصب)",
+   "ant": "equality (مساواة)"
+  },
+  {
+   "w": "abuse",
+   "ipa": "/əˈbjuːs/",
+   "pron": "أبيُوس",
+   "pos": "noun",
+   "ar": "إساءة / تعسف",
+   "ex": "The report describes abuse of power.",
+   "ex_ar": "التقرير بيوصف تعسف في استخدام السلطة.",
+   "use": "abuse = إساءة (اسم)، والفعل بينطق أبْيُوز.",
+   "ex2": "He was punished for abuse of his position.",
+   "ex2_ar": "اتعاقب على إساءة استخدام منصبه.",
+   "rel": "mistreatment (سوء معاملة) · misuse (سوء استعمال)"
+  },
+  {
+   "w": "compensation",
+   "ipa": "/ˌkɒmpenˈseɪʃn/",
+   "pron": "كُومبِنسِيشَن",
+   "pos": "noun",
+   "ar": "تعويض",
+   "ex": "The court ordered compensation for the damage.",
+   "ex_ar": "المحكمة أمرت بتعويض عن الضرر.",
+   "use": "compensation = تعويض مادي. compensate = يعوض.",
+   "ex2": "He received compensation for lost wages.",
+   "ex2_ar": "هو أخد تعويض عن أجور ضايعة.",
+   "rel": "payment (دفع) · damages (تعويضات)"
+  },
+  {
+   "w": "imprisonment",
+   "ipa": "/ɪmˈprɪznmənt/",
+   "pron": "إمبرِزنمَنت",
+   "pos": "noun",
+   "ar": "سجن / حبس",
+   "ex": "The maximum is ten years' imprisonment.",
+   "ex_ar": "الحد الأقصى عشر سنين حبس.",
+   "use": "imprisonment = الحبس كعقوبة. imprison = يسجن.",
+   "ex2": "He faced life imprisonment.",
+   "ex2_ar": "كان متوقع له حبس مؤبد.",
+   "rel": "jail (حبس) · detention (احتجاز)",
+   "ant": "release (إفراج)"
+  },
+  {
+   "w": "reform",
+   "ipa": "/rɪˈfɔːm/",
+   "pron": "رِفُورم",
+   "pos": "noun / verb",
+   "ar": "إصلاح",
+   "ex": "The prison system needs reform.",
+   "ex_ar": "نظام السجون محتاج إصلاح.",
+   "use": "reform = إصلاح أو يعدل سلوكه.",
+   "ex2": "He promised to reform after release.",
+   "ex2_ar": "هو وعد إنه يتعدل بعد الخروج.",
+   "rel": "improvement (تحسين) · change (تغيير)"
+  },
+  {
+   "w": "rehabilitate",
+   "ipa": "/ˌriːəˈbɪlɪteɪt/",
+   "pron": "رِيَابِلِتِيت",
+   "pos": "verb",
+   "ar": "يؤهل / يعيد تأهيل",
+   "ex": "The programme helps rehabilitate young offenders.",
+   "ex_ar": "البرنامج بيساعد في تأهيل المخالفين الصغيرين.",
+   "use": "rehabilitate = يعيد تأهيل حد للحياة الطبيعية. rehabilitation = تأهيل.",
+   "ex2": "Prisons should rehabilitate, not only punish.",
+   "ex2_ar": "السجون المفروض تأهل مش تعاقب بس.",
+   "rel": "restore (يستعيد) · retrain (يعيد التدريب)"
+  },
+  {
+   "w": "deterrent",
+   "ipa": "/dɪˈterənt/",
+   "pron": "دِتِرَنت",
+   "pos": "noun",
+   "ar": "رادع",
+   "ex": "High fines act as a deterrent.",
+   "ex_ar": "الغرامات العالية بتعمل كرادع.",
+   "use": "deterrent = حاجة تمنع الناس تعمل جريمة. deter = يردع.",
+   "ex2": "Does the death penalty work as a deterrent?",
+   "ex2_ar": "هل عقوبة الإعدام بتشتغل كرادع؟",
+   "rel": "warning (تحذير) · discouragement (تنفير)"
+  },
+  {
+   "w": "hearing",
+   "ipa": "/ˈhɪərɪŋ/",
+   "pron": "هيرِنغ",
+   "pos": "noun",
+   "ar": "جلسة استماع",
+   "ex": "The hearing is set for next Tuesday.",
+   "ex_ar": "الجلسة محددة الثلاثاء الجاي.",
+   "use": "hearing = جلسة قدام المحكمة أو لجنة، أو حاسة السمع.",
+   "ex2": "Both sides spoke at the hearing.",
+   "ex2_ar": "الطرفين اتكلموا في الجلسة.",
+   "rel": "session (جلسة) · trial (محاكمة)"
+  },
+  {
+   "w": "acquit",
+   "ipa": "/əˈkwɪt/",
+   "pron": "أكوِت",
+   "pos": "verb",
+   "ar": "يبرئ",
+   "ex": "The jury acquitted him on all charges.",
+   "ex_ar": "هيئة المحلفين برّأته من كل التهم.",
+   "use": "acquit = يبرئ من التهمة. acquittal = براءة.",
+   "ex2": "She was acquitted after a short trial.",
+   "ex2_ar": "هي اتبرأت بعد محاكمة قصيرة.",
+   "rel": "clear (يبرئ) · absolve (يعفي)",
+   "ant": "convict (يدين)"
+  },
+  {
+   "w": "convict",
+   "ipa": "/kənˈvɪkt/",
+   "pron": "كُنفِكت",
+   "pos": "verb / noun",
+   "ar": "يدين / مدان",
+   "ex": "He was convicted of fraud last year.",
+   "ex_ar": "هو اتأدان بالنصب السنة اللي فاتت.",
+   "use": "convict (فعل) = يدين، و(اسم) = مدان بينطق كُونفِكت.",
+   "ex2": "The court convicted two of the three men.",
+   "ex2_ar": "المحكمة أدانت اتنين من التلاتة.",
+   "rel": "find guilty (يدين) · sentence (يحكم)",
+   "ant": "acquit (يبرئ)"
+  },
+  {
+   "w": "blame",
+   "ipa": "/bleɪm/",
+   "pron": "بليم",
+   "pos": "verb / noun",
+   "ar": "يلوم / لوم",
+   "ex": "Do not blame the victim.",
+   "ex_ar": "متلومش الضحية.",
+   "use": "blame = يلوم أو لوم. to blame = المسؤول.",
+   "ex2": "Who is to blame for the delay?",
+   "ex2_ar": "مين المسؤول عن التأخير؟",
+   "rel": "accuse (يتهم) · criticise (ينتقد)",
+   "ant": "praise (يمدح)"
+  },
+  {
+   "w": "apology",
+   "ipa": "/əˈpɒlədʒi/",
+   "pron": "أبُولُوجي",
+   "pos": "noun",
+   "ar": "اعتذار",
+   "ex": "The company issued a public apology.",
+   "ex_ar": "الشركة أصدرت اعتذار علني.",
+   "use": "apology = اعتذار. apologise = يعتذر.",
+   "ex2": "He accepted her apology and moved on.",
+   "ex2_ar": "هو قبل اعتذارها وكمل حياته.",
+   "rel": "regret (أسف) · excuse (عذر)"
+  },
+  {
+   "w": "forgive",
+   "ipa": "/fəˈɡɪv/",
+   "pron": "فُوجِف",
+   "pos": "verb",
+   "ar": "يسامح",
+   "ex": "The family chose to forgive him.",
+   "ex_ar": "العيلة اختارت تسامحه.",
+   "use": "forgive = يسامح. forgiveness = تسامح.",
+   "ex2": "It is hard to forgive a lie like that.",
+   "ex2_ar": "صعب تسامح كدبة زي دي.",
+   "rel": "pardon (يعفو) · excuse (يعذر)",
+   "ant": "blame (يلوم)"
+  },
+  {
+   "w": "mercy",
+   "ipa": "/ˈmɜːsi/",
+   "pron": "ميرسي",
+   "pos": "noun",
+   "ar": "رحمة",
+   "ex": "The judge showed mercy because of his age.",
+   "ex_ar": "القاضي رحمه بسبب سنه.",
+   "use": "mercy = رحمة أو تخفيف. merciful = رحيم.",
+   "ex2": "They begged for mercy.",
+   "ex2_ar": "هما ترجّوا الرحمة.",
+   "rel": "compassion (تعاطف) · leniency (تساهل)",
+   "ant": "cruelty (قسوة)"
+  },
+  {
+   "w": "harsh",
+   "ipa": "/hɑːʃ/",
+   "pron": "هاش",
+   "pos": "adjective",
+   "ar": "قاسي / قوي",
+   "ex": "The punishment seemed harsh for a first offence.",
+   "ex_ar": "العقاب بان قاسي لأول مخالفة.",
+   "use": "harsh = قاسي (عقاب، كلام، ظروف).",
+   "ex2": "Harsh weather stopped the search.",
+   "ex2_ar": "جو قاسي وقف البحث.",
+   "rel": "severe (صارم) · strict (متشدد)",
+   "ant": "lenient (متساهل)"
+  },
+  {
+   "w": "lenient",
+   "ipa": "/ˈliːniənt/",
+   "pron": "لِينِيَنت",
+   "pos": "adjective",
+   "ar": "متساهل / رحيم",
+   "ex": "The court was lenient with the young driver.",
+   "ex_ar": "المحكمة كانت متساهلة مع السواق الصغير.",
+   "use": "lenient = متساهل في العقاب.",
+   "ex2": "Some people think the sentence was too lenient.",
+   "ex2_ar": "ناس شايفة إن الحكم متساهل أوي.",
+   "rel": "mild (خفيف) · forgiving (مسامح)",
+   "ant": "harsh (قاسي)"
+  },
+  {
+   "w": "tribunal",
+   "ipa": "/traɪˈbjuːnl/",
+   "pron": "ترايبُونَل",
+   "pos": "noun",
+   "ar": "محكمة / هيئة قضائية",
+   "ex": "The case went to an employment tribunal.",
+   "ex_ar": "القضية راحت محكمة عمالية.",
+   "use": "tribunal = هيئة قضائية متخصصة.",
+   "ex2": "The tribunal ruled in her favour.",
+   "ex2_ar": "الهيئة حكمت لصالحها.",
+   "rel": "court (محكمة) · panel (لجنة)"
+  }
+ ],
+ "grammar": {
+  "title": "Regrets and criticism: wish / if only + past perfect, should have",
+  "ar": "wish / if only + past perfect = نتمنى إن حاجة حصلت بشكل تاني في الماضي (ندم): I wish I had appealed. if only they had listened. should have + تصريف تالت = كان المفروض تعمل حاجة ومعملهاش (لوم): You should have told the police. shouldn't have = كان المفروض متعملش: He shouldn't have signed it. وwish + past simple = نتمنى الوضع الحالي يتغير: I wish the system were fairer.",
+  "examples": [
+   [
+    "I wish I had asked for a lawyer earlier.",
+    "كنت أتمنى إني كنت طلبت محامي بدري."
+   ],
+   [
+    "If only the court had listened to the witness.",
+    "يا ريت المحكمة كانت سمعت الشاهد."
+   ],
+   [
+    "You should have reported it immediately.",
+    "كان المفروض تبلغ عنه فورًا."
+   ],
+   [
+    "He shouldn't have paid the fine without a receipt.",
+    "كان المفروض ميدفعش الغرامة من غير إيصال."
+   ],
+   [
+    "I wish the law were clearer about this.",
+    "نفسي القانون يكون أوضح في الموضوع ده."
+   ],
+   [
+    "If only they hadn't destroyed the evidence.",
+    "يا ريتهم مكانوش دمروا الدليل."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I wish I appealed last year.",
+    "I wish I had appealed last year.",
+    "wish + past perfect للماضي."
+   ],
+   [
+    "You should reported it.",
+    "You should have reported it.",
+    "should have + تصريف تالت."
+   ],
+   [
+    "If only he would have listened then.",
+    "If only he had listened then.",
+    "للماضي بنستخدم had + تصريف تالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The verdict came out yesterday, and it was harsh.",
+   "ar": "الحكم طلع امبارح، وكان قاسي."
+  },
+  {
+   "spk": "B",
+   "text": "I wish we had asked for a better lawyer.",
+   "ar": "كنت أتمنى كنا طلبنا محامي أحسن."
+  },
+  {
+   "spk": "A",
+   "text": "We should have appealed within the deadline.",
+   "ar": "كان المفروض استأنفنا في الميعاد."
+  },
+  {
+   "spk": "B",
+   "text": "If only the judge had shown some mercy.",
+   "ar": "يا ريت القاضي كان رحم شوية."
+  },
+  {
+   "spk": "A",
+   "text": "The victim asked for compensation, not imprisonment.",
+   "ar": "الضحية طلبت تعويض، مش حبس."
+  },
+  {
+   "spk": "B",
+   "text": "He shouldn't have spoken during the hearing.",
+   "ar": "كان المفروض ميتكلمش في الجلسة."
+  },
+  {
+   "spk": "A",
+   "text": "There is a new hearing next month about fairness.",
+   "ar": "فيه جلسة جديدة الشهر الجاي عن الإنصاف."
+  },
+  {
+   "spk": "B",
+   "text": "Then we can sue for damages and demand accountability.",
+   "ar": "يبقى نقدر نرفع قضية تعويضات ونطالب بالمحاسبة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I wish I ___ a lawyer earlier.",
+   "options": [
+    "had asked for",
+    "asked for",
+    "have asked for",
+    "would ask for"
+   ],
+   "answer": 0,
+   "why": "wish + past perfect للندم على الماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ reported it immediately.",
+   "options": [
+    "should have",
+    "should",
+    "should has",
+    "must"
+   ],
+   "answer": 0,
+   "why": "should have + تصريف تالت = كان المفروض."
+  },
+  {
+   "type": "mcq",
+   "q": "If only the judge ___ some mercy.",
+   "options": [
+    "had shown",
+    "showed",
+    "has shown",
+    "shows"
+   ],
+   "answer": 0,
+   "why": "if only + past perfect للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a punishment that stops people doing something\"?",
+   "options": [
+    "deterrent",
+    "hearing",
+    "plaintiff",
+    "mercy"
+   ],
+   "answer": 0,
+   "why": "deterrent = رادع."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money a court orders for damage\"?",
+   "options": [
+    "damages",
+    "fine",
+    "bail",
+    "bribe"
+   ],
+   "answer": 0,
+   "why": "damages = تعويضات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"equality\" mean?",
+   "options": [
+    "تعويض",
+    "مساواة",
+    "إساءة / تعسف",
+    "تمييز"
+   ],
+   "answer": 1,
+   "why": "equality = مساواة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"deterrent\" mean?",
+   "options": [
+    "جلسة استماع",
+    "يبرئ",
+    "يدين / مدان",
+    "رادع"
+   ],
+   "answer": 3,
+   "why": "deterrent = رادع"
+  },
+  {
+   "type": "fill",
+   "q": "The law promises ___ before the court.",
+   "answers": [
+    "equality"
+   ],
+   "why": "الكلمة المناسبة هنا: equality (مساواة)"
+  },
+  {
+   "type": "fill",
+   "q": "The maximum is ten years' ___.",
+   "answers": [
+    "imprisonment"
+   ],
+   "why": "الكلمة المناسبة هنا: imprisonment (سجن / حبس)"
+  },
+  {
+   "type": "fill",
+   "q": "The jury ___ him on all charges.",
+   "answers": [
+    "acquitted"
+   ],
+   "why": "الكلمة المناسبة هنا: acquit (يبرئ)"
+  },
+  {
+   "type": "fill",
+   "q": "The case went to an employment ___.",
+   "answers": [
+    "tribunal"
+   ],
+   "why": "الكلمة المناسبة هنا: tribunal (محكمة / هيئة قضائية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"freedom\" mean?",
+   "options": [
+    "يدين / مدان",
+    "يؤهل / يعيد تأهيل",
+    "إساءة / تعسف",
+    "حرية"
+   ],
+   "answer": 3,
+   "why": "freedom = حرية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"compensation\" mean?",
+   "options": [
+    "رحمة",
+    "يدين / مدان",
+    "يؤهل / يعيد تأهيل",
+    "تعويض"
+   ],
+   "answer": 3,
+   "why": "compensation = تعويض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"deterrent\" mean?",
+   "options": [
+    "يدين / مدان",
+    "حقوق",
+    "رحمة",
+    "رادع"
+   ],
+   "answer": 3,
+   "why": "deterrent = رادع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"blame\" mean?",
+   "options": [
+    "حقوق",
+    "إساءة / تعسف",
+    "يلوم / لوم",
+    "رحمة"
+   ],
+   "answer": 2,
+   "why": "blame = يلوم / لوم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"harsh\" mean?",
+   "options": [
+    "يؤهل / يعيد تأهيل",
+    "إساءة / تعسف",
+    "قاسي / قوي",
+    "حقوق"
+   ],
+   "answer": 2,
+   "why": "harsh = قاسي / قوي"
+  }
+ ]
+}

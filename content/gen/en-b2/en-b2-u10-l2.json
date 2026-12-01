@@ -1,0 +1,546 @@
+{
+ "id": "en-b2-u10-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 10,
+ "unit_title": "Law, crime and justice",
+ "order": 2,
+ "title": "Police work and investigation: must have, might have, can't have",
+ "goal": "Describe police work and investigations, and make deductions about the past.",
+ "explain_ar": "الدرس ده عن شغل المباحث والتحقيق: evidence, detective, forensic, clue, alibi, interrogation, confession, raid, patrol, warrant, fingerprint, surveillance, smuggle, counterfeit, blackmail, bribe, charge, detain, release, testify, statement, motive, enforce, inspector, undercover, accomplice, seize, culprit, trace, identify, getaway. وفي القواعد هنتعلم must/might/can't have + تصريف تالت للاستنتاج عن الماضي، ودي بتفرق كتير في الكلام عن جريمة حصلت.",
+ "vocab": [
+  {
+   "w": "detective",
+   "ipa": "/dɪˈtektɪv/",
+   "pron": "دِتِكتِف",
+   "pos": "noun",
+   "ar": "محقق / مباحث",
+   "ex": "A detective interviewed the neighbours.",
+   "ex_ar": "محقق سأل الجيران.",
+   "use": "detective = محقق في المباحث. detect = يكتشف.",
+   "ex2": "The detective worked on the case for months.",
+   "ex2_ar": "المحقق اشتغل على القضية لشهور.",
+   "rel": "investigator (محقق) · officer (ضابط)"
+  },
+  {
+   "w": "forensic",
+   "ipa": "/fəˈrensɪk/",
+   "pron": "فُرِنسِك",
+   "pos": "adjective",
+   "ar": "جنائي / طبي شرعي",
+   "ex": "Forensic tests found his fingerprints.",
+   "ex_ar": "التحاليل الجنائية لقت بصماته.",
+   "use": "forensic = متعلق بالأدلة العلمية في الجريمة.",
+   "ex2": "Forensic evidence decided the case.",
+   "ex2_ar": "الأدلة الجنائية حسمت القضية.",
+   "rel": "scientific (علمي) · legal (قانوني)"
+  },
+  {
+   "w": "alibi",
+   "ipa": "/ˈæləbaɪ/",
+   "pron": "آلَباي",
+   "pos": "noun",
+   "ar": "دليل غياب / عذر",
+   "ex": "His alibi was checked twice.",
+   "ex_ar": "دليل غيابه اتأكد منه مرتين.",
+   "use": "alibi = إثبات إنك كنت في مكان تاني وقت الجريمة.",
+   "ex2": "She has a strong alibi for that night.",
+   "ex2_ar": "عندها دليل غياب قوي لليلة دي.",
+   "rel": "excuse (عذر) · defence (دفاع)"
+  },
+  {
+   "w": "interrogation",
+   "ipa": "/ɪnˌterəˈɡeɪʃn/",
+   "pron": "إنتروجيشَن",
+   "pos": "noun",
+   "ar": "استجواب / تحقيق",
+   "ex": "The interrogation lasted six hours.",
+   "ex_ar": "الاستجواب استمر ست ساعات.",
+   "use": "interrogation = استجواب رسمي. interrogate = يستجوب.",
+   "ex2": "He refused to answer during the interrogation.",
+   "ex2_ar": "هو رفض يجاوب في الاستجواب.",
+   "rel": "questioning (استجواب) · interview (مقابلة)"
+  },
+  {
+   "w": "confession",
+   "ipa": "/kənˈfeʃn/",
+   "pron": "كُنفِشَن",
+   "pos": "noun",
+   "ar": "اعتراف",
+   "ex": "The judge read his confession aloud.",
+   "ex_ar": "القاضي قرا اعترافه بصوت عالي.",
+   "use": "confession = اعتراف. confess = يعترف.",
+   "ex2": "She made a full confession to the police.",
+   "ex2_ar": "هي عملت اعتراف كامل للشرطة.",
+   "rel": "admission (إقرار) · statement (إفادة)",
+   "ant": "denial (إنكار)"
+  },
+  {
+   "w": "raid",
+   "ipa": "/reɪd/",
+   "pron": "ريد",
+   "pos": "noun / verb",
+   "ar": "مداهمة",
+   "ex": "Police raided the warehouse at dawn.",
+   "ex_ar": "الشرطة داهمت المخزن الفجر.",
+   "use": "raid = مداهمة مفاجئة.",
+   "ex2": "The raid uncovered stolen goods.",
+   "ex2_ar": "المداهمة كشفت بضايع مسروقة.",
+   "rel": "search (تفتيش) · swoop (مداهمة)"
+  },
+  {
+   "w": "patrol",
+   "ipa": "/pəˈtrəʊl/",
+   "pron": "بَترُول",
+   "pos": "noun / verb",
+   "ar": "دورية",
+   "ex": "A patrol passes the street every hour.",
+   "ex_ar": "دورية بتعدي الشارع كل ساعة.",
+   "use": "patrol = دورية أو يتمشى للمراقبة.",
+   "ex2": "Officers patrol the market at night.",
+   "ex2_ar": "الضباط بيعملوا دوريات في السوق بالليل.",
+   "rel": "watch (مراقبة) · guard (حراسة)"
+  },
+  {
+   "w": "warrant",
+   "ipa": "/ˈwɒrənt/",
+   "pron": "وُورَنت",
+   "pos": "noun",
+   "ar": "أمر قضائي / تصريح",
+   "ex": "They entered the flat with a warrant.",
+   "ex_ar": "دخلوا الشقة بأمر قضائي.",
+   "use": "warrant = تصريح رسمي من المحكمة.",
+   "ex2": "The warrant allows a search of the car.",
+   "ex2_ar": "الأمر بيسمح بتفتيش العربية.",
+   "rel": "permit (تصريح) · authorisation (تفويض)"
+  },
+  {
+   "w": "fingerprint",
+   "ipa": "/ˈfɪŋɡəprɪnt/",
+   "pron": "فِينجربرِنت",
+   "pos": "noun",
+   "ar": "بصمة إصبع",
+   "ex": "A fingerprint matched the suspect.",
+   "ex_ar": "بصمة طابقت المشتبه فيه.",
+   "use": "fingerprint = بصمة. fingerprinting = أخذ البصمات.",
+   "ex2": "The glass carried three clear fingerprints.",
+   "ex2_ar": "الكوباية كان فيها تلات بصمات واضحة.",
+   "rel": "print (أثر) · mark (علامة)"
+  },
+  {
+   "w": "surveillance",
+   "ipa": "/səˈveɪləns/",
+   "pron": "سُوفيلَنس",
+   "pos": "noun",
+   "ar": "مراقبة",
+   "ex": "The shop is under constant surveillance.",
+   "ex_ar": "المحل تحت مراقبة مستمرة.",
+   "use": "surveillance = مراقبة بالكاميرات أو بالناس.",
+   "ex2": "Surveillance cameras recorded the whole night.",
+   "ex2_ar": "كاميرات المراقبة سجلت الليل كله.",
+   "rel": "monitoring (مراقبة) · observation (رصد)"
+  },
+  {
+   "w": "smuggle",
+   "ipa": "/ˈsmʌɡl/",
+   "pron": "سمَاجل",
+   "pos": "verb",
+   "ar": "يهرّب",
+   "ex": "They tried to smuggle phones into the prison.",
+   "ex_ar": "هما حاولوا يهرّبوا موبايلات جوه السجن.",
+   "use": "smuggle = يهرّب حاجة سرًا. smuggler = مهرب.",
+   "ex2": "Gold was smuggled across the border.",
+   "ex2_ar": "الدهب اتهرّب عبر الحدود.",
+   "rel": "traffic (يتاجر) · sneak (يدس)"
+  },
+  {
+   "w": "counterfeit",
+   "ipa": "/ˈkaʊntəfɪt/",
+   "pron": "كاونتَفِت",
+   "pos": "adjective / verb",
+   "ar": "مزوّر / يزوّر",
+   "ex": "Counterfeit notes were found in the drawer.",
+   "ex_ar": "فلوس مزورة اتلقت في الدرج.",
+   "use": "counterfeit = مقلد بشكل غير قانوني.",
+   "ex2": "He was charged with counterfeiting documents.",
+   "ex2_ar": "اتهم بتزوير مستندات.",
+   "rel": "fake (مزيف) · forged (مزوّر)",
+   "ant": "genuine (أصلي)"
+  },
+  {
+   "w": "blackmail",
+   "ipa": "/ˈblækmeɪl/",
+   "pron": "بلاك ميل",
+   "pos": "noun / verb",
+   "ar": "ابتزاز",
+   "ex": "She reported him for blackmail.",
+   "ex_ar": "هي بلّغت عنه بتهمة الابتزاز.",
+   "use": "blackmail = تهديد لفضح سر مقابل فلوس.",
+   "ex2": "He tried to blackmail his old boss.",
+   "ex2_ar": "هو حاول يبتز مديره القديم.",
+   "rel": "extortion (ابتزاز) · threat (تهديد)"
+  },
+  {
+   "w": "bribe",
+   "ipa": "/braɪb/",
+   "pron": "برايب",
+   "pos": "noun / verb",
+   "ar": "رشوة / يرشي",
+   "ex": "He refused to take a bribe.",
+   "ex_ar": "هو رفض ياخد رشوة.",
+   "use": "bribe = رشوة. bribery = رشوة (الجريمة).",
+   "ex2": "They offered the officer a bribe.",
+   "ex2_ar": "هما عرضوا على الضابط رشوة.",
+   "rel": "payment (دفع) · corruption (فساد)"
+  },
+  {
+   "w": "detain",
+   "ipa": "/dɪˈteɪn/",
+   "pron": "دِتَين",
+   "pos": "verb",
+   "ar": "يحتجز",
+   "ex": "Police can detain someone for questioning.",
+   "ex_ar": "الشرطة تقدر تحتجز حد للاستجواب.",
+   "use": "detain = يحتجز لفترة قصيرة. detention = احتجاز.",
+   "ex2": "Two men were detained at the airport.",
+   "ex2_ar": "اتنين اتحتجزوا في المطار.",
+   "rel": "hold (يحتجز) · arrest (يقبض)",
+   "ant": "release (يفرج)"
+  },
+  {
+   "w": "testify",
+   "ipa": "/ˈtestɪfaɪ/",
+   "pron": "تِستِفاي",
+   "pos": "verb",
+   "ar": "يشهد",
+   "ex": "Two witnesses agreed to testify.",
+   "ex_ar": "شاهدين وافقوا يشهدوا.",
+   "use": "testify = يشهد في المحكمة. testimony = شهادة.",
+   "ex2": "She testified against her own neighbour.",
+   "ex2_ar": "هي شهدت ضد جارها.",
+   "rel": "witness (يشهد) · state (يقرر)"
+  },
+  {
+   "w": "motive",
+   "ipa": "/ˈməʊtɪv/",
+   "pron": "مُوتِف",
+   "pos": "noun",
+   "ar": "دافع",
+   "ex": "Money was the obvious motive.",
+   "ex_ar": "الفلوس كانت الدافع الواضح.",
+   "use": "motive = سبب الجريمة. motivate = يحفز.",
+   "ex2": "Police found no motive for the attack.",
+   "ex2_ar": "الشرطة مالقيتش دافع للهجوم.",
+   "rel": "reason (سبب) · purpose (غرض)"
+  },
+  {
+   "w": "enforce",
+   "ipa": "/ɪnˈfɔːs/",
+   "pron": "إنفُورس",
+   "pos": "verb",
+   "ar": "ينفذ / يطبق",
+   "ex": "Police enforce the speed limit strictly.",
+   "ex_ar": "الشرطة بتطبق حد السرعة بحزم.",
+   "use": "enforce = يطبق القانون. enforcement = تنفيذ.",
+   "ex2": "New rules will be enforced next month.",
+   "ex2_ar": "قواعد جديدة هتتطبق الشهر الجاي.",
+   "rel": "apply (يطبق) · impose (يفرض)"
+  },
+  {
+   "w": "inspector",
+   "ipa": "/ɪnˈspektə/",
+   "pron": "إنسبِكتَر",
+   "pos": "noun",
+   "ar": "مفتش",
+   "ex": "The inspector asked to see the records.",
+   "ex_ar": "المفتش طلب يشوف السجلات.",
+   "use": "inspector = مفتش أو رتبة شرطة. inspect = يفتش.",
+   "ex2": "An inspector visited the factory twice.",
+   "ex2_ar": "مفتش زار المصنع مرتين.",
+   "rel": "officer (ضابط) · examiner (فاحص)"
+  },
+  {
+   "w": "undercover",
+   "ipa": "/ˌʌndəˈkʌvə/",
+   "pron": "أندَكافَر",
+   "pos": "adjective",
+   "ar": "سري / متخفي",
+   "ex": "He worked undercover for six months.",
+   "ex_ar": "هو اشتغل متخفي ست شهور.",
+   "use": "undercover = شغل سري بدون زي رسمي.",
+   "ex2": "Undercover officers watched the flat.",
+   "ex2_ar": "ضباط متخفين راقبوا الشقة.",
+   "rel": "secret (سري) · covert (خفي)",
+   "ant": "open (علني)"
+  }
+ ],
+ "grammar": {
+  "title": "Modals of deduction about the past: must have, might have, can't have",
+  "ar": "بنستخدم must have + تصريف تالت لما نكون متأكدين إن حاجة حصلت: The door was open, so he must have left it. وmight/may have + تصريف تالت لما تكون محتملة: She might have taken the wrong bag. وcan't have + تصريف تالت لما نكون متأكدين إنها مستحيل حصلت: He can't have seen us, it was dark. وcould have = كان ممكن (احتمال أو نقد لطيف). التركيز على التصريف التالت (past participle) مش على الماضي البسيط.",
+  "examples": [
+   [
+    "The window was broken, so someone must have forced it.",
+    "الشباك كان مكسور، يبقى أكيد حد كسره بالقوة."
+   ],
+   [
+    "She might have left her phone at the station.",
+    "ممكن تكون سيبت تليفونها في المحطة."
+   ],
+   [
+    "They can't have arrested him without evidence.",
+    "مستحيل يكونوا قبضوا عليه من غير دليل."
+   ],
+   [
+    "The suspect could have escaped through the garden.",
+    "كان ممكن المشتبه فيه يهرب من الجنينه."
+   ],
+   [
+    "He must have known about the warrant.",
+    "أكيد كان عارف بأمر القبض."
+   ],
+   [
+    "The detective may have missed a small clue.",
+    "ممكن يكون المحقق فاته خيط صغير."
+   ]
+  ],
+  "mistakes": [
+   [
+    "He must has left. ",
+    "He must have left.",
+    "بعد must بنستخدم have مش has."
+   ],
+   [
+    "She can't saw us. ",
+    "She can't have seen us.",
+    "بعد can't بنستخدم have + تصريف تالت."
+   ],
+   [
+    "He must left early. ",
+    "He must have left early.",
+    "لازم have قبل التصريف التالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The shop was robbed last night, and the window is broken.",
+   "ar": "المحل اتسرق امبارح بالليل، والشباك مكسور."
+  },
+  {
+   "spk": "B",
+   "text": "The thief must have used a tool on the lock.",
+   "ar": "أكيد الحرامي استخدم حاجة على الكالون."
+  },
+  {
+   "spk": "A",
+   "text": "A detective found a fingerprint on the glass.",
+   "ar": "محقق لقى بصمة على الكوباية."
+  },
+  {
+   "spk": "B",
+   "text": "Then he can't have worn gloves all the time.",
+   "ar": "يبقى مستحيل يكون لبس جوانتي طول الوقت."
+  },
+  {
+   "spk": "A",
+   "text": "He might have taken the cash and left the rest.",
+   "ar": "ممكن يكون خد الكاش وساب الباقي."
+  },
+  {
+   "spk": "B",
+   "text": "Do we have a warrant to search the flat?",
+   "ar": "عندنا أمر قضائي نفتش الشقة؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, and officers are already on patrol outside.",
+   "ar": "أيوه، وضباط بالفعل بيعملوا دوريات برا."
+  },
+  {
+   "spk": "B",
+   "text": "His alibi must have been false, so we will detain him tonight.",
+   "ar": "أكيد دليل غيابه كان كدب، فهنحتجزه الليلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The window was broken, so someone ___ forced it.",
+   "options": [
+    "must have",
+    "must has",
+    "must",
+    "must had"
+   ],
+   "answer": 0,
+   "why": "must have + تصريف تالت للاستنتاج القوي."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ arrested him without evidence, it is impossible.",
+   "options": [
+    "can't have",
+    "can't has",
+    "can't",
+    "couldn't have been"
+   ],
+   "answer": 0,
+   "why": "can't have + تصريف تالت = مستحيل حصل."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ taken the wrong bag, it looks similar.",
+   "options": [
+    "might have",
+    "might has",
+    "might to have",
+    "might"
+   ],
+   "answer": 0,
+   "why": "might have + تصريف تالت = احتمال."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"proof that you were somewhere else during a crime\"?",
+   "options": [
+    "alibi",
+    "warrant",
+    "clue",
+    "motive"
+   ],
+   "answer": 0,
+   "why": "alibi = دليل غياب."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a formal paper allowing police to search\"?",
+   "options": [
+    "warrant",
+    "bribe",
+    "patrol",
+    "statement"
+   ],
+   "answer": 0,
+   "why": "warrant = أمر قضائي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"alibi\" mean?",
+   "options": [
+    "مداهمة",
+    "دليل غياب / عذر",
+    "اعتراف",
+    "استجواب / تحقيق"
+   ],
+   "answer": 1,
+   "why": "alibi = دليل غياب / عذر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"surveillance\" mean?",
+   "options": [
+    "يهرّب",
+    "مزوّر / يزوّر",
+    "ابتزاز",
+    "مراقبة"
+   ],
+   "answer": 3,
+   "why": "surveillance = مراقبة"
+  },
+  {
+   "type": "fill",
+   "q": "___ tests found his fingerprints.",
+   "answers": [
+    "Forensic"
+   ],
+   "why": "الكلمة المناسبة هنا: forensic (جنائي / طبي شرعي)"
+  },
+  {
+   "type": "fill",
+   "q": "Police ___ the warehouse at dawn.",
+   "answers": [
+    "raided"
+   ],
+   "why": "الكلمة المناسبة هنا: raid (مداهمة)"
+  },
+  {
+   "type": "fill",
+   "q": "Police can ___ someone for questioning.",
+   "answers": [
+    "detain"
+   ],
+   "why": "الكلمة المناسبة هنا: detain (يحتجز)"
+  },
+  {
+   "type": "fill",
+   "q": "He worked ___ for six months.",
+   "answers": [
+    "undercover"
+   ],
+   "why": "الكلمة المناسبة هنا: undercover (سري / متخفي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"detective\" mean?",
+   "options": [
+    "محقق / مباحث",
+    "استجواب / تحقيق",
+    "مزوّر / يزوّر",
+    "أمر قضائي / تصريح"
+   ],
+   "answer": 0,
+   "why": "detective = محقق / مباحث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"confession\" mean?",
+   "options": [
+    "اعتراف",
+    "أمر قضائي / تصريح",
+    "مزوّر / يزوّر",
+    "يشهد"
+   ],
+   "answer": 0,
+   "why": "confession = اعتراف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fingerprint\" mean?",
+   "options": [
+    "سري / متخفي",
+    "بصمة إصبع",
+    "مزوّر / يزوّر",
+    "يشهد"
+   ],
+   "answer": 1,
+   "why": "fingerprint = بصمة إصبع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"blackmail\" mean?",
+   "options": [
+    "ابتزاز",
+    "سري / متخفي",
+    "يشهد",
+    "استجواب / تحقيق"
+   ],
+   "answer": 0,
+   "why": "blackmail = ابتزاز"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"motive\" mean?",
+   "options": [
+    "دافع",
+    "استجواب / تحقيق",
+    "أمر قضائي / تصريح",
+    "سري / متخفي"
+   ],
+   "answer": 0,
+   "why": "motive = دافع"
+  }
+ ]
+}
