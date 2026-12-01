@@ -7,7 +7,7 @@
  "order": 3,
  "title": "Travel problems: asking, explaining, solving",
  "goal": "Deal with problems on a trip: ask for help, explain what happened, and use the past continuous in questions.",
- "explain_ar": "في السفر بتحصل مشاكل: الشنطة تضيع، الفلوس تخلص، الموبايل مايشحنش. الدرس ده بيعلمك تحكي المشكلة وتطلب مساعدة بأدب. السؤال في الماضي المستمر: What were you doing when you lost your bag? Were you waiting at the gate? ولما تطلب مساعدة: Could you help me, please? / Can you tell me where the lost property office is? ولما تشرح: I was waiting for my flight when I realized my bag was missing. وكلمات مهمة: get lost (تضيع الطريق)، run out of (يخلص منك حاجة)، signal (شبكة الموبايل)، announcement (إعلان في المطار)، embassy (السفارة)، insurance (تأمين).",
+ "explain_ar": "في السفر بتحصل مشاكل: الشنطة تضيع، الفلوس تخلص، الموبايل مايشحنش. الدرس ده بيعلمك تحكي المشكلة وتطلب مساعدة بأدب. السؤال في الماضي المستمر: What were you doing when you lost your bag? Were you waiting at the gate? ولما تطلب مساعدة: Could you help me, please? / Can you tell me where the police station is? ولما تشرح: I was waiting for my flight when I realized my bag was missing. وكلمات مهمة: get lost (تضيع الطريق)، run out of (يخلص منك حاجة)، missing (ضايع)، sign (لافتة)، police (شرطة)، address (عنوان)، cost (تكلفة).",
  "vocab": [
   {
    "w": "get lost",
@@ -47,6 +47,84 @@
    "use": "ask someone for help / ask for help with something.",
    "ex2": "If you are lost, ask for help.",
    "ex2_ar": "لو توهت، اطلب مساعدة."
+  },
+  {
+   "w": "moment",
+   "ipa": "/ˈməʊmənt/",
+   "ar": "لحظة",
+   "pron": "موومنت",
+   "pos": "noun",
+   "ex": "At that moment, the bus arrived.",
+   "ex_ar": "في اللحظة دي، الأتوبيس وصل.",
+   "rel": "minute (دقيقة) · time (الوقت)",
+   "use": "moment = لحظة، وin a moment معناها بعد لحظة.",
+   "ex2": "Wait a moment, please.",
+   "ex2_ar": "استنى لحظة لو سمحت."
+  },
+  {
+   "w": "text",
+   "ipa": "/tekst/",
+   "ar": "رسالة نصية / نص",
+   "pron": "تكست",
+   "pos": "noun",
+   "ex": "I sent him a text about the new gate.",
+   "ex_ar": "بعته رسالة نصية عن البوابة الجديدة.",
+   "rel": "message (رسالة) · call (مكالمة)",
+   "use": "text = رسالة نصية على الموبايل، أو نص مكتوب.",
+   "ex2": "She texts me every morning.",
+   "ex2_ar": "هي بتبعتلي رسالة كل صبح."
+  },
+  {
+   "w": "police",
+   "ipa": "/pəˈliːs/",
+   "ar": "شرطة",
+   "pron": "بوليس",
+   "pos": "noun",
+   "ex": "We went to the police about the missing bag.",
+   "ex_ar": "رحنا للشرطة بخصوص الشنطة الضايعة.",
+   "rel": "officer (ظابط) · accident (حادثة)",
+   "use": "police جمع دايمًا، وبنقول the police.",
+   "ex2": "The police helped us find the hotel.",
+   "ex2_ar": "الشرطة ساعدتنا نلاقي الفندق."
+  },
+  {
+   "w": "stop",
+   "ipa": "/stɒp/",
+   "ar": "يوقف / محطة",
+   "pron": "ستوب",
+   "pos": "verb",
+   "ex": "The bus stopped for twenty minutes.",
+   "ex_ar": "الأتوبيس وقف عشرين دقيقة.",
+   "rel": "wait (يستنى) · start (عكس في المعنى)",
+   "use": "stop = يوقف، وstop doing معناها يبطّل حاجة.",
+   "ex2": "Get off at the next stop.",
+   "ex2_ar": "انزل في المحطة الجاية."
+  },
+  {
+   "w": "address",
+   "ipa": "/əˈdres/",
+   "ar": "عنوان",
+   "pron": "أدريس",
+   "pos": "noun",
+   "ex": "I wrote the hotel address on a card.",
+   "ex_ar": "كتبت عنوان الفندق على كارت.",
+   "rel": "street (شارع) · map (الخريطة)",
+   "use": "address = العنوان، والأمريكي بينطقها ˈædres.",
+   "ex2": "What's the address of the hotel?",
+   "ex2_ar": "إيه عنوان الفندق؟"
+  },
+  {
+   "w": "cost",
+   "ipa": "/kɒst/",
+   "ar": "تكلفة / يكلف",
+   "pron": "كوست",
+   "pos": "noun",
+   "ex": "The trip cost more than we expected.",
+   "ex_ar": "الرحلة كلفت أكتر مما توقعنا.",
+   "rel": "price (السعر) · pay (يدفع)",
+   "use": "cost = التكلفة أو يكلف، وما بتتغيرش في الماضي.",
+   "ex2": "What's the cost of a ticket?",
+   "ex2_ar": "إيه تكلفة التذكرة؟"
   },
   {
    "w": "noise",
@@ -96,7 +174,7 @@
    "pos": "noun phrase",
    "ex": "The queue at passport control was very long.",
    "ex_ar": "الطابور في الجوازات كان طويل جداً.",
-   "rel": "customs (بعدها) · check-in (قبلها)",
+   "rel": "boarding gate (بعدها) · check-in (قبلها)",
    "use": "go through passport control.",
    "ex2": "Passport control took a long time.",
    "ex2_ar": "الجوازات خدت وقت طويل."
@@ -115,126 +193,48 @@
    "ex2_ar": "بوابة الصعود بتاعتنا رقم اتناشر."
   },
   {
-   "w": "meanwhile",
-   "ipa": "/ˈmiːnwaɪl/",
-   "ar": "في نفس الوقت / وفي الأثناء",
-   "pron": "مينوايل",
-   "pos": "adverb",
-   "ex": "I was looking for my bag. Meanwhile, my wife was calling the airline.",
-   "ex_ar": "كنت بدور على شنطتي. وفي نفس الوقت مراتي كانت بتتصل بالشركة.",
-   "rel": "at the same time (مرادف) · later (عكس في الترتيب)",
-   "use": "بتربط جملتين بيحصلوا في نفس الوقت.",
-   "ex2": "I packed; meanwhile she booked a taxi.",
-   "ex2_ar": "أنا حزمت، وفي نفس الوقت هي حجزت تاكسي."
-  },
-  {
-   "w": "signal",
-   "ipa": "/ˈsɪɡnəl/",
-   "ar": "شبكة / إشارة",
-   "pron": "سيجنَل",
+   "w": "sign",
+   "ipa": "/saɪn/",
+   "ar": "لافتة / علامة",
+   "pron": "ساين",
    "pos": "noun",
-   "ex": "There was no signal in the mountains.",
-   "ex_ar": "ماكانش في شبكة في الجبال.",
-   "rel": "connection (مرادف) · no service (عكس)",
-   "use": "phone signal / a weak signal.",
-   "ex2": "There is no signal in the valley.",
-   "ex2_ar": "مفيش شبكة في الوادي."
+   "ex": "There was a sign with the bus number.",
+   "ex_ar": "كان في لافتة فيها رقم الأتوبيس.",
+   "rel": "notice (إعلان) · map (الخريطة)",
+   "use": "sign = لافتة أو علامة، والفعل sign يعني يمضي.",
+   "ex2": "I didn't see the sign for the gate.",
+   "ex2_ar": "ماشفتش لافتة البوابة."
   },
   {
-   "w": "claim",
-   "ipa": "/kleɪm/",
-   "ar": "مطالبة / يطالب بحقه",
-   "pron": "كليم",
-   "pos": "noun / verb",
-   "ex": "I made a claim after the airline lost my bag.",
-   "ex_ar": "قدمت مطالبة بعد ما الشركة ضيّعت شنطتي.",
-   "rel": "demand (مرادف قريب) · give up (عكس)",
-   "use": "make a claim / claim for something. في التأمين: file a claim.",
-   "ex2": "She claimed her bag at the desk.",
-   "ex2_ar": "هي طالبت بشنطتها عند المكتب."
+   "w": "missing",
+   "ipa": "/ˈmɪsɪŋ/",
+   "ar": "ضايع / مفقود",
+   "pron": "ميسينج",
+   "pos": "adjective",
+   "ex": "My bag was missing when I came back.",
+   "ex_ar": "شنطتي كانت ضايعة لما رجعت.",
+   "rel": "lost (ضايع) · find (يلاقي)",
+   "use": "missing = ضايع، وبنقول go missing يعني يضيع.",
+   "ex2": "Two passengers were missing after the trip.",
+   "ex2_ar": "اتنين من الركاب كانوا ضايعين بعد الرحلة."
   },
   {
-   "w": "announcement",
-   "ipa": "/əˈnaʊnsmənt/",
-   "ar": "إعلان",
-   "pron": "أنونسمَنت",
+   "w": "fear",
+   "ipa": "/fɪə/",
+   "ar": "خوف",
+   "pron": "فير",
    "pos": "noun",
-   "ex": "We heard an announcement about our gate.",
-   "ex_ar": "سمعنا إعلان عن بوابتنا.",
-   "rel": "notice (مرادف) · silence (عكس)",
-   "use": "make an announcement. الفعل announce.",
-   "ex2": "The announcement said the gate had changed.",
-   "ex2_ar": "الإعلان قال إن البوابة اتغيرت."
-  },
-  {
-   "w": "lost property",
-   "ipa": "/lɒst ˈprɒpəti/",
-   "ar": "مكتب المفقودات",
-   "pron": "لوست بروبَتي",
-   "pos": "noun phrase",
-   "ex": "The lost property office found my backpack.",
-   "ex_ar": "مكتب المفقودات لقى شنطة ظهري.",
-   "rel": "found (عكس) · lost and found (مرادف أمريكي)",
-   "use": "ask at lost property.",
-   "ex2": "I found my coat at lost property.",
-   "ex2_ar": "لقيت بالطو في مكتب المفقودات."
-  },
-  {
-   "w": "keep calm",
-   "ipa": "/kiːp kɑːm/",
-   "ar": "يفضل هادي",
-   "pron": "كيب كام",
-   "pos": "phrase",
-   "ex": "Keep calm and check your documents again.",
-   "ex_ar": "خليك هادي وراجع أوراقك تاني.",
-   "rel": "stay relaxed (مرادف) · panic (عكس)",
-   "use": "keep calm = افضل هادي. الصفة calm.",
-   "ex2": "Try to keep calm and read the signs.",
-   "ex2_ar": "حاول تفضل هادي واقرا اللافتات."
-  },
-  {
-   "w": "panic",
-   "ipa": "/ˈpænɪk/",
-   "ar": "يهلع / هلع",
-   "pron": "بانِك",
-   "pos": "verb / noun",
-   "ex": "Don't panic if your flight is delayed.",
-   "ex_ar": "ماتهلعش لو طيارتك اتأخرت.",
-   "rel": "worry (مرادف) · keep calm (عكس)",
-   "use": "الماضي panicked (بـ k قبل ed).",
-   "ex2": "She panicked when she lost her ticket.",
-   "ex2_ar": "هي هلعت لما ضاعت تذكرتها."
-  },
-  {
-   "w": "embassy",
-   "ipa": "/ˈembəsi/",
-   "ar": "سفارة",
-   "pron": "إمبَسي",
-   "pos": "noun",
-   "ex": "I went to the embassy to replace my passport.",
-   "ex_ar": "رحت السفارة عشان أستخرج بدل جواز السفر.",
-   "rel": "consulate (مرادف قريب) · local office (مختلف)",
-   "use": "the Egyptian embassy in + بلد. الجمع embassies.",
-   "ex2": "The embassy helped him get a new passport.",
-   "ex2_ar": "السفارة ساعدته يجيب جواز جديد."
-  },
-  {
-   "w": "refund",
-   "ipa": "/ˈriːfʌnd/",
-   "ar": "استرداد الفلوس",
-   "pron": "ريفَند",
-   "pos": "noun / verb",
-   "ex": "The airline gave us a refund for the cancelled flight.",
-   "ex_ar": "الشركة رجعتلنا فلوس الطيارة الملغية.",
-   "rel": "money back (مرادف) · charge (عكس)",
-   "use": "ask for a refund / get a refund. الفعل بتتنطق رِفَند.",
-   "ex2": "I asked for a refund for the cancelled tour.",
-   "ex2_ar": "طلبت استرداد فلوس الرحلة اللي اتلغت."
+   "ex": "He has a fear of flying.",
+   "ex_ar": "عنده خوف من الطيران.",
+   "rel": "afraid (خايف) · brave (شجاع)",
+   "use": "fear = خوف، والفعل fear يعني يخاف من.",
+   "ex2": "There was fear in her voice.",
+   "ex2_ar": "كان في خوف في صوتها."
   }
  ],
  "grammar": {
   "title": "Past continuous questions and polite requests",
-  "ar": "السؤال في الماضي المستمر: Was/Were + فاعل + فعل ing؟ Were you waiting at the gate? What were you doing at nine? الرد: Yes, I was. / No, I wasn't. النفي: I wasn't carrying my passport. ولما تطلب مساعدة بأدب: Could you help me, please? / Could you tell me where the lost property office is? (أدب أكتر من Can you). ولو بتشرح مشكلة، ترتيب الحكاية: I was ... when ... وبعدها I went to ... / They told me to ...",
+  "ar": "السؤال في الماضي المستمر: Was/Were + فاعل + فعل ing؟ Were you waiting at the gate? What were you doing at nine? الرد: Yes, I was. / No, I wasn't. النفي: I wasn't carrying my passport. ولما تطلب مساعدة بأدب: Could you help me, please? / Could you tell me where the police station is? (أدب أكتر من Can you). ولو بتشرح مشكلة، ترتيب الحكاية: I was ... when ... وبعدها I went to ... / They told me to ...",
   "examples": [
    [
     "What were you doing when you noticed the bag was missing?",
@@ -249,12 +249,12 @@
     "ماكنتش شايل تذكرتي."
    ],
    [
-    "Could you help me, please? I've lost my backpack.",
-    "تقدر تساعدني لو سمحت؟ شنطة ظهري ضاعت."
+    "Could you help me, please? I've lost my bag.",
+    "تقدر تساعدني لو سمحت؟ شنطتي ضاعت."
    ],
    [
-    "Could you tell me where lost property is?",
-    "تقدر تقوللي مكتب المفقودات فين؟"
+    "Could you tell me where the police station is?",
+    "تقدر تقوللي مركز الشرطة فين؟"
    ],
    [
     "They told me to wait, so I waited an hour.",
@@ -287,8 +287,8 @@
   },
   {
    "spk": "B",
-   "text": "I was waiting at the boarding gate when I realized my backpack was gone.",
-   "ar": "كنت مستني على بوابة الصعود لما أدركت إن شنطة ظهري ضاعت."
+   "text": "I was waiting at the boarding gate when I realized my bag was missing.",
+   "ar": "كنت مستني على بوابة الصعود لما أدركت إن شنطتي ضايعة."
   },
   {
    "spk": "A",
@@ -297,8 +297,8 @@
   },
   {
    "spk": "B",
-   "text": "I was charging my phone at a café. Meanwhile, someone took the bag.",
-   "ar": "كنت بشحن موبايلي في كافيه. وفي نفس الوقت حد خد الشنطة."
+   "text": "I was charging my phone at a café. At that moment, someone took the bag.",
+   "ar": "كنت بشحن موبايلي في كافيه. في اللحظة دي، حد خد الشنطة."
   },
   {
    "spk": "A",
@@ -307,8 +307,8 @@
   },
   {
    "spk": "B",
-   "text": "Yes. The staff were helpful and sent me to lost property, but there was no signal to call my family.",
-   "ar": "أيوه. الموظفين ساعدوني وبعتوني لمكتب المفقودات، بس ماكانش في شبكة أتصل بالعيلة."
+   "text": "Yes. The staff were helpful and showed me the way to the police station, but I had no phone to call my family.",
+   "ar": "أيوه. الموظفين ساعدوني وورّوني الطريق لمركز الشرطة، بس ماكانش معايا تليفون أتصل بالعيلة."
   },
   {
    "spk": "A",
@@ -317,8 +317,8 @@
   },
   {
    "spk": "B",
-   "text": "I got it back the next morning. My insurance covered the extra night at a hostel.",
-   "ar": "رجعتها الصبح التاني. التأمين غطى الليلة الزيادة في بيت الشباب."
+   "text": "I got it back the next morning. I sent my family a text and they paid the cost of an extra night at the hotel.",
+   "ar": "رجعتها الصبح التاني. بعتت لعيلتي رسالة نصية ودفعوا تكلفة ليلة زيادة في الفندق."
   }
  ],
  "exercises": [
@@ -360,7 +360,7 @@
   },
   {
    "type": "mcq",
-   "q": "Could you ___ me where lost property is?",
+   "q": "Could you ___ me where the police station is?",
    "options": [
     "to tell",
     "tell",
@@ -372,9 +372,9 @@
   },
   {
    "type": "tf",
-   "q": "\"Panic\" means stay calm.",
-   "answer": false,
-   "why": "panic = يهلع، عكس keep calm."
+   "q": "\"Fear\" means you feel afraid.",
+   "answer": true,
+   "why": "fear = خوف."
   },
   {
    "type": "tf",
@@ -383,73 +383,76 @@
    "why": "نفي المستمر: wasn't + ing."
   },
   {
-   "type": "fill",
-   "q": "We ___ (not / wait) long when the announcement came.",
-   "answers": [
-    "weren't waiting",
-    "were not waiting"
-   ],
-   "why": "نفي المستمر مع when."
-  },
-  {
-   "type": "fill",
-   "q": "Travel ___ covered the extra night at the hotel.",
-   "answers": [
-    "insurance"
-   ],
-   "why": "insurance = تأمين."
-  },
-  {
-   "type": "order",
-   "words": [
-    "were",
-    "What",
-    "doing",
-    "you",
-    "when",
-    "called",
-    "they"
-   ],
-   "answer": "What were you doing when they called",
-   "why": "كلمة استفهام + were + فاعل + ing + when + ماضي بسيط."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "توهنا في البلدة القديمة وطلبنا مساعدة من صاحب محل.",
-   "answers": [
-    "We got lost in the old town and asked a shopkeeper for help.",
-    "We got lost in the old town and asked the shopkeeper for help"
-   ],
-   "why": "get lost = يتوه، ask for help = يطلب مساعدة."
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
-   "prompt": "The airline gave us a refund because the flight was cancelled.",
+   "prompt": "The airline gave us our money back because the flight was cancelled.",
    "answers": [
-    "الشركة رجعتلنا الفلوس لأن الطيارة اتلغت.",
-    "شركة الطيران رجعتلنا الفلوس لأن الرحلة اتلغت"
+    "شركة الطيران رجعتلنا فلوسنا لأن الرحلة اتلغت.",
+    "شركة الطيران رجّعت لنا فلوسنا عشان الرحلة اتلغت."
    ],
-   "why": "refund = استرداد الفلوس، cancelled = اتلغت."
+   "why": "cancelled = اتلغت."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ask for help\" mean?",
+   "options": [
+    "شرطة",
+    "يطلب مساعدة",
+    "يخلص منه حاجة",
+    "ضوضاء / صوت عالي"
+   ],
+   "answer": 1,
+   "why": "ask for help = يطلب مساعدة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"missing\" mean?",
+   "options": [
+    "ضوضاء / صوت عالي",
+    "ضايع / مفقود",
+    "يوقف / محطة",
+    "زحمة ناس / جمهور"
+   ],
+   "answer": 1,
+   "why": "missing = ضايع / مفقود"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sign\" mean?",
+   "options": [
+    "يوقف / محطة",
+    "لافتة / علامة",
+    "زحمة ناس / جمهور",
+    "يخلص منه حاجة"
+   ],
+   "answer": 1,
+   "why": "sign = لافتة / علامة"
+  },
+  {
+   "type": "fill",
+   "q": "Don't wait: ___ for help at the information desk.",
+   "answers": [
+    "ask"
+   ],
+   "why": "الكلمة المناسبة هنا: ask"
   }
  ],
  "quiz": [
   {
    "type": "mcq",
-   "q": "There was no ___ in the desert, so I couldn't call.",
+   "q": "Which word means a short written message on your phone?",
    "options": [
-    "signal",
-    "noise",
-    "crowd",
-    "refund"
+    "text",
+    "sign",
+    "address",
+    "cost"
    ],
    "answer": 0,
-   "why": "signal = شبكة الموبايل."
+   "why": "text = رسالة نصية."
   },
   {
    "type": "mcq",
-   "q": "She ___ for her bag when the announcement started.",
+   "q": "She ___ for her bag when the police called.",
    "options": [
     "looked",
     "was looking",
@@ -472,31 +475,28 @@
    "why": "Could you... please = طلب مؤدب."
   },
   {
-   "type": "order",
-   "words": [
-    "the",
-    "went",
-    "embassy",
-    "I",
-    "to",
-    "the",
-    "morning",
-    "in"
+   "type": "mcq",
+   "q": "ما معنى: missing",
+   "options": [
+    "ضايع",
+    "غالي",
+    "قريب",
+    "سريع"
    ],
-   "answer": "I went to the embassy in the morning",
-   "why": "فاعل + فعل + مكان + زمن."
+   "answer": 0,
+   "why": "missing = ضايع."
   },
   {
    "type": "mcq",
-   "q": "ما معنى: lost property",
+   "q": "What does \"cost\" mean?",
    "options": [
-    "ملك ضايع",
-    "مكتب المفقودات",
-    "تأمين السفر",
-    "إعلان المطار"
+    "تكلفة / يكلف",
+    "رسالة نصية / نص",
+    "ضوضاء / صوت عالي",
+    "شرطة"
    ],
-   "answer": 1,
-   "why": "lost property = مكتب المفقودات."
+   "answer": 0,
+   "why": "cost = تكلفة / يكلف"
   }
  ]
 }

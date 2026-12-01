@@ -7,7 +7,7 @@
  "order": 2,
  "title": "Places and weather: when and while",
  "goal": "Describe places and weather on a trip, and join a background action with a sudden event using when and while.",
- "explain_ar": "لما بتحكي رحلة، بتحتاج توصف المكان والجو: the mountains, the desert, an island, fog, a thunderstorm. وكمان بتحتاج تربط حدثين: حاجة كانت شغالة (مستمر) وحاجة حصلت فجأة (بسيط). while + المستمر: While we were walking in the valley, we saw a waterfall. when + البسيط: When the thunderstorm started, we ran to the car. لاحظ إن when ممكن تيجي مع المستمر كمان لو المقصود اللحظة: When we were exploring the ruins, a guide called us. الفرق الأساسي: المستمر = خلفية، البسيط = الحدث اللي بيغيّر الحكاية.",
+ "explain_ar": "لما بتحكي رحلة، بتحتاج توصف المكان والجو: the mountains, the desert, an island, ice, a storm. وكمان بتحتاج تربط حدثين: حاجة كانت شغالة (مستمر) وحاجة حصلت فجأة (بسيط). while + المستمر: While we were walking in the valley, we saw a lake. when + البسيط: When the storm started, we ran to the car. لاحظ إن when ممكن تيجي مع المستمر كمان لو المقصود اللحظة: When we were exploring the forest, a guide called us. الفرق الأساسي: المستمر = خلفية، البسيط = الحدث اللي بيغيّر الحكاية.",
  "vocab": [
   {
    "w": "mountain",
@@ -36,13 +36,52 @@
    "ex2_ar": "قعدنا على جزيرة صغيرة."
   },
   {
+   "w": "river",
+   "ipa": "/ˈrɪvə/",
+   "ar": "نهر",
+   "pron": "ريفر",
+   "pos": "noun",
+   "ex": "A small boat was moving down the river.",
+   "ex_ar": "مركب صغير كان ماشي في النهر.",
+   "rel": "lake (بحيرة) · sea (البحر)",
+   "use": "river = نهر، وبنقول on the river أو in the river.",
+   "ex2": "The Nile is the longest river in Africa.",
+   "ex2_ar": "النيل أطول نهر في أفريقيا."
+  },
+  {
+   "w": "umbrella",
+   "ipa": "/ʌmˈbrelə/",
+   "ar": "شمسية",
+   "pron": "أمبرلا",
+   "pos": "noun",
+   "ex": "I took an umbrella because it was cloudy.",
+   "ex_ar": "أخدت شمسية عشان الجو كان مغيّم.",
+   "rel": "rain (المطر) · coat (بالطو)",
+   "use": "umbrella = شمسية للمطر أو للشمس، والجمع umbrellas.",
+   "ex2": "She left her umbrella on the bus.",
+   "ex2_ar": "سيبت شمسيتها في الأتوبيس."
+  },
+  {
+   "w": "ice",
+   "ipa": "/aɪs/",
+   "ar": "تلج / جليد",
+   "pron": "آيس",
+   "pos": "noun",
+   "ex": "There was ice on the road, so we drove slowly.",
+   "ex_ar": "كان في تلج على الطريق، فسوقنا بالراحة.",
+   "rel": "snow (تلج نازل) · cold (البرودة)",
+   "use": "ice = تلج أو جليد، والصفة منها icy.",
+   "ex2": "Do you want ice in your juice?",
+   "ex2_ar": "عايز تلج في العصير؟"
+  },
+  {
    "w": "desert",
    "ipa": "/ˈdezət/",
    "ar": "صحرا",
    "pron": "ديزَت",
    "pos": "noun",
-   "ex": "The desert was beautiful at sunset.",
-   "ex_ar": "الصحرا كانت جميلة وقت الغروب.",
+   "ex": "The desert was beautiful in the evening.",
+   "ex_ar": "الصحرا كانت جميلة بالليل.",
    "rel": "oasis (مرتبط) · forest (عكس)",
    "use": "خد بالك: desert (صحرا) بتتنطق ديزَت، و dessert (حلو) بتتنطق دِزيرت.",
    "ex2": "It is very cold in the desert at night.",
@@ -82,166 +121,127 @@
    "pos": "verb / noun",
    "ex": "We sailed along the coast for two hours.",
    "ex_ar": "أبحرنا على الساحل ساعتين.",
-   "rel": "cruise (مرادف قريب) · anchor (عكس)",
+   "rel": "trip (مرادف قريب) · stop (عكس في المعنى)",
    "use": "sail to + مكان. الاسم sailing.",
    "ex2": "We sailed along the coast for two hours.",
    "ex2_ar": "أبحرنا على الساحل ساعتين."
   },
   {
-   "w": "explore",
-   "ipa": "/ɪkˈsplɔː/",
-   "ar": "يستكشف",
-   "pron": "إكسبلور",
-   "pos": "verb",
-   "ex": "We explored the old town on foot.",
-   "ex_ar": "استكشفنا البلدة القديمة مشي.",
-   "rel": "discover (مرادف قريب) · stay indoors (عكس)",
-   "use": "explore a place. الاسم exploration.",
-   "ex2": "We explored the old streets on foot.",
-   "ex2_ar": "استكشفنا الشوارع القديمة على رجلينا."
-  },
-  {
-   "w": "forecast",
-   "ipa": "/ˈfɔːkɑːst/",
-   "ar": "توقعات الجو",
-   "pron": "فوكاست",
-   "pos": "noun / verb",
-   "ex": "The forecast said rain for the whole week.",
-   "ex_ar": "توقعات الجو قالت مطر الأسبوع كله.",
-   "rel": "prediction (مرادف) · fact (عكس)",
-   "use": "the weather forecast. الماضي forecast (زي ما هي).",
-   "ex2": "The forecast says rain tomorrow.",
-   "ex2_ar": "توقعات الجو بتقول مطر بكرة."
-  },
-  {
-   "w": "ruins",
-   "ipa": "/ˈruːɪnz/",
-   "ar": "أطلال / آثار",
-   "pron": "روإنز",
+   "w": "forest",
+   "ipa": "/ˈfɒrɪst/",
+   "ar": "غابة",
+   "pron": "فورست",
    "pos": "noun",
-   "ex": "We visited the Roman ruins near the coast.",
-   "ex_ar": "زرنا الآثار الرومانية جنب الساحل.",
-   "rel": "monument (مرادف قريب) · new buildings (عكس)",
-   "use": "دايماً جمع في المعنى ده. المفرد ruin = خراب.",
-   "ex2": "We visited the Roman ruins.",
-   "ex2_ar": "زرنا الأطلال الرومانية."
+   "ex": "We were walking through the forest for hours.",
+   "ex_ar": "كنا بنمشي في الغابة لساعات.",
+   "rel": "tree (شجرة) · wood (أصغر)",
+   "use": "forest = غابة كبيرة، وwood غابة صغيرة.",
+   "ex2": "There are wild animals in the forest.",
+   "ex2_ar": "في حيوانات برية في الغابة."
   },
   {
-   "w": "temple",
-   "ipa": "/ˈtempl/",
-   "ar": "معبد",
-   "pron": "تيمپِل",
+   "w": "cloud",
+   "ipa": "/klaʊd/",
+   "ar": "سحابة",
+   "pron": "كلاود",
    "pos": "noun",
-   "ex": "The temple was built more than two thousand years ago.",
-   "ex_ar": "المعبد اتبنى من أكتر من ألفين سنة.",
-   "rel": "mosque/church (مقابل) · shrine (مرادف قريب)",
-   "use": "an ancient temple.",
-   "ex2": "The temple is older than the city.",
-   "ex2_ar": "المعبد أقدم من المدينة."
+   "ex": "Dark clouds were coming over the mountain.",
+   "ex_ar": "سحاب غامق كان جاي فوق الجبل.",
+   "rel": "sky (السماء) · rain (المطر)",
+   "use": "cloud = سحابة، والصفة cloudy معناها مغيّم.",
+   "ex2": "There isn't a cloud in the sky today.",
+   "ex2_ar": "مافيش سحابة في السما النهاردة."
   },
   {
-   "w": "monument",
-   "ipa": "/ˈmɒnjumənt/",
-   "ar": "نصب تذكاري",
-   "pron": "مونيومَنت",
+   "w": "stone",
+   "ipa": "/stəʊn/",
+   "ar": "حجر",
+   "pron": "ستون",
    "pos": "noun",
-   "ex": "There is a monument in the middle of the square.",
-   "ex_ar": "في نصب تذكاري في نص الميدان.",
-   "rel": "landmark (مرادف قريب) · ordinary statue (مختلف)",
-   "use": "a monument to + شخص أو حدث.",
-   "ex2": "They built a monument for the soldiers.",
-   "ex2_ar": "بنوا نصب تذكاري للعساكر."
+   "ex": "The old walls were made of stone.",
+   "ex_ar": "الحيطان القديمة كانت معمولة من حجر.",
+   "rel": "rock (أكبر) · wood (خام تاني)",
+   "use": "stone = حجر، والجمع stones.",
+   "ex2": "He threw a stone into the river.",
+   "ex2_ar": "رمى حجر في النهر."
   },
   {
-   "w": "thunderstorm",
-   "ipa": "/ˈθʌndəstɔːm/",
-   "ar": "عاصفة رعدية",
-   "pron": "ثَندَستوم",
+   "w": "lake",
+   "ipa": "/leɪk/",
+   "ar": "بحيرة",
+   "pron": "ليك",
    "pos": "noun",
-   "ex": "A thunderstorm started while we were on the boat.",
-   "ex_ar": "عاصفة رعدية بدأت وأحنا في المركب.",
-   "rel": "storm (مرادف قريب) · clear sky (عكس)",
-   "use": "thunder = الرعد، lightning = البرق.",
-   "ex2": "A thunderstorm stopped the boats.",
-   "ex2_ar": "عاصفة رعدية وقّفت المراكب."
+   "ex": "We were swimming in the lake when it started to rain.",
+   "ex_ar": "كنا بنعوم في البحيرة لما المطر بدأ.",
+   "rel": "river (النهر) · sea (أكبر)",
+   "use": "lake = بحيرة، أكبر من بركة وأصغر من بحر.",
+   "ex2": "The lake is beautiful in the morning.",
+   "ex2_ar": "البحيرة جميلة الصبح."
   },
   {
-   "w": "fog",
-   "ipa": "/fɒɡ/",
-   "ar": "شبورة / ضباب",
-   "pron": "فوج",
+   "w": "field",
+   "ipa": "/fiːld/",
+   "ar": "حقل",
+   "pron": "فيلد",
    "pos": "noun",
-   "ex": "There was heavy fog, so the ferry stopped.",
-   "ex_ar": "كان في شبورة كثيفة، فالمعدية وقفت.",
-   "rel": "mist (أخف) · clear weather (عكس)",
-   "use": "غير معدود: thick fog.",
-   "ex2": "The fog was too thick to drive.",
-   "ex2_ar": "الشبورة كانت تقيلة عشان نسوق."
+   "ex": "The children were playing in the field.",
+   "ex_ar": "الأطفال كانوا بيلعبوا في الحقل.",
+   "rel": "farm (المزرعة) · grass (النجيلة)",
+   "use": "field = حقل زرع أو أرض فاضية واسعة.",
+   "ex2": "There are cows in the field.",
+   "ex2_ar": "في بقر في الحقل."
   },
   {
-   "w": "scenery",
-   "ipa": "/ˈsiːnəri/",
-   "ar": "مناظر طبيعية",
-   "pron": "سينَري",
+   "w": "hill",
+   "ipa": "/hɪl/",
+   "ar": "تل",
+   "pron": "هيل",
    "pos": "noun",
-   "ex": "The scenery on the coast road is amazing.",
-   "ex_ar": "المناظر على طريق الساحل رائعة.",
-   "rel": "view (مرادف قريب) · city (مختلف)",
-   "use": "غير معدود: beautiful scenery. مابنقولش sceneries.",
-   "ex2": "The scenery on the coast is beautiful.",
-   "ex2_ar": "المناظر الطبيعية على الساحل جميلة."
+   "ex": "Their house is on a small hill near the coast.",
+   "ex_ar": "بيتهم على تل صغير جنب الساحل.",
+   "rel": "mountain (أكبر) · valley (الوادي)",
+   "use": "hill = تل، أصغر بكتير من mountain.",
+   "ex2": "We climbed the hill to see the view.",
+   "ex2_ar": "طلعنا التل عشان نشوف المنظر."
   },
   {
-   "w": "waterfall",
-   "ipa": "/ˈwɔːtəfɔːl/",
-   "ar": "شلال",
-   "pron": "ووتَفوول",
+   "w": "sky",
+   "ipa": "/skaɪ/",
+   "ar": "سما",
+   "pron": "سكاي",
    "pos": "noun",
-   "ex": "The waterfall was the best part of the trip.",
-   "ex_ar": "الشلال كان أحلى حاجة في الرحلة.",
-   "rel": "river (مرتبط) · dry land (عكس)",
-   "use": "الجمع waterfalls.",
-   "ex2": "The waterfall is a short walk from here.",
-   "ex2_ar": "الشلال مشي قصير من هنا."
+   "ex": "The sky was grey all afternoon.",
+   "ex_ar": "السما كانت رمادية طول بعد الضهر.",
+   "rel": "cloud (السحاب) · sun (الشمس)",
+   "use": "sky = السما، وبنقول the sky دايمًا.",
+   "ex2": "Look at the sky, it's going to rain.",
+   "ex2_ar": "بص على السما، الدنيا هتمطر."
   },
   {
-   "w": "pyramid",
-   "ipa": "/ˈpɪrəmɪd/",
-   "ar": "هرم",
-   "pron": "بيرَمِد",
+   "w": "direction",
+   "ipa": "/dəˈrekʃn/",
+   "ar": "اتجاه",
+   "pron": "دايركشن",
    "pos": "noun",
-   "ex": "We saw the pyramids at sunrise.",
-   "ex_ar": "شفنا الأهرامات وقت الشروق.",
-   "rel": "temple (مرتبط) · modern building (عكس)",
-   "use": "الجمع pyramids.",
-   "ex2": "We saw the pyramids at sunrise.",
-   "ex2_ar": "شوفنا الأهرامات وقت الشروق."
-  },
-  {
-   "w": "trek",
-   "ipa": "/trek/",
-   "ar": "مشية طويلة شاقة",
-   "pron": "تريك",
-   "pos": "noun / verb",
-   "ex": "The trek to the top took five hours.",
-   "ex_ar": "المشية للقمة خدت خمس ساعات.",
-   "rel": "hike (مرادف قريب) · drive (عكس)",
-   "use": "go trekking. أطول وأصعب من hike.",
-   "ex2": "The trek to the village takes six hours.",
-   "ex2_ar": "المشية الشاقة للقرية بتاخد ست ساعات."
+   "ex": "We asked a man for directions to the station.",
+   "ex_ar": "سألنا راجل عن الاتجاهات للمحطة.",
+   "rel": "map (الخريطة) · route (خط السير)",
+   "use": "direction = الاتجاه، وdirections = تعليمات الطريق.",
+   "ex2": "Which direction is the sea?",
+   "ex2_ar": "البحر في أي اتجاه؟"
   }
  ],
  "grammar": {
   "title": "when and while: background and sudden events",
-  "ar": "when + الماضي البسيط = الحدث اللي حصل (When the fog came, the ferry stopped). while + الماضي المستمر = الخلفية اللي كانت شغالة (While we were waiting, we met a guide). وممكن when تيجي مع المستمر لو بتحدد لحظة: When we were exploring the ruins, it started to rain. لو الحدثين طويلين بنستخدم while للاتنين: While I was taking photos, she was reading the guidebook. وخد بالك من ترتيب الجملة: الجملة اللي فيها while ممكن تيجي في الأول أو في الآخر، والفاصلة بتتحط لو بدأت بـ while.",
+  "ar": "when + الماضي البسيط = الحدث اللي حصل (When the storm came, the train stopped). while + الماضي المستمر = الخلفية اللي كانت شغالة (While we were waiting, we met a guide). وممكن when تيجي مع المستمر لو بتحدد لحظة: When we were exploring the forest, it started to rain. لو الحدثين طويلين بنستخدم while للاتنين: While I was taking photos, she was reading the map. وخد بالك من ترتيب الجملة: الجملة اللي فيها while ممكن تيجي في الأول أو في الآخر، والفاصلة بتتحط لو بدأت بـ while.",
   "examples": [
    [
     "While we were sailing, we saw dolphins.",
     "وأحنا بنبحر شفنا دلافين."
    ],
    [
-    "When the thunderstorm started, everyone ran inside.",
-    "لما العاصفة الرعدية بدأت، الكل جري لجوه."
+    "When the storm started, everyone ran inside.",
+    "لما العاصفة بدأت، الكل جري لجوه."
    ],
    [
     "I was taking photos when my battery died.",
@@ -252,12 +252,12 @@
     "وأنا بستكشف الوادي، هي كانت بترتاح في الفندق."
    ],
    [
-    "The forecast was wrong: it rained all day.",
-    "توقعات الجو كانت غلط: مطّرت اليوم كله."
+    "The weather changed: it rained all day.",
+    "الجو اتغير: مطّرت اليوم كله."
    ],
    [
-    "We walked to the waterfall and then had lunch by the river.",
-    "مشينا للشلال وبعدين اتغدينا جنب النهر."
+    "We walked to the lake and then had lunch by the river.",
+    "مشينا للبحيرة وبعدين اتغدينا جنب النهر."
    ]
   ],
   "mistakes": [
@@ -272,9 +272,9 @@
     "الحدث المفاجئ بالبسيط."
    ],
    [
-    "The scenery were beautiful.",
-    "The scenery was beautiful.",
-    "scenery غير معدود = مفرد."
+    "The weather were cold.",
+    "The weather was cold.",
+    "weather غير معدود = مفرد."
    ]
   ]
  },
@@ -286,8 +286,8 @@
   },
   {
    "spk": "B",
-   "text": "The valley. While we were walking down, we found a waterfall.",
-   "ar": "الوادي. وأحنا نازلين لقينا شلال."
+   "text": "The valley. While we were walking down, we found a small lake.",
+   "ar": "الوادي. وأحنا نازلين لقينا بحيرة صغيرة."
   },
   {
    "spk": "A",
@@ -296,8 +296,8 @@
   },
   {
    "spk": "B",
-   "text": "Mostly. But one afternoon a thunderstorm started while we were on a boat.",
-   "ar": "أغلبه. بس يوم بعد الضهر عاصفة رعدية بدأت وأحنا في مركب."
+   "text": "Mostly. But one afternoon a storm started while we were on the boat.",
+   "ar": "أغلبه. بس يوم بعد الضهر عاصفة بدأت وأحنا في المركب."
   },
   {
    "spk": "A",
@@ -306,24 +306,24 @@
   },
   {
    "spk": "B",
-   "text": "We sailed back quickly and waited in a café. The forecast said sun, so nobody expected it.",
-   "ar": "رجعنا بالمركب بسرعة واستنينا في كافيه. التوقعات قالت شمس، فمحدش توقعها."
+   "text": "We sailed back quickly and waited in a café. It was sunny all morning, so nobody expected it.",
+   "ar": "رجعنا بالمركب بسرعة واستنينا في كافيه. كانت شمس طول الصبح، فمحدش توقعها."
   },
   {
    "spk": "A",
-   "text": "Did you see the ruins too?",
-   "ar": "شفتوا الآثار كمان؟"
+   "text": "Did you see the forest too?",
+   "ar": "شفتوا الغابة كمان؟"
   },
   {
    "spk": "B",
-   "text": "Yes, on the last day. We explored the temple and the castle in one morning.",
-   "ar": "أيوه، في آخر يوم. استكشفنا المعبد والقلعة في صباح واحد."
+   "text": "Yes, on the last day. We walked through the forest and up a hill in one morning.",
+   "ar": "أيوه، في آخر يوم. مشينا في الغابة وطلعنا تل في صباح واحد."
   }
  ],
  "exercises": [
   {
    "type": "mcq",
-   "q": "While we ___ in the valley, we found a waterfall.",
+   "q": "While we ___ in the valley, we found a lake.",
    "options": [
     "walked",
     "were walking",
@@ -335,7 +335,7 @@
   },
   {
    "type": "mcq",
-   "q": "When the thunderstorm ___ , we were still on the boat.",
+   "q": "When the storm ___ , we were still on the boat.",
    "options": [
     "started",
     "was starting",
@@ -347,27 +347,27 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: The scenery was amazing",
+   "q": "ما معنى: The view was amazing",
    "options": [
-    "المناظر كانت رائعة",
-    "الجو كان رائع",
-    "الأكل كان رائع",
-    "الفندق كان رائع"
+    "المنظر كان رائع",
+    "الجو كان بارد",
+    "المكان كان فاضي",
+    "الطريق كان طويل"
    ],
    "answer": 0,
-   "why": "scenery = مناظر طبيعية."
+   "why": "view = منظر."
   },
   {
    "type": "mcq",
-   "q": "The ___ said rain, but the sky was clear.",
+   "q": "Which word means a place with water and land all around it?",
    "options": [
-    "forecast",
-    "fog",
-    "view",
-    "ruins"
+    "lake",
+    "field",
+    "hill",
+    "cloud"
    ],
    "answer": 0,
-   "why": "forecast = توقعات الجو."
+   "why": "lake = بحيرة."
   },
   {
    "type": "tf",
@@ -377,59 +377,63 @@
   },
   {
    "type": "tf",
-   "q": "We say: The scenery were beautiful.",
+   "q": "We say: The weather were beautiful.",
    "answer": false,
-   "why": "scenery غير معدود = was."
-  },
-  {
-   "type": "fill",
-   "q": "I ___ (take) photos when my battery died.",
-   "answers": [
-    "was taking"
-   ],
-   "why": "خلفية مستمرة + when + حدث بسيط."
-  },
-  {
-   "type": "fill",
-   "q": "We visited the Roman ___ near the coast.",
-   "answers": [
-    "ruins"
-   ],
-   "why": "ruins = آثار/أطلال."
-  },
-  {
-   "type": "order",
-   "words": [
-    "were",
-    "While",
-    "sailing",
-    "we",
-    "dolphins",
-    "saw",
-    "we"
-   ],
-   "answer": "While we were sailing we saw dolphins",
-   "why": "While + مستمر + الحدث البسيط."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "لما الشبورة جت، المعدية وقفت.",
-   "answers": [
-    "When the fog came, the ferry stopped.",
-    "When the fog arrived, the ferry stopped"
-   ],
-   "why": "When + ماضي بسيط للحدثين."
+   "why": "weather غير معدود = was."
   },
   {
    "type": "translate",
    "dir": "t2ar",
-   "prompt": "We explored the temple and then walked up the mountain.",
+   "prompt": "We walked through the forest and up the hill.",
    "answers": [
-    "استكشفنا المعبد وبعدين طلعنا الجبل مشي.",
-    "استكشفنا المعبد وبعد كده مشينا فوق الجبل"
+    "مشينا في الغابة وطلعنا التل.",
+    "مشينا جوّه الغابة وطلعنا التل."
    ],
-   "why": "explored = استكشف، mountain = جبل."
+   "why": "through = من خلال."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"island\" mean?",
+   "options": [
+    "جزيرة",
+    "نهر",
+    "حقل",
+    "غابة"
+   ],
+   "answer": 0,
+   "why": "island = جزيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"umbrella\" mean?",
+   "options": [
+    "شمسية",
+    "تل",
+    "يبحر / يبحر بمركب شراعي",
+    "صحرا"
+   ],
+   "answer": 0,
+   "why": "umbrella = شمسية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ice\" mean?",
+   "options": [
+    "يبحر / يبحر بمركب شراعي",
+    "صحرا",
+    "سحابة",
+    "تلج / جليد"
+   ],
+   "answer": 3,
+   "why": "ice = تلج / جليد"
+  },
+  {
+   "type": "fill",
+   "q": "We drove through the ___ for three hours.",
+   "answers": [
+    "mountains"
+   ],
+   "why": "الكلمة المناسبة هنا: mountains"
   }
  ],
  "quiz": [
@@ -459,41 +463,39 @@
   },
   {
    "type": "mcq",
-   "q": "Which place is a \"landmark\"?",
+   "q": "Which word means the colour of the sky on a cloudy day?",
    "options": [
-    "a small café",
-    "the pyramids",
-    "a bus stop",
-    "a supermarket"
+    "grey",
+    "ice",
+    "stone",
+    "field"
    ],
-   "answer": 1,
-   "why": "الأهرامات معلم مشهور."
-  },
-  {
-   "type": "order",
-   "words": [
-    "a",
-    "castle",
-    "We",
-    "on",
-    "saw",
-    "hill",
-    "a"
-   ],
-   "answer": "We saw a castle on a hill",
-   "why": "فاعل + فعل + مفعول + مكان."
+   "answer": 0,
+   "why": "grey = رمادي."
   },
   {
    "type": "mcq",
-   "q": "ما معنى: trek",
+   "q": "ما معنى: hill",
    "options": [
-    "رحلة بالعربية",
-    "مشية طويلة شاقة",
-    "رحلة بحرية",
-    "رحلة جوية"
+    "تل",
+    "بحيرة",
+    "حقل",
+    "سحابة"
    ],
-   "answer": 1,
-   "why": "trek = مشية طويلة شاقة."
+   "answer": 0,
+   "why": "hill = تل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"forest\" mean?",
+   "options": [
+    "حقل",
+    "نهر",
+    "غابة",
+    "حجر"
+   ],
+   "answer": 2,
+   "why": "forest = غابة"
   }
  ]
 }

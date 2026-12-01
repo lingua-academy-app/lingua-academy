@@ -7,7 +7,7 @@
  "order": 1,
  "title": "Getting there: travel words and the past continuous",
  "goal": "Describe what was happening during a trip with the past continuous, and use the unit's travel words.",
- "explain_ar": "الماضي المستمر (past continuous) بيتكون من was/were + الفعل + ing، وبيوصف حاجة كانت شغالة في وقت معين في الماضي: At nine we were waiting at the airport. I was checking in when my phone rang. الفرق عن الماضي البسيط: البسيط حدث خلص (I arrived)، والمستمر كان شغال في الخلفية (I was waiting). بنستخدم while مع المستمر (While I was waiting...) و when مع البسيط (when the announcement came). وفي نفس الجملة: While we were boarding, the gate changed.",
+ "explain_ar": "الماضي المستمر (past continuous) بيتكون من was/were + الفعل + ing، وبيوصف حاجة كانت شغالة في وقت معين في الماضي: At nine we were waiting at the airport. I was checking in when my phone rang. الفرق عن الماضي البسيط: البسيط حدث خلص (I arrived)، والمستمر كان شغال في الخلفية (I was waiting). بنستخدم while مع المستمر (While I was waiting...) و when مع البسيط (when the bus came). وفي نفس الجملة: While we were boarding, the gate changed.",
  "vocab": [
   {
    "w": "check-in",
@@ -30,10 +30,23 @@
    "pos": "noun",
    "ex": "We took a small boat to the island.",
    "ex_ar": "ركبنا مركب صغير للجزيرة.",
-   "rel": "ship (أكبر) · ferry (مركب كبير للركاب)",
+   "rel": "ship (أكبر) · sail (فعل مرتبط)",
    "use": "by boat = بالمركب.",
    "ex2": "We crossed the river by boat.",
    "ex2_ar": "عدّينا النهر بمركب."
+  },
+  {
+   "w": "tourist",
+   "ipa": "/ˈtʊərɪst/",
+   "ar": "سائح",
+   "pron": "تورست",
+   "pos": "noun",
+   "ex": "A lot of tourists were taking photos near the river.",
+   "ex_ar": "كان في سياح كتير بيصوّروا جنب النهر.",
+   "rel": "traveller (أعم) · guide (المرشد)",
+   "use": "tourist = السائح اللي في إجازة، والصفة touristy معناها مليان سياح.",
+   "ex2": "This part of town is always full of tourists.",
+   "ex2_ar": "المنطقة دي من البلد دايمًا مليانة سياح."
   },
   {
    "w": "view",
@@ -62,201 +75,185 @@
    "ex2_ar": "الرحلة كانت مغامرة بجد."
   },
   {
-   "w": "departure",
-   "ipa": "/dɪˈpɑːtʃə/",
-   "ar": "مغادرة / إقلاع",
-   "pron": "دِبَاتشَه",
+   "w": "airline",
+   "ipa": "/ˈeəlaɪn/",
+   "ar": "شركة طيران",
+   "pron": "إيرلاين",
    "pos": "noun",
-   "ex": "Our departure was at six in the morning.",
-   "ex_ar": "مغادرتنا كانت الساعة ستة الصبح.",
-   "rel": "arrival (عكس) · leave (فعل مرتبط)",
-   "use": "departure time / departure gate. في المطار بيقولوا departures.",
-   "ant": "arrival",
-   "ex2": "The departure is at six in the morning.",
-   "ex2_ar": "المغادرة الساعة ستة الصبح."
+   "ex": "The airline was calling passengers to the gate.",
+   "ex_ar": "شركة الطيران كانت بتنادي على المسافرين عند البوابة.",
+   "rel": "flight (الرحلة) · airport (المطار)",
+   "use": "airline = الشركة اللي بتشغّل الطيارات، وflight = الرحلة نفسها.",
+   "ex2": "Which airline are you flying with?",
+   "ex2_ar": "بتسافر مع أي شركة طيران؟"
   },
   {
-   "w": "arrival",
-   "ipa": "/əˈraɪvl/",
-   "ar": "وصول",
-   "pron": "أرايفِل",
+   "w": "transport",
+   "ipa": "/ˈtrænspɔːt/",
+   "ar": "مواصلات",
+   "pron": "ترانسبورت",
    "pos": "noun",
-   "ex": "Our arrival was late because of the fog.",
-   "ex_ar": "وصولنا كان متأخر بسبب الشبورة.",
-   "rel": "departure (عكس) · arrive (فعل مرتبط)",
-   "use": "arrival time / arrivals hall.",
-   "ant": "departure",
-   "ex2": "Our arrival time is nine.",
-   "ex2_ar": "وقت وصولنا تسعة."
+   "ex": "Public transport was very cheap in that city.",
+   "ex_ar": "المواصلات العامة كانت رخيصة جدًا في المدينة دي.",
+   "rel": "traffic (الزحمة) · travel (الفعل)",
+   "use": "transport = المواصلات عمومًا، والأمريكي بيقول transportation.",
+   "ex2": "We need transport from the airport to the hotel.",
+   "ex2_ar": "محتاجين مواصلة من المطار للفندق."
   },
   {
-   "w": "customs",
-   "ipa": "/ˈkʌstəmz/",
-   "ar": "الجمارك",
-   "pron": "كستَمز",
+   "w": "traveller",
+   "ipa": "/ˈtrævələ/",
+   "ar": "مسافر",
+   "pron": "ترافيلر",
    "pos": "noun",
-   "ex": "We waited twenty minutes at customs.",
-   "ex_ar": "استنينا عشرين دقيقة في الجمارك.",
-   "rel": "security (مرادف قريب) · passport control (مرتبط)",
-   "use": "go through customs. دايماً جمع.",
-   "ex2": "We waited twenty minutes at customs.",
-   "ex2_ar": "استنينا عشرين دقيقة في الجمارك."
+   "ex": "A traveller was asking me about the train times.",
+   "ex_ar": "كان في مسافر بيسألني عن مواعيد القطر.",
+   "rel": "tourist (سائح) · passenger (راكب)",
+   "use": "traveller = المسافر، والأمريكي بيكتبها traveler بحرف l واحد.",
+   "ex2": "The hotel is popular with travellers in summer.",
+   "ex2_ar": "الفندق مشهور عند المسافرين في الصيف."
   },
   {
-   "w": "currency",
-   "ipa": "/ˈkʌrənsi/",
-   "ar": "عملة",
-   "pron": "كارَنسي",
+   "w": "ocean",
+   "ipa": "/ˈəʊʃn/",
+   "ar": "محيط",
+   "pron": "أوشن",
    "pos": "noun",
-   "ex": "What's the local currency in Turkey?",
-   "ex_ar": "إيه العملة المحلية في تركيا؟",
-   "rel": "money (أعم) · exchange rate (مرتبط)",
-   "use": "foreign currency = عملة أجنبية.",
-   "ex2": "What currency do they use there?",
-   "ex2_ar": "بيستخدموا عملة إيه هناك؟"
+   "ex": "The ocean was very quiet that morning.",
+   "ex_ar": "المحيط كان هادي جدًا الصبح ده.",
+   "rel": "sea (أصغر) · wave (الموجة)",
+   "use": "ocean = محيط، أكبر بكتير من sea.",
+   "ex2": "They sailed across the ocean.",
+   "ex2_ar": "سافروا بالمركب عبر المحيط."
   },
   {
-   "w": "exchange",
-   "ipa": "/ɪksˈtʃeɪndʒ/",
-   "ar": "يستبدل / صرف",
-   "pron": "إكستشينج",
-   "pos": "verb / noun",
-   "ex": "I exchanged some money at the airport.",
-   "ex_ar": "صرفت شوية فلوس في المطار.",
-   "rel": "change (مرادف قريب) · keep (عكس)",
-   "use": "exchange rate = سعر الصرف. exchange money = يصرف.",
-   "ex2": "I exchanged dollars at the airport.",
-   "ex2_ar": "صرفت دولارات في المطار."
-  },
-  {
-   "w": "resort",
-   "ipa": "/rɪˈzɔːt/",
-   "ar": "منتجع",
-   "pron": "رِزورت",
+   "w": "route",
+   "ipa": "/ruːt/",
+   "ar": "خط السير",
+   "pron": "روت",
    "pos": "noun",
-   "ex": "We stayed at a resort by the sea for five days.",
-   "ex_ar": "قعدنا في منتجع على البحر خمس أيام.",
-   "rel": "hotel (أعم) · hostel (أرخص)",
-   "use": "a beach resort / a ski resort.",
-   "ex2": "They stayed in a resort by the sea.",
-   "ex2_ar": "نزلوا في منتجع على البحر."
+   "ex": "We were following the same route as the bus.",
+   "ex_ar": "كنا ماشيين على نفس خط سير الأتوبيس.",
+   "rel": "road (الطريق) · map (الخريطة)",
+   "use": "route = خط السير من مكان لمكان، وبتتنطق roooot أو rowt.",
+   "ex2": "This route takes about two hours.",
+   "ex2_ar": "خط السير ده بياخد حوالي ساعتين."
   },
   {
-   "w": "cruise",
-   "ipa": "/kruːz/",
-   "ar": "رحلة بحرية",
-   "pron": "كروز",
-   "pos": "noun / verb",
-   "ex": "They went on a cruise in the Mediterranean.",
-   "ex_ar": "راحوا رحلة بحرية في البحر المتوسط.",
-   "rel": "boat trip (مرادف قريب) · flight (مختلف)",
-   "use": "go on a cruise. الفعل cruise = يبحر.",
-   "ex2": "The cruise stops at four islands.",
-   "ex2_ar": "الرحلة البحرية بتقف في أربع جزر."
-  },
-  {
-   "w": "itinerary",
-   "ipa": "/aɪˈtɪnərəri/",
-   "ar": "برنامج الرحلة",
-   "pron": "آيتِنَرَري",
+   "w": "van",
+   "ipa": "/væn/",
+   "ar": "عربية نقل صغيرة",
+   "pron": "فان",
    "pos": "noun",
-   "ex": "Our itinerary included three cities in one week.",
-   "ex_ar": "برنامج رحلتنا كان فيه تلات مدن في أسبوع.",
-   "rel": "plan (مرادف) · schedule (مرادف قريب)",
-   "use": "الجمع itineraries. بتستخدم أكتر في السفر المنظم.",
-   "ex2": "Our itinerary has three cities.",
-   "ex2_ar": "برنامج رحلتنا فيه تلات مدن."
+   "ex": "They were loading the bags into a van.",
+   "ex_ar": "كانوا بيحطّوا الشنط في فان.",
+   "rel": "truck (أكبر) · car (أصغر)",
+   "use": "van = عربية نقل صغيرة للبضايع أو الشنط.",
+   "ex2": "We hired a van to move the furniture.",
+   "ex2_ar": "أجرنا فان عشان ننقل العفش."
   },
   {
-   "w": "backpack",
-   "ipa": "/ˈbækpæk/",
-   "ar": "شنطة ظهر",
-   "pron": "باكباك",
+   "w": "ship",
+   "ipa": "/ʃɪp/",
+   "ar": "سفينة",
+   "pron": "شيب",
    "pos": "noun",
-   "ex": "I travelled with one backpack for two weeks.",
-   "ex_ar": "سافرت بشنطة ظهر واحدة لمدة أسبوعين.",
-   "rel": "suitcase (مقابل) · bag (أعم)",
-   "use": "backpacking = السفر بشنطة ظهر بميزانية صغيرة.",
-   "ex2": "My backpack is too heavy.",
-   "ex2_ar": "شنطة ظهري تقيلة أوي."
+   "ex": "The ship was leaving the port in the evening.",
+   "ex_ar": "السفينة كانت بتسيب المينا بالليل.",
+   "rel": "boat (أصغر) · port (المينا)",
+   "use": "ship = سفينة كبيرة، وboat أصغر منها.",
+   "ex2": "There is a ship from Alexandria every week.",
+   "ex2_ar": "في سفينة من إسكندرية كل أسبوع."
   },
   {
-   "w": "guidebook",
-   "ipa": "/ˈɡaɪdbʊk/",
-   "ar": "دليل / كتاب سياحي",
-   "pron": "جايدبوك",
+   "w": "passenger",
+   "ipa": "/ˈpæsɪndʒə/",
+   "ar": "راكب",
+   "pron": "باسنجر",
    "pos": "noun",
-   "ex": "The guidebook had a map of the old city.",
-   "ex_ar": "الدليل كان فيه خريطة المدينة القديمة.",
-   "rel": "guide (الشخص) · map (مرتبط)",
-   "use": "كتاب فيه معلومات عن مكان.",
-   "ex2": "The guidebook has a map of the old city.",
-   "ex2_ar": "الدليل فيه خريطة المدينة القديمة."
+   "ex": "The passengers were waiting near the gate.",
+   "ex_ar": "الراكبين كانوا مستنيين جنب البوابة.",
+   "rel": "traveller (مسافر) · driver (السواق)",
+   "use": "passenger = الراكب في أي وسيلة مواصلات.",
+   "ex2": "The bus takes forty passengers.",
+   "ex2_ar": "الأتوبيس بياخد أربعين راكب."
   },
   {
-   "w": "landmark",
-   "ipa": "/ˈlændmɑːk/",
-   "ar": "معلم سياحي / علامة مميزة",
-   "pron": "لاندمارك",
+   "w": "railway",
+   "ipa": "/ˈreɪlweɪ/",
+   "ar": "سكة حديد",
+   "pron": "ريلواي",
    "pos": "noun",
-   "ex": "We visited the most famous landmark in the city.",
-   "ex_ar": "زرنا أشهر معلم سياحي في المدينة.",
-   "rel": "monument (مرادف قريب) · ordinary building (عكس)",
-   "use": "a famous landmark. كمان بمعنى علامة تعرف بها المكان.",
-   "ex2": "The tower is the city's best-known landmark.",
-   "ex2_ar": "البرج أشهر معلم في المدينة."
+   "ex": "The railway was closed because of the storm.",
+   "ex_ar": "سكة الحديد كانت مقفولة بسبب العاصفة.",
+   "rel": "train (القطر) · station (المحطة)",
+   "use": "railway في البريطاني، وrailroad في الأمريكي.",
+   "ex2": "There is a railway between the two towns.",
+   "ex2_ar": "في سكة حديد بين البلدتين."
   },
   {
-   "w": "sunset",
-   "ipa": "/ˈsʌnset/",
-   "ar": "غروب الشمس",
-   "pron": "سَنسِت",
+   "w": "coast",
+   "ipa": "/kəʊst/",
+   "ar": "ساحل",
+   "pron": "كوست",
    "pos": "noun",
-   "ex": "We watched the sunset from the boat.",
-   "ex_ar": "اتفرجنا على الغروب من المركب.",
-   "rel": "sunrise (عكس) · dusk (مرادف)",
-   "use": "at sunset = وقت الغروب.",
-   "ant": "sunrise",
-   "ex2": "We watched the sunset from the boat.",
-   "ex2_ar": "اتفرجنا على الغروب من المركب."
+   "ex": "We were driving along the coast all morning.",
+   "ex_ar": "كنا بنسوق على الساحل طول الصبح.",
+   "rel": "beach (الشط) · sea (البحر)",
+   "use": "coast = الساحل، وبنقول on the coast.",
+   "ex2": "The town is on the north coast.",
+   "ex2_ar": "البلد على الساحل الشمالي."
   },
   {
-   "w": "ferry",
-   "ipa": "/ˈferi/",
-   "ar": "معدية / عبّارة",
-   "pron": "فيري",
+   "w": "distance",
+   "ipa": "/ˈdɪstəns/",
+   "ar": "مسافة",
+   "pron": "ديستنس",
    "pos": "noun",
-   "ex": "The ferry leaves every hour from the harbour.",
-   "ex_ar": "المعدية بتمشي كل ساعة من الميناء.",
-   "rel": "boat (أعم) · plane (مختلف)",
-   "use": "take the ferry / by ferry.",
-   "ex2": "The ferry takes forty minutes.",
-   "ex2_ar": "المعدية بتاخد أربعين دقيقة."
+   "ex": "The distance between the two towns is short.",
+   "ex_ar": "المسافة بين البلدتين قصيرة.",
+   "rel": "far (بعيد) · near (قريب)",
+   "use": "distance = المسافة، وin the distance معناها في البعد.",
+   "ex2": "I could see the sea in the distance.",
+   "ex2_ar": "قدرت أشوف البحر في البعد."
+  },
+  {
+   "w": "gate",
+   "ipa": "/ɡeɪt/",
+   "ar": "بوابة",
+   "pron": "جيت",
+   "pos": "noun",
+   "ex": "Our gate was number twelve.",
+   "ex_ar": "بوابتنا كانت رقم اتناشر.",
+   "rel": "airport (المطار) · door (باب)",
+   "use": "gate = بوابة المطار أو أي بوابة بتدخل منها.",
+   "ex2": "Please wait at the gate.",
+   "ex2_ar": "استنى عند البوابة لو سمحت."
   }
  ],
  "grammar": {
   "title": "Past continuous: was / were + verb-ing",
-  "ar": "التكوين: was/were + الفعل + ing. الاستخدام: حاجة كانت شغالة في وقت معين في الماضي (At eight we were having breakfast)، أو خلفية لحدث تاني (I was checking in when the phone rang). الفرق: الماضي البسيط بيحكي حدث كامل خلص، والمستمر بيحكي الوضع اللي كان موجود. while + المستمر: While we were waiting, it started to rain. when + البسيط: When the announcement came, everyone stood up. النفي: wasn't/weren't + ing. السؤال: What were you doing at six? — I was sleeping.",
+  "ar": "التكوين: was/were + الفعل + ing. الاستخدام: حاجة كانت شغالة في وقت معين في الماضي (At eight we were having breakfast)، أو خلفية لحدث تاني (I was checking in when the phone rang). الفرق: الماضي البسيط بيحكي حدث كامل خلص، والمستمر بيحكي الوضع اللي كان موجود. while + المستمر: While we were waiting, it started to rain. when + البسيط: When the bus came, everyone stood up. النفي: wasn't/weren't + ing. السؤال: What were you doing at six? — I was sleeping.",
   "examples": [
    [
-    "At nine we were still waiting at customs.",
-    "الساعة تسعة كنا لسه بنستنى في الجمارك."
+    "At nine we were still waiting at the gate.",
+    "الساعة تسعة كنا لسه بنستني عند البوابة."
    ],
    [
-    "I was looking at the guidebook when I heard my name.",
-    "كنت ببص في الدليل لما سمعت اسمي."
+    "I was looking at the map when I heard my name.",
+    "كنت ببص في الخريطة لما سمعت اسمي."
    ],
    [
     "While we were boarding, the gate changed.",
     "وأحنا بنطلع الطيارة، البوابة اتغيرت."
    ],
    [
-    "They weren't staying at a resort, they were camping.",
-    "هما مكانوش قاعدين في منتجع، كانوا في تخييم."
+    "They weren't staying at a hotel, they were camping.",
+    "هما مكانوش قاعدين في فندق، كانوا في تخييم."
    ],
    [
-    "What were you doing at sunset? — We were watching it from the boat.",
-    "كنت بتعمل إيه وقت الغروب؟ — كنا بنتفرج عليه من المركب."
+    "What were you doing at eight? — We were watching the ships from the coast.",
+    "كنت بتعمل إيه الساعة تمانية؟ — كنا بنتفرج على السفن من الساحل."
    ],
    [
     "It was raining when we arrived at the island.",
@@ -289,8 +286,8 @@
   },
   {
    "spk": "B",
-   "text": "Not exactly. At six in the morning we were checking in when they announced a delay.",
-   "ar": "مش بالظبط. الساعة ستة الصبح كنا بنسجل الوصول لما أعلنوا تأخير."
+   "text": "Not exactly. At six in the morning we were checking in when they changed our gate.",
+   "ar": "مش بالظبط. الساعة ستة الصبح كنا بنسجل الوصول لما غيّروا بوابتنا."
   },
   {
    "spk": "A",
@@ -299,28 +296,28 @@
   },
   {
    "spk": "B",
-   "text": "There was fog, and they were checking the runway. We waited three hours.",
-   "ar": "كان في شبورة، وكانوا بيراجعوا المدرج. استنينا تلات ساعات."
+   "text": "Something was wrong with the airline's computer, and the other passengers were waiting too. We waited three hours.",
+   "ar": "كان في حاجة غلط في كمبيوتر شركة الطيران، وباقي الركاب كانوا مستنيين كمان. استنينا تلات ساعات."
   },
   {
    "spk": "A",
-   "text": "And the resort? Was it good?",
-   "ar": "والمنتجع؟ كان حلو؟"
+   "text": "And the transport to the coast? Was it good?",
+   "ar": "والمواصلات للساحل؟ كانت حلوة؟"
   },
   {
    "spk": "B",
-   "text": "Yes, it was lovely. Our room had a view of the sea and we watched the sunset every evening.",
-   "ar": "أيوه، كان جميل. أوضتنا كان ليها إطلالة على البحر وكنا بنتفرج على الغروب كل مسا."
+   "text": "Yes, a small van took us there. Our room had a view of the ocean, and we watched the ships every evening.",
+   "ar": "أيوه، فان صغير ودّانا. أوضتنا كان ليها إطلالة على المحيط، وكنا بنتفرج على السفن كل مسا."
   },
   {
    "spk": "A",
-   "text": "Did you exchange money at the airport?",
-   "ar": "صرفت فلوس في المطار؟"
+   "text": "Did you use the railway at all?",
+   "ar": "استخدمتوا سكة الحديد خالص؟"
   },
   {
    "spk": "B",
-   "text": "Unfortunately yes, and the rate was terrible. Next time I'll use the local currency exchange in town.",
-   "ar": "للأسف أيوه، والسعر كان فظيع. المرة الجاية هستخدم محل الصرف في البلد."
+   "text": "Once. The route was beautiful and the distance was short, and we were the only tourists on the train.",
+   "ar": "مرة واحدة. خط السير كان جميل والمسافة قصيرة، وكنا السواح الوحيدين في القطر."
   }
  ],
  "exercises": [
@@ -338,7 +335,7 @@
   },
   {
    "type": "mcq",
-   "q": "While we ___ for the ferry, it started to rain.",
+   "q": "While we ___ for the train, it started to rain.",
    "options": [
     "waited",
     "were waiting",
@@ -362,21 +359,21 @@
   },
   {
    "type": "mcq",
-   "q": "I ___ some money at the airport before the flight.",
+   "q": "I ___ at the airport before the flight.",
    "options": [
-    "exchanged",
-    "exchange",
-    "exchanging",
-    "exchanges"
+    "arrived",
+    "arrive",
+    "arriving",
+    "arrives"
    ],
    "answer": 0,
-   "why": "ماضي منتظم: exchanged."
+   "why": "ماضي منتظم: arrived."
   },
   {
    "type": "tf",
-   "q": "\"Customs\" is where you show your passport and bags at a border.",
+   "q": "\"A passenger\" is someone who travels in a bus, train or plane.",
    "answer": true,
-   "why": "customs = الجمارك."
+   "why": "passenger = الراكب."
   },
   {
    "type": "tf",
@@ -385,56 +382,58 @@
    "why": "المستمر: was waiting."
   },
   {
-   "type": "fill",
-   "q": "They ___ (not / stay) at a resort; they were camping.",
-   "answers": [
-    "weren't staying",
-    "were not staying"
-   ],
-   "why": "نفي المستمر: weren't + ing."
-  },
-  {
-   "type": "fill",
-   "q": "We waited twenty minutes at ___ before we got our bags.",
-   "answers": [
-    "customs"
-   ],
-   "why": "الجمارك = customs."
-  },
-  {
-   "type": "order",
-   "words": [
-    "was",
-    "She",
-    "the",
-    "reading",
-    "when",
-    "guidebook",
-    "I",
-    "arrived"
-   ],
-   "answer": "She was reading the guidebook when I arrived",
-   "why": "خلفية مستمرة + when + حدث بسيط."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "كنا بنتفرج على الغروب من المركب لما بدأنا نرجع.",
-   "answers": [
-    "We were watching the sunset from the boat when we started to go back.",
-    "We were watching the sunset from the boat when we started going back"
-   ],
-   "why": "were watching للمستمر، when + ماضي بسيط."
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
-   "prompt": "Our itinerary included a cruise and two days at a resort.",
+   "prompt": "Our room had a view of the ocean and we watched the ships.",
    "answers": [
-    "برنامج رحلتنا كان فيه رحلة بحرية ويومين في منتجع.",
-    "برنامجنا كان فيه رحلة بحرية ويومين في منتجع"
+    "أوضتنا كان ليها إطلالة على المحيط وكنا بنتفرج على السفن.",
+    "أوضتنا كان ليها إطلالة على المحيط وكنا بنشوف السفن."
    ],
-   "why": "itinerary = برنامج الرحلة، cruise = رحلة بحرية."
+   "why": "view = إطلالة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"transport\" mean?",
+   "options": [
+    "مواصلات",
+    "مركب / قارب",
+    "خط السير",
+    "مغامرة"
+   ],
+   "answer": 0,
+   "why": "transport = مواصلات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"railway\" mean?",
+   "options": [
+    "سكة حديد",
+    "خط السير",
+    "سفينة",
+    "تسجيل الوصول"
+   ],
+   "answer": 0,
+   "why": "railway = سكة حديد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"route\" mean?",
+   "options": [
+    "خط السير",
+    "تسجيل الوصول",
+    "ساحل",
+    "سائح"
+   ],
+   "answer": 0,
+   "why": "route = خط السير"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ opened two hours before the flight.",
+   "answers": [
+    "check-in"
+   ],
+   "why": "الكلمة المناسبة هنا: check-in"
   }
  ],
  "quiz": [
@@ -464,39 +463,39 @@
   },
   {
    "type": "mcq",
-   "q": "Which word means the place you go through when you leave a country?",
+   "q": "Which word means the place where you get on a plane?",
    "options": [
-    "departure",
-    "arrival",
-    "landmark",
-    "currency"
+    "gate",
+    "coast",
+    "route",
+    "distance"
    ],
    "answer": 0,
-   "why": "departure = المغادرة."
-  },
-  {
-   "type": "order",
-   "words": [
-    "were",
-    "They",
-    "at",
-    "waiting",
-    "customs"
-   ],
-   "answer": "They were waiting at customs",
-   "why": "were + ing + مكان."
+   "why": "gate = بوابة المطار."
   },
   {
    "type": "mcq",
-   "q": "ما معنى: landmark",
+   "q": "ما معنى: coast",
    "options": [
-    "علامة على الخريطة بس",
-    "معلم سياحي مشهور",
-    "محل صرف",
-    "تأشيرة"
+    "ساحل",
+    "سفينة",
+    "مسافة",
+    "راكب"
+   ],
+   "answer": 0,
+   "why": "coast = ساحل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ship\" mean?",
+   "options": [
+    "خط السير",
+    "سفينة",
+    "ساحل",
+    "مركب / قارب"
    ],
    "answer": 1,
-   "why": "landmark = معلم سياحي / علامة مميزة."
+   "why": "ship = سفينة"
   }
  ]
 }
