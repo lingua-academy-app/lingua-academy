@@ -1,0 +1,477 @@
+{
+ "id": "en-b1-u5-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 5,
+ "unit_title": "Life stories and experience",
+ "order": 3,
+ "title": "Memories and feelings: present perfect continuous",
+ "goal": "Talk about actions that have been going on, and describe memories and feelings.",
+ "explain_ar": "المضارع التام المستمر (have/has been + ing) بتستخدمه لحاجة بدأت ولسه مستمرة أو لسه خلصت وأثرها باين: I have been studying English for two years. / My eyes hurt because I have been reading. وكلمات المشاعر والذكريات: emotion (مشاعر)، excitement (حماس)، happiness (سعادة)، familiar (مألوف)، friendship (صداقة)، identity (هوية)، passion (شغف)، pleasant (لطيف)، silent (ساكت)، strength (قوة)، suffer (يعاني)، truth (حقيقة)، obvious (واضح)، mental (ذهني)، get over (يتخطى).",
+ "vocab": [
+  {
+   "w": "get over",
+   "ipa": "/ɡet ˈoʊvər/",
+   "pron": "جِت أُوفَر",
+   "pos": "phrasal verb",
+   "ar": "يتخطى / يقوم من",
+   "ex": "It took him a month to get over the flu.",
+   "ex_ar": "خد شهر عشان يقوم من الأنفلونزا.",
+   "use": "get over = يتخطى مرض أو صعبة نفسية. get over it = عدّيها.",
+   "ex2": "She got over the disappointment quickly.",
+   "ex2_ar": "هي عدّت خيبة الأمل بسرعة.",
+   "rel": "recover from (يتعافى من)",
+   "ant": "give in to (يستسلم لـ)"
+  },
+  {
+   "w": "emotion",
+   "ipa": "/ɪˈmoʊʃn/",
+   "pron": "إِمُوشِن",
+   "pos": "noun",
+   "ar": "مشاعر / إحساس قوي",
+   "ex": "He hid his emotions during the meeting.",
+   "ex_ar": "هو خبّى مشاعره في الاجتماع.",
+   "use": "emotion = إحساس قوي (غضب، حزن، فرح). الجمع emotions.",
+   "ex2": "Music can change your emotions quickly.",
+   "ex2_ar": "الموسيقى بتغير مشاعرك بسرعة.",
+   "rel": "feeling (إحساس)"
+  },
+  {
+   "w": "excitement",
+   "ipa": "/ɪkˈsaɪtmənt/",
+   "pron": "إِكْسايتمِنت",
+   "pos": "noun",
+   "ar": "حماس / انفعال حلو",
+   "ex": "The children could not hide their excitement.",
+   "ex_ar": "الأطفال مقدروش يخفوا حماسهم.",
+   "use": "excited = متحمس (للناس) · exciting = مثير (للأحداث).",
+   "ex2": "There was real excitement before the match.",
+   "ex2_ar": "كان في حماس حقيقي قبل الماتش.",
+   "rel": "enthusiasm (حماس)",
+   "ant": "boredom (ملل)"
+  },
+  {
+   "w": "happiness",
+   "ipa": "/ˈhæpinəs/",
+   "pron": "هابينِس",
+   "pos": "noun",
+   "ar": "سعادة",
+   "ex": "Her happiness was clear from her face.",
+   "ex_ar": "سعادتها كانت واضحة من وشها.",
+   "use": "happy = سعيد (صفة) · happiness = السعادة (اسم).",
+   "ex2": "Money is not the only road to happiness.",
+   "ex2_ar": "الفلوس مش الطريق الوحيد للسعادة.",
+   "rel": "joy (فرح)",
+   "ant": "sadness (حزن)"
+  },
+  {
+   "w": "familiar",
+   "ipa": "/fəˈmɪliər/",
+   "pron": "فَمِليَر",
+   "pos": "adjective",
+   "ar": "مألوف / متعوّد عليه",
+   "ex": "That street looks familiar.",
+   "ex_ar": "الشارع ده شكله مألوف.",
+   "use": "be familiar with + حاجة = يعرفها كويس. familiar to me = مألوف ليّا.",
+   "ex2": "Are you familiar with this software?",
+   "ex2_ar": "انت متعوّد على البرنامج ده؟",
+   "rel": "known (معروف)",
+   "ant": "strange (غريب)"
+  },
+  {
+   "w": "friendship",
+   "ipa": "/ˈfrendʃɪp/",
+   "pron": "فْرِندشِب",
+   "pos": "noun",
+   "ar": "صداقة",
+   "ex": "Their friendship started at school.",
+   "ex_ar": "صداقتهم بدأت في المدرسة.",
+   "use": "friendship = الصداقة نفسها. friend = الصاحب.",
+   "ex2": "A good friendship survives distance.",
+   "ex2_ar": "الصداقة الحلوة بتفضل مع البعد.",
+   "rel": "relationship (علاقة)",
+   "ant": "enmity (عداوة)"
+  },
+  {
+   "w": "identity",
+   "ipa": "/aɪˈdentəti/",
+   "pron": "آيدِنتِتي",
+   "pos": "noun",
+   "ar": "هوية",
+   "ex": "Language is a big part of identity.",
+   "ex_ar": "اللغة جزء كبير من الهوية.",
+   "use": "identity = مين انت (اسمك، بلدك، ثقافتك).",
+   "ex2": "He never forgot his identity as a teacher.",
+   "ex2_ar": "هو عمره ما نسي هويته كمدرس.",
+   "rel": "who you are (مين انت)"
+  },
+  {
+   "w": "passion",
+   "ipa": "/ˈpæʃn/",
+   "pron": "باشِن",
+   "pos": "noun",
+   "ar": "شغف / حب شديد",
+   "ex": "She has a passion for teaching children.",
+   "ex_ar": "عندها شغف بتعليم الأطفال.",
+   "use": "a passion for + حاجة. passionate = متحمس جدًا.",
+   "ex2": "His passion for music began when he was ten.",
+   "ex2_ar": "شغفه بالموسيقى بدأ وعنده عشر سنين.",
+   "rel": "love (حب) · enthusiasm (حماس)",
+   "ant": "indifference (لا مبالاة)"
+  },
+  {
+   "w": "pleasant",
+   "ipa": "/ˈpleznt/",
+   "pron": "بلِيزِنت",
+   "pos": "adjective",
+   "ar": "لطيف / سار",
+   "ex": "We had a pleasant evening by the river.",
+   "ex_ar": "قضينا مسا لطيف جنب النيل.",
+   "use": "pleasant = لطيف في التعامل أو التجربة. pleasanter / most pleasant.",
+   "ex2": "The staff were pleasant and helpful.",
+   "ex2_ar": "الموظفين كانوا لطفاء ومتعاونين.",
+   "rel": "nice (لطيف)",
+   "ant": "unpleasant (غير لطيف)"
+  },
+  {
+   "w": "silent",
+   "ipa": "/ˈsaɪlənt/",
+   "pron": "سايلِنت",
+   "pos": "adjective",
+   "ar": "ساكت / صامت",
+   "ex": "The room went silent when he spoke.",
+   "ex_ar": "الأوضة سكتت لما هو اتكلم.",
+   "use": "silent = من غير صوت. silence = السكوت (اسم).",
+   "ex2": "He stayed silent about the mistake.",
+   "ex2_ar": "هو فضل ساكت عن الغلطة.",
+   "rel": "quiet (هادي)",
+   "ant": "noisy (صوته عالي)"
+  },
+  {
+   "w": "strength",
+   "ipa": "/streŋθ/",
+   "pron": "سْترِنجث",
+   "pos": "noun",
+   "ar": "قوة",
+   "ex": "Her strength is listening, not speaking.",
+   "ex_ar": "قوتها في الاستماع، مش الكلام.",
+   "use": "strength = القوة أو نقطة القوة. strong = قوي (صفة).",
+   "ex2": "The team needs strength in the middle.",
+   "ex2_ar": "الفريق محتاج قوة في النص.",
+   "rel": "power (قوة)",
+   "ant": "weakness (ضعف)"
+  },
+  {
+   "w": "suffer",
+   "ipa": "/ˈsʌfər/",
+   "pron": "سَافَر",
+   "pos": "verb",
+   "ar": "يعاني",
+   "ex": "Many students suffer from exam stress.",
+   "ex_ar": "طلبة كتير بيعانوا من ضغط الامتحانات.",
+   "use": "suffer from + مشكلة صحية أو صعبة.",
+   "ex2": "He suffered from back pain for years.",
+   "ex2_ar": "هو عانى من وجع الضهر سنين.",
+   "rel": "go through (يعدي بـ)",
+   "ant": "enjoy (يستمتع)"
+  },
+  {
+   "w": "truth",
+   "ipa": "/truːθ/",
+   "pron": "تْروث",
+   "pos": "noun",
+   "ar": "حقيقة",
+   "ex": "The truth is that I need more practice.",
+   "ex_ar": "الحقيقة إني محتاج تدريب أكتر.",
+   "use": "tell the truth = يقول الحقيقة. true = صحيح (صفة).",
+   "ex2": "She told him the truth about the job.",
+   "ex2_ar": "هي قالتله الحقيقة عن الشغل.",
+   "rel": "fact (واقع)",
+   "ant": "lie (كذب)"
+  },
+  {
+   "w": "obvious",
+   "ipa": "/ˈɑːbviəs/",
+   "pron": "أُوبْفيَس",
+   "pos": "adjective",
+   "ar": "واضح / باين",
+   "ex": "It was obvious that he was tired.",
+   "ex_ar": "كان واضح إنه تعبان.",
+   "use": "obvious = واضح من غير شرح. obviously = من الواضح (ظرف).",
+   "ex2": "The answer is obvious once you read the question.",
+   "ex2_ar": "الإجابة واضحة بمجرد ما تقرا السؤال.",
+   "rel": "clear (واضح)",
+   "ant": "unclear (مش واضح)"
+  },
+  {
+   "w": "mental",
+   "ipa": "/ˈmentl/",
+   "pron": "مِنتِل",
+   "pos": "adjective",
+   "ar": "ذهني / نفسي",
+   "ex": "Walking is good for mental health.",
+   "ex_ar": "المشي مفيد للصحة النفسية.",
+   "use": "mental = متعلق بالعقل. physical = متعلق بالجسم.",
+   "ex2": "He needs a mental break from screens.",
+   "ex2_ar": "هو محتاج راحة ذهنية من الشاشات.",
+   "rel": "psychological (نفسي)",
+   "ant": "physical (جسدي)"
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect continuous",
+  "ar": "عشان تقول حاجة بدأت ولسه مستمرة أو لسه خلصت وبتأثر في دلوقتي: I have been studying English for two years. التكوين: have/has been + فعل + ing. الفرق عن المضارع التام: I have painted the wall (خلصت) / I have been painting the wall (لسه شغال أو لسه خلصت وباين عليها). مع for/since زي المضارع التام.",
+  "examples": [
+   [
+    "I have been learning English for two years.",
+    "أنا بتعلم إنجليزي من سنتين."
+   ],
+   [
+    "She has been working since eight.",
+    "هي بتشتغل من التمانية."
+   ],
+   [
+    "My eyes hurt because I have been reading all day.",
+    "عيني وجعاني لأني بقرا طول اليوم."
+   ],
+   [
+    "How long have you been waiting?",
+    "بقالك قد إيه مستني؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am learning English for two years.",
+    "I have been learning English for two years.",
+    "المدة المستمرة لحد دلوقتي بتاخد present perfect continuous."
+   ],
+   [
+    "I have been knowing him for years.",
+    "I have known him for years.",
+    "know من الأفعال اللي مش بتاخد ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look tired. Have you been sleeping well?",
+   "ar": "شكلك تعبان. نايم كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not really. I have been working late all week.",
+   "ar": "مش أوي. بشتغل لوقت متأخر الأسبوع كله."
+  },
+  {
+   "spk": "A",
+   "text": "That is a lot of pressure. How do you feel?",
+   "ar": "ده ضغط كبير. حاسس بإيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I am exhausted, but I have been learning a lot.",
+   "ar": "أنا منهك، بس بتعلم كتير."
+  },
+  {
+   "spk": "A",
+   "text": "Take a break. A silent walk helps me get over stress.",
+   "ar": "خد بريك. مشية في هدوء بتساعدني أتخطى الضغط."
+  },
+  {
+   "spk": "B",
+   "text": "That is good advice. My strength is work, not rest.",
+   "ar": "دي نصيحة حلوة. قوتي في الشغل، مش في الراحة."
+  },
+  {
+   "spk": "A",
+   "text": "Rest is part of the work. You have been ignoring it for months.",
+   "ar": "الراحة جزء من الشغل. انت بتتجاهلها من شهور."
+  },
+  {
+   "spk": "B",
+   "text": "You are right. The truth is I am afraid of falling behind.",
+   "ar": "معاك حق. الحقيقة إني خايف أتأخر."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ English for two years.",
+   "options": [
+    "have been learning",
+    "am learning",
+    "learn",
+    "have learned"
+   ],
+   "answer": 0,
+   "why": "مدة مستمرة → present perfect continuous."
+  },
+  {
+   "type": "mcq",
+   "q": "My eyes hurt because I ___ all day.",
+   "options": [
+    "have been reading",
+    "read",
+    "have read",
+    "am reading"
+   ],
+   "answer": 0,
+   "why": "نشاط مستمر سبب النتيجة."
+  },
+  {
+   "type": "mcq",
+   "q": "How long ___ you been waiting?",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "do"
+   ],
+   "answer": 0,
+   "why": "you + have."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ him for years.",
+   "options": [
+    "has known",
+    "has been knowing",
+    "knows",
+    "is knowing"
+   ],
+   "answer": 0,
+   "why": "know مش بتاخد ing."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"passion\" mean?",
+   "options": [
+    "شغف / حب شديد",
+    "سعادة",
+    "صداقة",
+    "لطيف / سار"
+   ],
+   "answer": 0,
+   "why": "passion = شغف / حب شديد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pleasant\" mean?",
+   "options": [
+    "يعاني",
+    "لطيف / سار",
+    "مألوف / متعوّد عليه",
+    "مشاعر / إحساس قوي"
+   ],
+   "answer": 1,
+   "why": "pleasant = لطيف / سار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"get over\" mean?",
+   "options": [
+    "يتخطى / يقوم من",
+    "مألوف / متعوّد عليه",
+    "مشاعر / إحساس قوي",
+    "هوية"
+   ],
+   "answer": 0,
+   "why": "get over = يتخطى / يقوم من"
+  },
+  {
+   "type": "fill",
+   "q": "It took him a month to ___ over the flu.",
+   "answers": [
+    "get"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: get"
+  },
+  {
+   "type": "fill",
+   "q": "He hid his ___ during the meeting.",
+   "answers": [
+    "emotions"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: emotions"
+  },
+  {
+   "type": "fill",
+   "q": "The children could not hide their ___.",
+   "answers": [
+    "excitement"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: excitement"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ was clear from her face.",
+   "answers": [
+    "happiness"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: happiness"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"to become more distant over time\"?",
+   "options": [
+    "grow apart",
+    "get ahead",
+    "pass away",
+    "get over"
+   ],
+   "answer": 0,
+   "why": "grow apart = يبعدوا عن بعض."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mental\" mean?",
+   "options": [
+    "سعادة",
+    "صداقة",
+    "ذهني / نفسي",
+    "حماس / انفعال حلو"
+   ],
+   "answer": 2,
+   "why": "mental = ذهني / نفسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"suffer\" mean?",
+   "options": [
+    "يتخطى / يقوم من",
+    "شغف / حب شديد",
+    "هوية",
+    "يعاني"
+   ],
+   "answer": 3,
+   "why": "suffer = يعاني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"emotion\" mean?",
+   "options": [
+    "واضح / باين",
+    "شغف / حب شديد",
+    "يعاني",
+    "مشاعر / إحساس قوي"
+   ],
+   "answer": 3,
+   "why": "emotion = مشاعر / إحساس قوي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"obvious\" mean?",
+   "options": [
+    "قوة",
+    "صداقة",
+    "واضح / باين",
+    "شغف / حب شديد"
+   ],
+   "answer": 2,
+   "why": "obvious = واضح / باين"
+  }
+ ]
+}

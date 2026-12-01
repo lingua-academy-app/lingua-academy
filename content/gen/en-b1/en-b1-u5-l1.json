@@ -1,0 +1,476 @@
+{
+ "id": "en-b1-u5-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 5,
+ "unit_title": "Life stories and experience",
+ "order": 1,
+ "title": "How long? Life stages and present perfect",
+ "goal": "Talk about how long things have lasted with for and since, and describe life stages.",
+ "explain_ar": "في الدرس ده هتتكلم عن حاجات بدأت في الماضي ولسه مستمرة: I have lived here for six years. / She has worked there since 2019. القاعدة: for + مدة، since + نقطة بداية، والتكوين have/has + التصريف التالت. وكلمات الحياة: adult (بالغ)، get married (يتجوز)، birth (ولادة)، marriage (جواز)، retire (يتقاعد)، decade (عشر سنين)، youth (الشباب)، occasion (مناسبة)، relative (قريب)، previous (سابق)، remain (يفضل)، celebration (احتفال)، bride (العروسة)، pass away (يتوفى)، grow apart (يبعدوا عن بعض).",
+ "vocab": [
+  {
+   "w": "adult",
+   "ipa": "/əˈdʌlt/",
+   "pron": "أَدَلت",
+   "pos": "noun / adjective",
+   "ar": "شخص كبير / بالغ",
+   "ex": "My brother became an adult last year.",
+   "ex_ar": "أخويا بقى شخص بالغ السنة اللي فاتت.",
+   "use": "اسم وصفة. الجمع adults. في أمريكا النطق غالبًا /əˈdʌlt/.",
+   "ex2": "Adults pay full price; children go free.",
+   "ex2_ar": "الكبار بيدفعوا السعر الكامل والأطفال ببلاش.",
+   "rel": "grown-up (كبير)",
+   "ant": "child (طفل)"
+  },
+  {
+   "w": "get married",
+   "ipa": "/ɡet ˈmærid/",
+   "pron": "جِت مارِد",
+   "pos": "phrase",
+   "ar": "يتجوز",
+   "ex": "They got married in a small garden.",
+   "ex_ar": "هما اتجوزوا في جنينة صغيرة.",
+   "use": "get married = الحدث نفسه. be married = الحالة: She is married.",
+   "ex2": "My parents got married in Cairo in 1995.",
+   "ex2_ar": "أبويّا وأمي اتجوزوا في القاهرة سنة ١٩٩٥.",
+   "rel": "wed (يتجوز) · marriage (جواز)",
+   "ant": "get divorced (يتطلق)"
+  },
+  {
+   "w": "birth",
+   "ipa": "/bɜrθ/",
+   "pron": "بِرث",
+   "pos": "noun",
+   "ar": "ولادة / ميلاد",
+   "ex": "The birth of my sister changed our house.",
+   "ex_ar": "ولادة أختي غيّرت بيتنا.",
+   "use": "birth = لحظة الولادة. date of birth = تاريخ الميلاد.",
+   "ex2": "Write your date of birth on the form.",
+   "ex2_ar": "اكتب تاريخ ميلادك في الاستمارة.",
+   "rel": "born (اتولد)",
+   "ant": "death (موت)"
+  },
+  {
+   "w": "pass away",
+   "ipa": "/pæs əˈweɪ/",
+   "pron": "باس أوَي",
+   "pos": "phrasal verb",
+   "ar": "يتوفى (بأسلوب مؤدب)",
+   "ex": "Her grandfather passed away last winter.",
+   "ex_ar": "جدها توفى الشتا اللي فات.",
+   "use": "pass away = يموت، بأسلوب مؤدب. متقولش died في العزا.",
+   "ex2": "He passed away peacefully at home.",
+   "ex2_ar": "هو توفى بهدوء في بيته.",
+   "rel": "die (يموت)",
+   "ant": "be born (يتولد)"
+  },
+  {
+   "w": "marriage",
+   "ipa": "/ˈmærɪdʒ/",
+   "pron": "مارِج",
+   "pos": "noun",
+   "ar": "جواز / زواج",
+   "ex": "Their marriage is strong after twenty years.",
+   "ex_ar": "جوازهم قوي بعد عشرين سنة.",
+   "use": "اسم للحالة أو العلاقة. married = متجوز (صفة).",
+   "ex2": "She wrote a book about marriage in Egypt.",
+   "ex2_ar": "هي كتبت كتاب عن الجواز في مصر.",
+   "rel": "wedding (فرح) · married (متجوز)",
+   "ant": "divorce (طلاق)"
+  },
+  {
+   "w": "retire",
+   "ipa": "/rɪˈtaɪər/",
+   "pron": "رِتايَر",
+   "pos": "verb",
+   "ar": "يتقاعد",
+   "ex": "My father retired at sixty.",
+   "ex_ar": "أبويّا اتقاعد على الستين.",
+   "use": "retire from + الشغل: He retired from the army. الاسم retirement.",
+   "ex2": "She plans to retire next spring.",
+   "ex2_ar": "هي ناوية تتقاعد الربيع الجاي.",
+   "rel": "stop working (يبطل شغل)",
+   "ant": "start work (يبدأ شغل)"
+  },
+  {
+   "w": "decade",
+   "ipa": "/ˈdekeɪd/",
+   "pron": "ديكِيد",
+   "pos": "noun",
+   "ar": "عشر سنين",
+   "ex": "The city changed a lot in one decade.",
+   "ex_ar": "المدينة اتغيرت كتير في عشر سنين.",
+   "use": "decade = 10 سنين بالظبط. جمعها decades.",
+   "ex2": "He worked in Dubai for a decade.",
+   "ex2_ar": "هو اشتغل في دبي عشر سنين.",
+   "rel": "ten years (عشر سنين)"
+  },
+  {
+   "w": "youth",
+   "ipa": "/juːθ/",
+   "pron": "يوث",
+   "pos": "noun",
+   "ar": "الشباب / سن الشباب",
+   "ex": "He spent his youth in Alexandria.",
+   "ex_ar": "هو قضى شبابه في إسكندرية.",
+   "use": "youth = فترة الشباب (غير معدودة). young = صغير (صفة).",
+   "ex2": "In my youth I played football every day.",
+   "ex2_ar": "في شبابي كنت بلعب كورة كل يوم.",
+   "rel": "young age (سن صغير)",
+   "ant": "old age (كبر السن)"
+  },
+  {
+   "w": "occasion",
+   "ipa": "/əˈkeɪʒn/",
+   "pron": "أُوكِيجِن",
+   "pos": "noun",
+   "ar": "مناسبة",
+   "ex": "A wedding is a happy occasion.",
+   "ex_ar": "الفرح مناسبة سعيدة.",
+   "use": "on this occasion = في المناسبة دي. special occasion = مناسبة خاصة.",
+   "ex2": "We only wear these clothes on special occasions.",
+   "ex2_ar": "بنلبس الهدوم دي بس في المناسبات الخاصة.",
+   "rel": "event (حدث) · celebration (احتفال)"
+  },
+  {
+   "w": "relative",
+   "ipa": "/ˈrelətɪv/",
+   "pron": "رِيلَتِف",
+   "pos": "noun",
+   "ar": "قريب (من العيلة)",
+   "ex": "A relative from Canada is staying with us.",
+   "ex_ar": "قريب من كندا قاعد عندنا.",
+   "use": "relative = فرد من العيلة. relatives = الأقارب. relative of mine = قريب ليّا.",
+   "ex2": "All my relatives came to the wedding.",
+   "ex2_ar": "كل أقاربي جم الفرح.",
+   "rel": "family member (فرد من العيلة)",
+   "ant": "stranger (غريب)"
+  },
+  {
+   "w": "previous",
+   "ipa": "/ˈpriːviəs/",
+   "pron": "بْرِيفيَس",
+   "pos": "adjective",
+   "ar": "سابق / اللي قبله",
+   "ex": "My previous job was in a small school.",
+   "ex_ar": "شغلي السابق كان في مدرسة صغيرة.",
+   "use": "previous + اسم: previous job, previous lesson. الظرف previously = قبل كده.",
+   "ex2": "The previous owner painted the flat white.",
+   "ex2_ar": "المالك السابق دهن الشقة أبيض.",
+   "rel": "earlier (أقدم) · last (اللي فات)",
+   "ant": "next (اللي جاي) · following (التالي)"
+  },
+  {
+   "w": "remain",
+   "ipa": "/rɪˈmeɪn/",
+   "pron": "رِيمِين",
+   "pos": "verb",
+   "ar": "يفضل / يبقى",
+   "ex": "Only two photos remain from that day.",
+   "ex_ar": "فاضل صورتين بس من اليوم ده.",
+   "use": "remain = يفضل في نفس الحالة. remain calm = يفضل هادي. رسمي أكتر من stay.",
+   "ex2": "Please remain in your seats for five minutes.",
+   "ex2_ar": "ارجعوا في أماكنكم خمس دقايق لو سمحتم.",
+   "rel": "stay (يفضل)",
+   "ant": "leave (يمشي)"
+  },
+  {
+   "w": "celebration",
+   "ipa": "/ˌselɪˈbreɪʃn/",
+   "pron": "سِلِيبْريشِن",
+   "pos": "noun",
+   "ar": "احتفال",
+   "ex": "The celebration lasted until midnight.",
+   "ex_ar": "الاحتفال كمل لحد نص الليل.",
+   "use": "celebrate = يحتفل (فعل) · celebration = الاحتفال نفسه.",
+   "ex2": "We had a small celebration at home.",
+   "ex2_ar": "عملنا احتفال صغير في البيت.",
+   "rel": "party (حفلة)",
+   "ant": "mourning (حِداد)"
+  },
+  {
+   "w": "bride",
+   "ipa": "/braɪd/",
+   "pron": "بْرَايد",
+   "pos": "noun",
+   "ar": "العروسة (يوم الفرح)",
+   "ex": "The bride wore a simple white dress.",
+   "ex_ar": "العروسة لبست فستان أبيض بسيط.",
+   "use": "bride = العروسة يوم فرحها. groom = العريس.",
+   "ex2": "The bride and groom arrived together.",
+   "ex2_ar": "العروسة والعريس وصلوا مع بعض.",
+   "rel": "groom (العريس)"
+  },
+  {
+   "w": "grow apart",
+   "ipa": "/ɡroʊ əˈpɑrt/",
+   "pron": "جْرُو أُوبارت",
+   "pos": "phrasal verb",
+   "ar": "يبعدوا عن بعض بالتدريج",
+   "ex": "We were close friends but we grew apart.",
+   "ex_ar": "كنا أصحاب قريبين بس بعدنا عن بعض.",
+   "use": "grow apart = المسافة بتزيد بالراحة. للناس بس، مش للأماكن.",
+   "ex2": "Brothers often grow apart after they marry.",
+   "ex2_ar": "الإخوات كتير بيبعدوا عن بعض بعد الجواز.",
+   "rel": "drift apart (يبعدوا)",
+   "ant": "grow closer (يقربوا)"
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect with for and since",
+  "ar": "عشان تقول حاجة بدأت في الماضي ولسه مستمرة: I have lived here for six years. / She has worked there since 2019. الفرق: for + مدة (for two years, for a long time) · since + نقطة بداية (since Monday, since I was a child). التكوين: have/has + past participle. النفي: I haven't seen him for a week. السؤال: How long have you known her? ومهم: مع for/since بنستخدم المضارع التام، مش المضارع البسيط.",
+  "examples": [
+   [
+    "I have known him for ten years.",
+    "أنا عارفه عشر سنين."
+   ],
+   [
+    "She has lived in Cairo since 2015.",
+    "هي عايشة في القاهرة من ٢٠١٥."
+   ],
+   [
+    "How long have you worked here?",
+    "بقالك قد إيه بتشتغل هنا؟"
+   ],
+   [
+    "We haven't met for a long time.",
+    "مقابلناش بقالنا وقت طويل."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I know him for ten years.",
+    "I have known him for ten years.",
+    "مع المدة بنستخدم المضارع التام مش البسيط."
+   ],
+   [
+    "She works there since 2019.",
+    "She has worked there since 2019.",
+    "since + نقطة بداية يحتاج present perfect."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How long have you lived in this neighbourhood?",
+   "ar": "بقالك قد إيه ساكن في الحي ده؟"
+  },
+  {
+   "spk": "B",
+   "text": "For about six years. We moved here after we got married.",
+   "ar": "حوالي ست سنين. انتقلنا هنا بعد ما اتجوزنا."
+  },
+  {
+   "spk": "A",
+   "text": "And your family? Do they live near you?",
+   "ar": "وعيلتك؟ ساكنين قريب منك؟"
+  },
+  {
+   "spk": "B",
+   "text": "My parents have lived in the same flat since 1990.",
+   "ar": "أبويّا وأمي عايشين في نفس الشقة من ١٩٩٠."
+  },
+  {
+   "spk": "A",
+   "text": "That is a long time. Has anything changed?",
+   "ar": "دي مدة طويلة. حاجة اتغيرت؟"
+  },
+  {
+   "spk": "B",
+   "text": "A lot. Two relatives have moved into the building this year.",
+   "ar": "كتير. قريبين لينا انتقلوا للمبنى السنة دي."
+  },
+  {
+   "spk": "A",
+   "text": "Nice. My grandmother passed away last year, so the house is empty now.",
+   "ar": "حلو. جدتي توفيت السنة اللي فاتت، فالبيت فاضي دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "I am sorry. It is hard when a family grows apart.",
+   "ar": "أنا آسف. صعب لما العيلة تبعد عن بعض."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ in this city for five years.",
+   "options": [
+    "have lived",
+    "live",
+    "am living",
+    "lived"
+   ],
+   "answer": 0,
+   "why": "for + مدة مع المضارع التام."
+  },
+  {
+   "type": "mcq",
+   "q": "She has worked here ___ 2019.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "answer": 0,
+   "why": "since + نقطة بداية."
+  },
+  {
+   "type": "mcq",
+   "q": "How long ___ you known him?",
+   "options": [
+    "have",
+    "has",
+    "do",
+    "did"
+   ],
+   "answer": 0,
+   "why": "you مع have."
+  },
+  {
+   "type": "mcq",
+   "q": "We haven't seen them ___ two weeks.",
+   "options": [
+    "for",
+    "since",
+    "ago",
+    "yet"
+   ],
+   "answer": 0,
+   "why": "for + مدة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"previous\" mean?",
+   "options": [
+    "يتوفى (بأسلوب مؤدب)",
+    "قريب (من العيلة)",
+    "العروسة (يوم الفرح)",
+    "سابق / اللي قبله"
+   ],
+   "answer": 3,
+   "why": "previous = سابق / اللي قبله"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"retire\" mean?",
+   "options": [
+    "يفضل / يبقى",
+    "العروسة (يوم الفرح)",
+    "يتقاعد",
+    "ولادة / ميلاد"
+   ],
+   "answer": 2,
+   "why": "retire = يتقاعد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"adult\" mean?",
+   "options": [
+    "جواز / زواج",
+    "يتجوز",
+    "عشر سنين",
+    "شخص كبير / بالغ"
+   ],
+   "answer": 3,
+   "why": "adult = شخص كبير / بالغ"
+  },
+  {
+   "type": "fill",
+   "q": "My brother became an ___ last year.",
+   "answers": [
+    "adult"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: adult"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of my sister changed our house.",
+   "answers": [
+    "birth"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: birth"
+  },
+  {
+   "type": "fill",
+   "q": "Her grandfather ___ away last winter.",
+   "answers": [
+    "passed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: passed"
+  },
+  {
+   "type": "fill",
+   "q": "Their ___ is strong after twenty years.",
+   "answers": [
+    "marriage"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: marriage"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person who is fully grown\"?",
+   "options": [
+    "adult",
+    "bride",
+    "youth",
+    "relative"
+   ],
+   "answer": 0,
+   "why": "adult = بالغ."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grow apart\" mean?",
+   "options": [
+    "احتفال",
+    "يفضل / يبقى",
+    "يبعدوا عن بعض بالتدريج",
+    "مناسبة"
+   ],
+   "answer": 2,
+   "why": "grow apart = يبعدوا عن بعض بالتدريج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pass away\" mean?",
+   "options": [
+    "الشباب / سن الشباب",
+    "سابق / اللي قبله",
+    "العروسة (يوم الفرح)",
+    "يتوفى (بأسلوب مؤدب)"
+   ],
+   "answer": 3,
+   "why": "pass away = يتوفى (بأسلوب مؤدب)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"youth\" mean?",
+   "options": [
+    "الشباب / سن الشباب",
+    "ولادة / ميلاد",
+    "يتقاعد",
+    "عشر سنين"
+   ],
+   "answer": 0,
+   "why": "youth = الشباب / سن الشباب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"marriage\" mean?",
+   "options": [
+    "جواز / زواج",
+    "ولادة / ميلاد",
+    "يفضل / يبقى",
+    "يتوفى (بأسلوب مؤدب)"
+   ],
+   "answer": 0,
+   "why": "marriage = جواز / زواج"
+  }
+ ]
+}
