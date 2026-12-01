@@ -1,0 +1,65 @@
+{
+ "id": "en-a1-u3-test",
+ "lang": "en",
+ "level": "A1",
+ "unit": 3,
+ "unit_title": "Family and Friends",
+ "order": 4,
+ "title": "Unit 3 review test: family, adjectives, have got",
+ "goal": "Check family words, describing people, possessive 's and have got before Unit 4.",
+ "explain_ar": "اختبار مراجعة الوحدة التالتة. راجع: كلمات العيلة (parents, cousin, uncle, aunt)، والملكية 's (my father's name)، والصفات ومكانها (a kind teacher / she is kind)، و have got / has got (I've got, she's got, haven't got). محتاج 70% عشان الدرس يتحسب مكتمل.",
+ "vocab": [
+  {"w": "family", "ipa": "/ˈfæməli/", "ar": "عيلة", "pron": "فاميلي", "pos": "noun", "ex": "My family is big.", "ex_ar": "عيلتي كبيرة.", "rel": "parents · relatives", "use": "مراجعة."},
+  {"w": "cousin", "ipa": "/ˈkʌzn/", "ar": "ابن أو بنت العم أو الخال", "pron": "كازن", "pos": "noun", "ex": "My cousin lives in Tanta.", "ex_ar": "ابن خالتي ساكن في طنطا.", "rel": "uncle · aunt", "use": "مراجعة."},
+  {"w": "uncle", "ipa": "/ˈʌŋkl/", "ar": "عم / خال", "pron": "أنكل", "pos": "noun", "ex": "My uncle has a beard.", "ex_ar": "عمي عنده لحية.", "rel": "aunt", "use": "مراجعة."},
+  {"w": "tall", "ipa": "/tɔːl/", "ar": "طويل", "pron": "تول", "pos": "adjective", "ex": "He is tall and slim.", "ex_ar": "هو طويل ونحيف.", "rel": "short", "use": "مراجعة."},
+  {"w": "kind", "ipa": "/kaɪnd/", "ar": "طيب", "pron": "كايند", "pos": "adjective", "ex": "My aunt is very kind.", "ex_ar": "عمتي طيبة جدا.", "rel": "friendly · unkind", "use": "مراجعة."},
+  {"w": "funny", "ipa": "/ˈfʌni/", "ar": "مضحك", "pron": "فَني", "pos": "adjective", "ex": "My cousin is funny.", "ex_ar": "ابن خالتي مضحك.", "rel": "fun · serious", "use": "مراجعة: funny = مضحك."},
+  {"w": "hair", "ipa": "/heə/", "ar": "شعر", "pron": "هير", "pos": "noun", "ex": "She has long hair.", "ex_ar": "شعرها طويل.", "rel": "bald · hairstyle", "use": "مراجعة: hair مش بتتجمع."},
+  {"w": "glasses", "ipa": "/ˈɡlɑːsɪz/", "ar": "نظارة", "pron": "جلاسيز", "pos": "noun", "ex": "My father wears glasses.", "ex_ar": "بابا بيلبس نظارة.", "rel": "sunglasses", "use": "مراجعة: دايما جمع."}
+ ],
+ "grammar": {
+  "title": "Unit 3 grammar in one place",
+  "ar": "ملخص الوحدة: كلمات العيلة (mother, father, parents, brother, sister, son, daughter, husband, wife, grandmother, grandfather, uncle, aunt, cousin, child/children). الملكية: اسم + 's (my father's name, Sara's brother)، والجمع المنتهي بـ s بياخد فاصلة بس (my parents' house). الصفات مابتتغيرش مع الجمع، ومكانها قبل الاسم أو بعد be. و have got / has got للامتلاك: I've got, she's got, haven't got, Have you got...?",
+  "examples": [
+   ["My cousin's name is Hana.", "اسم ابن خالتي هناء."],
+   ["My parents' house is in Tanta.", "بيت والديّا في طنطا."],
+   ["She has got two brothers and one sister.", "عندها أخين وأخت."],
+   ["Her brother is tall and very funny.", "أخوها طويل ومضحك جدا."]
+  ],
+  "mistakes": [
+   ["She have got a sister.", "She has got a sister.", "she + has got."],
+   ["a funny teacher kind", "a kind, funny teacher", "الصفات قبل الاسم."],
+   ["my fathers house", "my father's house", "لازم 's."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Have you got a big family?", "ar": "عندك عيلة كبيرة؟"},
+  {"spk": "B", "text": "Yes. I've got three brothers and two sisters.", "ar": "أيوه. عندي تلاتة أخوات ولاد وأختين."},
+  {"spk": "A", "text": "Wow. Is your sister married?", "ar": "واو. أختك متجوزة؟"},
+  {"spk": "B", "text": "Yes, her husband is a doctor. They've got one child.", "ar": "أيوه، جوزها دكتور. عندهم طفل واحد."},
+  {"spk": "A", "text": "And your brothers?", "ar": "وأخواتك الولاد؟"},
+  {"spk": "B", "text": "They're young. The tall one is funny, and the short one is quiet.", "ar": "هم صغيرين. الطويل فيهم مضحك، والقصير هادي."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "My father's sister is my ___.", "options": ["aunt", "uncle", "cousin", "mother"], "answer": 0, "why": "أخت الأب = عمة = aunt."},
+  {"type": "mcq", "q": "She ___ got two children.", "options": ["have", "has", "is", "are"], "answer": 1, "why": "she + has got."},
+  {"type": "mcq", "q": "Choose the correct sentence.", "options": ["My sister's husband is a teacher.", "My sisters husband is a teacher.", "My sister husband's is a teacher.", "The husband my sister is a teacher."], "answer": 0, "why": "المالك + 's."},
+  {"type": "mcq", "q": "My brother is very ___ . He always makes me laugh.", "options": ["funny", "quiet", "tall", "kind"], "answer": 0, "why": "بيضحكك = funny."},
+  {"type": "tf", "q": "We say 'two talls brothers'.", "answer": false, "why": "الصفة من غير s: two tall brothers."},
+  {"type": "tf", "q": "The plural of 'child' is 'children'.", "answer": true, "why": "جمع شاذ."},
+  {"type": "fill", "q": "___ you got a pen? (Have / Has)", "answers": ["Have"], "why": "you + have got → Have you got...?"},
+  {"type": "fill", "q": "My parents ___ house is near the school.", "answers": ["'", "’"], "why": "جمع بينتهي بـ s: my parents' house."},
+  {"type": "order", "words": ["got", "She's", "sister", "a"], "answer": "She's got a sister", "hint": "عندها أخت"},
+  {"type": "order", "words": ["is", "father", "My", "tall", "very"], "answer": "My father is very tall", "hint": "بابا طويل جدا"},
+  {"type": "translate", "dir": "ar2t", "prompt": "عندي أخت صغيرة ومضحكة", "answers": ["I have got a young funny sister", "I've got a young funny sister", "I have a young funny sister"], "why": "have got + صفات قبل الاسم."},
+  {"type": "translate", "dir": "t2ar", "prompt": "His wife has got long hair.", "answers": ["مراته شعرها طويل", "زوجته شعرها طويل", "مراته عندها شعر طويل"], "why": "His wife has got long hair."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "___ she got a brother?", "options": ["Have", "Has", "Is", "Do"], "answer": 1, "why": "she + has got → Has she got...?"},
+  {"type": "mcq", "q": "My uncle's son is my ___.", "options": ["brother", "cousin", "uncle", "son"], "answer": 1, "why": "ابن العم أو الخال = cousin."},
+  {"type": "order", "words": ["is", "mother", "My", "kind", "very"], "answer": "My mother is very kind", "hint": "أمي طيبة جدا"},
+  {"type": "order", "words": ["got", "I've", "hair", "black"], "answer": "I've got black hair", "hint": "شعري أسود"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

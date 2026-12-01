@@ -1,0 +1,77 @@
+{
+ "id": "en-a1-u2-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 2,
+ "unit_title": "Numbers and Age",
+ "order": 1,
+ "title": "Numbers 1 to 20 and age",
+ "goal": "Count from 1 to 20, say how old you are, and use singular and plural nouns.",
+ "explain_ar": "الأرقام من 1 لـ 12 لازم تحفظها زي ما هي: one, two, three... twelve. من 13 لـ 19 بنزود teen في الآخر، والنطق بيتقل في الآخر: thirteen, fifteen, eighteen. 20 هي twenty. عشان تسأل حد عن سنه: How old are you? والرد I'm twenty years old. خد بالك: سنة واحدة year، وأكتر من سنة years، لأن الإنجليزي بيفرق بين المفرد والجمع. ولو السؤال عن رقم تليفون أو عدد، بنستخدم What's your number? أو How many...?",
+ "vocab": [
+  {"w": "one", "ipa": "/wʌn/", "ar": "واحد", "pron": "وَن", "pos": "number", "ex": "I have one brother.", "ex_ar": "عندي أخ واحد.", "rel": "first (الأول) · once (مرة)", "use": "قبل الاسم المفرد: one book. في التليفون بننطقها واضحة عشان متتلخبطش مع won."},
+  {"w": "two", "ipa": "/tuː/", "ar": "اثنين", "pron": "تو", "pos": "number", "ex": "Two coffees, please.", "ex_ar": "قهوتين من فضلك.", "rel": "second (التاني) · twice (مرتين) · both (الاتنين)", "use": "بتيجي مع الجمع: two books. ونفس نطق to و too."},
+  {"w": "three", "ipa": "/θriː/", "ar": "تلاتة", "pron": "ثري", "pos": "number", "ex": "I study three languages.", "ex_ar": "بدرس تلات لغات.", "rel": "third (التالت) · thirteen (13)", "use": "أول صوت فيها th، اللسان لازم يلمس الأسنان: مش سري."},
+  {"w": "four", "ipa": "/fɔː/", "ar": "أربعة", "pron": "فور", "pos": "number", "ex": "The class is four hours long.", "ex_ar": "الحصة أربع ساعات.", "rel": "fourth (الرابع) · fourteen (14) · forty (40)", "use": "نفس نطق for، بس المعنى مختلف."},
+  {"w": "five", "ipa": "/faɪv/", "ar": "خمسة", "pron": "فايف", "pos": "number", "ex": "I get up at five.", "ex_ar": "بصحى الساعة خمسة.", "rel": "fifth (الخامس) · fifteen (15) · fifty (50)", "use": "في fifteen النطق بيتغير: /fɪfˈtiːn/، مش faɪv."},
+  {"w": "six", "ipa": "/sɪks/", "ar": "ستة", "pron": "سيكس", "pos": "number", "ex": "Six students are here.", "ex_ar": "ستة طلبة هنا.", "rel": "sixth (السادس) · sixteen (16) · sixty (60)", "use": "آخر صوت /ks/، مش /s/."},
+  {"w": "seven", "ipa": "/ˈsevn/", "ar": "سبعة", "pron": "سيفن", "pos": "number", "ex": "The shop opens at seven.", "ex_ar": "المحل بيفتح الساعة سبعة.", "rel": "seventh (السابع) · seventeen (17) · seventy (70)", "use": "بتتقال سريعة: /sevn/ من غير صوت واضح في الآخر."},
+  {"w": "eight", "ipa": "/eɪt/", "ar": "تمانية", "pron": "إيت", "pos": "number", "ex": "I work eight hours a day.", "ex_ar": "بشتغل تمن ساعات في اليوم.", "rel": "eighth (التامن) · eighteen (18) · eighty (80)", "use": "فيها gh مكتوبة ومش منطوقة. و eighteen فيها stress على teen."},
+  {"w": "nine", "ipa": "/naɪn/", "ar": "تسعة", "pron": "ناين", "pos": "number", "ex": "The bus comes at nine.", "ex_ar": "الأتوبيس بييجي الساعة تسعة.", "rel": "ninth (التاسع) · nineteen (19) · ninety (90)", "use": "في ninety بتفقد الـ e: ninety، مش ninetey."},
+  {"w": "ten", "ipa": "/ten/", "ar": "عشرة", "pron": "تين", "pos": "number", "ex": "I have ten minutes.", "ex_ar": "عندي عشر دقايق.", "rel": "tenth (العاشر) · tens (عشرات)", "use": "بتتقال في العد السريع: ten, twenty, thirty..."},
+  {"w": "eleven", "ipa": "/ɪˈlevn/", "ar": "حداشر", "pron": "إليفن", "pos": "number", "ex": "The meeting is at eleven.", "ex_ar": "الاجتماع الساعة حداشر.", "rel": "eleventh · twelve", "use": "مش بتنتهي بـ teen، فخد بالك منها في الحفظ."},
+  {"w": "twelve", "ipa": "/twelv/", "ar": "اتناشر", "pron": "تويلف", "pos": "number", "ex": "There are twelve months in a year.", "ex_ar": "في السنة اتناشر شهر.", "rel": "twelfth · twelve o'clock", "use": "آخر صوت /v/، مش /f/."},
+  {"w": "thirteen", "ipa": "/ˌθɜːˈtiːn/", "ar": "تلتاشر", "pron": "ثيرتين", "pos": "number", "ex": "She is thirteen years old.", "ex_ar": "هي عندها تلتاشر سنة.", "rel": "thirty (30) · third", "use": "الـ stress على teen في الآخر، وده اللي يفرقها عن thirty."},
+  {"w": "twenty", "ipa": "/ˈtwenti/", "ar": "عشرين", "pron": "توينتي", "pos": "number", "ex": "I'm twenty years old.", "ex_ar": "عندي عشرين سنة.", "rel": "twentieth (العشرين) · twelve · thirteen", "use": "الـ stress على الأول: TWENty، وده الفرق بينها وبين thirTEEN."},
+  {"w": "number", "ipa": "/ˈnʌmbə/", "ar": "رقم / عدد", "pron": "نامبا", "pos": "noun", "ex": "What's your phone number?", "ex_ar": "رقم تليفونك كام؟", "rel": "numeral (رقم مكتوب) · figure (رقم)", "use": "بنقول number للتليفون والأوضة والعنوان، و amount للفلوس."},
+  {"w": "age", "ipa": "/eɪdʒ/", "ar": "سن", "pron": "إيج", "pos": "noun", "ex": "We are the same age.", "ex_ar": "احنا في نفس السن.", "rel": "old (كبير في السن) · young (صغير)", "use": "السؤال العادي: How old are you? أما What is your age? رسمية جدا."},
+  {"w": "year", "ipa": "/jɪə/", "ar": "سنة", "pron": "يير", "pos": "noun", "ex": "I'm twenty years old.", "ex_ar": "عندي عشرين سنة.", "rel": "month (شهر) · birthday (عيد ميلاد)", "use": "مع العمر بنقول years old دايما، والجمع years لما يزيد عن سنة واحدة."}
+ ],
+ "grammar": {
+  "title": "Singular and plural nouns + How old are you?",
+  "ar": "الأسماء في الإنجليزي ليها مفرد وجمع. الجمع عادة بنزود s: book → books، year → years. لو الاسم آخره s, sh, ch, x بنزود es: bus → buses, watch → watches. ولو آخره حرف ساكن + y بنحولها ies: city → cities. وفي أسماء شاذة لازم تحفظها: man → men, woman → women, child → children, person → people. ولما نقول السن: I'm twenty years old، ولو سنة واحدة I'm one year old. السؤال: How old are you? وممكن نسأل عن حد تاني: How old is she?",
+  "examples": [
+   ["I'm twenty years old.", "عندي عشرين سنة."],
+   ["My sister is one year old.", "أختي عندها سنة."],
+   ["How old are you? — I'm eighteen.", "عندك كام سنة؟ — تمنتاشر."],
+   ["We have two classes today.", "عندنا حصتين النهاردة."],
+   ["There are three children in the room.", "في تلات أطفال في الأوضة."],
+   ["My phone number is zero one zero, two three four.", "رقم تليفوني صفر واحد صفر، تلاتة اربعة."]
+  ],
+  "mistakes": [
+   ["I have twenty year old.", "I'm twenty years old.", "أكتر من سنة = years. والأسهل تستخدم I'm + العمر."],
+   ["two childs", "two children", "child جمعها children، مش childs."],
+   ["I am 20 years.", "I'm 20 years old.", "لازم old في آخر جملة السن."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Hi! Are you here for the English class?", "ar": "أهلا! أنت هنا لحصة الإنجليزي؟"},
+  {"spk": "B", "text": "Yes, I am. My name is Youssef.", "ar": "أيوه. اسمي يوسف."},
+  {"spk": "A", "text": "I'm Mona. How old are you, Youssef?", "ar": "أنا منى. عندك كام سنة يا يوسف؟"},
+  {"spk": "B", "text": "I'm nineteen years old. And you?", "ar": "عندي تسعتاشر سنة. وأنت؟"},
+  {"spk": "A", "text": "I'm twenty. There are twelve students in our class.", "ar": "أنا عشرين. في اتناشر طالب في فصلنا."},
+  {"spk": "B", "text": "Great. Is the class two hours long?", "ar": "جميل. الحصة ساعتين؟"},
+  {"spk": "A", "text": "No, one hour and thirty minutes.", "ar": "لا، ساعة وتلاتين دقيقة."},
+  {"spk": "B", "text": "Perfect. Let's go in.", "ar": "تمام. يلا ندخل."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "Which number is 13?", "options": ["thirty", "thirteen", "three", "twelfth"], "answer": 1, "why": "13 = thirteen. و thirty = 30."},
+  {"type": "mcq", "q": "My brother is one ___ old.", "options": ["years", "year", "yeares", "year's"], "answer": 1, "why": "سنة واحدة = one year old."},
+  {"type": "mcq", "q": "How old ___ she?", "options": ["are", "am", "is", "be"], "answer": 2, "why": "she + is: How old is she?"},
+  {"type": "tf", "q": "The plural of 'child' is 'childs'.", "answer": false, "why": "الجمع الشاذ: children."},
+  {"type": "fill", "q": "There are two ___ (bus) near my house.", "answers": ["buses"], "why": "bus + es = buses."},
+  {"type": "fill", "q": "I'm twenty ___ old.", "answers": ["years"], "why": "أكتر من سنة: years old."},
+  {"type": "order", "words": ["old", "are", "How", "you"], "answer": "How old are you", "hint": "عندك كام سنة؟"},
+  {"type": "order", "words": ["years", "is", "She", "twenty"], "answer": "She is twenty years", "hint": "هي عندها عشرين سنة"},
+  {"type": "translate", "dir": "ar2t", "prompt": "عندي تمنتاشر سنة", "answers": ["I am eighteen years old", "I'm eighteen years old", "i am eighteen years old"], "why": "I'm + eighteen + years old."},
+  {"type": "translate", "dir": "t2ar", "prompt": "There are five students in the class.", "answers": ["في خمسة طلبة في الفصل", "في خمس طلبة في الفصل", "في 5 طلبة في الفصل"], "why": "There are five students = في خمسة طلبة."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "Choose the correct sentence.", "options": ["I have three books.", "I have three book.", "I have three bookes.", "I have threes books."], "answer": 0, "why": "بعد رقم أكتر من واحد بنجمع: three books."},
+  {"type": "mcq", "q": "12 + 8 = ?", "options": ["twelve", "eighteen", "twenty", "twenty-two"], "answer": 2, "why": "12 + 8 = 20 = twenty."},
+  {"type": "mcq", "q": "___ old is your sister?", "options": ["How", "What", "Who", "Where"], "answer": 0, "why": "السؤال عن السن: How old...?"},
+  {"type": "order", "words": ["twenty", "I'm", "old", "years"], "answer": "I'm twenty years old", "hint": "عندي عشرين سنة"},
+  {"type": "order", "words": ["is", "number", "My", "ten"], "answer": "My number is ten", "hint": "رقمي عشرة"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

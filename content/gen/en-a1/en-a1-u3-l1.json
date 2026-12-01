@@ -1,0 +1,76 @@
+{
+ "id": "en-a1-u3-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 3,
+ "unit_title": "Family and Friends",
+ "order": 1,
+ "title": "My family",
+ "goal": "Name the people in your family and say how they are related to you.",
+ "explain_ar": "الدرس ده عن العيلة. father و mother هما الأب والأم، والاتنين مع بعض parents. brother و sister للأخ والأخت، و son و daughter للابن والبنت. husband و wife للزوج والزوجة. الأكبر سنا: grandmother و grandfather، والأعمام والعمات: uncle و aunt، وابن أو بنت العم أو الخال: cousin. عشان تقول إن حد بتاع حد بنستخدم 's: my father's name = اسم بابا، و Sara's brother = أخو سارة. وخد بالك: العيلة في الإنجليزي بتيجي بعد my، زي my mother، مش mother my.",
+ "vocab": [
+  {"w": "family", "ipa": "/ˈfæməli/", "ar": "عيلة", "pron": "فاميلي", "pos": "noun", "ex": "My family lives in Cairo.", "ex_ar": "عيلتي ساكنة في القاهرة.", "rel": "parents · relatives (أقارب)", "use": "family ممكن تكون مفرد أو جمع في المعنى: My family is big / My family are here. الجمع families."},
+  {"w": "mother", "ipa": "/ˈmʌðə/", "ar": "أم", "pron": "مَذَر", "pos": "noun", "ex": "My mother is a teacher.", "ex_ar": "أمي مدرسة.", "rel": "mom / mum (ماما) · father · parents", "use": "في الكلام بنقول mum (بريطاني) أو mom (أمريكي). mother رسمية شوية."},
+  {"w": "father", "ipa": "/ˈfɑːðə/", "ar": "أب", "pron": "فاذَر", "pos": "noun", "ex": "My father works in a bank.", "ex_ar": "بابا بيشتغل في بنك.", "rel": "dad (بابا) · mother · parents", "use": "dad في الكلام، father في الرسمي والكتابة."},
+  {"w": "parents", "ipa": "/ˈpeərənts/", "ar": "الوالدين", "pron": "بيرنتس", "pos": "noun", "ex": "My parents are from Alexandria.", "ex_ar": "والديّا من الإسكندرية.", "rel": "parent (مفرد) · family", "use": "دايما جمع في المعنى. parent واحد = أب أو أم."},
+  {"w": "brother", "ipa": "/ˈbrʌðə/", "ar": "أخ", "pron": "برَذَر", "pos": "noun", "ex": "I have one brother and two sisters.", "ex_ar": "عندي أخ واحد وأختين.", "rel": "sister · siblings (الأخوات)", "use": "big brother = أخ كبير، little brother = أخ صغير."},
+  {"w": "sister", "ipa": "/ˈsɪstə/", "ar": "أخت", "pron": "سيستر", "pos": "noun", "ex": "My sister studies medicine.", "ex_ar": "أختي بتدرس طب.", "rel": "brother · siblings", "use": "بنستخدمها كمان للصاحبة القريبة جدا في الكلام: She's like a sister to me."},
+  {"w": "son", "ipa": "/sʌn/", "ar": "ابن", "pron": "سَن", "pos": "noun", "ex": "Their son is five years old.", "ex_ar": "ابنهم عنده خمس سنين.", "rel": "daughter · child", "use": "نفس نطق sun (الشمس). الجمع sons."},
+  {"w": "daughter", "ipa": "/ˈdɔːtə/", "ar": "بنت (ابنة)", "pron": "دوتر", "pos": "noun", "ex": "My daughter goes to school.", "ex_ar": "بنتي بتروح المدرسة.", "rel": "son · child", "use": "الـ gh مش منطوقة: /ˈdɔːtə/."},
+  {"w": "husband", "ipa": "/ˈhʌzbənd/", "ar": "زوج", "pron": "هازبند", "pos": "noun", "ex": "Her husband is a doctor.", "ex_ar": "جوزها دكتور.", "rel": "wife · married", "use": "husband للزوج، wife للزوجة."},
+  {"w": "wife", "ipa": "/waɪf/", "ar": "زوجة", "pron": "وايف", "pos": "noun", "ex": "His wife is from Sudan.", "ex_ar": "مراته من السودان.", "rel": "husband · married", "use": "الجمع الشاذ: wives."},
+  {"w": "grandmother", "ipa": "/ˈɡrænmʌðə/", "ar": "جدة", "pron": "جرانمَذَر", "pos": "noun", "ex": "My grandmother is sixty-five.", "ex_ar": "جدتي عندها خمسة وستين.", "rel": "grandfather · grandma (جدة، عادية)", "use": "في الكلام: grandma أو granny. الجمع grandmothers."},
+  {"w": "grandfather", "ipa": "/ˈɡrænfɑːðə/", "ar": "جد", "pron": "جرانفاذَر", "pos": "noun", "ex": "My grandfather lives in Tanta.", "ex_ar": "جدي ساكن في طنطا.", "rel": "grandmother · grandpa", "use": "في الكلام: grandpa أو grandad."},
+  {"w": "uncle", "ipa": "/ˈʌŋkl/", "ar": "عم / خال", "pron": "أنكل", "pos": "noun", "ex": "My uncle works in Dubai.", "ex_ar": "عمي بيشتغل في دبي.", "rel": "aunt · cousin", "use": "الإنجليزي مابيفرقش بين عم وخال، ولا بين عمة وخالة."},
+  {"w": "aunt", "ipa": "/ɑːnt/", "ar": "عمة / خالة", "pron": "آنت", "pos": "noun", "ex": "My aunt is a nurse.", "ex_ar": "خالتي ممرضة.", "rel": "uncle · cousin", "use": "في أمريكا بتتنطق /ænt/."},
+  {"w": "cousin", "ipa": "/ˈkʌzn/", "ar": "ابن أو بنت العم أو الخال", "pron": "كازن", "pos": "noun", "ex": "My cousin is my best friend.", "ex_ar": "ابن خالتي أعز أصحابي.", "rel": "uncle · aunt", "use": "cousin للمذكر والمؤنث، والجمع cousins."},
+  {"w": "child", "ipa": "/tʃaɪld/", "ar": "طفل", "pron": "تشايلد", "pos": "noun", "ex": "They have two children.", "ex_ar": "عندهم طفلين.", "rel": "children (الجمع) · kid (طفل، عادية)", "use": "الجمع الشاذ: children. kid أسهل وأكثر شيوعا في الكلام."},
+  {"w": "married", "ipa": "/ˈmærid/", "ar": "متجوز", "pron": "ماريد", "pos": "adjective", "ex": "My sister is married.", "ex_ar": "أختي متجوزة.", "rel": "marry (يتجوز) · single (أعزب) · husband · wife", "use": "be married = متجوز، و get married = يتجوز (الفرح نفسه)."}
+ ],
+ "grammar": {
+  "title": "Possessive 's: my father's name",
+  "ar": "عشان تقول إن حاجة بتاعة شخص، بنحط 's على اسم الشخص: my father's car = عربية بابا، Sara's brother = أخو سارة. ولو الاسم جمع بينتهي بـ s، بنحط الفاصلة لوحدها: my parents' house = بيت والديّا. الترتيب مهم: اللي بيملك بييجي الأول + 's + الحاجة: Omar's phone، مش the phone Omar's. وضمائر الملكية (my, your, his, her) بتغني عن 's: my father's name = his name.",
+  "examples": [
+   ["My father's name is Ahmed.", "اسم بابا أحمد."],
+   ["Sara's brother is a doctor.", "أخو سارة دكتور."],
+   ["My parents' house is in Giza.", "بيت والديّا في الجيزة."],
+   ["What's your sister's name?", "اسم أختك إيه؟"],
+   ["My cousin's wife is from Sudan.", "مرات ابن خالتي من السودان."]
+  ],
+  "mistakes": [
+   ["the name my father", "my father's name", "المالك بييجي الأول وبعده 's."],
+   ["my fathers name", "my father's name", "لازم الفاصلة العليا والـ s."],
+   ["Sara brother", "Sara's brother", "من غير 's الجملة بتتلخبط."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Is this a photo of your family?", "ar": "دي صورة عيلتك؟"},
+  {"spk": "B", "text": "Yes. This is my father and this is my mother.", "ar": "أيوه. ده بابا ودي ماما."},
+  {"spk": "A", "text": "And who is the young man next to your mother?", "ar": "ومين الشاب اللي جنب ماما؟"},
+  {"spk": "B", "text": "That's my brother, Ali. He's twenty-five.", "ar": "ده أخويا علي. عنده خمسة وعشرين."},
+  {"spk": "A", "text": "Is he married?", "ar": "هو متجوز؟"},
+  {"spk": "B", "text": "Yes, his wife is a teacher. They have one child.", "ar": "أيوه، مراته مدرسة. عندهم طفل واحد."},
+  {"spk": "A", "text": "And your sister?", "ar": "وأختك؟"},
+  {"spk": "B", "text": "She's not married. She lives with my parents in Tanta.", "ar": "هي مش متجوزة. ساكنة مع والديّا في طنطا."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "My mother's brother is my ___.", "options": ["uncle", "aunt", "cousin", "brother"], "answer": 0, "why": "أخ الأم = خال = uncle."},
+  {"type": "mcq", "q": "My father's father is my ___.", "options": ["grandmother", "grandfather", "uncle", "son"], "answer": 1, "why": "أب الأب = جد = grandfather."},
+  {"type": "mcq", "q": "This is ___ car.", "options": ["my father", "my father's", "my fathers", "father my"], "answer": 1, "why": "الملكية: my father's car."},
+  {"type": "tf", "q": "'Children' is the plural of 'child'.", "answer": true, "why": "الجمع الشاذ: child → children."},
+  {"type": "fill", "q": "My sister is ___ (متجوزة).", "answers": ["married"], "why": "be married = متجوز."},
+  {"type": "fill", "q": "Sara ___ brother is a doctor.", "answers": ["'s", "’s"], "why": "Sara's brother."},
+  {"type": "order", "words": ["name", "father's", "My", "is", "Ahmed"], "answer": "My father's name is Ahmed", "hint": "اسم بابا أحمد"},
+  {"type": "order", "words": ["two", "have", "They", "children"], "answer": "They have two children", "hint": "عندهم طفلين"},
+  {"type": "translate", "dir": "ar2t", "prompt": "أخويا متجوز وعنده طفل", "answers": ["My brother is married and he has a child", "My brother is married and has a child"], "why": "is married + has a child."},
+  {"type": "translate", "dir": "t2ar", "prompt": "My parents live in Giza.", "answers": ["والديّا ساكنين في الجيزة", "والديا ساكنين في الجيزة", "أبوي وأمي ساكنين في الجيزة"], "why": "My parents live in Giza."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "My aunt's son is my ___.", "options": ["brother", "cousin", "uncle", "nephew"], "answer": 1, "why": "ابن العمة أو الخالة = cousin."},
+  {"type": "mcq", "q": "Choose the correct sentence.", "options": ["My sister's name is Hana.", "My sister name's is Hana.", "My sisters name is Hana.", "The name my sister is Hana."], "answer": 0, "why": "المالك + 's + الاسم."},
+  {"type": "mcq", "q": "His ___ is a doctor.", "options": ["wife", "wives", "wifes", "wifies"], "answer": 0, "why": "مفرد: wife. والجمع wives."},
+  {"type": "order", "words": ["is", "mother", "My", "a", "teacher"], "answer": "My mother is a teacher", "hint": "أمي مدرسة"},
+  {"type": "order", "words": ["family", "big", "My", "is"], "answer": "My family is big", "hint": "عيلتي كبيرة"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

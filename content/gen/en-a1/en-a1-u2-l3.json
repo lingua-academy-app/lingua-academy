@@ -1,0 +1,76 @@
+{
+ "id": "en-a1-u2-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 2,
+ "unit_title": "Numbers and Age",
+ "order": 3,
+ "title": "Telling the time",
+ "goal": "Ask and tell the time, and say when things start and finish.",
+ "explain_ar": "عشان تسأل عن الوقت: What time is it? أو What's the time? والرد بيبدأ بـ It's: It's seven o'clock. الساعة الكاملة بنقول فيها o'clock. ونص الساعة half past seven = 7:30. وربع الساعة quarter past seven = 7:15، و quarter to eight = 7:45 (ربع قبل التمانية). ولما تقول حاجة بتحصل في وقت معين بنستخدم at: The class starts at nine. وفي الصبح بنقول in the morning، وبالليل at night. خد بالك: الساعة 12 بالليل midnight، و 12 الضهر midday أو noon.",
+ "vocab": [
+  {"w": "time", "ipa": "/taɪm/", "ar": "وقت", "pron": "تايم", "pos": "noun", "ex": "What time is it?", "ex_ar": "الساعة كام؟", "rel": "hour (ساعة كاملة) · clock (ساعة الحيط)", "use": "What time...? للسؤال عن الوقت. و on time = في الميعاد، in time = قبل الميعاد."},
+  {"w": "clock", "ipa": "/klɒk/", "ar": "ساعة (حيط أو منبه)", "pron": "كلوك", "pos": "noun", "ex": "The clock in the kitchen is fast.", "ex_ar": "الساعة اللي في المطبخ مقدمة.", "rel": "watch (ساعة يد) · o'clock", "use": "clock للحائط والمنبه، و watch لساعة اليد."},
+  {"w": "hour", "ipa": "/ˈaʊə/", "ar": "ساعة (مدة)", "pron": "آور", "pos": "noun", "ex": "The lesson is one hour.", "ex_ar": "الدرس ساعة واحدة.", "rel": "minute (دقيقة) · o'clock (الساعة في الوقت)", "use": "hour مدة زمنية، و o'clock للساعة في التوقيت. الـ h مش منطوقة."},
+  {"w": "minute", "ipa": "/ˈmɪnɪt/", "ar": "دقيقة", "pron": "مينيت", "pos": "noun", "ex": "Wait five minutes, please.", "ex_ar": "استنى خمس دقايق من فضلك.", "rel": "hour · second (ثانية)", "use": "بنقول five minutes، والجمع minutes. Just a minute = لحظة."},
+  {"w": "o'clock", "ipa": "/əˈklɒk/", "ar": "الساعة (بالظبط)", "pron": "أوكلوك", "pos": "adverb", "ex": "It's eight o'clock.", "ex_ar": "الساعة تمانية بالظبط.", "rel": "hour · clock", "use": "بتتحط بس مع الساعة الكاملة: seven o'clock، مش seven fifteen o'clock."},
+  {"w": "half", "ipa": "/hɑːf/", "ar": "نص", "pron": "هاف", "pos": "noun", "ex": "It's half past six.", "ex_ar": "الساعة ستة ونص.", "rel": "quarter (ربع) · whole (كامل)", "use": "half past + الساعة = والنص. في أمريكا ممكن يقولوا six thirty."},
+  {"w": "quarter", "ipa": "/ˈkwɔːtə/", "ar": "ربع", "pron": "كوارتر", "pos": "noun", "ex": "It's a quarter past nine.", "ex_ar": "الساعة تسعة وربع.", "rel": "half · past · to", "use": "quarter past = وربع، quarter to = إلا ربع."},
+  {"w": "past", "ipa": "/pɑːst/", "ar": "بعد / و(دقايق)", "pron": "باست", "pos": "preposition", "ex": "It's ten past three.", "ex_ar": "الساعة تلاتة وعشر دقايق.", "rel": "to (إلا) · after", "use": "past للساعة اللي عدت: ten past three. أما to فمعناها إلا."},
+  {"w": "morning", "ipa": "/ˈmɔːnɪŋ/", "ar": "الصبح", "pron": "مورنينج", "pos": "noun", "ex": "I study in the morning.", "ex_ar": "بدرس في الصبح.", "rel": "afternoon · evening · night", "use": "in the morning = في الصبح. Good morning تحية الصبح."},
+  {"w": "afternoon", "ipa": "/ˌɑːftəˈnuːn/", "ar": "بعد الظهر", "pron": "أفترنون", "pos": "noun", "ex": "The class is in the afternoon.", "ex_ar": "الحصة بعد الظهر.", "rel": "morning · evening", "use": "in the afternoon. ومن 12 الضهر لحد المغرب تقريبا."},
+  {"w": "evening", "ipa": "/ˈiːvnɪŋ/", "ar": "المساء", "pron": "إيفنينج", "pos": "noun", "ex": "We watch TV in the evening.", "ex_ar": "بنشوف تلفزيون في المساء.", "rel": "night · afternoon", "use": "in the evening = بعد المغرب لحد وقت النوم."},
+  {"w": "night", "ipa": "/naɪt/", "ar": "الليل", "pron": "نايت", "pos": "noun", "ex": "I sleep eight hours at night.", "ex_ar": "بنام تمن ساعات بالليل.", "rel": "evening · day", "use": "at night (مش in the night). Goodnight قبل النوم."},
+  {"w": "early", "ipa": "/ˈɜːli/", "ar": "مبكر", "pron": "إيرلي", "pos": "adverb", "ex": "I get up early.", "ex_ar": "بصحى بدري.", "rel": "late (عكس) · on time", "use": "early bird = اللي بيصحى بدري. عكسها late."},
+  {"w": "late", "ipa": "/leɪt/", "ar": "متأخر", "pron": "ليت", "pos": "adjective", "ex": "Sorry, I'm late.", "ex_ar": "آسف، أنا متأخر.", "rel": "early (عكس) · on time", "use": "be late = يتأخر. و late at night = في آخر الليل."},
+  {"w": "start", "ipa": "/stɑːt/", "ar": "يبدأ", "pron": "ستارت", "pos": "verb", "ex": "The lesson starts at seven.", "ex_ar": "الدرس بيبدأ الساعة سبعة.", "rel": "begin (مرادف) · finish (عكس)", "use": "starts at + الساعة. و start with = يبدأ بـ."},
+  {"w": "finish", "ipa": "/ˈfɪnɪʃ/", "ar": "ينتهي / يخلص", "pron": "فينيش", "pos": "verb", "ex": "I finish work at four.", "ex_ar": "بخلص شغل الساعة أربعة.", "rel": "end (مرادف) · start (عكس)", "use": "finish at + الساعة، finish + فعل بـ ing: I finish working."},
+  {"w": "when", "ipa": "/wen/", "ar": "إمتى / لما", "pron": "وين", "pos": "adverb", "ex": "When does the class start?", "ex_ar": "الحصة بتبدأ إمتى؟", "rel": "what time (الساعة كام) · while (بينما)", "use": "When...? للسؤال عن الوقت أو اليوم. What time...? للساعة بس."}
+ ],
+ "grammar": {
+  "title": "Telling the time + at",
+  "ar": "الوقت في الإنجليزي بيتبني على 12 ساعة. السؤال: What time is it? والرد: It's + الوقت. الساعة الكاملة: It's six o'clock. والنص: half past six (6:30). والربع: quarter past six (6:15) و quarter to seven (6:45). وأي دقايق تانية: ten past six (6:10)، twenty to seven (6:40). لو عايز توضح الصبح أو المساء: six o'clock in the morning / seven in the evening، و 12 بالليل midnight. ولما تقول ميعاد حاجة بنستخدم at: at nine o'clock, at half past two. مع الأيام بنستخدم on، ومع الشهور in.",
+  "examples": [
+   ["What time is it? — It's half past eight.", "الساعة كام؟ — تمانية ونص."],
+   ["The class starts at nine o'clock.", "الحصة بتبدأ الساعة تسعة."],
+   ["I have lunch at quarter past two.", "بتغدى الساعة اتنين وربع."],
+   ["We finish at quarter to six.", "بنخلص الساعة ستة إلا ربع."],
+   ["I get up at six in the morning.", "بصحى الساعة ستة الصبح."]
+  ],
+  "mistakes": [
+   ["It's seven fifteen o'clock.", "It's seven fifteen. / It's quarter past seven.", "o'clock للساعة الكاملة بس."],
+   ["The class starts in nine.", "The class starts at nine.", "مع الساعة بنستخدم at، مش in."],
+   ["What time is now?", "What time is it now?", "لازم it: What time is it?"]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Excuse me, what time is it?", "ar": "لو سمحت، الساعة كام؟"},
+  {"spk": "B", "text": "It's quarter past seven.", "ar": "الساعة سبعة وربع."},
+  {"spk": "A", "text": "Thank you. When does the English class start?", "ar": "شكرا. حصة الإنجليزي بتبدأ إمتى؟"},
+  {"spk": "B", "text": "At half past seven. We have ten minutes.", "ar": "الساعة سبعة ونص. عندنا عشر دقايق."},
+  {"spk": "A", "text": "Good. And when does it finish?", "ar": "تمام. وبتخلص إمتى؟"},
+  {"spk": "B", "text": "At nine o'clock. Two hours.", "ar": "الساعة تسعة. ساعتين."},
+  {"spk": "A", "text": "Are you usually early?", "ar": "أنت عادة بتجي بدري؟"},
+  {"spk": "B", "text": "Yes, I'm never late. Let's go in.", "ar": "أيوه، عمري ما بتأخر. يلا ندخل."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "7:30 is ___.", "options": ["half past seven", "quarter past seven", "seven past half", "half to seven"], "answer": 0, "why": "7:30 = half past seven."},
+  {"type": "mcq", "q": "The lesson starts ___ nine o'clock.", "options": ["in", "on", "at", "to"], "answer": 2, "why": "مع الساعة بنستخدم at."},
+  {"type": "mcq", "q": "8:45 is ___.", "options": ["quarter past eight", "quarter to nine", "half past eight", "quarter to eight"], "answer": 1, "why": "8:45 = ربع قبل التسعة = quarter to nine."},
+  {"type": "tf", "q": "We say 'It's five o'clock' for 5:00.", "answer": true, "why": "الساعة الكاملة بتاخد o'clock."},
+  {"type": "fill", "q": "I get up at six ___ the morning.", "answers": ["in"], "why": "in the morning."},
+  {"type": "fill", "q": "The film finishes ___ ten o'clock. (at / in)", "answers": ["at"], "why": "at + الساعة."},
+  {"type": "order", "words": ["time", "What", "it", "is"], "answer": "What time is it", "hint": "الساعة كام؟"},
+  {"type": "order", "words": ["at", "starts", "The", "class", "nine"], "answer": "The class starts at nine", "hint": "الحصة بتبدأ الساعة تسعة"},
+  {"type": "translate", "dir": "ar2t", "prompt": "الساعة تمانية ونص", "answers": ["It is half past eight", "It's half past eight", "it is half past eight"], "why": "It's half past eight."},
+  {"type": "translate", "dir": "t2ar", "prompt": "I finish work at four o'clock.", "answers": ["بخلص شغل الساعة أربعة", "أخلص الشغل الساعة أربعة", "بخلص الشغل الساعة اربعة"], "why": "I finish work at four o'clock."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "What time ___ it?", "options": ["are", "is", "am", "do"], "answer": 1, "why": "It is: What time is it?"},
+  {"type": "mcq", "q": "12:00 at night is ___.", "options": ["midday", "noon", "midnight", "morning"], "answer": 2, "why": "12 بالليل = midnight، و 12 الضهر = midday / noon."},
+  {"type": "mcq", "q": "I sleep ___ night.", "options": ["in", "at", "on", "to"], "answer": 1, "why": "at night، مش in the night."},
+  {"type": "order", "words": ["o'clock", "is", "It", "seven"], "answer": "It is seven o'clock", "hint": "الساعة سبعة"},
+  {"type": "order", "words": ["early", "get", "I", "up"], "answer": "I get up early", "hint": "بصحى بدري"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

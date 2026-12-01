@@ -7,184 +7,390 @@
   "unit_title": "First Contact",
   "order": 1,
   "title": "Greetings and introductions",
-  "goal": "Say hello, ask how someone is, and introduce yourself.",
-  "explain_ar": "في هذا الدرس هتتعلم تقول مرحبا وتعرّف بنفسك. Hello تقال في أي وقت. Good morning للصباح، Good afternoon بعد الظهر، Good evening للمساء. عشان تسأل حد عن حاله تقول How are you? والرد المعتاد I'm fine, thank you. And you? . وعشان تعرّف بنفسك تقول My name is ... أو I'm ... . وعند اللقاء الأول بنقول Nice to meet you.",
+  "goal": "Say hello and goodbye at the right time of day, be polite, and introduce yourself.",
+  "explain_ar": "الدرس ده أول خطوة في الإنجليزي: التحيات والتعريف بالنفس. hello تقال في أي وقت، و hi في الكلام العادي مع الأصحاب. في الصبح good morning، بعد الظهر good afternoon، بعد المغرب good evening، وقبل النوم goodnight. كلمة please بتخلي الطلب مؤدب، و thank you للشكر، و sorry لما تغلط، و excuse me لما تحب تلفت نظر حد أو تسأل سؤال. عشان تعرّف بنفسك: My name is Omar أو I'm Omar، والسؤال What's your name? ولما تقابل حد أول مرة: Nice to meet you.",
   "vocab": [
    {
     "w": "hello",
-    "ar": "مرحبا",
+    "ipa": "/həˈləʊ/",
+    "ar": "مرحبا / أهلا",
     "pron": "هيلو",
     "pos": "interjection",
-    "ex": "Hello, Sara!",
-    "ex_ar": "مرحبا يا سارة!"
+    "ex": "Hello, Sara! How are you?",
+    "ex_ar": "أهلا يا سارة! إزيك؟",
+    "rel": "hi (مرادف، غير رسمي) · goodbye (عكس)",
+    "use": "تقال في أي وقت ومع أي حد. في التليفون بنقول Hello? بمعنى آلو."
+   },
+   {
+    "w": "hi",
+    "ipa": "/haɪ/",
+    "ar": "أهلا (غير رسمي)",
+    "pron": "هاي",
+    "pos": "interjection",
+    "ex": "Hi, Omar. Long time no see!",
+    "ex_ar": "أهلا يا عمر. بقالك فترة!",
+    "rel": "hello (مرادف، أكثر رسمية) · hey (أكثر عادية)",
+    "use": "مع الأصحاب والزمايل. متقولهاش في مقابلة عمل."
    },
    {
     "w": "good morning",
+    "ipa": "/ˌɡʊd ˈmɔːnɪŋ/",
     "ar": "صباح الخير",
     "pron": "جود مورنينج",
     "pos": "phrase",
-    "ex": "Good morning, teacher.",
-    "ex_ar": "صباح الخير يا مدرس."
+    "ex": "Good morning, Mr Ali.",
+    "ex_ar": "صباح الخير يا أستاذ علي.",
+    "rel": "morning (الصبح) · good afternoon (بعد الظهر)",
+    "use": "من الصبح لحد الظهر تقريبا، ومع المدرسين والمديرين."
+   },
+   {
+    "w": "good afternoon",
+    "ipa": "/ˌɡʊd ɑːftəˈnuːn/",
+    "ar": "تحية بعد الظهر",
+    "pron": "جود أفترنون",
+    "pos": "phrase",
+    "ex": "Good afternoon. Can I help you?",
+    "ex_ar": "مساء الخير. أقدر أساعدك؟",
+    "rel": "afternoon (بعد الظهر) · good morning · good evening",
+    "use": "بعد الظهر في الأماكن الرسمية والمحلات."
    },
    {
     "w": "good evening",
+    "ipa": "/ˌɡʊd ˈiːvnɪŋ/",
     "ar": "مساء الخير",
     "pron": "جود إيفنينج",
     "pos": "phrase",
     "ex": "Good evening, everyone.",
-    "ex_ar": "مساء الخير للجميع."
+    "ex_ar": "مساء الخير للجميع.",
+    "rel": "evening (المساء) · goodnight (قبل النوم)",
+    "use": "بعد المغرب لما تقابل حد. مش معناها تصبح على خير."
+   },
+   {
+    "w": "goodnight",
+    "ipa": "/ˌɡʊdˈnaɪt/",
+    "ar": "تصبح على خير",
+    "pron": "جود نايت",
+    "pos": "interjection",
+    "ex": "Goodnight, sleep well.",
+    "ex_ar": "تصبح على خير، نوم هادي.",
+    "rel": "good evening (مساء الخير) · sleep (ينام)",
+    "use": "بتقال بس لما حد بيمشي ينام أو قبل ما تقفل التليفون بالليل."
    },
    {
     "w": "goodbye",
+    "ipa": "/ˌɡʊdˈbaɪ/",
     "ar": "مع السلامة",
     "pron": "جود باي",
     "pos": "interjection",
     "ex": "Goodbye, see you tomorrow.",
-    "ex_ar": "مع السلامة، أشوفك بكرة."
+    "ex_ar": "مع السلامة، أشوفك بكرة.",
+    "rel": "bye (مرادف، غير رسمي) · hello (عكس)",
+    "use": "في أي وقت لما تسيب مكان. في الشغل بنقول Goodbye أو Have a nice day."
    },
    {
     "w": "please",
+    "ipa": "/pliːz/",
     "ar": "من فضلك",
     "pron": "بليز",
     "pos": "adverb",
     "ex": "A coffee, please.",
-    "ex_ar": "قهوة من فضلك."
+    "ex_ar": "قهوة من فضلك.",
+    "rel": "thank you (الشكر) · sorry (الأسف)",
+    "use": "بتتحط في آخر الطلب أو أوله: Please sit down. / Water, please. من غيرها الطلب يبقى أمر."
    },
    {
     "w": "thank you",
+    "ipa": "/ˈθæŋk juː/",
     "ar": "شكرا لك",
     "pron": "ثانك يو",
     "pos": "phrase",
-    "ex": "Thank you very much.",
-    "ex_ar": "شكرا جزيلا."
+    "ex": "Thank you very much for your help.",
+    "ex_ar": "شكرا جزيلا على مساعدتك.",
+    "rel": "thanks (مرادف، أخف) · please (الطلب المؤدب)",
+    "use": "بعد أي حاجة حد يعملها لك. الرد: You're welcome أو Not at all."
+   },
+   {
+    "w": "sorry",
+    "ipa": "/ˈsɒri/",
+    "ar": "آسف",
+    "pron": "سوري",
+    "pos": "adjective",
+    "ex": "Sorry, I'm late.",
+    "ex_ar": "آسف، اتأخرت.",
+    "rel": "excuse me (لو سمحت) · apologies (اعتذار رسمي)",
+    "use": "لما تغلط أو تتأخر. كمان لما مش تسمع: Sorry?"
+   },
+   {
+    "w": "excuse me",
+    "ipa": "/ɪkˈskjuːz miː/",
+    "ar": "لو سمحت",
+    "pron": "إكسكيوز مي",
+    "pos": "phrase",
+    "ex": "Excuse me, where is the bank?",
+    "ex_ar": "لو سمحت، فين البنك؟",
+    "rel": "sorry (آسف) · pardon (لو سمحت، أكثر رسمية)",
+    "use": "قبل ما تسأل غريب أو تعدي من حد أو تقاطع كلام."
    },
    {
     "w": "name",
+    "ipa": "/neɪm/",
     "ar": "اسم",
     "pron": "نيم",
     "pos": "noun",
     "ex": "My name is Omar.",
-    "ex_ar": "اسمي عمر."
+    "ex_ar": "اسمي عمر.",
+    "rel": "first name (الاسم الأول) · surname (اسم العيلة)",
+    "use": "في التعريف: My name is... / What's your name? وممكن First name or last name?"
    },
    {
     "w": "nice to meet you",
+    "ipa": "/ˌnaɪs tə ˈmiːt juː/",
     "ar": "تشرفت بمعرفتك",
     "pron": "نايس تو ميت يو",
     "pos": "phrase",
     "ex": "Nice to meet you, Anna.",
-    "ex_ar": "تشرفت بمعرفتك يا آنا."
+    "ex_ar": "تشرفت بمعرفتك يا آنا.",
+    "rel": "meet (يقابل) · pleased to meet you (أكثر رسمية)",
+    "use": "أول مرة تقابل حد. الرد: Nice to meet you too."
+   },
+   {
+    "w": "How are you?",
+    "ipa": "/ˌhaʊ ə ˈjuː/",
+    "ar": "إزيك؟",
+    "pron": "هاو آر يو",
+    "pos": "phrase",
+    "ex": "Hi, Omar. How are you?",
+    "ex_ar": "أهلا يا عمر. إزيك؟",
+    "rel": "How are you doing? (أكثر عادية) · I'm fine (الرد)",
+    "use": "سؤال مجاملة، مش سؤال دكتور. الرد المعتاد: I'm fine, thanks. And you?"
+   },
+   {
+    "w": "fine",
+    "ipa": "/faɪn/",
+    "ar": "بخير",
+    "pron": "فاين",
+    "pos": "adjective",
+    "ex": "I'm fine, thank you.",
+    "ex_ar": "بخير، شكرا.",
+    "rel": "good (مرادف) · OK (أخف) · bad (عكس)",
+    "use": "رد قصير ومؤدب. لو تعبان قول Not great, thanks. لو مبسوط قول I'm great!"
+   },
+   {
+    "w": "welcome",
+    "ipa": "/ˈwelkəm/",
+    "ar": "أهلا وسهلا",
+    "pron": "ويلكام",
+    "pos": "interjection",
+    "ex": "Welcome to Cairo!",
+    "ex_ar": "أهلا بيك في القاهرة!",
+    "rel": "You're welcome (العفو) · welcome (يرحب)",
+    "use": "لما حد يوصل مكان. You're welcome معناها العفو، رد على الشكر."
+   },
+   {
+    "w": "see you later",
+    "ipa": "/ˌsiː jə ˈleɪtə/",
+    "ar": "أشوفك بعدين",
+    "pron": "سي يو ليتر",
+    "pos": "phrase",
+    "ex": "I have to go. See you later!",
+    "ex_ar": "لازم أمشي. أشوفك بعدين!",
+    "rel": "goodbye (مرادف) · see you tomorrow (أشوفك بكرة)",
+    "use": "وداع بين صحاب هيتقابلوا تاني قريب. بتتقال سريع: seeya."
    }
   ],
   "grammar": {
-   "title": "My name is... / I'm...",
-   "ar": "نستخدم My name is + الاسم عشان نقول اسمنا بشكل رسمي شوية، و I'm + الاسم في الكلام العادي. I'm هي اختصار I am. نستخدم الشكلين مع أي اسم.",
+   "title": "My name is... / I'm... / What's your name?",
+   "ar": "عشان تقول اسمك فيه شكلين: My name is + الاسم (واضح ومباشر) أو I'm + الاسم (أسرع وأكثر شيوعا في الكلام). I'm هي اختصار I am، و my معناها بتاعي. السؤال: What's your name? و What's = What is، و your معناها بتاعك. الرد ممكن يكون كامل: My name is Sara. أو قصير: Sara. ولما حد يعرّف نفسه لك ترد Nice to meet you، ولو هو قالها لك ترد Nice to meet you too. لاحظ إن الإنجليزي مابيحطش أداة قبل الاسم: مابنقولش I am the Omar.",
    "examples": [
     [
      "My name is Omar.",
      "اسمي عمر."
     ],
     [
-     "I'm Omar.",
-     "أنا عمر."
+     "I'm Sara, nice to meet you.",
+     "أنا سارة، تشرفت بمعرفتك."
     ],
     [
      "What's your name?",
      "ما اسمك؟"
+    ],
+    [
+     "What's your name? — I'm Ahmed.",
+     "ما اسمك؟ — أنا أحمد."
+    ],
+    [
+     "Nice to meet you too.",
+     "وأنا كمان تشرفت بمعرفتك."
+    ],
+    [
+     "How are you? — I'm fine, thanks. And you?",
+     "إزيك؟ — بخير، شكرا. وأنت؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "I am name Omar.",
+     "My name is Omar.",
+     "مابنقولش I am name. الاسم بيتقال بـ My name is أو I'm + الاسم بس."
+    ],
+    [
+     "What your name?",
+     "What's your name?",
+     "لازم فعل في السؤال: What's = What is."
+    ],
+    [
+     "Nice to meet you. — Me too.",
+     "Nice to meet you. — Nice to meet you too.",
+     "Me too بتستخدم في حاجات تانية (I like coffee. — Me too). الرد هنا Nice to meet you too."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Hello! My name is Sara. What's your name?",
-    "ar": "مرحبا! اسمي سارة. ما اسمك؟"
+    "text": "Good morning! I'm Sara. What's your name?",
+    "ar": "صباح الخير! أنا سارة. ما اسمك؟"
    },
    {
     "spk": "B",
-    "text": "Hi, Sara. I'm Omar. Nice to meet you.",
-    "ar": "أهلا يا سارة. أنا عمر. تشرفت بمعرفتك."
+    "text": "Good morning, Sara. My name is Omar.",
+    "ar": "صباح الخير يا سارة. اسمي عمر."
    },
    {
     "spk": "A",
-    "text": "Nice to meet you too. How are you?",
-    "ar": "وأنا كمان. كيف حالك؟"
+    "text": "Nice to meet you, Omar.",
+    "ar": "تشرفت بمعرفتك يا عمر."
    },
    {
     "spk": "B",
+    "text": "Nice to meet you too. How are you?",
+    "ar": "وأنا كمان تشرفت بمعرفتك. إزيك؟"
+   },
+   {
+    "spk": "A",
     "text": "I'm fine, thank you. And you?",
     "ar": "بخير، شكرا. وأنت؟"
+   },
+   {
+    "spk": "B",
+    "text": "I'm fine too, thanks.",
+    "ar": "أنا كمان بخير، شكرا."
+   },
+   {
+    "spk": "A",
+    "text": "Excuse me, I have a class now. See you later!",
+    "ar": "لو سمحت، عندي حصة دلوقتي. أشوفك بعدين!"
+   },
+   {
+    "spk": "B",
+    "text": "See you later, Sara. Goodbye!",
+    "ar": "أشوفك بعدين يا سارة. مع السلامة!"
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "What do you say in the morning?",
+    "q": "You meet your teacher at 9 in the morning. What do you say?",
     "options": [
-     "Good evening",
+     "Goodnight",
      "Good morning",
-     "Goodbye",
-     "Please"
+     "Good evening",
+     "See you later"
     ],
     "answer": 1,
-    "why": "Good morning تقال في الصباح."
+    "why": "من الصبح للظهر بنقول Good morning، ومع المدرس بالذات."
    },
    {
     "type": "mcq",
-    "q": "ما معنى: Nice to meet you",
+    "q": "ما معنى: Excuse me",
     "options": [
+     "آسف جدا",
+     "لو سمحت",
      "مع السلامة",
-     "من فضلك",
-     "تشرفت بمعرفتك",
-     "صباح الخير"
+     "تشرفت بمعرفتك"
     ],
-    "answer": 2,
-    "why": "تقال عند اللقاء الأول بشخص."
+    "answer": 1,
+    "why": "Excuse me = لو سمحت، بتقال قبل السؤال أو لفت النظر."
+   },
+   {
+    "type": "mcq",
+    "q": "Someone says: Nice to meet you. What is the best answer?",
+    "options": [
+     "Me too",
+     "Nice to meet you too",
+     "You're welcome",
+     "I'm fine"
+    ],
+    "answer": 1,
+    "why": "الرد المباشر: Nice to meet you too."
    },
    {
     "type": "tf",
-    "q": "\"I'm\" means \"I am\".",
-    "answer": true,
-    "why": "I'm اختصار I am."
+    "q": "We say goodnight when we meet a friend in the afternoon.",
+    "answer": false,
+    "why": "goodnight قبل النوم بس. بعد الظهر بنقول good afternoon."
    },
    {
     "type": "fill",
-    "q": "My ___ is Omar.",
+    "q": "A: ___ is your name? B: My name is Huda.",
     "answers": [
-     "name"
+     "What",
+     "what"
     ],
-    "why": "My name is... لتقول اسمك."
+    "why": "السؤال عن الاسم يبدأ بـ What: What is your name?"
+   },
+   {
+    "type": "fill",
+    "q": "Thank you very much. — You're ___.",
+    "answers": [
+     "welcome"
+    ],
+    "why": "الرد على الشكر: You're welcome = العفو."
    },
    {
     "type": "order",
     "words": [
-     "My",
      "name",
      "is",
-     "Sara"
+     "My",
+     "Omar"
     ],
-    "answer": "My name is Sara",
-    "hint": "اسمي سارة"
+    "answer": "My name is Omar",
+    "hint": "اسمي عمر"
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "meet",
+     "Nice",
+     "you"
+    ],
+    "answer": "Nice to meet you",
+    "hint": "تشرفت بمعرفتك"
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "شكرا لك",
+    "prompt": "صباح الخير يا سارة",
     "answers": [
-     "thank you",
-     "thanks"
+     "Good morning, Sara",
+     "Good morning Sara",
+     "good morning, sara"
     ],
-    "why": "Thank you."
+    "why": "Good morning + الاسم."
    },
    {
     "type": "translate",
     "dir": "t2ar",
-    "prompt": "goodbye",
+    "prompt": "I'm fine, thank you.",
     "answers": [
-     "مع السلامة",
-     "وداعا",
-     "الوداع"
+     "بخير شكرا",
+     "أنا بخير شكرا",
+     "بخير، شكرا",
+     "انا بخير شكرا"
     ],
-    "why": "goodbye = مع السلامة."
+    "why": "I'm fine, thank you = بخير، شكرا."
    }
   ],
   "quiz": [
@@ -198,32 +404,62 @@
      "Goodbye."
     ],
     "answer": 1,
-    "why": "I'm + الاسم للتعريف بنفسك."
+    "why": "I'm + الاسم = التعريف بالنفس."
    },
    {
     "type": "mcq",
-    "q": "Answer: How are you?",
+    "q": "You leave a shop in the evening. What do you say?",
     "options": [
-     "My name is Sara.",
-     "I'm fine, thank you.",
-     "Good morning.",
-     "Please."
+     "Good morning",
+     "Goodnight",
+     "Goodbye, thank you",
+     "Welcome"
+    ],
+    "answer": 2,
+    "why": "لما تمشي من مكان: Goodbye، وممكن تضيف thank you."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the polite request.",
+    "options": [
+     "Water!",
+     "Water, please.",
+     "Give water.",
+     "I water."
     ],
     "answer": 1,
-    "why": "الرد الطبيعي على How are you؟ هو I'm fine, thank you."
+    "why": "please بتخلي الطلب مؤدب."
    },
    {
     "type": "order",
     "words": [
-     "Nice",
-     "to",
-     "meet",
+     "are",
+     "How",
      "you"
     ],
-    "answer": "Nice to meet you",
-    "hint": "تشرفت بمعرفتك"
+    "answer": "How are you?",
+    "hint": "إزيك؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "to",
+     "Nice",
+     "meet",
+     "too"
+    ],
+    "answer": "Nice to meet you too",
+    "hint": "وأنا كمان تشرفت بمعرفتك"
    }
-  ]
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u1-l2",
@@ -233,192 +469,1103 @@
   "unit_title": "First Contact",
   "order": 2,
   "title": "To be: am, is, are",
-  "goal": "Use the verb 'to be' with I, you, he, she, we, they.",
-  "explain_ar": "الفعل to be معناه يكون، وهو أهم فعل في الإنجليزية. في العربية بنقول (أنا طالب) من غير فعل، لكن في الإنجليزية لازم نحط am أو is أو are. I مع am. he وshe وit مع is. you وwe وthey مع are. مثال: I am a student. She is a teacher. They are friends. للنفي نضيف not بعد الفعل: He is not (isn't) here. وللسؤال نقدّم الفعل: Are you a student؟",
+  "goal": "Use am, is and are to say who you are, where you are from, and to ask simple questions.",
+  "explain_ar": "فعل be هو أهم فعل في الإنجليزي، ومعناه (يكون) وبنستخدمه في التعريف والوصف. مع I بنقول am: I am Omar. مع he / she / it بنقول is: She is Sara. مع you / we / they بنقول are: They are students. في الكلام بنختصر: I'm, he's, she's, it's, you're, we're, they're. النفي بنحط not بعد الفعل: I'm not late, he isn't here. والسؤال بنقدّم الفعل: Are you from Egypt? الرد القصير: Yes, I am أو No, I'm not.",
   "vocab": [
    {
-    "w": "student",
-    "ar": "طالب",
-    "pron": "ستيودنت",
-    "pos": "noun",
+    "w": "be",
+    "ipa": "/biː/",
+    "ar": "يكون",
+    "pron": "بي",
+    "pos": "verb",
+    "ex": "I want to be a teacher.",
+    "ex_ar": "عايز أبقى مدرس.",
+    "rel": "am · is · are (تصريفاته) · was · were (الماضي)",
+    "use": "أصل الفعل اللي بيتصرف: am / is / are في الحاضر."
+   },
+   {
+    "w": "am",
+    "ipa": "/æm/",
+    "ar": "أكون (مع I)",
+    "pron": "أم",
+    "pos": "verb",
     "ex": "I am a student.",
-    "ex_ar": "أنا طالب."
+    "ex_ar": "أنا طالب.",
+    "rel": "I'm (اختصار) · is · are",
+    "use": "مع I بس. في الكلام بتتقال خفيفة: I'm."
    },
    {
-    "w": "teacher",
-    "ar": "مدرس",
-    "pron": "تيتشر",
-    "pos": "noun",
-    "ex": "She is a teacher.",
-    "ex_ar": "هي مدرسة."
+    "w": "is",
+    "ipa": "/ɪz/",
+    "ar": "يكون (مع he / she / it)",
+    "pron": "إز",
+    "pos": "verb",
+    "ex": "He is from Cairo.",
+    "ex_ar": "هو من القاهرة.",
+    "rel": "he's · she's · it's",
+    "use": "مع مفرد غايب: he, she, it, أو اسم واحد زي Omar."
    },
    {
-    "w": "friend",
-    "ar": "صديق",
-    "pron": "فرِند",
-    "pos": "noun",
-    "ex": "He is my friend.",
-    "ex_ar": "هو صديقي."
+    "w": "are",
+    "ipa": "/ɑː/",
+    "ar": "تكون (مع you / we / they)",
+    "pron": "آر",
+    "pos": "verb",
+    "ex": "They are my friends.",
+    "ex_ar": "دول أصحابي.",
+    "rel": "you're · we're · they're",
+    "use": "مع you, we, they والجمع: The students are here."
    },
    {
-    "w": "doctor",
-    "ar": "طبيب",
-    "pron": "دوكتر",
-    "pos": "noun",
-    "ex": "My father is a doctor.",
-    "ex_ar": "أبي طبيب."
+    "w": "I",
+    "ipa": "/aɪ/",
+    "ar": "أنا",
+    "pron": "آي",
+    "pos": "pronoun",
+    "ex": "I am from Egypt.",
+    "ex_ar": "أنا من مصر.",
+    "rel": "me (ضمير المفعول) · my (بتاعي)",
+    "use": "دايما بحرف كبير I في أي مكان في الجملة، حتى في النص."
    },
    {
-    "w": "happy",
-    "ar": "سعيد",
-    "pron": "هابي",
-    "pos": "adjective",
-    "ex": "We are happy.",
-    "ex_ar": "نحن سعداء."
+    "w": "you",
+    "ipa": "/juː/",
+    "ar": "أنت / أنتم",
+    "pron": "يو",
+    "pos": "pronoun",
+    "ex": "You are welcome.",
+    "ex_ar": "أهلا بيك.",
+    "rel": "your (بتاعك)",
+    "use": "للمفرد والجمع، رسمي وعادي. الجمع أحيانا you guys في الكلام."
    },
    {
-    "w": "tired",
-    "ar": "متعب",
-    "pron": "تايرد",
-    "pos": "adjective",
-    "ex": "I am tired today.",
-    "ex_ar": "أنا متعب اليوم."
+    "w": "he",
+    "ipa": "/hiː/",
+    "ar": "هو",
+    "pron": "هي",
+    "pos": "pronoun",
+    "ex": "He is my teacher.",
+    "ex_ar": "هو مدرسي.",
+    "rel": "his (بتاعه) · him (ضمير المفعول)",
+    "use": "لراجل أو ولد. في الكلام بتتقال خفيفة زي هي بالعربي."
    },
    {
-    "w": "here",
-    "ar": "هنا",
-    "pron": "هير",
+    "w": "she",
+    "ipa": "/ʃiː/",
+    "ar": "هي",
+    "pron": "شي",
+    "pos": "pronoun",
+    "ex": "She is from Alexandria.",
+    "ex_ar": "هي من الإسكندرية.",
+    "rel": "her (بتاعها) · hers",
+    "use": "لبنت أو ست. نفس كلمة she للبنت والست."
+   },
+   {
+    "w": "it",
+    "ipa": "/ɪt/",
+    "ar": "هو / هي (لغير العاقل)",
+    "pron": "إت",
+    "pos": "pronoun",
+    "ex": "It is a new phone.",
+    "ex_ar": "ده موبايل جديد.",
+    "rel": "its (بتاعه، لغير العاقل)",
+    "use": "للحاجات والحيوانات والمكان والجو: It's cold."
+   },
+   {
+    "w": "we",
+    "ipa": "/wiː/",
+    "ar": "احنا",
+    "pron": "وي",
+    "pos": "pronoun",
+    "ex": "We are students here.",
+    "ex_ar": "احنا طلبة هنا.",
+    "rel": "us (ضمير المفعول) · our (بتاعنا)",
+    "use": "أنا + حد تاني. لو تقصد نفسك بس قول I."
+   },
+   {
+    "w": "they",
+    "ipa": "/ðeɪ/",
+    "ar": "هم",
+    "pron": "ذَي",
+    "pos": "pronoun",
+    "ex": "They are from Germany.",
+    "ex_ar": "هم من ألمانيا.",
+    "rel": "them · their (بتاعهم)",
+    "use": "لجمع الغايبين، أو لحد واحد من غير ما تقول جنسه: They are a new student."
+   },
+   {
+    "w": "yes",
+    "ipa": "/jes/",
+    "ar": "أيوه",
+    "pron": "يس",
     "pos": "adverb",
-    "ex": "They are here.",
-    "ex_ar": "هم هنا."
+    "ex": "Are you a student? — Yes, I am.",
+    "ex_ar": "أنت طالب؟ — أيوه.",
+    "rel": "yeah (عادية) · no (عكس)",
+    "use": "في الرد القصير بنكرر الفعل: Yes, I am. مش Yes, I'm."
+   },
+   {
+    "w": "no",
+    "ipa": "/nəʊ/",
+    "ar": "لا",
+    "pron": "نو",
+    "pos": "adverb",
+    "ex": "Is she a doctor? — No, she isn't.",
+    "ex_ar": "هي دكتورة؟ — لا.",
+    "rel": "not (نفي) · yes (عكس)",
+    "use": "الرد القصير: No, I'm not. وممكن No thanks في الطلبات."
+   },
+   {
+    "w": "not",
+    "ipa": "/nɒt/",
+    "ar": "مش / ليس",
+    "pron": "نوت",
+    "pos": "adverb",
+    "ex": "I am not from Cairo.",
+    "ex_ar": "أنا مش من القاهرة.",
+    "rel": "isn't · aren't (اختصارات النفي)",
+    "use": "بتيجي بعد الفعل مباشرة: am not, is not, are not. الاختصار: isn't / aren't."
    },
    {
     "w": "from",
-    "ar": "من (بلد)",
+    "ipa": "/frɒm/",
+    "ar": "من",
     "pron": "فروم",
     "pos": "preposition",
     "ex": "I am from Egypt.",
-    "ex_ar": "أنا من مصر."
+    "ex_ar": "أنا من مصر.",
+    "rel": "in (في) · to (إلى)",
+    "use": "للأصل والجنسية والمكان اللي جيت منه: from Egypt, from school."
+   },
+   {
+    "w": "country",
+    "ipa": "/ˈkʌntri/",
+    "ar": "بلد",
+    "pron": "كانتري",
+    "pos": "noun",
+    "ex": "Egypt is a big country.",
+    "ex_ar": "مصر بلد كبيرة.",
+    "rel": "city (مدينة) · national (قومي) · nationality (جنسية)",
+    "use": "السؤال: Which country are you from? والجمع countries."
+   },
+   {
+    "w": "student",
+    "ipa": "/ˈstjuːdnt/",
+    "ar": "طالب",
+    "pron": "ستيودنت",
+    "pos": "noun",
+    "ex": "I am a student at Cairo University.",
+    "ex_ar": "أنا طالب في جامعة القاهرة.",
+    "rel": "study (يدرس) · teacher (عكس) · pupil (تلميذ صغير)",
+    "use": "في أمريكا بينطقوها /ˈstuːdnt/. بنقول a student، لأن student مفرد معدود."
    }
   ],
   "grammar": {
-   "title": "am / is / are",
-   "ar": "I am، you are، he is، she is، it is، we are، they are. الاختصارات: I'm, you're, he's, she's, it's, we're, they're. السؤال: Am I? Are you? Is he? والنفي: I am not، he isn't، they aren't. استخدم is مع المفرد الغائب، وare مع الجمع ومع you.",
+   "title": "am / is / are: statement, negative, question",
+   "ar": "فعل be ليه ثلاث تصريفات في الحاضر: am مع I، is مع he/she/it والمفرد، are مع you/we/they والجمع. الجملة: فاعل + فعل + باقي الجملة. I am a student. النفي: بنحط not بعد الفعل: He is not here، والاختصار he isn't / they aren't، لكن مع I الاختصار I'm not (مفيش amn't). السؤال: بنقدّم الفعل قبل الفاعل: Are you from Egypt? Is she a teacher? والرد القصير بيرجع الضمير + الفعل: Yes, I am / No, I'm not. ملاحظة مهمة: في الرد الموجب مابنختصرش: Yes, I am، مش Yes, I'm.",
    "examples": [
     [
      "I am from Egypt.",
      "أنا من مصر."
     ],
     [
-     "She is a doctor.",
-     "هي طبيبة."
+     "She is a teacher.",
+     "هي مدرسة."
     ],
     [
-     "Are you tired?",
-     "هل أنت متعب؟"
+     "They are not students.",
+     "هم مش طلبة."
     ],
     [
-     "They aren't here.",
-     "هم ليسوا هنا."
+     "Are you from Cairo? — Yes, I am.",
+     "أنت من القاهرة؟ — أيوه."
+    ],
+    [
+     "Is he your friend? — No, he isn't.",
+     "هو صاحبك؟ — لا، مش صاحبي."
+    ],
+    [
+     "We're in the same class.",
+     "احنا في نفس الفصل."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I from Egypt.",
+     "I am from Egypt.",
+     "الإنجليزي لازم فيه فعل: مفيش جملة من غير فعل. العربي بيستغنى عن يكون والإنجليزي لأ."
+    ],
+    [
+     "He are a student.",
+     "He is a student.",
+     "he بياخد is، و are للجمع و you."
+    ],
+    [
+     "Yes, I'm.",
+     "Yes, I am.",
+     "في الرد الموجب مابنختصرش الفعل في الآخر."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Are you a student?",
-    "ar": "هل أنت طالب؟"
+    "text": "Hi! Are you a new student?",
+    "ar": "أهلا! أنت طالب جديد؟"
    },
    {
     "spk": "B",
-    "text": "Yes, I am. Are you a student too?",
-    "ar": "نعم. وهل أنت طالب أيضا؟"
+    "text": "Yes, I am. My name is Karim.",
+    "ar": "أيوه. اسمي كريم."
    },
    {
     "spk": "A",
-    "text": "No, I'm not. I'm a teacher.",
-    "ar": "لا، أنا مدرس."
+    "text": "I'm Nour. Are you from Cairo?",
+    "ar": "أنا نور. أنت من القاهرة؟"
    },
    {
     "spk": "B",
-    "text": "Where are you from?",
-    "ar": "من أين أنت؟"
+    "text": "No, I'm not. I'm from Aswan.",
+    "ar": "لا. أنا من أسوان."
    },
    {
     "spk": "A",
-    "text": "I'm from Germany.",
-    "ar": "أنا من ألمانيا."
+    "text": "Aswan is a beautiful city.",
+    "ar": "أسوان مدينة جميلة."
+   },
+   {
+    "spk": "B",
+    "text": "Thank you. Is she your teacher?",
+    "ar": "شكرا. دي مدرستك؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, she is. She's from England.",
+    "ar": "أيوه. هي من إنجلترا."
+   },
+   {
+    "spk": "B",
+    "text": "Great. We're in the same class, then.",
+    "ar": "جميل. يبقى احنا في نفس الفصل."
    }
   ],
   "exercises": [
    {
-    "type": "fill",
-    "q": "I ___ a student.",
-    "answers": [
-     "am"
+    "type": "mcq",
+    "q": "___ a student at Cairo University.",
+    "options": [
+     "I is",
+     "I am",
+     "I are",
+     "I be"
     ],
-    "why": "I تأخذ am."
-   },
-   {
-    "type": "fill",
-    "q": "She ___ a doctor.",
-    "answers": [
-     "is"
-    ],
-    "why": "she تأخذ is."
-   },
-   {
-    "type": "fill",
-    "q": "They ___ my friends.",
-    "answers": [
-     "are"
-    ],
-    "why": "they تأخذ are."
+    "answer": 1,
+    "why": "مع I بنستخدم am دايما."
    },
    {
     "type": "mcq",
-    "q": "Choose the correct sentence.",
+    "q": "My sister ___ a doctor.",
     "options": [
-     "He are happy.",
-     "He is happy.",
-     "He am happy.",
-     "He be happy."
+     "am",
+     "are",
+     "is",
+     "be"
+    ],
+    "answer": 2,
+    "why": "my sister = she، و she بتاخد is."
+   },
+   {
+    "type": "mcq",
+    "q": "Are you from Egypt? — ___",
+    "options": [
+     "Yes, I'm.",
+     "Yes, I am.",
+     "Yes, you are.",
+     "Yes, I are."
     ],
     "answer": 1,
-    "why": "he مع is."
+    "why": "الرد القصير الموجب: Yes, I am، من غير اختصار."
    },
    {
     "type": "tf",
-    "q": "\"You is a student\" is correct.",
+    "q": "We say: They is my friends.",
     "answer": false,
-    "why": "الصحيح: You are a student."
+    "why": "they بتاخد are: They are my friends."
+   },
+   {
+    "type": "fill",
+    "q": "He ___ from Germany. (is / are)",
+    "answers": [
+     "is"
+    ],
+    "why": "he = مفرد غايب، ياخد is."
+   },
+   {
+    "type": "fill",
+    "q": "I am ___ a teacher. I am a student.",
+    "answers": [
+     "not"
+    ],
+    "why": "النفي بنحط not بعد am: I am not a teacher."
    },
    {
     "type": "order",
     "words": [
-     "Are",
-     "you",
      "from",
+     "am",
+     "I",
      "Egypt"
     ],
-    "answer": "Are you from Egypt",
-    "hint": "هل أنت من مصر؟"
+    "answer": "I am from Egypt",
+    "hint": "أنا من مصر"
+   },
+   {
+    "type": "order",
+    "words": [
+     "she",
+     "Is",
+     "teacher",
+     "a"
+    ],
+    "answer": "Is she a teacher?",
+    "hint": "هي مدرسة؟"
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "أنا متعب",
+    "prompt": "هو مش من القاهرة",
     "answers": [
-     "i am tired",
-     "i'm tired"
+     "He is not from Cairo",
+     "He isn't from Cairo",
+     "he is not from cairo"
     ],
-    "why": "I am tired."
+    "why": "he is not / he isn't + from Cairo."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "We are students.",
+    "answers": [
+     "احنا طلبة",
+     "نحن طلبة",
+     "احنا طلاب",
+     "إحنا طلبة"
+    ],
+    "why": "We are students = احنا طلبة."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "We ___ happy.",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "She are my friend.",
+     "She is my friend.",
+     "She am my friend.",
+     "She be my friend."
+    ],
+    "answer": 1,
+    "why": "she + is."
+   },
+   {
+    "type": "mcq",
+    "q": "Is he your brother? — No, he ___.",
+    "options": [
+     "isn't",
+     "aren't",
+     "amn't",
+     "not"
+    ],
+    "answer": 0,
+    "why": "he isn't = he is not."
+   },
+   {
+    "type": "mcq",
+    "q": "___ they from Japan?",
+    "options": [
+     "Is",
+     "Am",
+     "Are",
+     "Be"
+    ],
+    "answer": 2,
+    "why": "they بتاخد are، وفي السؤال بنقدم الفعل: Are they...?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "is",
+     "She",
+     "teacher"
+    ],
+    "answer": "She is a teacher",
+    "hint": "هي مدرسة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "Are",
+     "student",
+     "a"
+    ],
+    "answer": "Are you a student",
+    "hint": "أنت طالب؟"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u1-l3",
+  "lang": "en",
+  "level": "A1",
+  "unit": 1,
+  "unit_title": "First Contact",
+  "order": 3,
+  "title": "Introducing other people and where you are from",
+  "goal": "Introduce a friend, say where people live, and use my, your, his, her, our and their.",
+  "explain_ar": "في الدرس ده هتتعلم تعرّف حد تاني غير نفسك. بنقول This is my friend Sara. وكلمة this للقريب (ده/دي) و that للبعيد (داك/ديك). عشان تقول حد ساكن فين: She lives in Cairo، و I live in Giza. وأهم حاجة: ضمائر الملكية my / your / his / her / our / their. my بتاعي، your بتاعك، his بتاعه (لراجل)، her بتاعها (لبنت)، our بتاعنا، their بتاعهم. لاحظ إن her معناها (بتاعها) وممكن كمان تكون ضمير مفعول (هي)، والسياق بيوضح.",
+  "vocab": [
+   {
+    "w": "this",
+    "ipa": "/ðɪs/",
+    "ar": "ده / دي",
+    "pron": "ذيس",
+    "pos": "determiner",
+    "ex": "This is my friend, Sara.",
+    "ex_ar": "دي صاحبتي سارة.",
+    "rel": "these (دول) · that (داك)",
+    "use": "للقريب منك في المكان أو في الكلام. في التليفون: This is Omar = أنا عمر."
+   },
+   {
+    "w": "that",
+    "ipa": "/ðæt/",
+    "ar": "داك / ديك",
+    "pron": "ذات",
+    "pos": "determiner",
+    "ex": "That is my teacher over there.",
+    "ex_ar": "داك مدرسي هناك.",
+    "rel": "those (دولاك) · this (ده)",
+    "use": "للبعيد. وكمان بتستخدم كـ (إن) في جمل زي I know that he is here."
+   },
+   {
+    "w": "friend",
+    "ipa": "/frend/",
+    "ar": "صاحب / صديق",
+    "pron": "فريند",
+    "pos": "noun",
+    "ex": "Omar is my best friend.",
+    "ex_ar": "عمر أعز أصحابي.",
+    "rel": "friendship (صداقة) · friendly (ودود) · classmate (زميل فصل)",
+    "use": "best friend = أعز صاحب. close friend = صاحب قريب."
+   },
+   {
+    "w": "teacher",
+    "ipa": "/ˈtiːtʃə/",
+    "ar": "مدرس",
+    "pron": "تيتشر",
+    "pos": "noun",
+    "ex": "My English teacher is from London.",
+    "ex_ar": "مدرس الإنجليزي بتاعي من لندن.",
+    "rel": "teach (يدرس) · student (الطالب)",
+    "use": "في أمريكا /ˈtiːtʃər/. بنقول Mr / Ms + الاسم في المدارس."
+   },
+   {
+    "w": "colleague",
+    "ipa": "/ˈkɒliːɡ/",
+    "ar": "زميل شغل",
+    "pron": "كوليج",
+    "pos": "noun",
+    "ex": "This is Ali, my colleague.",
+    "ex_ar": "ده علي، زميلي في الشغل.",
+    "rel": "classmate (زميل دراسة) · coworker (زميل شغل)",
+    "use": "في الشغل بس. للدراسة بنقول classmate."
+   },
+   {
+    "w": "city",
+    "ipa": "/ˈsɪti/",
+    "ar": "مدينة",
+    "pron": "سيتي",
+    "pos": "noun",
+    "ex": "Cairo is a very big city.",
+    "ex_ar": "القاهرة مدينة كبيرة جدا.",
+    "rel": "town (بلدة) · village (قرية) · country (بلد)",
+    "use": "الجمع cities. بنقول in the city = في وسط البلد."
+   },
+   {
+    "w": "live",
+    "ipa": "/lɪv/",
+    "ar": "يسكن / يعيش",
+    "pron": "ليف",
+    "pos": "verb",
+    "ex": "I live in Giza with my family.",
+    "ex_ar": "أسكن في الجيزة مع عيلتي.",
+    "rel": "life (حياة) · address (عنوان)",
+    "use": "live in + مدينة/بلد، live at + عنوان، live with + شخص."
+   },
+   {
+    "w": "here",
+    "ipa": "/hɪə/",
+    "ar": "هنا",
+    "pron": "هير",
+    "pos": "adverb",
+    "ex": "Come here, please.",
+    "ex_ar": "تعالى هنا من فضلك.",
+    "rel": "there (هناك) · everywhere (كل مكان)",
+    "use": "Here you are = خد، لما تسلم حاجة لحد."
+   },
+   {
+    "w": "there",
+    "ipa": "/ðeə/",
+    "ar": "هناك",
+    "pron": "ذير",
+    "pos": "adverb",
+    "ex": "My office is over there.",
+    "ex_ar": "مكتبي هناك.",
+    "rel": "here (هنا) · over there (هناك بعيد)",
+    "use": "نفس نطق their (بتاعهم) بالظبط، والفرق في المعنى والكتابة بس."
+   },
+   {
+    "w": "my",
+    "ipa": "/maɪ/",
+    "ar": "بتاعي",
+    "pron": "ماي",
+    "pos": "determiner",
+    "ex": "My name is Ammar.",
+    "ex_ar": "اسمي عمار.",
+    "rel": "I (أنا) · mine (بتاعي، لوحده)",
+    "use": "بتيجي قبل الاسم دايما: my book، ومفيش a قبلها."
+   },
+   {
+    "w": "your",
+    "ipa": "/jɔː/",
+    "ar": "بتاعك / بتاعكم",
+    "pron": "يور",
+    "pos": "determiner",
+    "ex": "Is this your phone?",
+    "ex_ar": "ده موبايلك؟",
+    "rel": "you (أنت) · yours (بتاعك، لوحده)",
+    "use": "للمفرد والجمع. في الكلام بتتقال خفيفة: yer."
+   },
+   {
+    "w": "his",
+    "ipa": "/hɪz/",
+    "ar": "بتاعه (لراجل)",
+    "pron": "هيز",
+    "pos": "determiner",
+    "ex": "His name is Omar.",
+    "ex_ar": "اسمه عمر.",
+    "rel": "he (هو) · her (بتاعها)",
+    "use": "لراجل أو ولد بس. مش بتتغير مع الاسم اللي بعدها."
+   },
+   {
+    "w": "her",
+    "ipa": "/hɜː/",
+    "ar": "بتاعها (لبنت)",
+    "pron": "هير",
+    "pos": "determiner",
+    "ex": "Her name is Sara.",
+    "ex_ar": "اسمها سارة.",
+    "rel": "she (هي) · his (بتاعه)",
+    "use": "ممكن تكون (بتاعها) قبل الاسم، أو (هي) بعد الفعل: I saw her."
+   },
+   {
+    "w": "our",
+    "ipa": "/ˈaʊə/",
+    "ar": "بتاعنا",
+    "pron": "آور",
+    "pos": "determiner",
+    "ex": "Our teacher is very kind.",
+    "ex_ar": "مدرستنا طيبة جدا.",
+    "rel": "we (احنا) · us · ours",
+    "use": "لحاجة مشتركة بينك وبين ناس تانية."
+   },
+   {
+    "w": "their",
+    "ipa": "/ðeə/",
+    "ar": "بتاعهم",
+    "pron": "ذير",
+    "pos": "determiner",
+    "ex": "Their house is near the school.",
+    "ex_ar": "بيتهم قريب من المدرسة.",
+    "rel": "they (هم) · them · theirs",
+    "use": "لجمع الغايبين. نفس نطق there، فخد بالك من الكتابة."
+   },
+   {
+    "w": "meet",
+    "ipa": "/miːt/",
+    "ar": "يقابل",
+    "pron": "ميت",
+    "pos": "verb",
+    "ex": "I meet my friends every Friday.",
+    "ex_ar": "بقابل أصحابي كل جمعة.",
+    "rel": "meeting (اجتماع) · meet up (يتقابلوا)",
+    "use": "meet someone = يقابل حد أول مرة أو بشكل عادي. meet up = يتقابلوا بترتيب."
+   },
+   {
+    "w": "really",
+    "ipa": "/ˈrɪəli/",
+    "ar": "بجد / فعلا",
+    "pron": "ريلي",
+    "pos": "adverb",
+    "ex": "Really? That's great!",
+    "ex_ar": "بجد؟ ده عظيم!",
+    "rel": "true (حقيقي) · real (حقيقي)",
+    "use": "بتستخدم للتعجب أو للتأكيد: It's really nice here."
+   }
+  ],
+  "grammar": {
+   "title": "Possessive adjectives: my, your, his, her, our, their",
+   "ar": "ضمائر الملكية بتوضح إن حاجة بتاعة مين، وبتيجي قبل الاسم على طول: my book, your phone, his car, her bag, our class, their house. كل ضمير فاعل ليه ملكية: I → my، you → your، he → his، she → her، it → its، we → our، they → their. أهم غلطة: مابنحطش s مع الملكية: مابنقولش her's أو their's. وكمان مابنحطش a أو the قبل الملكية: my friend، مش the my friend. وكلمة its (بتاعه لغير العاقل) من غير فاصلة، و it's معناها it is.",
+   "examples": [
+    [
+     "This is my friend, Sara.",
+     "دي صاحبتي سارة."
+    ],
+    [
+     "His name is Omar and her name is Sara.",
+     "اسمه عمر واسمها سارة."
+    ],
+    [
+     "Our teacher is from England.",
+     "مدرستنا من إنجلترا."
+    ],
+    [
+     "Their house is near the school.",
+     "بيتهم قريب من المدرسة."
+    ],
+    [
+     "Is this your phone? — Yes, it's mine.",
+     "ده موبايلك؟ — أيوه، بتاعي."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Her's name is Sara.",
+     "Her name is Sara.",
+     "ضمائر الملكية مابتاخدش 's: my, your, his, her, our, their."
+    ],
+    [
+     "the my friend",
+     "my friend",
+     "مابنحطش the أو a قبل ضمير الملكية."
+    ],
+    [
+     "Its a nice city.",
+     "It's a nice city.",
+     "It's = It is. أما its (من غير فاصلة) معناها بتاعه."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hi, Layla. This is my friend, Sara.",
+    "ar": "أهلا يا ليلى. دي صاحبتي سارة."
+   },
+   {
+    "spk": "B",
+    "text": "Nice to meet you, Sara. Where are you from?",
+    "ar": "تشرفت بمعرفتك يا سارة. أنت منين؟"
+   },
+   {
+    "spk": "A",
+    "text": "She's from Mansoura, but she lives here now.",
+    "ar": "هي من المنصورة، بس ساكنة هنا دلوقتي."
+   },
+   {
+    "spk": "B",
+    "text": "Really? My cousin lives in Mansoura too.",
+    "ar": "بجد؟ ابن خالتي ساكن في المنصورة كمان."
+   },
+   {
+    "spk": "A",
+    "text": "It's a nice city. Is this your first English class?",
+    "ar": "مدينة جميلة. ده أول درس إنجليزي ليك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, it is. Our teacher is from London.",
+    "ar": "أيوه. مدرسنا من لندن."
+   },
+   {
+    "spk": "A",
+    "text": "Her name is Ms Brown, right?",
+    "ar": "اسمها مس براون، صح؟"
+   },
+   {
+    "spk": "B",
+    "text": "That's right. Let's go in — the class starts now.",
+    "ar": "صح. يلا ندخل، الحصة بتبدأ دلوقتي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "This is Sara. ___ brother is a doctor.",
+    "options": [
+     "His",
+     "Her",
+     "Their",
+     "Our"
+    ],
+    "answer": 1,
+    "why": "Sara بنت، فالملكية her."
+   },
+   {
+    "type": "mcq",
+    "q": "Omar and I are students. ___ school is big.",
+    "options": [
+     "His",
+     "Her",
+     "Our",
+     "Their"
+    ],
+    "answer": 2,
+    "why": "Omar و أنا = we، فالملكية our."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "Their's house is new.",
+     "Their house is new.",
+     "The their house is new.",
+     "Theirs house is new."
+    ],
+    "answer": 1,
+    "why": "their قبل الاسم على طول، من غير 's ومن غير the."
+   },
+   {
+    "type": "tf",
+    "q": "We say: I live in Cairo.",
+    "answer": true,
+    "why": "live in + مدينة صح."
+   },
+   {
+    "type": "fill",
+    "q": "My father works in a bank. ___ office is in the city centre.",
+    "answers": [
+     "His"
+    ],
+    "why": "my father = he، فالملكية his."
+   },
+   {
+    "type": "fill",
+    "q": "This is Ali. He is ___ colleague.",
+    "answers": [
+     "my"
+    ],
+    "why": "أنا بعرّفه، فالعلاقة بيني وبينه: my colleague."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "This",
+     "friend",
+     "my",
+     "Sara"
+    ],
+    "answer": "This is my friend Sara",
+    "hint": "دي صاحبتي سارة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "live",
+     "They",
+     "Alexandria"
+    ],
+    "answer": "They live in Alexandria",
+    "hint": "هم ساكنين في الإسكندرية"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اسمها سارة وهي من القاهرة",
+    "answers": [
+     "Her name is Sara and she is from Cairo",
+     "Her name is Sara and she's from Cairo"
+    ],
+    "why": "Her name is + she is from."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Is this your phone?",
+    "answers": [
+     "ده موبايلك",
+     "ده تليفونك",
+     "هو ده موبايلك",
+     "ده موبايلك؟"
+    ],
+    "why": "Is this your phone? = ده موبايلك؟"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Layla is my sister. ___ name is Layla.",
+    "options": [
+     "His",
+     "Her",
+     "Their",
+     "Your"
+    ],
+    "answer": 1,
+    "why": "Layla بنت، فالملكية her."
+   },
+   {
+    "type": "mcq",
+    "q": "___ your name Sara?",
+    "options": [
+     "Is",
+     "Are",
+     "Am",
+     "Do"
+    ],
+    "answer": 0,
+    "why": "السؤال بـ be: Is your name Sara? لأن الاسم مفرد."
+   },
+   {
+    "type": "mcq",
+    "q": "These are my parents. ___ names are Ahmed and Mona.",
+    "options": [
+     "His",
+     "Her",
+     "Their",
+     "Our"
+    ],
+    "answer": 2,
+    "why": "my parents = they، فالملكية their."
+   },
+   {
+    "type": "order",
+    "words": [
+     "name",
+     "Her",
+     "Sara",
+     "is"
+    ],
+    "answer": "Her name is Sara",
+    "hint": "اسمها سارة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "We",
+     "Cairo",
+     "live"
+    ],
+    "answer": "We live in Cairo",
+    "hint": "احنا ساكنين في القاهرة"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u1-test",
+  "lang": "en",
+  "level": "A1",
+  "unit": 1,
+  "unit_title": "First Contact",
+  "order": 4,
+  "title": "Unit 1 review test: greetings, to be, possessives",
+  "goal": "Prove you can greet people correctly, use am / is / are, and choose the right possessive word.",
+  "explain_ar": "ده اختبار مراجعة الوحدة الأولى. مش فيه كلمات جديدة: كل حاجة هنا اتدرست في الدروس التلاتة اللي فاتت. راجع بسرعة: التحية حسب الوقت (morning / afternoon / evening / goodnight)، وفعل be (am مع I، is مع he/she/it، are مع you/we/they)، وضمائر الملكية (my, your, his, her, our, their). لازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "hello",
+    "ipa": "/həˈləʊ/",
+    "ar": "مرحبا",
+    "pron": "هيلو",
+    "pos": "interjection",
+    "ex": "Hello, nice to see you again.",
+    "ex_ar": "أهلا، جميل أشوفك تاني.",
+    "rel": "hi · goodbye",
+    "use": "مراجعة: تحية في أي وقت."
+   },
+   {
+    "w": "good afternoon",
+    "ipa": "/ˌɡʊd ɑːftəˈnuːn/",
+    "ar": "تحية بعد الظهر",
+    "pron": "جود أفترنون",
+    "pos": "phrase",
+    "ex": "Good afternoon, madam.",
+    "ex_ar": "مساء الخير يا مدام.",
+    "rel": "good morning · good evening",
+    "use": "مراجعة: بعد الظهر بس."
+   },
+   {
+    "w": "please",
+    "ipa": "/pliːz/",
+    "ar": "من فضلك",
+    "pron": "بليز",
+    "pos": "adverb",
+    "ex": "Two tickets, please.",
+    "ex_ar": "تذكرتين من فضلك.",
+    "rel": "thank you",
+    "use": "مراجعة: كلمة الطلب المؤدب."
+   },
+   {
+    "w": "excuse me",
+    "ipa": "/ɪkˈskjuːz miː/",
+    "ar": "لو سمحت",
+    "pron": "إكسكيوز مي",
+    "pos": "phrase",
+    "ex": "Excuse me, is this seat free?",
+    "ex_ar": "لو سمحت، الكرسي ده فاضي؟",
+    "rel": "sorry · pardon",
+    "use": "مراجعة: قبل ما تسأل أو تلفت النظر."
+   },
+   {
+    "w": "name",
+    "ipa": "/neɪm/",
+    "ar": "اسم",
+    "pron": "نيم",
+    "pos": "noun",
+    "ex": "What's your name, please?",
+    "ex_ar": "ما اسمك من فضلك؟",
+    "rel": "first name · surname",
+    "use": "مراجعة: My name is..."
+   },
+   {
+    "w": "country",
+    "ipa": "/ˈkʌntri/",
+    "ar": "بلد",
+    "pron": "كانتري",
+    "pos": "noun",
+    "ex": "Which country are you from?",
+    "ex_ar": "أنت من أنهي بلد؟",
+    "rel": "city · nationality",
+    "use": "مراجعة: from + البلد."
+   },
+   {
+    "w": "live",
+    "ipa": "/lɪv/",
+    "ar": "يسكن",
+    "pron": "ليف",
+    "pos": "verb",
+    "ex": "I live in Cairo.",
+    "ex_ar": "أسكن في القاهرة.",
+    "rel": "life · address",
+    "use": "مراجعة: live in + مكان."
+   },
+   {
+    "w": "colleague",
+    "ipa": "/ˈkɒliːɡ/",
+    "ar": "زميل شغل",
+    "pron": "كوليج",
+    "pos": "noun",
+    "ex": "This is my colleague, Hana.",
+    "ex_ar": "دي زميلتي هناء.",
+    "rel": "classmate · coworker",
+    "use": "مراجعة: my colleague = زميلي."
+   }
+  ],
+  "grammar": {
+   "title": "Unit 1 grammar in one place",
+   "ar": "ملخص الوحدة: be = am (I) / is (he, she, it) / are (you, we, they). النفي: not بعد الفعل، والاختصار isn't / aren't / I'm not. السؤال: الفعل قبل الفاعل: Are you...? Is he...? ضمائر الملكية: my, your, his, her, our, their، وبتيجي قبل الاسم من غير a أو the ومن غير 's. التحيات حسب الوقت: good morning / good afternoon / good evening / goodnight، و goodbye في أي وقت.",
+   "examples": [
+    [
+     "I'm from Egypt and I live in Giza.",
+     "أنا من مصر وأسكن في الجيزة."
+    ],
+    [
+     "Is she your teacher? — No, she isn't.",
+     "هي مدرستك؟ — لا."
+    ],
+    [
+     "Their names are Omar and Sara.",
+     "أسماءهم عمر وسارة."
+    ],
+    [
+     "Good evening! Nice to meet you.",
+     "مساء الخير! تشرفت بمعرفتك."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I from Egypt.",
+     "I am from Egypt.",
+     "لازم فعل be."
+    ],
+    [
+     "Yes, I'm.",
+     "Yes, I am.",
+     "مفيش اختصار في آخر الرد الموجب."
+    ],
+    [
+     "Her's name",
+     "Her name",
+     "ضمير الملكية مابياخدش 's."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Good afternoon. Are you a new student?",
+    "ar": "مساء الخير. أنت طالب جديد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, I am. My name is Hana.",
+    "ar": "أيوه. اسمي هناء."
+   },
+   {
+    "spk": "A",
+    "text": "Nice to meet you, Hana. I'm Mr Ali. Where are you from?",
+    "ar": "تشرفت بمعرفتك يا هناء. أنا أستاذ علي. أنت منين؟"
+   },
+   {
+    "spk": "B",
+    "text": "I'm from Tanta, but I live here now with my family.",
+    "ar": "أنا من طنطا، بس ساكنة هنا دلوقتي مع عيلتي."
+   },
+   {
+    "spk": "A",
+    "text": "Great. Is this your first English class?",
+    "ar": "جميل. ده أول درس إنجليزي ليك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, it is. Thank you, and see you later!",
+    "ar": "أيوه. شكرا، وأشوفك بعدين!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "You meet a friend at 8 p.m. What do you say?",
+    "options": [
+     "Good morning",
+     "Good afternoon",
+     "Good evening",
+     "Goodnight"
+    ],
+    "answer": 2,
+    "why": "بعد المغرب: good evening. goodnight قبل النوم."
+   },
+   {
+    "type": "mcq",
+    "q": "My parents ___ from Alexandria.",
     "options": [
      "is",
      "am",
@@ -426,29 +1573,160 @@
      "be"
     ],
     "answer": 2,
-    "why": "we تأخذ are."
+    "why": "my parents = they، فبتاخد are."
    },
    {
     "type": "mcq",
-    "q": "Negative of: He is here.",
+    "q": "Is this ___ bag, Sara?",
     "options": [
-     "He not is here.",
-     "He isn't here.",
-     "He no here.",
-     "He don't here."
+     "you",
+     "your",
+     "yours",
+     "you're"
     ],
     "answer": 1,
-    "why": "النفي: is not = isn't."
+    "why": "قبل الاسم بنستخدم your."
+   },
+   {
+    "type": "mcq",
+    "q": "Ali is my brother. ___ room is next to mine.",
+    "options": [
+     "Her",
+     "His",
+     "Their",
+     "Our"
+    ],
+    "answer": 1,
+    "why": "Ali = he، فالملكية his."
+   },
+   {
+    "type": "tf",
+    "q": "We say goodnight when we arrive at school in the morning.",
+    "answer": false,
+    "why": "في الصبح good morning. goodnight قبل النوم."
+   },
+   {
+    "type": "tf",
+    "q": "The short answer to 'Are you a teacher?' is 'Yes, I am.'",
+    "answer": true,
+    "why": "الرد القصير بيرجع الضمير + الفعل، من غير اختصار."
    },
    {
     "type": "fill",
-    "q": "___ you tired? (question)",
+    "q": "A: ___ is your name? B: My name is Nour.",
+    "answers": [
+     "What",
+     "what"
+    ],
+    "why": "السؤال عن الاسم: What is your name?"
+   },
+   {
+    "type": "fill",
+    "q": "They ___ not from Egypt. They are from Sudan.",
     "answers": [
      "are"
     ],
-    "why": "في السؤال نقدّم الفعل: Are you...?"
+    "why": "they + are + not."
+   },
+   {
+    "type": "order",
+    "words": [
+     "your",
+     "Is",
+     "this",
+     "phone"
+    ],
+    "answer": "Is this your phone",
+    "hint": "ده موبايلك؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "teacher",
+     "Our",
+     "is",
+     "kind"
+    ],
+    "answer": "Our teacher is kind",
+    "hint": "مدرستنا طيبة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "احنا من مصر وأسكن في الجيزة",
+    "answers": [
+     "We are from Egypt and I live in Giza",
+     "We're from Egypt and I live in Giza"
+    ],
+    "why": "We are from + I live in."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Her name is Sara and she is a student.",
+    "answers": [
+     "اسمها سارة وهي طالبة",
+     "اسمها سارة و هي طالبة",
+     "اسمها ساره وهي طالبه"
+    ],
+    "why": "Her name is Sara and she is a student."
    }
-  ]
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct question.",
+    "options": [
+     "You are from where?",
+     "Where you are from?",
+     "Where are you from?",
+     "From where you are?"
+    ],
+    "answer": 2,
+    "why": "السؤال بـ be: Where are you from?"
+   },
+   {
+    "type": "mcq",
+    "q": "We are students. ___ school is new.",
+    "options": [
+     "His",
+     "Her",
+     "Our",
+     "Their"
+    ],
+    "answer": 2,
+    "why": "we → our."
+   },
+   {
+    "type": "order",
+    "words": [
+     "am",
+     "I",
+     "student",
+     "a"
+    ],
+    "answer": "I am a student",
+    "hint": "أنا طالب"
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "name",
+     "My",
+     "Omar"
+    ],
+    "answer": "My name is Omar",
+    "hint": "اسمي عمر"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u2-l1",
@@ -456,206 +1734,1724 @@
   "level": "A1",
   "unit": 2,
   "unit_title": "Numbers and Age",
-  "order": 3,
+  "order": 1,
   "title": "Numbers 1 to 20 and age",
-  "goal": "Count to twenty and say how old you are.",
-  "explain_ar": "الأرقام من 1 إلى 20: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. عشان تقول عمرك تستخدم to be: I am twenty years old. ومعنى How old are you؟ كم عمرك. لاحظ إننا مابنقولش I have twenty، بنقول I am twenty.",
+  "goal": "Count from 1 to 20, say how old you are, and use singular and plural nouns.",
+  "explain_ar": "الأرقام من 1 لـ 12 لازم تحفظها زي ما هي: one, two, three... twelve. من 13 لـ 19 بنزود teen في الآخر، والنطق بيتقل في الآخر: thirteen, fifteen, eighteen. 20 هي twenty. عشان تسأل حد عن سنه: How old are you? والرد I'm twenty years old. خد بالك: سنة واحدة year، وأكتر من سنة years، لأن الإنجليزي بيفرق بين المفرد والجمع. ولو السؤال عن رقم تليفون أو عدد، بنستخدم What's your number? أو How many...?",
   "vocab": [
    {
     "w": "one",
+    "ipa": "/wʌn/",
     "ar": "واحد",
     "pron": "وَن",
     "pos": "number",
     "ex": "I have one brother.",
-    "ex_ar": "عندي أخ واحد."
+    "ex_ar": "عندي أخ واحد.",
+    "rel": "first (الأول) · once (مرة)",
+    "use": "قبل الاسم المفرد: one book. في التليفون بننطقها واضحة عشان متتلخبطش مع won."
    },
    {
     "w": "two",
-    "ar": "اثنان",
+    "ipa": "/tuː/",
+    "ar": "اثنين",
     "pron": "تو",
     "pos": "number",
     "ex": "Two coffees, please.",
-    "ex_ar": "قهوتان من فضلك."
+    "ex_ar": "قهوتين من فضلك.",
+    "rel": "second (التاني) · twice (مرتين) · both (الاتنين)",
+    "use": "بتيجي مع الجمع: two books. ونفس نطق to و too."
    },
    {
     "w": "three",
-    "ar": "ثلاثة",
+    "ipa": "/θriː/",
+    "ar": "تلاتة",
     "pron": "ثري",
     "pos": "number",
-    "ex": "We are three.",
-    "ex_ar": "نحن ثلاثة."
+    "ex": "I study three languages.",
+    "ex_ar": "بدرس تلات لغات.",
+    "rel": "third (التالت) · thirteen (13)",
+    "use": "أول صوت فيها th، اللسان لازم يلمس الأسنان: مش سري."
+   },
+   {
+    "w": "four",
+    "ipa": "/fɔː/",
+    "ar": "أربعة",
+    "pron": "فور",
+    "pos": "number",
+    "ex": "The class is four hours long.",
+    "ex_ar": "الحصة أربع ساعات.",
+    "rel": "fourth (الرابع) · fourteen (14) · forty (40)",
+    "use": "نفس نطق for، بس المعنى مختلف."
    },
    {
     "w": "five",
+    "ipa": "/faɪv/",
     "ar": "خمسة",
     "pron": "فايف",
     "pos": "number",
-    "ex": "I have five books.",
-    "ex_ar": "عندي خمسة كتب."
+    "ex": "I get up at five.",
+    "ex_ar": "بصحى الساعة خمسة.",
+    "rel": "fifth (الخامس) · fifteen (15) · fifty (50)",
+    "use": "في fifteen النطق بيتغير: /fɪfˈtiːn/، مش faɪv."
+   },
+   {
+    "w": "six",
+    "ipa": "/sɪks/",
+    "ar": "ستة",
+    "pron": "سيكس",
+    "pos": "number",
+    "ex": "Six students are here.",
+    "ex_ar": "ستة طلبة هنا.",
+    "rel": "sixth (السادس) · sixteen (16) · sixty (60)",
+    "use": "آخر صوت /ks/، مش /s/."
+   },
+   {
+    "w": "seven",
+    "ipa": "/ˈsevn/",
+    "ar": "سبعة",
+    "pron": "سيفن",
+    "pos": "number",
+    "ex": "The shop opens at seven.",
+    "ex_ar": "المحل بيفتح الساعة سبعة.",
+    "rel": "seventh (السابع) · seventeen (17) · seventy (70)",
+    "use": "بتتقال سريعة: /sevn/ من غير صوت واضح في الآخر."
+   },
+   {
+    "w": "eight",
+    "ipa": "/eɪt/",
+    "ar": "تمانية",
+    "pron": "إيت",
+    "pos": "number",
+    "ex": "I work eight hours a day.",
+    "ex_ar": "بشتغل تمن ساعات في اليوم.",
+    "rel": "eighth (التامن) · eighteen (18) · eighty (80)",
+    "use": "فيها gh مكتوبة ومش منطوقة. و eighteen فيها stress على teen."
+   },
+   {
+    "w": "nine",
+    "ipa": "/naɪn/",
+    "ar": "تسعة",
+    "pron": "ناين",
+    "pos": "number",
+    "ex": "The bus comes at nine.",
+    "ex_ar": "الأتوبيس بييجي الساعة تسعة.",
+    "rel": "ninth (التاسع) · nineteen (19) · ninety (90)",
+    "use": "في ninety بتفقد الـ e: ninety، مش ninetey."
    },
    {
     "w": "ten",
+    "ipa": "/ten/",
     "ar": "عشرة",
-    "pron": "تن",
+    "pron": "تين",
     "pos": "number",
-    "ex": "Ten minutes.",
-    "ex_ar": "عشر دقائق."
+    "ex": "I have ten minutes.",
+    "ex_ar": "عندي عشر دقايق.",
+    "rel": "tenth (العاشر) · tens (عشرات)",
+    "use": "بتتقال في العد السريع: ten, twenty, thirty..."
+   },
+   {
+    "w": "eleven",
+    "ipa": "/ɪˈlevn/",
+    "ar": "حداشر",
+    "pron": "إليفن",
+    "pos": "number",
+    "ex": "The meeting is at eleven.",
+    "ex_ar": "الاجتماع الساعة حداشر.",
+    "rel": "eleventh · twelve",
+    "use": "مش بتنتهي بـ teen، فخد بالك منها في الحفظ."
    },
    {
     "w": "twelve",
-    "ar": "اثنا عشر",
+    "ipa": "/twelv/",
+    "ar": "اتناشر",
     "pron": "تويلف",
     "pos": "number",
-    "ex": "It is twelve o'clock.",
-    "ex_ar": "الساعة الثانية عشرة."
+    "ex": "There are twelve months in a year.",
+    "ex_ar": "في السنة اتناشر شهر.",
+    "rel": "twelfth · twelve o'clock",
+    "use": "آخر صوت /v/، مش /f/."
+   },
+   {
+    "w": "thirteen",
+    "ipa": "/ˌθɜːˈtiːn/",
+    "ar": "تلتاشر",
+    "pron": "ثيرتين",
+    "pos": "number",
+    "ex": "She is thirteen years old.",
+    "ex_ar": "هي عندها تلتاشر سنة.",
+    "rel": "thirty (30) · third",
+    "use": "الـ stress على teen في الآخر، وده اللي يفرقها عن thirty."
    },
    {
     "w": "twenty",
-    "ar": "عشرون",
+    "ipa": "/ˈtwenti/",
+    "ar": "عشرين",
     "pron": "توينتي",
     "pos": "number",
-    "ex": "I am twenty years old.",
-    "ex_ar": "عمري عشرون سنة."
+    "ex": "I'm twenty years old.",
+    "ex_ar": "عندي عشرين سنة.",
+    "rel": "twentieth (العشرين) · twelve · thirteen",
+    "use": "الـ stress على الأول: TWENty، وده الفرق بينها وبين thirTEEN."
    },
    {
-    "w": "old",
-    "ar": "عمره / كبير",
-    "pron": "أولد",
-    "pos": "adjective",
-    "ex": "How old are you?",
-    "ex_ar": "كم عمرك؟"
+    "w": "number",
+    "ipa": "/ˈnʌmbə/",
+    "ar": "رقم / عدد",
+    "pron": "نامبا",
+    "pos": "noun",
+    "ex": "What's your phone number?",
+    "ex_ar": "رقم تليفونك كام؟",
+    "rel": "numeral (رقم مكتوب) · figure (رقم)",
+    "use": "بنقول number للتليفون والأوضة والعنوان، و amount للفلوس."
+   },
+   {
+    "w": "age",
+    "ipa": "/eɪdʒ/",
+    "ar": "سن",
+    "pron": "إيج",
+    "pos": "noun",
+    "ex": "We are the same age.",
+    "ex_ar": "احنا في نفس السن.",
+    "rel": "old (كبير في السن) · young (صغير)",
+    "use": "السؤال العادي: How old are you? أما What is your age? رسمية جدا."
+   },
+   {
+    "w": "year",
+    "ipa": "/jɪə/",
+    "ar": "سنة",
+    "pron": "يير",
+    "pos": "noun",
+    "ex": "I'm twenty years old.",
+    "ex_ar": "عندي عشرين سنة.",
+    "rel": "month (شهر) · birthday (عيد ميلاد)",
+    "use": "مع العمر بنقول years old دايما، والجمع years لما يزيد عن سنة واحدة."
    }
   ],
   "grammar": {
-   "title": "How old are you? / I am ... years old",
-   "ar": "للسؤال عن العمر: How old are you؟ وللإجابة: I am + رقم + years old، ويمكن حذف years old في الكلام العادي: I'm twenty. نستخدم to be مع العمر ولا نستخدم have.",
+   "title": "Singular and plural nouns + How old are you?",
+   "ar": "الأسماء في الإنجليزي ليها مفرد وجمع. الجمع عادة بنزود s: book → books، year → years. لو الاسم آخره s, sh, ch, x بنزود es: bus → buses, watch → watches. ولو آخره حرف ساكن + y بنحولها ies: city → cities. وفي أسماء شاذة لازم تحفظها: man → men, woman → women, child → children, person → people. ولما نقول السن: I'm twenty years old، ولو سنة واحدة I'm one year old. السؤال: How old are you? وممكن نسأل عن حد تاني: How old is she?",
    "examples": [
     [
-     "How old are you?",
-     "كم عمرك؟"
-    ],
-    [
      "I'm twenty years old.",
-     "عمري عشرون سنة."
+     "عندي عشرين سنة."
     ],
     [
-     "She is twelve.",
-     "هي عمرها اثنا عشر عاما."
+     "My sister is one year old.",
+     "أختي عندها سنة."
+    ],
+    [
+     "How old are you? — I'm eighteen.",
+     "عندك كام سنة؟ — تمنتاشر."
+    ],
+    [
+     "We have two classes today.",
+     "عندنا حصتين النهاردة."
+    ],
+    [
+     "There are three children in the room.",
+     "في تلات أطفال في الأوضة."
+    ],
+    [
+     "My phone number is zero one zero, two three four.",
+     "رقم تليفوني صفر واحد صفر، تلاتة اربعة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I have twenty year old.",
+     "I'm twenty years old.",
+     "أكتر من سنة = years. والأسهل تستخدم I'm + العمر."
+    ],
+    [
+     "two childs",
+     "two children",
+     "child جمعها children، مش childs."
+    ],
+    [
+     "I am 20 years.",
+     "I'm 20 years old.",
+     "لازم old في آخر جملة السن."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "How old are you?",
-    "ar": "كم عمرك؟"
+    "text": "Hi! Are you here for the English class?",
+    "ar": "أهلا! أنت هنا لحصة الإنجليزي؟"
    },
    {
     "spk": "B",
-    "text": "I'm twenty. And you?",
-    "ar": "عمري عشرون. وأنت؟"
+    "text": "Yes, I am. My name is Youssef.",
+    "ar": "أيوه. اسمي يوسف."
    },
    {
     "spk": "A",
-    "text": "I'm twelve years old.",
-    "ar": "عمري اثنا عشر عاما."
+    "text": "I'm Mona. How old are you, Youssef?",
+    "ar": "أنا منى. عندك كام سنة يا يوسف؟"
+   },
+   {
+    "spk": "B",
+    "text": "I'm nineteen years old. And you?",
+    "ar": "عندي تسعتاشر سنة. وأنت؟"
+   },
+   {
+    "spk": "A",
+    "text": "I'm twenty. There are twelve students in our class.",
+    "ar": "أنا عشرين. في اتناشر طالب في فصلنا."
+   },
+   {
+    "spk": "B",
+    "text": "Great. Is the class two hours long?",
+    "ar": "جميل. الحصة ساعتين؟"
+   },
+   {
+    "spk": "A",
+    "text": "No, one hour and thirty minutes.",
+    "ar": "لا، ساعة وتلاتين دقيقة."
+   },
+   {
+    "spk": "B",
+    "text": "Perfect. Let's go in.",
+    "ar": "تمام. يلا ندخل."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "ما معنى: twelve",
+    "q": "Which number is 13?",
     "options": [
-     "10",
-     "12",
-     "2",
-     "20"
+     "thirty",
+     "thirteen",
+     "three",
+     "twelfth"
     ],
     "answer": 1,
-    "why": "twelve = 12."
+    "why": "13 = thirteen. و thirty = 30."
    },
    {
     "type": "mcq",
-    "q": "Which number is 20?",
+    "q": "My brother is one ___ old.",
     "options": [
-     "ten",
-     "two",
-     "twenty",
-     "twelve"
+     "years",
+     "year",
+     "yeares",
+     "year's"
+    ],
+    "answer": 1,
+    "why": "سنة واحدة = one year old."
+   },
+   {
+    "type": "mcq",
+    "q": "How old ___ she?",
+    "options": [
+     "are",
+     "am",
+     "is",
+     "be"
     ],
     "answer": 2,
-    "why": "twenty = 20."
+    "why": "she + is: How old is she?"
    },
    {
     "type": "tf",
-    "q": "\"I have twenty years\" is the correct way to say your age.",
+    "q": "The plural of 'child' is 'childs'.",
     "answer": false,
-    "why": "نقول I am twenty."
+    "why": "الجمع الشاذ: children."
    },
    {
     "type": "fill",
-    "q": "How ___ are you?",
+    "q": "There are two ___ (bus) near my house.",
     "answers": [
-     "old"
+     "buses"
     ],
-    "why": "How old are you? للسؤال عن العمر."
+    "why": "bus + es = buses."
+   },
+   {
+    "type": "fill",
+    "q": "I'm twenty ___ old.",
+    "answers": [
+     "years"
+    ],
+    "why": "أكتر من سنة: years old."
    },
    {
     "type": "order",
     "words": [
-     "I",
-     "am",
-     "twenty",
-     "years",
-     "old"
+     "old",
+     "are",
+     "How",
+     "you"
     ],
-    "answer": "I am twenty years old",
-    "hint": "عمري عشرون سنة"
+    "answer": "How old are you",
+    "hint": "عندك كام سنة؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "years",
+     "is",
+     "She",
+     "twenty"
+    ],
+    "answer": "She is twenty years",
+    "hint": "هي عندها عشرين سنة"
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "خمسة",
+    "prompt": "عندي تمنتاشر سنة",
     "answers": [
-     "five",
-     "5"
+     "I am eighteen years old",
+     "I'm eighteen years old",
+     "i am eighteen years old"
     ],
-    "why": "five = 5."
+    "why": "I'm + eighteen + years old."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "There are five students in the class.",
+    "answers": [
+     "في خمسة طلبة في الفصل",
+     "في خمس طلبة في الفصل",
+     "في 5 طلبة في الفصل"
+    ],
+    "why": "There are five students = في خمسة طلبة."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "How old are you? (answer for 10 years)",
+    "q": "Choose the correct sentence.",
     "options": [
-     "I have ten.",
-     "I am ten.",
-     "I ten.",
-     "Ten am I."
+     "I have three books.",
+     "I have three book.",
+     "I have three bookes.",
+     "I have threes books."
+    ],
+    "answer": 0,
+    "why": "بعد رقم أكتر من واحد بنجمع: three books."
+   },
+   {
+    "type": "mcq",
+    "q": "12 + 8 = ?",
+    "options": [
+     "twelve",
+     "eighteen",
+     "twenty",
+     "twenty-two"
+    ],
+    "answer": 2,
+    "why": "12 + 8 = 20 = twenty."
+   },
+   {
+    "type": "mcq",
+    "q": "___ old is your sister?",
+    "options": [
+     "How",
+     "What",
+     "Who",
+     "Where"
+    ],
+    "answer": 0,
+    "why": "السؤال عن السن: How old...?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "twenty",
+     "I'm",
+     "old",
+     "years"
+    ],
+    "answer": "I'm twenty years old",
+    "hint": "عندي عشرين سنة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "number",
+     "My",
+     "ten"
+    ],
+    "answer": "My number is ten",
+    "hint": "رقمي عشرة"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u2-l2",
+  "lang": "en",
+  "level": "A1",
+  "unit": 2,
+  "unit_title": "Numbers and Age",
+  "order": 2,
+  "title": "Numbers to 100, the alphabet and spelling",
+  "goal": "Say numbers up to 100, spell your name, and give a phone number.",
+  "explain_ar": "بعد العشرين الأرقام بتبقى سهلة: بنقول العشرات + الوحدات، زي twenty-one و thirty-five، وبينهم شرطة. العشرات: thirty, forty, fifty, sixty, seventy, eighty, ninety، ومية = a hundred. في التليفون بنقول الأرقام واحدة واحدة، والصفر zero أو oh. ولما حد يسألك عن اسمك: How do you spell your name? بتهجّي الحروف: A-H-M-E-D. والحروف اللي بتتكرر بنقول double: double M. كلمة a أو an بتتحط قبل الاسم المفرد، والاختيار حسب صوت أول حرف.",
+  "vocab": [
+   {
+    "w": "thirty",
+    "ipa": "/ˈθɜːti/",
+    "ar": "تلاتين",
+    "pron": "ثيرتي",
+    "pos": "number",
+    "ex": "My father is thirty years older than me.",
+    "ex_ar": "بابا أكبر مني بتلاتين سنة.",
+    "rel": "thirteen (13) · third",
+    "use": "الـ stress على الأول: THIRty. thirTEEN بالعكس، عشان كده الناس بتتلخبط بينهم في التليفون."
+   },
+   {
+    "w": "forty",
+    "ipa": "/ˈfɔːti/",
+    "ar": "أربعين",
+    "pron": "فورتي",
+    "pos": "number",
+    "ex": "The trip takes forty minutes.",
+    "ex_ar": "الرحلة بتاخد أربعين دقيقة.",
+    "rel": "four (4) · fourteen (14)",
+    "use": "مكتوبة من غير u: forty، مش fourty."
+   },
+   {
+    "w": "fifty",
+    "ipa": "/ˈfɪfti/",
+    "ar": "خمسين",
+    "pron": "فيفتي",
+    "pos": "number",
+    "ex": "Fifty people came to the party.",
+    "ex_ar": "خمسين واحد جم الحفلة.",
+    "rel": "five (5) · fifteen (15)",
+    "use": "النطق /fɪfti/، مش /faɪfti/."
+   },
+   {
+    "w": "sixty",
+    "ipa": "/ˈsɪksti/",
+    "ar": "ستين",
+    "pron": "سيكستي",
+    "pos": "number",
+    "ex": "My grandmother is sixty.",
+    "ex_ar": "جدتي عندها ستين.",
+    "rel": "six (6) · sixteen (16)",
+    "use": "فيها /ks/ في النص."
+   },
+   {
+    "w": "seventy",
+    "ipa": "/ˈsevnti/",
+    "ar": "سبعين",
+    "pron": "سيفنتي",
+    "pos": "number",
+    "ex": "Seventy students study here.",
+    "ex_ar": "سبعين طالب بيدرسوا هنا.",
+    "rel": "seven (7) · seventeen (17)",
+    "use": "بتتقال سريعة: /sevnti/، الـ e الوسطانية بتختفي."
+   },
+   {
+    "w": "eighty",
+    "ipa": "/ˈeɪti/",
+    "ar": "تمانين",
+    "pron": "إيتي",
+    "pos": "number",
+    "ex": "He is eighty years old.",
+    "ex_ar": "هو عنده تمانين سنة.",
+    "rel": "eight (8) · eighteen (18)",
+    "use": "الـ gh مش منطوقة، فبتبقى /ˈeɪti/ بس."
+   },
+   {
+    "w": "ninety",
+    "ipa": "/ˈnaɪnti/",
+    "ar": "تسعين",
+    "pron": "ناينتي",
+    "pos": "number",
+    "ex": "Ninety percent of the students passed.",
+    "ex_ar": "تسعين في المية من الطلبة نجحوا.",
+    "rel": "nine (9) · nineteen (19)",
+    "use": "من غير e: ninety، مش ninetey."
+   },
+   {
+    "w": "hundred",
+    "ipa": "/ˈhʌndrəd/",
+    "ar": "مية",
+    "pron": "هاندرد",
+    "pos": "number",
+    "ex": "There are a hundred pages in the book.",
+    "ex_ar": "في مية صفحة في الكتاب.",
+    "rel": "thousand (ألف) · million (مليون)",
+    "use": "بنقول a hundred أو one hundred، والجمع hundreds لما نتكلم عن كمية كبيرة."
+   },
+   {
+    "w": "zero",
+    "ipa": "/ˈzɪərəʊ/",
+    "ar": "صفر",
+    "pron": "زيرو",
+    "pos": "number",
+    "ex": "My number starts with zero one zero.",
+    "ex_ar": "رقمي بيبدأ صفر واحد صفر.",
+    "rel": "oh (صفر في التليفون) · nil (صفر في النتايج)",
+    "use": "في أمريكا بينطقوها /ˈzɪroʊ/، وفي التليفون ممكن نقول oh."
+   },
+   {
+    "w": "letter",
+    "ipa": "/ˈletə/",
+    "ar": "حرف / جواب",
+    "pron": "ليتر",
+    "pos": "noun",
+    "ex": "The word 'book' has four letters.",
+    "ex_ar": "كلمة book فيها أربع حروف.",
+    "rel": "alphabet · email (إيميل)",
+    "use": "ممكن تكون حرف أبجدي أو جواب ورقي، والمعنى من السياق."
+   },
+   {
+    "w": "alphabet",
+    "ipa": "/ˈælfəbet/",
+    "ar": "الأبجدية",
+    "pron": "ألفابيت",
+    "pos": "noun",
+    "ex": "The English alphabet has 26 letters.",
+    "ex_ar": "الأبجدية الإنجليزية فيها 26 حرف.",
+    "rel": "letter · spelling",
+    "use": "مابنقولش alphabet letter، بنقول letter of the alphabet."
+   },
+   {
+    "w": "spell",
+    "ipa": "/spel/",
+    "ar": "يتهجّى",
+    "pron": "سبيل",
+    "pos": "verb",
+    "ex": "How do you spell your name?",
+    "ex_ar": "اسمك بيتهجّى إزاي؟",
+    "rel": "spelling (الهجاء) · spelt/spelled (الماضي)",
+    "use": "سؤال شائع في التليفون وفي التسجيل. الرد: S-A-R-A."
+   },
+   {
+    "w": "phone",
+    "ipa": "/fəʊn/",
+    "ar": "تليفون",
+    "pron": "فون",
+    "pos": "noun",
+    "ex": "Can I have your phone number?",
+    "ex_ar": "ممكن أخذ رقم تليفونك؟",
+    "rel": "mobile (موبايل) · call (يتصل) · telephone (رسمية)",
+    "use": "phone أو mobile أو cell phone (أمريكي). on the phone = في التليفون."
+   },
+   {
+    "w": "vowel",
+    "ipa": "/ˈvaʊəl/",
+    "ar": "حرف متحرك",
+    "pron": "فاول",
+    "pos": "noun",
+    "ex": "A, E, I, O and U are vowels.",
+    "ex_ar": "A و E و I و O و U حروف متحركة.",
+    "rel": "consonant (حرف ساكن)",
+    "use": "معرفة الحروف المتحركة بتساعدك تختار a أو an صح."
+   },
+   {
+    "w": "double",
+    "ipa": "/ˈdʌbl/",
+    "ar": "مضاعف / مكرر",
+    "pron": "دابل",
+    "pos": "adjective",
+    "ex": "My name is Alla — double L.",
+    "ex_ar": "اسمي آلا — لام مكررة.",
+    "rel": "twice (مرتين) · single (فردي)",
+    "use": "في التهجّي: double L = حرفين L ورا بعض."
+   },
+   {
+    "w": "sound",
+    "ipa": "/saʊnd/",
+    "ar": "صوت",
+    "pron": "ساوند",
+    "pos": "noun",
+    "ex": "The 'a' in 'cat' has a short sound.",
+    "ex_ar": "حرف a في cat صوته قصير.",
+    "rel": "listen (يسمع) · noise (ضجيج)",
+    "use": "في الإنجليزي الحرف ممكن يتنطق بأكتر من صوت، فبنقول sound مش letter."
+   },
+   {
+    "w": "surname",
+    "ipa": "/ˈsɜːneɪm/",
+    "ar": "اسم العيلة",
+    "pron": "سيرنيم",
+    "pos": "noun",
+    "ex": "My surname is Mohamed.",
+    "ex_ar": "اسم عيلتي محمد.",
+    "rel": "first name (الاسم الأول) · family name · last name",
+    "use": "في أمريكا بيقولوا last name، وفي إنجلترا surname، وفي الفورمات family name."
+   }
+  ],
+  "grammar": {
+   "title": "a / an + spelling your name",
+   "ar": "a و an معناهم (واحد) وبيتحطوا قبل الاسم المفرد المعدود: a book, a phone. الفرق بينهم في الصوت مش الحرف: لو أول صوت حرف متحرك (a, e, i, o, u) بنستخدم an: an apple, an email, an hour (لأن h مش منطوقة). ولو أول صوت ساكن بنستخدم a: a book, a university (لأنها بتتنطق /juː/ يعني ساكن). والتهجّي: How do you spell...? بنقول الحروف واحدة واحدة، والحرف المكرر double + الحرف.",
+   "examples": [
+    [
+     "I have a phone and an email address.",
+     "عندي تليفون وعنوان إيميل."
+    ],
+    [
+     "She is an English teacher.",
+     "هي مدرسة إنجليزي."
+    ],
+    [
+     "How do you spell your surname? — M-O-H-A-M-E-D.",
+     "اسم عيلتك بيتهجّى إزاي؟ — م-ح-م-د."
+    ],
+    [
+     "My number is zero one zero, double two, five.",
+     "رقمي صفر واحد صفر، اتنين مكرر، خمسة."
+    ],
+    [
+     "It takes an hour.",
+     "بتاخد ساعة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "a apple",
+     "an apple",
+     "قبل صوت متحرك بنستخدم an."
+    ],
+    [
+     "an university",
+     "a university",
+     "university بتبدأ بصوت /juː/ يعني ساكن، فبتاخد a."
+    ],
+    [
+     "How spell your name?",
+     "How do you spell your name?",
+     "السؤال محتاج do you."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Good morning. Can I have your name, please?",
+    "ar": "صباح الخير. ممكن اسمك من فضلك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, it's Hana Mostafa.",
+    "ar": "أيوه، هناء مصطفى."
+   },
+   {
+    "spk": "A",
+    "text": "How do you spell your surname?",
+    "ar": "اسم عيلتك بيتهجّى إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "M-O-S-T-A-F-A.",
+    "ar": "إم-أو-إس-تي-إيه-إف-إيه."
+   },
+   {
+    "spk": "A",
+    "text": "Thank you. And your phone number?",
+    "ar": "شكرا. ورقم تليفونك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zero one zero, double two, four five six.",
+    "ar": "صفر واحد صفر، اتنين مكرر، أربعة خمسة ستة."
+   },
+   {
+    "spk": "A",
+    "text": "Perfect. The class is at nine, room twenty-one.",
+    "ar": "تمام. الحصة الساعة تسعة، أوضة واحد وعشرين."
+   },
+   {
+    "spk": "B",
+    "text": "Great, thank you very much.",
+    "ar": "جميل، شكرا جزيلا."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Which number is 40?",
+    "options": [
+     "fourteen",
+     "forty",
+     "fourty",
+     "four"
     ],
     "answer": 1,
-    "why": "I am ten."
+    "why": "40 = forty، من غير u."
+   },
+   {
+    "type": "mcq",
+    "q": "I need ___ hour.",
+    "options": [
+     "a",
+     "an",
+     "the",
+     "two"
+    ],
+    "answer": 1,
+    "why": "hour بتبدأ بصوت متحرك (الـ h مش منطوقة) فبتاخد an."
+   },
+   {
+    "type": "mcq",
+    "q": "How do you ___ your name?",
+    "options": [
+     "spell",
+     "spelling",
+     "spelt",
+     "spells"
+    ],
+    "answer": 0,
+    "why": "بعد do you بنستخدم الفعل الأساسي: spell."
+   },
+   {
+    "type": "tf",
+    "q": "The English alphabet has 26 letters.",
+    "answer": true,
+    "why": "الأبجدية الإنجليزية 26 حرف."
    },
    {
     "type": "fill",
-    "q": "I am twenty years ___.",
+    "q": "She is ___ engineer. (a / an)",
     "answers": [
-     "old"
+     "an"
     ],
-    "why": "years old."
+    "why": "engineer بتبدأ بصوت متحرك: an engineer."
+   },
+   {
+    "type": "fill",
+    "q": "Sixty + thirty = ___",
+    "answers": [
+     "ninety"
+    ],
+    "why": "60 + 30 = 90 = ninety."
+   },
+   {
+    "type": "order",
+    "words": [
+     "do",
+     "How",
+     "spell",
+     "you",
+     "it"
+    ],
+    "answer": "How do you spell it",
+    "hint": "بتهجّيه إزاي؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "is",
+     "This",
+     "phone"
+    ],
+    "answer": "This is a phone",
+    "hint": "ده تليفون"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اسم عيلتي بيتهجّى إس-إيه-إر-إيه",
+    "answers": [
+     "My surname is S-A-R-A",
+     "My surname is spelled S-A-R-A"
+    ],
+    "why": "My surname is + التهجّي."
    },
    {
     "type": "translate",
     "dir": "t2ar",
-    "prompt": "three",
+    "prompt": "My phone number is zero one zero.",
     "answers": [
-     "ثلاثة",
-     "ثلاث",
-     "3"
+     "رقم تليفوني صفر واحد صفر",
+     "رقم تليفونى صفر واحد صفر",
+     "رقم موبايلي صفر واحد صفر"
     ],
-    "why": "three = ثلاثة."
+    "why": "My phone number is zero one zero."
    }
-  ]
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which is correct?",
+    "options": [
+     "a email",
+     "an email",
+     "an emails",
+     "a emails"
+    ],
+    "answer": 1,
+    "why": "email بتبدأ بصوت متحرك: an email."
+   },
+   {
+    "type": "mcq",
+    "q": "Which number is 77?",
+    "options": [
+     "seventy-seven",
+     "seventeen-seven",
+     "seven-seven",
+     "seventy-seventh"
+    ],
+    "answer": 0,
+    "why": "77 = seventy-seven."
+   },
+   {
+    "type": "mcq",
+    "q": "In a phone number, we usually say the numbers ___.",
+    "options": [
+     "as one big number",
+     "one by one",
+     "in Arabic",
+     "only in pairs"
+    ],
+    "answer": 1,
+    "why": "أرقام التليفون بتتقال واحدة واحدة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "This",
+     "book",
+     "a"
+    ],
+    "answer": "This is a book",
+    "hint": "ده كتاب"
+   },
+   {
+    "type": "order",
+    "words": [
+     "spell",
+     "you",
+     "Can",
+     "it"
+    ],
+    "answer": "Can you spell it",
+    "hint": "ممكن تهجّيها؟"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u2-l3",
+  "lang": "en",
+  "level": "A1",
+  "unit": 2,
+  "unit_title": "Numbers and Age",
+  "order": 3,
+  "title": "Telling the time",
+  "goal": "Ask and tell the time, and say when things start and finish.",
+  "explain_ar": "عشان تسأل عن الوقت: What time is it? أو What's the time? والرد بيبدأ بـ It's: It's seven o'clock. الساعة الكاملة بنقول فيها o'clock. ونص الساعة half past seven = 7:30. وربع الساعة quarter past seven = 7:15، و quarter to eight = 7:45 (ربع قبل التمانية). ولما تقول حاجة بتحصل في وقت معين بنستخدم at: The class starts at nine. وفي الصبح بنقول in the morning، وبالليل at night. خد بالك: الساعة 12 بالليل midnight، و 12 الضهر midday أو noon.",
+  "vocab": [
+   {
+    "w": "time",
+    "ipa": "/taɪm/",
+    "ar": "وقت",
+    "pron": "تايم",
+    "pos": "noun",
+    "ex": "What time is it?",
+    "ex_ar": "الساعة كام؟",
+    "rel": "hour (ساعة كاملة) · clock (ساعة الحيط)",
+    "use": "What time...? للسؤال عن الوقت. و on time = في الميعاد، in time = قبل الميعاد."
+   },
+   {
+    "w": "clock",
+    "ipa": "/klɒk/",
+    "ar": "ساعة (حيط أو منبه)",
+    "pron": "كلوك",
+    "pos": "noun",
+    "ex": "The clock in the kitchen is fast.",
+    "ex_ar": "الساعة اللي في المطبخ مقدمة.",
+    "rel": "watch (ساعة يد) · o'clock",
+    "use": "clock للحائط والمنبه، و watch لساعة اليد."
+   },
+   {
+    "w": "hour",
+    "ipa": "/ˈaʊə/",
+    "ar": "ساعة (مدة)",
+    "pron": "آور",
+    "pos": "noun",
+    "ex": "The lesson is one hour.",
+    "ex_ar": "الدرس ساعة واحدة.",
+    "rel": "minute (دقيقة) · o'clock (الساعة في الوقت)",
+    "use": "hour مدة زمنية، و o'clock للساعة في التوقيت. الـ h مش منطوقة."
+   },
+   {
+    "w": "minute",
+    "ipa": "/ˈmɪnɪt/",
+    "ar": "دقيقة",
+    "pron": "مينيت",
+    "pos": "noun",
+    "ex": "Wait five minutes, please.",
+    "ex_ar": "استنى خمس دقايق من فضلك.",
+    "rel": "hour · second (ثانية)",
+    "use": "بنقول five minutes، والجمع minutes. Just a minute = لحظة."
+   },
+   {
+    "w": "o'clock",
+    "ipa": "/əˈklɒk/",
+    "ar": "الساعة (بالظبط)",
+    "pron": "أوكلوك",
+    "pos": "adverb",
+    "ex": "It's eight o'clock.",
+    "ex_ar": "الساعة تمانية بالظبط.",
+    "rel": "hour · clock",
+    "use": "بتتحط بس مع الساعة الكاملة: seven o'clock، مش seven fifteen o'clock."
+   },
+   {
+    "w": "half",
+    "ipa": "/hɑːf/",
+    "ar": "نص",
+    "pron": "هاف",
+    "pos": "noun",
+    "ex": "It's half past six.",
+    "ex_ar": "الساعة ستة ونص.",
+    "rel": "quarter (ربع) · whole (كامل)",
+    "use": "half past + الساعة = والنص. في أمريكا ممكن يقولوا six thirty."
+   },
+   {
+    "w": "quarter",
+    "ipa": "/ˈkwɔːtə/",
+    "ar": "ربع",
+    "pron": "كوارتر",
+    "pos": "noun",
+    "ex": "It's a quarter past nine.",
+    "ex_ar": "الساعة تسعة وربع.",
+    "rel": "half · past · to",
+    "use": "quarter past = وربع، quarter to = إلا ربع."
+   },
+   {
+    "w": "past",
+    "ipa": "/pɑːst/",
+    "ar": "بعد / و(دقايق)",
+    "pron": "باست",
+    "pos": "preposition",
+    "ex": "It's ten past three.",
+    "ex_ar": "الساعة تلاتة وعشر دقايق.",
+    "rel": "to (إلا) · after",
+    "use": "past للساعة اللي عدت: ten past three. أما to فمعناها إلا."
+   },
+   {
+    "w": "morning",
+    "ipa": "/ˈmɔːnɪŋ/",
+    "ar": "الصبح",
+    "pron": "مورنينج",
+    "pos": "noun",
+    "ex": "I study in the morning.",
+    "ex_ar": "بدرس في الصبح.",
+    "rel": "afternoon · evening · night",
+    "use": "in the morning = في الصبح. Good morning تحية الصبح."
+   },
+   {
+    "w": "afternoon",
+    "ipa": "/ˌɑːftəˈnuːn/",
+    "ar": "بعد الظهر",
+    "pron": "أفترنون",
+    "pos": "noun",
+    "ex": "The class is in the afternoon.",
+    "ex_ar": "الحصة بعد الظهر.",
+    "rel": "morning · evening",
+    "use": "in the afternoon. ومن 12 الضهر لحد المغرب تقريبا."
+   },
+   {
+    "w": "evening",
+    "ipa": "/ˈiːvnɪŋ/",
+    "ar": "المساء",
+    "pron": "إيفنينج",
+    "pos": "noun",
+    "ex": "We watch TV in the evening.",
+    "ex_ar": "بنشوف تلفزيون في المساء.",
+    "rel": "night · afternoon",
+    "use": "in the evening = بعد المغرب لحد وقت النوم."
+   },
+   {
+    "w": "night",
+    "ipa": "/naɪt/",
+    "ar": "الليل",
+    "pron": "نايت",
+    "pos": "noun",
+    "ex": "I sleep eight hours at night.",
+    "ex_ar": "بنام تمن ساعات بالليل.",
+    "rel": "evening · day",
+    "use": "at night (مش in the night). Goodnight قبل النوم."
+   },
+   {
+    "w": "early",
+    "ipa": "/ˈɜːli/",
+    "ar": "مبكر",
+    "pron": "إيرلي",
+    "pos": "adverb",
+    "ex": "I get up early.",
+    "ex_ar": "بصحى بدري.",
+    "rel": "late (عكس) · on time",
+    "use": "early bird = اللي بيصحى بدري. عكسها late."
+   },
+   {
+    "w": "late",
+    "ipa": "/leɪt/",
+    "ar": "متأخر",
+    "pron": "ليت",
+    "pos": "adjective",
+    "ex": "Sorry, I'm late.",
+    "ex_ar": "آسف، أنا متأخر.",
+    "rel": "early (عكس) · on time",
+    "use": "be late = يتأخر. و late at night = في آخر الليل."
+   },
+   {
+    "w": "start",
+    "ipa": "/stɑːt/",
+    "ar": "يبدأ",
+    "pron": "ستارت",
+    "pos": "verb",
+    "ex": "The lesson starts at seven.",
+    "ex_ar": "الدرس بيبدأ الساعة سبعة.",
+    "rel": "begin (مرادف) · finish (عكس)",
+    "use": "starts at + الساعة. و start with = يبدأ بـ."
+   },
+   {
+    "w": "finish",
+    "ipa": "/ˈfɪnɪʃ/",
+    "ar": "ينتهي / يخلص",
+    "pron": "فينيش",
+    "pos": "verb",
+    "ex": "I finish work at four.",
+    "ex_ar": "بخلص شغل الساعة أربعة.",
+    "rel": "end (مرادف) · start (عكس)",
+    "use": "finish at + الساعة، finish + فعل بـ ing: I finish working."
+   },
+   {
+    "w": "when",
+    "ipa": "/wen/",
+    "ar": "إمتى / لما",
+    "pron": "وين",
+    "pos": "adverb",
+    "ex": "When does the class start?",
+    "ex_ar": "الحصة بتبدأ إمتى؟",
+    "rel": "what time (الساعة كام) · while (بينما)",
+    "use": "When...? للسؤال عن الوقت أو اليوم. What time...? للساعة بس."
+   }
+  ],
+  "grammar": {
+   "title": "Telling the time + at",
+   "ar": "الوقت في الإنجليزي بيتبني على 12 ساعة. السؤال: What time is it? والرد: It's + الوقت. الساعة الكاملة: It's six o'clock. والنص: half past six (6:30). والربع: quarter past six (6:15) و quarter to seven (6:45). وأي دقايق تانية: ten past six (6:10)، twenty to seven (6:40). لو عايز توضح الصبح أو المساء: six o'clock in the morning / seven in the evening، و 12 بالليل midnight. ولما تقول ميعاد حاجة بنستخدم at: at nine o'clock, at half past two. مع الأيام بنستخدم on، ومع الشهور in.",
+   "examples": [
+    [
+     "What time is it? — It's half past eight.",
+     "الساعة كام؟ — تمانية ونص."
+    ],
+    [
+     "The class starts at nine o'clock.",
+     "الحصة بتبدأ الساعة تسعة."
+    ],
+    [
+     "I have lunch at quarter past two.",
+     "بتغدى الساعة اتنين وربع."
+    ],
+    [
+     "We finish at quarter to six.",
+     "بنخلص الساعة ستة إلا ربع."
+    ],
+    [
+     "I get up at six in the morning.",
+     "بصحى الساعة ستة الصبح."
+    ]
+   ],
+   "mistakes": [
+    [
+     "It's seven fifteen o'clock.",
+     "It's seven fifteen. / It's quarter past seven.",
+     "o'clock للساعة الكاملة بس."
+    ],
+    [
+     "The class starts in nine.",
+     "The class starts at nine.",
+     "مع الساعة بنستخدم at، مش in."
+    ],
+    [
+     "What time is now?",
+     "What time is it now?",
+     "لازم it: What time is it?"
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Excuse me, what time is it?",
+    "ar": "لو سمحت، الساعة كام؟"
+   },
+   {
+    "spk": "B",
+    "text": "It's quarter past seven.",
+    "ar": "الساعة سبعة وربع."
+   },
+   {
+    "spk": "A",
+    "text": "Thank you. When does the English class start?",
+    "ar": "شكرا. حصة الإنجليزي بتبدأ إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "At half past seven. We have ten minutes.",
+    "ar": "الساعة سبعة ونص. عندنا عشر دقايق."
+   },
+   {
+    "spk": "A",
+    "text": "Good. And when does it finish?",
+    "ar": "تمام. وبتخلص إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "At nine o'clock. Two hours.",
+    "ar": "الساعة تسعة. ساعتين."
+   },
+   {
+    "spk": "A",
+    "text": "Are you usually early?",
+    "ar": "أنت عادة بتجي بدري؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, I'm never late. Let's go in.",
+    "ar": "أيوه، عمري ما بتأخر. يلا ندخل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "7:30 is ___.",
+    "options": [
+     "half past seven",
+     "quarter past seven",
+     "seven past half",
+     "half to seven"
+    ],
+    "answer": 0,
+    "why": "7:30 = half past seven."
+   },
+   {
+    "type": "mcq",
+    "q": "The lesson starts ___ nine o'clock.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "to"
+    ],
+    "answer": 2,
+    "why": "مع الساعة بنستخدم at."
+   },
+   {
+    "type": "mcq",
+    "q": "8:45 is ___.",
+    "options": [
+     "quarter past eight",
+     "quarter to nine",
+     "half past eight",
+     "quarter to eight"
+    ],
+    "answer": 1,
+    "why": "8:45 = ربع قبل التسعة = quarter to nine."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'It's five o'clock' for 5:00.",
+    "answer": true,
+    "why": "الساعة الكاملة بتاخد o'clock."
+   },
+   {
+    "type": "fill",
+    "q": "I get up at six ___ the morning.",
+    "answers": [
+     "in"
+    ],
+    "why": "in the morning."
+   },
+   {
+    "type": "fill",
+    "q": "The film finishes ___ ten o'clock. (at / in)",
+    "answers": [
+     "at"
+    ],
+    "why": "at + الساعة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "time",
+     "What",
+     "it",
+     "is"
+    ],
+    "answer": "What time is it",
+    "hint": "الساعة كام؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "at",
+     "starts",
+     "The",
+     "class",
+     "nine"
+    ],
+    "answer": "The class starts at nine",
+    "hint": "الحصة بتبدأ الساعة تسعة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الساعة تمانية ونص",
+    "answers": [
+     "It is half past eight",
+     "It's half past eight",
+     "it is half past eight"
+    ],
+    "why": "It's half past eight."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "I finish work at four o'clock.",
+    "answers": [
+     "بخلص شغل الساعة أربعة",
+     "أخلص الشغل الساعة أربعة",
+     "بخلص الشغل الساعة اربعة"
+    ],
+    "why": "I finish work at four o'clock."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What time ___ it?",
+    "options": [
+     "are",
+     "is",
+     "am",
+     "do"
+    ],
+    "answer": 1,
+    "why": "It is: What time is it?"
+   },
+   {
+    "type": "mcq",
+    "q": "12:00 at night is ___.",
+    "options": [
+     "midday",
+     "noon",
+     "midnight",
+     "morning"
+    ],
+    "answer": 2,
+    "why": "12 بالليل = midnight، و 12 الضهر = midday / noon."
+   },
+   {
+    "type": "mcq",
+    "q": "I sleep ___ night.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "to"
+    ],
+    "answer": 1,
+    "why": "at night، مش in the night."
+   },
+   {
+    "type": "order",
+    "words": [
+     "o'clock",
+     "is",
+     "It",
+     "seven"
+    ],
+    "answer": "It is seven o'clock",
+    "hint": "الساعة سبعة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "early",
+     "get",
+     "I",
+     "up"
+    ],
+    "answer": "I get up early",
+    "hint": "بصحى بدري"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u2-test",
+  "lang": "en",
+  "level": "A1",
+  "unit": 2,
+  "unit_title": "Numbers and Age",
+  "order": 4,
+  "title": "Unit 2 review test: numbers, age, spelling, time",
+  "goal": "Check your numbers to 100, your spelling, and telling the time before moving to Unit 3.",
+  "explain_ar": "اختبار مراجعة الوحدة التانية. كل حاجة فيه من دروس الأرقام والسن والتهجّي والوقت. راجع: العشرات (thirty, forty... ninety)، والفرق بين thirteen و thirty، وجمع الأسماء (years old, two children)، و a / an حسب الصوت، والساعة (o'clock, half past, quarter to)، و at مع الوقت. محتاج 70% عشان الدرس يتحسب مكتمل.",
+  "vocab": [
+   {
+    "w": "twenty",
+    "ipa": "/ˈtwenti/",
+    "ar": "عشرين",
+    "pron": "توينتي",
+    "pos": "number",
+    "ex": "I'm twenty years old.",
+    "ex_ar": "عندي عشرين سنة.",
+    "rel": "twelve · thirteen",
+    "use": "مراجعة: stress على الأول."
+   },
+   {
+    "w": "hundred",
+    "ipa": "/ˈhʌndrəd/",
+    "ar": "مية",
+    "pron": "هاندرد",
+    "pos": "number",
+    "ex": "A hundred students study here.",
+    "ex_ar": "مية طالب بيدرسوا هنا.",
+    "rel": "thousand · million",
+    "use": "مراجعة: a hundred."
+   },
+   {
+    "w": "zero",
+    "ipa": "/ˈzɪərəʊ/",
+    "ar": "صفر",
+    "pron": "زيرو",
+    "pos": "number",
+    "ex": "The number starts with zero.",
+    "ex_ar": "الرقم بيبدأ بصفر.",
+    "rel": "oh · nil",
+    "use": "مراجعة: في التليفون ممكن نقول oh."
+   },
+   {
+    "w": "o'clock",
+    "ipa": "/əˈklɒk/",
+    "ar": "الساعة بالظبط",
+    "pron": "أوكلوك",
+    "pos": "adverb",
+    "ex": "It's nine o'clock.",
+    "ex_ar": "الساعة تسعة.",
+    "rel": "hour · clock",
+    "use": "مراجعة: للساعة الكاملة بس."
+   },
+   {
+    "w": "half",
+    "ipa": "/hɑːf/",
+    "ar": "نص",
+    "pron": "هاف",
+    "pos": "noun",
+    "ex": "It's half past five.",
+    "ex_ar": "الساعة خمسة ونص.",
+    "rel": "quarter · whole",
+    "use": "مراجعة: half past."
+   },
+   {
+    "w": "quarter",
+    "ipa": "/ˈkwɔːtə/",
+    "ar": "ربع",
+    "pron": "كوارتر",
+    "pos": "noun",
+    "ex": "It's quarter to seven.",
+    "ex_ar": "الساعة سبعة إلا ربع.",
+    "rel": "half · past · to",
+    "use": "مراجعة: quarter past / quarter to."
+   },
+   {
+    "w": "early",
+    "ipa": "/ˈɜːli/",
+    "ar": "مبكر",
+    "pron": "إيرلي",
+    "pos": "adverb",
+    "ex": "I arrive early.",
+    "ex_ar": "بوصل بدري.",
+    "rel": "late",
+    "use": "مراجعة: عكس late."
+   },
+   {
+    "w": "late",
+    "ipa": "/leɪt/",
+    "ar": "متأخر",
+    "pron": "ليت",
+    "pos": "adjective",
+    "ex": "She is never late.",
+    "ex_ar": "هي عمرها ما بتتأخر.",
+    "rel": "early · on time",
+    "use": "مراجعة: be late."
+   }
+  ],
+  "grammar": {
+   "title": "Unit 2 grammar in one place",
+   "ar": "ملخص الوحدة: الأرقام 1-100، والعشرات (thirty, forty, fifty, sixty, seventy, eighty, ninety)، والجمع s / es / ies مع الشواذ (children, people, men, women). السن: I'm + رقم + years old، و one year old. a / an حسب صوت أول حرف. الوقت: What time is it? / It's + الوقت، مع o'clock و half past و quarter past/to، و at قبل الساعة، و in the morning / at night.",
+   "examples": [
+    [
+     "My sister is thirty-two years old.",
+     "أختي عندها اتنين وتلاتين سنة."
+    ],
+    [
+     "There are forty children in the school.",
+     "في أربعين طفل في المدرسة."
+    ],
+    [
+     "It's quarter past ten.",
+     "الساعة عشرة وربع."
+    ],
+    [
+     "The meeting is at half past eight.",
+     "الاجتماع الساعة تمانية ونص."
+    ]
+   ],
+   "mistakes": [
+    [
+     "fourty",
+     "forty",
+     "40 من غير u."
+    ],
+    [
+     "It's ten o'clock fifteen.",
+     "It's ten fifteen.",
+     "o'clock للساعة الكاملة بس."
+    ],
+    [
+     "two childs",
+     "two children",
+     "جمع شاذ."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hi, how old is your brother?",
+    "ar": "أهلا، أخوك عنده كام سنة؟"
+   },
+   {
+    "spk": "B",
+    "text": "He's thirteen. My sister is thirty.",
+    "ar": "عنده تلتاشر. وأختي عندها تلاتين."
+   },
+   {
+    "spk": "A",
+    "text": "And what time does your class start?",
+    "ar": "وحصتك بتبدأ الساعة كام؟"
+   },
+   {
+    "spk": "B",
+    "text": "At quarter to six in the evening.",
+    "ar": "الساعة ستة إلا ربع بالليل."
+   },
+   {
+    "spk": "A",
+    "text": "That's early! How many students are in it?",
+    "ar": "ده بدري! فيها كام طالب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Twenty-two. My number is in the group — zero one zero, double two.",
+    "ar": "اتنين وعشرين. رقمي في الجروب: صفر واحد صفر، اتنين مكرر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Which is 90?",
+    "options": [
+     "nineteen",
+     "ninetey",
+     "ninety",
+     "ninth"
+    ],
+    "answer": 2,
+    "why": "90 = ninety، من غير e."
+   },
+   {
+    "type": "mcq",
+    "q": "It's 6:15. Say the time.",
+    "options": [
+     "quarter to six",
+     "quarter past six",
+     "half past six",
+     "six o'clock"
+    ],
+    "answer": 1,
+    "why": "6:15 = quarter past six."
+   },
+   {
+    "type": "mcq",
+    "q": "She is ___ old.",
+    "options": [
+     "thirty years",
+     "thirty year",
+     "thirty years old",
+     "thirty old years"
+    ],
+    "answer": 2,
+    "why": "thirty years old."
+   },
+   {
+    "type": "mcq",
+    "q": "I need ___ umbrella.",
+    "options": [
+     "a",
+     "an",
+     "two",
+     "the a"
+    ],
+    "answer": 1,
+    "why": "umbrella بتبدأ بصوت متحرك: an umbrella."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'at night'.",
+    "answer": true,
+    "why": "at night، مش in the night."
+   },
+   {
+    "type": "tf",
+    "q": "The plural of 'woman' is 'womans'.",
+    "answer": false,
+    "why": "women."
+   },
+   {
+    "type": "fill",
+    "q": "The class starts ___ nine o'clock.",
+    "answers": [
+     "at"
+    ],
+    "why": "at + الساعة."
+   },
+   {
+    "type": "fill",
+    "q": "I'm ___ years old. (18)",
+    "answers": [
+     "eighteen"
+    ],
+    "why": "18 = eighteen."
+   },
+   {
+    "type": "order",
+    "words": [
+     "past",
+     "It's",
+     "half",
+     "seven"
+    ],
+    "answer": "It's half past seven",
+    "hint": "الساعة سبعة ونص"
+   },
+   {
+    "type": "order",
+    "words": [
+     "years",
+     "She",
+     "is",
+     "forty",
+     "old"
+    ],
+    "answer": "She is forty years old",
+    "hint": "هي عندها أربعين سنة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الحصة بتبدأ الساعة تمانية",
+    "answers": [
+     "The class starts at eight",
+     "The lesson starts at eight",
+     "the class starts at eight"
+    ],
+    "why": "starts at + الساعة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "It's quarter to nine.",
+    "answers": [
+     "الساعة تسعة إلا ربع",
+     "الساعه تسعه الا ربع",
+     "الساعة 9 إلا ربع"
+    ],
+    "why": "quarter to nine = إلا ربع."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which sentence is correct?",
+    "options": [
+     "He have twenty years.",
+     "He is twenty years old.",
+     "He are twenty years old.",
+     "He is twenty year old."
+    ],
+    "answer": 1,
+    "why": "He is + twenty years old."
+   },
+   {
+    "type": "mcq",
+    "q": "12:00 in the day is ___.",
+    "options": [
+     "midnight",
+     "midday",
+     "morning",
+     "evening"
+    ],
+    "answer": 1,
+    "why": "12 الضهر = midday / noon."
+   },
+   {
+    "type": "order",
+    "words": [
+     "time",
+     "is",
+     "What",
+     "it"
+    ],
+    "answer": "What time is it",
+    "hint": "الساعة كام؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "is",
+     "It",
+     "quarter",
+     "past",
+     "ten"
+    ],
+    "answer": "It is a quarter past ten",
+    "hint": "الساعة عشرة وربع"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u3-l1",
@@ -665,269 +3461,455 @@
   "unit_title": "Family and Friends",
   "order": 1,
   "title": "My family",
-  "goal": "Talk about immediate family members using possessive adjectives and simple verbs.",
-  "explain_ar": "أهلاً بيكم يا جماعة! النهاردة هنتكلم عن عيلتنا (my family). عشان نقول دي أمي أو ده أخي، بنستخدم صفات الملكية زي my (بتاعي)، your (بتاعك)، his (بتاعه)، و her (بتاعتها). مثلاً، لما تحب تقدم مامتك تقول: 'This is my mother, her name is Fatma'. وكمان بنستخدم فيرب to have عشان نقول عندنا إخوة أو أخوات، زي: 'I have one brother and two sisters'. الموضوع سهل خالص وبسيط، ركزوا معانا في الأمثلة عشان تبقوا بلبُلب في الإنجليزي!",
+  "goal": "Name the people in your family and say how they are related to you.",
+  "explain_ar": "الدرس ده عن العيلة. father و mother هما الأب والأم، والاتنين مع بعض parents. brother و sister للأخ والأخت، و son و daughter للابن والبنت. husband و wife للزوج والزوجة. الأكبر سنا: grandmother و grandfather، والأعمام والعمات: uncle و aunt، وابن أو بنت العم أو الخال: cousin. عشان تقول إن حد بتاع حد بنستخدم 's: my father's name = اسم بابا، و Sara's brother = أخو سارة. وخد بالك: العيلة في الإنجليزي بتيجي بعد my، زي my mother، مش mother my.",
   "vocab": [
    {
     "w": "family",
-    "ar": "عائلة",
+    "ipa": "/ˈfæməli/",
+    "ar": "عيلة",
     "pron": "فاميلي",
     "pos": "noun",
-    "ex": "I love my family very much.",
-    "ex_ar": "أنا بحب عيلتي قوي."
-   },
-   {
-    "w": "father",
-    "ar": "أب",
-    "pron": "فاذر",
-    "pos": "noun",
-    "ex": "My father is a teacher.",
-    "ex_ar": "أبويا مدرس."
+    "ex": "My family lives in Cairo.",
+    "ex_ar": "عيلتي ساكنة في القاهرة.",
+    "rel": "parents · relatives (أقارب)",
+    "use": "family ممكن تكون مفرد أو جمع في المعنى: My family is big / My family are here. الجمع families."
    },
    {
     "w": "mother",
+    "ipa": "/ˈmʌðə/",
     "ar": "أم",
-    "pron": "ماذر",
+    "pron": "مَذَر",
     "pos": "noun",
-    "ex": "Her mother is very kind.",
-    "ex_ar": "مامتها طيبة جداً."
+    "ex": "My mother is a teacher.",
+    "ex_ar": "أمي مدرسة.",
+    "rel": "mom / mum (ماما) · father · parents",
+    "use": "في الكلام بنقول mum (بريطاني) أو mom (أمريكي). mother رسمية شوية."
    },
    {
-    "w": "brother",
-    "ar": "أخ",
-    "pron": "براذر",
+    "w": "father",
+    "ipa": "/ˈfɑːðə/",
+    "ar": "أب",
+    "pron": "فاذَر",
     "pos": "noun",
-    "ex": "I have an older brother.",
-    "ex_ar": "عندي أخ أكبر مني."
-   },
-   {
-    "w": "sister",
-    "ar": "أخت",
-    "pron": "سيستر",
-    "pos": "noun",
-    "ex": "His sister is ten years old.",
-    "ex_ar": "أخته عندها عشر سنين."
+    "ex": "My father works in a bank.",
+    "ex_ar": "بابا بيشتغل في بنك.",
+    "rel": "dad (بابا) · mother · parents",
+    "use": "dad في الكلام، father في الرسمي والكتابة."
    },
    {
     "w": "parents",
-    "ar": "الوالدين (الأم والأب)",
+    "ipa": "/ˈpeərənts/",
+    "ar": "الوالدين",
     "pron": "بيرنتس",
     "pos": "noun",
-    "ex": "My parents live in Cairo.",
-    "ex_ar": "والديّ عايشين في القاهرة."
+    "ex": "My parents are from Alexandria.",
+    "ex_ar": "والديّا من الإسكندرية.",
+    "rel": "parent (مفرد) · family",
+    "use": "دايما جمع في المعنى. parent واحد = أب أو أم."
+   },
+   {
+    "w": "brother",
+    "ipa": "/ˈbrʌðə/",
+    "ar": "أخ",
+    "pron": "برَذَر",
+    "pos": "noun",
+    "ex": "I have one brother and two sisters.",
+    "ex_ar": "عندي أخ واحد وأختين.",
+    "rel": "sister · siblings (الأخوات)",
+    "use": "big brother = أخ كبير، little brother = أخ صغير."
+   },
+   {
+    "w": "sister",
+    "ipa": "/ˈsɪstə/",
+    "ar": "أخت",
+    "pron": "سيستر",
+    "pos": "noun",
+    "ex": "My sister studies medicine.",
+    "ex_ar": "أختي بتدرس طب.",
+    "rel": "brother · siblings",
+    "use": "بنستخدمها كمان للصاحبة القريبة جدا في الكلام: She's like a sister to me."
+   },
+   {
+    "w": "son",
+    "ipa": "/sʌn/",
+    "ar": "ابن",
+    "pron": "سَن",
+    "pos": "noun",
+    "ex": "Their son is five years old.",
+    "ex_ar": "ابنهم عنده خمس سنين.",
+    "rel": "daughter · child",
+    "use": "نفس نطق sun (الشمس). الجمع sons."
+   },
+   {
+    "w": "daughter",
+    "ipa": "/ˈdɔːtə/",
+    "ar": "بنت (ابنة)",
+    "pron": "دوتر",
+    "pos": "noun",
+    "ex": "My daughter goes to school.",
+    "ex_ar": "بنتي بتروح المدرسة.",
+    "rel": "son · child",
+    "use": "الـ gh مش منطوقة: /ˈdɔːtə/."
    },
    {
     "w": "husband",
+    "ipa": "/ˈhʌzbənd/",
     "ar": "زوج",
     "pron": "هازبند",
     "pos": "noun",
-    "ex": "Her husband works in a bank.",
-    "ex_ar": "جوزها شغال في بنك."
+    "ex": "Her husband is a doctor.",
+    "ex_ar": "جوزها دكتور.",
+    "rel": "wife · married",
+    "use": "husband للزوج، wife للزوجة."
    },
    {
     "w": "wife",
+    "ipa": "/waɪf/",
     "ar": "زوجة",
     "pron": "وايف",
     "pos": "noun",
-    "ex": "His wife is a doctor.",
-    "ex_ar": "مراته دكتورة."
+    "ex": "His wife is from Sudan.",
+    "ex_ar": "مراته من السودان.",
+    "rel": "husband · married",
+    "use": "الجمع الشاذ: wives."
+   },
+   {
+    "w": "grandmother",
+    "ipa": "/ˈɡrænmʌðə/",
+    "ar": "جدة",
+    "pron": "جرانمَذَر",
+    "pos": "noun",
+    "ex": "My grandmother is sixty-five.",
+    "ex_ar": "جدتي عندها خمسة وستين.",
+    "rel": "grandfather · grandma (جدة، عادية)",
+    "use": "في الكلام: grandma أو granny. الجمع grandmothers."
+   },
+   {
+    "w": "grandfather",
+    "ipa": "/ˈɡrænfɑːðə/",
+    "ar": "جد",
+    "pron": "جرانفاذَر",
+    "pos": "noun",
+    "ex": "My grandfather lives in Tanta.",
+    "ex_ar": "جدي ساكن في طنطا.",
+    "rel": "grandmother · grandpa",
+    "use": "في الكلام: grandpa أو grandad."
+   },
+   {
+    "w": "uncle",
+    "ipa": "/ˈʌŋkl/",
+    "ar": "عم / خال",
+    "pron": "أنكل",
+    "pos": "noun",
+    "ex": "My uncle works in Dubai.",
+    "ex_ar": "عمي بيشتغل في دبي.",
+    "rel": "aunt · cousin",
+    "use": "الإنجليزي مابيفرقش بين عم وخال، ولا بين عمة وخالة."
+   },
+   {
+    "w": "aunt",
+    "ipa": "/ɑːnt/",
+    "ar": "عمة / خالة",
+    "pron": "آنت",
+    "pos": "noun",
+    "ex": "My aunt is a nurse.",
+    "ex_ar": "خالتي ممرضة.",
+    "rel": "uncle · cousin",
+    "use": "في أمريكا بتتنطق /ænt/."
+   },
+   {
+    "w": "cousin",
+    "ipa": "/ˈkʌzn/",
+    "ar": "ابن أو بنت العم أو الخال",
+    "pron": "كازن",
+    "pos": "noun",
+    "ex": "My cousin is my best friend.",
+    "ex_ar": "ابن خالتي أعز أصحابي.",
+    "rel": "uncle · aunt",
+    "use": "cousin للمذكر والمؤنث، والجمع cousins."
+   },
+   {
+    "w": "child",
+    "ipa": "/tʃaɪld/",
+    "ar": "طفل",
+    "pron": "تشايلد",
+    "pos": "noun",
+    "ex": "They have two children.",
+    "ex_ar": "عندهم طفلين.",
+    "rel": "children (الجمع) · kid (طفل، عادية)",
+    "use": "الجمع الشاذ: children. kid أسهل وأكثر شيوعا في الكلام."
+   },
+   {
+    "w": "married",
+    "ipa": "/ˈmærid/",
+    "ar": "متجوز",
+    "pron": "ماريد",
+    "pos": "adjective",
+    "ex": "My sister is married.",
+    "ex_ar": "أختي متجوزة.",
+    "rel": "marry (يتجوز) · single (أعزب) · husband · wife",
+    "use": "be married = متجوز، و get married = يتجوز (الفرح نفسه)."
    }
   ],
   "grammar": {
-   "title": "Possessive Adjectives (صفات الملكية)",
-   "ar": "عشان نقول إن الحاجة دي تخص حد، بنستخدم صفات الملكية زي my (للمتكلم)، your (للمخاطب)، his (للمفرد المذكر)، و her (للمفرد المؤنث). بيجوا قبل الاسم دايماً ومش بيتلزقوا فيه.",
+   "title": "Possessive 's: my father's name",
+   "ar": "عشان تقول إن حاجة بتاعة شخص، بنحط 's على اسم الشخص: my father's car = عربية بابا، Sara's brother = أخو سارة. ولو الاسم جمع بينتهي بـ s، بنحط الفاصلة لوحدها: my parents' house = بيت والديّا. الترتيب مهم: اللي بيملك بييجي الأول + 's + الحاجة: Omar's phone، مش the phone Omar's. وضمائر الملكية (my, your, his, her) بتغني عن 's: my father's name = his name.",
    "examples": [
     [
-     "This is my father.",
-     "هذا أبي."
+     "My father's name is Ahmed.",
+     "اسم بابا أحمد."
     ],
     [
-     "What is your mother's name?",
-     "ما اسم والدتك؟"
+     "Sara's brother is a doctor.",
+     "أخو سارة دكتور."
     ],
     [
-     "His brother is tall.",
-     "أخوه طويل."
+     "My parents' house is in Giza.",
+     "بيت والديّا في الجيزة."
     ],
     [
-     "Her sister is smart.",
-     "أختها ذكية."
+     "What's your sister's name?",
+     "اسم أختك إيه؟"
+    ],
+    [
+     "My cousin's wife is from Sudan.",
+     "مرات ابن خالتي من السودان."
+    ]
+   ],
+   "mistakes": [
+    [
+     "the name my father",
+     "my father's name",
+     "المالك بييجي الأول وبعده 's."
+    ],
+    [
+     "my fathers name",
+     "my father's name",
+     "لازم الفاصلة العليا والـ s."
+    ],
+    [
+     "Sara brother",
+     "Sara's brother",
+     "من غير 's الجملة بتتلخبط."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Hello, Ali! Who is this?",
-    "ar": "أهلاً يا علي! مين ده؟"
+    "text": "Is this a photo of your family?",
+    "ar": "دي صورة عيلتك؟"
    },
    {
     "spk": "B",
-    "text": "Hello, John! This is my father, and this is my mother.",
-    "ar": "أهلاً يا جون! ده أبويا، ودي أمي."
+    "text": "Yes. This is my father and this is my mother.",
+    "ar": "أيوه. ده بابا ودي ماما."
    },
    {
     "spk": "A",
-    "text": "Nice to meet them! Do you have any brothers?",
-    "ar": "تشرفت بيهم! عندك إخوات ولاد؟"
+    "text": "And who is the young man next to your mother?",
+    "ar": "ومين الشاب اللي جنب ماما؟"
    },
    {
     "spk": "B",
-    "text": "Yes, I have one brother and two sisters.",
-    "ar": "أه، عندي أخ واحد وأختين."
+    "text": "That's my brother, Ali. He's twenty-five.",
+    "ar": "ده أخويا علي. عنده خمسة وعشرين."
    },
    {
     "spk": "A",
-    "text": "What is your brother's name?",
-    "ar": "اسم أخوك ايه؟"
+    "text": "Is he married?",
+    "ar": "هو متجوز؟"
    },
    {
     "spk": "B",
-    "text": "His name is Omar.",
-    "ar": "اسمه عمر."
+    "text": "Yes, his wife is a teacher. They have one child.",
+    "ar": "أيوه، مراته مدرسة. عندهم طفل واحد."
+   },
+   {
+    "spk": "A",
+    "text": "And your sister?",
+    "ar": "وأختك؟"
+   },
+   {
+    "spk": "B",
+    "text": "She's not married. She lives with my parents in Tanta.",
+    "ar": "هي مش متجوزة. ساكنة مع والديّا في طنطا."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Choose the correct word: This is ___ mother. Her name is Mona.",
+    "q": "My mother's brother is my ___.",
     "options": [
-     "I",
-     "he",
-     "they",
-     "my"
-    ],
-    "answer": 3,
-    "why": "بنستخدم my عشان نعبر عن الملكية ونقول دي أمي أنا."
-   },
-   {
-    "type": "tf",
-    "q": "We use 'his' for a female and 'her' for a male.",
-    "answer": false,
-    "why": "العكس صحيح، his للمذكر و her للمؤنث."
-   },
-   {
-    "type": "fill",
-    "q": "I have one ___ and two sisters.",
-    "answers": [
+     "uncle",
+     "aunt",
+     "cousin",
      "brother"
     ],
-    "why": "الكلمة المناسبة هنا هي brother (أخ) عشان معها sister."
-   },
-   {
-    "type": "order",
-    "words": [
-     "is",
-     "This",
-     "father",
-     "my"
-    ],
-    "answer": "This is my father",
-    "hint": "ابدأ بـ This"
-   },
-   {
-    "type": "translate",
-    "dir": "ar2t",
-    "prompt": "هذا أخي.",
-    "answers": [
-     "This is my brother",
-     "This is my brother."
-    ],
-    "why": "This يعني هذا، is يكون، my brother أخي."
+    "answer": 0,
+    "why": "أخ الأم = خال = uncle."
    },
    {
     "type": "mcq",
-    "q": "What is ___ name? (Addressing a man)",
+    "q": "My father's father is my ___.",
     "options": [
-     "my",
-     "her",
-     "your",
-     "she"
+     "grandmother",
+     "grandfather",
+     "uncle",
+     "son"
     ],
-    "answer": 2,
-    "why": "لما بنسأل شخص عن اسمه بنقول your name."
+    "answer": 1,
+    "why": "أب الأب = جد = grandfather."
+   },
+   {
+    "type": "mcq",
+    "q": "This is ___ car.",
+    "options": [
+     "my father",
+     "my father's",
+     "my fathers",
+     "father my"
+    ],
+    "answer": 1,
+    "why": "الملكية: my father's car."
    },
    {
     "type": "tf",
-    "q": "'Parents' means father and mother.",
+    "q": "'Children' is the plural of 'child'.",
     "answer": true,
-    "why": "صح، parents معناها الوالدين (الأب والأم مع بعض)."
+    "why": "الجمع الشاذ: child → children."
    },
    {
     "type": "fill",
-    "q": "She is married. ___ husband is a doctor.",
+    "q": "My sister is ___ (متجوزة).",
     "answers": [
-     "Her"
+     "married"
     ],
-    "why": "بما إننا بنتكلم عن مؤنث (She)، بنستخدم صفة الملكية her."
+    "why": "be married = متجوز."
    },
    {
-    "type": "order",
-    "words": [
-     "sister",
-     "smart",
-     "is",
-     "My"
+    "type": "fill",
+    "q": "Sara ___ brother is a doctor.",
+    "answers": [
+     "'s",
+     "’s"
     ],
-    "answer": "My sister is smart",
-    "hint": "ابدأ بـ My"
-   }
-  ],
-  "quiz": [
-   {
-    "type": "mcq",
-    "q": "Choose the correct sentence:",
-    "options": [
-     "This is mine mother.",
-     "This is me mother.",
-     "This is I mother.",
-     "This is my mother."
-    ],
-    "answer": 3,
-    "why": "الصح هي my mother عشان صفة الملكية بتيجي قبل الاسم."
+    "why": "Sara's brother."
    },
    {
     "type": "order",
     "words": [
      "name",
-     "His",
-     "Ali",
-     "is"
+     "father's",
+     "My",
+     "is",
+     "Ahmed"
     ],
-    "answer": "His name is Ali",
-    "hint": "ابدأ بـ His"
+    "answer": "My father's name is Ahmed",
+    "hint": "اسم بابا أحمد"
+   },
+   {
+    "type": "order",
+    "words": [
+     "two",
+     "have",
+     "They",
+     "children"
+    ],
+    "answer": "They have two children",
+    "hint": "عندهم طفلين"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أخويا متجوز وعنده طفل",
+    "answers": [
+     "My brother is married and he has a child",
+     "My brother is married and has a child"
+    ],
+    "why": "is married + has a child."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "My parents live in Giza.",
+    "answers": [
+     "والديّا ساكنين في الجيزة",
+     "والديا ساكنين في الجيزة",
+     "أبوي وأمي ساكنين في الجيزة"
+    ],
+    "why": "My parents live in Giza."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "My aunt's son is my ___.",
+    "options": [
+     "brother",
+     "cousin",
+     "uncle",
+     "nephew"
+    ],
+    "answer": 1,
+    "why": "ابن العمة أو الخالة = cousin."
    },
    {
     "type": "mcq",
-    "q": "I have two ___.",
+    "q": "Choose the correct sentence.",
     "options": [
-     "brothers",
-     "brother",
-     "a brother",
-     "brother's"
+     "My sister's name is Hana.",
+     "My sister name's is Hana.",
+     "My sisters name is Hana.",
+     "The name my sister is Hana."
     ],
     "answer": 0,
-    "why": "كلمة two بتاخد بعدها اسم جمع، فبنختار brothers."
+    "why": "المالك + 's + الاسم."
    },
    {
     "type": "mcq",
-    "q": "What do you call your mother's husband?",
+    "q": "His ___ is a doctor.",
     "options": [
-     "son",
-     "uncle",
-     "brother",
-     "father"
+     "wife",
+     "wives",
+     "wifes",
+     "wifies"
     ],
-    "answer": 3,
-    "why": "جوز مامتك بيبقى أبوك (father)."
+    "answer": 0,
+    "why": "مفرد: wife. والجمع wives."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "mother",
+     "My",
+     "a",
+     "teacher"
+    ],
+    "answer": "My mother is a teacher",
+    "hint": "أمي مدرسة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "family",
+     "big",
+     "My",
+     "is"
+    ],
+    "answer": "My family is big",
+    "hint": "عيلتي كبيرة"
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
+   "by": "authored-in-session",
    "changes": [],
-   "at": "2026-11-30",
+   "at": "2026-12-01",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u3-l2",
@@ -937,269 +3919,1267 @@
   "unit_title": "Family and Friends",
   "order": 2,
   "title": "Describing people: adjectives",
-  "goal": "Learn how to describe people using physical and personality adjectives like tall, short, friendly, and kind.",
-  "explain_ar": "أهلاً بيك في درس جديد! النهاردة هنتكلم عن وصف الناس (Describing people). علشان تقول إن صاحبك طويل أو طيب، بنستخدم صفات (adjectives) زي tall (طويل) و short (قصير). الصفة في الإنجليزي بتيجي قبل الاسم زي (a tall boy) أو بعد فعل to be زي (He is tall). وفي الدرس ده هنتعلم كلمات جديدة وسهلة زي friendly (ودود) و kind (طيب) علشان تقدر توصف عيلتك وأصحابك بكل راحّة!",
+  "goal": "Describe how people look and what they are like, using common adjectives.",
+  "explain_ar": "عشان توصف حد، بنستخدم adjectives زي tall (طويل)، short (قصير)، young (صغير)، old (كبير)، kind (طيب)، funny (مضحك). الصفة في الإنجليزي مابتتغيرش مع الجمع: a tall man، و two tall men (مفيش s على الصفة). ومكانها إما قبل الاسم: a kind teacher، أو بعد فعل be: My teacher is kind. ومابنقولش a teacher kind. ولو عايز تقوي الصفة بنستخدم very: very tall. وخد بالك من الفرق بين funny (مضحك) و fun (ممتع).",
   "vocab": [
    {
     "w": "tall",
+    "ipa": "/tɔːl/",
     "ar": "طويل",
-    "pron": "طول",
+    "pron": "تول",
     "pos": "adjective",
-    "ex": "My brother is tall.",
-    "ex_ar": "أخويا طويل."
+    "ex": "My brother is very tall.",
+    "ex_ar": "أخويا طويل جدا.",
+    "rel": "short (عكس) · height (الطول)",
+    "use": "tall للناس والأشجار والمباني. للحاجات البعيدة زي الجبل بنقول high."
    },
    {
     "w": "short",
+    "ipa": "/ʃɔːt/",
     "ar": "قصير",
     "pron": "شورت",
     "pos": "adjective",
-    "ex": "She is short.",
-    "ex_ar": "هي قصيرة."
+    "ex": "She has short hair.",
+    "ex_ar": "شعرها قصير.",
+    "rel": "tall (عكس) · long (طويل في الطول)",
+    "use": "short للطول والمسافة والوقت: a short film."
    },
    {
-    "w": "friendly",
-    "ar": "ودود / بيقابل الناس بابتسامة",
-    "pron": "فريندلي",
+    "w": "slim",
+    "ipa": "/slɪm/",
+    "ar": "نحيف / رفيع",
+    "pron": "سليم",
     "pos": "adjective",
-    "ex": "My friend is very friendly.",
-    "ex_ar": "صاحبي ودود جداً."
-   },
-   {
-    "w": "kind",
-    "ar": "طيب / عاطوف",
-    "pron": "كايند",
-    "pos": "adjective",
-    "ex": "Our teacher is kind.",
-    "ex_ar": "مدرسنا طيب."
-   },
-   {
-    "w": "old",
-    "ar": "كبير في السن / عجوز",
-    "pron": "أولد",
-    "pos": "adjective",
-    "ex": "My grandfather is old.",
-    "ex_ar": "جدي كبير في السن."
+    "ex": "My sister is slim.",
+    "ex_ar": "أختي نحيفة.",
+    "rel": "thin (نحيف) · heavy (تقيل)",
+    "use": "slim مؤدبة ومقبولة. thin ممكن تكون محايدة أو سلبية حسب الموقف."
    },
    {
     "w": "young",
+    "ipa": "/jʌŋ/",
     "ar": "صغير في السن",
     "pron": "يانج",
     "pos": "adjective",
-    "ex": "The baby is young.",
-    "ex_ar": "البيبي صغنن."
+    "ex": "My cousin is very young.",
+    "ex_ar": "ابن خالتي صغير جدا.",
+    "rel": "old (عكس) · youth (الشباب)",
+    "use": "young للسن، و small للحجم. متتلخبطش بينهم."
    },
    {
-    "w": "smart",
-    "ar": "ذكي",
-    "pron": "سمارت",
+    "w": "old",
+    "ipa": "/əʊld/",
+    "ar": "كبير في السن",
+    "pron": "أولد",
     "pos": "adjective",
-    "ex": "She is a smart student.",
-    "ex_ar": "هي طالبة ذكية."
+    "ex": "My grandfather is old but strong.",
+    "ex_ar": "جدي كبير في السن بس قوي.",
+    "rel": "young (عكس) · age (السن)",
+    "use": "كلمة عادية ومؤدبة. و old friend معناها صاحب قديم مش صاحب كبير."
+   },
+   {
+    "w": "beautiful",
+    "ipa": "/ˈbjuːtɪfl/",
+    "ar": "جميل / جميلة",
+    "pron": "بيوتيفل",
+    "pos": "adjective",
+    "ex": "Your sister is beautiful.",
+    "ex_ar": "أختك جميلة.",
+    "rel": "pretty (حلوة) · handsome (وسيم) · ugly (عكس)",
+    "use": "beautiful للستات والأماكن والحاجات. للراجل بنقول handsome."
+   },
+   {
+    "w": "handsome",
+    "ipa": "/ˈhænsəm/",
+    "ar": "وسيم",
+    "pron": "هانسَم",
+    "pos": "adjective",
+    "ex": "Her husband is handsome.",
+    "ex_ar": "جوزها وسيم.",
+    "rel": "beautiful · good-looking (شكل حلو)",
+    "use": "للرجالة بس. good-looking بتستخدم للاتنين."
+   },
+   {
+    "w": "kind",
+    "ipa": "/kaɪnd/",
+    "ar": "طيب",
+    "pron": "كايند",
+    "pos": "adjective",
+    "ex": "Our teacher is very kind.",
+    "ex_ar": "مدرستنا طيبة جدا.",
+    "rel": "friendly · nice · unkind (عكس)",
+    "use": "kind لطبع الشخص. It's kind of you = ده لطف منك."
+   },
+   {
+    "w": "friendly",
+    "ipa": "/ˈfrendli/",
+    "ar": "ودود",
+    "pron": "فريندلي",
+    "pos": "adjective",
+    "ex": "My neighbours are friendly.",
+    "ex_ar": "جيراني ودودين.",
+    "rel": "kind · unfriendly (عكس)",
+    "use": "بتنتهي بـ ly بس هي صفة مش حال: a friendly man."
    },
    {
     "w": "funny",
-    "ar": "مضحك / دمه خفيف",
-    "pron": "فاني",
+    "ipa": "/ˈfʌni/",
+    "ar": "مضحك",
+    "pron": "فَني",
     "pos": "adjective",
-    "ex": "My dad is funny.",
-    "ex_ar": "بابا دمه خفيف."
+    "ex": "My friend Ali is very funny.",
+    "ex_ar": "صاحبي علي مضحك جدا.",
+    "rel": "fun (ممتع) · serious (عكس)",
+    "use": "funny = مضحك، fun = ممتع. The film is funny ≠ The party is fun."
+   },
+   {
+    "w": "quiet",
+    "ipa": "/ˈkwaɪət/",
+    "ar": "هادي",
+    "pron": "كوايت",
+    "pos": "adjective",
+    "ex": "My sister is quiet in class.",
+    "ex_ar": "أختي هادية في الفصل.",
+    "rel": "shy (خجول) · noisy (عكس)",
+    "use": "quiet للصوت والطبع. Be quiet = اهدا أو اسكت."
+   },
+   {
+    "w": "clever",
+    "ipa": "/ˈklevə/",
+    "ar": "شاطر / ذكي",
+    "pron": "كليفر",
+    "pos": "adjective",
+    "ex": "She is a clever student.",
+    "ex_ar": "هي طالبة شاطرة.",
+    "rel": "smart (ذكي، أمريكي) · intelligent (رسمية)",
+    "use": "في أمريكا بيقولوا smart أكتر."
+   },
+   {
+    "w": "hair",
+    "ipa": "/heə/",
+    "ar": "شعر",
+    "pron": "هير",
+    "pos": "noun",
+    "ex": "My sister has long black hair.",
+    "ex_ar": "أختي شعرها طويل وأسود.",
+    "rel": "hairstyle (تسريحة) · bald (أصلع)",
+    "use": "hair مش بتتجمع في العادي: her hair is long، مش hairs (إلا لو شعرة واحدة)."
+   },
+   {
+    "w": "eye",
+    "ipa": "/aɪ/",
+    "ar": "عين",
+    "pron": "آي",
+    "pos": "noun",
+    "ex": "She has brown eyes.",
+    "ex_ar": "عينيها بني.",
+    "rel": "eyes (الجمع) · look (يبص)",
+    "use": "بنقول eyes في الجمع: blue eyes."
+   },
+   {
+    "w": "glasses",
+    "ipa": "/ˈɡlɑːsɪz/",
+    "ar": "نظارة",
+    "pron": "جلاسيز",
+    "pos": "noun",
+    "ex": "My father wears glasses.",
+    "ex_ar": "بابا بيلبس نظارة.",
+    "rel": "sunglasses (نظارة شمس) · wear (يلبس)",
+    "use": "دايما جمع: a pair of glasses."
+   },
+   {
+    "w": "beard",
+    "ipa": "/bɪəd/",
+    "ar": "لحية",
+    "pron": "بيرد",
+    "pos": "noun",
+    "ex": "My uncle has a short beard.",
+    "ex_ar": "عمي عنده لحية قصيرة.",
+    "rel": "moustache (شنب) · shave (يحلق)",
+    "use": "beard للحية الكاملة، و moustache للشنب."
+   },
+   {
+    "w": "smile",
+    "ipa": "/smaɪl/",
+    "ar": "ابتسامة / يبتسم",
+    "pron": "سمايل",
+    "pos": "noun",
+    "ex": "She has a beautiful smile.",
+    "ex_ar": "عندها ابتسامة جميلة.",
+    "rel": "laugh (يضحك) · smiling (مبتسم)",
+    "use": "have a smile = عنده ابتسامة، و smile at someone = يبتسم لحد."
    }
   ],
   "grammar": {
-   "title": "Verb To Be + Adjectives (صفات مع فعل يكون)",
-   "ar": "بنستخدم الضمير مع فعل to be (am, is, are) وبعدين الصفة علشان نوصف حد. مثلاً: He is tall (هو طويل). الصفة مش بتتجمع في الإنجليزي يعني شكلها ثابت مع المفرد والجمع.",
+   "title": "Adjectives: before a noun and after be",
+   "ar": "الصفة في الإنجليزي مابتتغيرش: مفيش s للجمع ولا تأنيث. a tall man، two tall men، a tall woman — الصفة زي ما هي. ومكانها حاجتين بس: قبل الاسم (a kind teacher, big eyes) أو بعد فعل be (My teacher is kind). ومابنقولش a teacher kind. ولو أكتر من صفة، الترتيب الغالب: الرأي أو الجمال الأول (beautiful) وبعده الحجم أو الطول (tall, big) وبعده اللون (black): a beautiful tall woman. مع very و really بنقوي الصفة: very kind, really funny.",
    "examples": [
     [
-     "I am tall.",
-     "أنا طويل."
+     "My sister has long black hair.",
+     "أختي شعرها طويل وأسود."
     ],
     [
-     "She is friendly.",
-     "هي ودودة."
+     "He is tall and slim.",
+     "هو طويل ونحيف."
     ],
     [
-     "They are smart.",
-     "هم أذكياء."
+     "Our neighbours are very friendly.",
+     "جيراننا ودودين جدا."
     ],
     [
-     "You are kind.",
-     "أنت طيب."
+     "She is a clever student.",
+     "هي طالبة شاطرة."
+    ],
+    [
+     "My uncle has a short beard and glasses.",
+     "عمي عنده لحية قصيرة ونظارة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "a teacher kind",
+     "a kind teacher",
+     "الصفة قبل الاسم، أو بعد be."
+    ],
+    [
+     "two talls men",
+     "two tall men",
+     "الصفة مابتاخدش s مع الجمع."
+    ],
+    [
+     "She have long hair.",
+     "She has long hair.",
+     "she + has."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Who is this in the photo?",
-    "ar": "مين ده في الصورة؟"
+    "text": "Who is that man with glasses?",
+    "ar": "مين الراجل اللي بالنظارة ده؟"
    },
    {
     "spk": "B",
-    "text": "This is my brother, Ahmed.",
-    "ar": "ده أخويا أحمد."
+    "text": "That's my uncle. He's tall and he has a short beard.",
+    "ar": "ده عمي. طويل وعنده لحية قصيرة."
    },
    {
     "spk": "A",
-    "text": "He looks tall! Is he friendly?",
-    "ar": "هو شكله طويل! هو ودود؟"
+    "text": "And the woman next to him?",
+    "ar": "والست اللي جنبه؟"
    },
    {
     "spk": "B",
-    "text": "Yes, he is very friendly and kind.",
-    "ar": "أيوه، هو ودود جداً وطيب."
+    "text": "My aunt. She's very kind and she has a beautiful smile.",
+    "ar": "عمتي. هي طيبة جدا وعندها ابتسامة جميلة."
    },
    {
     "spk": "A",
-    "text": "And who is the short woman?",
-    "ar": "ومين الست القصيرة دي؟"
+    "text": "Are your cousins friendly?",
+    "ar": "ولاد عمك ودودين؟"
    },
    {
     "spk": "B",
-    "text": "That is my aunt. She is very funny.",
-    "ar": "دي عمتي. هي دمها خفيف جداً."
+    "text": "Yes, they're funny too. The young one is really clever.",
+    "ar": "أيوه، ومضحكين كمان. الصغير فيهم شاطر جدا."
+   },
+   {
+    "spk": "A",
+    "text": "It's a nice family photo.",
+    "ar": "صورة عيلة جميلة."
+   },
+   {
+    "spk": "B",
+    "text": "Thank you. My mother is the quiet one on the left.",
+    "ar": "شكرا. أمي هي الهادية اللي على الشمال."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Choose the correct adjective: My grandfather is 85 years old. He is ___.",
+    "q": "Choose the correct phrase.",
     "options": [
-     "old",
-     "young",
-     "funny",
-     "short"
+     "a kind teacher",
+     "a teacher kind",
+     "a kind's teacher",
+     "kind a teacher"
     ],
     "answer": 0,
-    "why": "لأن عمره 85 سنة، يبقى كبير في السن (old)."
-   },
-   {
-    "type": "tf",
-    "q": "The word 'tall' means قصير in Arabic.",
-    "answer": false,
-    "why": "خطأ، 'tall' معناها طويل، ومش قصير."
-   },
-   {
-    "type": "fill",
-    "q": "My sister is very smart. She ___ a good student.",
-    "answers": [
-     "is"
-    ],
-    "why": "بنستخدم (is) مع المفرد الغائب (She)."
-   },
-   {
-    "type": "order",
-    "words": [
-     "is",
-     "brother",
-     "My",
-     "tall"
-    ],
-    "answer": "My brother is tall",
-    "hint": "ابدأ بكلمة My"
-   },
-   {
-    "type": "translate",
-    "dir": "ar2t",
-    "prompt": "أخويا طيب وودود.",
-    "answers": [
-     "My brother is kind and friendly",
-     "My brother is friendly and kind"
-    ],
-    "why": "ترجمة أخويا (My brother)، يكون (is)، طيب (kind)، و (and)، ودود (friendly)."
+    "why": "الصفة قبل الاسم."
    },
    {
     "type": "mcq",
-    "q": "Choose the correct verb: We ___ friendly people.",
-    "options": [
-     "is",
-     "are",
-     "am",
-     "be"
-    ],
-    "answer": 1,
-    "why": "الضمير We بيجي معاها الفعل are."
-   },
-   {
-    "type": "tf",
-    "q": "We use adjectives to describe people.",
-    "answer": true,
-    "why": "صح، الصفات (Adjectives) بنستخدمها لوصف الأشخاص والأشياء."
-   },
-   {
-    "type": "fill",
-    "q": "She is not tall. She is ___.",
-    "answers": [
-     "short"
-    ],
-    "why": "عكس كلمة tall (طويل) هو short (قصير)."
-   },
-   {
-    "type": "order",
-    "words": [
-     "funny",
-     "father",
-     "is",
-     "My"
-    ],
-    "answer": "My father is funny",
-    "hint": "رتب الجملة لتقول: أبدي مضحك"
-   }
-  ],
-  "quiz": [
-   {
-    "type": "mcq",
-    "q": "Choose the correct description: A baby is usually ___.",
+    "q": "My brother is very ___. He is 1.9 metres.",
     "options": [
      "tall",
-     "old",
-     "smart",
-     "young"
+     "long",
+     "high",
+     "big"
     ],
-    "answer": 3,
-    "why": "البيبي بيكون صغير في السن (young)."
-   },
-   {
-    "type": "order",
-    "words": [
-     "am",
-     "I",
-     "smart",
-     "student",
-     "a"
-    ],
-    "answer": "I am a smart student",
-    "hint": "ابدأ بـ I"
+    "answer": 0,
+    "why": "طول الناس = tall."
    },
    {
     "type": "mcq",
-    "q": "What is the opposite of 'friendly'?",
+    "q": "She has ___ hair.",
     "options": [
-     "unfriendly",
-     "old",
-     "kind",
-     "tall"
+     "long black",
+     "black long",
+     "longs black",
+     "black longs"
     ],
     "answer": 0,
-    "why": "عكس friendly (ودود) هو unfriendly (غير ودود)."
+    "why": "الطول أو الحجم قبل اللون: long black hair."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'two talls men'.",
+    "answer": false,
+    "why": "الصفة مابتاخدش s: two tall men."
+   },
+   {
+    "type": "fill",
+    "q": "My sister has brown ___ (عين).",
+    "answers": [
+     "eyes"
+    ],
+    "why": "العينين دايما جمع: eyes."
+   },
+   {
+    "type": "fill",
+    "q": "He ___ glasses. (has / have)",
+    "answers": [
+     "has"
+    ],
+    "why": "he + has."
    },
    {
     "type": "order",
     "words": [
      "is",
      "teacher",
+     "My",
      "kind",
-     "The"
+     "very"
     ],
-    "answer": "The teacher is kind",
-    "hint": "المدرس يكون طيب"
+    "answer": "My teacher is very kind",
+    "hint": "مدرسي طيب جدا"
+   },
+   {
+    "type": "order",
+    "words": [
+     "short",
+     "has",
+     "She",
+     "hair"
+    ],
+    "answer": "She has short hair",
+    "hint": "شعرها قصير"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أخويا طويل وأنا قصير",
+    "answers": [
+     "My brother is tall and I am short",
+     "My brother is tall and I'm short"
+    ],
+    "why": "is tall + I am short."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "My uncle has a short beard.",
+    "answers": [
+     "عمي عنده لحية قصيرة",
+     "خالي عنده لحية قصيرة",
+     "عمي عنده لحيه قصيره"
+    ],
+    "why": "My uncle has a short beard."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "My cousin is ___ and ___.",
+    "options": [
+     "young, funny",
+     "youngs, funny",
+     "young, funnys",
+     "a young, a funny"
+    ],
+    "answer": 0,
+    "why": "الصفات من غير s، وبينهم فاصلة."
+   },
+   {
+    "type": "mcq",
+    "q": "A man with a lot of hair on his face has a ___.",
+    "options": [
+     "beard",
+     "hair",
+     "smile",
+     "eye"
+    ],
+    "answer": 0,
+    "why": "لحية = beard."
+   },
+   {
+    "type": "mcq",
+    "q": "The film was very ___. I laughed a lot.",
+    "options": [
+     "funny",
+     "fun",
+     "kind",
+     "quiet"
+    ],
+    "answer": 0,
+    "why": "funny = مضحك."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "sister",
+     "My",
+     "beautiful"
+    ],
+    "answer": "My sister is beautiful",
+    "hint": "أختي جميلة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "has",
+     "She",
+     "eyes",
+     "brown"
+    ],
+    "answer": "She has brown eyes",
+    "hint": "عينيها بني"
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
+   "by": "authored-in-session",
    "changes": [],
-   "at": "2026-11-30",
+   "at": "2026-12-01",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u3-l3",
+  "lang": "en",
+  "level": "A1",
+  "unit": 3,
+  "unit_title": "Family and Friends",
+  "order": 3,
+  "title": "Friends: have got and has got",
+  "goal": "Talk about friends and the things people have, using have got and has got.",
+  "explain_ar": "عشان تقول إن عندك حاجة، فيه شكلين: I have a car (أمريكي وأكثر رسمية) و I've got a car (بريطاني وفي الكلام). التصريف: I / you / we / they have got، و he / she / it has got. النفي: haven't got و hasn't got. والسؤال: Have you got a pen? / Has she got a brother? والرد: Yes, I have / No, I haven't. في الدرس ده كمان هتتعلم كلمات الأصحاب والمناسبات: classmate, neighbour, party, invite, together. لاحظ إن have got للامتلاك، و have لوحدها ممكن تكون للوجبات والاستحمام: have breakfast, have a shower.",
+  "vocab": [
+   {
+    "w": "classmate",
+    "ipa": "/ˈklɑːsmeɪt/",
+    "ar": "زميل فصل",
+    "pron": "كلاسميت",
+    "pos": "noun",
+    "ex": "My classmate Hana is very friendly.",
+    "ex_ar": "زميلتي هناء ودودة جدا.",
+    "rel": "colleague (زميل شغل) · schoolmate",
+    "use": "classmate للدراسة، و colleague للشغل."
+   },
+   {
+    "w": "neighbour",
+    "ipa": "/ˈneɪbə/",
+    "ar": "جار",
+    "pron": "نيبا",
+    "pos": "noun",
+    "ex": "Our neighbour has two children.",
+    "ex_ar": "جارنا عنده طفلين.",
+    "rel": "neighbourhood (الحي) · next door (البيت اللي جنب)",
+    "use": "في أمريكا بيتكتب neighbor، والنطق زي ما هو."
+   },
+   {
+    "w": "guest",
+    "ipa": "/ɡest/",
+    "ar": "ضيف",
+    "pron": "جيست",
+    "pos": "noun",
+    "ex": "We have guests tonight.",
+    "ex_ar": "عندنا ضيوف النهاردة.",
+    "rel": "host (المضيف) · visitor (زائر)",
+    "use": "guest في البيت أو الفندق. host اللي بيستقبل."
+   },
+   {
+    "w": "party",
+    "ipa": "/ˈpɑːti/",
+    "ar": "حفلة",
+    "pron": "بارتي",
+    "pos": "noun",
+    "ex": "We have a party on Friday.",
+    "ex_ar": "عندنا حفلة يوم الجمعة.",
+    "rel": "celebrate (يحتفل) · birthday (عيد ميلاد)",
+    "use": "have a party = يعمل حفلة. والجمع parties."
+   },
+   {
+    "w": "invite",
+    "ipa": "/ɪnˈvaɪt/",
+    "ar": "يعزم / يدعو",
+    "pron": "إنفايت",
+    "pos": "verb",
+    "ex": "She invited all her classmates.",
+    "ex_ar": "عزمت كل زمايلها.",
+    "rel": "invitation (دعوة) · guest",
+    "use": "invite someone to + مكان أو مناسبة: invite me to the party."
+   },
+   {
+    "w": "together",
+    "ipa": "/təˈɡeðə/",
+    "ar": "مع بعض",
+    "pron": "توجيذَر",
+    "pos": "adverb",
+    "ex": "We study together every evening.",
+    "ex_ar": "بنذاكر مع بعض كل يوم.",
+    "rel": "alone (عكس) · with each other",
+    "use": "بنحطها في آخر الجملة عادة: Let's go together."
+   },
+   {
+    "w": "alone",
+    "ipa": "/əˈləʊn/",
+    "ar": "لوحده",
+    "pron": "ألون",
+    "pos": "adjective",
+    "ex": "I live alone.",
+    "ex_ar": "ساكن لوحدي.",
+    "rel": "together (عكس) · lonely (وحيد وحزين)",
+    "use": "alone = لوحده (حقيقة)، lonely = حاسس بالوحدة (إحساس)."
+   },
+   {
+    "w": "talk",
+    "ipa": "/tɔːk/",
+    "ar": "يتكلم",
+    "pron": "توك",
+    "pos": "verb",
+    "ex": "We talk on the phone every day.",
+    "ex_ar": "بنتكلم في التليفون كل يوم.",
+    "rel": "speak (يتكلم) · chat (يتكلم وديا)",
+    "use": "talk to someone / talk about something. speak أكثر رسمية."
+   },
+   {
+    "w": "laugh",
+    "ipa": "/lɑːf/",
+    "ar": "يضحك",
+    "pron": "لاف",
+    "pos": "verb",
+    "ex": "My friends laugh at my jokes.",
+    "ex_ar": "أصحابي بيضحكوا على نكتي.",
+    "rel": "smile (يبتسم) · cry (يعيط)",
+    "use": "laugh at = يضحك على. والاسم laugh /lɑːf/ أو /læf/ في أمريكا."
+   },
+   {
+    "w": "help",
+    "ipa": "/help/",
+    "ar": "يساعد",
+    "pron": "هيلب",
+    "pos": "verb",
+    "ex": "Can you help me, please?",
+    "ex_ar": "تقدر تساعدني من فضلك؟",
+    "rel": "helpful (متعاون) · support (يدعم)",
+    "use": "help someone (with something). و Can I help you? في المحلات."
+   },
+   {
+    "w": "share",
+    "ipa": "/ʃeə/",
+    "ar": "يشارك",
+    "pron": "شير",
+    "pos": "verb",
+    "ex": "We share our books.",
+    "ex_ar": "بنشارك كتبنا.",
+    "rel": "give (يدي) · together",
+    "use": "share something with someone. وفي السوشيال ميديا: share a post."
+   },
+   {
+    "w": "group",
+    "ipa": "/ɡruːp/",
+    "ar": "مجموعة",
+    "pron": "جروب",
+    "pos": "noun",
+    "ex": "We study in a group of four.",
+    "ex_ar": "بنذاكر في مجموعة من أربعة.",
+    "rel": "team (فريق) · group chat",
+    "use": "a group of + جمع. group chat = جروب واتساب."
+   },
+   {
+    "w": "person",
+    "ipa": "/ˈpɜːsn/",
+    "ar": "شخص",
+    "pron": "بيرسن",
+    "pos": "noun",
+    "ex": "She is a very kind person.",
+    "ex_ar": "هي شخص طيب جدا.",
+    "rel": "people (الجمع) · someone",
+    "use": "الجمع people مش persons (إلا في الرسمي جدا)."
+   },
+   {
+    "w": "someone",
+    "ipa": "/ˈsʌmwʌn/",
+    "ar": "حد / شخص ما",
+    "pron": "ساموَن",
+    "pos": "pronoun",
+    "ex": "Someone is at the door.",
+    "ex_ar": "في حد على الباب.",
+    "rel": "somebody (مرادف) · nobody (ولا حد)",
+    "use": "في السؤال والنفي بنستخدم anybody: Is anybody here?"
+   },
+   {
+    "w": "everybody",
+    "ipa": "/ˈevribɒdi/",
+    "ar": "كل الناس",
+    "pron": "إفري بودي",
+    "pos": "pronoun",
+    "ex": "Everybody in my class is friendly.",
+    "ex_ar": "كل الناس في فصلي ودودين.",
+    "rel": "everyone (مرادف) · nobody",
+    "use": "everybody مفرد في القواعد: Everybody is here، مش Everybody are."
+   },
+   {
+    "w": "best friend",
+    "ipa": "/ˌbest ˈfrend/",
+    "ar": "أعز صاحب",
+    "pron": "بيست فريند",
+    "pos": "noun",
+    "ex": "Omar is my best friend.",
+    "ex_ar": "عمر أعز أصحابي.",
+    "rel": "close friend (صاحب قريب) · friend",
+    "use": "best friend للواحد القريب جدا. الجمع best friends."
+   },
+   {
+    "w": "weekend",
+    "ipa": "/ˌwiːkˈend/",
+    "ar": "ويك إند",
+    "pron": "ويك إند",
+    "pos": "noun",
+    "ex": "We meet at the weekend.",
+    "ex_ar": "بنتقابل في الويك إند.",
+    "rel": "week (أسبوع) · holiday (أجازة)",
+    "use": "at the weekend (بريطاني) أو on the weekend (أمريكي)."
+   }
+  ],
+  "grammar": {
+   "title": "have got / has got",
+   "ar": "have got معناها (عندي / معايا)، وبنستخدمها للامتلاك والعلاقات والوصف: I've got a brother. She's got long hair. التصريف: I, you, we, they → have got (اختصار I've got, they've got)، و he, she, it → has got (he's got, she's got). النفي: haven't got / hasn't got. السؤال: Have you got a pen? — Yes, I have. Has he got a car? — No, he hasn't. في أمريكا بيستخدموا have / has من غير got: Do you have a pen? الاتنين صح، بس متخلطهمش في نفس الجملة.",
+   "examples": [
+    [
+     "I've got two sisters.",
+     "عندي أختين."
+    ],
+    [
+     "She's got a new phone.",
+     "عندها موبايل جديد."
+    ],
+    [
+     "Have you got a pen? — Yes, I have.",
+     "عندك قلم؟ — أيوه."
+    ],
+    [
+     "He hasn't got a car.",
+     "هو معندوش عربية."
+    ],
+    [
+     "We've got a party on Friday.",
+     "عندنا حفلة يوم الجمعة."
+    ],
+    [
+     "Do you have a minute?",
+     "عندك دقيقة؟ (أمريكي)"
+    ]
+   ],
+   "mistakes": [
+    [
+     "She have got a brother.",
+     "She has got a brother.",
+     "she + has got."
+    ],
+    [
+     "I haven't a car.",
+     "I haven't got a car. / I don't have a car.",
+     "لازم got مع haven't، أو استخدم don't have."
+    ],
+    [
+     "He has got not a car.",
+     "He hasn't got a car.",
+     "النفي: hasn't got."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Have you got any brothers or sisters?",
+    "ar": "عندك أخوات؟"
+   },
+   {
+    "spk": "B",
+    "text": "I've got one sister. She's a student.",
+    "ar": "عندي أخت واحدة. هي طالبة."
+   },
+   {
+    "spk": "A",
+    "text": "Has she got a job?",
+    "ar": "عندها شغل؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, she hasn't. She's got a lot of exams this month.",
+    "ar": "لا. عندها امتحانات كتير الشهر ده."
+   },
+   {
+    "spk": "A",
+    "text": "My best friend has got a party on Friday. Do you want to come?",
+    "ar": "أعز أصحابي عنده حفلة يوم الجمعة. عايز تيجي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, I'd love to. Have you got his address?",
+    "ar": "أيوه، أحب. عندك عنوانه؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, I'll send it to you. We can go together.",
+    "ar": "أيوه، هبعته لك. نقدر نروح مع بعض."
+   },
+   {
+    "spk": "B",
+    "text": "Perfect. See you on Friday!",
+    "ar": "تمام. أشوفك الجمعة!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "She ___ got two brothers.",
+    "options": [
+     "have",
+     "has",
+     "is",
+     "are"
+    ],
+    "answer": 1,
+    "why": "she + has got."
+   },
+   {
+    "type": "mcq",
+    "q": "___ you got a pen?",
+    "options": [
+     "Has",
+     "Have",
+     "Are",
+     "Do"
+    ],
+    "answer": 1,
+    "why": "you + have got، وفي السؤال: Have you got...?"
+   },
+   {
+    "type": "mcq",
+    "q": "My neighbour is a very kind ___.",
+    "options": [
+     "person",
+     "people",
+     "persons",
+     "peoples"
+    ],
+    "answer": 0,
+    "why": "مفرد: person. الجمع people."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'Everybody are here'.",
+    "answer": false,
+    "why": "everybody مفرد: Everybody is here."
+   },
+   {
+    "type": "fill",
+    "q": "He ___ got a car. (has / have)",
+    "answers": [
+     "has"
+    ],
+    "why": "he + has got."
+   },
+   {
+    "type": "fill",
+    "q": "We study ___ (مع بعض) every evening.",
+    "answers": [
+     "together"
+    ],
+    "why": "together = مع بعض."
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "I've",
+     "sisters",
+     "two"
+    ],
+    "answer": "I've got two sisters",
+    "hint": "عندي أختين"
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "you",
+     "Have",
+     "phone",
+     "a"
+    ],
+    "answer": "Have you got a phone",
+    "hint": "عندك موبايل؟"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندي أعز صاحب وبنذاكر مع بعض",
+    "answers": [
+     "I have got a best friend and we study together",
+     "I've got a best friend and we study together",
+     "I have a best friend and we study together"
+    ],
+    "why": "have got + together."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "She hasn't got a car.",
+    "answers": [
+     "هي معندهاش عربية",
+     "هي ماعندهاش عربية",
+     "معندهاش عربية",
+     "هي ليس عندها سيارة"
+    ],
+    "why": "hasn't got = معندوش."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "He has got a sister.",
+     "He have got a sister.",
+     "He has get a sister.",
+     "He is got a sister."
+    ],
+    "answer": 0,
+    "why": "he + has got."
+   },
+   {
+    "type": "mcq",
+    "q": "Have you got a brother? — No, I ___.",
+    "options": [
+     "don't",
+     "haven't",
+     "hasn't",
+     "am not"
+    ],
+    "answer": 1,
+    "why": "الرد القصير: No, I haven't."
+   },
+   {
+    "type": "mcq",
+    "q": "My ___ lives next door to us.",
+    "options": [
+     "neighbour",
+     "guest",
+     "party",
+     "weekend"
+    ],
+    "answer": 0,
+    "why": "الجار = neighbour."
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "She's",
+     "hair",
+     "long"
+    ],
+    "answer": "She's got long hair",
+    "hint": "شعرها طويل"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "We've",
+     "party",
+     "got"
+    ],
+    "answer": "We've got a party",
+    "hint": "عندنا حفلة"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
+ },
+ {
+  "id": "en-a1-u3-test",
+  "lang": "en",
+  "level": "A1",
+  "unit": 3,
+  "unit_title": "Family and Friends",
+  "order": 4,
+  "title": "Unit 3 review test: family, adjectives, have got",
+  "goal": "Check family words, describing people, possessive 's and have got before Unit 4.",
+  "explain_ar": "اختبار مراجعة الوحدة التالتة. راجع: كلمات العيلة (parents, cousin, uncle, aunt)، والملكية 's (my father's name)، والصفات ومكانها (a kind teacher / she is kind)، و have got / has got (I've got, she's got, haven't got). محتاج 70% عشان الدرس يتحسب مكتمل.",
+  "vocab": [
+   {
+    "w": "family",
+    "ipa": "/ˈfæməli/",
+    "ar": "عيلة",
+    "pron": "فاميلي",
+    "pos": "noun",
+    "ex": "My family is big.",
+    "ex_ar": "عيلتي كبيرة.",
+    "rel": "parents · relatives",
+    "use": "مراجعة."
+   },
+   {
+    "w": "cousin",
+    "ipa": "/ˈkʌzn/",
+    "ar": "ابن أو بنت العم أو الخال",
+    "pron": "كازن",
+    "pos": "noun",
+    "ex": "My cousin lives in Tanta.",
+    "ex_ar": "ابن خالتي ساكن في طنطا.",
+    "rel": "uncle · aunt",
+    "use": "مراجعة."
+   },
+   {
+    "w": "uncle",
+    "ipa": "/ˈʌŋkl/",
+    "ar": "عم / خال",
+    "pron": "أنكل",
+    "pos": "noun",
+    "ex": "My uncle has a beard.",
+    "ex_ar": "عمي عنده لحية.",
+    "rel": "aunt",
+    "use": "مراجعة."
+   },
+   {
+    "w": "tall",
+    "ipa": "/tɔːl/",
+    "ar": "طويل",
+    "pron": "تول",
+    "pos": "adjective",
+    "ex": "He is tall and slim.",
+    "ex_ar": "هو طويل ونحيف.",
+    "rel": "short",
+    "use": "مراجعة."
+   },
+   {
+    "w": "kind",
+    "ipa": "/kaɪnd/",
+    "ar": "طيب",
+    "pron": "كايند",
+    "pos": "adjective",
+    "ex": "My aunt is very kind.",
+    "ex_ar": "عمتي طيبة جدا.",
+    "rel": "friendly · unkind",
+    "use": "مراجعة."
+   },
+   {
+    "w": "funny",
+    "ipa": "/ˈfʌni/",
+    "ar": "مضحك",
+    "pron": "فَني",
+    "pos": "adjective",
+    "ex": "My cousin is funny.",
+    "ex_ar": "ابن خالتي مضحك.",
+    "rel": "fun · serious",
+    "use": "مراجعة: funny = مضحك."
+   },
+   {
+    "w": "hair",
+    "ipa": "/heə/",
+    "ar": "شعر",
+    "pron": "هير",
+    "pos": "noun",
+    "ex": "She has long hair.",
+    "ex_ar": "شعرها طويل.",
+    "rel": "bald · hairstyle",
+    "use": "مراجعة: hair مش بتتجمع."
+   },
+   {
+    "w": "glasses",
+    "ipa": "/ˈɡlɑːsɪz/",
+    "ar": "نظارة",
+    "pron": "جلاسيز",
+    "pos": "noun",
+    "ex": "My father wears glasses.",
+    "ex_ar": "بابا بيلبس نظارة.",
+    "rel": "sunglasses",
+    "use": "مراجعة: دايما جمع."
+   }
+  ],
+  "grammar": {
+   "title": "Unit 3 grammar in one place",
+   "ar": "ملخص الوحدة: كلمات العيلة (mother, father, parents, brother, sister, son, daughter, husband, wife, grandmother, grandfather, uncle, aunt, cousin, child/children). الملكية: اسم + 's (my father's name, Sara's brother)، والجمع المنتهي بـ s بياخد فاصلة بس (my parents' house). الصفات مابتتغيرش مع الجمع، ومكانها قبل الاسم أو بعد be. و have got / has got للامتلاك: I've got, she's got, haven't got, Have you got...?",
+   "examples": [
+    [
+     "My cousin's name is Hana.",
+     "اسم ابن خالتي هناء."
+    ],
+    [
+     "My parents' house is in Tanta.",
+     "بيت والديّا في طنطا."
+    ],
+    [
+     "She has got two brothers and one sister.",
+     "عندها أخين وأخت."
+    ],
+    [
+     "Her brother is tall and very funny.",
+     "أخوها طويل ومضحك جدا."
+    ]
+   ],
+   "mistakes": [
+    [
+     "She have got a sister.",
+     "She has got a sister.",
+     "she + has got."
+    ],
+    [
+     "a funny teacher kind",
+     "a kind, funny teacher",
+     "الصفات قبل الاسم."
+    ],
+    [
+     "my fathers house",
+     "my father's house",
+     "لازم 's."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Have you got a big family?",
+    "ar": "عندك عيلة كبيرة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. I've got three brothers and two sisters.",
+    "ar": "أيوه. عندي تلاتة أخوات ولاد وأختين."
+   },
+   {
+    "spk": "A",
+    "text": "Wow. Is your sister married?",
+    "ar": "واو. أختك متجوزة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, her husband is a doctor. They've got one child.",
+    "ar": "أيوه، جوزها دكتور. عندهم طفل واحد."
+   },
+   {
+    "spk": "A",
+    "text": "And your brothers?",
+    "ar": "وأخواتك الولاد؟"
+   },
+   {
+    "spk": "B",
+    "text": "They're young. The tall one is funny, and the short one is quiet.",
+    "ar": "هم صغيرين. الطويل فيهم مضحك، والقصير هادي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "My father's sister is my ___.",
+    "options": [
+     "aunt",
+     "uncle",
+     "cousin",
+     "mother"
+    ],
+    "answer": 0,
+    "why": "أخت الأب = عمة = aunt."
+   },
+   {
+    "type": "mcq",
+    "q": "She ___ got two children.",
+    "options": [
+     "have",
+     "has",
+     "is",
+     "are"
+    ],
+    "answer": 1,
+    "why": "she + has got."
+   },
+   {
+    "type": "mcq",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "My sister's husband is a teacher.",
+     "My sisters husband is a teacher.",
+     "My sister husband's is a teacher.",
+     "The husband my sister is a teacher."
+    ],
+    "answer": 0,
+    "why": "المالك + 's."
+   },
+   {
+    "type": "mcq",
+    "q": "My brother is very ___ . He always makes me laugh.",
+    "options": [
+     "funny",
+     "quiet",
+     "tall",
+     "kind"
+    ],
+    "answer": 0,
+    "why": "بيضحكك = funny."
+   },
+   {
+    "type": "tf",
+    "q": "We say 'two talls brothers'.",
+    "answer": false,
+    "why": "الصفة من غير s: two tall brothers."
+   },
+   {
+    "type": "tf",
+    "q": "The plural of 'child' is 'children'.",
+    "answer": true,
+    "why": "جمع شاذ."
+   },
+   {
+    "type": "fill",
+    "q": "___ you got a pen? (Have / Has)",
+    "answers": [
+     "Have"
+    ],
+    "why": "you + have got → Have you got...?"
+   },
+   {
+    "type": "fill",
+    "q": "My parents ___ house is near the school.",
+    "answers": [
+     "'",
+     "’"
+    ],
+    "why": "جمع بينتهي بـ s: my parents' house."
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "She's",
+     "sister",
+     "a"
+    ],
+    "answer": "She's got a sister",
+    "hint": "عندها أخت"
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "father",
+     "My",
+     "tall",
+     "very"
+    ],
+    "answer": "My father is very tall",
+    "hint": "بابا طويل جدا"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندي أخت صغيرة ومضحكة",
+    "answers": [
+     "I have got a young funny sister",
+     "I've got a young funny sister",
+     "I have a young funny sister"
+    ],
+    "why": "have got + صفات قبل الاسم."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "His wife has got long hair.",
+    "answers": [
+     "مراته شعرها طويل",
+     "زوجته شعرها طويل",
+     "مراته عندها شعر طويل"
+    ],
+    "why": "His wife has got long hair."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "___ she got a brother?",
+    "options": [
+     "Have",
+     "Has",
+     "Is",
+     "Do"
+    ],
+    "answer": 1,
+    "why": "she + has got → Has she got...?"
+   },
+   {
+    "type": "mcq",
+    "q": "My uncle's son is my ___.",
+    "options": [
+     "brother",
+     "cousin",
+     "uncle",
+     "son"
+    ],
+    "answer": 1,
+    "why": "ابن العم أو الخال = cousin."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "mother",
+     "My",
+     "kind",
+     "very"
+    ],
+    "answer": "My mother is very kind",
+    "hint": "أمي طيبة جدا"
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "I've",
+     "hair",
+     "black"
+    ],
+    "answer": "I've got black hair",
+    "hint": "شعري أسود"
+   }
+  ],
+  "reviewed": {
+   "by": "authored-in-session",
+   "changes": [],
+   "at": "2026-12-01",
+   "humanReviewed": false
+  },
+  "rev": 2026120101
  },
  {
   "id": "en-a1-u4-l1",

@@ -1,0 +1,65 @@
+{
+ "id": "en-a1-u2-test",
+ "lang": "en",
+ "level": "A1",
+ "unit": 2,
+ "unit_title": "Numbers and Age",
+ "order": 4,
+ "title": "Unit 2 review test: numbers, age, spelling, time",
+ "goal": "Check your numbers to 100, your spelling, and telling the time before moving to Unit 3.",
+ "explain_ar": "اختبار مراجعة الوحدة التانية. كل حاجة فيه من دروس الأرقام والسن والتهجّي والوقت. راجع: العشرات (thirty, forty... ninety)، والفرق بين thirteen و thirty، وجمع الأسماء (years old, two children)، و a / an حسب الصوت، والساعة (o'clock, half past, quarter to)، و at مع الوقت. محتاج 70% عشان الدرس يتحسب مكتمل.",
+ "vocab": [
+  {"w": "twenty", "ipa": "/ˈtwenti/", "ar": "عشرين", "pron": "توينتي", "pos": "number", "ex": "I'm twenty years old.", "ex_ar": "عندي عشرين سنة.", "rel": "twelve · thirteen", "use": "مراجعة: stress على الأول."},
+  {"w": "hundred", "ipa": "/ˈhʌndrəd/", "ar": "مية", "pron": "هاندرد", "pos": "number", "ex": "A hundred students study here.", "ex_ar": "مية طالب بيدرسوا هنا.", "rel": "thousand · million", "use": "مراجعة: a hundred."},
+  {"w": "zero", "ipa": "/ˈzɪərəʊ/", "ar": "صفر", "pron": "زيرو", "pos": "number", "ex": "The number starts with zero.", "ex_ar": "الرقم بيبدأ بصفر.", "rel": "oh · nil", "use": "مراجعة: في التليفون ممكن نقول oh."},
+  {"w": "o'clock", "ipa": "/əˈklɒk/", "ar": "الساعة بالظبط", "pron": "أوكلوك", "pos": "adverb", "ex": "It's nine o'clock.", "ex_ar": "الساعة تسعة.", "rel": "hour · clock", "use": "مراجعة: للساعة الكاملة بس."},
+  {"w": "half", "ipa": "/hɑːf/", "ar": "نص", "pron": "هاف", "pos": "noun", "ex": "It's half past five.", "ex_ar": "الساعة خمسة ونص.", "rel": "quarter · whole", "use": "مراجعة: half past."},
+  {"w": "quarter", "ipa": "/ˈkwɔːtə/", "ar": "ربع", "pron": "كوارتر", "pos": "noun", "ex": "It's quarter to seven.", "ex_ar": "الساعة سبعة إلا ربع.", "rel": "half · past · to", "use": "مراجعة: quarter past / quarter to."},
+  {"w": "early", "ipa": "/ˈɜːli/", "ar": "مبكر", "pron": "إيرلي", "pos": "adverb", "ex": "I arrive early.", "ex_ar": "بوصل بدري.", "rel": "late", "use": "مراجعة: عكس late."},
+  {"w": "late", "ipa": "/leɪt/", "ar": "متأخر", "pron": "ليت", "pos": "adjective", "ex": "She is never late.", "ex_ar": "هي عمرها ما بتتأخر.", "rel": "early · on time", "use": "مراجعة: be late."}
+ ],
+ "grammar": {
+  "title": "Unit 2 grammar in one place",
+  "ar": "ملخص الوحدة: الأرقام 1-100، والعشرات (thirty, forty, fifty, sixty, seventy, eighty, ninety)، والجمع s / es / ies مع الشواذ (children, people, men, women). السن: I'm + رقم + years old، و one year old. a / an حسب صوت أول حرف. الوقت: What time is it? / It's + الوقت، مع o'clock و half past و quarter past/to، و at قبل الساعة، و in the morning / at night.",
+  "examples": [
+   ["My sister is thirty-two years old.", "أختي عندها اتنين وتلاتين سنة."],
+   ["There are forty children in the school.", "في أربعين طفل في المدرسة."],
+   ["It's quarter past ten.", "الساعة عشرة وربع."],
+   ["The meeting is at half past eight.", "الاجتماع الساعة تمانية ونص."]
+  ],
+  "mistakes": [
+   ["fourty", "forty", "40 من غير u."],
+   ["It's ten o'clock fifteen.", "It's ten fifteen.", "o'clock للساعة الكاملة بس."],
+   ["two childs", "two children", "جمع شاذ."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Hi, how old is your brother?", "ar": "أهلا، أخوك عنده كام سنة؟"},
+  {"spk": "B", "text": "He's thirteen. My sister is thirty.", "ar": "عنده تلتاشر. وأختي عندها تلاتين."},
+  {"spk": "A", "text": "And what time does your class start?", "ar": "وحصتك بتبدأ الساعة كام؟"},
+  {"spk": "B", "text": "At quarter to six in the evening.", "ar": "الساعة ستة إلا ربع بالليل."},
+  {"spk": "A", "text": "That's early! How many students are in it?", "ar": "ده بدري! فيها كام طالب؟"},
+  {"spk": "B", "text": "Twenty-two. My number is in the group — zero one zero, double two.", "ar": "اتنين وعشرين. رقمي في الجروب: صفر واحد صفر، اتنين مكرر."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "Which is 90?", "options": ["nineteen", "ninetey", "ninety", "ninth"], "answer": 2, "why": "90 = ninety، من غير e."},
+  {"type": "mcq", "q": "It's 6:15. Say the time.", "options": ["quarter to six", "quarter past six", "half past six", "six o'clock"], "answer": 1, "why": "6:15 = quarter past six."},
+  {"type": "mcq", "q": "She is ___ old.", "options": ["thirty years", "thirty year", "thirty years old", "thirty old years"], "answer": 2, "why": "thirty years old."},
+  {"type": "mcq", "q": "I need ___ umbrella.", "options": ["a", "an", "two", "the a"], "answer": 1, "why": "umbrella بتبدأ بصوت متحرك: an umbrella."},
+  {"type": "tf", "q": "We say 'at night'.", "answer": true, "why": "at night، مش in the night."},
+  {"type": "tf", "q": "The plural of 'woman' is 'womans'.", "answer": false, "why": "women."},
+  {"type": "fill", "q": "The class starts ___ nine o'clock.", "answers": ["at"], "why": "at + الساعة."},
+  {"type": "fill", "q": "I'm ___ years old. (18)", "answers": ["eighteen"], "why": "18 = eighteen."},
+  {"type": "order", "words": ["past", "It's", "half", "seven"], "answer": "It's half past seven", "hint": "الساعة سبعة ونص"},
+  {"type": "order", "words": ["years", "She", "is", "forty", "old"], "answer": "She is forty years old", "hint": "هي عندها أربعين سنة"},
+  {"type": "translate", "dir": "ar2t", "prompt": "الحصة بتبدأ الساعة تمانية", "answers": ["The class starts at eight", "The lesson starts at eight", "the class starts at eight"], "why": "starts at + الساعة."},
+  {"type": "translate", "dir": "t2ar", "prompt": "It's quarter to nine.", "answers": ["الساعة تسعة إلا ربع", "الساعه تسعه الا ربع", "الساعة 9 إلا ربع"], "why": "quarter to nine = إلا ربع."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "Which sentence is correct?", "options": ["He have twenty years.", "He is twenty years old.", "He are twenty years old.", "He is twenty year old."], "answer": 1, "why": "He is + twenty years old."},
+  {"type": "mcq", "q": "12:00 in the day is ___.", "options": ["midnight", "midday", "morning", "evening"], "answer": 1, "why": "12 الضهر = midday / noon."},
+  {"type": "order", "words": ["time", "is", "What", "it"], "answer": "What time is it", "hint": "الساعة كام؟"},
+  {"type": "order", "words": ["a", "is", "It", "quarter", "past", "ten"], "answer": "It is a quarter past ten", "hint": "الساعة عشرة وربع"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

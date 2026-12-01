@@ -1,0 +1,76 @@
+{
+ "id": "en-a1-u2-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 2,
+ "unit_title": "Numbers and Age",
+ "order": 2,
+ "title": "Numbers to 100, the alphabet and spelling",
+ "goal": "Say numbers up to 100, spell your name, and give a phone number.",
+ "explain_ar": "بعد العشرين الأرقام بتبقى سهلة: بنقول العشرات + الوحدات، زي twenty-one و thirty-five، وبينهم شرطة. العشرات: thirty, forty, fifty, sixty, seventy, eighty, ninety، ومية = a hundred. في التليفون بنقول الأرقام واحدة واحدة، والصفر zero أو oh. ولما حد يسألك عن اسمك: How do you spell your name? بتهجّي الحروف: A-H-M-E-D. والحروف اللي بتتكرر بنقول double: double M. كلمة a أو an بتتحط قبل الاسم المفرد، والاختيار حسب صوت أول حرف.",
+ "vocab": [
+  {"w": "thirty", "ipa": "/ˈθɜːti/", "ar": "تلاتين", "pron": "ثيرتي", "pos": "number", "ex": "My father is thirty years older than me.", "ex_ar": "بابا أكبر مني بتلاتين سنة.", "rel": "thirteen (13) · third", "use": "الـ stress على الأول: THIRty. thirTEEN بالعكس، عشان كده الناس بتتلخبط بينهم في التليفون."},
+  {"w": "forty", "ipa": "/ˈfɔːti/", "ar": "أربعين", "pron": "فورتي", "pos": "number", "ex": "The trip takes forty minutes.", "ex_ar": "الرحلة بتاخد أربعين دقيقة.", "rel": "four (4) · fourteen (14)", "use": "مكتوبة من غير u: forty، مش fourty."},
+  {"w": "fifty", "ipa": "/ˈfɪfti/", "ar": "خمسين", "pron": "فيفتي", "pos": "number", "ex": "Fifty people came to the party.", "ex_ar": "خمسين واحد جم الحفلة.", "rel": "five (5) · fifteen (15)", "use": "النطق /fɪfti/، مش /faɪfti/."},
+  {"w": "sixty", "ipa": "/ˈsɪksti/", "ar": "ستين", "pron": "سيكستي", "pos": "number", "ex": "My grandmother is sixty.", "ex_ar": "جدتي عندها ستين.", "rel": "six (6) · sixteen (16)", "use": "فيها /ks/ في النص."},
+  {"w": "seventy", "ipa": "/ˈsevnti/", "ar": "سبعين", "pron": "سيفنتي", "pos": "number", "ex": "Seventy students study here.", "ex_ar": "سبعين طالب بيدرسوا هنا.", "rel": "seven (7) · seventeen (17)", "use": "بتتقال سريعة: /sevnti/، الـ e الوسطانية بتختفي."},
+  {"w": "eighty", "ipa": "/ˈeɪti/", "ar": "تمانين", "pron": "إيتي", "pos": "number", "ex": "He is eighty years old.", "ex_ar": "هو عنده تمانين سنة.", "rel": "eight (8) · eighteen (18)", "use": "الـ gh مش منطوقة، فبتبقى /ˈeɪti/ بس."},
+  {"w": "ninety", "ipa": "/ˈnaɪnti/", "ar": "تسعين", "pron": "ناينتي", "pos": "number", "ex": "Ninety percent of the students passed.", "ex_ar": "تسعين في المية من الطلبة نجحوا.", "rel": "nine (9) · nineteen (19)", "use": "من غير e: ninety، مش ninetey."},
+  {"w": "hundred", "ipa": "/ˈhʌndrəd/", "ar": "مية", "pron": "هاندرد", "pos": "number", "ex": "There are a hundred pages in the book.", "ex_ar": "في مية صفحة في الكتاب.", "rel": "thousand (ألف) · million (مليون)", "use": "بنقول a hundred أو one hundred، والجمع hundreds لما نتكلم عن كمية كبيرة."},
+  {"w": "zero", "ipa": "/ˈzɪərəʊ/", "ar": "صفر", "pron": "زيرو", "pos": "number", "ex": "My number starts with zero one zero.", "ex_ar": "رقمي بيبدأ صفر واحد صفر.", "rel": "oh (صفر في التليفون) · nil (صفر في النتايج)", "use": "في أمريكا بينطقوها /ˈzɪroʊ/، وفي التليفون ممكن نقول oh."},
+  {"w": "letter", "ipa": "/ˈletə/", "ar": "حرف / جواب", "pron": "ليتر", "pos": "noun", "ex": "The word 'book' has four letters.", "ex_ar": "كلمة book فيها أربع حروف.", "rel": "alphabet · email (إيميل)", "use": "ممكن تكون حرف أبجدي أو جواب ورقي، والمعنى من السياق."},
+  {"w": "alphabet", "ipa": "/ˈælfəbet/", "ar": "الأبجدية", "pron": "ألفابيت", "pos": "noun", "ex": "The English alphabet has 26 letters.", "ex_ar": "الأبجدية الإنجليزية فيها 26 حرف.", "rel": "letter · spelling", "use": "مابنقولش alphabet letter، بنقول letter of the alphabet."},
+  {"w": "spell", "ipa": "/spel/", "ar": "يتهجّى", "pron": "سبيل", "pos": "verb", "ex": "How do you spell your name?", "ex_ar": "اسمك بيتهجّى إزاي؟", "rel": "spelling (الهجاء) · spelt/spelled (الماضي)", "use": "سؤال شائع في التليفون وفي التسجيل. الرد: S-A-R-A."},
+  {"w": "phone", "ipa": "/fəʊn/", "ar": "تليفون", "pron": "فون", "pos": "noun", "ex": "Can I have your phone number?", "ex_ar": "ممكن أخذ رقم تليفونك؟", "rel": "mobile (موبايل) · call (يتصل) · telephone (رسمية)", "use": "phone أو mobile أو cell phone (أمريكي). on the phone = في التليفون."},
+  {"w": "vowel", "ipa": "/ˈvaʊəl/", "ar": "حرف متحرك", "pron": "فاول", "pos": "noun", "ex": "A, E, I, O and U are vowels.", "ex_ar": "A و E و I و O و U حروف متحركة.", "rel": "consonant (حرف ساكن)", "use": "معرفة الحروف المتحركة بتساعدك تختار a أو an صح."},
+  {"w": "double", "ipa": "/ˈdʌbl/", "ar": "مضاعف / مكرر", "pron": "دابل", "pos": "adjective", "ex": "My name is Alla — double L.", "ex_ar": "اسمي آلا — لام مكررة.", "rel": "twice (مرتين) · single (فردي)", "use": "في التهجّي: double L = حرفين L ورا بعض."},
+  {"w": "sound", "ipa": "/saʊnd/", "ar": "صوت", "pron": "ساوند", "pos": "noun", "ex": "The 'a' in 'cat' has a short sound.", "ex_ar": "حرف a في cat صوته قصير.", "rel": "listen (يسمع) · noise (ضجيج)", "use": "في الإنجليزي الحرف ممكن يتنطق بأكتر من صوت، فبنقول sound مش letter."},
+  {"w": "surname", "ipa": "/ˈsɜːneɪm/", "ar": "اسم العيلة", "pron": "سيرنيم", "pos": "noun", "ex": "My surname is Mohamed.", "ex_ar": "اسم عيلتي محمد.", "rel": "first name (الاسم الأول) · family name · last name", "use": "في أمريكا بيقولوا last name، وفي إنجلترا surname، وفي الفورمات family name."}
+ ],
+ "grammar": {
+  "title": "a / an + spelling your name",
+  "ar": "a و an معناهم (واحد) وبيتحطوا قبل الاسم المفرد المعدود: a book, a phone. الفرق بينهم في الصوت مش الحرف: لو أول صوت حرف متحرك (a, e, i, o, u) بنستخدم an: an apple, an email, an hour (لأن h مش منطوقة). ولو أول صوت ساكن بنستخدم a: a book, a university (لأنها بتتنطق /juː/ يعني ساكن). والتهجّي: How do you spell...? بنقول الحروف واحدة واحدة، والحرف المكرر double + الحرف.",
+  "examples": [
+   ["I have a phone and an email address.", "عندي تليفون وعنوان إيميل."],
+   ["She is an English teacher.", "هي مدرسة إنجليزي."],
+   ["How do you spell your surname? — M-O-H-A-M-E-D.", "اسم عيلتك بيتهجّى إزاي؟ — م-ح-م-د."],
+   ["My number is zero one zero, double two, five.", "رقمي صفر واحد صفر، اتنين مكرر، خمسة."],
+   ["It takes an hour.", "بتاخد ساعة."]
+  ],
+  "mistakes": [
+   ["a apple", "an apple", "قبل صوت متحرك بنستخدم an."],
+   ["an university", "a university", "university بتبدأ بصوت /juː/ يعني ساكن، فبتاخد a."],
+   ["How spell your name?", "How do you spell your name?", "السؤال محتاج do you."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Good morning. Can I have your name, please?", "ar": "صباح الخير. ممكن اسمك من فضلك؟"},
+  {"spk": "B", "text": "Yes, it's Hana Mostafa.", "ar": "أيوه، هناء مصطفى."},
+  {"spk": "A", "text": "How do you spell your surname?", "ar": "اسم عيلتك بيتهجّى إزاي؟"},
+  {"spk": "B", "text": "M-O-S-T-A-F-A.", "ar": "إم-أو-إس-تي-إيه-إف-إيه."},
+  {"spk": "A", "text": "Thank you. And your phone number?", "ar": "شكرا. ورقم تليفونك؟"},
+  {"spk": "B", "text": "Zero one zero, double two, four five six.", "ar": "صفر واحد صفر، اتنين مكرر، أربعة خمسة ستة."},
+  {"spk": "A", "text": "Perfect. The class is at nine, room twenty-one.", "ar": "تمام. الحصة الساعة تسعة، أوضة واحد وعشرين."},
+  {"spk": "B", "text": "Great, thank you very much.", "ar": "جميل، شكرا جزيلا."}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "Which number is 40?", "options": ["fourteen", "forty", "fourty", "four"], "answer": 1, "why": "40 = forty، من غير u."},
+  {"type": "mcq", "q": "I need ___ hour.", "options": ["a", "an", "the", "two"], "answer": 1, "why": "hour بتبدأ بصوت متحرك (الـ h مش منطوقة) فبتاخد an."},
+  {"type": "mcq", "q": "How do you ___ your name?", "options": ["spell", "spelling", "spelt", "spells"], "answer": 0, "why": "بعد do you بنستخدم الفعل الأساسي: spell."},
+  {"type": "tf", "q": "The English alphabet has 26 letters.", "answer": true, "why": "الأبجدية الإنجليزية 26 حرف."},
+  {"type": "fill", "q": "She is ___ engineer. (a / an)", "answers": ["an"], "why": "engineer بتبدأ بصوت متحرك: an engineer."},
+  {"type": "fill", "q": "Sixty + thirty = ___", "answers": ["ninety"], "why": "60 + 30 = 90 = ninety."},
+  {"type": "order", "words": ["do", "How", "spell", "you", "it"], "answer": "How do you spell it", "hint": "بتهجّيه إزاي؟"},
+  {"type": "order", "words": ["a", "is", "This", "phone"], "answer": "This is a phone", "hint": "ده تليفون"},
+  {"type": "translate", "dir": "ar2t", "prompt": "اسم عيلتي بيتهجّى إس-إيه-إر-إيه", "answers": ["My surname is S-A-R-A", "My surname is spelled S-A-R-A"], "why": "My surname is + التهجّي."},
+  {"type": "translate", "dir": "t2ar", "prompt": "My phone number is zero one zero.", "answers": ["رقم تليفوني صفر واحد صفر", "رقم تليفونى صفر واحد صفر", "رقم موبايلي صفر واحد صفر"], "why": "My phone number is zero one zero."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "Which is correct?", "options": ["a email", "an email", "an emails", "a emails"], "answer": 1, "why": "email بتبدأ بصوت متحرك: an email."},
+  {"type": "mcq", "q": "Which number is 77?", "options": ["seventy-seven", "seventeen-seven", "seven-seven", "seventy-seventh"], "answer": 0, "why": "77 = seventy-seven."},
+  {"type": "mcq", "q": "In a phone number, we usually say the numbers ___.", "options": ["as one big number", "one by one", "in Arabic", "only in pairs"], "answer": 1, "why": "أرقام التليفون بتتقال واحدة واحدة."},
+  {"type": "order", "words": ["is", "This", "book", "a"], "answer": "This is a book", "hint": "ده كتاب"},
+  {"type": "order", "words": ["spell", "you", "Can", "it"], "answer": "Can you spell it", "hint": "ممكن تهجّيها؟"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}

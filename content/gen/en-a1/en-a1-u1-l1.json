@@ -1,0 +1,461 @@
+{
+ "id": "en-a1-u1-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 1,
+ "unit_title": "First Contact",
+ "order": 1,
+ "title": "Greetings and introductions",
+ "goal": "Say hello and goodbye at the right time of day, be polite, and introduce yourself.",
+ "explain_ar": "الدرس ده أول خطوة في الإنجليزي: التحيات والتعريف بالنفس. hello تقال في أي وقت، و hi في الكلام العادي مع الأصحاب. في الصبح good morning، بعد الظهر good afternoon، بعد المغرب good evening، وقبل النوم goodnight. كلمة please بتخلي الطلب مؤدب، و thank you للشكر، و sorry لما تغلط، و excuse me لما تحب تلفت نظر حد أو تسأل سؤال. عشان تعرّف بنفسك: My name is Omar أو I'm Omar، والسؤال What's your name? ولما تقابل حد أول مرة: Nice to meet you.",
+ "vocab": [
+  {
+   "w": "hello",
+   "ipa": "/həˈləʊ/",
+   "ar": "مرحبا / أهلا",
+   "pron": "هيلو",
+   "pos": "interjection",
+   "ex": "Hello, Sara! How are you?",
+   "ex_ar": "أهلا يا سارة! إزيك؟",
+   "rel": "hi (مرادف، غير رسمي) · goodbye (عكس)",
+   "use": "تقال في أي وقت ومع أي حد. في التليفون بنقول Hello? بمعنى آلو."
+  },
+  {
+   "w": "hi",
+   "ipa": "/haɪ/",
+   "ar": "أهلا (غير رسمي)",
+   "pron": "هاي",
+   "pos": "interjection",
+   "ex": "Hi, Omar. Long time no see!",
+   "ex_ar": "أهلا يا عمر. بقالك فترة!",
+   "rel": "hello (مرادف، أكثر رسمية) · hey (أكثر عادية)",
+   "use": "مع الأصحاب والزمايل. متقولهاش في مقابلة عمل."
+  },
+  {
+   "w": "good morning",
+   "ipa": "/ˌɡʊd ˈmɔːnɪŋ/",
+   "ar": "صباح الخير",
+   "pron": "جود مورنينج",
+   "pos": "phrase",
+   "ex": "Good morning, Mr Ali.",
+   "ex_ar": "صباح الخير يا أستاذ علي.",
+   "rel": "morning (الصبح) · good afternoon (بعد الظهر)",
+   "use": "من الصبح لحد الظهر تقريبا، ومع المدرسين والمديرين."
+  },
+  {
+   "w": "good afternoon",
+   "ipa": "/ˌɡʊd ɑːftəˈnuːn/",
+   "ar": "تحية بعد الظهر",
+   "pron": "جود أفترنون",
+   "pos": "phrase",
+   "ex": "Good afternoon. Can I help you?",
+   "ex_ar": "مساء الخير. أقدر أساعدك؟",
+   "rel": "afternoon (بعد الظهر) · good morning · good evening",
+   "use": "بعد الظهر في الأماكن الرسمية والمحلات."
+  },
+  {
+   "w": "good evening",
+   "ipa": "/ˌɡʊd ˈiːvnɪŋ/",
+   "ar": "مساء الخير",
+   "pron": "جود إيفنينج",
+   "pos": "phrase",
+   "ex": "Good evening, everyone.",
+   "ex_ar": "مساء الخير للجميع.",
+   "rel": "evening (المساء) · goodnight (قبل النوم)",
+   "use": "بعد المغرب لما تقابل حد. مش معناها تصبح على خير."
+  },
+  {
+   "w": "goodnight",
+   "ipa": "/ˌɡʊdˈnaɪt/",
+   "ar": "تصبح على خير",
+   "pron": "جود نايت",
+   "pos": "interjection",
+   "ex": "Goodnight, sleep well.",
+   "ex_ar": "تصبح على خير، نوم هادي.",
+   "rel": "good evening (مساء الخير) · sleep (ينام)",
+   "use": "بتقال بس لما حد بيمشي ينام أو قبل ما تقفل التليفون بالليل."
+  },
+  {
+   "w": "goodbye",
+   "ipa": "/ˌɡʊdˈbaɪ/",
+   "ar": "مع السلامة",
+   "pron": "جود باي",
+   "pos": "interjection",
+   "ex": "Goodbye, see you tomorrow.",
+   "ex_ar": "مع السلامة، أشوفك بكرة.",
+   "rel": "bye (مرادف، غير رسمي) · hello (عكس)",
+   "use": "في أي وقت لما تسيب مكان. في الشغل بنقول Goodbye أو Have a nice day."
+  },
+  {
+   "w": "please",
+   "ipa": "/pliːz/",
+   "ar": "من فضلك",
+   "pron": "بليز",
+   "pos": "adverb",
+   "ex": "A coffee, please.",
+   "ex_ar": "قهوة من فضلك.",
+   "rel": "thank you (الشكر) · sorry (الأسف)",
+   "use": "بتتحط في آخر الطلب أو أوله: Please sit down. / Water, please. من غيرها الطلب يبقى أمر."
+  },
+  {
+   "w": "thank you",
+   "ipa": "/ˈθæŋk juː/",
+   "ar": "شكرا لك",
+   "pron": "ثانك يو",
+   "pos": "phrase",
+   "ex": "Thank you very much for your help.",
+   "ex_ar": "شكرا جزيلا على مساعدتك.",
+   "rel": "thanks (مرادف، أخف) · please (الطلب المؤدب)",
+   "use": "بعد أي حاجة حد يعملها لك. الرد: You're welcome أو Not at all."
+  },
+  {
+   "w": "sorry",
+   "ipa": "/ˈsɒri/",
+   "ar": "آسف",
+   "pron": "سوري",
+   "pos": "adjective",
+   "ex": "Sorry, I'm late.",
+   "ex_ar": "آسف، اتأخرت.",
+   "rel": "excuse me (لو سمحت) · apologies (اعتذار رسمي)",
+   "use": "لما تغلط أو تتأخر. كمان لما مش تسمع: Sorry?"
+  },
+  {
+   "w": "excuse me",
+   "ipa": "/ɪkˈskjuːz miː/",
+   "ar": "لو سمحت",
+   "pron": "إكسكيوز مي",
+   "pos": "phrase",
+   "ex": "Excuse me, where is the bank?",
+   "ex_ar": "لو سمحت، فين البنك؟",
+   "rel": "sorry (آسف) · pardon (لو سمحت، أكثر رسمية)",
+   "use": "قبل ما تسأل غريب أو تعدي من حد أو تقاطع كلام."
+  },
+  {
+   "w": "name",
+   "ipa": "/neɪm/",
+   "ar": "اسم",
+   "pron": "نيم",
+   "pos": "noun",
+   "ex": "My name is Omar.",
+   "ex_ar": "اسمي عمر.",
+   "rel": "first name (الاسم الأول) · surname (اسم العيلة)",
+   "use": "في التعريف: My name is... / What's your name? وممكن First name or last name?"
+  },
+  {
+   "w": "nice to meet you",
+   "ipa": "/ˌnaɪs tə ˈmiːt juː/",
+   "ar": "تشرفت بمعرفتك",
+   "pron": "نايس تو ميت يو",
+   "pos": "phrase",
+   "ex": "Nice to meet you, Anna.",
+   "ex_ar": "تشرفت بمعرفتك يا آنا.",
+   "rel": "meet (يقابل) · pleased to meet you (أكثر رسمية)",
+   "use": "أول مرة تقابل حد. الرد: Nice to meet you too."
+  },
+  {
+   "w": "How are you?",
+   "ipa": "/ˌhaʊ ə ˈjuː/",
+   "ar": "إزيك؟",
+   "pron": "هاو آر يو",
+   "pos": "phrase",
+   "ex": "Hi, Omar. How are you?",
+   "ex_ar": "أهلا يا عمر. إزيك؟",
+   "rel": "How are you doing? (أكثر عادية) · I'm fine (الرد)",
+   "use": "سؤال مجاملة، مش سؤال دكتور. الرد المعتاد: I'm fine, thanks. And you?"
+  },
+  {
+   "w": "fine",
+   "ipa": "/faɪn/",
+   "ar": "بخير",
+   "pron": "فاين",
+   "pos": "adjective",
+   "ex": "I'm fine, thank you.",
+   "ex_ar": "بخير، شكرا.",
+   "rel": "good (مرادف) · OK (أخف) · bad (عكس)",
+   "use": "رد قصير ومؤدب. لو تعبان قول Not great, thanks. لو مبسوط قول I'm great!"
+  },
+  {
+   "w": "welcome",
+   "ipa": "/ˈwelkəm/",
+   "ar": "أهلا وسهلا",
+   "pron": "ويلكام",
+   "pos": "interjection",
+   "ex": "Welcome to Cairo!",
+   "ex_ar": "أهلا بيك في القاهرة!",
+   "rel": "You're welcome (العفو) · welcome (يرحب)",
+   "use": "لما حد يوصل مكان. You're welcome معناها العفو، رد على الشكر."
+  },
+  {
+   "w": "see you later",
+   "ipa": "/ˌsiː jə ˈleɪtə/",
+   "ar": "أشوفك بعدين",
+   "pron": "سي يو ليتر",
+   "pos": "phrase",
+   "ex": "I have to go. See you later!",
+   "ex_ar": "لازم أمشي. أشوفك بعدين!",
+   "rel": "goodbye (مرادف) · see you tomorrow (أشوفك بكرة)",
+   "use": "وداع بين صحاب هيتقابلوا تاني قريب. بتتقال سريع: seeya."
+  }
+ ],
+ "grammar": {
+  "title": "My name is... / I'm... / What's your name?",
+  "ar": "عشان تقول اسمك فيه شكلين: My name is + الاسم (واضح ومباشر) أو I'm + الاسم (أسرع وأكثر شيوعا في الكلام). I'm هي اختصار I am، و my معناها بتاعي. السؤال: What's your name? و What's = What is، و your معناها بتاعك. الرد ممكن يكون كامل: My name is Sara. أو قصير: Sara. ولما حد يعرّف نفسه لك ترد Nice to meet you، ولو هو قالها لك ترد Nice to meet you too. لاحظ إن الإنجليزي مابيحطش أداة قبل الاسم: مابنقولش I am the Omar.",
+  "examples": [
+   [
+    "My name is Omar.",
+    "اسمي عمر."
+   ],
+   [
+    "I'm Sara, nice to meet you.",
+    "أنا سارة، تشرفت بمعرفتك."
+   ],
+   [
+    "What's your name?",
+    "ما اسمك؟"
+   ],
+   [
+    "What's your name? — I'm Ahmed.",
+    "ما اسمك؟ — أنا أحمد."
+   ],
+   [
+    "Nice to meet you too.",
+    "وأنا كمان تشرفت بمعرفتك."
+   ],
+   [
+    "How are you? — I'm fine, thanks. And you?",
+    "إزيك؟ — بخير، شكرا. وأنت؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am name Omar.",
+    "My name is Omar.",
+    "مابنقولش I am name. الاسم بيتقال بـ My name is أو I'm + الاسم بس."
+   ],
+   [
+    "What your name?",
+    "What's your name?",
+    "لازم فعل في السؤال: What's = What is."
+   ],
+   [
+    "Nice to meet you. — Me too.",
+    "Nice to meet you. — Nice to meet you too.",
+    "Me too بتستخدم في حاجات تانية (I like coffee. — Me too). الرد هنا Nice to meet you too."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Good morning! I'm Sara. What's your name?",
+   "ar": "صباح الخير! أنا سارة. ما اسمك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Good morning, Sara. My name is Omar.",
+   "ar": "صباح الخير يا سارة. اسمي عمر."
+  },
+  {
+   "spk": "A",
+   "text": "Nice to meet you, Omar.",
+   "ar": "تشرفت بمعرفتك يا عمر."
+  },
+  {
+   "spk": "B",
+   "text": "Nice to meet you too. How are you?",
+   "ar": "وأنا كمان تشرفت بمعرفتك. إزيك؟"
+  },
+  {
+   "spk": "A",
+   "text": "I'm fine, thank you. And you?",
+   "ar": "بخير، شكرا. وأنت؟"
+  },
+  {
+   "spk": "B",
+   "text": "I'm fine too, thanks.",
+   "ar": "أنا كمان بخير، شكرا."
+  },
+  {
+   "spk": "A",
+   "text": "Excuse me, I have a class now. See you later!",
+   "ar": "لو سمحت، عندي حصة دلوقتي. أشوفك بعدين!"
+  },
+  {
+   "spk": "B",
+   "text": "See you later, Sara. Goodbye!",
+   "ar": "أشوفك بعدين يا سارة. مع السلامة!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "You meet your teacher at 9 in the morning. What do you say?",
+   "options": [
+    "Goodnight",
+    "Good morning",
+    "Good evening",
+    "See you later"
+   ],
+   "answer": 1,
+   "why": "من الصبح للظهر بنقول Good morning، ومع المدرس بالذات."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: Excuse me",
+   "options": [
+    "آسف جدا",
+    "لو سمحت",
+    "مع السلامة",
+    "تشرفت بمعرفتك"
+   ],
+   "answer": 1,
+   "why": "Excuse me = لو سمحت، بتقال قبل السؤال أو لفت النظر."
+  },
+  {
+   "type": "mcq",
+   "q": "Someone says: Nice to meet you. What is the best answer?",
+   "options": [
+    "Me too",
+    "Nice to meet you too",
+    "You're welcome",
+    "I'm fine"
+   ],
+   "answer": 1,
+   "why": "الرد المباشر: Nice to meet you too."
+  },
+  {
+   "type": "tf",
+   "q": "We say goodnight when we meet a friend in the afternoon.",
+   "answer": false,
+   "why": "goodnight قبل النوم بس. بعد الظهر بنقول good afternoon."
+  },
+  {
+   "type": "fill",
+   "q": "A: ___ is your name? B: My name is Huda.",
+   "answers": [
+    "What",
+    "what"
+   ],
+   "why": "السؤال عن الاسم يبدأ بـ What: What is your name?"
+  },
+  {
+   "type": "fill",
+   "q": "Thank you very much. — You're ___.",
+   "answers": [
+    "welcome"
+   ],
+   "why": "الرد على الشكر: You're welcome = العفو."
+  },
+  {
+   "type": "order",
+   "words": [
+    "name",
+    "is",
+    "My",
+    "Omar"
+   ],
+   "answer": "My name is Omar",
+   "hint": "اسمي عمر"
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "meet",
+    "Nice",
+    "you"
+   ],
+   "answer": "Nice to meet you",
+   "hint": "تشرفت بمعرفتك"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "صباح الخير يا سارة",
+   "answers": [
+    "Good morning, Sara",
+    "Good morning Sara",
+    "good morning, sara"
+   ],
+   "why": "Good morning + الاسم."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "I'm fine, thank you.",
+   "answers": [
+    "بخير شكرا",
+    "أنا بخير شكرا",
+    "بخير، شكرا",
+    "انا بخير شكرا"
+   ],
+   "why": "I'm fine, thank you = بخير، شكرا."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which sentence introduces yourself?",
+   "options": [
+    "How are you?",
+    "I'm Omar.",
+    "Thank you.",
+    "Goodbye."
+   ],
+   "answer": 1,
+   "why": "I'm + الاسم = التعريف بالنفس."
+  },
+  {
+   "type": "mcq",
+   "q": "You leave a shop in the evening. What do you say?",
+   "options": [
+    "Good morning",
+    "Goodnight",
+    "Goodbye, thank you",
+    "Welcome"
+   ],
+   "answer": 2,
+   "why": "لما تمشي من مكان: Goodbye، وممكن تضيف thank you."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the polite request.",
+   "options": [
+    "Water!",
+    "Water, please.",
+    "Give water.",
+    "I water."
+   ],
+   "answer": 1,
+   "why": "please بتخلي الطلب مؤدب."
+  },
+  {
+   "type": "order",
+   "words": [
+    "are",
+    "How",
+    "you"
+   ],
+   "answer": "How are you?",
+   "hint": "إزيك؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "to",
+    "Nice",
+    "meet",
+    "too"
+   ],
+   "answer": "Nice to meet you too",
+   "hint": "وأنا كمان تشرفت بمعرفتك"
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

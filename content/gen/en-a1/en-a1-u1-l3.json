@@ -1,0 +1,456 @@
+{
+ "id": "en-a1-u1-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 1,
+ "unit_title": "First Contact",
+ "order": 3,
+ "title": "Introducing other people and where you are from",
+ "goal": "Introduce a friend, say where people live, and use my, your, his, her, our and their.",
+ "explain_ar": "في الدرس ده هتتعلم تعرّف حد تاني غير نفسك. بنقول This is my friend Sara. وكلمة this للقريب (ده/دي) و that للبعيد (داك/ديك). عشان تقول حد ساكن فين: She lives in Cairo، و I live in Giza. وأهم حاجة: ضمائر الملكية my / your / his / her / our / their. my بتاعي، your بتاعك، his بتاعه (لراجل)، her بتاعها (لبنت)، our بتاعنا، their بتاعهم. لاحظ إن her معناها (بتاعها) وممكن كمان تكون ضمير مفعول (هي)، والسياق بيوضح.",
+ "vocab": [
+  {
+   "w": "this",
+   "ipa": "/ðɪs/",
+   "ar": "ده / دي",
+   "pron": "ذيس",
+   "pos": "determiner",
+   "ex": "This is my friend, Sara.",
+   "ex_ar": "دي صاحبتي سارة.",
+   "rel": "these (دول) · that (داك)",
+   "use": "للقريب منك في المكان أو في الكلام. في التليفون: This is Omar = أنا عمر."
+  },
+  {
+   "w": "that",
+   "ipa": "/ðæt/",
+   "ar": "داك / ديك",
+   "pron": "ذات",
+   "pos": "determiner",
+   "ex": "That is my teacher over there.",
+   "ex_ar": "داك مدرسي هناك.",
+   "rel": "those (دولاك) · this (ده)",
+   "use": "للبعيد. وكمان بتستخدم كـ (إن) في جمل زي I know that he is here."
+  },
+  {
+   "w": "friend",
+   "ipa": "/frend/",
+   "ar": "صاحب / صديق",
+   "pron": "فريند",
+   "pos": "noun",
+   "ex": "Omar is my best friend.",
+   "ex_ar": "عمر أعز أصحابي.",
+   "rel": "friendship (صداقة) · friendly (ودود) · classmate (زميل فصل)",
+   "use": "best friend = أعز صاحب. close friend = صاحب قريب."
+  },
+  {
+   "w": "teacher",
+   "ipa": "/ˈtiːtʃə/",
+   "ar": "مدرس",
+   "pron": "تيتشر",
+   "pos": "noun",
+   "ex": "My English teacher is from London.",
+   "ex_ar": "مدرس الإنجليزي بتاعي من لندن.",
+   "rel": "teach (يدرس) · student (الطالب)",
+   "use": "في أمريكا /ˈtiːtʃər/. بنقول Mr / Ms + الاسم في المدارس."
+  },
+  {
+   "w": "colleague",
+   "ipa": "/ˈkɒliːɡ/",
+   "ar": "زميل شغل",
+   "pron": "كوليج",
+   "pos": "noun",
+   "ex": "This is Ali, my colleague.",
+   "ex_ar": "ده علي، زميلي في الشغل.",
+   "rel": "classmate (زميل دراسة) · coworker (زميل شغل)",
+   "use": "في الشغل بس. للدراسة بنقول classmate."
+  },
+  {
+   "w": "city",
+   "ipa": "/ˈsɪti/",
+   "ar": "مدينة",
+   "pron": "سيتي",
+   "pos": "noun",
+   "ex": "Cairo is a very big city.",
+   "ex_ar": "القاهرة مدينة كبيرة جدا.",
+   "rel": "town (بلدة) · village (قرية) · country (بلد)",
+   "use": "الجمع cities. بنقول in the city = في وسط البلد."
+  },
+  {
+   "w": "live",
+   "ipa": "/lɪv/",
+   "ar": "يسكن / يعيش",
+   "pron": "ليف",
+   "pos": "verb",
+   "ex": "I live in Giza with my family.",
+   "ex_ar": "أسكن في الجيزة مع عيلتي.",
+   "rel": "life (حياة) · address (عنوان)",
+   "use": "live in + مدينة/بلد، live at + عنوان، live with + شخص."
+  },
+  {
+   "w": "here",
+   "ipa": "/hɪə/",
+   "ar": "هنا",
+   "pron": "هير",
+   "pos": "adverb",
+   "ex": "Come here, please.",
+   "ex_ar": "تعالى هنا من فضلك.",
+   "rel": "there (هناك) · everywhere (كل مكان)",
+   "use": "Here you are = خد، لما تسلم حاجة لحد."
+  },
+  {
+   "w": "there",
+   "ipa": "/ðeə/",
+   "ar": "هناك",
+   "pron": "ذير",
+   "pos": "adverb",
+   "ex": "My office is over there.",
+   "ex_ar": "مكتبي هناك.",
+   "rel": "here (هنا) · over there (هناك بعيد)",
+   "use": "نفس نطق their (بتاعهم) بالظبط، والفرق في المعنى والكتابة بس."
+  },
+  {
+   "w": "my",
+   "ipa": "/maɪ/",
+   "ar": "بتاعي",
+   "pron": "ماي",
+   "pos": "determiner",
+   "ex": "My name is Ammar.",
+   "ex_ar": "اسمي عمار.",
+   "rel": "I (أنا) · mine (بتاعي، لوحده)",
+   "use": "بتيجي قبل الاسم دايما: my book، ومفيش a قبلها."
+  },
+  {
+   "w": "your",
+   "ipa": "/jɔː/",
+   "ar": "بتاعك / بتاعكم",
+   "pron": "يور",
+   "pos": "determiner",
+   "ex": "Is this your phone?",
+   "ex_ar": "ده موبايلك؟",
+   "rel": "you (أنت) · yours (بتاعك، لوحده)",
+   "use": "للمفرد والجمع. في الكلام بتتقال خفيفة: yer."
+  },
+  {
+   "w": "his",
+   "ipa": "/hɪz/",
+   "ar": "بتاعه (لراجل)",
+   "pron": "هيز",
+   "pos": "determiner",
+   "ex": "His name is Omar.",
+   "ex_ar": "اسمه عمر.",
+   "rel": "he (هو) · her (بتاعها)",
+   "use": "لراجل أو ولد بس. مش بتتغير مع الاسم اللي بعدها."
+  },
+  {
+   "w": "her",
+   "ipa": "/hɜː/",
+   "ar": "بتاعها (لبنت)",
+   "pron": "هير",
+   "pos": "determiner",
+   "ex": "Her name is Sara.",
+   "ex_ar": "اسمها سارة.",
+   "rel": "she (هي) · his (بتاعه)",
+   "use": "ممكن تكون (بتاعها) قبل الاسم، أو (هي) بعد الفعل: I saw her."
+  },
+  {
+   "w": "our",
+   "ipa": "/ˈaʊə/",
+   "ar": "بتاعنا",
+   "pron": "آور",
+   "pos": "determiner",
+   "ex": "Our teacher is very kind.",
+   "ex_ar": "مدرستنا طيبة جدا.",
+   "rel": "we (احنا) · us · ours",
+   "use": "لحاجة مشتركة بينك وبين ناس تانية."
+  },
+  {
+   "w": "their",
+   "ipa": "/ðeə/",
+   "ar": "بتاعهم",
+   "pron": "ذير",
+   "pos": "determiner",
+   "ex": "Their house is near the school.",
+   "ex_ar": "بيتهم قريب من المدرسة.",
+   "rel": "they (هم) · them · theirs",
+   "use": "لجمع الغايبين. نفس نطق there، فخد بالك من الكتابة."
+  },
+  {
+   "w": "meet",
+   "ipa": "/miːt/",
+   "ar": "يقابل",
+   "pron": "ميت",
+   "pos": "verb",
+   "ex": "I meet my friends every Friday.",
+   "ex_ar": "بقابل أصحابي كل جمعة.",
+   "rel": "meeting (اجتماع) · meet up (يتقابلوا)",
+   "use": "meet someone = يقابل حد أول مرة أو بشكل عادي. meet up = يتقابلوا بترتيب."
+  },
+  {
+   "w": "really",
+   "ipa": "/ˈrɪəli/",
+   "ar": "بجد / فعلا",
+   "pron": "ريلي",
+   "pos": "adverb",
+   "ex": "Really? That's great!",
+   "ex_ar": "بجد؟ ده عظيم!",
+   "rel": "true (حقيقي) · real (حقيقي)",
+   "use": "بتستخدم للتعجب أو للتأكيد: It's really nice here."
+  }
+ ],
+ "grammar": {
+  "title": "Possessive adjectives: my, your, his, her, our, their",
+  "ar": "ضمائر الملكية بتوضح إن حاجة بتاعة مين، وبتيجي قبل الاسم على طول: my book, your phone, his car, her bag, our class, their house. كل ضمير فاعل ليه ملكية: I → my، you → your، he → his، she → her، it → its، we → our، they → their. أهم غلطة: مابنحطش s مع الملكية: مابنقولش her's أو their's. وكمان مابنحطش a أو the قبل الملكية: my friend، مش the my friend. وكلمة its (بتاعه لغير العاقل) من غير فاصلة، و it's معناها it is.",
+  "examples": [
+   [
+    "This is my friend, Sara.",
+    "دي صاحبتي سارة."
+   ],
+   [
+    "His name is Omar and her name is Sara.",
+    "اسمه عمر واسمها سارة."
+   ],
+   [
+    "Our teacher is from England.",
+    "مدرستنا من إنجلترا."
+   ],
+   [
+    "Their house is near the school.",
+    "بيتهم قريب من المدرسة."
+   ],
+   [
+    "Is this your phone? — Yes, it's mine.",
+    "ده موبايلك؟ — أيوه، بتاعي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Her's name is Sara.",
+    "Her name is Sara.",
+    "ضمائر الملكية مابتاخدش 's: my, your, his, her, our, their."
+   ],
+   [
+    "the my friend",
+    "my friend",
+    "مابنحطش the أو a قبل ضمير الملكية."
+   ],
+   [
+    "Its a nice city.",
+    "It's a nice city.",
+    "It's = It is. أما its (من غير فاصلة) معناها بتاعه."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Hi, Layla. This is my friend, Sara.",
+   "ar": "أهلا يا ليلى. دي صاحبتي سارة."
+  },
+  {
+   "spk": "B",
+   "text": "Nice to meet you, Sara. Where are you from?",
+   "ar": "تشرفت بمعرفتك يا سارة. أنت منين؟"
+  },
+  {
+   "spk": "A",
+   "text": "She's from Mansoura, but she lives here now.",
+   "ar": "هي من المنصورة، بس ساكنة هنا دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "Really? My cousin lives in Mansoura too.",
+   "ar": "بجد؟ ابن خالتي ساكن في المنصورة كمان."
+  },
+  {
+   "spk": "A",
+   "text": "It's a nice city. Is this your first English class?",
+   "ar": "مدينة جميلة. ده أول درس إنجليزي ليك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it is. Our teacher is from London.",
+   "ar": "أيوه. مدرسنا من لندن."
+  },
+  {
+   "spk": "A",
+   "text": "Her name is Ms Brown, right?",
+   "ar": "اسمها مس براون، صح؟"
+  },
+  {
+   "spk": "B",
+   "text": "That's right. Let's go in — the class starts now.",
+   "ar": "صح. يلا ندخل، الحصة بتبدأ دلوقتي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "This is Sara. ___ brother is a doctor.",
+   "options": [
+    "His",
+    "Her",
+    "Their",
+    "Our"
+   ],
+   "answer": 1,
+   "why": "Sara بنت، فالملكية her."
+  },
+  {
+   "type": "mcq",
+   "q": "Omar and I are students. ___ school is big.",
+   "options": [
+    "His",
+    "Her",
+    "Our",
+    "Their"
+   ],
+   "answer": 2,
+   "why": "Omar و أنا = we، فالملكية our."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "Their's house is new.",
+    "Their house is new.",
+    "The their house is new.",
+    "Theirs house is new."
+   ],
+   "answer": 1,
+   "why": "their قبل الاسم على طول، من غير 's ومن غير the."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I live in Cairo.",
+   "answer": true,
+   "why": "live in + مدينة صح."
+  },
+  {
+   "type": "fill",
+   "q": "My father works in a bank. ___ office is in the city centre.",
+   "answers": [
+    "His"
+   ],
+   "why": "my father = he، فالملكية his."
+  },
+  {
+   "type": "fill",
+   "q": "This is Ali. He is ___ colleague.",
+   "answers": [
+    "my"
+   ],
+   "why": "أنا بعرّفه، فالعلاقة بيني وبينه: my colleague."
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "This",
+    "friend",
+    "my",
+    "Sara"
+   ],
+   "answer": "This is my friend Sara",
+   "hint": "دي صاحبتي سارة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "in",
+    "live",
+    "They",
+    "Alexandria"
+   ],
+   "answer": "They live in Alexandria",
+   "hint": "هم ساكنين في الإسكندرية"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اسمها سارة وهي من القاهرة",
+   "answers": [
+    "Her name is Sara and she is from Cairo",
+    "Her name is Sara and she's from Cairo"
+   ],
+   "why": "Her name is + she is from."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Is this your phone?",
+   "answers": [
+    "ده موبايلك",
+    "ده تليفونك",
+    "هو ده موبايلك",
+    "ده موبايلك؟"
+   ],
+   "why": "Is this your phone? = ده موبايلك؟"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Layla is my sister. ___ name is Layla.",
+   "options": [
+    "His",
+    "Her",
+    "Their",
+    "Your"
+   ],
+   "answer": 1,
+   "why": "Layla بنت، فالملكية her."
+  },
+  {
+   "type": "mcq",
+   "q": "___ your name Sara?",
+   "options": [
+    "Is",
+    "Are",
+    "Am",
+    "Do"
+   ],
+   "answer": 0,
+   "why": "السؤال بـ be: Is your name Sara? لأن الاسم مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "These are my parents. ___ names are Ahmed and Mona.",
+   "options": [
+    "His",
+    "Her",
+    "Their",
+    "Our"
+   ],
+   "answer": 2,
+   "why": "my parents = they، فالملكية their."
+  },
+  {
+   "type": "order",
+   "words": [
+    "name",
+    "Her",
+    "Sara",
+    "is"
+   ],
+   "answer": "Her name is Sara",
+   "hint": "اسمها سارة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "in",
+    "We",
+    "Cairo",
+    "live"
+   ],
+   "answer": "We live in Cairo",
+   "hint": "احنا ساكنين في القاهرة"
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

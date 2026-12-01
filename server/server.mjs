@@ -87,13 +87,21 @@ try { db.exec('ALTER TABLE users ADD COLUMN registered_at INTEGER'); } catch { }
 function seedContent() {
   const dir = process.env.CONTENT_DIR || path.join(ROOT, 'content');
   const up = db.prepare('INSERT INTO lessons(id,lang,level,unit,unit_title,ord,title,data,updated_at) VALUES(?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO NOTHING');
+  const cur = db.prepare('SELECT data FROM lessons WHERE id=?');
+  const upd = db.prepare('UPDATE lessons SET lang=?,level=?,unit=?,unit_title=?,ord=?,title=?,data=?,updated_at=? WHERE id=?');
+  const revOf = (txt, obj) => { const v = obj ? obj.rev : (() => { try { return JSON.parse(txt).rev; } catch { return 0; } })(); return Number(v) || 0; };
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
     for (const l of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) {
-      up.run(l.id, l.lang, l.level, l.unit, l.unit_title || '', l.order, l.title, JSON.stringify(l), Date.now());
+      const json = JSON.stringify(l);
+      if (up.run(l.id, l.lang, l.level, l.unit, l.unit_title || '', l.order, l.title, json, Date.now()).changes) continue; // new lesson
+      const row = cur.get(l.id); if (!row) continue;
+      const want = revOf(null, l), have = revOf(row.data, null);
+      // A content file re-imports an existing lesson only when it carries a newer revision stamp. Lessons without a stamp (and lessons edited in the admin panel, which keeps the stamp) are never overwritten.
+      if (want > 0 && want > have) upd.run(l.lang, l.level, l.unit, l.unit_title || '', l.order, l.title, json, Date.now(), l.id);
     }
   }
 }
-seedContent(); // inserts only missing lessons; admin edits in DB are never overwritten
+seedContent(); // inserts missing lessons; re-imports an existing one only when its content file has a newer rev; admin edits are never overwritten
 
 // ---- auth helpers ----
 const b64u = b => Buffer.from(b).toString('base64url');

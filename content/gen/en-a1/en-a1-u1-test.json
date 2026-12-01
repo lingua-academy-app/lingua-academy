@@ -1,0 +1,65 @@
+{
+ "id": "en-a1-u1-test",
+ "lang": "en",
+ "level": "A1",
+ "unit": 1,
+ "unit_title": "First Contact",
+ "order": 4,
+ "title": "Unit 1 review test: greetings, to be, possessives",
+ "goal": "Prove you can greet people correctly, use am / is / are, and choose the right possessive word.",
+ "explain_ar": "ده اختبار مراجعة الوحدة الأولى. مش فيه كلمات جديدة: كل حاجة هنا اتدرست في الدروس التلاتة اللي فاتت. راجع بسرعة: التحية حسب الوقت (morning / afternoon / evening / goodnight)، وفعل be (am مع I، is مع he/she/it، are مع you/we/they)، وضمائر الملكية (my, your, his, her, our, their). لازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+ "vocab": [
+  {"w": "hello", "ipa": "/həˈləʊ/", "ar": "مرحبا", "pron": "هيلو", "pos": "interjection", "ex": "Hello, nice to see you again.", "ex_ar": "أهلا، جميل أشوفك تاني.", "rel": "hi · goodbye", "use": "مراجعة: تحية في أي وقت."},
+  {"w": "good afternoon", "ipa": "/ˌɡʊd ɑːftəˈnuːn/", "ar": "تحية بعد الظهر", "pron": "جود أفترنون", "pos": "phrase", "ex": "Good afternoon, madam.", "ex_ar": "مساء الخير يا مدام.", "rel": "good morning · good evening", "use": "مراجعة: بعد الظهر بس."},
+  {"w": "please", "ipa": "/pliːz/", "ar": "من فضلك", "pron": "بليز", "pos": "adverb", "ex": "Two tickets, please.", "ex_ar": "تذكرتين من فضلك.", "rel": "thank you", "use": "مراجعة: كلمة الطلب المؤدب."},
+  {"w": "excuse me", "ipa": "/ɪkˈskjuːz miː/", "ar": "لو سمحت", "pron": "إكسكيوز مي", "pos": "phrase", "ex": "Excuse me, is this seat free?", "ex_ar": "لو سمحت، الكرسي ده فاضي؟", "rel": "sorry · pardon", "use": "مراجعة: قبل ما تسأل أو تلفت النظر."},
+  {"w": "name", "ipa": "/neɪm/", "ar": "اسم", "pron": "نيم", "pos": "noun", "ex": "What's your name, please?", "ex_ar": "ما اسمك من فضلك؟", "rel": "first name · surname", "use": "مراجعة: My name is..."},
+  {"w": "country", "ipa": "/ˈkʌntri/", "ar": "بلد", "pron": "كانتري", "pos": "noun", "ex": "Which country are you from?", "ex_ar": "أنت من أنهي بلد؟", "rel": "city · nationality", "use": "مراجعة: from + البلد."},
+  {"w": "live", "ipa": "/lɪv/", "ar": "يسكن", "pron": "ليف", "pos": "verb", "ex": "I live in Cairo.", "ex_ar": "أسكن في القاهرة.", "rel": "life · address", "use": "مراجعة: live in + مكان."},
+  {"w": "colleague", "ipa": "/ˈkɒliːɡ/", "ar": "زميل شغل", "pron": "كوليج", "pos": "noun", "ex": "This is my colleague, Hana.", "ex_ar": "دي زميلتي هناء.", "rel": "classmate · coworker", "use": "مراجعة: my colleague = زميلي."}
+ ],
+ "grammar": {
+  "title": "Unit 1 grammar in one place",
+  "ar": "ملخص الوحدة: be = am (I) / is (he, she, it) / are (you, we, they). النفي: not بعد الفعل، والاختصار isn't / aren't / I'm not. السؤال: الفعل قبل الفاعل: Are you...? Is he...? ضمائر الملكية: my, your, his, her, our, their، وبتيجي قبل الاسم من غير a أو the ومن غير 's. التحيات حسب الوقت: good morning / good afternoon / good evening / goodnight، و goodbye في أي وقت.",
+  "examples": [
+   ["I'm from Egypt and I live in Giza.", "أنا من مصر وأسكن في الجيزة."],
+   ["Is she your teacher? — No, she isn't.", "هي مدرستك؟ — لا."],
+   ["Their names are Omar and Sara.", "أسماءهم عمر وسارة."],
+   ["Good evening! Nice to meet you.", "مساء الخير! تشرفت بمعرفتك."]
+  ],
+  "mistakes": [
+   ["I from Egypt.", "I am from Egypt.", "لازم فعل be."],
+   ["Yes, I'm.", "Yes, I am.", "مفيش اختصار في آخر الرد الموجب."],
+   ["Her's name", "Her name", "ضمير الملكية مابياخدش 's."]
+  ]
+ },
+ "dialogue": [
+  {"spk": "A", "text": "Good afternoon. Are you a new student?", "ar": "مساء الخير. أنت طالب جديد؟"},
+  {"spk": "B", "text": "Yes, I am. My name is Hana.", "ar": "أيوه. اسمي هناء."},
+  {"spk": "A", "text": "Nice to meet you, Hana. I'm Mr Ali. Where are you from?", "ar": "تشرفت بمعرفتك يا هناء. أنا أستاذ علي. أنت منين؟"},
+  {"spk": "B", "text": "I'm from Tanta, but I live here now with my family.", "ar": "أنا من طنطا، بس ساكنة هنا دلوقتي مع عيلتي."},
+  {"spk": "A", "text": "Great. Is this your first English class?", "ar": "جميل. ده أول درس إنجليزي ليك؟"},
+  {"spk": "B", "text": "Yes, it is. Thank you, and see you later!", "ar": "أيوه. شكرا، وأشوفك بعدين!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "q": "You meet a friend at 8 p.m. What do you say?", "options": ["Good morning", "Good afternoon", "Good evening", "Goodnight"], "answer": 2, "why": "بعد المغرب: good evening. goodnight قبل النوم."},
+  {"type": "mcq", "q": "My parents ___ from Alexandria.", "options": ["is", "am", "are", "be"], "answer": 2, "why": "my parents = they، فبتاخد are."},
+  {"type": "mcq", "q": "Is this ___ bag, Sara?", "options": ["you", "your", "yours", "you're"], "answer": 1, "why": "قبل الاسم بنستخدم your."},
+  {"type": "mcq", "q": "Ali is my brother. ___ room is next to mine.", "options": ["Her", "His", "Their", "Our"], "answer": 1, "why": "Ali = he، فالملكية his."},
+  {"type": "tf", "q": "We say goodnight when we arrive at school in the morning.", "answer": false, "why": "في الصبح good morning. goodnight قبل النوم."},
+  {"type": "tf", "q": "The short answer to 'Are you a teacher?' is 'Yes, I am.'", "answer": true, "why": "الرد القصير بيرجع الضمير + الفعل، من غير اختصار."},
+  {"type": "fill", "q": "A: ___ is your name? B: My name is Nour.", "answers": ["What", "what"], "why": "السؤال عن الاسم: What is your name?"},
+  {"type": "fill", "q": "They ___ not from Egypt. They are from Sudan.", "answers": ["are"], "why": "they + are + not."},
+  {"type": "order", "words": ["your", "Is", "this", "phone"], "answer": "Is this your phone", "hint": "ده موبايلك؟"},
+  {"type": "order", "words": ["teacher", "Our", "is", "kind"], "answer": "Our teacher is kind", "hint": "مدرستنا طيبة"},
+  {"type": "translate", "dir": "ar2t", "prompt": "احنا من مصر وأسكن في الجيزة", "answers": ["We are from Egypt and I live in Giza", "We're from Egypt and I live in Giza"], "why": "We are from + I live in."},
+  {"type": "translate", "dir": "t2ar", "prompt": "Her name is Sara and she is a student.", "answers": ["اسمها سارة وهي طالبة", "اسمها سارة و هي طالبة", "اسمها ساره وهي طالبه"], "why": "Her name is Sara and she is a student."}
+ ],
+ "quiz": [
+  {"type": "mcq", "q": "Choose the correct question.", "options": ["You are from where?", "Where you are from?", "Where are you from?", "From where you are?"], "answer": 2, "why": "السؤال بـ be: Where are you from?"},
+  {"type": "mcq", "q": "We are students. ___ school is new.", "options": ["His", "Her", "Our", "Their"], "answer": 2, "why": "we → our."},
+  {"type": "order", "words": ["am", "I", "student", "a"], "answer": "I am a student", "hint": "أنا طالب"},
+  {"type": "order", "words": ["is", "name", "My", "Omar"], "answer": "My name is Omar", "hint": "اسمي عمر"}
+ ],
+ "reviewed": {"by": "authored-in-session", "changes": [], "at": "2026-12-01", "humanReviewed": false}
+}
