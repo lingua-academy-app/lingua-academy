@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u25-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 25,
+ "unit_title": "Emergencies and accidents",
+ "order": 3,
+ "title": "Crime and justice: inversion",
+ "goal": "Talk about crimes and criminals, and use inversion for a formal, dramatic style.",
+ "explain_ar": "الدرس ده عن الجريمة والعقاب: hijack, hostage, arson, vandal, trespass, shoplift, mugging, burglar, pickpocket, forgery, smuggler, kidnap, ransom, accomplice, interrogate, confess, jail, inmate, warden, testimony. وفي القواعد: قلب الجملة بعد الظروف السلبية (Never have I / Hardly had / No sooner had).",
+ "vocab": [
+  {
+   "w": "hijack",
+   "ipa": "/ˈhaɪdʒæk/",
+   "pron": "هايجاك",
+   "pos": "verb",
+   "ar": "يختطف مركبة",
+   "ex": "Terrorists hijacked the plane.",
+   "ex_ar": "إرهابيين اختطفوا الطيارة.",
+   "use": "hijack = يستولي على طيارة أو عربية بالقوة.",
+   "ex2": "The bus was hijacked at gunpoint.",
+   "ex2_ar": "الأتوبيس اتخطف بالسلاح.",
+   "rel": "seize (يستولي) · commandeer (يصادر)"
+  },
+  {
+   "w": "hostage",
+   "ipa": "/ˈhɒstɪdʒ/",
+   "pron": "هوستيدج",
+   "pos": "noun",
+   "ar": "رهينة",
+   "ex": "The robbers took three hostages.",
+   "ex_ar": "اللصوص أخدوا تلات رهائن.",
+   "use": "hostage = شخص محتجز عشان يتحقق مطلب.",
+   "ex2": "The hostage was released safely.",
+   "ex2_ar": "الرهينة اتطلق بسلام.",
+   "rel": "captive (أسير) · prisoner (سجين)"
+  },
+  {
+   "w": "arson",
+   "ipa": "/ˈɑːsn/",
+   "pron": "آرسن",
+   "pos": "noun",
+   "ar": "إشعال حريق متعمد",
+   "ex": "The police suspect arson.",
+   "ex_ar": "الشرطة بتشك في حريق متعمد.",
+   "use": "arson = جريمة إشعال نار قصداً.",
+   "ex2": "He was jailed for arson.",
+   "ex2_ar": "اتسجن بتهمة الحريق المتعمد.",
+   "rel": "fire-raising (إشعال) · vandalism (تخريب)"
+  },
+  {
+   "w": "vandal",
+   "ipa": "/ˈvændl/",
+   "pron": "ڤاندل",
+   "pos": "noun",
+   "ar": "مخرّب",
+   "ex": "Vandals damaged the bus stop.",
+   "ex_ar": "مخربين دمروا موقف الأتوبيس.",
+   "use": "vandal = شخص بيخرب ممتلكات عامة.",
+   "ex2": "The vandal painted the wall.",
+   "ex2_ar": "المخرب دهن الحيطة.",
+   "rel": "hooligan (بلطجي) · delinquent (جانح)"
+  },
+  {
+   "w": "trespass",
+   "ipa": "/ˈtrespəs/",
+   "pron": "تريسباس",
+   "pos": "verb",
+   "ar": "يتعدى على ملك الغير",
+   "ex": "It is illegal to trespass on private land.",
+   "ex_ar": "مخالف للقانون إنك تتعدى على أرض خاصة.",
+   "use": "trespass = يدخل مكان ممنوع من غير إذن.",
+   "ex2": "He was fined for trespassing.",
+   "ex2_ar": "اتغرم عشان تعدى على ملك الغير.",
+   "rel": "intrude (يقتحم) · encroach (يتعدى)"
+  },
+  {
+   "w": "shoplift",
+   "ipa": "/ˈʃɒplɪft/",
+   "pron": "شوب ليفت",
+   "pos": "verb",
+   "ar": "يسرق من المحلات",
+   "ex": "She was caught shoplifting in the mall.",
+   "ex_ar": "اتمسكت بتسرق من المحلات في المول.",
+   "use": "shoplift = يسرق من متجر وهو بيتسوق.",
+   "ex2": "Teenagers sometimes shoplift for fun.",
+   "ex2_ar": "المراهقين أحياناً بيسرقوا من المحلات للتسلية.",
+   "rel": "steal (يسرق) · pilfer (يسرق)"
+  },
+  {
+   "w": "mugging",
+   "ipa": "/ˈmʌɡɪŋ/",
+   "pron": "ماجينج",
+   "pos": "noun",
+   "ar": "سطو في الشارع",
+   "ex": "There was a mugging in the park.",
+   "ex_ar": "حصل سطو في الحديقة.",
+   "use": "mugging = هجوم وسرقة في الشارع. الفعل: mug.",
+   "ex2": "He was a victim of a mugging.",
+   "ex2_ar": "كان ضحية سطو في الشارع.",
+   "rel": "robbery (سرقة) · assault (اعتداء)"
+  },
+  {
+   "w": "burglar",
+   "ipa": "/ˈbɜːɡlə/",
+   "pron": "برجلر",
+   "pos": "noun",
+   "ar": "لص بيوت",
+   "ex": "A burglar broke into the house at night.",
+   "ex_ar": "لص دخل البيت بالليل.",
+   "use": "burglar = لص بيقتحم بيت. السرقة burglary.",
+   "ex2": "The burglar escaped through a window.",
+   "ex2_ar": "اللص هرب من الشباك.",
+   "rel": "thief (حرامي) · intruder (متسلل)"
+  },
+  {
+   "w": "pickpocket",
+   "ipa": "/ˈpɪkpɒkɪt/",
+   "pron": "بيك بوكيت",
+   "pos": "noun",
+   "ar": "نشال",
+   "ex": "Beware of pickpockets in crowded places.",
+   "ex_ar": "خلي بالك من النشالين في الزحمة.",
+   "use": "pickpocket = شخص بيسرق من الجيوب.",
+   "ex2": "A pickpocket took his wallet.",
+   "ex2_ar": "نشال أخد محفظته.",
+   "rel": "thief (حرامي) · cutpurse (نشال)"
+  },
+  {
+   "w": "forgery",
+   "ipa": "/ˈfɔːdʒəri/",
+   "pron": "فورجري",
+   "pos": "noun",
+   "ar": "تزوير",
+   "ex": "He was jailed for forgery.",
+   "ex_ar": "اتسجن بتهمة التزوير.",
+   "use": "forgery = تقليد أو تزوير مستند أو توقيع.",
+   "ex2": "The painting turned out to be a forgery.",
+   "ex2_ar": "اللوحة طلعت مزورة.",
+   "rel": "fake (مقلد) · counterfeit (مزيف)",
+   "ant": "original (أصلي)"
+  },
+  {
+   "w": "smuggler",
+   "ipa": "/ˈsmʌɡlə/",
+   "pron": "سماجلر",
+   "pos": "noun",
+   "ar": "مهرّب",
+   "ex": "The smuggler hid goods in the car.",
+   "ex_ar": "المهرب خبى بضايع في العربية.",
+   "use": "smuggler = بيدخل حاجات بشكل غير قانوني. الفعل smuggle.",
+   "ex2": "Customs caught a smuggler at the border.",
+   "ex2_ar": "الجمارك مسكت مهرب على الحدود.",
+   "rel": "trafficker (تاجر) · bootlegger (مهرّب)"
+  },
+  {
+   "w": "kidnap",
+   "ipa": "/ˈkɪdnæp/",
+   "pron": "كيدناب",
+   "pos": "verb",
+   "ar": "يخطف شخص",
+   "ex": "Criminals kidnapped the businessman.",
+   "ex_ar": "مجرمين خطفوا رجل الأعمال.",
+   "use": "kidnap = يخطف شخص عشان فدية.",
+   "ex2": "The child was kidnapped from the park.",
+   "ex2_ar": "الطفل اتخطف من الحديقة.",
+   "rel": "abduct (يختطف) · seize (يمسك)"
+  },
+  {
+   "w": "ransom",
+   "ipa": "/ˈrænsəm/",
+   "pron": "رانسم",
+   "pos": "noun",
+   "ar": "فدية",
+   "ex": "They demanded a huge ransom.",
+   "ex_ar": "طلبوا فدية ضخمة.",
+   "use": "ransom = مبلغ بيتدفع لتحرير مخطوف.",
+   "ex2": "The family paid the ransom.",
+   "ex2_ar": "العيلة دفعت الفدية.",
+   "rel": "payment (دفع) · price (ثمن)"
+  },
+  {
+   "w": "accomplice",
+   "ipa": "/əˈkʌmplɪs/",
+   "pron": "أكومپليس",
+   "pos": "noun",
+   "ar": "شريك في الجريمة",
+   "ex": "His accomplice waited in the car.",
+   "ex_ar": "شريكه استنى في العربية.",
+   "use": "accomplice = شخص بيساعد في جريمة.",
+   "ex2": "The accomplice was arrested too.",
+   "ex2_ar": "الشريك اتقبض عليه كمان.",
+   "rel": "partner in crime (شريك) · helper (مساعد)"
+  },
+  {
+   "w": "interrogate",
+   "ipa": "/ɪnˈterəɡeɪt/",
+   "pron": "إنتيروجيت",
+   "pos": "verb",
+   "ar": "يستجوب",
+   "ex": "Police interrogated the suspect for hours.",
+   "ex_ar": "الشرطة استجوبت المشتبه فيه ساعات.",
+   "use": "interrogate = يسأل بشدة وبشكل رسمي.",
+   "ex2": "They interrogated him about the robbery.",
+   "ex2_ar": "استجوبوه عن السرقة.",
+   "rel": "question (يسأل) · grill (يحقق)"
+  },
+  {
+   "w": "confess",
+   "ipa": "/kənˈfes/",
+   "pron": "كونفيس",
+   "pos": "verb",
+   "ar": "يعترف",
+   "ex": "He confessed to the crime.",
+   "ex_ar": "اعترف بالجريمة.",
+   "use": "confess = يقر بذنبه. confess to.",
+   "ex2": "She confessed that she had lied.",
+   "ex2_ar": "اعترفت إنها كدبت.",
+   "rel": "admit (يقر) · own up (يعترف)",
+   "ant": "deny (ينكر)"
+  },
+  {
+   "w": "jail",
+   "ipa": "/dʒeɪl/",
+   "pron": "جيل",
+   "pos": "noun",
+   "ar": "سجن",
+   "ex": "He spent two years in jail.",
+   "ex_ar": "قضى سنتين في السجن.",
+   "use": "jail = سجن. وكفعل: يسجن. بريطاني: gaol.",
+   "ex2": "The judge jailed him for ten years.",
+   "ex2_ar": "القاضي سجنه عشر سنين.",
+   "rel": "prison (سجن) · cell (زنزانة)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "inmate",
+   "ipa": "/ˈɪnmeɪt/",
+   "pron": "إينميت",
+   "pos": "noun",
+   "ar": "نزيل سجن",
+   "ex": "The inmates were allowed one phone call.",
+   "ex_ar": "النزلاء اتسمحلهم بمكالمة واحدة.",
+   "use": "inmate = شخص محبوس في سجن أو مستشفى.",
+   "ex2": "An inmate escaped last night.",
+   "ex2_ar": "نزيل هرب امبارح بالليل.",
+   "rel": "prisoner (سجين) · convict (محكوم)"
+  },
+  {
+   "w": "warden",
+   "ipa": "/ˈwɔːdn/",
+   "pron": "واردن",
+   "pos": "noun",
+   "ar": "مأمور",
+   "ex": "The prison warden gave a statement.",
+   "ex_ar": "مأمور السجن أدلى ببيان.",
+   "use": "warden = مسؤول عن سجن أو مكان. وكمان traffic warden.",
+   "ex2": "A traffic warden gave me a ticket.",
+   "ex2_ar": "شرطي مرور ادّاني مخالفة.",
+   "rel": "guard (حارس) · supervisor (مشرف)"
+  },
+  {
+   "w": "testimony",
+   "ipa": "/ˈtestɪməni/",
+   "pron": "تستيموني",
+   "pos": "noun",
+   "ar": "شهادة",
+   "ex": "Her testimony helped convict him.",
+   "ex_ar": "شهادتها ساعدت في إدانته.",
+   "use": "testimony = شهادة قدام المحكمة.",
+   "ex2": "The witness gave powerful testimony.",
+   "ex2_ar": "الشاهد قدّم شهادة قوية.",
+   "rel": "evidence (دليل) · statement (إفادة)"
+  }
+ ],
+ "grammar": {
+  "title": "Inversion after negative adverbs",
+  "ar": "في الأسلوب الرسمي والكتابي، لما نبدأ الجملة بظرف سلبي بنقلب ترتيب الفعل المساعد والفاعل: Never have I seen such a crime. Hardly had he left when the alarm rang. No sooner had the police arrived than the thief ran away. Not only did he steal the car, but he also sold it. Rarely do burglars return. Little did they know.",
+  "examples": [
+   [
+    "Never have I seen such a serious crime.",
+    "عمري ما شفت جريمة بالخطورة دي."
+   ],
+   [
+    "Hardly had he left when the alarm rang.",
+    "بالكاد مشي لما الإنذار رن."
+   ],
+   [
+    "No sooner had the police arrived than the thief escaped.",
+    "ما وصلت الشرطة إلا والحرامي هرب."
+   ],
+   [
+    "Not only did he steal the car, but he also sold it.",
+    "مش بس سرق العربية، لكن باعها كمان."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Never have I heard of such a daring burglar.",
+   "ar": "عمري ما سمعت عن لص جريء كده."
+  },
+  {
+   "spk": "B",
+   "text": "Not only did he break in, but he also took the car.",
+   "ar": "مش بس اقتحم، لكن أخد العربية كمان."
+  },
+  {
+   "spk": "A",
+   "text": "Hardly had the police arrived when he confessed.",
+   "ar": "بالكاد وصلت الشرطة لما اعترف."
+  },
+  {
+   "spk": "B",
+   "text": "No sooner had they interrogated him than his accomplice appeared.",
+   "ar": "ما استجوبوه إلا وشريكه ظهر."
+  },
+  {
+   "spk": "A",
+   "text": "Rarely do smugglers get caught this easily.",
+   "ar": "نادراً ما بيتمسك المهربين بالسهولة دي."
+  },
+  {
+   "spk": "B",
+   "text": "Little did he know that the hostage had called for help.",
+   "ar": "ماكانش يعرف إن الرهينة اتصل بالنجدة."
+  },
+  {
+   "spk": "A",
+   "text": "Under no circumstances will the judge accept a ransom.",
+   "ar": "تحت أي ظرف القاضي مش هيقبل فدية."
+  },
+  {
+   "spk": "B",
+   "text": "Seldom has a testimony been so clear.",
+   "ar": "نادراً ما كانت شهادة بالوضوح ده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Never ___ such a serious crime.",
+   "options": [
+    "have I seen",
+    "I have seen",
+    "I saw",
+    "did I seen"
+   ],
+   "answer": 0,
+   "why": "Never + have + فاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Hardly ___ left when the alarm rang.",
+   "options": [
+    "had he",
+    "he had",
+    "has he",
+    "did he"
+   ],
+   "answer": 0,
+   "why": "Hardly + had + فاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "No sooner had the police arrived ___ the thief ran away.",
+   "options": [
+    "than",
+    "when",
+    "that",
+    "then"
+   ],
+   "answer": 0,
+   "why": "No sooner ... than."
+  },
+  {
+   "type": "mcq",
+   "q": "Not only ___ the car, but he also sold it.",
+   "options": [
+    "did he steal",
+    "he stole",
+    "he did steal",
+    "stole he"
+   ],
+   "answer": 0,
+   "why": "Not only + did + فاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who steals from pockets?",
+   "options": [
+    "pickpocket",
+    "vandal",
+    "warden",
+    "inmate"
+   ],
+   "answer": 0,
+   "why": "pickpocket = نشال."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"arson\" mean?",
+   "options": [
+    "يسرق من المحلات",
+    "إشعال حريق متعمد",
+    "يتعدى على ملك الغير",
+    "مخرّب"
+   ],
+   "answer": 1,
+   "why": "arson = إشعال حريق متعمد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"forgery\" mean?",
+   "options": [
+    "مهرّب",
+    "يخطف شخص",
+    "فدية",
+    "تزوير"
+   ],
+   "answer": 3,
+   "why": "forgery = تزوير"
+  },
+  {
+   "type": "fill",
+   "q": "Terrorists ___ the plane.",
+   "answers": [
+    "hijacked"
+   ],
+   "why": "الكلمة المناسبة هنا: hijack (يختطف مركبة)"
+  },
+  {
+   "type": "fill",
+   "q": "___ damaged the bus stop.",
+   "answers": [
+    "Vandals"
+   ],
+   "why": "الكلمة المناسبة هنا: vandal (مخرّب)"
+  },
+  {
+   "type": "fill",
+   "q": "It is illegal to ___ on private land.",
+   "answers": [
+    "trespass"
+   ],
+   "why": "الكلمة المناسبة هنا: trespass (يتعدى على ملك الغير)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ waited in the car.",
+   "answers": [
+    "accomplice"
+   ],
+   "why": "الكلمة المناسبة هنا: accomplice (شريك في الجريمة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"hostage\" mean?",
+   "options": [
+    "فدية",
+    "نشال",
+    "يتعدى على ملك الغير",
+    "رهينة"
+   ],
+   "answer": 3,
+   "why": "hostage = رهينة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mugging\" mean?",
+   "options": [
+    "سطو في الشارع",
+    "تزوير",
+    "شريك في الجريمة",
+    "نزيل سجن"
+   ],
+   "answer": 0,
+   "why": "mugging = سطو في الشارع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kidnap\" mean?",
+   "options": [
+    "يخطف شخص",
+    "إشعال حريق متعمد",
+    "يستجوب",
+    "مأمور"
+   ],
+   "answer": 0,
+   "why": "kidnap = يخطف شخص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"confess\" mean?",
+   "options": [
+    "إشعال حريق متعمد",
+    "يعترف",
+    "سطو في الشارع",
+    "مأمور"
+   ],
+   "answer": 1,
+   "why": "confess = يعترف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"testimony\" mean?",
+   "options": [
+    "إشعال حريق متعمد",
+    "شهادة",
+    "سطو في الشارع",
+    "مهرّب"
+   ],
+   "answer": 1,
+   "why": "testimony = شهادة"
+  }
+ ]
+}
