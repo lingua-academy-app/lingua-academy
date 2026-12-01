@@ -1,0 +1,464 @@
+{
+ "id": "en-a2-u2-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 2,
+ "unit_title": "Last Weekend",
+ "order": 3,
+ "title": "Did you...? Questions and telling the story",
+ "goal": "Ask and answer questions about the past, and tell a short story in the right order.",
+ "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي luckily و unfortunately بتحط إحساس للقصة.",
+ "vocab": [
+  {
+   "w": "apologize",
+   "ipa": "/əˈpɒlədʒaɪz/",
+   "ar": "يعتذر",
+   "pron": "أبولُجايز",
+   "pos": "verb",
+   "ex": "He apologized for arriving late.",
+   "ex_ar": "اعتذر لأنه وصل متأخر.",
+   "rel": "say sorry (مرادف) · thank (مختلف)",
+   "use": "apologize for + سبب / apologize to + شخص. الاسم apology."
+  },
+  {
+   "w": "complain",
+   "ipa": "/kəmˈpleɪn/",
+   "ar": "يشتكي",
+   "pron": "كُمبلين",
+   "pos": "verb",
+   "ex": "We complained about the noise at the hostel.",
+   "ex_ar": "اشتكينا من الضوضاء في بيت الشباب.",
+   "rel": "object to (مرادف رسمي) · praise (عكس)",
+   "use": "complain about something / complain to someone."
+  },
+  {
+   "w": "mention",
+   "ipa": "/ˈmenʃn/",
+   "ar": "يذكر / يذكر بسرعة",
+   "pron": "مِنشن",
+   "pos": "verb",
+   "ex": "She mentioned that the gallery was free on Fridays.",
+   "ex_ar": "ذكرت إن الجاليري مجاني أيام الجمعة.",
+   "rel": "say (مرادف قريب) · hide (عكس)",
+   "use": "mention something أو mention that... مابنقولش mention about."
+  },
+  {
+   "w": "describe",
+   "ipa": "/dɪˈskraɪb/",
+   "ar": "يوصف",
+   "pron": "دِسكرايب",
+   "pos": "verb",
+   "ex": "Can you describe the place where you stayed?",
+   "ex_ar": "تقدر توصف المكان اللي قعدت فيه؟",
+   "rel": "explain (مرادف قريب) · keep secret (عكس)",
+   "use": "describe something to someone. الاسم description."
+  },
+  {
+   "w": "shout",
+   "ipa": "/ʃaʊt/",
+   "ar": "يزعق / ينادي بصوت عالي",
+   "pron": "شاوت",
+   "pos": "verb",
+   "ex": "The guide shouted so everyone could hear.",
+   "ex_ar": "المرشد زعق عشان الكل يسمع.",
+   "rel": "yell (مرادف) · whisper (عكس)",
+   "use": "shout at someone = يزعق عليه / shout to someone = ينادي عليه."
+  },
+  {
+   "w": "argue",
+   "ipa": "/ˈɑːɡjuː/",
+   "ar": "يتجادل",
+   "pron": "أرجيو",
+   "pos": "verb",
+   "ex": "They argued about the bill for ten minutes.",
+   "ex_ar": "اتجادلوا على الحساب عشر دقايق.",
+   "rel": "disagree (مرادف قريب) · agree (عكس)",
+   "use": "argue with someone about something. الاسم argument."
+  },
+  {
+   "w": "promise",
+   "ipa": "/ˈprɒmɪs/",
+   "ar": "يوعد / وعد",
+   "pron": "برومِس",
+   "pos": "verb / noun",
+   "ex": "He promised to send the photos, but he didn't.",
+   "ex_ar": "وعد يبعت الصور، بس مابعتهاش.",
+   "rel": "swear (مرادف قوي) · refuse (عكس)",
+   "use": "promise to do something / promise someone something."
+  },
+  {
+   "w": "refuse",
+   "ipa": "/rɪˈfjuːz/",
+   "ar": "يرفض",
+   "pron": "رِفيوز",
+   "pos": "verb",
+   "ex": "She refused to pay the extra charge.",
+   "ex_ar": "رفضت تدفع الرسوم الزيادة.",
+   "rel": "say no (مرادف) · accept (عكس)",
+   "use": "refuse to do something. الاسم refusal."
+  },
+  {
+   "w": "accept",
+   "ipa": "/əkˈsept/",
+   "ar": "يقبل / يوافق",
+   "pron": "أكسبت",
+   "pos": "verb",
+   "ex": "We accepted the invitation and went on Saturday.",
+   "ex_ar": "قبلنا الدعوة وروحنا يوم السبت.",
+   "rel": "agree (مرادف) · refuse (عكس)",
+   "use": "accept + اسم أو accept to do. متتلخبطش مع except (ما عدا)."
+  },
+  {
+   "w": "luckily",
+   "ipa": "/ˈlʌkɪli/",
+   "ar": "لحسن الحظ",
+   "pron": "لاكِلي",
+   "pos": "adverb",
+   "ex": "Luckily, we found a taxi after ten minutes.",
+   "ex_ar": "لحسن الحظ لقينا تاكسي بعد عشر دقايق.",
+   "rel": "fortunately (مرادف) · unfortunately (عكس)",
+   "use": "بتيجي في أول الجملة غالباً مع فاصلة."
+  },
+  {
+   "w": "unfortunately",
+   "ipa": "/ʌnˈfɔːtʃənətli/",
+   "ar": "للأسف",
+   "pron": "أنفوتشُنَتلي",
+   "pos": "adverb",
+   "ex": "Unfortunately, the gallery was closed.",
+   "ex_ar": "للأسف الجاليري كان مقفول.",
+   "rel": "sadly (مرادف) · luckily (عكس)",
+   "use": "بتيجي في أول الجملة مع فاصلة، أو قبل الفعل."
+  },
+  {
+   "w": "suddenly",
+   "ipa": "/ˈsʌdənli/",
+   "ar": "فجأة",
+   "pron": "سَدنلي",
+   "pos": "adverb",
+   "ex": "Suddenly, the lights went off and everyone stopped talking.",
+   "ex_ar": "فجأة النور قطع والكل بطل يتكلم.",
+   "rel": "all at once (مرادف) · slowly (عكس)",
+   "use": "بتحكي حدث مفاجئ، وبتيجي قبل الفعل أو في أول الجملة."
+  },
+  {
+   "w": "finally",
+   "ipa": "/ˈfaɪnəli/",
+   "ar": "أخيراً",
+   "pron": "فاينَلي",
+   "pos": "adverb",
+   "ex": "Finally, we arrived home at two in the morning.",
+   "ex_ar": "أخيراً وصلنا البيت الساعة اتنين الصبح.",
+   "rel": "in the end (مرادف) · at first (عكس)",
+   "use": "للنهاية بعد انتظار طويل."
+  },
+  {
+   "w": "afterwards",
+   "ipa": "/ˈɑːftəwədz/",
+   "ar": "بعد كده",
+   "pron": "أفتَوَردز",
+   "pos": "adverb",
+   "ex": "We watched the parade and afterwards we had dinner.",
+   "ex_ar": "اتفرجنا على الاستعراض وبعد كده اتعشينا.",
+   "rel": "after that (مرادف) · before (عكس)",
+   "use": "بتيجي في أول الجملة أو آخرها. الأمريكية afterwards كمان."
+  },
+  {
+   "w": "disappointed",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "ar": "محبط / مخيَّب",
+   "pron": "دِسَبوينتِد",
+   "pos": "adjective",
+   "ex": "We were disappointed because the concert was cancelled.",
+   "ex_ar": "كنا محبطين لأن الحفلة اتلغت.",
+   "rel": "sad (مرادف) · delighted (عكس)",
+   "use": "disappointed with/about something. الفعل disappoint."
+  },
+  {
+   "w": "annoyed",
+   "ipa": "/əˈnɔɪd/",
+   "ar": "متضايق / متعصب",
+   "pron": "أنويد",
+   "pos": "adjective",
+   "ex": "She was annoyed because the train was late again.",
+   "ex_ar": "كانت متضايقة لأن القطار اتأخر تاني.",
+   "rel": "irritated (مرادف) · pleased (عكس)",
+   "use": "annoyed with someone / annoyed about something."
+  },
+  {
+   "w": "realize",
+   "ipa": "/ˈrɪəlaɪz/",
+   "ar": "يدرك / ياخد باله",
+   "pron": "ريَلايز",
+   "pos": "verb",
+   "ex": "I realized I had the wrong address.",
+   "ex_ar": "أدركت إن العنوان غلط.",
+   "rel": "understand (مرادف) · ignore (عكس)",
+   "use": "realize that... / realize something. البريطاني بيكتبها realise."
+  }
+ ],
+ "grammar": {
+  "title": "Past simple questions, negatives and story order",
+  "ar": "السؤال: Did + فاعل + فعل مصدر + باقي الجملة؟ Did you enjoy the trip? الرد: Yes, I did. / No, I didn't. وكلمة الاستفهام بتيجي الأول: Where did you go? What did she say? How long did it take? النفي: didn't + مصدر: We didn't stay long. مع be: Was the hotel nice? Were the guests happy? — ومابنقولش Did you were. ترتيب الحكاية: at first / first → then / after that → suddenly → in the end / finally. وكلمات المشاعر بتحكي رأيك: luckily, unfortunately, I was disappointed, she was annoyed.",
+  "examples": [
+   [
+    "Did you go to the festival? — Yes, I did.",
+    "رحت المهرجان؟ — أيوه."
+   ],
+   [
+    "Where did you stay in Alexandria?",
+    "قعدت فين في إسكندرية؟"
+   ],
+   [
+    "What did you eat at the barbecue?",
+    "أكلت إيه في الشوي؟"
+   ],
+   [
+    "We didn't see the fireworks.",
+    "ماشفناش الألعاب النارية."
+   ],
+   [
+    "At first it was boring, but then it got better.",
+    "في الأول كان ممل، بس بعدين بقى أحسن."
+   ],
+   [
+    "Suddenly it started to rain, so finally we went home.",
+    "فجأة بدأت تمطر، فأخيراً روحنا البيت."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Did you went to the concert?",
+    "Did you go to the concert?",
+    "بعد did الفعل مصدر."
+   ],
+   [
+    "Where you did stay?",
+    "Where did you stay?",
+    "كلمة الاستفهام الأول، وبعدها did + فاعل."
+   ],
+   [
+    "I didn't liked the hostel.",
+    "I didn't like the hostel.",
+    "بعد didn't الفعل مصدر من غير ed."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you enjoy your trip to the festival?",
+   "ar": "استمتعت برحلتك للمهرجان؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not really. At first it was fun, but then everything went wrong.",
+   "ar": "مش أوي. في الأول كان حلو، بس بعدين كل حاجة باظت."
+  },
+  {
+   "spk": "A",
+   "text": "What happened?",
+   "ar": "حصل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Unfortunately, our bus was two hours late, and we missed the parade.",
+   "ar": "للأسف الباص اتأخر ساعتين، وفوّتنا الاستعراض."
+  },
+  {
+   "spk": "A",
+   "text": "Did you complain?",
+   "ar": "اشتكيتوا؟"
+  },
+  {
+   "spk": "B",
+   "text": "We complained to the company, and they apologized and refused to refund us.",
+   "ar": "اشتكينا للشركة، واعتذروا ورفضوا يرجعوا الفلوس."
+  },
+  {
+   "spk": "A",
+   "text": "That's annoying. Did you see the fireworks at least?",
+   "ar": "ده مضايق. شفتوا الألعاب النارية على الأقل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Luckily, yes. Suddenly the sky was full of light, and afterwards we felt much better.",
+   "ar": "لحسن الحظ أيوه. فجأة السما امتلت نور، وبعد كده حسينا أحسن بكتير."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ you enjoy the barbecue?",
+   "options": [
+    "Do",
+    "Did",
+    "Were",
+    "Was"
+   ],
+   "answer": 1,
+   "why": "سؤال عن الماضي بفعل عادي = Did."
+  },
+  {
+   "type": "mcq",
+   "q": "Where ___ you stay in Alexandria?",
+   "options": [
+    "do",
+    "did",
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "why": "Where + did + فاعل + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: Unfortunately, the gallery was closed",
+   "options": [
+    "لحسن الحظ الجاليري كان مفتوح",
+    "للأسف الجاليري كان مقفول",
+    "أكيد الجاليري مقفول",
+    "بعدين الجاليري قفل"
+   ],
+   "answer": 1,
+   "why": "unfortunately = للأسف، closed = مقفول."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ the invitation because we were busy.",
+   "options": [
+    "refused",
+    "refuse",
+    "refusing",
+    "refuses"
+   ],
+   "answer": 0,
+   "why": "ماضي منتظم: refused."
+  },
+  {
+   "type": "tf",
+   "q": "After did, the verb stays in the base form.",
+   "answer": true,
+   "why": "بعد did الفعل مصدر."
+  },
+  {
+   "type": "tf",
+   "q": "We say: Did you were at the parade?",
+   "answer": false,
+   "why": "مع be مابنستخدمش did: Were you at the parade?"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ (not / like) the hostel.",
+   "answers": [
+    "didn't like",
+    "did not like"
+   ],
+   "why": "النفي: didn't + مصدر."
+  },
+  {
+   "type": "fill",
+   "q": "___ (Who / you / meet) at the wedding?",
+   "answers": [
+    "Who did you meet"
+   ],
+   "why": "كلمة استفهام + did + فاعل + مصدر."
+  },
+  {
+   "type": "order",
+   "words": [
+    "described",
+    "The",
+    "place",
+    "guide",
+    "the"
+   ],
+   "answer": "The guide described the place",
+   "why": "فاعل + فعل ماضي + مفعول."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "فجأة بدأت تمطر، فأخيراً روحنا البيت.",
+   "answers": [
+    "Suddenly it started to rain, so finally we went home.",
+    "Suddenly it started raining, so finally we went home"
+   ],
+   "why": "suddenly + started، و finally للنهاية."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "He apologized and promised to send the photos.",
+   "answers": [
+    "اعتذر ووعد يبعت الصور.",
+    "هو اعتذر ووعد إنه يبعت الصور"
+   ],
+   "why": "apologized = اعتذر، promised = وعد."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ the ceremony long?",
+   "options": [
+    "Did",
+    "Was",
+    "Were",
+    "Does"
+   ],
+   "answer": 1,
+   "why": "ceremony مفرد + be في الماضي = Was."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ about the price for twenty minutes.",
+   "options": [
+    "argued",
+    "argue",
+    "arguing",
+    "argues"
+   ],
+   "answer": 0,
+   "why": "ماضي منتظم: argued."
+  },
+  {
+   "type": "mcq",
+   "q": "Choose the correct order of a story.",
+   "options": [
+    "Finally, at first, then",
+    "At first, then, finally",
+    "Then, at first, finally",
+    "Suddenly, at first, then"
+   ],
+   "answer": 1,
+   "why": "at first → then → finally."
+  },
+  {
+   "type": "order",
+   "words": [
+    "did",
+    "What",
+    "festival",
+    "eat",
+    "you",
+    "the",
+    "at"
+   ],
+   "answer": "What did you eat at the festival",
+   "why": "What + did + فاعل + مصدر + باقي الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: I was disappointed",
+   "options": [
+    "كنت مبسوط",
+    "كنت محبط",
+    "كنت متوتر",
+    "كنت مشغول"
+   ],
+   "answer": 1,
+   "why": "disappointed = محبط / مخيَّب."
+  }
+ ]
+}
