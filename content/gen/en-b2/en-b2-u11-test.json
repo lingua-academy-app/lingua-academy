@@ -1,0 +1,442 @@
+{
+ "id": "en-b2-u11-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 11,
+ "unit_title": "Health and medicine",
+ "order": 4,
+ "title": "Unit 11 review test: Health and medicine",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة الحادية عشر: كلمات الأعراض والعلاج والمستشفيات والصحة النفسية، وقواعد الوحدة (used to / be used to / get used to، future continuous وfuture perfect، وnon-defining relative clauses). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "sprain",
+   "ipa": "/spreɪn/",
+   "pron": "سبرين",
+   "pos": "verb / noun",
+   "ar": "يلوي / التواء",
+   "ex": "He sprained his wrist playing football.",
+   "ex_ar": "هو لوى رسغه وهو بيلعب كورة.",
+   "use": "sprain = التواء في مفصل. sprained ankle = كاحل ملوّي.",
+   "ex2": "She has a bad ankle sprain.",
+   "ex2_ar": "عندها التواء وحش في الكاحل.",
+   "rel": "twist (يلوي) · strain (شد)"
+  },
+  {
+   "w": "migraine",
+   "ipa": "/ˈmaɪɡreɪn/",
+   "pron": "مايجرين",
+   "pos": "noun",
+   "ar": "صداع نصفي",
+   "ex": "Bright light makes her migraine worse.",
+   "ex_ar": "النور القوي بيوحّش الصداع النصفي عندها.",
+   "use": "migraine = صداع نصفي شديد.",
+   "ex2": "He stayed home with a migraine.",
+   "ex2_ar": "هو قعد في البيت بسبب صداع نصفي.",
+   "rel": "headache (صداع) · attack (نوبة)"
+  },
+  {
+   "w": "surgeon",
+   "ipa": "/ˈsɜːdʒən/",
+   "pron": "سيرجَن",
+   "pos": "noun",
+   "ar": "جرّاح",
+   "ex": "The surgeon explained the operation clearly.",
+   "ex_ar": "الجرّاح شرح العملية بوضوح.",
+   "use": "surgeon = جرّاح. surgery = جراحة أو عملية.",
+   "ex2": "A heart surgeon joined the team.",
+   "ex2_ar": "جرّاح قلب انضم للفريق.",
+   "rel": "doctor (دكتور) · specialist (متخصص)"
+  },
+  {
+   "w": "painkiller",
+   "ipa": "/ˈpeɪnkɪlə/",
+   "pron": "بينكِلَر",
+   "pos": "noun",
+   "ar": "مسكن",
+   "ex": "A painkiller helped with the headache.",
+   "ex_ar": "مسكن ساعد في الصداع.",
+   "use": "painkiller = مسكن للألم. pain = ألم.",
+   "ex2": "She took a painkiller before the flight.",
+   "ex2_ar": "هي أخدت مسكن قبل الطيارة.",
+   "rel": "analgesic (مسكن) · medicine (دوا)"
+  },
+  {
+   "w": "lifestyle",
+   "ipa": "/ˈlaɪfstaɪl/",
+   "pron": "لايفستايل",
+   "pos": "noun",
+   "ar": "أسلوب حياة",
+   "ex": "A healthy lifestyle starts with small changes.",
+   "ex_ar": "أسلوب الحياة الصحي بيبدأ بتغييرات صغيرة.",
+   "use": "lifestyle = أسلوب حياتك اليومي.",
+   "ex2": "His lifestyle changed after the diagnosis.",
+   "ex2_ar": "أسلوب حياته اتغير بعد التشخيص.",
+   "rel": "routine (روتين) · habits (عادات)"
+  },
+  {
+   "w": "stamina",
+   "ipa": "/ˈstæmɪnə/",
+   "pron": "ستامِنَ",
+   "pos": "noun",
+   "ar": "تحمّل",
+   "ex": "Running built his stamina slowly.",
+   "ex_ar": "الجري بنى تحمّله بالراحة.",
+   "use": "stamina = قدرة الجسم على الاستمرار.",
+   "ex2": "You need stamina for long hikes.",
+   "ex2_ar": "محتاج تحمّل للمشي الطويل.",
+   "rel": "endurance (تحمل) · energy (طاقة)",
+   "ant": "weakness (ضعف)"
+  },
+  {
+   "w": "ward",
+   "ipa": "/wɔːd/",
+   "pron": "وُورد",
+   "pos": "noun",
+   "ar": "قسم في مستشفى",
+   "ex": "She works on the children's ward.",
+   "ex_ar": "هي بتشتغل في قسم الأطفال.",
+   "use": "ward = قسم بالمستشفى. maternity ward = قسم ولادة.",
+   "ex2": "The ward was quiet after nine.",
+   "ex2_ar": "القسم كان هادي بعد التسعة.",
+   "rel": "unit (وحدة) · department (قسم)"
+  },
+  {
+   "w": "infection",
+   "ipa": "/ɪnˈfekʃn/",
+   "pron": "إنفِكشَن",
+   "pos": "noun",
+   "ar": "عدوى / التهاب",
+   "ex": "The wound got infected after two days.",
+   "ex_ar": "الجرح اتعدّى بعد يومين.",
+   "use": "infection = عدوى أو التهاب. infected = مصاب بعدوى.",
+   "ex2": "Wash it well to prevent infection.",
+   "ex2_ar": "اغسله كويس عشان تمنع العدوى.",
+   "rel": "contagion (عدوى) · virus (فيروس)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 11 review",
+  "ar": "مراجعة قواعد الوحدة: used to مقابل be used to وget used to، المستقبل المستمر والمستقبل التام، والجمل الوصفية غير المحددة who/which/whose.",
+  "examples": [
+   [
+    "I used to get headaches every evening.",
+    "كنت بصدّع كل مسا."
+   ],
+   [
+    "By Friday she will have finished the treatment.",
+    "الجمعة هتكون خلصت العلاج."
+   ],
+   [
+    "My coach, who works at the clinic, built a plan.",
+    "المدرب بتاعي، اللي بيشتغل في العيادة، عمللي خطة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I have an appointment with the surgeon on Sunday.",
+   "ar": "عندي موعد مع الجرّاح يوم الحد."
+  },
+  {
+   "spk": "B",
+   "text": "Good. By then the blood test will have come back.",
+   "ar": "كويس. ساعتها تحليل الدم هيكون رجع."
+  },
+  {
+   "spk": "A",
+   "text": "I used to be nervous about hospitals.",
+   "ar": "كنت بتوتر من المستشفيات زمان."
+  },
+  {
+   "spk": "B",
+   "text": "And now you are used to the ward routine.",
+   "ar": "ودلوقتي بقيت متعود على روتين القسم."
+  },
+  {
+   "spk": "A",
+   "text": "The nurse, who checks my vital signs, is very kind.",
+   "ar": "الممرضة، اللي بتقيس علاماتي الحيوية، لطيفة جدًا."
+  },
+  {
+   "spk": "B",
+   "text": "Will you be using crutches after the operation?",
+   "ar": "هتكون بتستخدم عكازين بعد العملية؟"
+  },
+  {
+   "spk": "A",
+   "text": "For a week, then physiotherapy will start.",
+   "ar": "لمدة أسبوع، وبعدها العلاج الطبيعي هيبدأ."
+  },
+  {
+   "spk": "B",
+   "text": "Take your painkiller in moderation and drink enough water.",
+   "ar": "خد المسكن باعتدال واشرب ميه كفاية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ get migraines when I was a student.",
+   "options": [
+    "used to",
+    "am used to",
+    "use to",
+    "getting used to"
+   ],
+   "answer": 0,
+   "why": "used to + مصدر للعادة في الماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "She is used to ___ her medicine at eight.",
+   "options": [
+    "taking",
+    "take",
+    "took",
+    "takes"
+   ],
+   "answer": 0,
+   "why": "be used to + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "At ten tomorrow I ___ my operation.",
+   "options": [
+    "will be having",
+    "will have",
+    "will have had",
+    "have"
+   ],
+   "answer": 0,
+   "why": "future continuous = will be + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "By Friday she ___ the treatment.",
+   "options": [
+    "will have finished",
+    "will finish",
+    "will be finishing",
+    "finishes"
+   ],
+   "answer": 0,
+   "why": "by + future perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "My coach, ___ works at the clinic, built a plan.",
+   "options": [
+    "who",
+    "that",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "who في non-defining clause."
+  },
+  {
+   "type": "mcq",
+   "q": "Her routine, ___ main goal is better sleep, starts at six.",
+   "options": [
+    "whose",
+    "which",
+    "who",
+    "that"
+   ],
+   "answer": 0,
+   "why": "whose للملكية."
+  },
+  {
+   "type": "mcq",
+   "q": "The cut needed five ___.",
+   "options": [
+    "stitches",
+    "stitchs",
+    "stitch",
+    "stitching"
+   ],
+   "answer": 0,
+   "why": "stitch → stitches."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a doctor who performs operations\"?",
+   "options": [
+    "surgeon",
+    "paramedic",
+    "midwife",
+    "outpatient"
+   ],
+   "answer": 0,
+   "why": "surgeon = جرّاح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sprain\" mean?",
+   "options": [
+    "دايخ / دوخة",
+    "غثيان",
+    "طفح جلدي",
+    "يلوي / التواء"
+   ],
+   "answer": 3,
+   "why": "sprain = يلوي / التواء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"migraine\" mean?",
+   "options": [
+    "صداع نصفي",
+    "متورم / وارم",
+    "جرعة",
+    "مضاد حيوي"
+   ],
+   "answer": 0,
+   "why": "migraine = صداع نصفي"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ explained the operation clearly.",
+   "answers": [
+    "surgeon"
+   ],
+   "why": "الكلمة المناسبة هنا: surgeon (جرّاح)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ helped with the headache.",
+   "answers": [
+    "painkiller"
+   ],
+   "why": "الكلمة المناسبة هنا: painkiller (مسكن)"
+  },
+  {
+   "type": "fill",
+   "q": "A healthy ___ starts with small changes.",
+   "answers": [
+    "lifestyle"
+   ],
+   "why": "الكلمة المناسبة هنا: lifestyle (أسلوب حياة)"
+  },
+  {
+   "type": "fill",
+   "q": "Running built his ___ slowly.",
+   "answers": [
+    "stamina"
+   ],
+   "why": "الكلمة المناسبة هنا: stamina (تحمّل)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ward\" mean?",
+   "options": [
+    "حساسية",
+    "قسم في مستشفى",
+    "مزمن",
+    "عَرَض جانبي"
+   ],
+   "answer": 1,
+   "why": "ward = قسم في مستشفى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"infection\" mean?",
+   "options": [
+    "يشخّص",
+    "يشفي / علاج شافي",
+    "يتعافى",
+    "عدوى / التهاب"
+   ],
+   "answer": 3,
+   "why": "infection = عدوى / التهاب"
+  },
+  {
+   "type": "fill",
+   "q": "He ___ his wrist playing football.",
+   "answers": [
+    "sprained"
+   ],
+   "why": "الكلمة المناسبة هنا: sprain (يلوي / التواء)"
+  },
+  {
+   "type": "fill",
+   "q": "Bright light makes her ___ worse.",
+   "answers": [
+    "migraine"
+   ],
+   "why": "الكلمة المناسبة هنا: migraine (صداع نصفي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ explained the operation clearly.",
+   "answers": [
+    "surgeon"
+   ],
+   "why": "الكلمة المناسبة هنا: surgeon (جرّاح)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"sprain\" mean?",
+   "options": [
+    "يلوي / التواء",
+    "يشخّص",
+    "يتعافى",
+    "يشفي / علاج شافي"
+   ],
+   "answer": 0,
+   "why": "sprain = يلوي / التواء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"migraine\" mean?",
+   "options": [
+    "ملتهب / مؤلم",
+    "صداع نصفي",
+    "كدمة / رَضّة",
+    "حقنة"
+   ],
+   "answer": 1,
+   "why": "migraine = صداع نصفي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"surgeon\" mean?",
+   "options": [
+    "تخدير",
+    "إرهاق",
+    "جرّاح",
+    "عملية جراحية"
+   ],
+   "answer": 2,
+   "why": "surgeon = جرّاح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"painkiller\" mean?",
+   "options": [
+    "مسكن",
+    "مسعف",
+    "أشعة سينية",
+    "إسعاف"
+   ],
+   "answer": 0,
+   "why": "painkiller = مسكن"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lifestyle\" mean?",
+   "options": [
+    "أسلوب حياة",
+    "غرزة / يخيط",
+    "ضمادة / رباط",
+    "تحليل دم"
+   ],
+   "answer": 0,
+   "why": "lifestyle = أسلوب حياة"
+  }
+ ]
+}

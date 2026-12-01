@@ -1,0 +1,548 @@
+{
+ "id": "en-b2-u11-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 11,
+ "unit_title": "Health and medicine",
+ "order": 1,
+ "title": "Symptoms and treatment: used to, be used to, get used to",
+ "goal": "Describe symptoms and treatment, and talk about past habits and being accustomed to things.",
+ "explain_ar": "الوحدة الجديدة عن الصحة والطب: symptom, fever, cough, rash, nausea, dizzy, swollen, infection, prescription, dose, painkiller, antibiotic, allergy, side effect, chronic, recover, diagnose, cure, treatment, injection, bruise, sprain, sore, fatigue, migraine, dehydration, contagious, immune, wound, pharmacy. وفي القواعد هنتعلم الفرق بين used to (عادة زمان)، be used to (متعود)، get used to (بيتعود) - ودي من أكتر الحاجات اللي بتتلخبط في B2.",
+ "vocab": [
+  {
+   "w": "rash",
+   "ipa": "/ræʃ/",
+   "pron": "راش",
+   "pos": "noun",
+   "ar": "طفح جلدي",
+   "ex": "A red rash appeared on his arm.",
+   "ex_ar": "طفح أحمر ظهر على دراعه.",
+   "use": "rash = طفح جلدي. وصفة كمان معناها متهور: a rash decision.",
+   "ex2": "The rash spread across her back.",
+   "ex2_ar": "الطفح انتشر على ضهرها.",
+   "rel": "spots (بقع) · irritation (تهيج)"
+  },
+  {
+   "w": "nausea",
+   "ipa": "/ˈnɔːziə/",
+   "pron": "نُوزيَ",
+   "pos": "noun",
+   "ar": "غثيان",
+   "ex": "The medicine can cause nausea.",
+   "ex_ar": "الدوا ممكن يسبب غثيان.",
+   "use": "nausea = إحساس بالغثيان. nauseous = حاسس بغثيان.",
+   "ex2": "She felt nausea after the injection.",
+   "ex2_ar": "هي حسّت بغثيان بعد الحقنة.",
+   "rel": "sickness (مرض) · queasiness (غثيان)"
+  },
+  {
+   "w": "dizzy",
+   "ipa": "/ˈdɪzi/",
+   "pron": "دِيزي",
+   "pos": "adjective",
+   "ar": "دايخ / دوخة",
+   "ex": "I feel dizzy when I stand up quickly.",
+   "ex_ar": "بحس بدوخة لما أقوم بسرعة.",
+   "use": "dizzy = دايخ. dizziness = دوخة.",
+   "ex2": "The heat made him dizzy.",
+   "ex2_ar": "الحر خلاّه دايخ.",
+   "rel": "light-headed (دايخ) · faint (مغمى عليه)",
+   "ant": "steady (ثابت)"
+  },
+  {
+   "w": "swollen",
+   "ipa": "/ˈswəʊlən/",
+   "pron": "سوُلِن",
+   "pos": "adjective",
+   "ar": "متورم / وارم",
+   "ex": "His ankle was swollen and painful.",
+   "ex_ar": "كاحله كان متورم ومؤلم.",
+   "use": "swollen = متورم. swell = يتورم.",
+   "ex2": "The injection left a swollen spot.",
+   "ex2_ar": "الحقنة سيبت مكان متورم.",
+   "rel": "inflamed (ملتهب) · puffy (منتفخ)",
+   "ant": "normal (طبيعي)"
+  },
+  {
+   "w": "infection",
+   "ipa": "/ɪnˈfekʃn/",
+   "pron": "إنفِكشَن",
+   "pos": "noun",
+   "ar": "عدوى / التهاب",
+   "ex": "The wound got infected after two days.",
+   "ex_ar": "الجرح اتعدّى بعد يومين.",
+   "use": "infection = عدوى أو التهاب. infected = مصاب بعدوى.",
+   "ex2": "Wash it well to prevent infection.",
+   "ex2_ar": "اغسله كويس عشان تمنع العدوى.",
+   "rel": "contagion (عدوى) · virus (فيروس)"
+  },
+  {
+   "w": "dose",
+   "ipa": "/dəʊs/",
+   "pron": "دُوز",
+   "pos": "noun",
+   "ar": "جرعة",
+   "ex": "Take one dose every eight hours.",
+   "ex_ar": "خد جرعة كل تمن ساعات.",
+   "use": "dose = الجرعة الواحدة. dosage = نظام الجرعات.",
+   "ex2": "Do not double the dose.",
+   "ex2_ar": "متضاعفش الجرعة.",
+   "rel": "amount (كمية) · measure (مقدار)"
+  },
+  {
+   "w": "painkiller",
+   "ipa": "/ˈpeɪnkɪlə/",
+   "pron": "بينكِلَر",
+   "pos": "noun",
+   "ar": "مسكن",
+   "ex": "A painkiller helped with the headache.",
+   "ex_ar": "مسكن ساعد في الصداع.",
+   "use": "painkiller = مسكن للألم. pain = ألم.",
+   "ex2": "She took a painkiller before the flight.",
+   "ex2_ar": "هي أخدت مسكن قبل الطيارة.",
+   "rel": "analgesic (مسكن) · medicine (دوا)"
+  },
+  {
+   "w": "antibiotic",
+   "ipa": "/ˌæntibaɪˈɒtɪk/",
+   "pron": "آنتبايُوتِك",
+   "pos": "noun",
+   "ar": "مضاد حيوي",
+   "ex": "Antibiotics do not work against viruses.",
+   "ex_ar": "المضادات الحيوية مش بتشتغل على الفيروسات.",
+   "use": "antibiotic = مضاد حيوي (غالبًا جمع).",
+   "ex2": "He finished the full course of antibiotics.",
+   "ex2_ar": "هو كمّل كورس المضاد الحيوي كله.",
+   "rel": "medicine (دوا) · drug (دوا)"
+  },
+  {
+   "w": "allergy",
+   "ipa": "/ˈælədʒi/",
+   "pron": "آلَرجي",
+   "pos": "noun",
+   "ar": "حساسية",
+   "ex": "She has a serious allergy to nuts.",
+   "ex_ar": "عندها حساسية شديدة من المكسرات.",
+   "use": "allergy = حساسية. allergic = عنده حساسية.",
+   "ex2": "Tell the nurse about your allergies.",
+   "ex2_ar": "قول للممرضة عن الحساسية اللي عندك.",
+   "rel": "intolerance (عدم تحمل) · reaction (رد فعل)"
+  },
+  {
+   "w": "side effect",
+   "ipa": "/ˈsaɪd ɪfekt/",
+   "pron": "سايد إفِكت",
+   "pos": "noun",
+   "ar": "عَرَض جانبي",
+   "ex": "Sleepiness is a common side effect.",
+   "ex_ar": "النعاس عَرَض جانبي شائع.",
+   "use": "side effect = أثر جانبي لأي دوا أو علاج.",
+   "ex2": "Read the side effects on the box.",
+   "ex2_ar": "اقرا الآثار الجانبية على العلبة.",
+   "rel": "reaction (رد فعل) · downside (سلبية)"
+  },
+  {
+   "w": "chronic",
+   "ipa": "/ˈkrɒnɪk/",
+   "pron": "كرُونِك",
+   "pos": "adjective",
+   "ar": "مزمن",
+   "ex": "He suffers from chronic back pain.",
+   "ex_ar": "هو بيعاني من ألم ضهر مزمن.",
+   "use": "chronic = مزمن، مستمر فترة طويلة. عكسها acute = حاد.",
+   "ex2": "Chronic illness needs long-term care.",
+   "ex2_ar": "المرض المزمن محتاج رعاية طويلة.",
+   "rel": "persistent (مستمر) · long-term (طويل المدى)",
+   "ant": "acute (حاد)"
+  },
+  {
+   "w": "recover",
+   "ipa": "/rɪˈkʌvə/",
+   "pron": "رِكَفَر",
+   "pos": "verb",
+   "ar": "يتعافى",
+   "ex": "She recovered fully within a week.",
+   "ex_ar": "هي اتعافت تمامًا في أسبوع.",
+   "use": "recover = يتعافى. recovery = تعافي.",
+   "ex2": "It takes time to recover from surgery.",
+   "ex2_ar": "التعافي من العملية بياخد وقت.",
+   "rel": "heal (يشفى) · improve (يتحسن)",
+   "ant": "worsen (يسوء)"
+  },
+  {
+   "w": "diagnose",
+   "ipa": "/ˈdaɪəɡnəʊz/",
+   "pron": "دايَجنُوز",
+   "pos": "verb",
+   "ar": "يشخّص",
+   "ex": "The doctor diagnosed a throat infection.",
+   "ex_ar": "الدكتور شخّص التهاب في الزور.",
+   "use": "diagnose = يشخّص المرض. diagnosis = تشخيص.",
+   "ex2": "She was diagnosed with asthma last year.",
+   "ex2_ar": "هي اتشخصت بربو السنة اللي فاتت.",
+   "rel": "identify (يحدد) · detect (يكتشف)"
+  },
+  {
+   "w": "cure",
+   "ipa": "/kjʊə/",
+   "pron": "كيُور",
+   "pos": "verb / noun",
+   "ar": "يشفي / علاج شافي",
+   "ex": "There is no cure for that virus.",
+   "ex_ar": "مفيش علاج شافي للفيروس ده.",
+   "use": "cure = يشفي تمامًا. treat = يعالج بس.",
+   "ex2": "Rest cured his headache quickly.",
+   "ex2_ar": "الراحة شفت صداعه بسرعة.",
+   "rel": "heal (يشفي) · remedy (علاج)"
+  },
+  {
+   "w": "injection",
+   "ipa": "/ɪnˈdʒekʃn/",
+   "pron": "إنجِكشَن",
+   "pos": "noun",
+   "ar": "حقنة",
+   "ex": "The nurse gave him an injection.",
+   "ex_ar": "الممرضة أدّته حقنة.",
+   "use": "injection = حقنة. inject = يحقن.",
+   "ex2": "He is afraid of injections.",
+   "ex2_ar": "هو خايف من الحقن.",
+   "rel": "shot (حقنة) · jab (حقنة)"
+  },
+  {
+   "w": "bruise",
+   "ipa": "/bruːz/",
+   "pron": "برُوز",
+   "pos": "noun",
+   "ar": "كدمة / رَضّة",
+   "ex": "A dark bruise appeared on his knee.",
+   "ex_ar": "كدمة غامقة ظهرت على ركبته.",
+   "use": "bruise = كدمة من خبطة.",
+   "ex2": "The bruise took two weeks to fade.",
+   "ex2_ar": "الكدمة أخدت أسبوعين تختفي.",
+   "rel": "mark (علامة) · injury (إصابة)"
+  },
+  {
+   "w": "sprain",
+   "ipa": "/spreɪn/",
+   "pron": "سبرين",
+   "pos": "verb / noun",
+   "ar": "يلوي / التواء",
+   "ex": "He sprained his wrist playing football.",
+   "ex_ar": "هو لوى رسغه وهو بيلعب كورة.",
+   "use": "sprain = التواء في مفصل. sprained ankle = كاحل ملوّي.",
+   "ex2": "She has a bad ankle sprain.",
+   "ex2_ar": "عندها التواء وحش في الكاحل.",
+   "rel": "twist (يلوي) · strain (شد)"
+  },
+  {
+   "w": "sore",
+   "ipa": "/sɔː/",
+   "pron": "سُور",
+   "pos": "adjective",
+   "ar": "ملتهب / مؤلم",
+   "ex": "I have a sore throat and a headache.",
+   "ex_ar": "عندي التهاب في الزور وصداع.",
+   "use": "sore throat = التهاب الزور. sore = مؤلم.",
+   "ex2": "His eyes were sore after the screen work.",
+   "ex2_ar": "عينيه كانت مؤلمة بعد شغل الشاشة.",
+   "rel": "painful (مؤلم) · tender (حساس)",
+   "ant": "comfortable (مريح)"
+  },
+  {
+   "w": "fatigue",
+   "ipa": "/fəˈtiːɡ/",
+   "pron": "فَتيج",
+   "pos": "noun",
+   "ar": "إرهاق",
+   "ex": "Fatigue is common in the first month.",
+   "ex_ar": "الإرهاق شائع في الشهر الأول.",
+   "use": "fatigue = إرهاق مستمر. tired = تعبان.",
+   "ex2": "She felt constant fatigue after the illness.",
+   "ex2_ar": "هي حسّت بإرهاق مستمر بعد المرض.",
+   "rel": "exhaustion (إنهاك) · tiredness (تعب)",
+   "ant": "energy (طاقة)"
+  },
+  {
+   "w": "migraine",
+   "ipa": "/ˈmaɪɡreɪn/",
+   "pron": "مايجرين",
+   "pos": "noun",
+   "ar": "صداع نصفي",
+   "ex": "Bright light makes her migraine worse.",
+   "ex_ar": "النور القوي بيوحّش الصداع النصفي عندها.",
+   "use": "migraine = صداع نصفي شديد.",
+   "ex2": "He stayed home with a migraine.",
+   "ex2_ar": "هو قعد في البيت بسبب صداع نصفي.",
+   "rel": "headache (صداع) · attack (نوبة)"
+  }
+ ],
+ "grammar": {
+  "title": "used to, be used to, get used to",
+  "ar": "تلات تركيبات شكلها متقارب ومعناها مختلف. used to + مصدر = كان بيعمل حاجة زمان وبطّل (I used to smoke). be used to + ing/اسم = متعوّد على حاجة دلوقتي (I am used to waking up early). get used to + ing = بيتعوّد تدريجيًا (He is getting used to the new medicine). ولاحظ: used to للماضي بس، ومفيش used to + ing أصلًا.",
+  "examples": [
+   [
+    "I used to get a headache every evening.",
+    "كنت بصدّع كل مسا (وبطّلت)."
+   ],
+   [
+    "She is used to taking her medicine at eight.",
+    "هي متعودة تاخد دواها الساعة تمنة."
+   ],
+   [
+    "He is getting used to the new diet.",
+    "هو بيتعوّد على النظام الغذائي الجديد."
+   ],
+   [
+    "We used to walk to the pharmacy every day.",
+    "كنا بنمشي للصيدلية كل يوم."
+   ],
+   [
+    "They are not used to this hot weather.",
+    "هما مش متعودين على الجو الحر ده."
+   ],
+   [
+    "Did you use to have allergies as a child?",
+    "كنت عندك حساسية وانت صغير؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am used to wake up early.",
+    "I am used to waking up early.",
+    "be used to + ing."
+   ],
+   [
+    "He used to taking pills.",
+    "He used to take pills.",
+    "used to + مصدر."
+   ],
+   [
+    "She is getting used to take it.",
+    "She is getting used to taking it.",
+    "get used to + ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look tired. Do you have a fever?",
+   "ar": "شكلك تعبان. عندك سخونية؟"
+  },
+  {
+   "spk": "B",
+   "text": "A little, and I have a sore throat and a cough.",
+   "ar": "شوية، وعندي التهاب في الزور وكحة."
+  },
+  {
+   "spk": "A",
+   "text": "Any other symptom? A rash or dizziness?",
+   "ar": "في عَرَض تاني؟ طفح أو دوخة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I feel dizzy when I stand up, and I used to get migraines.",
+   "ar": "بحس بدوخة لما أقوم، وكنت بجيب صداع نصفي زمان."
+  },
+  {
+   "spk": "A",
+   "text": "That sounds like an infection. Are you allergic to antibiotics?",
+   "ar": "ده شكله عدوى. عندك حساسية من المضاد الحيوي؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but I am not used to taking pills every day.",
+   "ar": "لأ، بس أنا مش متعود آخد حبوب كل يوم."
+  },
+  {
+   "spk": "A",
+   "text": "Here is a prescription. Take one dose every eight hours.",
+   "ar": "دي روشتة. خد جرعة كل تمن ساعات."
+  },
+  {
+   "spk": "B",
+   "text": "Thanks. I will get a painkiller from the pharmacy too.",
+   "ar": "شكرًا. هجيب مسكن من الصيدلية كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ get headaches every evening when I was a student.",
+   "options": [
+    "used to",
+    "am used to",
+    "use to",
+    "getting used to"
+   ],
+   "answer": 0,
+   "why": "used to + مصدر = كان بيعمل حاجة زمان."
+  },
+  {
+   "type": "mcq",
+   "q": "She is used to ___ her medicine at eight.",
+   "options": [
+    "taking",
+    "take",
+    "took",
+    "takes"
+   ],
+   "answer": 0,
+   "why": "be used to + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "He is getting used to ___ early.",
+   "options": [
+    "waking up",
+    "wake up",
+    "woke up",
+    "wakes up"
+   ],
+   "answer": 0,
+   "why": "get used to + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a sign of illness you can feel\"?",
+   "options": [
+    "symptom",
+    "dose",
+    "cure",
+    "wound"
+   ],
+   "answer": 0,
+   "why": "symptom = عَرَض."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a paper from a doctor for medicine\"?",
+   "options": [
+    "prescription",
+    "injection",
+    "allergy",
+    "bruise"
+   ],
+   "answer": 0,
+   "why": "prescription = روشتة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dizzy\" mean?",
+   "options": [
+    "جرعة",
+    "دايخ / دوخة",
+    "عدوى / التهاب",
+    "متورم / وارم"
+   ],
+   "answer": 1,
+   "why": "dizzy = دايخ / دوخة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"side effect\" mean?",
+   "options": [
+    "مزمن",
+    "يتعافى",
+    "يشخّص",
+    "عَرَض جانبي"
+   ],
+   "answer": 3,
+   "why": "side effect = عَرَض جانبي"
+  },
+  {
+   "type": "fill",
+   "q": "The medicine can cause ___.",
+   "answers": [
+    "nausea"
+   ],
+   "why": "الكلمة المناسبة هنا: nausea (غثيان)"
+  },
+  {
+   "type": "fill",
+   "q": "___ do not work against viruses.",
+   "answers": [
+    "Antibiotics"
+   ],
+   "why": "الكلمة المناسبة هنا: antibiotic (مضاد حيوي)"
+  },
+  {
+   "type": "fill",
+   "q": "A dark ___ appeared on his knee.",
+   "answers": [
+    "bruise"
+   ],
+   "why": "الكلمة المناسبة هنا: bruise (كدمة / رَضّة)"
+  },
+  {
+   "type": "fill",
+   "q": "___ is common in the first month.",
+   "answers": [
+    "Fatigue"
+   ],
+   "why": "الكلمة المناسبة هنا: fatigue (إرهاق)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"rash\" mean?",
+   "options": [
+    "طفح جلدي",
+    "متورم / وارم",
+    "يتعافى",
+    "مضاد حيوي"
+   ],
+   "answer": 0,
+   "why": "rash = طفح جلدي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"infection\" mean?",
+   "options": [
+    "عدوى / التهاب",
+    "مضاد حيوي",
+    "يتعافى",
+    "كدمة / رَضّة"
+   ],
+   "answer": 0,
+   "why": "infection = عدوى / التهاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"allergy\" mean?",
+   "options": [
+    "صداع نصفي",
+    "حساسية",
+    "يتعافى",
+    "كدمة / رَضّة"
+   ],
+   "answer": 1,
+   "why": "allergy = حساسية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"diagnose\" mean?",
+   "options": [
+    "يشخّص",
+    "صداع نصفي",
+    "كدمة / رَضّة",
+    "متورم / وارم"
+   ],
+   "answer": 0,
+   "why": "diagnose = يشخّص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sprain\" mean?",
+   "options": [
+    "يلوي / التواء",
+    "متورم / وارم",
+    "مضاد حيوي",
+    "صداع نصفي"
+   ],
+   "answer": 0,
+   "why": "sprain = يلوي / التواء"
+  }
+ ]
+}

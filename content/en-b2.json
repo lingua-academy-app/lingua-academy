@@ -14731,5 +14731,2096 @@
    }
   ],
   "rev": 2026120152
+ },
+ {
+  "id": "en-b2-u11-l1",
+  "lang": "en",
+  "level": "B2",
+  "unit": 11,
+  "unit_title": "Health and medicine",
+  "order": 1,
+  "title": "Symptoms and treatment: used to, be used to, get used to",
+  "goal": "Describe symptoms and treatment, and talk about past habits and being accustomed to things.",
+  "explain_ar": "الوحدة الجديدة عن الصحة والطب: symptom, fever, cough, rash, nausea, dizzy, swollen, infection, prescription, dose, painkiller, antibiotic, allergy, side effect, chronic, recover, diagnose, cure, treatment, injection, bruise, sprain, sore, fatigue, migraine, dehydration, contagious, immune, wound, pharmacy. وفي القواعد هنتعلم الفرق بين used to (عادة زمان)، be used to (متعود)، get used to (بيتعود) - ودي من أكتر الحاجات اللي بتتلخبط في B2.",
+  "vocab": [
+   {
+    "w": "rash",
+    "ipa": "/ræʃ/",
+    "pron": "راش",
+    "pos": "noun",
+    "ar": "طفح جلدي",
+    "ex": "A red rash appeared on his arm.",
+    "ex_ar": "طفح أحمر ظهر على دراعه.",
+    "use": "rash = طفح جلدي. وصفة كمان معناها متهور: a rash decision.",
+    "ex2": "The rash spread across her back.",
+    "ex2_ar": "الطفح انتشر على ضهرها.",
+    "rel": "spots (بقع) · irritation (تهيج)"
+   },
+   {
+    "w": "nausea",
+    "ipa": "/ˈnɔːziə/",
+    "pron": "نُوزيَ",
+    "pos": "noun",
+    "ar": "غثيان",
+    "ex": "The medicine can cause nausea.",
+    "ex_ar": "الدوا ممكن يسبب غثيان.",
+    "use": "nausea = إحساس بالغثيان. nauseous = حاسس بغثيان.",
+    "ex2": "She felt nausea after the injection.",
+    "ex2_ar": "هي حسّت بغثيان بعد الحقنة.",
+    "rel": "sickness (مرض) · queasiness (غثيان)"
+   },
+   {
+    "w": "dizzy",
+    "ipa": "/ˈdɪzi/",
+    "pron": "دِيزي",
+    "pos": "adjective",
+    "ar": "دايخ / دوخة",
+    "ex": "I feel dizzy when I stand up quickly.",
+    "ex_ar": "بحس بدوخة لما أقوم بسرعة.",
+    "use": "dizzy = دايخ. dizziness = دوخة.",
+    "ex2": "The heat made him dizzy.",
+    "ex2_ar": "الحر خلاّه دايخ.",
+    "rel": "light-headed (دايخ) · faint (مغمى عليه)",
+    "ant": "steady (ثابت)"
+   },
+   {
+    "w": "swollen",
+    "ipa": "/ˈswəʊlən/",
+    "pron": "سوُلِن",
+    "pos": "adjective",
+    "ar": "متورم / وارم",
+    "ex": "His ankle was swollen and painful.",
+    "ex_ar": "كاحله كان متورم ومؤلم.",
+    "use": "swollen = متورم. swell = يتورم.",
+    "ex2": "The injection left a swollen spot.",
+    "ex2_ar": "الحقنة سيبت مكان متورم.",
+    "rel": "inflamed (ملتهب) · puffy (منتفخ)",
+    "ant": "normal (طبيعي)"
+   },
+   {
+    "w": "infection",
+    "ipa": "/ɪnˈfekʃn/",
+    "pron": "إنفِكشَن",
+    "pos": "noun",
+    "ar": "عدوى / التهاب",
+    "ex": "The wound got infected after two days.",
+    "ex_ar": "الجرح اتعدّى بعد يومين.",
+    "use": "infection = عدوى أو التهاب. infected = مصاب بعدوى.",
+    "ex2": "Wash it well to prevent infection.",
+    "ex2_ar": "اغسله كويس عشان تمنع العدوى.",
+    "rel": "contagion (عدوى) · virus (فيروس)"
+   },
+   {
+    "w": "dose",
+    "ipa": "/dəʊs/",
+    "pron": "دُوز",
+    "pos": "noun",
+    "ar": "جرعة",
+    "ex": "Take one dose every eight hours.",
+    "ex_ar": "خد جرعة كل تمن ساعات.",
+    "use": "dose = الجرعة الواحدة. dosage = نظام الجرعات.",
+    "ex2": "Do not double the dose.",
+    "ex2_ar": "متضاعفش الجرعة.",
+    "rel": "amount (كمية) · measure (مقدار)"
+   },
+   {
+    "w": "painkiller",
+    "ipa": "/ˈpeɪnkɪlə/",
+    "pron": "بينكِلَر",
+    "pos": "noun",
+    "ar": "مسكن",
+    "ex": "A painkiller helped with the headache.",
+    "ex_ar": "مسكن ساعد في الصداع.",
+    "use": "painkiller = مسكن للألم. pain = ألم.",
+    "ex2": "She took a painkiller before the flight.",
+    "ex2_ar": "هي أخدت مسكن قبل الطيارة.",
+    "rel": "analgesic (مسكن) · medicine (دوا)"
+   },
+   {
+    "w": "antibiotic",
+    "ipa": "/ˌæntibaɪˈɒtɪk/",
+    "pron": "آنتبايُوتِك",
+    "pos": "noun",
+    "ar": "مضاد حيوي",
+    "ex": "Antibiotics do not work against viruses.",
+    "ex_ar": "المضادات الحيوية مش بتشتغل على الفيروسات.",
+    "use": "antibiotic = مضاد حيوي (غالبًا جمع).",
+    "ex2": "He finished the full course of antibiotics.",
+    "ex2_ar": "هو كمّل كورس المضاد الحيوي كله.",
+    "rel": "medicine (دوا) · drug (دوا)"
+   },
+   {
+    "w": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "pron": "آلَرجي",
+    "pos": "noun",
+    "ar": "حساسية",
+    "ex": "She has a serious allergy to nuts.",
+    "ex_ar": "عندها حساسية شديدة من المكسرات.",
+    "use": "allergy = حساسية. allergic = عنده حساسية.",
+    "ex2": "Tell the nurse about your allergies.",
+    "ex2_ar": "قول للممرضة عن الحساسية اللي عندك.",
+    "rel": "intolerance (عدم تحمل) · reaction (رد فعل)"
+   },
+   {
+    "w": "side effect",
+    "ipa": "/ˈsaɪd ɪfekt/",
+    "pron": "سايد إفِكت",
+    "pos": "noun",
+    "ar": "عَرَض جانبي",
+    "ex": "Sleepiness is a common side effect.",
+    "ex_ar": "النعاس عَرَض جانبي شائع.",
+    "use": "side effect = أثر جانبي لأي دوا أو علاج.",
+    "ex2": "Read the side effects on the box.",
+    "ex2_ar": "اقرا الآثار الجانبية على العلبة.",
+    "rel": "reaction (رد فعل) · downside (سلبية)"
+   },
+   {
+    "w": "chronic",
+    "ipa": "/ˈkrɒnɪk/",
+    "pron": "كرُونِك",
+    "pos": "adjective",
+    "ar": "مزمن",
+    "ex": "He suffers from chronic back pain.",
+    "ex_ar": "هو بيعاني من ألم ضهر مزمن.",
+    "use": "chronic = مزمن، مستمر فترة طويلة. عكسها acute = حاد.",
+    "ex2": "Chronic illness needs long-term care.",
+    "ex2_ar": "المرض المزمن محتاج رعاية طويلة.",
+    "rel": "persistent (مستمر) · long-term (طويل المدى)",
+    "ant": "acute (حاد)"
+   },
+   {
+    "w": "recover",
+    "ipa": "/rɪˈkʌvə/",
+    "pron": "رِكَفَر",
+    "pos": "verb",
+    "ar": "يتعافى",
+    "ex": "She recovered fully within a week.",
+    "ex_ar": "هي اتعافت تمامًا في أسبوع.",
+    "use": "recover = يتعافى. recovery = تعافي.",
+    "ex2": "It takes time to recover from surgery.",
+    "ex2_ar": "التعافي من العملية بياخد وقت.",
+    "rel": "heal (يشفى) · improve (يتحسن)",
+    "ant": "worsen (يسوء)"
+   },
+   {
+    "w": "diagnose",
+    "ipa": "/ˈdaɪəɡnəʊz/",
+    "pron": "دايَجنُوز",
+    "pos": "verb",
+    "ar": "يشخّص",
+    "ex": "The doctor diagnosed a throat infection.",
+    "ex_ar": "الدكتور شخّص التهاب في الزور.",
+    "use": "diagnose = يشخّص المرض. diagnosis = تشخيص.",
+    "ex2": "She was diagnosed with asthma last year.",
+    "ex2_ar": "هي اتشخصت بربو السنة اللي فاتت.",
+    "rel": "identify (يحدد) · detect (يكتشف)"
+   },
+   {
+    "w": "cure",
+    "ipa": "/kjʊə/",
+    "pron": "كيُور",
+    "pos": "verb / noun",
+    "ar": "يشفي / علاج شافي",
+    "ex": "There is no cure for that virus.",
+    "ex_ar": "مفيش علاج شافي للفيروس ده.",
+    "use": "cure = يشفي تمامًا. treat = يعالج بس.",
+    "ex2": "Rest cured his headache quickly.",
+    "ex2_ar": "الراحة شفت صداعه بسرعة.",
+    "rel": "heal (يشفي) · remedy (علاج)"
+   },
+   {
+    "w": "injection",
+    "ipa": "/ɪnˈdʒekʃn/",
+    "pron": "إنجِكشَن",
+    "pos": "noun",
+    "ar": "حقنة",
+    "ex": "The nurse gave him an injection.",
+    "ex_ar": "الممرضة أدّته حقنة.",
+    "use": "injection = حقنة. inject = يحقن.",
+    "ex2": "He is afraid of injections.",
+    "ex2_ar": "هو خايف من الحقن.",
+    "rel": "shot (حقنة) · jab (حقنة)"
+   },
+   {
+    "w": "bruise",
+    "ipa": "/bruːz/",
+    "pron": "برُوز",
+    "pos": "noun",
+    "ar": "كدمة / رَضّة",
+    "ex": "A dark bruise appeared on his knee.",
+    "ex_ar": "كدمة غامقة ظهرت على ركبته.",
+    "use": "bruise = كدمة من خبطة.",
+    "ex2": "The bruise took two weeks to fade.",
+    "ex2_ar": "الكدمة أخدت أسبوعين تختفي.",
+    "rel": "mark (علامة) · injury (إصابة)"
+   },
+   {
+    "w": "sprain",
+    "ipa": "/spreɪn/",
+    "pron": "سبرين",
+    "pos": "verb / noun",
+    "ar": "يلوي / التواء",
+    "ex": "He sprained his wrist playing football.",
+    "ex_ar": "هو لوى رسغه وهو بيلعب كورة.",
+    "use": "sprain = التواء في مفصل. sprained ankle = كاحل ملوّي.",
+    "ex2": "She has a bad ankle sprain.",
+    "ex2_ar": "عندها التواء وحش في الكاحل.",
+    "rel": "twist (يلوي) · strain (شد)"
+   },
+   {
+    "w": "sore",
+    "ipa": "/sɔː/",
+    "pron": "سُور",
+    "pos": "adjective",
+    "ar": "ملتهب / مؤلم",
+    "ex": "I have a sore throat and a headache.",
+    "ex_ar": "عندي التهاب في الزور وصداع.",
+    "use": "sore throat = التهاب الزور. sore = مؤلم.",
+    "ex2": "His eyes were sore after the screen work.",
+    "ex2_ar": "عينيه كانت مؤلمة بعد شغل الشاشة.",
+    "rel": "painful (مؤلم) · tender (حساس)",
+    "ant": "comfortable (مريح)"
+   },
+   {
+    "w": "fatigue",
+    "ipa": "/fəˈtiːɡ/",
+    "pron": "فَتيج",
+    "pos": "noun",
+    "ar": "إرهاق",
+    "ex": "Fatigue is common in the first month.",
+    "ex_ar": "الإرهاق شائع في الشهر الأول.",
+    "use": "fatigue = إرهاق مستمر. tired = تعبان.",
+    "ex2": "She felt constant fatigue after the illness.",
+    "ex2_ar": "هي حسّت بإرهاق مستمر بعد المرض.",
+    "rel": "exhaustion (إنهاك) · tiredness (تعب)",
+    "ant": "energy (طاقة)"
+   },
+   {
+    "w": "migraine",
+    "ipa": "/ˈmaɪɡreɪn/",
+    "pron": "مايجرين",
+    "pos": "noun",
+    "ar": "صداع نصفي",
+    "ex": "Bright light makes her migraine worse.",
+    "ex_ar": "النور القوي بيوحّش الصداع النصفي عندها.",
+    "use": "migraine = صداع نصفي شديد.",
+    "ex2": "He stayed home with a migraine.",
+    "ex2_ar": "هو قعد في البيت بسبب صداع نصفي.",
+    "rel": "headache (صداع) · attack (نوبة)"
+   }
+  ],
+  "grammar": {
+   "title": "used to, be used to, get used to",
+   "ar": "تلات تركيبات شكلها متقارب ومعناها مختلف. used to + مصدر = كان بيعمل حاجة زمان وبطّل (I used to smoke). be used to + ing/اسم = متعوّد على حاجة دلوقتي (I am used to waking up early). get used to + ing = بيتعوّد تدريجيًا (He is getting used to the new medicine). ولاحظ: used to للماضي بس، ومفيش used to + ing أصلًا.",
+   "examples": [
+    [
+     "I used to get a headache every evening.",
+     "كنت بصدّع كل مسا (وبطّلت)."
+    ],
+    [
+     "She is used to taking her medicine at eight.",
+     "هي متعودة تاخد دواها الساعة تمنة."
+    ],
+    [
+     "He is getting used to the new diet.",
+     "هو بيتعوّد على النظام الغذائي الجديد."
+    ],
+    [
+     "We used to walk to the pharmacy every day.",
+     "كنا بنمشي للصيدلية كل يوم."
+    ],
+    [
+     "They are not used to this hot weather.",
+     "هما مش متعودين على الجو الحر ده."
+    ],
+    [
+     "Did you use to have allergies as a child?",
+     "كنت عندك حساسية وانت صغير؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "I am used to wake up early.",
+     "I am used to waking up early.",
+     "be used to + ing."
+    ],
+    [
+     "He used to taking pills.",
+     "He used to take pills.",
+     "used to + مصدر."
+    ],
+    [
+     "She is getting used to take it.",
+     "She is getting used to taking it.",
+     "get used to + ing."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "You look tired. Do you have a fever?",
+    "ar": "شكلك تعبان. عندك سخونية؟"
+   },
+   {
+    "spk": "B",
+    "text": "A little, and I have a sore throat and a cough.",
+    "ar": "شوية، وعندي التهاب في الزور وكحة."
+   },
+   {
+    "spk": "A",
+    "text": "Any other symptom? A rash or dizziness?",
+    "ar": "في عَرَض تاني؟ طفح أو دوخة؟"
+   },
+   {
+    "spk": "B",
+    "text": "I feel dizzy when I stand up, and I used to get migraines.",
+    "ar": "بحس بدوخة لما أقوم، وكنت بجيب صداع نصفي زمان."
+   },
+   {
+    "spk": "A",
+    "text": "That sounds like an infection. Are you allergic to antibiotics?",
+    "ar": "ده شكله عدوى. عندك حساسية من المضاد الحيوي؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, but I am not used to taking pills every day.",
+    "ar": "لأ، بس أنا مش متعود آخد حبوب كل يوم."
+   },
+   {
+    "spk": "A",
+    "text": "Here is a prescription. Take one dose every eight hours.",
+    "ar": "دي روشتة. خد جرعة كل تمن ساعات."
+   },
+   {
+    "spk": "B",
+    "text": "Thanks. I will get a painkiller from the pharmacy too.",
+    "ar": "شكرًا. هجيب مسكن من الصيدلية كمان."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I ___ get headaches every evening when I was a student.",
+    "options": [
+     "used to",
+     "am used to",
+     "use to",
+     "getting used to"
+    ],
+    "answer": 0,
+    "why": "used to + مصدر = كان بيعمل حاجة زمان."
+   },
+   {
+    "type": "mcq",
+    "q": "She is used to ___ her medicine at eight.",
+    "options": [
+     "taking",
+     "take",
+     "took",
+     "takes"
+    ],
+    "answer": 0,
+    "why": "be used to + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "He is getting used to ___ early.",
+    "options": [
+     "waking up",
+     "wake up",
+     "woke up",
+     "wakes up"
+    ],
+    "answer": 0,
+    "why": "get used to + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a sign of illness you can feel\"?",
+    "options": [
+     "symptom",
+     "dose",
+     "cure",
+     "wound"
+    ],
+    "answer": 0,
+    "why": "symptom = عَرَض."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a paper from a doctor for medicine\"?",
+    "options": [
+     "prescription",
+     "injection",
+     "allergy",
+     "bruise"
+    ],
+    "answer": 0,
+    "why": "prescription = روشتة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"dizzy\" mean?",
+    "options": [
+     "جرعة",
+     "دايخ / دوخة",
+     "عدوى / التهاب",
+     "متورم / وارم"
+    ],
+    "answer": 1,
+    "why": "dizzy = دايخ / دوخة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"side effect\" mean?",
+    "options": [
+     "مزمن",
+     "يتعافى",
+     "يشخّص",
+     "عَرَض جانبي"
+    ],
+    "answer": 3,
+    "why": "side effect = عَرَض جانبي"
+   },
+   {
+    "type": "fill",
+    "q": "The medicine can cause ___.",
+    "answers": [
+     "nausea"
+    ],
+    "why": "الكلمة المناسبة هنا: nausea (غثيان)"
+   },
+   {
+    "type": "fill",
+    "q": "___ do not work against viruses.",
+    "answers": [
+     "Antibiotics"
+    ],
+    "why": "الكلمة المناسبة هنا: antibiotic (مضاد حيوي)"
+   },
+   {
+    "type": "fill",
+    "q": "A dark ___ appeared on his knee.",
+    "answers": [
+     "bruise"
+    ],
+    "why": "الكلمة المناسبة هنا: bruise (كدمة / رَضّة)"
+   },
+   {
+    "type": "fill",
+    "q": "___ is common in the first month.",
+    "answers": [
+     "Fatigue"
+    ],
+    "why": "الكلمة المناسبة هنا: fatigue (إرهاق)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"rash\" mean?",
+    "options": [
+     "طفح جلدي",
+     "متورم / وارم",
+     "يتعافى",
+     "مضاد حيوي"
+    ],
+    "answer": 0,
+    "why": "rash = طفح جلدي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"infection\" mean?",
+    "options": [
+     "عدوى / التهاب",
+     "مضاد حيوي",
+     "يتعافى",
+     "كدمة / رَضّة"
+    ],
+    "answer": 0,
+    "why": "infection = عدوى / التهاب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"allergy\" mean?",
+    "options": [
+     "صداع نصفي",
+     "حساسية",
+     "يتعافى",
+     "كدمة / رَضّة"
+    ],
+    "answer": 1,
+    "why": "allergy = حساسية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"diagnose\" mean?",
+    "options": [
+     "يشخّص",
+     "صداع نصفي",
+     "كدمة / رَضّة",
+     "متورم / وارم"
+    ],
+    "answer": 0,
+    "why": "diagnose = يشخّص"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"sprain\" mean?",
+    "options": [
+     "يلوي / التواء",
+     "متورم / وارم",
+     "مضاد حيوي",
+     "صداع نصفي"
+    ],
+    "answer": 0,
+    "why": "sprain = يلوي / التواء"
+   }
+  ],
+  "rev": 2026120153
+ },
+ {
+  "id": "en-b2-u11-l2",
+  "lang": "en",
+  "level": "B2",
+  "unit": 11,
+  "unit_title": "Health and medicine",
+  "order": 2,
+  "title": "Hospitals and procedures: future continuous, future perfect",
+  "goal": "Talk about hospital care and procedures, and describe what will be happening or will have finished.",
+  "explain_ar": "الدرس ده عن المستشفيات والإجراءات الطبية: ward, surgeon, surgery, anaesthetic, ambulance, paramedic, scan, X-ray, blood test, stitch, bandage, crutches, transplant, therapy, physiotherapy, referral, clinic, vaccination, quarantine, epidemic, discharge, monitor, vital signs, operate, recovery, outpatient, midwife, appointment. وفي القواعد: future continuous (will be + ing) لحاجة مستمرة في وقت مستقبلي، وfuture perfect (will have + تصريف تالت) لحاجة هتكون خلصت قبل وقت معين.",
+  "vocab": [
+   {
+    "w": "ward",
+    "ipa": "/wɔːd/",
+    "pron": "وُورد",
+    "pos": "noun",
+    "ar": "قسم في مستشفى",
+    "ex": "She works on the children's ward.",
+    "ex_ar": "هي بتشتغل في قسم الأطفال.",
+    "use": "ward = قسم بالمستشفى. maternity ward = قسم ولادة.",
+    "ex2": "The ward was quiet after nine.",
+    "ex2_ar": "القسم كان هادي بعد التسعة.",
+    "rel": "unit (وحدة) · department (قسم)"
+   },
+   {
+    "w": "surgeon",
+    "ipa": "/ˈsɜːdʒən/",
+    "pron": "سيرجَن",
+    "pos": "noun",
+    "ar": "جرّاح",
+    "ex": "The surgeon explained the operation clearly.",
+    "ex_ar": "الجرّاح شرح العملية بوضوح.",
+    "use": "surgeon = جرّاح. surgery = جراحة أو عملية.",
+    "ex2": "A heart surgeon joined the team.",
+    "ex2_ar": "جرّاح قلب انضم للفريق.",
+    "rel": "doctor (دكتور) · specialist (متخصص)"
+   },
+   {
+    "w": "surgery",
+    "ipa": "/ˈsɜːdʒəri/",
+    "pron": "سيرجَري",
+    "pos": "noun",
+    "ar": "عملية جراحية",
+    "ex": "He needs surgery on his knee.",
+    "ex_ar": "هو محتاج عملية في ركبته.",
+    "use": "surgery = عملية جراحية (بريطاني)، أو عيادة.",
+    "ex2": "The surgery took two hours.",
+    "ex2_ar": "العملية أخدت ساعتين.",
+    "rel": "operation (عملية) · procedure (إجراء)"
+   },
+   {
+    "w": "anaesthetic",
+    "ipa": "/ˌænəsˈθetɪk/",
+    "pron": "آنَسطِتِك",
+    "pos": "noun",
+    "ar": "تخدير",
+    "ex": "They used a local anaesthetic.",
+    "ex_ar": "هما استخدموا تخدير موضعي.",
+    "use": "anaesthetic = مخدر. general anaesthetic = تخدير كلي.",
+    "ex2": "She felt nothing thanks to the anaesthetic.",
+    "ex2_ar": "هي محستش بحاجة بفضل التخدير.",
+    "rel": "numbing (تخدير) · sedation (تهدئة)"
+   },
+   {
+    "w": "ambulance",
+    "ipa": "/ˈæmbjələns/",
+    "pron": "آمبيُلَنس",
+    "pos": "noun",
+    "ar": "إسعاف",
+    "ex": "An ambulance arrived in four minutes.",
+    "ex_ar": "الإسعاف وصل في أربع دقايق.",
+    "use": "ambulance = عربية إسعاف.",
+    "ex2": "Call an ambulance immediately.",
+    "ex2_ar": "اتصل بالإسعاف فورًا.",
+    "rel": "rescue (إنقاذ) · emergency (طوارئ)"
+   },
+   {
+    "w": "paramedic",
+    "ipa": "/ˌpærəˈmedɪk/",
+    "pron": "بارَمِدِك",
+    "pos": "noun",
+    "ar": "مسعف",
+    "ex": "A paramedic checked his pulse.",
+    "ex_ar": "مسعف كشف على نبضه.",
+    "use": "paramedic = مسعف في الإسعاف.",
+    "ex2": "Paramedics carried him carefully.",
+    "ex2_ar": "المسعفين شالوه بحرص.",
+    "rel": "medic (مسعف) · nurse (ممرض)"
+   },
+   {
+    "w": "X-ray",
+    "ipa": "/ˈeks reɪ/",
+    "pron": "إكس راي",
+    "pos": "noun",
+    "ar": "أشعة سينية",
+    "ex": "The X-ray showed a small crack.",
+    "ex_ar": "الأشعة السينية بيّنت شرخ صغير.",
+    "use": "X-ray = أشعة سينية.",
+    "ex2": "He had an X-ray on his ankle.",
+    "ex2_ar": "هو عمل أشعة على كاحله.",
+    "rel": "radiograph (أشعة) · image (صورة)"
+   },
+   {
+    "w": "blood test",
+    "ipa": "/ˈblʌd test/",
+    "pron": "بلَد تِست",
+    "pos": "noun",
+    "ar": "تحليل دم",
+    "ex": "The blood test came back normal.",
+    "ex_ar": "تحليل الدم طلع طبيعي.",
+    "use": "blood test = تحليل دم.",
+    "ex2": "They took a blood test before surgery.",
+    "ex2_ar": "هما عملوا تحليل دم قبل العملية.",
+    "rel": "sample (عينة) · analysis (تحليل)"
+   },
+   {
+    "w": "stitch",
+    "ipa": "/stɪtʃ/",
+    "pron": "ستِتش",
+    "pos": "noun / verb",
+    "ar": "غرزة / يخيط",
+    "ex": "The cut needed five stitches.",
+    "ex_ar": "القطع كان محتاج خمس غرز.",
+    "use": "stitch = غرزة في جرح، أو وخزة جنب.",
+    "ex2": "The nurse removed the stitches today.",
+    "ex2_ar": "الممرضة شالت الغرز النهاردة.",
+    "rel": "suture (خياطة) · sew (يخيط)"
+   },
+   {
+    "w": "bandage",
+    "ipa": "/ˈbændɪdʒ/",
+    "pron": "بانْدِج",
+    "pos": "noun",
+    "ar": "ضمادة / رباط",
+    "ex": "A clean bandage covered the wound.",
+    "ex_ar": "ضمادة نظيفة غطت الجرح.",
+    "use": "bandage = رباط أو ضمادة.",
+    "ex2": "Change the bandage every day.",
+    "ex2_ar": "غيّر الضمادة كل يوم.",
+    "rel": "dressing (ضمادة) · plaster (لاصق)"
+   },
+   {
+    "w": "crutches",
+    "ipa": "/krʌtʃɪz/",
+    "pron": "كرَتشِز",
+    "pos": "noun",
+    "ar": "عكازين",
+    "ex": "He walked on crutches for a month.",
+    "ex_ar": "هو مشي على عكازين لمدة شهر.",
+    "use": "crutches = عكازين (جمع).",
+    "ex2": "She kept the crutches by the door.",
+    "ex2_ar": "هي سيبت العكازين جنب الباب.",
+    "rel": "stick (عصا) · support (دعامة)"
+   },
+   {
+    "w": "transplant",
+    "ipa": "/ˈtrænsplɑːnt/",
+    "pron": "ترانس بلانت",
+    "pos": "noun / verb",
+    "ar": "زرع عضو",
+    "ex": "He is waiting for a kidney transplant.",
+    "ex_ar": "هو مستني زرع كلية.",
+    "use": "transplant = زرع عضو، والفعل يزرع.",
+    "ex2": "The transplant was successful.",
+    "ex2_ar": "الزرع كان ناجح.",
+    "rel": "graft (طعمة) · implant (زرع)"
+   },
+   {
+    "w": "therapy",
+    "ipa": "/ˈθerəpi/",
+    "pron": "ثِرَبي",
+    "pos": "noun",
+    "ar": "علاج تأهيلي / نفسي",
+    "ex": "Speech therapy helped him a lot.",
+    "ex_ar": "علاج النطق ساعده كتير.",
+    "use": "therapy = علاج (نفسي أو تأهيلي). therapist = معالج.",
+    "ex2": "She has therapy twice a week.",
+    "ex2_ar": "هي بتروح علاج مرتين في الأسبوع.",
+    "rel": "treatment (علاج) · counselling (إرشاد)"
+   },
+   {
+    "w": "physiotherapy",
+    "ipa": "/ˌfɪziəʊˈθerəpi/",
+    "pron": "فِيزيُوثِرَبي",
+    "pos": "noun",
+    "ar": "علاج طبيعي",
+    "ex": "Physiotherapy restored his movement.",
+    "ex_ar": "العلاج الطبيعي رجّعله حركته.",
+    "use": "physiotherapy = علاج طبيعي. physiotherapist = معالج طبيعي.",
+    "ex2": "He does physiotherapy every morning.",
+    "ex2_ar": "هو بيعمل علاج طبيعي كل صبح.",
+    "rel": "rehabilitation (تأهيل) · exercise (تمرين)"
+   },
+   {
+    "w": "referral",
+    "ipa": "/rɪˈfɜːrəl/",
+    "pron": "رِفِرَل",
+    "pos": "noun",
+    "ar": "تحويل لمتخصص",
+    "ex": "The doctor gave him a referral to a specialist.",
+    "ex_ar": "الدكتور عمله تحويل لمتخصص.",
+    "use": "referral = تحويل طبي. refer = يحوّل.",
+    "ex2": "You need a referral for that clinic.",
+    "ex2_ar": "محتاج تحويل للعيادة دي.",
+    "rel": "recommendation (توصية) · transfer (نقل)"
+   },
+   {
+    "w": "clinic",
+    "ipa": "/ˈklɪnɪk/",
+    "pron": "كلِينِك",
+    "pos": "noun",
+    "ar": "عيادة",
+    "ex": "The clinic opens at eight sharp.",
+    "ex_ar": "العيادة بتفتح تمنة بالظبط.",
+    "use": "clinic = عيادة أو مركز صحي. clinical = سريري.",
+    "ex2": "There is a free clinic near the station.",
+    "ex2_ar": "فيه عيادة مجانية جنب المحطة.",
+    "rel": "practice (عيادة) · surgery (عيادة)"
+   },
+   {
+    "w": "vaccination",
+    "ipa": "/ˌvæksɪˈneɪʃn/",
+    "pron": "فاكسِنِيشَن",
+    "pos": "noun",
+    "ar": "تطعيم",
+    "ex": "Vaccination protects children from measles.",
+    "ex_ar": "التطعيم بيحمي الأطفال من الحصبة.",
+    "use": "vaccination = تطعيم. vaccine = لقاح.",
+    "ex2": "Vaccination is free at the health centre.",
+    "ex2_ar": "التطعيم مجاني في المركز الصحي.",
+    "rel": "immunisation (تحصين) · injection (حقنة)"
+   },
+   {
+    "w": "quarantine",
+    "ipa": "/ˈkwɒrəntiːn/",
+    "pron": "كُورَنتِين",
+    "pos": "noun / verb",
+    "ar": "حجر صحي",
+    "ex": "He spent ten days in quarantine.",
+    "ex_ar": "هو قضى عشرة أيام في الحجر الصحي.",
+    "use": "quarantine = حجر صحي.",
+    "ex2": "Travellers had to quarantine at home.",
+    "ex2_ar": "المسافرين كان لازم يتحجروا في البيت.",
+    "rel": "isolation (عزل) · separation (فصل)"
+   },
+   {
+    "w": "epidemic",
+    "ipa": "/ˌepɪˈdemɪk/",
+    "pron": "إبِيدِمِك",
+    "pos": "noun",
+    "ar": "وباء",
+    "ex": "The epidemic spread through the region.",
+    "ex_ar": "الوباء انتشر في المنطقة.",
+    "use": "epidemic = وباء محلي. pandemic = وباء عالمي.",
+    "ex2": "Hospitals were full during the epidemic.",
+    "ex2_ar": "المستشفيات كانت مليانة وقت الوباء.",
+    "rel": "outbreak (تفشي) · plague (طاعون)"
+   },
+   {
+    "w": "discharge",
+    "ipa": "/dɪsˈtʃɑːdʒ/",
+    "pron": "دِستشارج",
+    "pos": "verb / noun",
+    "ar": "يخرج من المستشفى / تصريح خروج",
+    "ex": "They discharged him after three days.",
+    "ex_ar": "هما خرجوه بعد تلات أيام.",
+    "use": "discharge = يخرج المريض، أو يفرغ شحنة.",
+    "ex2": "She got her discharge papers today.",
+    "ex2_ar": "هي أخدت أوراق خروجها النهاردة.",
+    "rel": "release (إفراج) · dismissal (تسريح)",
+    "ant": "admit (يدخل المستشفى)"
+   }
+  ],
+  "grammar": {
+   "title": "Future continuous and future perfect",
+   "ar": "future continuous = will be + ing، بنستخدمه لحاجة هتكون مستمرة في وقت معين في المستقبل: At ten tomorrow I will be having my operation. future perfect = will have + تصريف تالت، لحاجة هتكون خلصت قبل وقت معين: By Friday she will have finished the treatment. ولاحظ: by = قبل، وin two days = بعد يومين.",
+   "examples": [
+    [
+     "At nine tomorrow I will be waiting in the ward.",
+     "الساعة تسعة بكرة هكون مستني في القسم."
+    ],
+    [
+     "By next month he will have had the surgery.",
+     "الشهر الجاي هيكون عمل العملية."
+    ],
+    [
+     "They will be monitoring his vital signs all night.",
+     "هيفضلوا يراقبوا علاماته الحيوية الليل كله."
+    ],
+    [
+     "By the end of the week, recovery will have started.",
+     "بنهاية الأسبوع، التعافي هيكون بدأ."
+    ],
+    [
+     "Will you be using the crutches next week?",
+     "هتكون بتستخدم العكازين الأسبوع الجاي؟"
+    ],
+    [
+     "She will have left hospital before Sunday.",
+     "هتكون خرجت من المستشفى قبل الحد."
+    ]
+   ],
+   "mistakes": [
+    [
+     "At ten I will have having the scan.",
+     "At ten I will be having the scan.",
+     "future continuous = will be + ing."
+    ],
+    [
+     "By Friday she will finish the treatment.",
+     "By Friday she will have finished the treatment.",
+     "by + future perfect."
+    ],
+    [
+     "He will been discharged tomorrow.",
+     "He will have been discharged tomorrow.",
+     "will have been + تصريف تالت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Your blood test is back, and the scan looks clear.",
+    "ar": "تحليل الدم رجع، والأشعة شكلها سليم."
+   },
+   {
+    "spk": "B",
+    "text": "Good. Will the surgeon be operating this week?",
+    "ar": "كويس. الجرّاح هيعمل العملية الأسبوع ده؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes. At eight on Thursday you will be waiting on the ward.",
+    "ar": "أيوه. الساعة تمنة الخميس هتكون مستني في القسم."
+   },
+   {
+    "spk": "B",
+    "text": "How long will the anaesthetic take to wear off?",
+    "ar": "التخدير هياخد قد إيه عشان يروح؟"
+   },
+   {
+    "spk": "A",
+    "text": "Two hours. By noon you will have left recovery.",
+    "ar": "ساعتين. الضهر هتكون خرجت من غرفة التعافي."
+   },
+   {
+    "spk": "B",
+    "text": "Will I need crutches or physiotherapy?",
+    "ar": "هحتاج عكازين ولا علاج طبيعي؟"
+   },
+   {
+    "spk": "A",
+    "text": "Both. A physiotherapist will be visiting you at home.",
+    "ar": "الاتنين. معالج طبيعي هيزورك في البيت."
+   },
+   {
+    "spk": "B",
+    "text": "And the stitches? When will they come out?",
+    "ar": "والغرز؟ امتى هتتشال؟"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "At ten tomorrow I ___ my operation.",
+    "options": [
+     "will be having",
+     "will have",
+     "will have had",
+     "am having had"
+    ],
+    "answer": 0,
+    "why": "future continuous = will be + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "By Friday she ___ the treatment.",
+    "options": [
+     "will have finished",
+     "will finish",
+     "will be finishing",
+     "finishes"
+    ],
+    "answer": 0,
+    "why": "by + future perfect."
+   },
+   {
+    "type": "mcq",
+    "q": "He ___ discharged by noon.",
+    "options": [
+     "will have been",
+     "will been",
+     "will be being",
+     "has been"
+    ],
+    "answer": 0,
+    "why": "will have been + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a doctor who performs operations\"?",
+    "options": [
+     "surgeon",
+     "paramedic",
+     "midwife",
+     "outpatient"
+    ],
+    "answer": 0,
+    "why": "surgeon = جرّاح."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a paper sending you to a specialist\"?",
+    "options": [
+     "referral",
+     "bandage",
+     "ward",
+     "scan"
+    ],
+    "answer": 0,
+    "why": "referral = تحويل."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"surgery\" mean?",
+    "options": [
+     "مسعف",
+     "عملية جراحية",
+     "إسعاف",
+     "تخدير"
+    ],
+    "answer": 1,
+    "why": "surgery = عملية جراحية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"bandage\" mean?",
+    "options": [
+     "عكازين",
+     "زرع عضو",
+     "علاج تأهيلي / نفسي",
+     "ضمادة / رباط"
+    ],
+    "answer": 3,
+    "why": "bandage = ضمادة / رباط"
+   },
+   {
+    "type": "fill",
+    "q": "They used a local ___.",
+    "answers": [
+     "anaesthetic"
+    ],
+    "why": "الكلمة المناسبة هنا: anaesthetic (تخدير)"
+   },
+   {
+    "type": "fill",
+    "q": "A clean ___ covered the wound.",
+    "answers": [
+     "bandage"
+    ],
+    "why": "الكلمة المناسبة هنا: bandage (ضمادة / رباط)"
+   },
+   {
+    "type": "fill",
+    "q": "___ protects children from measles.",
+    "answers": [
+     "Vaccination"
+    ],
+    "why": "الكلمة المناسبة هنا: vaccination (تطعيم)"
+   },
+   {
+    "type": "fill",
+    "q": "They ___ him after three days.",
+    "answers": [
+     "discharged"
+    ],
+    "why": "الكلمة المناسبة هنا: discharge (يخرج من المستشفى / تصريح خروج)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"surgeon\" mean?",
+    "options": [
+     "علاج تأهيلي / نفسي",
+     "غرزة / يخيط",
+     "إسعاف",
+     "جرّاح"
+    ],
+    "answer": 3,
+    "why": "surgeon = جرّاح"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"paramedic\" mean?",
+    "options": [
+     "تطعيم",
+     "علاج تأهيلي / نفسي",
+     "غرزة / يخيط",
+     "مسعف"
+    ],
+    "answer": 3,
+    "why": "paramedic = مسعف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"bandage\" mean?",
+    "options": [
+     "علاج تأهيلي / نفسي",
+     "قسم في مستشفى",
+     "تطعيم",
+     "ضمادة / رباط"
+    ],
+    "answer": 3,
+    "why": "bandage = ضمادة / رباط"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"physiotherapy\" mean?",
+    "options": [
+     "قسم في مستشفى",
+     "إسعاف",
+     "علاج طبيعي",
+     "تطعيم"
+    ],
+    "answer": 2,
+    "why": "physiotherapy = علاج طبيعي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"quarantine\" mean?",
+    "options": [
+     "غرزة / يخيط",
+     "إسعاف",
+     "حجر صحي",
+     "قسم في مستشفى"
+    ],
+    "answer": 2,
+    "why": "quarantine = حجر صحي"
+   }
+  ],
+  "rev": 2026120153
+ },
+ {
+  "id": "en-b2-u11-l3",
+  "lang": "en",
+  "level": "B2",
+  "unit": 11,
+  "unit_title": "Health and medicine",
+  "order": 3,
+  "title": "Healthy living and mental health: non-defining relative clauses",
+  "goal": "Talk about healthy habits and mental health, and add extra information with relative clauses.",
+  "explain_ar": "الدرس ده عن الصحة العامة والحياة الصحية والصحة النفسية: wellbeing, stress, anxiety, depression, burnout, insomnia, nutrition, calorie, protein, fibre, obesity, sedentary, workout, stamina, flexibility, hydration, mindfulness, meditation, counselling, support group, lifestyle, habit, moderation, addiction, willpower, routine, portion, quit. وفي القواعد: non-defining relative clauses (who/which/whose بين فاصلتين) لإضافة معلومة زيادة، والفرق بينها وبين defining clause.",
+  "vocab": [
+   {
+    "w": "wellbeing",
+    "ipa": "/ˌwelˈbiːɪŋ/",
+    "pron": "ويل بِينج",
+    "pos": "noun",
+    "ar": "رفاهية / صحة عامة",
+    "ex": "Sleep matters for your wellbeing.",
+    "ex_ar": "النوم مهم لرفاهيتك.",
+    "use": "wellbeing = إحساسك بالصحة والراحة.",
+    "ex2": "The company runs wellbeing workshops.",
+    "ex2_ar": "الشركة بتعمل ورش عن الرفاهية.",
+    "rel": "health (صحة) · comfort (راحة)",
+    "ant": "illness (مرض)"
+   },
+   {
+    "w": "stress",
+    "ipa": "/stres/",
+    "pron": "ستريس",
+    "pos": "noun",
+    "ar": "توتر / ضغط نفسي",
+    "ex": "Exam stress kept her awake.",
+    "ex_ar": "توتر الامتحان خلاّها صاحية.",
+    "use": "stress = توتر نفسي. stressful = متعب نفسيًا.",
+    "ex2": "He handles stress much better now.",
+    "ex2_ar": "هو بيتعامل مع التوتر أحسن بكتير دلوقتي.",
+    "rel": "pressure (ضغط) · tension (شد)",
+    "ant": "calm (هدوء)"
+   },
+   {
+    "w": "anxiety",
+    "ipa": "/æŋˈzaɪəti/",
+    "pron": "آنجزايِتي",
+    "pos": "noun",
+    "ar": "قلق",
+    "ex": "Anxiety before a test is normal.",
+    "ex_ar": "القلق قبل الامتحان طبيعي.",
+    "use": "anxiety = قلق مستمر. anxious = قلقان.",
+    "ex2": "She talked about her anxiety openly.",
+    "ex2_ar": "هي اتكلمت عن قلقها بصراحة.",
+    "rel": "worry (قلق) · nervousness (توتر)",
+    "ant": "calmness (هدوء)"
+   },
+   {
+    "w": "depression",
+    "ipa": "/dɪˈpreʃn/",
+    "pron": "دِبرِشَن",
+    "pos": "noun",
+    "ar": "اكتئاب",
+    "ex": "Depression needs proper treatment.",
+    "ex_ar": "الاكتئاب محتاج علاج مناسب.",
+    "use": "depression = اكتئاب. depressed = مكتئب.",
+    "ex2": "He spoke about his depression on a podcast.",
+    "ex2_ar": "هو اتكلم عن اكتئابه في بودكاست.",
+    "rel": "low mood (مزاج منخفض) · sadness (حزن)",
+    "ant": "happiness (سعادة)"
+   },
+   {
+    "w": "burnout",
+    "ipa": "/ˈbɜːnaʊt/",
+    "pron": "بيرن آوت",
+    "pos": "noun",
+    "ar": "إنهاك من الشغل",
+    "ex": "Burnout forced him to take a break.",
+    "ex_ar": "الإنهاك خلاه ياخد راحة.",
+    "use": "burnout = انهاك بسبب ضغط شغل طويل.",
+    "ex2": "Doctors often suffer burnout early.",
+    "ex2_ar": "الدكاترة بيعانوا من الإنهاك بدري.",
+    "rel": "exhaustion (إنهاك) · fatigue (إرهاق)",
+    "ant": "energy (طاقة)"
+   },
+   {
+    "w": "insomnia",
+    "ipa": "/ɪnˈsɒmniə/",
+    "pron": "إنسُومنيَ",
+    "pos": "noun",
+    "ar": "أرق",
+    "ex": "Insomnia made his days difficult.",
+    "ex_ar": "الأرق صعّب أيامه.",
+    "use": "insomnia = صعوبة النوم المستمرة.",
+    "ex2": "Cutting coffee helped his insomnia.",
+    "ex2_ar": "تقليل القهوة ساعد في أرقه.",
+    "rel": "sleeplessness (سهر) · restlessness (قلق)",
+    "ant": "sleep (نوم)"
+   },
+   {
+    "w": "nutrition",
+    "ipa": "/njuˈtrɪʃn/",
+    "pron": "نيُوترِشَن",
+    "pos": "noun",
+    "ar": "تغذية",
+    "ex": "Good nutrition supports recovery.",
+    "ex_ar": "التغذية الكويسة بتدعم التعافي.",
+    "use": "nutrition = علم التغذية. nutritious = مغذي.",
+    "ex2": "She studied nutrition at university.",
+    "ex2_ar": "هي درست التغذية في الجامعة.",
+    "rel": "diet (غذاء) · nourishment (تغذية)"
+   },
+   {
+    "w": "calorie",
+    "ipa": "/ˈkæləri/",
+    "pron": "كالَري",
+    "pos": "noun",
+    "ar": "سعر حراري",
+    "ex": "This meal has about 400 calories.",
+    "ex_ar": "الوجبة دي فيها حوالي 400 سعر حراري.",
+    "use": "calorie = سعر حراري.",
+    "ex2": "He counts calories every morning.",
+    "ex2_ar": "هو بيحسب السعرات كل صبح.",
+    "rel": "energy (طاقة) · unit (وحدة)"
+   },
+   {
+    "w": "fibre",
+    "ipa": "/ˈfaɪbə/",
+    "pron": "فايبَر",
+    "pos": "noun",
+    "ar": "ألياف",
+    "ex": "Vegetables and beans are rich in fibre.",
+    "ex_ar": "الخضار والفاصوليا مليانة ألياف.",
+    "use": "fibre = ألياف (أمريكي: fiber).",
+    "ex2": "Fibre helps digestion a lot.",
+    "ex2_ar": "الألياف بتساعد الهضم كتير.",
+    "rel": "roughage (ألياف) · bulk (كتلة)"
+   },
+   {
+    "w": "obesity",
+    "ipa": "/əʊˈbiːsəti/",
+    "pron": "أُوبِيسِتي",
+    "pos": "noun",
+    "ar": "سمنة مفرطة",
+    "ex": "Obesity raises the risk of diabetes.",
+    "ex_ar": "السمنة المفرطة بتزود خطر السكر.",
+    "use": "obesity = سمنة مفرطة (طبية). obese = بدين جدًا.",
+    "ex2": "The clinic treats childhood obesity.",
+    "ex2_ar": "العيادة بتعالج سمنة الأطفال.",
+    "rel": "overweight (زيادة وزن) · fatness (سمنة)",
+    "ant": "thinness (نحافة)"
+   },
+   {
+    "w": "sedentary",
+    "ipa": "/ˈsedntri/",
+    "pron": "سِدِنتري",
+    "pos": "adjective",
+    "ar": "قليل الحركة",
+    "ex": "A sedentary job weakens your back.",
+    "ex_ar": "شغل قليل الحركة بيضعّف ضهرك.",
+    "use": "sedentary = قاعد كتير بدون حركة.",
+    "ex2": "He left his sedentary lifestyle behind.",
+    "ex2_ar": "هو ساب أسلوب حياته القليل الحركة.",
+    "rel": "inactive (غير نشط) · desk-bound (مكتبي)",
+    "ant": "active (نشط)"
+   },
+   {
+    "w": "workout",
+    "ipa": "/ˈwɜːkaʊt/",
+    "pron": "وُورك آوت",
+    "pos": "noun",
+    "ar": "تمرين رياضي",
+    "ex": "A short workout is better than none.",
+    "ex_ar": "تمرين قصير أحسن من مفيش.",
+    "use": "workout = حصة تمرين. work out = يتمرن.",
+    "ex2": "She does a workout before breakfast.",
+    "ex2_ar": "هي بتتمرن قبل الفطار.",
+    "rel": "exercise (تمرين) · training (تدريب)"
+   },
+   {
+    "w": "stamina",
+    "ipa": "/ˈstæmɪnə/",
+    "pron": "ستامِنَ",
+    "pos": "noun",
+    "ar": "تحمّل",
+    "ex": "Running built his stamina slowly.",
+    "ex_ar": "الجري بنى تحمّله بالراحة.",
+    "use": "stamina = قدرة الجسم على الاستمرار.",
+    "ex2": "You need stamina for long hikes.",
+    "ex2_ar": "محتاج تحمّل للمشي الطويل.",
+    "rel": "endurance (تحمل) · energy (طاقة)",
+    "ant": "weakness (ضعف)"
+   },
+   {
+    "w": "flexibility",
+    "ipa": "/ˌfleksəˈbɪləti/",
+    "pron": "فليكسِبِلِتي",
+    "pos": "noun",
+    "ar": "مرونة",
+    "ex": "Stretching improves flexibility.",
+    "ex_ar": "التمدد بيحسن المرونة.",
+    "use": "flexibility = مرونة الجسم أو الوقت.",
+    "ex2": "The job offers some flexibility.",
+    "ex2_ar": "الشغل بيدي شوية مرونة.",
+    "rel": "suppleness (ليونة) · adaptability (تكيف)",
+    "ant": "stiffness (تصلب)"
+   },
+   {
+    "w": "hydration",
+    "ipa": "/haɪˈdreɪʃn/",
+    "pron": "هايدريشَن",
+    "pos": "noun",
+    "ar": "ترطيب",
+    "ex": "Hydration is easy to forget in winter.",
+    "ex_ar": "الترطيب سهل تنساه في الشتا.",
+    "use": "hydration = شرب ميه كفاية.",
+    "ex2": "Good hydration improves concentration.",
+    "ex2_ar": "الترطيب الكويس بيحسن التركيز.",
+    "rel": "fluids (سوائل) · water (ميه)",
+    "ant": "dehydration (جفاف)"
+   },
+   {
+    "w": "mindfulness",
+    "ipa": "/ˈmaɪndflnəs/",
+    "pron": "مايندفلنِس",
+    "pos": "noun",
+    "ar": "الانتباه للحظة الحاضرة",
+    "ex": "Mindfulness reduced her anxiety.",
+    "ex_ar": "تمارين الحضور الذهني قللت قلقها.",
+    "use": "mindfulness = تركيز هادي على اللحظة الحالية.",
+    "ex2": "He practises mindfulness for ten minutes.",
+    "ex2_ar": "هو بيمارس الحضور الذهني عشر دقايق.",
+    "rel": "awareness (وعي) · meditation (تأمل)",
+    "ant": "distraction (تشتت)"
+   },
+   {
+    "w": "meditation",
+    "ipa": "/ˌmedɪˈteɪʃn/",
+    "pron": "مِدِتيشَن",
+    "pos": "noun",
+    "ar": "تأمل",
+    "ex": "Meditation helps him sleep better.",
+    "ex_ar": "التأمل بيساعده ينام أحسن.",
+    "use": "meditation = تأمل. meditate = يتأمل.",
+    "ex2": "She meditates before work.",
+    "ex2_ar": "هي بتتأمل قبل الشغل.",
+    "rel": "relaxation (استرخاء) · reflection (تفكر)"
+   },
+   {
+    "w": "counselling",
+    "ipa": "/ˈkaʊnsəlɪŋ/",
+    "pron": "كاونسِلِنغ",
+    "pos": "noun",
+    "ar": "إرشاد نفسي",
+    "ex": "Counselling gave him tools to cope.",
+    "ex_ar": "الإرشاد النفسي أدّاه أدوات يتعامل بيها.",
+    "use": "counselling = جلسات إرشاد. counsellor = مرشد.",
+    "ex2": "The university offers free counselling.",
+    "ex2_ar": "الجامعة بتوفر إرشاد مجاني.",
+    "rel": "therapy (علاج) · support (دعم)"
+   },
+   {
+    "w": "support group",
+    "ipa": "/səˈpɔːt ɡruːp/",
+    "pron": "سُوبُورت جروب",
+    "pos": "noun",
+    "ar": "مجموعة دعم",
+    "ex": "The support group meets every Tuesday.",
+    "ex_ar": "مجموعة الدعم بتجتمع كل تلات.",
+    "use": "support group = ناس بنفس المشكلة بيتساعدوا.",
+    "ex2": "A support group helped her after the loss.",
+    "ex2_ar": "مجموعة دعم ساعدتها بعد الفقدان.",
+    "rel": "network (شبكة) · community (مجتمع)"
+   },
+   {
+    "w": "lifestyle",
+    "ipa": "/ˈlaɪfstaɪl/",
+    "pron": "لايفستايل",
+    "pos": "noun",
+    "ar": "أسلوب حياة",
+    "ex": "A healthy lifestyle starts with small changes.",
+    "ex_ar": "أسلوب الحياة الصحي بيبدأ بتغييرات صغيرة.",
+    "use": "lifestyle = أسلوب حياتك اليومي.",
+    "ex2": "His lifestyle changed after the diagnosis.",
+    "ex2_ar": "أسلوب حياته اتغير بعد التشخيص.",
+    "rel": "routine (روتين) · habits (عادات)"
+   }
+  ],
+  "grammar": {
+   "title": "Non-defining relative clauses: who, which, whose",
+   "ar": "الـ non-defining relative clause بتضيف معلومة زيادة عن اسم معروف أصلًا، وبتتحط بين فاصلتين، ومينفعش نستخدم فيها that: My brother, who lives in Cairo, is a doctor. which للحاجات، who للأشخاص، whose للملكية: The clinic, whose doors open at eight, is always full. لو شيلنا الجملة، الجملة الأساسية تفضل مفهومة - وده الفرق بينها وبين defining clause اللي مينفعش تتشال.",
+   "examples": [
+    [
+     "My physiotherapist, who trained in Cairo, is very patient.",
+     "معالجي الطبيعي، اللي اتدرب في القاهرة، صبور جدًا."
+    ],
+    [
+     "The ward, which was full last night, is quiet now.",
+     "القسم، اللي كان مليان امبارح، هادي دلوقتي."
+    ],
+    [
+     "Her routine, whose main goal is better sleep, starts at six.",
+     "روتينها، اللي هدفه الأساسي نوم أحسن، بيبدأ الساعة ستة."
+    ],
+    [
+     "The support group, which meets on Tuesdays, helped her a lot.",
+     "مجموعة الدعم، اللي بتجتمع التلات، ساعدتها كتير."
+    ],
+    [
+     "He cut sugar, which improved his energy.",
+     "هو قلل السكر، وده حسّن طاقته."
+    ],
+    [
+     "Dr Adel, who wrote the diet plan, checks the results himself.",
+     "دكتور عادل، اللي كتب خطة الأكل، بيراجع النتايج بنفسه."
+    ]
+   ],
+   "mistakes": [
+    [
+     "My brother, that lives in Cairo, is a doctor.",
+     "My brother, who lives in Cairo, is a doctor.",
+     "مينفعش that في non-defining clause."
+    ],
+    [
+     "The clinic which opened last year, is full.",
+     "The clinic, which opened last year, is full.",
+     "الفاصلتين لازم يكونوا الاتنين."
+    ],
+    [
+     "The man who his son is a doctor called.",
+     "The man whose son is a doctor called.",
+     "الملكية بـ whose."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "How is your new routine going?",
+    "ar": "روتينك الجديد ماشي إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Better. My coach, who works at the clinic, built a plan for me.",
+    "ar": "أحسن. المدرب بتاعي، اللي بيشتغل في العيادة، عمللي خطة."
+   },
+   {
+    "spk": "A",
+    "text": "Does it include nutrition or only workouts?",
+    "ar": "فيها تغذية ولا تمارين بس؟"
+   },
+   {
+    "spk": "B",
+    "text": "Both, and hydration too, which I always forgot.",
+    "ar": "الاتنين، والترطيب كمان، وده كنت بنساه دايمًا."
+   },
+   {
+    "spk": "A",
+    "text": "What about stress and anxiety?",
+    "ar": "والتوتر والقلق؟"
+   },
+   {
+    "spk": "B",
+    "text": "I started mindfulness, which helps me sleep better.",
+    "ar": "بدأت الحضور الذهني، وده بيساعدني أنام أحسن."
+   },
+   {
+    "spk": "A",
+    "text": "And willpower? Habits are hard to change.",
+    "ar": "والإرادة؟ العادات صعب تتغير."
+   },
+   {
+    "spk": "B",
+    "text": "I am getting used to small portions, and by next month I will have quit sugar completely.",
+    "ar": "بتعوّد على حصص صغيرة، والشهر الجاي هكون بطّلت السكر خالص."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "My coach, ___ works at the clinic, built a plan.",
+    "options": [
+     "who",
+     "that",
+     "which",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "who للأشخاص في non-defining clause."
+   },
+   {
+    "type": "mcq",
+    "q": "The ward, ___ was full last night, is quiet now.",
+    "options": [
+     "which",
+     "who",
+     "that",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "which للحاجات، ومينفعش that."
+   },
+   {
+    "type": "mcq",
+    "q": "Her routine, ___ main goal is better sleep, starts at six.",
+    "options": [
+     "whose",
+     "which",
+     "who",
+     "that"
+    ],
+    "answer": 0,
+    "why": "whose للملكية."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"extreme tiredness caused by long work pressure\"?",
+    "options": [
+     "burnout",
+     "stamina",
+     "fibre",
+     "portion"
+    ],
+    "answer": 0,
+    "why": "burnout = إنهاك من الشغل."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"eating neither too much nor too little\"?",
+    "options": [
+     "moderation",
+     "obesity",
+     "addiction",
+     "insomnia"
+    ],
+    "answer": 0,
+    "why": "moderation = اعتدال."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"anxiety\" mean?",
+    "options": [
+     "أرق",
+     "قلق",
+     "إنهاك من الشغل",
+     "اكتئاب"
+    ],
+    "answer": 1,
+    "why": "anxiety = قلق"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"obesity\" mean?",
+    "options": [
+     "قليل الحركة",
+     "تمرين رياضي",
+     "تحمّل",
+     "سمنة مفرطة"
+    ],
+    "answer": 3,
+    "why": "obesity = سمنة مفرطة"
+   },
+   {
+    "type": "fill",
+    "q": "Exam ___ kept her awake.",
+    "answers": [
+     "stress"
+    ],
+    "why": "الكلمة المناسبة هنا: stress (توتر / ضغط نفسي)"
+   },
+   {
+    "type": "fill",
+    "q": "This meal has about 400 ___.",
+    "answers": [
+     "calories"
+    ],
+    "why": "الكلمة المناسبة هنا: calorie (سعر حراري)"
+   },
+   {
+    "type": "fill",
+    "q": "___ is easy to forget in winter.",
+    "answers": [
+     "Hydration"
+    ],
+    "why": "الكلمة المناسبة هنا: hydration (ترطيب)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ meets every Tuesday.",
+    "answers": [
+     "support group"
+    ],
+    "why": "الكلمة المناسبة هنا: support group (مجموعة دعم)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"wellbeing\" mean?",
+    "options": [
+     "رفاهية / صحة عامة",
+     "اكتئاب",
+     "تمرين رياضي",
+     "سعر حراري"
+    ],
+    "answer": 0,
+    "why": "wellbeing = رفاهية / صحة عامة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"burnout\" mean?",
+    "options": [
+     "إنهاك من الشغل",
+     "سعر حراري",
+     "تمرين رياضي",
+     "الانتباه للحظة الحاضرة"
+    ],
+    "answer": 0,
+    "why": "burnout = إنهاك من الشغل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"fibre\" mean?",
+    "options": [
+     "أسلوب حياة",
+     "ألياف",
+     "تمرين رياضي",
+     "الانتباه للحظة الحاضرة"
+    ],
+    "answer": 1,
+    "why": "fibre = ألياف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"stamina\" mean?",
+    "options": [
+     "تحمّل",
+     "أسلوب حياة",
+     "الانتباه للحظة الحاضرة",
+     "اكتئاب"
+    ],
+    "answer": 0,
+    "why": "stamina = تحمّل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"meditation\" mean?",
+    "options": [
+     "تأمل",
+     "اكتئاب",
+     "سعر حراري",
+     "أسلوب حياة"
+    ],
+    "answer": 0,
+    "why": "meditation = تأمل"
+   }
+  ],
+  "rev": 2026120153
+ },
+ {
+  "id": "en-b2-u11-test",
+  "lang": "en",
+  "level": "B2",
+  "unit": 11,
+  "unit_title": "Health and medicine",
+  "order": 4,
+  "title": "Unit 11 review test: Health and medicine",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة الحادية عشر: كلمات الأعراض والعلاج والمستشفيات والصحة النفسية، وقواعد الوحدة (used to / be used to / get used to، future continuous وfuture perfect، وnon-defining relative clauses). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "sprain",
+    "ipa": "/spreɪn/",
+    "pron": "سبرين",
+    "pos": "verb / noun",
+    "ar": "يلوي / التواء",
+    "ex": "He sprained his wrist playing football.",
+    "ex_ar": "هو لوى رسغه وهو بيلعب كورة.",
+    "use": "sprain = التواء في مفصل. sprained ankle = كاحل ملوّي.",
+    "ex2": "She has a bad ankle sprain.",
+    "ex2_ar": "عندها التواء وحش في الكاحل.",
+    "rel": "twist (يلوي) · strain (شد)"
+   },
+   {
+    "w": "migraine",
+    "ipa": "/ˈmaɪɡreɪn/",
+    "pron": "مايجرين",
+    "pos": "noun",
+    "ar": "صداع نصفي",
+    "ex": "Bright light makes her migraine worse.",
+    "ex_ar": "النور القوي بيوحّش الصداع النصفي عندها.",
+    "use": "migraine = صداع نصفي شديد.",
+    "ex2": "He stayed home with a migraine.",
+    "ex2_ar": "هو قعد في البيت بسبب صداع نصفي.",
+    "rel": "headache (صداع) · attack (نوبة)"
+   },
+   {
+    "w": "surgeon",
+    "ipa": "/ˈsɜːdʒən/",
+    "pron": "سيرجَن",
+    "pos": "noun",
+    "ar": "جرّاح",
+    "ex": "The surgeon explained the operation clearly.",
+    "ex_ar": "الجرّاح شرح العملية بوضوح.",
+    "use": "surgeon = جرّاح. surgery = جراحة أو عملية.",
+    "ex2": "A heart surgeon joined the team.",
+    "ex2_ar": "جرّاح قلب انضم للفريق.",
+    "rel": "doctor (دكتور) · specialist (متخصص)"
+   },
+   {
+    "w": "painkiller",
+    "ipa": "/ˈpeɪnkɪlə/",
+    "pron": "بينكِلَر",
+    "pos": "noun",
+    "ar": "مسكن",
+    "ex": "A painkiller helped with the headache.",
+    "ex_ar": "مسكن ساعد في الصداع.",
+    "use": "painkiller = مسكن للألم. pain = ألم.",
+    "ex2": "She took a painkiller before the flight.",
+    "ex2_ar": "هي أخدت مسكن قبل الطيارة.",
+    "rel": "analgesic (مسكن) · medicine (دوا)"
+   },
+   {
+    "w": "lifestyle",
+    "ipa": "/ˈlaɪfstaɪl/",
+    "pron": "لايفستايل",
+    "pos": "noun",
+    "ar": "أسلوب حياة",
+    "ex": "A healthy lifestyle starts with small changes.",
+    "ex_ar": "أسلوب الحياة الصحي بيبدأ بتغييرات صغيرة.",
+    "use": "lifestyle = أسلوب حياتك اليومي.",
+    "ex2": "His lifestyle changed after the diagnosis.",
+    "ex2_ar": "أسلوب حياته اتغير بعد التشخيص.",
+    "rel": "routine (روتين) · habits (عادات)"
+   },
+   {
+    "w": "stamina",
+    "ipa": "/ˈstæmɪnə/",
+    "pron": "ستامِنَ",
+    "pos": "noun",
+    "ar": "تحمّل",
+    "ex": "Running built his stamina slowly.",
+    "ex_ar": "الجري بنى تحمّله بالراحة.",
+    "use": "stamina = قدرة الجسم على الاستمرار.",
+    "ex2": "You need stamina for long hikes.",
+    "ex2_ar": "محتاج تحمّل للمشي الطويل.",
+    "rel": "endurance (تحمل) · energy (طاقة)",
+    "ant": "weakness (ضعف)"
+   },
+   {
+    "w": "ward",
+    "ipa": "/wɔːd/",
+    "pron": "وُورد",
+    "pos": "noun",
+    "ar": "قسم في مستشفى",
+    "ex": "She works on the children's ward.",
+    "ex_ar": "هي بتشتغل في قسم الأطفال.",
+    "use": "ward = قسم بالمستشفى. maternity ward = قسم ولادة.",
+    "ex2": "The ward was quiet after nine.",
+    "ex2_ar": "القسم كان هادي بعد التسعة.",
+    "rel": "unit (وحدة) · department (قسم)"
+   },
+   {
+    "w": "infection",
+    "ipa": "/ɪnˈfekʃn/",
+    "pron": "إنفِكشَن",
+    "pos": "noun",
+    "ar": "عدوى / التهاب",
+    "ex": "The wound got infected after two days.",
+    "ex_ar": "الجرح اتعدّى بعد يومين.",
+    "use": "infection = عدوى أو التهاب. infected = مصاب بعدوى.",
+    "ex2": "Wash it well to prevent infection.",
+    "ex2_ar": "اغسله كويس عشان تمنع العدوى.",
+    "rel": "contagion (عدوى) · virus (فيروس)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 11 review",
+   "ar": "مراجعة قواعد الوحدة: used to مقابل be used to وget used to، المستقبل المستمر والمستقبل التام، والجمل الوصفية غير المحددة who/which/whose.",
+   "examples": [
+    [
+     "I used to get headaches every evening.",
+     "كنت بصدّع كل مسا."
+    ],
+    [
+     "By Friday she will have finished the treatment.",
+     "الجمعة هتكون خلصت العلاج."
+    ],
+    [
+     "My coach, who works at the clinic, built a plan.",
+     "المدرب بتاعي، اللي بيشتغل في العيادة، عمللي خطة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "I have an appointment with the surgeon on Sunday.",
+    "ar": "عندي موعد مع الجرّاح يوم الحد."
+   },
+   {
+    "spk": "B",
+    "text": "Good. By then the blood test will have come back.",
+    "ar": "كويس. ساعتها تحليل الدم هيكون رجع."
+   },
+   {
+    "spk": "A",
+    "text": "I used to be nervous about hospitals.",
+    "ar": "كنت بتوتر من المستشفيات زمان."
+   },
+   {
+    "spk": "B",
+    "text": "And now you are used to the ward routine.",
+    "ar": "ودلوقتي بقيت متعود على روتين القسم."
+   },
+   {
+    "spk": "A",
+    "text": "The nurse, who checks my vital signs, is very kind.",
+    "ar": "الممرضة، اللي بتقيس علاماتي الحيوية، لطيفة جدًا."
+   },
+   {
+    "spk": "B",
+    "text": "Will you be using crutches after the operation?",
+    "ar": "هتكون بتستخدم عكازين بعد العملية؟"
+   },
+   {
+    "spk": "A",
+    "text": "For a week, then physiotherapy will start.",
+    "ar": "لمدة أسبوع، وبعدها العلاج الطبيعي هيبدأ."
+   },
+   {
+    "spk": "B",
+    "text": "Take your painkiller in moderation and drink enough water.",
+    "ar": "خد المسكن باعتدال واشرب ميه كفاية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I ___ get migraines when I was a student.",
+    "options": [
+     "used to",
+     "am used to",
+     "use to",
+     "getting used to"
+    ],
+    "answer": 0,
+    "why": "used to + مصدر للعادة في الماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "She is used to ___ her medicine at eight.",
+    "options": [
+     "taking",
+     "take",
+     "took",
+     "takes"
+    ],
+    "answer": 0,
+    "why": "be used to + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "At ten tomorrow I ___ my operation.",
+    "options": [
+     "will be having",
+     "will have",
+     "will have had",
+     "have"
+    ],
+    "answer": 0,
+    "why": "future continuous = will be + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "By Friday she ___ the treatment.",
+    "options": [
+     "will have finished",
+     "will finish",
+     "will be finishing",
+     "finishes"
+    ],
+    "answer": 0,
+    "why": "by + future perfect."
+   },
+   {
+    "type": "mcq",
+    "q": "My coach, ___ works at the clinic, built a plan.",
+    "options": [
+     "who",
+     "that",
+     "which",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "who في non-defining clause."
+   },
+   {
+    "type": "mcq",
+    "q": "Her routine, ___ main goal is better sleep, starts at six.",
+    "options": [
+     "whose",
+     "which",
+     "who",
+     "that"
+    ],
+    "answer": 0,
+    "why": "whose للملكية."
+   },
+   {
+    "type": "mcq",
+    "q": "The cut needed five ___.",
+    "options": [
+     "stitches",
+     "stitchs",
+     "stitch",
+     "stitching"
+    ],
+    "answer": 0,
+    "why": "stitch → stitches."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a doctor who performs operations\"?",
+    "options": [
+     "surgeon",
+     "paramedic",
+     "midwife",
+     "outpatient"
+    ],
+    "answer": 0,
+    "why": "surgeon = جرّاح."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"sprain\" mean?",
+    "options": [
+     "دايخ / دوخة",
+     "غثيان",
+     "طفح جلدي",
+     "يلوي / التواء"
+    ],
+    "answer": 3,
+    "why": "sprain = يلوي / التواء"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"migraine\" mean?",
+    "options": [
+     "صداع نصفي",
+     "متورم / وارم",
+     "جرعة",
+     "مضاد حيوي"
+    ],
+    "answer": 0,
+    "why": "migraine = صداع نصفي"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ explained the operation clearly.",
+    "answers": [
+     "surgeon"
+    ],
+    "why": "الكلمة المناسبة هنا: surgeon (جرّاح)"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ helped with the headache.",
+    "answers": [
+     "painkiller"
+    ],
+    "why": "الكلمة المناسبة هنا: painkiller (مسكن)"
+   },
+   {
+    "type": "fill",
+    "q": "A healthy ___ starts with small changes.",
+    "answers": [
+     "lifestyle"
+    ],
+    "why": "الكلمة المناسبة هنا: lifestyle (أسلوب حياة)"
+   },
+   {
+    "type": "fill",
+    "q": "Running built his ___ slowly.",
+    "answers": [
+     "stamina"
+    ],
+    "why": "الكلمة المناسبة هنا: stamina (تحمّل)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"ward\" mean?",
+    "options": [
+     "حساسية",
+     "قسم في مستشفى",
+     "مزمن",
+     "عَرَض جانبي"
+    ],
+    "answer": 1,
+    "why": "ward = قسم في مستشفى"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"infection\" mean?",
+    "options": [
+     "يشخّص",
+     "يشفي / علاج شافي",
+     "يتعافى",
+     "عدوى / التهاب"
+    ],
+    "answer": 3,
+    "why": "infection = عدوى / التهاب"
+   },
+   {
+    "type": "fill",
+    "q": "He ___ his wrist playing football.",
+    "answers": [
+     "sprained"
+    ],
+    "why": "الكلمة المناسبة هنا: sprain (يلوي / التواء)"
+   },
+   {
+    "type": "fill",
+    "q": "Bright light makes her ___ worse.",
+    "answers": [
+     "migraine"
+    ],
+    "why": "الكلمة المناسبة هنا: migraine (صداع نصفي)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ explained the operation clearly.",
+    "answers": [
+     "surgeon"
+    ],
+    "why": "الكلمة المناسبة هنا: surgeon (جرّاح)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"sprain\" mean?",
+    "options": [
+     "يلوي / التواء",
+     "يشخّص",
+     "يتعافى",
+     "يشفي / علاج شافي"
+    ],
+    "answer": 0,
+    "why": "sprain = يلوي / التواء"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"migraine\" mean?",
+    "options": [
+     "ملتهب / مؤلم",
+     "صداع نصفي",
+     "كدمة / رَضّة",
+     "حقنة"
+    ],
+    "answer": 1,
+    "why": "migraine = صداع نصفي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"surgeon\" mean?",
+    "options": [
+     "تخدير",
+     "إرهاق",
+     "جرّاح",
+     "عملية جراحية"
+    ],
+    "answer": 2,
+    "why": "surgeon = جرّاح"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"painkiller\" mean?",
+    "options": [
+     "مسكن",
+     "مسعف",
+     "أشعة سينية",
+     "إسعاف"
+    ],
+    "answer": 0,
+    "why": "painkiller = مسكن"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"lifestyle\" mean?",
+    "options": [
+     "أسلوب حياة",
+     "غرزة / يخيط",
+     "ضمادة / رباط",
+     "تحليل دم"
+    ],
+    "answer": 0,
+    "why": "lifestyle = أسلوب حياة"
+   }
+  ],
+  "rev": 2026120153
  }
 ]

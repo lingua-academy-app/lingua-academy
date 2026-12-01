@@ -1,0 +1,554 @@
+{
+ "id": "en-b2-u11-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 11,
+ "unit_title": "Health and medicine",
+ "order": 3,
+ "title": "Healthy living and mental health: non-defining relative clauses",
+ "goal": "Talk about healthy habits and mental health, and add extra information with relative clauses.",
+ "explain_ar": "الدرس ده عن الصحة العامة والحياة الصحية والصحة النفسية: wellbeing, stress, anxiety, depression, burnout, insomnia, nutrition, calorie, protein, fibre, obesity, sedentary, workout, stamina, flexibility, hydration, mindfulness, meditation, counselling, support group, lifestyle, habit, moderation, addiction, willpower, routine, portion, quit. وفي القواعد: non-defining relative clauses (who/which/whose بين فاصلتين) لإضافة معلومة زيادة، والفرق بينها وبين defining clause.",
+ "vocab": [
+  {
+   "w": "wellbeing",
+   "ipa": "/ˌwelˈbiːɪŋ/",
+   "pron": "ويل بِينج",
+   "pos": "noun",
+   "ar": "رفاهية / صحة عامة",
+   "ex": "Sleep matters for your wellbeing.",
+   "ex_ar": "النوم مهم لرفاهيتك.",
+   "use": "wellbeing = إحساسك بالصحة والراحة.",
+   "ex2": "The company runs wellbeing workshops.",
+   "ex2_ar": "الشركة بتعمل ورش عن الرفاهية.",
+   "rel": "health (صحة) · comfort (راحة)",
+   "ant": "illness (مرض)"
+  },
+  {
+   "w": "stress",
+   "ipa": "/stres/",
+   "pron": "ستريس",
+   "pos": "noun",
+   "ar": "توتر / ضغط نفسي",
+   "ex": "Exam stress kept her awake.",
+   "ex_ar": "توتر الامتحان خلاّها صاحية.",
+   "use": "stress = توتر نفسي. stressful = متعب نفسيًا.",
+   "ex2": "He handles stress much better now.",
+   "ex2_ar": "هو بيتعامل مع التوتر أحسن بكتير دلوقتي.",
+   "rel": "pressure (ضغط) · tension (شد)",
+   "ant": "calm (هدوء)"
+  },
+  {
+   "w": "anxiety",
+   "ipa": "/æŋˈzaɪəti/",
+   "pron": "آنجزايِتي",
+   "pos": "noun",
+   "ar": "قلق",
+   "ex": "Anxiety before a test is normal.",
+   "ex_ar": "القلق قبل الامتحان طبيعي.",
+   "use": "anxiety = قلق مستمر. anxious = قلقان.",
+   "ex2": "She talked about her anxiety openly.",
+   "ex2_ar": "هي اتكلمت عن قلقها بصراحة.",
+   "rel": "worry (قلق) · nervousness (توتر)",
+   "ant": "calmness (هدوء)"
+  },
+  {
+   "w": "depression",
+   "ipa": "/dɪˈpreʃn/",
+   "pron": "دِبرِشَن",
+   "pos": "noun",
+   "ar": "اكتئاب",
+   "ex": "Depression needs proper treatment.",
+   "ex_ar": "الاكتئاب محتاج علاج مناسب.",
+   "use": "depression = اكتئاب. depressed = مكتئب.",
+   "ex2": "He spoke about his depression on a podcast.",
+   "ex2_ar": "هو اتكلم عن اكتئابه في بودكاست.",
+   "rel": "low mood (مزاج منخفض) · sadness (حزن)",
+   "ant": "happiness (سعادة)"
+  },
+  {
+   "w": "burnout",
+   "ipa": "/ˈbɜːnaʊt/",
+   "pron": "بيرن آوت",
+   "pos": "noun",
+   "ar": "إنهاك من الشغل",
+   "ex": "Burnout forced him to take a break.",
+   "ex_ar": "الإنهاك خلاه ياخد راحة.",
+   "use": "burnout = انهاك بسبب ضغط شغل طويل.",
+   "ex2": "Doctors often suffer burnout early.",
+   "ex2_ar": "الدكاترة بيعانوا من الإنهاك بدري.",
+   "rel": "exhaustion (إنهاك) · fatigue (إرهاق)",
+   "ant": "energy (طاقة)"
+  },
+  {
+   "w": "insomnia",
+   "ipa": "/ɪnˈsɒmniə/",
+   "pron": "إنسُومنيَ",
+   "pos": "noun",
+   "ar": "أرق",
+   "ex": "Insomnia made his days difficult.",
+   "ex_ar": "الأرق صعّب أيامه.",
+   "use": "insomnia = صعوبة النوم المستمرة.",
+   "ex2": "Cutting coffee helped his insomnia.",
+   "ex2_ar": "تقليل القهوة ساعد في أرقه.",
+   "rel": "sleeplessness (سهر) · restlessness (قلق)",
+   "ant": "sleep (نوم)"
+  },
+  {
+   "w": "nutrition",
+   "ipa": "/njuˈtrɪʃn/",
+   "pron": "نيُوترِشَن",
+   "pos": "noun",
+   "ar": "تغذية",
+   "ex": "Good nutrition supports recovery.",
+   "ex_ar": "التغذية الكويسة بتدعم التعافي.",
+   "use": "nutrition = علم التغذية. nutritious = مغذي.",
+   "ex2": "She studied nutrition at university.",
+   "ex2_ar": "هي درست التغذية في الجامعة.",
+   "rel": "diet (غذاء) · nourishment (تغذية)"
+  },
+  {
+   "w": "calorie",
+   "ipa": "/ˈkæləri/",
+   "pron": "كالَري",
+   "pos": "noun",
+   "ar": "سعر حراري",
+   "ex": "This meal has about 400 calories.",
+   "ex_ar": "الوجبة دي فيها حوالي 400 سعر حراري.",
+   "use": "calorie = سعر حراري.",
+   "ex2": "He counts calories every morning.",
+   "ex2_ar": "هو بيحسب السعرات كل صبح.",
+   "rel": "energy (طاقة) · unit (وحدة)"
+  },
+  {
+   "w": "fibre",
+   "ipa": "/ˈfaɪbə/",
+   "pron": "فايبَر",
+   "pos": "noun",
+   "ar": "ألياف",
+   "ex": "Vegetables and beans are rich in fibre.",
+   "ex_ar": "الخضار والفاصوليا مليانة ألياف.",
+   "use": "fibre = ألياف (أمريكي: fiber).",
+   "ex2": "Fibre helps digestion a lot.",
+   "ex2_ar": "الألياف بتساعد الهضم كتير.",
+   "rel": "roughage (ألياف) · bulk (كتلة)"
+  },
+  {
+   "w": "obesity",
+   "ipa": "/əʊˈbiːsəti/",
+   "pron": "أُوبِيسِتي",
+   "pos": "noun",
+   "ar": "سمنة مفرطة",
+   "ex": "Obesity raises the risk of diabetes.",
+   "ex_ar": "السمنة المفرطة بتزود خطر السكر.",
+   "use": "obesity = سمنة مفرطة (طبية). obese = بدين جدًا.",
+   "ex2": "The clinic treats childhood obesity.",
+   "ex2_ar": "العيادة بتعالج سمنة الأطفال.",
+   "rel": "overweight (زيادة وزن) · fatness (سمنة)",
+   "ant": "thinness (نحافة)"
+  },
+  {
+   "w": "sedentary",
+   "ipa": "/ˈsedntri/",
+   "pron": "سِدِنتري",
+   "pos": "adjective",
+   "ar": "قليل الحركة",
+   "ex": "A sedentary job weakens your back.",
+   "ex_ar": "شغل قليل الحركة بيضعّف ضهرك.",
+   "use": "sedentary = قاعد كتير بدون حركة.",
+   "ex2": "He left his sedentary lifestyle behind.",
+   "ex2_ar": "هو ساب أسلوب حياته القليل الحركة.",
+   "rel": "inactive (غير نشط) · desk-bound (مكتبي)",
+   "ant": "active (نشط)"
+  },
+  {
+   "w": "workout",
+   "ipa": "/ˈwɜːkaʊt/",
+   "pron": "وُورك آوت",
+   "pos": "noun",
+   "ar": "تمرين رياضي",
+   "ex": "A short workout is better than none.",
+   "ex_ar": "تمرين قصير أحسن من مفيش.",
+   "use": "workout = حصة تمرين. work out = يتمرن.",
+   "ex2": "She does a workout before breakfast.",
+   "ex2_ar": "هي بتتمرن قبل الفطار.",
+   "rel": "exercise (تمرين) · training (تدريب)"
+  },
+  {
+   "w": "stamina",
+   "ipa": "/ˈstæmɪnə/",
+   "pron": "ستامِنَ",
+   "pos": "noun",
+   "ar": "تحمّل",
+   "ex": "Running built his stamina slowly.",
+   "ex_ar": "الجري بنى تحمّله بالراحة.",
+   "use": "stamina = قدرة الجسم على الاستمرار.",
+   "ex2": "You need stamina for long hikes.",
+   "ex2_ar": "محتاج تحمّل للمشي الطويل.",
+   "rel": "endurance (تحمل) · energy (طاقة)",
+   "ant": "weakness (ضعف)"
+  },
+  {
+   "w": "flexibility",
+   "ipa": "/ˌfleksəˈbɪləti/",
+   "pron": "فليكسِبِلِتي",
+   "pos": "noun",
+   "ar": "مرونة",
+   "ex": "Stretching improves flexibility.",
+   "ex_ar": "التمدد بيحسن المرونة.",
+   "use": "flexibility = مرونة الجسم أو الوقت.",
+   "ex2": "The job offers some flexibility.",
+   "ex2_ar": "الشغل بيدي شوية مرونة.",
+   "rel": "suppleness (ليونة) · adaptability (تكيف)",
+   "ant": "stiffness (تصلب)"
+  },
+  {
+   "w": "hydration",
+   "ipa": "/haɪˈdreɪʃn/",
+   "pron": "هايدريشَن",
+   "pos": "noun",
+   "ar": "ترطيب",
+   "ex": "Hydration is easy to forget in winter.",
+   "ex_ar": "الترطيب سهل تنساه في الشتا.",
+   "use": "hydration = شرب ميه كفاية.",
+   "ex2": "Good hydration improves concentration.",
+   "ex2_ar": "الترطيب الكويس بيحسن التركيز.",
+   "rel": "fluids (سوائل) · water (ميه)",
+   "ant": "dehydration (جفاف)"
+  },
+  {
+   "w": "mindfulness",
+   "ipa": "/ˈmaɪndflnəs/",
+   "pron": "مايندفلنِس",
+   "pos": "noun",
+   "ar": "الانتباه للحظة الحاضرة",
+   "ex": "Mindfulness reduced her anxiety.",
+   "ex_ar": "تمارين الحضور الذهني قللت قلقها.",
+   "use": "mindfulness = تركيز هادي على اللحظة الحالية.",
+   "ex2": "He practises mindfulness for ten minutes.",
+   "ex2_ar": "هو بيمارس الحضور الذهني عشر دقايق.",
+   "rel": "awareness (وعي) · meditation (تأمل)",
+   "ant": "distraction (تشتت)"
+  },
+  {
+   "w": "meditation",
+   "ipa": "/ˌmedɪˈteɪʃn/",
+   "pron": "مِدِتيشَن",
+   "pos": "noun",
+   "ar": "تأمل",
+   "ex": "Meditation helps him sleep better.",
+   "ex_ar": "التأمل بيساعده ينام أحسن.",
+   "use": "meditation = تأمل. meditate = يتأمل.",
+   "ex2": "She meditates before work.",
+   "ex2_ar": "هي بتتأمل قبل الشغل.",
+   "rel": "relaxation (استرخاء) · reflection (تفكر)"
+  },
+  {
+   "w": "counselling",
+   "ipa": "/ˈkaʊnsəlɪŋ/",
+   "pron": "كاونسِلِنغ",
+   "pos": "noun",
+   "ar": "إرشاد نفسي",
+   "ex": "Counselling gave him tools to cope.",
+   "ex_ar": "الإرشاد النفسي أدّاه أدوات يتعامل بيها.",
+   "use": "counselling = جلسات إرشاد. counsellor = مرشد.",
+   "ex2": "The university offers free counselling.",
+   "ex2_ar": "الجامعة بتوفر إرشاد مجاني.",
+   "rel": "therapy (علاج) · support (دعم)"
+  },
+  {
+   "w": "support group",
+   "ipa": "/səˈpɔːt ɡruːp/",
+   "pron": "سُوبُورت جروب",
+   "pos": "noun",
+   "ar": "مجموعة دعم",
+   "ex": "The support group meets every Tuesday.",
+   "ex_ar": "مجموعة الدعم بتجتمع كل تلات.",
+   "use": "support group = ناس بنفس المشكلة بيتساعدوا.",
+   "ex2": "A support group helped her after the loss.",
+   "ex2_ar": "مجموعة دعم ساعدتها بعد الفقدان.",
+   "rel": "network (شبكة) · community (مجتمع)"
+  },
+  {
+   "w": "lifestyle",
+   "ipa": "/ˈlaɪfstaɪl/",
+   "pron": "لايفستايل",
+   "pos": "noun",
+   "ar": "أسلوب حياة",
+   "ex": "A healthy lifestyle starts with small changes.",
+   "ex_ar": "أسلوب الحياة الصحي بيبدأ بتغييرات صغيرة.",
+   "use": "lifestyle = أسلوب حياتك اليومي.",
+   "ex2": "His lifestyle changed after the diagnosis.",
+   "ex2_ar": "أسلوب حياته اتغير بعد التشخيص.",
+   "rel": "routine (روتين) · habits (عادات)"
+  }
+ ],
+ "grammar": {
+  "title": "Non-defining relative clauses: who, which, whose",
+  "ar": "الـ non-defining relative clause بتضيف معلومة زيادة عن اسم معروف أصلًا، وبتتحط بين فاصلتين، ومينفعش نستخدم فيها that: My brother, who lives in Cairo, is a doctor. which للحاجات، who للأشخاص، whose للملكية: The clinic, whose doors open at eight, is always full. لو شيلنا الجملة، الجملة الأساسية تفضل مفهومة - وده الفرق بينها وبين defining clause اللي مينفعش تتشال.",
+  "examples": [
+   [
+    "My physiotherapist, who trained in Cairo, is very patient.",
+    "معالجي الطبيعي، اللي اتدرب في القاهرة، صبور جدًا."
+   ],
+   [
+    "The ward, which was full last night, is quiet now.",
+    "القسم، اللي كان مليان امبارح، هادي دلوقتي."
+   ],
+   [
+    "Her routine, whose main goal is better sleep, starts at six.",
+    "روتينها، اللي هدفه الأساسي نوم أحسن، بيبدأ الساعة ستة."
+   ],
+   [
+    "The support group, which meets on Tuesdays, helped her a lot.",
+    "مجموعة الدعم، اللي بتجتمع التلات، ساعدتها كتير."
+   ],
+   [
+    "He cut sugar, which improved his energy.",
+    "هو قلل السكر، وده حسّن طاقته."
+   ],
+   [
+    "Dr Adel, who wrote the diet plan, checks the results himself.",
+    "دكتور عادل، اللي كتب خطة الأكل، بيراجع النتايج بنفسه."
+   ]
+  ],
+  "mistakes": [
+   [
+    "My brother, that lives in Cairo, is a doctor.",
+    "My brother, who lives in Cairo, is a doctor.",
+    "مينفعش that في non-defining clause."
+   ],
+   [
+    "The clinic which opened last year, is full.",
+    "The clinic, which opened last year, is full.",
+    "الفاصلتين لازم يكونوا الاتنين."
+   ],
+   [
+    "The man who his son is a doctor called.",
+    "The man whose son is a doctor called.",
+    "الملكية بـ whose."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How is your new routine going?",
+   "ar": "روتينك الجديد ماشي إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Better. My coach, who works at the clinic, built a plan for me.",
+   "ar": "أحسن. المدرب بتاعي، اللي بيشتغل في العيادة، عمللي خطة."
+  },
+  {
+   "spk": "A",
+   "text": "Does it include nutrition or only workouts?",
+   "ar": "فيها تغذية ولا تمارين بس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Both, and hydration too, which I always forgot.",
+   "ar": "الاتنين، والترطيب كمان، وده كنت بنساه دايمًا."
+  },
+  {
+   "spk": "A",
+   "text": "What about stress and anxiety?",
+   "ar": "والتوتر والقلق؟"
+  },
+  {
+   "spk": "B",
+   "text": "I started mindfulness, which helps me sleep better.",
+   "ar": "بدأت الحضور الذهني، وده بيساعدني أنام أحسن."
+  },
+  {
+   "spk": "A",
+   "text": "And willpower? Habits are hard to change.",
+   "ar": "والإرادة؟ العادات صعب تتغير."
+  },
+  {
+   "spk": "B",
+   "text": "I am getting used to small portions, and by next month I will have quit sugar completely.",
+   "ar": "بتعوّد على حصص صغيرة، والشهر الجاي هكون بطّلت السكر خالص."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My coach, ___ works at the clinic, built a plan.",
+   "options": [
+    "who",
+    "that",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "who للأشخاص في non-defining clause."
+  },
+  {
+   "type": "mcq",
+   "q": "The ward, ___ was full last night, is quiet now.",
+   "options": [
+    "which",
+    "who",
+    "that",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "which للحاجات، ومينفعش that."
+  },
+  {
+   "type": "mcq",
+   "q": "Her routine, ___ main goal is better sleep, starts at six.",
+   "options": [
+    "whose",
+    "which",
+    "who",
+    "that"
+   ],
+   "answer": 0,
+   "why": "whose للملكية."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"extreme tiredness caused by long work pressure\"?",
+   "options": [
+    "burnout",
+    "stamina",
+    "fibre",
+    "portion"
+   ],
+   "answer": 0,
+   "why": "burnout = إنهاك من الشغل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"eating neither too much nor too little\"?",
+   "options": [
+    "moderation",
+    "obesity",
+    "addiction",
+    "insomnia"
+   ],
+   "answer": 0,
+   "why": "moderation = اعتدال."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"anxiety\" mean?",
+   "options": [
+    "أرق",
+    "قلق",
+    "إنهاك من الشغل",
+    "اكتئاب"
+   ],
+   "answer": 1,
+   "why": "anxiety = قلق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"obesity\" mean?",
+   "options": [
+    "قليل الحركة",
+    "تمرين رياضي",
+    "تحمّل",
+    "سمنة مفرطة"
+   ],
+   "answer": 3,
+   "why": "obesity = سمنة مفرطة"
+  },
+  {
+   "type": "fill",
+   "q": "Exam ___ kept her awake.",
+   "answers": [
+    "stress"
+   ],
+   "why": "الكلمة المناسبة هنا: stress (توتر / ضغط نفسي)"
+  },
+  {
+   "type": "fill",
+   "q": "This meal has about 400 ___.",
+   "answers": [
+    "calories"
+   ],
+   "why": "الكلمة المناسبة هنا: calorie (سعر حراري)"
+  },
+  {
+   "type": "fill",
+   "q": "___ is easy to forget in winter.",
+   "answers": [
+    "Hydration"
+   ],
+   "why": "الكلمة المناسبة هنا: hydration (ترطيب)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ meets every Tuesday.",
+   "answers": [
+    "support group"
+   ],
+   "why": "الكلمة المناسبة هنا: support group (مجموعة دعم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"wellbeing\" mean?",
+   "options": [
+    "رفاهية / صحة عامة",
+    "اكتئاب",
+    "تمرين رياضي",
+    "سعر حراري"
+   ],
+   "answer": 0,
+   "why": "wellbeing = رفاهية / صحة عامة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"burnout\" mean?",
+   "options": [
+    "إنهاك من الشغل",
+    "سعر حراري",
+    "تمرين رياضي",
+    "الانتباه للحظة الحاضرة"
+   ],
+   "answer": 0,
+   "why": "burnout = إنهاك من الشغل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fibre\" mean?",
+   "options": [
+    "أسلوب حياة",
+    "ألياف",
+    "تمرين رياضي",
+    "الانتباه للحظة الحاضرة"
+   ],
+   "answer": 1,
+   "why": "fibre = ألياف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stamina\" mean?",
+   "options": [
+    "تحمّل",
+    "أسلوب حياة",
+    "الانتباه للحظة الحاضرة",
+    "اكتئاب"
+   ],
+   "answer": 0,
+   "why": "stamina = تحمّل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meditation\" mean?",
+   "options": [
+    "تأمل",
+    "اكتئاب",
+    "سعر حراري",
+    "أسلوب حياة"
+   ],
+   "answer": 0,
+   "why": "meditation = تأمل"
+  }
+ ]
+}
