@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u8-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 8,
+ "unit_title": "Shopping and Clothes",
+ "order": 3,
+ "title": "Money and paying: How much / How many",
+ "goal": "Pay for things, understand prices and use much / many.",
+ "explain_ar": "الدرس ده عن الفلوس والدفع. pay يدفع، wallet محفظة، coin عملة معدنية، banknote ورقة فلوس، count يعد، enough كفاية، owe مدين، pound جنيه، dollar دولار، euro يورو، total الإجمالي، bill فاتورة، tip بقشيش، tax ضريبة، gift هدية، cash machine ماكينة فلوس، cashier الكاشير. والفرق المهم: How much للفلوس والحاجات اللي مش بتتعد (How much money? How much water?) و How many للحاجات اللي بتتعد (How many books?).",
+ "vocab": [
+  {
+   "w": "pay",
+   "ipa": "/peɪ/",
+   "ar": "يدفع",
+   "pron": "باي",
+   "pos": "verb",
+   "ex": "I pay by card.",
+   "ex_ar": "بدفع بالكارت.",
+   "rel": "cash · price",
+   "use": "pay for something = يدفع تمن حاجة."
+  },
+  {
+   "w": "wallet",
+   "ipa": "/ˈwɒlɪt/",
+   "ar": "محفظة",
+   "pron": "وولِت",
+   "pos": "noun",
+   "ex": "My wallet is in my bag.",
+   "ex_ar": "محفظتي في شنطتي.",
+   "rel": "money · card",
+   "use": "wallet للفلوس والكروت."
+  },
+  {
+   "w": "coin",
+   "ipa": "/kɔɪn/",
+   "ar": "عملة معدنية",
+   "pron": "كوين",
+   "pos": "noun",
+   "ex": "I have some coins in my pocket.",
+   "ex_ar": "عندي شوية عملات معدنية في جيبي.",
+   "rel": "money · banknote",
+   "use": "coin معدن، banknote ورق."
+  },
+  {
+   "w": "banknote",
+   "ipa": "/ˈbæŋknəʊt/",
+   "ar": "ورقة فلوس",
+   "pron": "بانكنوت",
+   "pos": "noun",
+   "ex": "He gave me a 100-pound banknote.",
+   "ex_ar": "هو أداني ورقة 100 جنيه.",
+   "rel": "coin · cash",
+   "use": "banknote ورق، note اختصار."
+  },
+  {
+   "w": "count",
+   "ipa": "/kaʊnt/",
+   "ar": "يعد",
+   "pron": "كاونت",
+   "pos": "verb",
+   "ex": "Count your money before you leave.",
+   "ex_ar": "عد فلوسك قبل ما تمشي.",
+   "rel": "number · money",
+   "use": "count = يعد الأرقام."
+  },
+  {
+   "w": "enough",
+   "ipa": "/ɪˈnʌf/",
+   "ar": "كفاية",
+   "pron": "إنَف",
+   "pos": "adjective",
+   "ex": "I don't have enough money.",
+   "ex_ar": "معنديش فلوس كفاية.",
+   "rel": "much · little",
+   "use": "enough بعد الصفة وقبل الاسم."
+  },
+  {
+   "w": "owe",
+   "ipa": "/əʊ/",
+   "ar": "مدين (لحد)",
+   "pron": "أو",
+   "pos": "verb",
+   "ex": "I owe you 50 pounds.",
+   "ex_ar": "أنا مدين لك بـ 50 جنيه.",
+   "rel": "pay · debt",
+   "use": "owe someone money."
+  },
+  {
+   "w": "pound",
+   "ipa": "/paʊnd/",
+   "ar": "جنيه إسترليني / رطل",
+   "pron": "باوند",
+   "pos": "noun",
+   "ex": "The book costs ten pounds.",
+   "ex_ar": "الكتاب بـ عشرة جنيه.",
+   "rel": "money · price",
+   "use": "الجنيه المصري بنقوله pound كمان."
+  },
+  {
+   "w": "dollar",
+   "ipa": "/ˈdɒlə(r)/",
+   "ar": "دولار",
+   "pron": "دولَر",
+   "pos": "noun",
+   "ex": "It's twenty dollars.",
+   "ex_ar": "دي عشرين دولار.",
+   "rel": "money · euro",
+   "use": "dollar أمريكي."
+  },
+  {
+   "w": "euro",
+   "ipa": "/ˈjʊərəʊ/",
+   "ar": "يورو",
+   "pron": "يورو",
+   "pos": "noun",
+   "ex": "The ticket is 30 euros.",
+   "ex_ar": "التذكرة 30 يورو.",
+   "rel": "money · dollar",
+   "use": "euro عملة أوروبا."
+  },
+  {
+   "w": "total",
+   "ipa": "/ˈtəʊtl/",
+   "ar": "الإجمالي",
+   "pron": "توتل",
+   "pos": "noun",
+   "ex": "The total is 450 pounds.",
+   "ex_ar": "الإجمالي 450 جنيه.",
+   "rel": "sum · bill",
+   "use": "in total = في الإجمالي."
+  },
+  {
+   "w": "bill",
+   "ipa": "/bɪl/",
+   "ar": "فاتورة",
+   "pron": "بيل",
+   "pos": "noun",
+   "ex": "Can I have the bill, please?",
+   "ex_ar": "ممكن الفاتورة لو سمحت؟",
+   "rel": "pay · receipt",
+   "use": "bill في المطعم، invoice في الشغل."
+  },
+  {
+   "w": "tip",
+   "ipa": "/tɪp/",
+   "ar": "بقشيش",
+   "pron": "تيب",
+   "pos": "noun",
+   "ex": "We leave a tip for the waiter.",
+   "ex_ar": "بنسيب بقشيش للجرسون.",
+   "rel": "pay · waiter",
+   "use": "leave a tip."
+  },
+  {
+   "w": "tax",
+   "ipa": "/tæks/",
+   "ar": "ضريبة",
+   "pron": "تاكس",
+   "pos": "noun",
+   "ex": "The price includes tax.",
+   "ex_ar": "السعر شامل الضريبة.",
+   "rel": "price · bill",
+   "use": "tax على الشراء أو الدخل."
+  },
+  {
+   "w": "gift",
+   "ipa": "/ɡɪft/",
+   "ar": "هدية",
+   "pron": "جيفت",
+   "pos": "noun",
+   "ex": "This is a gift for my mother.",
+   "ex_ar": "دي هدية لأمي.",
+   "rel": "present · birthday",
+   "use": "gift أكتر رسمية من present."
+  },
+  {
+   "w": "cash machine",
+   "ipa": "/ˈkæʃ məˌʃiːn/",
+   "ar": "ماكينة فلوس / ATM",
+   "pron": "كاش مشين",
+   "pos": "noun",
+   "ex": "I need a cash machine.",
+   "ex_ar": "محتاج ماكينة فلوس.",
+   "rel": "cash · bank",
+   "use": "cash machine (بريطاني) = ATM."
+  },
+  {
+   "w": "cashier",
+   "ipa": "/kæˈʃɪə(r)/",
+   "ar": "الكاشير",
+   "pron": "كاشير",
+   "pos": "noun",
+   "ex": "Pay at the cashier, please.",
+   "ex_ar": "ادفع عند الكاشير لو سمحت.",
+   "rel": "shop · pay",
+   "use": "cashier = اللي بياخد الفلوس."
+  }
+ ],
+ "grammar": {
+  "title": "How much / How many + much / many / a lot of",
+  "ar": "How much + اسم غير معدود (money, water, bread, time): How much money do you need? How many + اسم جمع معدود (books, shoes, people): How many books do you have? كمان: much في النفي والسؤال مع غير المعدود (I don't have much money)، many مع الجمع (I don't have many friends)، a lot of في الموجب للاتنين (I have a lot of money / a lot of books). أهم غلطة: How much books غلط، الصح How many books؛ و much people غلط، الصح many people.",
+  "examples": [
+   [
+    "How much is the total?",
+    "الإجمالي كام؟"
+   ],
+   [
+    "How many shirts do you want?",
+    "عايز كام قميص؟"
+   ],
+   [
+    "I don't have much money this month.",
+    "معنديش فلوس كتير الشهر ده."
+   ],
+   [
+    "There are a lot of shops in the mall.",
+    "في محلات كتير في المول."
+   ],
+   [
+    "Can I have the bill, please? — Of course.",
+    "ممكن الفاتورة لو سمحت؟ — طبعاً."
+   ]
+  ],
+  "mistakes": [
+   [
+    "How much books do you have?",
+    "How many books do you have?",
+    "books جمع معدود → many."
+   ],
+   [
+    "I have much friends.",
+    "I have many friends. / I have a lot of friends.",
+    "people/friends جمع → many."
+   ],
+   [
+    "I don't have money enough.",
+    "I don't have enough money.",
+    "enough قبل الاسم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Can I have the bill, please?",
+   "ar": "ممكن الفاتورة لو سمحت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Of course. The total is 450 pounds.",
+   "ar": "طبعاً. الإجمالي 450 جنيه."
+  },
+  {
+   "spk": "A",
+   "text": "Does that include tax?",
+   "ar": "ده شامل الضريبة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it does.",
+   "ar": "أيوه."
+  },
+  {
+   "spk": "A",
+   "text": "Can I pay by card?",
+   "ar": "ممكن أدفع بالكارت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. Do you want to leave a tip?",
+   "ar": "أيوه. عايز تسيب بقشيش؟"
+  },
+  {
+   "spk": "A",
+   "text": "Sure. Here you are.",
+   "ar": "أكيد. اتفضل."
+  },
+  {
+   "spk": "B",
+   "text": "Thank you very much.",
+   "ar": "شكراً جزيلاً."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ many books do you have?",
+   "options": [
+    "How",
+    "What",
+    "How much",
+    "Which"
+   ],
+   "answer": 0,
+   "why": "How many + جمع معدود."
+  },
+  {
+   "type": "mcq",
+   "q": "How ___ money do you need?",
+   "options": [
+    "much",
+    "many",
+    "few",
+    "lot"
+   ],
+   "answer": 0,
+   "why": "money غير معدود → much."
+  },
+  {
+   "type": "mcq",
+   "q": "I don't have ___ money.",
+   "options": [
+    "many",
+    "much",
+    "a lot",
+    "few"
+   ],
+   "answer": 1,
+   "why": "في النفي مع غير المعدود بنقول much."
+  },
+  {
+   "type": "tf",
+   "q": "We say: How much books?",
+   "answer": false,
+   "why": "الصح How many books."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ you 50 pounds. (مدين لك)",
+   "answers": [
+    "owe"
+   ],
+   "why": "owe = مدين."
+  },
+  {
+   "type": "fill",
+   "q": "The price includes ___. (ضريبة)",
+   "answers": [
+    "tax"
+   ],
+   "why": "tax = ضريبة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "have",
+    "Can",
+    "bill",
+    "I",
+    "please"
+   ],
+   "answer": "Can I have the bill please",
+   "hint": "ممكن الفاتورة لو سمحت"
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "total",
+    "The",
+    "pounds",
+    "450"
+   ],
+   "answer": "The total is 450 pounds",
+   "hint": "الإجمالي 450 جنيه"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "معنديش فلوس كفاية النهاردة",
+   "answers": [
+    "I don't have enough money today",
+    "I do not have enough money today"
+   ],
+   "why": "enough + اسم."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "How many shirts do you want?",
+   "answers": [
+    "عايز كام قميص؟",
+    "كم قميصاً تريد؟",
+    "انت عايز كام قميص"
+   ],
+   "why": "How many + جمع."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "She ___ for everything with cash.",
+   "options": [
+    "pay",
+    "pays",
+    "paying",
+    "is pay"
+   ],
+   "answer": 1,
+   "why": "she + pays."
+  },
+  {
+   "type": "mcq",
+   "q": "How ___ people are in the shop?",
+   "options": [
+    "much",
+    "many",
+    "a lot",
+    "little"
+   ],
+   "answer": 1,
+   "why": "people جمع → many."
+  },
+  {
+   "type": "order",
+   "words": [
+    "by",
+    "pay",
+    "Can",
+    "card",
+    "I"
+   ],
+   "answer": "Can I pay by card",
+   "hint": "ممكن أدفع بالكارت؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "leave",
+    "tip",
+    "We",
+    "small"
+   ],
+   "answer": "We leave a small tip",
+   "hint": "بنسيب بقشيش صغير"
+  },
+  {
+   "type": "mcq",
+   "q": "I need a ___ to take money from the bank.",
+   "options": [
+    "cash machine",
+    "cashier",
+    "coin",
+    "tip"
+   ],
+   "answer": 0,
+   "why": "cash machine = ماكينة فلوس."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u8-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 8,
+ "unit_title": "Shopping and Clothes",
+ "order": 2,
+ "title": "Clothes and colours: I'm wearing...",
+ "goal": "Name clothes and colours and say what you are wearing.",
+ "explain_ar": "الدرس ده عن الهدوم والألوان. shirt قميص، trousers بنطلون، shoes جزم، dress فستان، jacket جاكيت، coat بالطو، hat طاقية، wear يلبس (لابس)، put on يلبس (فعل)، colour لون، والألوان: red أحمر، blue أزرق، black أسود، white أبيض، green أخضر، yellow أصفر، brown بني. الفرق المهم: wear = لابس دلوقتي (I'm wearing a blue shirt)، و put on = الفعل (Put on your coat). والصفة قبل الاسم: a red dress، مش a dress red.",
+ "vocab": [
+  {
+   "w": "shirt",
+   "ipa": "/ʃɜːt/",
+   "ar": "قميص",
+   "pron": "شيرت",
+   "pos": "noun",
+   "ex": "This shirt is very nice.",
+   "ex_ar": "القميص ده حلو جداً.",
+   "rel": "clothes · wear",
+   "use": "shirt بقبة أو بأزرار."
+  },
+  {
+   "w": "trousers",
+   "ipa": "/ˈtraʊzəz/",
+   "ar": "بنطلون",
+   "pron": "تراوزَرز",
+   "pos": "noun",
+   "ex": "These trousers are too long.",
+   "ex_ar": "البنطلون ده طويل أوي.",
+   "rel": "clothes · jeans",
+   "use": "trousers دايماً جمع (a pair of trousers)."
+  },
+  {
+   "w": "shoes",
+   "ipa": "/ʃuːz/",
+   "ar": "جزم",
+   "pron": "شوز",
+   "pos": "noun",
+   "ex": "I need new shoes.",
+   "ex_ar": "محتاج جزم جديدة.",
+   "rel": "feet · size",
+   "use": "a pair of shoes = جوز جزم."
+  },
+  {
+   "w": "dress",
+   "ipa": "/dres/",
+   "ar": "فستان",
+   "pron": "دريس",
+   "pos": "noun",
+   "ex": "She is wearing a red dress.",
+   "ex_ar": "هي لابسة فستان أحمر.",
+   "rel": "clothes · wear",
+   "use": "dress للستات."
+  },
+  {
+   "w": "jacket",
+   "ipa": "/ˈdʒækɪt/",
+   "ar": "جاكيت",
+   "pron": "جاكِت",
+   "pos": "noun",
+   "ex": "Take a jacket, it's cold.",
+   "ex_ar": "خد جاكيت، الجو برد.",
+   "rel": "coat · wear",
+   "use": "jacket خفيف، coat تقيل."
+  },
+  {
+   "w": "coat",
+   "ipa": "/kəʊt/",
+   "ar": "بالطو",
+   "pron": "كوت",
+   "pos": "noun",
+   "ex": "I wear a coat in winter.",
+   "ex_ar": "بلبس بالطو في الشتا.",
+   "rel": "jacket · winter",
+   "use": "coat للبرد الشديد."
+  },
+  {
+   "w": "hat",
+   "ipa": "/hæt/",
+   "ar": "طاقية / قبعة",
+   "pron": "هات",
+   "pos": "noun",
+   "ex": "He wears a hat in the sun.",
+   "ex_ar": "هو بيلبس طاقية في الشمس.",
+   "rel": "head · wear",
+   "use": "hat على الراس."
+  },
+  {
+   "w": "wear",
+   "ipa": "/weə(r)/",
+   "ar": "يلبس",
+   "pron": "وير",
+   "pos": "verb",
+   "ex": "I wear glasses.",
+   "ex_ar": "بلبس نضارة.",
+   "rel": "put on · clothes",
+   "use": "wear = لابس (الحالة)، put on = يلبس (الفعل)."
+  },
+  {
+   "w": "put on",
+   "ipa": "/ˌpʊt ˈɒn/",
+   "ar": "يلبس / يحط",
+   "pron": "بوت أون",
+   "pos": "verb",
+   "ex": "Put on your shoes.",
+   "ex_ar": "البس جزمتك.",
+   "rel": "wear · take off",
+   "use": "put on عكسها take off."
+  },
+  {
+   "w": "colour",
+   "ipa": "/ˈkʌlə(r)/",
+   "ar": "لون",
+   "pron": "كَلَر",
+   "pos": "noun",
+   "ex": "What colour do you like?",
+   "ex_ar": "بتحب أنهي لون؟",
+   "rel": "red · blue",
+   "use": "color في الأمريكي."
+  },
+  {
+   "w": "red",
+   "ipa": "/red/",
+   "ar": "أحمر",
+   "pron": "ريد",
+   "pos": "adjective",
+   "ex": "I want a red shirt.",
+   "ex_ar": "عايز قميص أحمر.",
+   "rel": "colour · blue",
+   "use": "red colour."
+  },
+  {
+   "w": "blue",
+   "ipa": "/bluː/",
+   "ar": "أزرق",
+   "pron": "بلو",
+   "pos": "adjective",
+   "ex": "The sky is blue.",
+   "ex_ar": "السماء زرقاء.",
+   "rel": "colour · red",
+   "use": "blue colour."
+  },
+  {
+   "w": "black",
+   "ipa": "/blæk/",
+   "ar": "أسود",
+   "pron": "بلاك",
+   "pos": "adjective",
+   "ex": "He has a black jacket.",
+   "ex_ar": "عنده جاكيت أسود.",
+   "rel": "colour · white",
+   "use": "black عكس white."
+  },
+  {
+   "w": "white",
+   "ipa": "/waɪt/",
+   "ar": "أبيض",
+   "pron": "وايت",
+   "pos": "adjective",
+   "ex": "She likes white shoes.",
+   "ex_ar": "هي بتحب الجزم البيضا.",
+   "rel": "colour · black",
+   "use": "white colour."
+  },
+  {
+   "w": "green",
+   "ipa": "/ɡriːn/",
+   "ar": "أخضر",
+   "pron": "جرين",
+   "pos": "adjective",
+   "ex": "The dress is green.",
+   "ex_ar": "الفستان أخضر.",
+   "rel": "colour · yellow",
+   "use": "green colour."
+  },
+  {
+   "w": "yellow",
+   "ipa": "/ˈjeləʊ/",
+   "ar": "أصفر",
+   "pron": "يلو",
+   "pos": "adjective",
+   "ex": "I don't like yellow shirts.",
+   "ex_ar": "مش بحب القمصان الصفرا.",
+   "rel": "colour · green",
+   "use": "yellow colour."
+  },
+  {
+   "w": "brown",
+   "ipa": "/braʊn/",
+   "ar": "بني",
+   "pron": "براون",
+   "pos": "adjective",
+   "ex": "These shoes are brown.",
+   "ex_ar": "الجزم دي بني.",
+   "rel": "colour · black",
+   "use": "brown colour."
+  }
+ ],
+ "grammar": {
+  "title": "wear / put on + adjective before noun",
+  "ar": "wear = لابس (حالة مستمرة): I wear glasses. She is wearing a green dress. put on = يلبس (فعل لحظي): Put on your jacket. وعكسها take off. الصفة بتجي قبل الاسم في الإنجليزي: a black coat، a white shirt. والجمع: these trousers / these shoes (دايماً جمع). أهم غلطة: a dress red غلط، الصح a red dress؛ و I am wear غلط، الصح I am wearing.",
+  "examples": [
+   [
+    "I'm wearing a white shirt and black trousers.",
+    "أنا لابس قميص أبيض وبنطلون أسود."
+   ],
+   [
+    "Put on your coat, it's cold outside.",
+    "البس بالطو، الجو برد بره."
+   ],
+   [
+    "Do you have this jacket in blue?",
+    "عندك الجاكيت ده بالأزرق؟"
+   ],
+   [
+    "These shoes are too small for me.",
+    "الجزم دي صغيرة عليّا أوي."
+   ],
+   [
+    "What colour is your bag? — It's brown.",
+    "شنطتك لونها إيه؟ — بني."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am wear a red shirt.",
+    "I am wearing a red shirt.",
+    "بعد am بنقول wearing."
+   ],
+   [
+    "a dress red",
+    "a red dress",
+    "الصفة قبل الاسم."
+   ],
+   [
+    "I put on glasses every day.",
+    "I wear glasses every day.",
+    "wear للحالة المستمرة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What are you wearing today?",
+   "ar": "إنت لابس إيه النهاردة؟"
+  },
+  {
+   "spk": "B",
+   "text": "A white shirt and blue trousers.",
+   "ar": "قميص أبيض وبنطلون أزرق."
+  },
+  {
+   "spk": "A",
+   "text": "I like that colour. Is it new?",
+   "ar": "بحب اللون ده. جديد؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I bought it in the sale.",
+   "ar": "أيوه، اشتريته في التخفيضات."
+  },
+  {
+   "spk": "A",
+   "text": "Do they have it in black?",
+   "ar": "عندهم منه بالأسود؟"
+  },
+  {
+   "spk": "B",
+   "text": "I think so. Try it on before you buy it.",
+   "ar": "أعتقد أيوه. قيسه قبل ما تشتريه."
+  },
+  {
+   "spk": "A",
+   "text": "Good idea. It's cold, so I'll put on my jacket.",
+   "ar": "فكرة حلوة. الجو برد، فهلبس الجاكيت."
+  },
+  {
+   "spk": "B",
+   "text": "And take an umbrella too.",
+   "ar": "وخد شمسية كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She is ___ a red dress.",
+   "options": [
+    "wear",
+    "wearing",
+    "wears",
+    "put"
+   ],
+   "answer": 1,
+   "why": "بعد is بنقول wearing."
+  },
+  {
+   "type": "mcq",
+   "q": "I want ___ shoes.",
+   "options": [
+    "a black",
+    "black",
+    "the black colour",
+    "blacks"
+   ],
+   "answer": 1,
+   "why": "اللون قبل الاسم بدون a."
+  },
+  {
+   "type": "mcq",
+   "q": "___ your coat, it's cold.",
+   "options": [
+    "Wear on",
+    "Put on",
+    "Take on",
+    "Dress"
+   ],
+   "answer": 1,
+   "why": "put on = يلبس."
+  },
+  {
+   "type": "tf",
+   "q": "We say: a dress red.",
+   "answer": false,
+   "why": "الصح a red dress."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ glasses every day. (بلبس)",
+   "answers": [
+    "wear"
+   ],
+   "why": "wear للحالة المستمرة."
+  },
+  {
+   "type": "fill",
+   "q": "What ___ is your bag? — It's green. (لون)",
+   "answers": [
+    "colour",
+    "color"
+   ],
+   "why": "colour = لون."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "am",
+    "I",
+    "wearing",
+    "jacket",
+    "black"
+   ],
+   "answer": "I am wearing a black jacket",
+   "hint": "أنا لابس جاكيت أسود"
+  },
+  {
+   "type": "order",
+   "words": [
+    "these",
+    "How",
+    "are",
+    "trousers",
+    "much"
+   ],
+   "answer": "How much are these trousers",
+   "hint": "البنطلون ده بكام؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عايز قميص أبيض بمقاس أكبر",
+   "answers": [
+    "I want a white shirt in a bigger size",
+    "I want a white shirt in a larger size"
+   ],
+   "why": "الصفة قبل الاسم."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Put on your jacket before you go out.",
+   "answers": [
+    "البس جاكيتك قبل ما تخرج",
+    "ارتدِ جاكيتك قبل أن تخرج",
+    "البس الجاكيت بتاعك قبل ما تنزل"
+   ],
+   "why": "put on = يلبس."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "These ___ are too long.",
+   "options": [
+    "trouser",
+    "trousers",
+    "trouserses",
+    "a trouser"
+   ],
+   "answer": 1,
+   "why": "trousers دايماً جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "The sky is ___.",
+   "options": [
+    "blue",
+    "black",
+    "white",
+    "green"
+   ],
+   "answer": 0,
+   "why": "السماء زرقاء."
+  },
+  {
+   "type": "order",
+   "words": [
+    "colour",
+    "What",
+    "your",
+    "is",
+    "hat"
+   ],
+   "answer": "What colour is your hat",
+   "hint": "طاقيتك لونها إيه؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "on",
+    "Put",
+    "shoes",
+    "your"
+   ],
+   "answer": "Put on your shoes",
+   "hint": "البس جزمتك"
+  },
+  {
+   "type": "mcq",
+   "q": "I like ___ shirts.",
+   "options": [
+    "yellow",
+    "yellow colour",
+    "the yellow",
+    "a yellow"
+   ],
+   "answer": 0,
+   "why": "اللون كصفة قبل الاسم."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

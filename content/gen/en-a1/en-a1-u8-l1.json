@@ -1,0 +1,458 @@
+{
+ "id": "en-a1-u8-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 8,
+ "unit_title": "Shopping and Clothes",
+ "order": 1,
+ "title": "Shopping: How much is it?",
+ "goal": "Buy things in a shop and ask about prices.",
+ "explain_ar": "الدرس ده عن التسوق. shop محل، market سوق، supermarket سوبر ماركت، mall مول، buy يشتري، sell يبيع، cash كاش، card كارت، receipt إيصال، change الباقي، size مقاس، try on يقيس، fit يبقى على المقاس، discount خصم، sale تخفيضات، brand ماركة، bag شنطة. السؤال عن السعر: How much is it? / How much are they? والرد: It's 200 pounds. وفي المحل: Can I have this, please? / Can I try it on? / Do you have a bigger size?",
+ "vocab": [
+  {
+   "w": "shop",
+   "ipa": "/ʃɒp/",
+   "ar": "محل",
+   "pron": "شوب",
+   "pos": "noun",
+   "ex": "There is a shop near my house.",
+   "ex_ar": "في محل قريب من بيتي.",
+   "rel": "market · buy",
+   "use": "shop (اسم) و shopping."
+  },
+  {
+   "w": "market",
+   "ipa": "/ˈmɑːkɪt/",
+   "ar": "سوق",
+   "pron": "ماركِت",
+   "pos": "noun",
+   "ex": "We buy fruit at the market.",
+   "ex_ar": "بنشتري فاكهة من السوق.",
+   "rel": "supermarket · price",
+   "use": "market = سوق، سوپر ماركت محل كبير."
+  },
+  {
+   "w": "supermarket",
+   "ipa": "/ˈsuːpəmɑːkɪt/",
+   "ar": "سوبر ماركت",
+   "pron": "سوپر ماركِت",
+   "pos": "noun",
+   "ex": "I go to the supermarket on Friday.",
+   "ex_ar": "بروح السوبر ماركت يوم الجمعة.",
+   "rel": "shop · trolley",
+   "use": "supermarket كبير وفيه كل حاجة."
+  },
+  {
+   "w": "mall",
+   "ipa": "/mɔːl/",
+   "ar": "مول",
+   "pron": "مول",
+   "pos": "noun",
+   "ex": "The mall is open until midnight.",
+   "ex_ar": "المول فاتح لغاية نص الليل.",
+   "rel": "shop · shopping",
+   "use": "mall فيه محلات كتير."
+  },
+  {
+   "w": "buy",
+   "ipa": "/baɪ/",
+   "ar": "يشتري",
+   "pron": "باي",
+   "pos": "verb",
+   "ex": "I want to buy a new phone.",
+   "ex_ar": "عايز أشتري موبايل جديد.",
+   "rel": "sell · pay",
+   "use": "past: bought."
+  },
+  {
+   "w": "sell",
+   "ipa": "/sel/",
+   "ar": "يبيع",
+   "pron": "سِل",
+   "pos": "verb",
+   "ex": "They sell cheap clothes.",
+   "ex_ar": "بيبيعوا هدوم رخيصة.",
+   "rel": "buy · shop",
+   "use": "past: sold."
+  },
+  {
+   "w": "cash",
+   "ipa": "/kæʃ/",
+   "ar": "كاش / فلوس كاش",
+   "pron": "كاش",
+   "pos": "noun",
+   "ex": "Can I pay in cash?",
+   "ex_ar": "ممكن أدفع كاش؟",
+   "rel": "card · money",
+   "use": "in cash = كاش."
+  },
+  {
+   "w": "card",
+   "ipa": "/kɑːd/",
+   "ar": "كارت / بطاقة",
+   "pron": "كارد",
+   "pos": "noun",
+   "ex": "I pay by card.",
+   "ex_ar": "بدفع بالكارت.",
+   "rel": "cash · bank",
+   "use": "by card = بالكارت."
+  },
+  {
+   "w": "receipt",
+   "ipa": "/rɪˈsiːt/",
+   "ar": "إيصال",
+   "pron": "رِسيت",
+   "pos": "noun",
+   "ex": "Keep the receipt, please.",
+   "ex_ar": "خد الإيصال لو سمحت.",
+   "rel": "bill · return",
+   "use": "الـ p مش منطوقة: رِسيت."
+  },
+  {
+   "w": "change",
+   "ipa": "/tʃeɪndʒ/",
+   "ar": "الباقي / يغيّر",
+   "pron": "تشينج",
+   "pos": "noun",
+   "ex": "Here is your change.",
+   "ex_ar": "اتفضل الباقي.",
+   "rel": "cash · money",
+   "use": "change = الباقي من الفلوس."
+  },
+  {
+   "w": "size",
+   "ipa": "/saɪz/",
+   "ar": "مقاس",
+   "pron": "سايز",
+   "pos": "noun",
+   "ex": "What size do you wear?",
+   "ex_ar": "بتلبس مقاس إيه؟",
+   "rel": "fit · clothes",
+   "use": "size للمقاس."
+  },
+  {
+   "w": "try on",
+   "ipa": "/ˌtraɪ ˈɒn/",
+   "ar": "يقيس (هدوم)",
+   "pron": "تراي أون",
+   "pos": "verb",
+   "ex": "Can I try on this shirt?",
+   "ex_ar": "ممكن أقيس القميص ده؟",
+   "rel": "fit · size",
+   "use": "try on clothes في المحل."
+  },
+  {
+   "w": "fit",
+   "ipa": "/fɪt/",
+   "ar": "يبقى على المقاس",
+   "pron": "فيت",
+   "pos": "verb",
+   "ex": "This jacket doesn't fit me.",
+   "ex_ar": "الجاكيت ده مش على مقاسي.",
+   "rel": "size · try on",
+   "use": "fit = يبقى قدك."
+  },
+  {
+   "w": "discount",
+   "ipa": "/ˈdɪskaʊnt/",
+   "ar": "خصم",
+   "pron": "دِسكاونت",
+   "pos": "noun",
+   "ex": "There is a 20% discount today.",
+   "ex_ar": "في خصم 20% النهاردة.",
+   "rel": "sale · price",
+   "use": "discount = تخفيض."
+  },
+  {
+   "w": "sale",
+   "ipa": "/seɪl/",
+   "ar": "تخفيضات",
+   "pron": "سيل",
+   "pos": "noun",
+   "ex": "The shop has a big sale.",
+   "ex_ar": "المحل عنده تخفيضات كبيرة.",
+   "rel": "discount · price",
+   "use": "on sale = بتخفيض."
+  },
+  {
+   "w": "brand",
+   "ipa": "/brænd/",
+   "ar": "ماركة",
+   "pron": "براند",
+   "pos": "noun",
+   "ex": "This is a famous brand.",
+   "ex_ar": "دي ماركة مشهورة.",
+   "rel": "name · shop",
+   "use": "brand = ماركة."
+  },
+  {
+   "w": "bag",
+   "ipa": "/bæɡ/",
+   "ar": "شنطة",
+   "pron": "باج",
+   "pos": "noun",
+   "ex": "Can I have a bag, please?",
+   "ex_ar": "ممكن شنطة لو سمحت؟",
+   "rel": "carry · shop",
+   "use": "shopping bag."
+  }
+ ],
+ "grammar": {
+  "title": "How much is it? + this / these",
+  "ar": "لما تسأل عن سعر حاجة واحدة: How much is it? أو How much is this shirt? ولما تسأل عن أكتر من حاجة: How much are they? / How much are these shoes? خد بالك: this (مفرد) / these (جمع). في المحل: Can I have...? / I'd like... / Can I try it on? والرد من البايع: Here you are / That's 250 pounds / Do you need a bag? أهم غلطة: How much it is? غلط، الصح How much is it? (الفعل قبل الفاعل في السؤال).",
+  "examples": [
+   [
+    "How much is this bag?",
+    "الشنطة دي بكام؟"
+   ],
+   [
+    "How much are these shoes? — They're 400 pounds.",
+    "الجزم دي بكام؟ — 400 جنيه."
+   ],
+   [
+    "Can I try on this jacket?",
+    "ممكن أقيس الجاكيت ده؟"
+   ],
+   [
+    "Do you have a bigger size?",
+    "عندك مقاس أكبر؟"
+   ],
+   [
+    "There is a discount on all shirts today.",
+    "في خصم على كل القمصان النهاردة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "How much it is?",
+    "How much is it?",
+    "في السؤال الفعل قبل الفاعل."
+   ],
+   [
+    "How much are this shoes?",
+    "How much are these shoes?",
+    "الجمع ياخد these."
+   ],
+   [
+    "I want buy this.",
+    "I want to buy this.",
+    "بعد want بنقول to."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Excuse me, how much is this bag?",
+   "ar": "لو سمحت، الشنطة دي بكام؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's 350 pounds, but today there's a discount.",
+   "ar": "بـ 350 جنيه، بس النهاردة في خصم."
+  },
+  {
+   "spk": "A",
+   "text": "How much is it with the discount?",
+   "ar": "بكام بالخصم؟"
+  },
+  {
+   "spk": "B",
+   "text": "280 pounds.",
+   "ar": "280 جنيه."
+  },
+  {
+   "spk": "A",
+   "text": "Can I pay by card?",
+   "ar": "ممكن أدفع بالكارت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, of course. Do you want a receipt?",
+   "ar": "أيوه طبعاً. عايز إيصال؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, please. And can I have a bag?",
+   "ar": "أيوه لو سمحت. وممكن شنطة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Here you are. Thank you.",
+   "ar": "اتفضل. شكراً."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ much is this shirt?",
+   "options": [
+    "How",
+    "What",
+    "Which",
+    "Who"
+   ],
+   "answer": 0,
+   "why": "How much للسعر."
+  },
+  {
+   "type": "mcq",
+   "q": "How much ___ these shoes?",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "answer": 1,
+   "why": "shoes جمع → are."
+  },
+  {
+   "type": "mcq",
+   "q": "Can I ___ this jacket?",
+   "options": [
+    "try on",
+    "try",
+    "fit",
+    "wear on"
+   ],
+   "answer": 0,
+   "why": "try on = يقيس."
+  },
+  {
+   "type": "tf",
+   "q": "We say: How much it is?",
+   "answer": false,
+   "why": "الصح How much is it?"
+  },
+  {
+   "type": "fill",
+   "q": "Can I pay in ___? (كاش)",
+   "answers": [
+    "cash"
+   ],
+   "why": "in cash."
+  },
+  {
+   "type": "fill",
+   "q": "This shirt doesn't ___ me. It's too small. (على مقاسي)",
+   "answers": [
+    "fit"
+   ],
+   "why": "fit = يبقى على المقاس."
+  },
+  {
+   "type": "order",
+   "words": [
+    "is",
+    "How",
+    "bag",
+    "this",
+    "much"
+   ],
+   "answer": "How much is this bag",
+   "hint": "الشنطة دي بكام؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "have",
+    "Do",
+    "bigger",
+    "you",
+    "size"
+   ],
+   "answer": "Do you have a bigger size",
+   "hint": "عندك مقاس أكبر؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ممكن أقيس القميص ده؟",
+   "answers": [
+    "Can I try on this shirt?",
+    "Can I try this shirt on?"
+   ],
+   "why": "try on + الحاجة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "There is a 20% discount today.",
+   "answers": [
+    "في خصم 20% النهاردة",
+    "يوجد خصم 20% اليوم",
+    "في خصم عشرين في المية النهاردة"
+   ],
+   "why": "discount = خصم."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "I want to ___ a new phone.",
+   "options": [
+    "buy",
+    "sell",
+    "pay",
+    "cost"
+   ],
+   "answer": 0,
+   "why": "buy = يشتري."
+  },
+  {
+   "type": "mcq",
+   "q": "Keep the ___ , please.",
+   "options": [
+    "receipt",
+    "change",
+    "size",
+    "brand"
+   ],
+   "answer": 0,
+   "why": "receipt = إيصال."
+  },
+  {
+   "type": "order",
+   "words": [
+    "are",
+    "How",
+    "much",
+    "they"
+   ],
+   "answer": "How much are they",
+   "hint": "هم بكام؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "is",
+    "There",
+    "sale",
+    "big"
+   ],
+   "answer": "There is a big sale",
+   "hint": "في تخفيضات كبيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "Here is your ___ — 20 pounds.",
+   "options": [
+    "change",
+    "receipt",
+    "size",
+    "sale"
+   ],
+   "answer": 0,
+   "why": "change = الباقي."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
