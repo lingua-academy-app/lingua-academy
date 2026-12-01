@@ -139,22 +139,25 @@ async function toMp3(audio, tempo) {
   args.push('-ac', '1', '-ar', '24000', '-codec:a', 'libmp3lame', '-b:a', '64k', '-f', 'mp3', 'pipe:1');
   return run(CFG.ffmpeg, args, audio.buf);
 }
+// 'ava' = the user-approved sample voice (edge multilingual). It only serves playback
+// added after v2.2.1 (material that previously had no audio); older audio keeps female/male.
+const AVA_VOICE = 'en-US-AvaMultilingualNeural';
 async function synth(text, lang, voice, speed) {
-  const provider = CFG.geminiKey ? 'gemini' : 'edge';
+  const provider = voice === 'ava' ? 'edge' : CFG.geminiKey ? 'gemini' : 'edge';
   const key = crypto.createHash('sha256').update([provider, CFG.geminiModel, lang, voice, speed, text].join('|')).digest('hex');
   const file = path.join(CFG.ttsCache, key + '.mp3');
   if (fs.existsSync(file)) return { file, provider, cached: true };
   if (inflight.has(key)) return inflight.get(key);
   const job = (async () => {
     let mp3, used = provider;
-    if (provider === 'gemini') {
+    if (provider === 'gemini' && voice !== 'ava') {
       try { mp3 = await toMp3(await geminiTTS(text, CFG.voices[voice]), SPEEDS[speed]); }
       catch (e) { console.error('gemini TTS failed, falling back to edge:', e.message); used = 'edge-fallback'; try { ownerHooks.notify?.('technical', 'Voice (Gemini) failed, using fallback voice', String(e.message).slice(0, 200), 'tts:' + Math.floor(Date.now() / 36e5)); } catch { } }
     }
     if (!mp3) {
       const rate = { slow: '-30%', normal: '+0%', fast: '+25%' }[speed];
       const tmp = path.join(CFG.ttsCache, key + '.tmp.mp3');
-      await run(env.PYTHON || 'python3', ['-m', 'edge_tts', '--voice', CFG.edgeVoices[lang][voice], '--rate=' + rate, '--text', text, '--write-media', tmp]);
+      await run(env.PYTHON || 'python3', ['-m', 'edge_tts', '--voice', voice === 'ava' ? AVA_VOICE : CFG.edgeVoices[lang][voice], '--rate=' + rate, '--text', text, '--write-media', tmp]);
       mp3 = fs.readFileSync(tmp); fs.unlinkSync(tmp);
     }
     if (used !== 'edge-fallback') fs.writeFileSync(file, mp3); // never cache a fallback under the primary key
@@ -379,7 +382,7 @@ R('GET', '/api/tts', async (req, res, q) => {
   if (limited('tts' + u.id, 60, 60e3)) throw new HttpErr(429, 'Too many audio requests, slow down');
   const text = (q.get('text') || '').trim(); const lang = q.get('lang'); const voice = q.get('voice') || 'female'; const speed = q.get('speed') || 'normal';
   if (!text || text.length > 1200) throw new HttpErr(400, 'text required (max 1200 chars)');
-  if (!LANGS.includes(lang) || !['female', 'male'].includes(voice) || !SPEEDS[speed]) throw new HttpErr(400, 'bad params');
+  if (!LANGS.includes(lang) || !['female', 'male', 'ava'].includes(voice) || !SPEEDS[speed]) throw new HttpErr(400, 'bad params');
   let r; try { r = await synth(text, lang, voice, speed); } catch (e) { console.error('TTS error', e.message); throw new HttpErr(503, 'Voice service unavailable right now'); }
   const buf = r.buf || fs.readFileSync(r.file);
   res.writeHead(200, { 'content-type': 'audio/mpeg', 'cache-control': 'private, max-age=86400', 'x-tts-provider': r.provider, 'content-length': buf.length }); res.end(buf);
