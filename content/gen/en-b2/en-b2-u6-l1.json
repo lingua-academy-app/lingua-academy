@@ -1,0 +1,547 @@
+{
+ "id": "en-b2-u6-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 6,
+ "unit_title": "Industry and public life",
+ "order": 1,
+ "title": "Industry and public services: participle clauses",
+ "goal": "Talk about industry, public services and projects, and shorten clauses with participles.",
+ "explain_ar": "الدرس ده عن الصناعة والخدمات العامة: industrial, facilities, distribution, construction, protection, requirements, availability, volume, division, association, committee, council, enterprise, mission, assistance, civil, justice, senior, chief, appropriate — وقاعدة الجمل الوصفية.",
+ "vocab": [
+  {
+   "w": "industrial",
+   "ipa": "/ɪnˈdʌstriəl/",
+   "pron": "إندَستريَل",
+   "pos": "adjective",
+   "ar": "صناعي",
+   "ex": "The industrial area is outside the city.",
+   "ex_ar": "المنطقة الصناعية برا المدينة.",
+   "use": "industrial = صناعي. industry = صناعة.",
+   "ex2": "Industrial waste must be treated.",
+   "ex2_ar": "المخلفات الصناعية لازم تتعالج.",
+   "rel": "manufacturing (تصنيع) · factory (مصنع)"
+  },
+  {
+   "w": "facilities",
+   "ipa": "/fəˈsɪlətiz/",
+   "pron": "فَسيلِتيز",
+   "pos": "noun",
+   "ar": "مرافق",
+   "ex": "The school has new sports facilities.",
+   "ex_ar": "المدرسة فيها مرافق رياضية جديدة.",
+   "use": "facilities = مرافق (جمع facility).",
+   "ex2": "The facilities are open to all students.",
+   "ex2_ar": "المرافق مفتوحة لكل الطلبة.",
+   "rel": "services (خدمات) · equipment (معدات)"
+  },
+  {
+   "w": "distribution",
+   "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+   "pron": "ديستريبـيوشِن",
+   "pos": "noun",
+   "ar": "توزيع",
+   "ex": "The distribution of the books took two days.",
+   "ex_ar": "توزيع الكتب خد يومين.",
+   "use": "distribution = توزيع. distribute = يوزع.",
+   "ex2": "Water distribution stops at midnight.",
+   "ex2_ar": "توزيع المية بيقف نص الليل.",
+   "rel": "delivery (توصيل) · sharing (توزيع)"
+  },
+  {
+   "w": "construction",
+   "ipa": "/kənˈstrʌkʃn/",
+   "pron": "كِنسترَكشِن",
+   "pos": "noun",
+   "ar": "بناء / إنشاء",
+   "ex": "Construction on the bridge starts in May.",
+   "ex_ar": "بناء الكوبري بيبدأ في مايو.",
+   "use": "construction = بناء أو إنشاء. construct = يبني.",
+   "ex2": "He works in construction.",
+   "ex2_ar": "هو بيشتغل في البناء.",
+   "rel": "building (بنا) · development (تطوير)"
+  },
+  {
+   "w": "protection",
+   "ipa": "/prəˈtekʃn/",
+   "pron": "پرِتيكشِن",
+   "pos": "noun",
+   "ar": "حماية",
+   "ex": "Workers need protection from the heat.",
+   "ex_ar": "العمال محتاجين حماية من الحرارة.",
+   "use": "protection = حماية. protect = يحمي.",
+   "ex2": "Data protection is a legal requirement.",
+   "ex2_ar": "حماية البيانات متطلب قانوني.",
+   "rel": "safety (أمان) · defence (دفاع)"
+  },
+  {
+   "w": "requirements",
+   "ipa": "/rɪˈkwaɪərmənts/",
+   "pron": "ريكوايَرمِنتس",
+   "pos": "noun",
+   "ar": "متطلبات",
+   "ex": "The job has three main requirements.",
+   "ex_ar": "الوظيفة فيها ثلاث متطلبات أساسية.",
+   "use": "requirements = متطلبات (جمع requirement).",
+   "ex2": "The app meets all the requirements.",
+   "ex2_ar": "التطبيق بيحقق كل المتطلبات.",
+   "rel": "needs (احتياجات) · conditions (شروط)"
+  },
+  {
+   "w": "volume",
+   "ipa": "/ˈvɑːljuːm/",
+   "pron": "ڤاليوم",
+   "pos": "noun",
+   "ar": "حجم / كمية",
+   "ex": "The volume of traffic doubled this year.",
+   "ex_ar": "حجم المرور اتضاعف السنة دي.",
+   "use": "volume = حجم أو كمية أو مستوى الصوت.",
+   "ex2": "Turn the volume down, please.",
+   "ex2_ar": "وطّي الصوت لو سمحت.",
+   "rel": "amount (كمية) · level (مستوى)"
+  },
+  {
+   "w": "division",
+   "ipa": "/dɪˈvɪʒn/",
+   "pron": "ديڤيجِن",
+   "pos": "noun",
+   "ar": "قسم / تقسيم",
+   "ex": "She manages the sales division.",
+   "ex_ar": "هي بتدير قسم المبيعات.",
+   "use": "division = قسم في شركة أو تقسيم. divide = يقسم.",
+   "ex2": "The division of work was fair.",
+   "ex2_ar": "تقسيم الشغل كان عادل.",
+   "rel": "department (قسم) · section (قسم)"
+  },
+  {
+   "w": "association",
+   "ipa": "/əˌsoʊsiˈeɪʃn/",
+   "pron": "أسوسييشِن",
+   "pos": "noun",
+   "ar": "جمعية / ارتباط",
+   "ex": "The teachers formed an association.",
+   "ex_ar": "المدرسين عملوا جمعية.",
+   "use": "association = جمعية أو ارتباط. associate = يربط.",
+   "ex2": "There is a clear association between sleep and memory.",
+   "ex2_ar": "في ارتباط واضح بين النوم والذاكرة.",
+   "rel": "organization (منظمة) · link (ارتباط)"
+  },
+  {
+   "w": "committee",
+   "ipa": "/kəˈmɪti/",
+   "pron": "كَميتي",
+   "pos": "noun",
+   "ar": "لجنة",
+   "ex": "The committee meets every month.",
+   "ex_ar": "اللجنة بتجتمع كل شهر.",
+   "use": "committee = لجنة.",
+   "ex2": "A committee reviewed the exam results.",
+   "ex2_ar": "لجنة راجعت نتايج الامتحان.",
+   "rel": "board (مجلس) · panel (لجنة)"
+  },
+  {
+   "w": "council",
+   "ipa": "/ˈkaʊnsl/",
+   "pron": "كاونسِل",
+   "pos": "noun",
+   "ar": "مجلس محلي",
+   "ex": "The council approved the new plan.",
+   "ex_ar": "المجلس وافق على الخطة الجديدة.",
+   "use": "council = مجلس محلي أو بلدي.",
+   "ex2": "The city council meets on Tuesdays.",
+   "ex2_ar": "مجلس المدينة بيجتمع الثلاثاء.",
+   "rel": "committee (لجنة) · authority (سلطة)"
+  },
+  {
+   "w": "mission",
+   "ipa": "/ˈmɪʃn/",
+   "pron": "ميشِن",
+   "pos": "noun",
+   "ar": "مهمة / رسالة",
+   "ex": "The mission of the school is clear.",
+   "ex_ar": "رسالة المدرسة واضحة.",
+   "use": "mission = مهمة أو رسالة هدف.",
+   "ex2": "The team finished the mission early.",
+   "ex2_ar": "الفريق خلص المهمة بدري.",
+   "rel": "goal (هدف) · task (مهمة)"
+  },
+  {
+   "w": "assistance",
+   "ipa": "/əˈsɪstəns/",
+   "pron": "أسِستِنس",
+   "pos": "noun",
+   "ar": "مساعدة",
+   "ex": "The office offers free assistance.",
+   "ex_ar": "المكتب بيقدم مساعدة مجانية.",
+   "use": "assistance = مساعدة (رسمي). assist = يساعد.",
+   "ex2": "He asked for assistance with the form.",
+   "ex2_ar": "طلب مساعدة في الاستمارة.",
+   "rel": "help (مساعدة) · support (دعم)"
+  },
+  {
+   "w": "civil",
+   "ipa": "/ˈsɪvl/",
+   "pron": "سيڤِل",
+   "pos": "adjective",
+   "ar": "مدني",
+   "ex": "Civil engineers design the roads.",
+   "ex_ar": "مهندسين مدنيين بيصمموا الطرق.",
+   "use": "civil = مدني. civil servant = موظف حكومي.",
+   "ex2": "The civil case took two years.",
+   "ex2_ar": "القضية المدنية خدت سنتين.",
+   "rel": "public (عام)",
+   "ant": "military (عسكري)"
+  },
+  {
+   "w": "justice",
+   "ipa": "/ˈdʒʌstɪs/",
+   "pron": "جَستِس",
+   "pos": "noun",
+   "ar": "عدالة",
+   "ex": "The campaign asks for equal justice.",
+   "ex_ar": "الحملة بتطالب بعدالة متساوية.",
+   "use": "justice = عدالة. just = عادل.",
+   "ex2": "Justice takes time in small courts.",
+   "ex2_ar": "العدالة بتاخد وقت في المحاكم الصغيرة.",
+   "rel": "fairness (إنصاف) · law (قانون)",
+   "ant": "injustice (ظلم)"
+  },
+  {
+   "w": "senior",
+   "ipa": "/ˈsiːniər/",
+   "pron": "سينيَر",
+   "pos": "adjective / noun",
+   "ar": "أقدم / كبير",
+   "ex": "She is a senior engineer now.",
+   "ex_ar": "هي بقت مهندسة أقدم دلوقتي.",
+   "use": "senior = أقدم أو أكبر في السن. junior = أصغر.",
+   "ex2": "Senior students help the new ones.",
+   "ex2_ar": "الطلبة الأكبر بيساعدوا الجداد.",
+   "rel": "older (أكبر) · higher (أعلى)",
+   "ant": "junior (أصغر)"
+  },
+  {
+   "w": "chief",
+   "ipa": "/tʃiːf/",
+   "pron": "تشيف",
+   "pos": "adjective / noun",
+   "ar": "رئيسي / رئيس",
+   "ex": "The chief reason is cost.",
+   "ex_ar": "السبب الرئيسي هو التكلفة.",
+   "use": "chief = رئيسي أو رئيس (chief executive).",
+   "ex2": "The chief engineer signed the plan.",
+   "ex2_ar": "كبير المهندسين وقّع الخطة.",
+   "rel": "main (رئيسي) · head (رئيس)",
+   "ant": "minor (ثانوي)"
+  },
+  {
+   "w": "appropriate",
+   "ipa": "/əˈproʊpriət/",
+   "pron": "أپروپريَت",
+   "pos": "adjective",
+   "ar": "مناسب",
+   "ex": "Choose the appropriate form for your level.",
+   "ex_ar": "اختار الاستمارة المناسبة لمستواك.",
+   "use": "appropriate = مناسب. appropriately = بشكل مناسب.",
+   "ex2": "That language is not appropriate here.",
+   "ex2_ar": "الكلام ده مش مناسب هنا.",
+   "rel": "suitable (مناسب) · right (صح)",
+   "ant": "inappropriate (غير مناسب)"
+  },
+  {
+   "w": "availability",
+   "ipa": "/əˌveɪləˈbɪləti/",
+   "pron": "أڤيلَبيلِتي",
+   "pos": "noun",
+   "ar": "توفر",
+   "ex": "Check the availability of the room first.",
+   "ex_ar": "اتأكد من توفر الأوضة الأول.",
+   "use": "availability = توفر. available = متوفر.",
+   "ex2": "The availability of clean water is a problem.",
+   "ex2_ar": "توفر المية النضيفة مشكلة.",
+   "rel": "supply (إمداد) · access (وصول)"
+  },
+  {
+   "w": "enterprise",
+   "ipa": "/ˈentərpraɪz/",
+   "pron": "إنتَرپرایز",
+   "pos": "noun",
+   "ar": "مشروع / منشأة",
+   "ex": "Small enterprises create most jobs.",
+   "ex_ar": "المشروعات الصغيرة بتخلق معظم الوظايف.",
+   "use": "enterprise = مشروع تجاري أو مبادرة.",
+   "ex2": "The enterprise grew in three years.",
+   "ex2_ar": "المشروع كبر في ثلاث سنين.",
+   "rel": "business (تجارة) · company (شركة)"
+  }
+ ],
+ "grammar": {
+  "title": "Participle clauses: Having finished, Built in 1990",
+  "ar": "الجمل الوصفية بالـ ing أو التصريف التالت بتختصر جملة كاملة: Having finished the report, she left. / Built in 1990, the bridge is still strong. / Working in construction, he knows the risks. الفاعل لازم يكون واحد في الجزئين.",
+  "examples": [
+   [
+    "Having checked the requirements, the committee approved the plan.",
+    "بعد ما راجعوا المتطلبات، اللجنة وافقت على الخطة."
+   ],
+   [
+    "Built in 1990, the factory is still in use.",
+    "المصنع اللي اتبنى في 1990 لسه شغال."
+   ],
+   [
+    "Working in industry, she understands distribution well.",
+    "لأنها بتشتغل في الصناعة، هي فاهمة التوزيع كويس."
+   ],
+   [
+    "Not having enough funds, the council delayed construction.",
+    "بسبب نقص الأموال، المجلس أجّل البناء."
+   ],
+   [
+    "The facilities, designed for students, open at eight.",
+    "المرافق، المصممة للطلبة، بتفتح الساعة تمانية."
+   ],
+   [
+    "Having applied for protection, the enterprise waited for a reply.",
+    "بعد ما قدمت طلب الحماية، المنشأة استنت الرد."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Having finished the report, the meeting started.",
+    "Having finished the report, she started the meeting.",
+    "الفاعل لازم يكون واحد."
+   ],
+   [
+    "Built in 1990, it is still strong the bridge.",
+    "Built in 1990, the bridge is still strong.",
+    "الجزء الوصفي قبل الاسم."
+   ],
+   [
+    "Not know the answer, I asked.",
+    "Not knowing the answer, I asked.",
+    "النفي: not + ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Having read the requirements, the committee approved the plan.",
+   "ar": "بعد ما قرت المتطلبات، اللجنة وافقت على الخطة."
+  },
+  {
+   "spk": "B",
+   "text": "Good. The availability of funds was the chief problem.",
+   "ar": "كويس. توفر الأموال كان المشكلة الرئيسية."
+  },
+  {
+   "spk": "A",
+   "text": "Construction starts in May, and distribution follows.",
+   "ar": "البناء بيبدأ في مايو، والتوزيع بعده."
+  },
+  {
+   "spk": "B",
+   "text": "Working in industry, I know how slow that can be.",
+   "ar": "بما إني بشتغل في الصناعة، عارف قد إيه ده ممكن يبقى بطيء."
+  },
+  {
+   "spk": "A",
+   "text": "The facilities need better protection from the heat.",
+   "ar": "المرافق محتاجة حماية أحسن من الحرارة."
+  },
+  {
+   "spk": "B",
+   "text": "The association asked the council for assistance.",
+   "ar": "الجمعية طلبت مساعدة من المجلس."
+  },
+  {
+   "spk": "A",
+   "text": "A senior engineer leads the enterprise now.",
+   "ar": "مهندس أقدم بيقود المنشأة دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "His mission is clear: appropriate conditions and fair justice.",
+   "ar": "مهمته واضحة: ظروف مناسبة وعدالة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ finished the report, she left.",
+   "options": [
+    "Having",
+    "Have",
+    "Had",
+    "Being"
+   ],
+   "answer": 0,
+   "why": "Having + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "___ in 1990, the factory is still in use.",
+   "options": [
+    "Built",
+    "Building",
+    "Build",
+    "To build"
+   ],
+   "answer": 0,
+   "why": "Built = اللي اتبنى."
+  },
+  {
+   "type": "mcq",
+   "q": "___ knowing the answer, I asked.",
+   "options": [
+    "Not",
+    "No",
+    "None",
+    "Never"
+   ],
+   "answer": 0,
+   "why": "Not + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the act of giving out something to many places\"?",
+   "options": [
+    "distribution",
+    "protection",
+    "division",
+    "mission"
+   ],
+   "answer": 0,
+   "why": "distribution = توزيع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chief\" mean?",
+   "options": [
+    "توزيع",
+    "رئيسي / رئيس",
+    "حماية",
+    "عدالة"
+   ],
+   "answer": 1,
+   "why": "chief = رئيسي / رئيس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"committee\" mean?",
+   "options": [
+    "مشروع / منشأة",
+    "لجنة",
+    "مدني",
+    "توفر"
+   ],
+   "answer": 1,
+   "why": "committee = لجنة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"senior\" mean?",
+   "options": [
+    "أقدم / كبير",
+    "قسم / تقسيم",
+    "عدالة",
+    "جمعية / ارتباط"
+   ],
+   "answer": 0,
+   "why": "senior = أقدم / كبير"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ area is outside the city.",
+   "answers": [
+    "industrial"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: industrial"
+  },
+  {
+   "type": "fill",
+   "q": "The school has new sports ___.",
+   "answers": [
+    "facilities"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: facilities"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the books took two days.",
+   "answers": [
+    "distribution"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: distribution"
+  },
+  {
+   "type": "fill",
+   "q": "___ on the bridge starts in May.",
+   "answers": [
+    "Construction"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Construction"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a group that decides things officially\"?",
+   "options": [
+    "committee",
+    "volume",
+    "facilities",
+    "construction"
+   ],
+   "answer": 0,
+   "why": "committee = لجنة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"enterprise\" mean?",
+   "options": [
+    "صناعي",
+    "مشروع / منشأة",
+    "مدني",
+    "توزيع"
+   ],
+   "answer": 1,
+   "why": "enterprise = مشروع / منشأة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"assistance\" mean?",
+   "options": [
+    "مساعدة",
+    "بناء / إنشاء",
+    "حماية",
+    "صناعي"
+   ],
+   "answer": 0,
+   "why": "assistance = مساعدة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"civil\" mean?",
+   "options": [
+    "بناء / إنشاء",
+    "مدني",
+    "جمعية / ارتباط",
+    "مساعدة"
+   ],
+   "answer": 1,
+   "why": "civil = مدني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"requirements\" mean?",
+   "options": [
+    "متطلبات",
+    "مجلس محلي",
+    "قسم / تقسيم",
+    "جمعية / ارتباط"
+   ],
+   "answer": 0,
+   "why": "requirements = متطلبات"
+  }
+ ]
+}
