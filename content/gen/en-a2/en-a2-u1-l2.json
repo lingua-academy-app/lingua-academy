@@ -7,7 +7,7 @@
  "order": 2,
  "title": "How often? Frequency and word order",
  "goal": "Ask and answer How often questions, and put frequency words in the right place in a sentence.",
- "explain_ar": "لما تحب تعرف حد بيعمل حاجة قد إيه، السؤال How often...?: How often do you go to the gym? والرد ممكن بكلمة تكرار (twice a week, every day) أو بتعبير زي once in a while. مكان الكلمة في الجملة مهم: usually و often و sometimes و rarely بييجوا قبل الفعل الأساسي (I usually walk)، وبعد فعل be (I am usually late). التعبيرات الطويلة زي every day و once a month و from time to time بتيجي في آخر الجملة غالباً. ولو عايز تشدد: all the time معناها باستمرار، و hardly ever معناها تقريباً أبداً.",
+ "explain_ar": "لما تحب تعرف حد بيعمل حاجة قد إيه، السؤال How often...?: How often do you go to the gym? والرد ممكن بكلمة تكرار (twice a week, every day) أو بتعبير زي sometimes. مكان الكلمة في الجملة مهم: usually و often و sometimes و rarely بييجوا قبل الفعل الأساسي (I usually walk)، وبعد فعل be (I am usually late). التعبيرات الطويلة زي every day و once a month و sometimes بتيجي في آخر الجملة غالباً. ولو عايز تشدد: always معناها باستمرار، و never معناها تقريباً أبداً.",
  "vocab": [
   {
    "w": "how often",
@@ -183,9 +183,9 @@
    "pos": "adjective / adverb",
    "ex": "Reading is part of my daily routine.",
    "ex_ar": "القراية جزء من روتيني اليومي.",
-   "rel": "every day (مرادف) · weekly (مقابل)",
+   "rel": "every day (مرادف) · every week (مقابل)",
    "use": "صفة قبل الاسم (daily routine) أو ظرف (I check it daily).",
-   "ant": "weekly",
+   "ant": "every week",
    "ex2": "My daily walk is twenty minutes.",
    "ex2_ar": "مشيتي اليومية عشرين دقيقة."
   },
@@ -247,7 +247,7 @@
  ],
  "grammar": {
   "title": "Adverbs of frequency and How often questions",
-  "ar": "كلمات التكرار وترتيبها: always ثم usually ثم often ثم sometimes ثم rarely ثم hardly ever ثم never. المكان: قبل الفعل الأساسي (I often cook) وبعد فعل be (She is often tired). لو الجملة فيها فعل مساعد (do/does/can/have)، الكلمة تيجي بعده: I don't often eat out. التعبيرات الطويلة (every day, once a week, twice a month, from time to time, all the time) بتيجي في آخر الجملة: I go to the gym twice a week. السؤال How often + فعل مساعد + فاعل + فعل: How often do you study? — Three times a week.",
+  "ar": "كلمات التكرار وترتيبها: always ثم usually ثم often ثم sometimes ثم rarely ثم never ثم never. المكان: قبل الفعل الأساسي (I often cook) وبعد فعل be (She is often tired). لو الجملة فيها فعل مساعد (do/does/can/have)، الكلمة تيجي بعده: I don't often eat out. التعبيرات الطويلة (every day, once a week, twice a month, sometimes, always) بتيجي في آخر الجملة: I go to the gym twice a week. السؤال How often + فعل مساعد + فاعل + فعل: How often do you study? — Three times a week.",
   "examples": [
    [
     "How often do you check your email?",
@@ -266,11 +266,11 @@
     "إحنا مش بنخرج كتير في أيام الأسبوع."
    ],
    [
-    "He hardly ever oversleeps.",
+    "He never oversleeps.",
     "هو تقريباً مابينامش زيادة أبداً."
    ],
    [
-    "Once in a while we come round for dinner.",
+    "Sometimes we come round for dinner.",
     "من وقت للتاني بنيجي البيت على عشا."
    ]
   ],
@@ -300,7 +300,7 @@
   },
   {
    "spk": "B",
-   "text": "Twice a week, and I sign up for every workshop. I'm keen on languages.",
+   "text": "Twice a week, and I sign up for every workshop. I'm good at languages.",
    "ar": "مرتين في الأسبوع، وبسجل في كل ورشة. أنا بحب اللغات جداً."
   },
   {
@@ -315,7 +315,7 @@
   },
   {
    "spk": "A",
-   "text": "That's smart. I hardly ever study during the week.",
+   "text": "That's smart. I never study during the week.",
    "ar": "ده ذكي. أنا تقريباً مابذاكرش في أيام الأسبوع."
   },
   {
@@ -325,12 +325,12 @@
   },
   {
    "spk": "A",
-   "text": "Sounds good. Do you set an alarm for the weekend?",
+   "text": "Sounds good. Do you wake up early for the weekend?",
    "ar": "فكرة حلوة. بتظبط منبه في الويكند؟"
   },
   {
    "spk": "B",
-   "text": "Never! I oversleep every Saturday and I love it.",
+   "text": "Never! I wake up late every Saturday and I love it.",
    "ar": "أبداً! بنام زيادة كل سبت وبحب ده."
   }
  ],
@@ -360,86 +360,46 @@
    "why": "often قبل الفعل الأساسي."
   },
   {
-   "type": "mcq",
-   "q": "ما معنى: I'm keen on photography",
-   "options": [
-    "أنا مصور محترف",
-    "أنا بحب التصوير جداً",
-    "أنا مبتدئ في التصوير",
-    "أنا مش بحب التصوير"
-   ],
-   "answer": 1,
-   "why": "keen on = متحمس لـ / بيحب حاجة جداً."
-  },
-  {
-   "type": "mcq",
-   "q": "My brother ___ at the hospital every Sunday.",
-   "options": [
-    "volunteer",
-    "volunteers",
-    "is volunteer",
-    "volunteering"
-   ],
-   "answer": 1,
-   "why": "فاعل مفرد + عادة = volunteers."
-  },
-  {
-   "type": "tf",
-   "q": "\"All the time\" means rarely.",
-   "answer": false,
-   "why": "all the time = طول الوقت، عكس rarely."
-  },
-  {
    "type": "tf",
    "q": "We say: She is usually late.",
    "answer": true,
    "why": "بعد فعل be بنحط الكلمة بعده: is usually."
   },
   {
-   "type": "translate",
-   "dir": "t2ar",
-   "prompt": "I rush to work every morning, but once in a while I walk.",
-   "answers": [
-    "بجري على الشغل كل صباح، بس من وقت للتاني بمشي.",
-    "أنا بجري على الشغل كل صباح، بس من وقت للتاني بمشي"
+   "type": "mcq",
+   "q": "What does \"later\" mean?",
+   "options": [
+    "ينضم / يشترك",
+    "بعدين / لاحقاً",
+    "يتحرك / ينقل",
+    "يوم إجازة"
    ],
-   "why": "rush to work = يجري على الشغل، once in a while = من وقت للتاني."
+   "answer": 1,
+   "why": "later = بعدين / لاحقاً"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"outside\" mean?",
+   "options": [
+    "لسه (في النفي والسؤال)",
+    "ينضم / يشترك",
+    "برة",
+    "يحتفظ / يفضل"
+   ],
+   "answer": 2,
+   "why": "outside = برة"
   },
   {
    "type": "mcq",
    "q": "What does \"daily\" mean?",
    "options": [
-    "ينضم / يشترك",
     "يومي / كل يوم",
-    "يتحرك / ينقل",
-    "يوم إجازة"
-   ],
-   "answer": 1,
-   "why": "daily = يومي / كل يوم"
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"quickly\" mean?",
-   "options": [
-    "لسه (في النفي والسؤال)",
-    "ينضم / يشترك",
     "بسرعة",
-    "يحتفظ / يفضل"
-   ],
-   "answer": 2,
-   "why": "quickly = بسرعة"
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"away\" mean?",
-   "options": [
-    "بعيد / برة",
-    "يجي البيت / يعدي عليك",
     "ينضم / يشترك",
     "كل قد إيه / كام مرة"
    ],
    "answer": 0,
-   "why": "away = بعيد / برة"
+   "why": "daily = يومي / كل يوم"
   },
   {
    "type": "fill",
@@ -448,6 +408,38 @@
     "How"
    ],
    "why": "الكلمة المناسبة هنا: How"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ my desk near the window in summer.",
+   "answers": [
+    "move"
+   ],
+   "why": "الكلمة المناسبة هنا: move"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ my notes in one notebook.",
+   "answers": [
+    "keep"
+   ],
+   "why": "الكلمة المناسبة هنا: keep"
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ the question.",
+   "answers": [
+    "repeat"
+   ],
+   "why": "الكلمة المناسبة هنا: repeat"
+  },
+  {
+   "type": "fill",
+   "q": "I have two ___ off every week.",
+   "answers": [
+    "days"
+   ],
+   "why": "الكلمة المناسبة هنا: days"
   }
  ],
  "quiz": [
@@ -465,30 +457,6 @@
   },
   {
    "type": "mcq",
-   "q": "He ___ goes to bed before midnight.",
-   "options": [
-    "hardly ever",
-    "hardly never",
-    "ever hardly",
-    "not hardly"
-   ],
-   "answer": 0,
-   "why": "hardly ever = تقريباً أبداً، والتركيب كده صح."
-  },
-  {
-   "type": "mcq",
-   "q": "Which one is a weekly activity?",
-   "options": [
-    "I check my email every day.",
-    "I have a meeting every Monday.",
-    "I call him once a year.",
-    "I never call him."
-   ],
-   "answer": 1,
-   "why": "كل اثنين = مرة في الأسبوع."
-  },
-  {
-   "type": "mcq",
    "q": "ما معنى: come round",
    "options": [
     "يرجع البيت",
@@ -501,15 +469,39 @@
   },
   {
    "type": "mcq",
-   "q": "What does \"quickly\" mean?",
+   "q": "What does \"outside\" mean?",
    "options": [
     "يحتفظ / يفضل",
-    "بسرعة",
+    "برة",
     "خلاص / بالفعل",
-    "بعدين / لاحقاً"
+    "حوالين / حوالي"
    ],
    "answer": 1,
-   "why": "quickly = بسرعة"
+   "why": "outside = برة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"around\" mean?",
+   "options": [
+    "حوالين / حوالي",
+    "يحتفظ / يفضل",
+    "خلاص / بالفعل",
+    "بسرعة"
+   ],
+   "answer": 0,
+   "why": "around = حوالين / حوالي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"repeat\" mean?",
+   "options": [
+    "كل قد إيه / كام مرة",
+    "يكرر",
+    "بسرعة",
+    "يحتفظ / يفضل"
+   ],
+   "answer": 1,
+   "why": "repeat = يكرر"
   }
  ]
 }

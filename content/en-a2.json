@@ -8,7 +8,7 @@
   "order": 1,
   "title": "Habits and what is happening now",
   "goal": "Talk about your habits with the present simple and about things happening now with the present continuous, and tell the two apart.",
-  "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, currently. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
+  "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, now. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
   "vocab": [
    {
     "w": "routine",
@@ -244,7 +244,7 @@
   ],
   "grammar": {
    "title": "Present simple vs present continuous",
-   "ar": "المضارع البسيط (I work) للعادة والحقيقة الثابتة: I work in a bank. He works in a bank. المضارع المستمر (I am working) لحاجة بتحصل دلوقتي أو في الفترة دي: I'm working from home this week. التكوين: am/is/are + الفعل + ing. أفعال زي know و like و want و need مابنستخدمهاش مع ing في المعنى ده: مابنقولش I am knowing. كلمات بتدل على البسيط: every day, usually, often, sometimes, never. وكلمات بتدل على المستمر: now, right now, at the moment, this week, nowadays, currently. سؤال مهم: Do you work here? بيسأل عن العادة، و Are you working today? بيسأل عن النهاردة بالذات.",
+   "ar": "المضارع البسيط (I work) للعادة والحقيقة الثابتة: I work in a bank. He works in a bank. المضارع المستمر (I am working) لحاجة بتحصل دلوقتي أو في الفترة دي: I'm working from home this week. التكوين: am/is/are + الفعل + ing. أفعال زي know و like و want و need مابنستخدمهاش مع ing في المعنى ده: مابنقولش I am knowing. كلمات بتدل على البسيط: every day, usually, often, sometimes, never. وكلمات بتدل على المستمر: now, right now, at the moment, this week, today, now. سؤال مهم: Do you work here? بيسأل عن العادة، و Are you working today? بيسأل عن النهاردة بالذات.",
    "examples": [
     [
      "I usually start work at nine.",
@@ -317,7 +317,7 @@
    },
    {
     "spk": "B",
-    "text": "Nice. My colleague studies here too. He hardly ever misses a class.",
+    "text": "Nice. My colleague studies here too. He never misses a class.",
     "ar": "جميل. زميلي في الشغل بيذاكر هنا كمان. تقريباً مابيغيبش أي حصة."
    },
    {
@@ -358,18 +358,6 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: I hardly ever eat fast food",
-    "options": [
-     "باكل أكل سريع كتير",
-     "تقريباً ماباكلش أكل سريع",
-     "باكل أكل سريع أحياناً",
-     "ماباكلش أكل سريع خالص"
-    ],
-    "answer": 1,
-    "why": "hardly ever = تقريباً أبداً، أقوى من rarely."
-   },
-   {
-    "type": "mcq",
     "q": "Which sentence is about a habit?",
     "options": [
      "She's working in Cairo this week.",
@@ -382,61 +370,45 @@
    },
    {
     "type": "tf",
-    "q": "\"Currently\" usually goes with the present continuous.",
-    "answer": true,
-    "why": "currently = حالياً، زي at the moment، فبتاخد ing."
-   },
-   {
-    "type": "tf",
     "q": "We say: I am knowing the answer.",
     "answer": false,
     "why": "know من أفعال الحالة ومابياخدش ing: I know the answer."
-   },
-   {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "He is currently working on a new project.",
-    "answers": [
-     "هو حالياً بيشتغل على مشروع جديد.",
-     "هو حاليا بيشتغل على مشروع جديد"
-    ],
-    "why": "currently + مستمر = حالياً + بيشتغل."
    },
    {
     "type": "mcq",
     "q": "What does \"give up\" mean?",
     "options": [
      "يبطل / يستسلم",
-     "بينما / في الوقت اللي",
-     "أغلب الوقت / غالباً",
-     "لسه / ما زال"
+     "يحافظ على لياقته",
+     "خطة / يخطط",
+     "يتكلم / دردشة"
     ],
     "answer": 0,
     "why": "give up = يبطل / يستسلم"
    },
    {
     "type": "mcq",
-    "q": "What does \"keep fit\" mean?",
+    "q": "What does \"slow\" mean?",
     "options": [
      "روتين / نظام ثابت",
-     "خلال / في وقت",
-     "يحافظ على لياقته",
-     "متعة / ممتع"
+     "أغلب الوقت / غالباً",
+     "بطيء / يهدّي",
+     "عادة"
     ],
     "answer": 2,
-    "why": "keep fit = يحافظ على لياقته"
+    "why": "slow = بطيء / يهدّي"
    },
    {
     "type": "mcq",
-    "q": "What does \"habit\" mean?",
+    "q": "What does \"relax\" mean?",
     "options": [
      "يبدأ يمارس حاجة جديدة",
-     "عادة",
-     "خلال / في وقت",
-     "خطة / يخطط"
+     "يرتاح / يهدي",
+     "أغلب الوقت / غالباً",
+     "لسه / ما زال"
     ],
     "answer": 1,
-    "why": "habit = عادة"
+    "why": "relax = يرتاح / يهدي"
    },
    {
     "type": "fill",
@@ -445,6 +417,30 @@
      "routine"
     ],
     "why": "الكلمة المناسبة هنا: routine"
+   },
+   {
+    "type": "fill",
+    "q": "My favourite ___ is photography.",
+    "answers": [
+     "hobby"
+    ],
+    "why": "الكلمة المناسبة هنا: hobby"
+   },
+   {
+    "type": "fill",
+    "q": "I ___ with music after work.",
+    "answers": [
+     "relax"
+    ],
+    "why": "الكلمة المناسبة هنا: relax"
+   },
+   {
+    "type": "fill",
+    "q": "My ___ for Sunday is simple: rest and read.",
+    "answers": [
+     "plan"
+    ],
+    "why": "الكلمة المناسبة هنا: plan"
    }
   ],
   "quiz": [
@@ -486,30 +482,30 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: Nowadays",
-    "options": [
-     "في الماضي",
-     "في أيامنا دي",
-     "بكرة",
-     "أبداً"
-    ],
-    "answer": 1,
-    "why": "nowadays = في أيامنا دي، بتقارن الحاضر بالماضي."
-   },
-   {
-    "type": "mcq",
     "q": "What does \"take up\" mean?",
     "options": [
-     "أغلب الوقت / غالباً",
+     "خطة / يخطط",
      "يبدأ يمارس حاجة جديدة",
-     "بينما / في الوقت اللي",
-     "خلال / في وقت"
+     "يحافظ على لياقته",
+     "أغلب الوقت / غالباً"
     ],
     "answer": 1,
     "why": "take up = يبدأ يمارس حاجة جديدة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"relax\" mean?",
+    "options": [
+     "خطة / يخطط",
+     "أغلب الوقت / غالباً",
+     "يتكلم / دردشة",
+     "يرتاح / يهدي"
+    ],
+    "answer": 3,
+    "why": "relax = يرتاح / يهدي"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u1-l2",
@@ -520,7 +516,7 @@
   "order": 2,
   "title": "How often? Frequency and word order",
   "goal": "Ask and answer How often questions, and put frequency words in the right place in a sentence.",
-  "explain_ar": "لما تحب تعرف حد بيعمل حاجة قد إيه، السؤال How often...?: How often do you go to the gym? والرد ممكن بكلمة تكرار (twice a week, every day) أو بتعبير زي once in a while. مكان الكلمة في الجملة مهم: usually و often و sometimes و rarely بييجوا قبل الفعل الأساسي (I usually walk)، وبعد فعل be (I am usually late). التعبيرات الطويلة زي every day و once a month و from time to time بتيجي في آخر الجملة غالباً. ولو عايز تشدد: all the time معناها باستمرار، و hardly ever معناها تقريباً أبداً.",
+  "explain_ar": "لما تحب تعرف حد بيعمل حاجة قد إيه، السؤال How often...?: How often do you go to the gym? والرد ممكن بكلمة تكرار (twice a week, every day) أو بتعبير زي sometimes. مكان الكلمة في الجملة مهم: usually و often و sometimes و rarely بييجوا قبل الفعل الأساسي (I usually walk)، وبعد فعل be (I am usually late). التعبيرات الطويلة زي every day و once a month و sometimes بتيجي في آخر الجملة غالباً. ولو عايز تشدد: always معناها باستمرار، و never معناها تقريباً أبداً.",
   "vocab": [
    {
     "w": "how often",
@@ -696,9 +692,9 @@
     "pos": "adjective / adverb",
     "ex": "Reading is part of my daily routine.",
     "ex_ar": "القراية جزء من روتيني اليومي.",
-    "rel": "every day (مرادف) · weekly (مقابل)",
+    "rel": "every day (مرادف) · every week (مقابل)",
     "use": "صفة قبل الاسم (daily routine) أو ظرف (I check it daily).",
-    "ant": "weekly",
+    "ant": "every week",
     "ex2": "My daily walk is twenty minutes.",
     "ex2_ar": "مشيتي اليومية عشرين دقيقة."
    },
@@ -760,7 +756,7 @@
   ],
   "grammar": {
    "title": "Adverbs of frequency and How often questions",
-   "ar": "كلمات التكرار وترتيبها: always ثم usually ثم often ثم sometimes ثم rarely ثم hardly ever ثم never. المكان: قبل الفعل الأساسي (I often cook) وبعد فعل be (She is often tired). لو الجملة فيها فعل مساعد (do/does/can/have)، الكلمة تيجي بعده: I don't often eat out. التعبيرات الطويلة (every day, once a week, twice a month, from time to time, all the time) بتيجي في آخر الجملة: I go to the gym twice a week. السؤال How often + فعل مساعد + فاعل + فعل: How often do you study? — Three times a week.",
+   "ar": "كلمات التكرار وترتيبها: always ثم usually ثم often ثم sometimes ثم rarely ثم never ثم never. المكان: قبل الفعل الأساسي (I often cook) وبعد فعل be (She is often tired). لو الجملة فيها فعل مساعد (do/does/can/have)، الكلمة تيجي بعده: I don't often eat out. التعبيرات الطويلة (every day, once a week, twice a month, sometimes, always) بتيجي في آخر الجملة: I go to the gym twice a week. السؤال How often + فعل مساعد + فاعل + فعل: How often do you study? — Three times a week.",
    "examples": [
     [
      "How often do you check your email?",
@@ -779,11 +775,11 @@
      "إحنا مش بنخرج كتير في أيام الأسبوع."
     ],
     [
-     "He hardly ever oversleeps.",
+     "He never oversleeps.",
      "هو تقريباً مابينامش زيادة أبداً."
     ],
     [
-     "Once in a while we come round for dinner.",
+     "Sometimes we come round for dinner.",
      "من وقت للتاني بنيجي البيت على عشا."
     ]
    ],
@@ -813,7 +809,7 @@
    },
    {
     "spk": "B",
-    "text": "Twice a week, and I sign up for every workshop. I'm keen on languages.",
+    "text": "Twice a week, and I sign up for every workshop. I'm good at languages.",
     "ar": "مرتين في الأسبوع، وبسجل في كل ورشة. أنا بحب اللغات جداً."
    },
    {
@@ -828,7 +824,7 @@
    },
    {
     "spk": "A",
-    "text": "That's smart. I hardly ever study during the week.",
+    "text": "That's smart. I never study during the week.",
     "ar": "ده ذكي. أنا تقريباً مابذاكرش في أيام الأسبوع."
    },
    {
@@ -838,12 +834,12 @@
    },
    {
     "spk": "A",
-    "text": "Sounds good. Do you set an alarm for the weekend?",
+    "text": "Sounds good. Do you wake up early for the weekend?",
     "ar": "فكرة حلوة. بتظبط منبه في الويكند؟"
    },
    {
     "spk": "B",
-    "text": "Never! I oversleep every Saturday and I love it.",
+    "text": "Never! I wake up late every Saturday and I love it.",
     "ar": "أبداً! بنام زيادة كل سبت وبحب ده."
    }
   ],
@@ -873,86 +869,46 @@
     "why": "often قبل الفعل الأساسي."
    },
    {
-    "type": "mcq",
-    "q": "ما معنى: I'm keen on photography",
-    "options": [
-     "أنا مصور محترف",
-     "أنا بحب التصوير جداً",
-     "أنا مبتدئ في التصوير",
-     "أنا مش بحب التصوير"
-    ],
-    "answer": 1,
-    "why": "keen on = متحمس لـ / بيحب حاجة جداً."
-   },
-   {
-    "type": "mcq",
-    "q": "My brother ___ at the hospital every Sunday.",
-    "options": [
-     "volunteer",
-     "volunteers",
-     "is volunteer",
-     "volunteering"
-    ],
-    "answer": 1,
-    "why": "فاعل مفرد + عادة = volunteers."
-   },
-   {
-    "type": "tf",
-    "q": "\"All the time\" means rarely.",
-    "answer": false,
-    "why": "all the time = طول الوقت، عكس rarely."
-   },
-   {
     "type": "tf",
     "q": "We say: She is usually late.",
     "answer": true,
     "why": "بعد فعل be بنحط الكلمة بعده: is usually."
    },
    {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "I rush to work every morning, but once in a while I walk.",
-    "answers": [
-     "بجري على الشغل كل صباح، بس من وقت للتاني بمشي.",
-     "أنا بجري على الشغل كل صباح، بس من وقت للتاني بمشي"
+    "type": "mcq",
+    "q": "What does \"later\" mean?",
+    "options": [
+     "ينضم / يشترك",
+     "بعدين / لاحقاً",
+     "يتحرك / ينقل",
+     "يوم إجازة"
     ],
-    "why": "rush to work = يجري على الشغل، once in a while = من وقت للتاني."
+    "answer": 1,
+    "why": "later = بعدين / لاحقاً"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"outside\" mean?",
+    "options": [
+     "لسه (في النفي والسؤال)",
+     "ينضم / يشترك",
+     "برة",
+     "يحتفظ / يفضل"
+    ],
+    "answer": 2,
+    "why": "outside = برة"
    },
    {
     "type": "mcq",
     "q": "What does \"daily\" mean?",
     "options": [
-     "ينضم / يشترك",
      "يومي / كل يوم",
-     "يتحرك / ينقل",
-     "يوم إجازة"
-    ],
-    "answer": 1,
-    "why": "daily = يومي / كل يوم"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"quickly\" mean?",
-    "options": [
-     "لسه (في النفي والسؤال)",
-     "ينضم / يشترك",
      "بسرعة",
-     "يحتفظ / يفضل"
-    ],
-    "answer": 2,
-    "why": "quickly = بسرعة"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"away\" mean?",
-    "options": [
-     "بعيد / برة",
-     "يجي البيت / يعدي عليك",
      "ينضم / يشترك",
      "كل قد إيه / كام مرة"
     ],
     "answer": 0,
-    "why": "away = بعيد / برة"
+    "why": "daily = يومي / كل يوم"
    },
    {
     "type": "fill",
@@ -961,6 +917,38 @@
      "How"
     ],
     "why": "الكلمة المناسبة هنا: How"
+   },
+   {
+    "type": "fill",
+    "q": "I ___ my desk near the window in summer.",
+    "answers": [
+     "move"
+    ],
+    "why": "الكلمة المناسبة هنا: move"
+   },
+   {
+    "type": "fill",
+    "q": "I ___ my notes in one notebook.",
+    "answers": [
+     "keep"
+    ],
+    "why": "الكلمة المناسبة هنا: keep"
+   },
+   {
+    "type": "fill",
+    "q": "Please ___ the question.",
+    "answers": [
+     "repeat"
+    ],
+    "why": "الكلمة المناسبة هنا: repeat"
+   },
+   {
+    "type": "fill",
+    "q": "I have two ___ off every week.",
+    "answers": [
+     "days"
+    ],
+    "why": "الكلمة المناسبة هنا: days"
    }
   ],
   "quiz": [
@@ -978,30 +966,6 @@
    },
    {
     "type": "mcq",
-    "q": "He ___ goes to bed before midnight.",
-    "options": [
-     "hardly ever",
-     "hardly never",
-     "ever hardly",
-     "not hardly"
-    ],
-    "answer": 0,
-    "why": "hardly ever = تقريباً أبداً، والتركيب كده صح."
-   },
-   {
-    "type": "mcq",
-    "q": "Which one is a weekly activity?",
-    "options": [
-     "I check my email every day.",
-     "I have a meeting every Monday.",
-     "I call him once a year.",
-     "I never call him."
-    ],
-    "answer": 1,
-    "why": "كل اثنين = مرة في الأسبوع."
-   },
-   {
-    "type": "mcq",
     "q": "ما معنى: come round",
     "options": [
      "يرجع البيت",
@@ -1014,18 +978,42 @@
    },
    {
     "type": "mcq",
-    "q": "What does \"quickly\" mean?",
+    "q": "What does \"outside\" mean?",
     "options": [
      "يحتفظ / يفضل",
-     "بسرعة",
+     "برة",
      "خلاص / بالفعل",
-     "بعدين / لاحقاً"
+     "حوالين / حوالي"
     ],
     "answer": 1,
-    "why": "quickly = بسرعة"
+    "why": "outside = برة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"around\" mean?",
+    "options": [
+     "حوالين / حوالي",
+     "يحتفظ / يفضل",
+     "خلاص / بالفعل",
+     "بسرعة"
+    ],
+    "answer": 0,
+    "why": "around = حوالين / حوالي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"repeat\" mean?",
+    "options": [
+     "كل قد إيه / كام مرة",
+     "يكرر",
+     "بسرعة",
+     "يحتفظ / يفضل"
+    ],
+    "answer": 1,
+    "why": "repeat = يكرر"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u1-l3",
@@ -1046,9 +1034,9 @@
     "pos": "noun phrase",
     "ex": "I'm an early bird, so I study at six in the morning.",
     "ex_ar": "أنا بصحى بدري، فبذاكر الساعة ستة الصبح.",
-    "rel": "morning person (مرادف) · night owl (عكس)",
+    "rel": "morning person (مرادف) · work at night (عكس)",
     "use": "تعبير وصفي، والجمع early birds.",
-    "ant": "night owl",
+    "ant": "work at night",
     "ex2": "My father is an early bird; he wakes at five.",
     "ex2_ar": "أبويا بيصحى بدري، بيقوم الخمسة."
    },
@@ -1357,7 +1345,7 @@
    },
    {
     "spk": "B",
-    "text": "I'm trying to keep it up for ten days in a row. After that it's easier.",
+    "text": "I'm trying to keep it up for ten days every day. After that it's easier.",
     "ar": "بحاول أكملها عشرة أيام على التوالي. بعد كده بتبقى أسهل."
    }
   ],
@@ -1434,39 +1422,39 @@
    },
    {
     "type": "mcq",
-    "q": "What does \"carefully\" mean?",
-    "options": [
-     "ضغط / توتر",
-     "بحذر / باهتمام",
-     "عضو",
-     "على الأقل"
-    ],
-    "answer": 1,
-    "why": "carefully = بحذر / باهتمام"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"burn out\" mean?",
-    "options": [
-     "يقضي وقت",
-     "يتنهك من الشغل الزيادة",
-     "بحذر / باهتمام",
-     "بهدوء"
-    ],
-    "answer": 1,
-    "why": "burn out = يتنهك من الشغل الزيادة"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"wait\" mean?",
+    "q": "What does \"diary\" mean?",
     "options": [
      "يستنى",
-     "يكسر عادة",
+     "مفكرة / أجندة",
+     "عضو",
+     "ضغط / توتر"
+    ],
+    "answer": 1,
+    "why": "diary = مفكرة / أجندة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"stay\" mean?",
+    "options": [
+     "يقضي وقت",
+     "يفضل / يقعد",
+     "مفكرة / أجندة",
+     "بحذر / باهتمام"
+    ],
+    "answer": 1,
+    "why": "stay = يفضل / يقعد"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"quietly\" mean?",
+    "options": [
      "بهدوء",
-     "مفكرة / أجندة"
+     "على الأقل",
+     "بحذر / باهتمام",
+     "يرتب / يحل مشكلة"
     ],
     "answer": 0,
-    "why": "wait = يستنى"
+    "why": "quietly = بهدوء"
    },
    {
     "type": "fill",
@@ -1478,18 +1466,6 @@
    }
   ],
   "quiz": [
-   {
-    "type": "mcq",
-    "q": "We ___ a weekly meeting on Sundays, but this week we ___ on Tuesday.",
-    "options": [
-     "have / are meeting",
-     "are having / meet",
-     "have / meet",
-     "are having / are meeting"
-    ],
-    "answer": 0,
-    "why": "العادة بسيط، والاستثناء المستمر."
-   },
    {
     "type": "mcq",
     "q": "I'm an ___ bird, so I study before work.",
@@ -1528,18 +1504,30 @@
    },
    {
     "type": "mcq",
-    "q": "What does \"at least\" mean?",
+    "q": "What does \"stress\" mean?",
     "options": [
-     "على الأقل",
-     "ببطء",
+     "ضغط / توتر",
+     "يكسر عادة",
      "عضو",
-     "جوة"
+     "بصوت عالي"
     ],
     "answer": 0,
+    "why": "stress = ضغط / توتر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"at least\" mean?",
+    "options": [
+     "بحذر / باهتمام",
+     "على الأقل",
+     "شخص بيصحى بدري",
+     "عضو"
+    ],
+    "answer": 1,
     "why": "at least = على الأقل"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u1-test",
@@ -1550,7 +1538,7 @@
   "order": 4,
   "title": "Unit 1 review test: habits, frequency and temporary situations",
   "goal": "Prove you can choose between the present simple and the present continuous, place frequency words correctly, and use the unit's words about habits and free time.",
-  "explain_ar": "ده اختبار الوحدة الأولى. بيراجع تلات حاجات: (1) الفرق بين المضارع البسيط للعادة والمضارع المستمر للحاجة اللي بتحصل دلوقتي أو المؤقتة، (2) مكان كلمات التكرار في الجملة قبل الفعل الأساسي وبعد فعل be، (3) كلمات الوحدة زي habit و commute و keen on و oversleep و flexible. اقرا السؤال للآخر وخد بالك من الفاعل (he/she/it بياخد s في البسيط) ومن الكلمات الدالة زي now و usually و at the moment و these days. لو غلطت في سؤال، ارجع للدرس بتاعه قبل ما تكمل.",
+  "explain_ar": "ده اختبار الوحدة الأولى. بيراجع تلات حاجات: (1) الفرق بين المضارع البسيط للعادة والمضارع المستمر للحاجة اللي بتحصل دلوقتي أو المؤقتة، (2) مكان كلمات التكرار في الجملة قبل الفعل الأساسي وبعد فعل be، (3) كلمات الوحدة زي habit و travel و good at و wake up late و free. اقرا السؤال للآخر وخد بالك من الفاعل (he/she/it بياخد s في البسيط) ومن الكلمات الدالة زي now و usually و at the moment و these days. لو غلطت في سؤال، ارجع للدرس بتاعه قبل ما تكمل.",
   "vocab": [
    {
     "w": "move",
@@ -1665,7 +1653,7 @@
   ],
   "grammar": {
    "title": "Review: present simple, present continuous, frequency",
-   "ar": "مراجعة سريعة: البسيط للعادة (I work, she works)، المستمر للحظة أو الفترة المؤقتة (I'm working this week). كلمات دالة على البسيط: every day, usually, often, sometimes, never. وكلمات دالة على المستمر: now, at the moment, these days, currently, this week. كلمات التكرار قبل الفعل الأساسي وبعد be. أفعال الحالة (know, like, want, need) مابتاخدش ing.",
+   "ar": "مراجعة سريعة: البسيط للعادة (I work, she works)، المستمر للحظة أو الفترة المؤقتة (I'm working this week). كلمات دالة على البسيط: every day, usually, often, sometimes, never. وكلمات دالة على المستمر: now, at the moment, these days, now, this week. كلمات التكرار قبل الفعل الأساسي وبعد be. أفعال الحالة (know, like, want, need) مابتاخدش ing.",
    "examples": [
     [
      "I usually walk, but today I'm taking the bus.",
@@ -1680,7 +1668,7 @@
      "بتشتغل الويكند ده؟"
     ],
     [
-     "He is often busy on weekdays.",
+     "He is often busy during the week.",
      "هو غالباً مشغول في أيام الأسبوع."
     ],
     [
@@ -1723,7 +1711,7 @@
    },
    {
     "spk": "A",
-    "text": "Is the course flexible?",
+    "text": "Is the course free?",
     "ar": "الكورس مرن؟"
    },
    {
@@ -1733,28 +1721,16 @@
    },
    {
     "spk": "A",
-    "text": "I hardly ever study. I oversleep and miss my alarm.",
+    "text": "I never study. I wake up late and miss my alarm.",
     "ar": "أنا تقريباً مابذاكرش. بنام زيادة والمنبه مابيصحصنيش."
    },
    {
     "spk": "B",
-    "text": "Try ten minutes in a row every morning. It's a habit, not a plan.",
+    "text": "Try ten minutes every day every morning. It's a habit, not a plan.",
     "ar": "جرب عشر دقايق ورا بعض كل صباح. دي عادة مش خطة."
    }
   ],
   "exercises": [
-   {
-    "type": "mcq",
-    "q": "My sister ___ to work by train, but this week she ___ by car.",
-    "options": [
-     "commutes / is going",
-     "is commuting / goes",
-     "commutes / goes",
-     "commute / is going"
-    ],
-    "answer": 0,
-    "why": "عادة = commutes، وأسبوع مؤقت = is going."
-   },
    {
     "type": "mcq",
     "q": "He ___ late, so he sets two alarms.",
@@ -1766,18 +1742,6 @@
     ],
     "answer": 1,
     "why": "بعد be بنحط الكلمة بعدها: is never."
-   },
-   {
-    "type": "mcq",
-    "q": "ما معنى: I'm keen on football",
-    "options": [
-     "بلعب كورة محترف",
-     "بحب الكورة جداً",
-     "مش بحب الكورة",
-     "بشاهد الكورة أحياناً"
-    ],
-    "answer": 1,
-    "why": "keen on = متحمس لـ."
    },
    {
     "type": "mcq",
@@ -1805,25 +1769,9 @@
    },
    {
     "type": "tf",
-    "q": "\"Flexible hours\" means the hours can change.",
-    "answer": true,
-    "why": "flexible = مرن، يعني مش ثابتة."
-   },
-   {
-    "type": "tf",
     "q": "We say: I'm wanting a coffee now.",
     "answer": false,
     "why": "want من أفعال الحالة: I want a coffee now."
-   },
-   {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "He hardly ever commutes by car because he is keen on cycling.",
-    "answers": [
-     "هو تقريباً مابيتنقلش بالعربية لأنه بيحب العجلة جداً.",
-     "هو تقريباً مابيركبش العربية للشغل لأنه بيحب العجلة جداً"
-    ],
-    "why": "hardly ever = تقريباً أبداً، keen on = بيحب جداً."
    },
    {
     "type": "mcq",
@@ -1851,48 +1799,36 @@
    },
    {
     "type": "mcq",
-    "q": "Which is the best answer to: How often do you see your cousins?",
-    "options": [
-     "Yes, I do.",
-     "Once in a while, maybe twice a year.",
-     "I saw them yesterday.",
-     "They are my cousins."
-    ],
-    "answer": 1,
-    "why": "السؤال عن التكرار، والرد لازم يقول كام مرة."
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"quickly\" mean?",
+    "q": "What does \"habit\" mean?",
     "options": [
      "لسه (في النفي والسؤال)",
      "يتحسن / يطوّر",
-     "بسرعة",
-     "بينما / في الوقت اللي"
+     "عادة",
+     "بصوت عالي"
     ],
     "answer": 2,
-    "why": "quickly = بسرعة"
+    "why": "habit = عادة"
    },
    {
     "type": "mcq",
-    "q": "What does \"loudly\" mean?",
+    "q": "What does \"sort out\" mean?",
     "options": [
-     "عادة",
+     "بسرعة",
      "يتحرك / ينقل",
-     "بصوت عالي",
+     "يرتب / يحل مشكلة",
      "لسه (في النفي والسؤال)"
     ],
     "answer": 2,
-    "why": "loudly = بصوت عالي"
+    "why": "sort out = يرتب / يحل مشكلة"
    },
    {
     "type": "mcq",
     "q": "What does \"move\" mean?",
     "options": [
      "لسه (في النفي والسؤال)",
-     "عادة",
+     "بسرعة",
      "يتحرك / ينقل",
-     "بسرعة"
+     "عادة"
     ],
     "answer": 2,
     "why": "move = يتحرك / ينقل"
@@ -1904,6 +1840,22 @@
      "move"
     ],
     "why": "الكلمة المناسبة هنا: move"
+   },
+   {
+    "type": "fill",
+    "q": "He ___ finished his tea.",
+    "answers": [
+     "quickly"
+    ],
+    "why": "الكلمة المناسبة هنا: quickly"
+   },
+   {
+    "type": "fill",
+    "q": "I listen to English ___ I walk.",
+    "answers": [
+     "while"
+    ],
+    "why": "الكلمة المناسبة هنا: while"
    },
    {
     "type": "fill",
@@ -1920,6 +1872,38 @@
      "sorted"
     ],
     "why": "الكلمة المناسبة هنا: sorted"
+   },
+   {
+    "type": "fill",
+    "q": "The music was playing ___.",
+    "answers": [
+     "loudly"
+    ],
+    "why": "الكلمة المناسبة هنا: loudly"
+   },
+   {
+    "type": "fill",
+    "q": "I haven't finished ___.",
+    "answers": [
+     "yet"
+    ],
+    "why": "الكلمة المناسبة هنا: yet"
+   },
+   {
+    "type": "order",
+    "words": [
+     "I",
+     "move",
+     "my",
+     "window",
+     "summer",
+     "desk",
+     "near",
+     "in",
+     "the"
+    ],
+    "answer": "I move my desk near the window in summer",
+    "hint": "رتّب الجملة."
    }
   ],
   "quiz": [
@@ -1949,42 +1933,42 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: once in a while",
+    "q": "What does \"while\" mean?",
     "options": [
-     "مرة واحدة بس",
-     "من وقت للتاني",
-     "طول الوقت",
-     "أبداً"
-    ],
-    "answer": 1,
-    "why": "once in a while = من وقت للتاني."
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"move\" mean?",
-    "options": [
-     "بصوت عالي",
-     "عادة",
-     "يتحسن / يطوّر",
-     "يتحرك / ينقل"
-    ],
-    "answer": 3,
-    "why": "move = يتحرك / ينقل"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"habit\" mean?",
-    "options": [
-     "عادة",
+     "بينما / في الوقت اللي",
      "لسه (في النفي والسؤال)",
-     "بصوت عالي",
+     "يرتب / يحل مشكلة",
      "يتحسن / يطوّر"
     ],
     "answer": 0,
-    "why": "habit = عادة"
+    "why": "while = بينما / في الوقت اللي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"improve\" mean?",
+    "options": [
+     "يتحرك / ينقل",
+     "عادة",
+     "يتحسن / يطوّر",
+     "بسرعة"
+    ],
+    "answer": 2,
+    "why": "improve = يتحسن / يطوّر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"quickly\" mean?",
+    "options": [
+     "يرتب / يحل مشكلة",
+     "بسرعة",
+     "عادة",
+     "يتحسن / يطوّر"
+    ],
+    "answer": 1,
+    "why": "quickly = بسرعة"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u2-l1",
@@ -2005,7 +1989,7 @@
     "pos": "noun",
     "ex": "I went to a concert last night and it finished at midnight.",
     "ex_ar": "رحت حفلة موسيقية امبارح بالليل وخلصت نص الليل.",
-    "rel": "show (مرادف قريب) · rehearsal (مختلف)",
+    "rel": "show (مرادف قريب) · practice (مختلف)",
     "use": "go to a concert. مابنقولش attend a concert في الكلام العادي.",
     "ex2": "The concert starts at eight.",
     "ex2_ar": "الحفلة الموسيقية بتبدأ التمانية."
@@ -2175,7 +2159,7 @@
     "ex": "We invited twenty guests to the wedding.",
     "ex_ar": "عزمنا عشرين ضيف على الفرح.",
     "rel": "visitors (مرادف) · hosts (عكس)",
-    "use": "المفرد guest. الضيف اللي بيستقبل host.",
+    "use": "المفرد guest. الضيف اللي بيستقبل have.",
     "ant": "hosts",
     "ex2": "We had eight guests for dinner.",
     "ex2_ar": "كان عندنا تمانية ضيوف على العشا."
@@ -2234,7 +2218,7 @@
      "ذاكرت ساعتين امبارح."
     ],
     [
-     "She stopped the car near the stadium.",
+     "She stopped the car near the park.",
      "وقفت العربية جنب الاستاد."
     ],
     [
@@ -2262,9 +2246,9 @@
      "بعد did الفعل في المصدر."
     ],
     [
-     "We went to a picnic last week.",
-     "We went on a picnic last week.",
-     "التركيب الصح: go on a picnic."
+     "We went to a trip last week.",
+     "We went on a trip last week.",
+     "التركيب الصح: go on a trip."
     ]
    ]
   },
@@ -2276,8 +2260,8 @@
    },
    {
     "spk": "B",
-    "text": "Busy! On Saturday we had a barbecue with twenty guests.",
-    "ar": "مشغول! يوم السبت عملنا شوي وعزمنا عشرين ضيف."
+    "text": "Busy! On Saturday we walked in town and then had lunch with twenty guests.",
+    "ar": "مشغول! يوم السبت مشينا في البلد وبعدين اتغدينا مع عشرين ضيف."
    },
    {
     "spk": "A",
@@ -2296,8 +2280,8 @@
    },
    {
     "spk": "B",
-    "text": "We visited an exhibition in the morning, then watched the match at a café.",
-    "ar": "زرنا معرض الصبح، وبعدين اتفرجنا على الماتش في كافيه."
+    "text": "We saw a painting in a small gallery, then watched the match at a café.",
+    "ar": "شوفنا لوحة في جاليري صغير، وبعدين اتفرجنا على الماتش في كافيه."
    },
    {
     "spk": "A",
@@ -2337,18 +2321,6 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: There was a two-hour delay",
-    "options": [
-     "كان في تأخير ساعتين",
-     "كان في انتظار ساعتين",
-     "كان في خصم ساعتين",
-     "كان في اجتماع ساعتين"
-    ],
-    "answer": 0,
-    "why": "delay = تأخير."
-   },
-   {
-    "type": "mcq",
     "q": "The beach was very ___ , so we couldn't find a place.",
     "options": [
      "crowded",
@@ -2372,46 +2344,36 @@
     "why": "بعد didn't الفعل في المصدر: didn't watch."
    },
    {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "The performance started late because of the traffic.",
-    "answers": [
-     "العرض بدأ متأخر بسبب الزحمة.",
-     "العرض بدأ متأخر عشان الزحمة"
-    ],
-    "why": "started = بدأ، because of = بسبب."
-   },
-   {
     "type": "mcq",
-    "q": "What does \"camping\" mean?",
+    "q": "What does \"sun\" mean?",
     "options": [
      "حركة المرور / زحمة",
-     "مزدحم",
-     "أغنية",
-     "تخييم"
+     "يمشي / مشية",
+     "عصير",
+     "شمس"
     ],
     "answer": 3,
-    "why": "camping = تخييم"
+    "why": "sun = شمس"
    },
    {
     "type": "mcq",
-    "q": "What does \"crowded\" mean?",
+    "q": "What does \"walk\" mean?",
     "options": [
-     "مزدحم",
-     "بحر",
+     "يمشي / مشية",
+     "يرقص / رقصة",
      "حفلة موسيقية",
-     "لوحة مرسومة"
+     "أغنية"
     ],
     "answer": 0,
-    "why": "crowded = مزدحم"
+    "why": "walk = يمشي / مشية"
    },
    {
     "type": "mcq",
     "q": "What does \"festival\" mean?",
     "options": [
-     "عصير",
-     "يمشي / مشية",
+     "مزدحم",
      "بلدة / مدينة صغيرة",
+     "تخييم",
      "مهرجان"
     ],
     "answer": 3,
@@ -2424,6 +2386,22 @@
      "concert"
     ],
     "why": "الكلمة المناسبة هنا: concert"
+   },
+   {
+    "type": "fill",
+    "q": "We watched the ___ at a café.",
+    "answers": [
+     "match"
+    ],
+    "why": "الكلمة المناسبة هنا: match"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ was terrible on Friday evening.",
+    "answers": [
+     "traffic"
+    ],
+    "why": "الكلمة المناسبة هنا: traffic"
    }
   ],
   "quiz": [
@@ -2465,30 +2443,30 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: the seaside",
+    "q": "What does \"song\" mean?",
     "options": [
-     "وسط البلد",
-     "ساحل البحر",
-     "الصحرا",
-     "الجبال"
+     "أغنية",
+     "مهرجان",
+     "يرقص / رقصة",
+     "مزدحم"
     ],
-    "answer": 1,
-    "why": "seaside = ساحل البحر."
+    "answer": 0,
+    "why": "song = أغنية"
    },
    {
     "type": "mcq",
-    "q": "What does \"painting\" mean?",
+    "q": "What does \"guitar\" mean?",
     "options": [
+     "جيتار",
+     "عصير",
      "لوحة مرسومة",
-     "مهرجان",
-     "بحر",
-     "عصير"
+     "فرح / زفاف"
     ],
     "answer": 0,
-    "why": "painting = لوحة مرسومة"
+    "why": "guitar = جيتار"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u2-l2",
@@ -2507,7 +2485,7 @@
     "ar": "يفوّت / يفتقد",
     "pron": "مِس",
     "pos": "verb",
-    "ex": "I missed the last train and slept at a hostel.",
+    "ex": "I missed the last train and slept at a hotel.",
     "ex_ar": "فوّتت آخر قطار ونمت في بيت شباب.",
     "rel": "catch (عكس) · lose (مرادف قريب)",
     "use": "miss the bus (يفوّته) / miss my family (يفتقدهم).",
@@ -2600,7 +2578,7 @@
     "pos": "noun",
     "ex": "We visited a small gallery and bought a painting.",
     "ex_ar": "زرنا جاليري صغير واشترينا لوحة.",
-    "rel": "museum (مرادف قريب) · exhibition (المعرض نفسه)",
+    "rel": "museum (مرادف قريب) · gallery (المعرض نفسه)",
     "use": "art gallery. الجمع galleries.",
     "ex2": "The gallery opens at ten.",
     "ex2_ar": "الجاليري بيفتح العشرة."
@@ -2624,7 +2602,7 @@
     "ar": "قاعة",
     "pron": "هول",
     "pos": "noun",
-    "ex": "The ceremony was in a big hall near the river.",
+    "ex": "The wedding was in a big hall near the river.",
     "ex_ar": "الحفل كان في قاعة كبيرة جنب النهر.",
     "rel": "room (أعم) · open air (عكس)",
     "use": "a concert hall / a dining hall.",
@@ -2650,7 +2628,7 @@
     "ar": "كامل / كله",
     "pron": "هول",
     "pos": "adjective",
-    "ex": "We spent the whole day at the seaside.",
+    "ex": "We spent the whole day at the beach.",
     "ex_ar": "قضينا اليوم كله على ساحل البحر.",
     "rel": "entire (مرادف) · part of (عكس)",
     "use": "the whole day = اليوم كله. متتلخبطش مع hole (فتحة).",
@@ -2726,14 +2704,14 @@
   ],
   "grammar": {
    "title": "Irregular past forms and was / were",
-   "ar": "الأفعال الشاذة بتتحفظ: go→went، see→saw، eat→ate، drink→drank، have→had، take→took، make→made، buy→bought، meet→met، write→wrote، speak→spoke، come→came، get→got، leave→left، tell→told، think→thought، sleep→slept، find→found، give→gave، say→said. فعل be: I was / you were / he,she,it was / we,they were. النفي: wasn't, weren't. وفي: There was a parade. There were a lot of people. السؤال: Was the ceremony long? — No, it wasn't. Where were you last night?",
+   "ar": "الأفعال الشاذة بتتحفظ: go→went، see→saw، eat→ate، drink→drank، have→had، take→took، make→made، buy→bought، meet→met، write→wrote، speak→spoke، come→came، get→got، leave→left، tell→told، think→thought، sleep→slept، find→found، give→gave، say→said. فعل be: I was / you were / he,she,it was / we,they were. النفي: wasn't, weren't. وفي: There was a show. There were a lot of people. السؤال: Was the wedding long? — No, it wasn't. Where were you last night?",
    "examples": [
     [
      "We went to a wedding in Alexandria.",
      "روحنا فرح في إسكندرية."
     ],
     [
-     "There were fireworks after the ceremony.",
+     "There were shows after the wedding.",
      "كان في ألعاب نارية بعد الحفل."
     ],
     [
@@ -2745,7 +2723,7 @@
      "اشتريت لوحة صغيرة من الجاليري."
     ],
     [
-     "We didn't sleep well at the hostel.",
+     "We didn't sleep well at the hotel.",
      "مانمناش كويس في بيت الشباب."
     ],
     [
@@ -2789,28 +2767,28 @@
    },
    {
     "spk": "B",
-    "text": "In a small hostel near the sea. It was cheap and clean.",
-    "ar": "في بيت شباب صغير جنب البحر. كان رخيص ونضيف."
+    "text": "In a small hotel near the sea. It was cheap and clean.",
+    "ar": "في فندق صغير جنب البحر. كان رخيص ونضيف."
    },
    {
     "spk": "A",
-    "text": "Was the ceremony big?",
-    "ar": "الحفل كان كبير؟"
+    "text": "Was the wedding big?",
+    "ar": "الفرح كان كبير؟"
    },
    {
     "spk": "B",
-    "text": "Not really. There were about forty guests, and the hall was lovely.",
-    "ar": "مش أوي. كان في حوالي أربعين ضيف، والقاعة كانت جميلة."
+    "text": "Not really. There were about forty guests, and the music was great.",
+    "ar": "مش أوي. كان في حوالي أربعين ضيف، والموسيقى كانت حلوة."
    },
    {
     "spk": "A",
-    "text": "Did you see the fireworks?",
-    "ar": "شفتوا الألعاب النارية؟"
+    "text": "Did they like your gift?",
+    "ar": "عجبتهم هديتك؟"
    },
    {
     "spk": "B",
-    "text": "Yes! They started after the ceremony and the whole family watched from the beach.",
-    "ar": "أيوه! بدأت بعد الحفل والعيلة كلها اتفرجت من الشاطئ."
+    "text": "Yes! I gave them a card and some flowers, and they both smiled.",
+    "ar": "أيوه! إديتهم كارت وشوية ورد، والاتنين ابتسموا."
    }
   ],
   "exercises": [
@@ -2825,42 +2803,6 @@
     ],
     "answer": 1,
     "why": "go شاذ: الماضي went."
-   },
-   {
-    "type": "mcq",
-    "q": "There ___ a lot of guests at the ceremony.",
-    "options": [
-     "was",
-     "were",
-     "is",
-     "be"
-    ],
-    "answer": 1,
-    "why": "guests جمع + ماضي = were."
-   },
-   {
-    "type": "mcq",
-    "q": "ما معنى: We were delighted",
-    "options": [
-     "كنا متضايقين",
-     "كنا مبسوطين جداً",
-     "كنا متأخرين",
-     "كنا تعبانين"
-    ],
-    "answer": 1,
-    "why": "delighted = مبسوط جداً."
-   },
-   {
-    "type": "mcq",
-    "q": "I ___ my train, so I stayed at a hostel.",
-    "options": [
-     "missed",
-     "miss",
-     "was miss",
-     "missing"
-    ],
-    "answer": 0,
-    "why": "ماضي منتظم: missed."
    },
    {
     "type": "tf",
@@ -2886,23 +2828,23 @@
    },
    {
     "type": "mcq",
-    "q": "What does \"reply\" mean?",
+    "q": "What does \"gallery\" mean?",
     "options": [
-     "قاعة",
-     "يرد / رد",
-     "كامل / كله",
-     "دعوة"
+     "موسيقى",
+     "صالة عرض / جاليري",
+     "شوكولاتة",
+     "يضحك"
     ],
     "answer": 1,
-    "why": "reply = يرد / رد"
+    "why": "gallery = صالة عرض / جاليري"
    },
    {
     "type": "mcq",
     "q": "What does \"miss\" mean?",
     "options": [
-     "يلاحظ",
-     "يبتسم / ابتسامة",
      "كيكة / تورتة",
+     "كامل / كله",
+     "يبتسم / ابتسامة",
      "يفوّت / يفتقد"
     ],
     "answer": 3,
@@ -2910,23 +2852,47 @@
    },
    {
     "type": "mcq",
-    "q": "What does \"chocolate\" mean?",
+    "q": "What does \"wish\" mean?",
     "options": [
+     "يتمنى / أمنية",
      "شوكولاتة",
-     "كامل / كله",
-     "هدية",
-     "زهرة"
+     "دعوة",
+     "هدية"
     ],
     "answer": 0,
-    "why": "chocolate = شوكولاتة"
+    "why": "wish = يتمنى / أمنية"
    },
    {
     "type": "fill",
-    "q": "I ___ the last train and slept at a hostel.",
+    "q": "I ___ the last train and slept at a hotel.",
     "answers": [
      "missed"
     ],
     "why": "الكلمة المناسبة هنا: missed"
+   },
+   {
+    "type": "fill",
+    "q": "I wrote a ___ and put it with the flowers.",
+    "answers": [
+     "card"
+    ],
+    "why": "الكلمة المناسبة هنا: card"
+   },
+   {
+    "type": "fill",
+    "q": "Everybody ___ at his story.",
+    "answers": [
+     "laughed"
+    ],
+    "why": "الكلمة المناسبة هنا: laughed"
+   },
+   {
+    "type": "fill",
+    "q": "There was ___ in the garden all evening.",
+    "answers": [
+     "music"
+    ],
+    "why": "الكلمة المناسبة هنا: music"
    }
   ],
   "quiz": [
@@ -2944,18 +2910,6 @@
    },
    {
     "type": "mcq",
-    "q": "The fireworks ___ amazing.",
-    "options": [
-     "was",
-     "were",
-     "is",
-     "be"
-    ],
-    "answer": 1,
-    "why": "fireworks جمع = were."
-   },
-   {
-    "type": "mcq",
     "q": "Which sentence about the past is correct?",
     "options": [
      "I didn't saw him.",
@@ -2968,30 +2922,42 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: rehearsal",
+    "q": "What does \"notice\" mean?",
     "options": [
-     "عرض",
-     "بروفة",
-     "حفلة",
-     "استراحة"
+     "صالة عرض / جاليري",
+     "يلاحظ",
+     "موسيقى",
+     "دعوة"
     ],
     "answer": 1,
-    "why": "rehearsal = بروفة قبل العرض."
+    "why": "notice = يلاحظ"
    },
    {
     "type": "mcq",
-    "q": "What does \"laugh\" mean?",
+    "q": "What does \"miss\" mean?",
     "options": [
-     "يرد / رد",
-     "يضحك",
-     "قاعة",
-     "هدية"
+     "يبتسم / ابتسامة",
+     "دعوة",
+     "يفوّت / يفتقد",
+     "موسيقى"
     ],
-    "answer": 1,
-    "why": "laugh = يضحك"
+    "answer": 2,
+    "why": "miss = يفوّت / يفتقد"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"hall\" mean?",
+    "options": [
+     "قاعة",
+     "كارت / بطاقة",
+     "يلاحظ",
+     "يتمنى / أمنية"
+    ],
+    "answer": 0,
+    "why": "hall = قاعة"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u2-l3",
@@ -3002,7 +2968,7 @@
   "order": 3,
   "title": "Did you...? Questions and telling the story",
   "goal": "Ask and answer questions about the past, and tell a short story in the right order.",
-  "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي luckily و unfortunately بتحط إحساس للقصة.",
+  "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي happily و unfortunately بتحط إحساس للقصة.",
   "vocab": [
    {
     "w": "describe",
@@ -3023,7 +2989,7 @@
     "ar": "يشتكي",
     "pron": "كُمبلين",
     "pos": "verb",
-    "ex": "We complained about the noise at the hostel.",
+    "ex": "We complained about the noise at the hotel.",
     "ex_ar": "اشتكينا من الضوضاء في بيت الشباب.",
     "rel": "object to (مرادف رسمي) · praise (عكس)",
     "use": "complain about something / complain to someone.",
@@ -3120,9 +3086,9 @@
     "pos": "adverb",
     "ex": "Unfortunately, the gallery was closed.",
     "ex_ar": "للأسف الجاليري كان مقفول.",
-    "rel": "sadly (مرادف) · luckily (عكس)",
+    "rel": "sadly (مرادف) · happily (عكس)",
     "use": "بتيجي في أول الجملة مع فاصلة، أو قبل الفعل.",
-    "ant": "luckily",
+    "ant": "happily",
     "ex2": "Unfortunately, the museum was closed.",
     "ex2_ar": "للأسف المتحف كان مقفول."
    },
@@ -3200,7 +3166,7 @@
     "pos": "adjective",
     "ex": "She was pleased with the gift.",
     "ex_ar": "كانت مبسوطة بالهدية.",
-    "rel": "happy (أعم) · annoyed (عكس في المعنى)",
+    "rel": "happy (أعم) · upset (عكس في المعنى)",
     "use": "pleased = راضي عن حاجة حصلت، وبنقول pleased with.",
     "ex2": "I'm pleased to meet you.",
     "ex2_ar": "أنا مبسوط إني قابلتك."
@@ -3234,7 +3200,7 @@
   ],
   "grammar": {
    "title": "Past simple questions, negatives and story order",
-   "ar": "السؤال: Did + فاعل + فعل مصدر + باقي الجملة؟ Did you enjoy the trip? الرد: Yes, I did. / No, I didn't. وكلمة الاستفهام بتيجي الأول: Where did you go? What did she say? How long did it take? النفي: didn't + مصدر: We didn't stay long. مع be: Was the hotel nice? Were the guests happy? — ومابنقولش Did you were. ترتيب الحكاية: at first / first → then / after that → suddenly → in the end / finally. وكلمات المشاعر بتحكي رأيك: luckily, unfortunately, I was disappointed, she was annoyed.",
+   "ar": "السؤال: Did + فاعل + فعل مصدر + باقي الجملة؟ Did you enjoy the trip? الرد: Yes, I did. / No, I didn't. وكلمة الاستفهام بتيجي الأول: Where did you go? What did she say? How long did it take? النفي: didn't + مصدر: We didn't stay long. مع be: Was the hotel nice? Were the guests happy? — ومابنقولش Did you were. ترتيب الحكاية: at first / first → then / after that → suddenly → in the end / finally. وكلمات المشاعر بتحكي رأيك: happily, unfortunately, I was unhappy, she was upset.",
    "examples": [
     [
      "Did you go to the festival? — Yes, I did.",
@@ -3245,11 +3211,11 @@
      "قعدت فين في إسكندرية؟"
     ],
     [
-     "What did you eat at the barbecue?",
+     "What did you eat at the party?",
      "أكلت إيه في الشوي؟"
     ],
     [
-     "We didn't see the fireworks.",
+     "We didn't see the shows.",
      "ماشفناش الألعاب النارية."
     ],
     [
@@ -3273,8 +3239,8 @@
      "كلمة الاستفهام الأول، وبعدها did + فاعل."
     ],
     [
-     "I didn't liked the hostel.",
-     "I didn't like the hostel.",
+     "I didn't liked the hotel.",
+     "I didn't like the hotel.",
      "بعد didn't الفعل مصدر من غير ed."
     ]
    ]
@@ -3287,8 +3253,8 @@
    },
    {
     "spk": "B",
-    "text": "Not really. At first it was fun, but then everything went wrong.",
-    "ar": "مش أوي. في الأول كان حلو، بس بعدين كل حاجة باظت."
+    "text": "Not really. At first it was fun, but then everything went wrong and everybody was unhappy.",
+    "ar": "مش أوي. في الأول كان حلو، بس بعدين كل حاجة باظت وكل الناس كانت مش مبسوطة."
    },
    {
     "spk": "A",
@@ -3297,8 +3263,8 @@
    },
    {
     "spk": "B",
-    "text": "Unfortunately, our bus was two hours late, and we missed the parade.",
-    "ar": "للأسف الباص اتأخر ساعتين، وفوّتنا الاستعراض."
+    "text": "Unfortunately, our bus was two hours late, and we missed the concert.",
+    "ar": "للأسف الباص اتأخر ساعتين، وفوّتنا الحفلة الموسيقية."
    },
    {
     "spk": "A",
@@ -3307,33 +3273,21 @@
    },
    {
     "spk": "B",
-    "text": "We complained to the company, and they apologized and refused to refund us.",
-    "ar": "اشتكينا للشركة، واعتذروا ورفضوا يرجعوا الفلوس."
+    "text": "We complained to the company, and they said sorry but refused to help.",
+    "ar": "اشتكينا للشركة، وقالوا آسفين بس رفضوا يساعدوا."
    },
    {
     "spk": "A",
-    "text": "That's annoying. Did you see the fireworks at least?",
-    "ar": "ده مضايق. شفتوا الألعاب النارية على الأقل؟"
+    "text": "That's bad. Were you scared?",
+    "ar": "ده وحش. كنتوا خايفين؟"
    },
    {
     "spk": "B",
-    "text": "Luckily, yes. Suddenly the sky was full of light, and afterwards we felt much better.",
-    "ar": "لحسن الحظ أيوه. فجأة السما امتلت نور، وبعد كده حسينا أحسن بكتير."
+    "text": "Happily, no. Suddenly the sky was full of light, and we were pleased with the evening.",
+    "ar": "لحسن الحظ لأ. فجأة السما اتملت نور، وكنا مبسوطين بالليلة."
    }
   ],
   "exercises": [
-   {
-    "type": "mcq",
-    "q": "___ you enjoy the barbecue?",
-    "options": [
-     "Do",
-     "Did",
-     "Were",
-     "Was"
-    ],
-    "answer": 1,
-    "why": "سؤال عن الماضي بفعل عادي = Did."
-   },
    {
     "type": "mcq",
     "q": "Where ___ you stay in Alexandria?",
@@ -3377,20 +3331,14 @@
     "why": "بعد did الفعل مصدر."
    },
    {
-    "type": "tf",
-    "q": "We say: Did you were at the parade?",
-    "answer": false,
-    "why": "مع be مابنستخدمش did: Were you at the parade?"
-   },
-   {
     "type": "translate",
     "dir": "t2ar",
-    "prompt": "He apologized and promised to send the photos.",
+    "prompt": "He said sorry and promised to send the photos.",
     "answers": [
      "اعتذر ووعد يبعت الصور.",
      "هو اعتذر ووعد إنه يبعت الصور"
     ],
-    "why": "apologized = اعتذر، promised = وعد."
+    "why": "said sorry = اعتذر، promised = وعد."
    },
    {
     "type": "mcq",
@@ -3435,21 +3383,25 @@
      "describe"
     ],
     "why": "الكلمة المناسبة هنا: describe"
+   },
+   {
+    "type": "fill",
+    "q": "We ___ about the noise at the hotel.",
+    "answers": [
+     "complained"
+    ],
+    "why": "الكلمة المناسبة هنا: complained"
+   },
+   {
+    "type": "fill",
+    "q": "She ___ that the gallery was free on Fridays.",
+    "answers": [
+     "mentioned"
+    ],
+    "why": "الكلمة المناسبة هنا: mentioned"
    }
   ],
   "quiz": [
-   {
-    "type": "mcq",
-    "q": "___ the ceremony long?",
-    "options": [
-     "Did",
-     "Was",
-     "Were",
-     "Does"
-    ],
-    "answer": 1,
-    "why": "ceremony مفرد + be في الماضي = Was."
-   },
    {
     "type": "mcq",
     "q": "They ___ about the price for twenty minutes.",
@@ -3476,18 +3428,6 @@
    },
    {
     "type": "mcq",
-    "q": "ما معنى: I was disappointed",
-    "options": [
-     "كنت مبسوط",
-     "كنت محبط",
-     "كنت متوتر",
-     "كنت مشغول"
-    ],
-    "answer": 1,
-    "why": "disappointed = محبط / مخيَّب."
-   },
-   {
-    "type": "mcq",
     "q": "What does \"argue\" mean?",
     "options": [
      "يقبل / يوافق",
@@ -3497,9 +3437,33 @@
     ],
     "answer": 3,
     "why": "argue = يتجادل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"pleased\" mean?",
+    "options": [
+     "مبسوط / راضي",
+     "بسعادة",
+     "يشتكي",
+     "يوصف"
+    ],
+    "answer": 0,
+    "why": "pleased = مبسوط / راضي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"unfortunately\" mean?",
+    "options": [
+     "مبسوط / راضي",
+     "خايف",
+     "يزعق / ينادي بصوت عالي",
+     "للأسف"
+    ],
+    "answer": 3,
+    "why": "unfortunately = للأسف"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u2-test",
@@ -3510,7 +3474,7 @@
   "order": 4,
   "title": "Unit 2 review test: the past simple",
   "goal": "Prove you can use regular and irregular past forms, was / were, past questions and negatives, and the unit's words about events and places.",
-  "explain_ar": "اختبار الوحدة التانية بيراجع الماضي: الأفعال المنتظمة بـ ed (visited, stopped, studied)، والأفعال الشاذة (went, bought, had, met)، و was/were، والسؤال بـ Did والنفي بـ didn't + مصدر، وكلمات الوحدة زي barbecue و delay و hostel و fireworks. خد بالك من الفاعل: he/she/it كان بياخد s في المضارع، لكن في الماضي مافيش s خالص: she went مش she wents. واقرا الجملة كلها قبل ما تختار، لأن كلمة زي yesterday أو last night بتحكم على الزمن.",
+  "explain_ar": "اختبار الوحدة التانية بيراجع الماضي: الأفعال المنتظمة بـ ed (visited, stopped, studied)، والأفعال الشاذة (went, bought, had, met)، و was/were، والسؤال بـ Did والنفي بـ didn't + مصدر، وكلمات الوحدة زي party و wait و hotel و shows. خد بالك من الفاعل: he/she/it كان بياخد s في المضارع، لكن في الماضي مافيش s خالص: she went مش she wents. واقرا الجملة كلها قبل ما تختار، لأن كلمة زي yesterday أو last night بتحكم على الزمن.",
   "vocab": [
    {
     "w": "sea",
@@ -3627,19 +3591,19 @@
      "روحنا فرح الأسبوع اللي فات."
     ],
     [
-     "The hall was full and the guests were delighted.",
+     "The hall was full and the guests were pleased.",
      "القاعة كانت مليانة والضيوف كانوا مبسوطين."
     ],
     [
-     "Did you see the fireworks? — Yes, we did.",
+     "Did you see the shows? — Yes, we did.",
      "شفتوا الألعاب النارية؟ — أيوه."
     ],
     [
-     "She didn't like the hostel.",
+     "She didn't like the hotel.",
      "هي ماحبتش بيت الشباب."
     ],
     [
-     "There were a lot of people in the queue.",
+     "There were a lot of people in the line.",
      "كان في ناس كتير في الطابور."
     ],
     [
@@ -3654,8 +3618,8 @@
      "go شاذ: went."
     ],
     [
-     "I didn't saw the parade.",
-     "I didn't see the parade.",
+     "I didn't saw the show.",
+     "I didn't see the show.",
      "بعد didn't الفعل مصدر."
     ],
     [
@@ -3673,8 +3637,8 @@
    },
    {
     "spk": "B",
-    "text": "Yes, I did, but it was a long day. There was a delay of two hours.",
-    "ar": "أيوه، بس كان يوم طويل. كان في تأخير ساعتين."
+    "text": "Yes, I did, but it was a long day. The bus was two hours late.",
+    "ar": "أيوه، بس كان يوم طويل. الباص اتأخر ساعتين."
    },
    {
     "spk": "A",
@@ -3683,81 +3647,21 @@
    },
    {
     "spk": "B",
-    "text": "The traffic was terrible, and we waited in a queue for the bus.",
-    "ar": "الزحمة كانت فظيعة، واستنينا في طابور للباص."
+    "text": "The traffic was terrible, and we waited a long time for the bus.",
+    "ar": "الزحمة كانت فظيعة، واستنينا وقت طويل للباص."
    },
    {
     "spk": "A",
-    "text": "Were the fireworks good?",
-    "ar": "الألعاب النارية كانت حلوة؟"
+    "text": "Was the music good?",
+    "ar": "الموسيقى كانت حلوة؟"
    },
    {
     "spk": "B",
-    "text": "They were amazing, and afterwards we walked by the sea for the whole evening.",
-    "ar": "كانت رائعة، وبعد كده مشينا جنب البحر المسا كلها."
+    "text": "It was amazing, and later we walked by the sea for the whole evening.",
+    "ar": "كانت رائعة، وبعدين مشينا جنب البحر طول الليلة."
    }
   ],
   "exercises": [
-   {
-    "type": "mcq",
-    "q": "We ___ a barbecue in the garden last Friday.",
-    "options": [
-     "have",
-     "had",
-     "has",
-     "having"
-    ],
-    "answer": 1,
-    "why": "last Friday = ماضي، و have شاذ: had."
-   },
-   {
-    "type": "mcq",
-    "q": "The fireworks ___ fantastic.",
-    "options": [
-     "was",
-     "were",
-     "is",
-     "are"
-    ],
-    "answer": 1,
-    "why": "fireworks جمع = were."
-   },
-   {
-    "type": "mcq",
-    "q": "___ you see the parade?",
-    "options": [
-     "Do",
-     "Did",
-     "Were",
-     "Was"
-    ],
-    "answer": 1,
-    "why": "سؤال ماضي بفعل عادي = Did."
-   },
-   {
-    "type": "mcq",
-    "q": "She ___ the hostel because it was noisy.",
-    "options": [
-     "didn't liked",
-     "didn't like",
-     "doesn't liked",
-     "not liked"
-    ],
-    "answer": 1,
-    "why": "didn't + مصدر."
-   },
-   {
-    "type": "mcq",
-    "q": "ما معنى: We were disappointed",
-    "options": [
-     "كنا مبسوطين",
-     "كنا محبطين",
-     "كنا متأخرين",
-     "كنا مزدحمين"
-    ],
-    "answer": 1,
-    "why": "disappointed = محبط."
-   },
    {
     "type": "tf",
     "q": "\"The whole evening\" means all of the evening.",
@@ -3771,82 +3675,40 @@
     "why": "guests جمع: There were a lot of guests."
    },
    {
-    "type": "translate",
-    "dir": "t2ar",
-    "prompt": "The whole family went to the wedding and the guests were delighted.",
-    "answers": [
-     "العيلة كلها راحت الفرح والضيوف كانوا مبسوطين.",
-     "كل العيلة راحت الفرح والضيوف كانوا مبسوطين"
-    ],
-    "why": "whole = كل، delighted = مبسوط جداً."
-   },
-   {
     "type": "mcq",
-    "q": "There ___ a lot of people at the seaside.",
+    "q": "What does \"dance\" mean?",
     "options": [
-     "was",
-     "were",
-     "is",
-     "be"
-    ],
-    "answer": 1,
-    "why": "people جمع = were."
-   },
-   {
-    "type": "mcq",
-    "q": "I ___ the exhibition on Sunday.",
-    "options": [
-     "visit",
-     "visited",
-     "visiting",
-     "visits"
-    ],
-    "answer": 1,
-    "why": "on Sunday + ماضي = visited."
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"unhappy\" mean?",
-    "options": [
-     "يرقص / رقصة",
      "خايف",
-     "مش مبسوط",
-     "يبتسم / ابتسامة"
-    ],
-    "answer": 2,
-    "why": "unhappy = مش مبسوط"
-   },
-   {
-    "type": "mcq",
-    "q": "What does \"scared\" mean?",
-    "options": [
+     "زهرة",
      "يرقص / رقصة",
-     "خايف",
-     "أغنية",
      "مش مبسوط"
     ],
-    "answer": 1,
-    "why": "scared = خايف"
+    "answer": 2,
+    "why": "dance = يرقص / رقصة"
    },
    {
     "type": "mcq",
-    "q": "What does \"sea\" mean?",
+    "q": "What does \"flower\" mean?",
     "options": [
-     "بحر",
+     "خايف",
      "زهرة",
-     "أغنية",
-     "يبتسم / ابتسامة"
+     "كامل / كله",
+     "يرقص / رقصة"
     ],
-    "answer": 0,
-    "why": "sea = بحر"
+    "answer": 1,
+    "why": "flower = زهرة"
    },
    {
-    "type": "fill",
-    "q": "We spent the ___ evening at the concert.",
-    "answers": [
-     "whole"
+    "type": "mcq",
+    "q": "What does \"song\" mean?",
+    "options": [
+     "أغنية",
+     "يبتسم / ابتسامة",
+     "كامل / كله",
+     "مش مبسوط"
     ],
-    "why": "الكلمة المناسبة هنا: whole"
+    "answer": 0,
+    "why": "song = أغنية"
    },
    {
     "type": "fill",
@@ -3855,6 +3717,38 @@
      "sea"
     ],
     "why": "الكلمة المناسبة هنا: sea"
+   },
+   {
+    "type": "fill",
+    "q": "They played my favourite ___ at the party.",
+    "answers": [
+     "song"
+    ],
+    "why": "الكلمة المناسبة هنا: song"
+   },
+   {
+    "type": "fill",
+    "q": "We ___ for two hours at the wedding.",
+    "answers": [
+     "danced"
+    ],
+    "why": "الكلمة المناسبة هنا: danced"
+   },
+   {
+    "type": "fill",
+    "q": "He bought some ___ for his mother.",
+    "answers": [
+     "flowers"
+    ],
+    "why": "الكلمة المناسبة هنا: flowers"
+   },
+   {
+    "type": "fill",
+    "q": "We spent the ___ evening at the concert.",
+    "answers": [
+     "whole"
+    ],
+    "why": "الكلمة المناسبة هنا: whole"
    },
    {
     "type": "fill",
@@ -3871,6 +3765,57 @@
      "scared"
     ],
     "why": "الكلمة المناسبة هنا: scared"
+   },
+   {
+    "type": "fill",
+    "q": "She ___ when she saw the gift.",
+    "answers": [
+     "smiled"
+    ],
+    "why": "الكلمة المناسبة هنا: smiled"
+   },
+   {
+    "type": "order",
+    "words": [
+     "walked",
+     "the",
+     "by",
+     "We",
+     "watched",
+     "and",
+     "boats",
+     "the",
+     "sea"
+    ],
+    "answer": "We walked by the sea and watched the boats",
+    "hint": "رتّب الجملة."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مشينا جانب البحر واتفرجنا على المراكب.",
+    "answers": [
+     "We walked by the sea and watched the boats."
+    ],
+    "why": "الترجمة الصح: We walked by the sea and watched the boats."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شغّلوا أغنيتي المفضلة في الحفلة.",
+    "answers": [
+     "They played my favourite song at the party."
+    ],
+    "why": "الترجمة الصح: They played my favourite song at the party."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "رقصنا ساعتين في الفرح.",
+    "answers": [
+     "We danced for two hours at the wedding."
+    ],
+    "why": "الترجمة الصح: We danced for two hours at the wedding."
    }
   ],
   "quiz": [
@@ -3888,54 +3833,54 @@
    },
    {
     "type": "mcq",
-    "q": "___ the ceremony long?",
-    "options": [
-     "Did",
-     "Was",
-     "Were",
-     "Does"
-    ],
-    "answer": 1,
-    "why": "be في الماضي مع مفرد = Was."
-   },
-   {
-    "type": "mcq",
-    "q": "ما معنى: queue",
-    "options": [
-     "طابور",
-     "تأخير",
-     "تذكرة",
-     "ممر"
-    ],
-    "answer": 0,
-    "why": "queue = طابور."
-   },
-   {
-    "type": "mcq",
     "q": "What does \"dance\" mean?",
     "options": [
-     "يرقص / رقصة",
-     "بحر",
+     "زهرة",
      "خايف",
-     "مش مبسوط"
+     "بحر",
+     "يرقص / رقصة"
     ],
-    "answer": 0,
+    "answer": 3,
     "why": "dance = يرقص / رقصة"
    },
    {
     "type": "mcq",
-    "q": "What does \"scared\" mean?",
+    "q": "What does \"flower\" mean?",
+    "options": [
+     "زهرة",
+     "بحر",
+     "يرقص / رقصة",
+     "كامل / كله"
+    ],
+    "answer": 0,
+    "why": "flower = زهرة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"song\" mean?",
     "options": [
      "أغنية",
-     "خايف",
      "يبتسم / ابتسامة",
-     "بحر"
+     "كامل / كله",
+     "يرقص / رقصة"
     ],
-    "answer": 1,
-    "why": "scared = خايف"
+    "answer": 0,
+    "why": "song = أغنية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"smile\" mean?",
+    "options": [
+     "يبتسم / ابتسامة",
+     "خايف",
+     "أغنية",
+     "كامل / كله"
+    ],
+    "answer": 0,
+    "why": "smile = يبتسم / ابتسامة"
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u3-l1",
@@ -4438,7 +4383,7 @@
     "why": "landmark = معلم سياحي / علامة مميزة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u3-l2",
@@ -4938,7 +4883,7 @@
     "why": "trek = مشية طويلة شاقة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u3-l3",
@@ -5441,7 +5386,7 @@
     "why": "lost property = مكتب المفقودات."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u3-test",
@@ -5883,7 +5828,7 @@
     "why": "departure = مغادرة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u4-l1",
@@ -6380,7 +6325,7 @@
     "why": "voucher = قسيمة شراء أو هدية."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u4-l2",
@@ -6879,7 +6824,7 @@
     "why": "pension = معاش بعد التقاعد."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u4-l3",
@@ -7376,7 +7321,7 @@
     "why": "second-hand = مستعمل."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u4-test",
@@ -7814,7 +7759,7 @@
     "why": "second-hand = مستعمل."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u5-l1",
@@ -8311,7 +8256,7 @@
     "why": "taste = يتذوق، serve = يقدّم."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u5-l2",
@@ -8807,7 +8752,7 @@
     "why": "napkin = منديل سفرة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u5-l3",
@@ -9305,7 +9250,7 @@
     "why": "homemade = معمول في البيت."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u5-test",
@@ -9741,7 +9686,7 @@
     "why": "ingredients = مكونات."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u6-l1",
@@ -10248,7 +10193,7 @@
     "why": "historic = تاريخي."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u6-l2",
@@ -10745,7 +10690,7 @@
     "why": "skyline = أفق المدينة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u6-l3",
@@ -11249,7 +11194,7 @@
     "why": "one-way street = اتجاه واحد."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u6-test",
@@ -11691,7 +11636,7 @@
     "why": "pedestrian crossing = معبر مشاة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u7-l1",
@@ -12191,7 +12136,7 @@
     "why": "sore throat = التهاب في الزور."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u7-l2",
@@ -12691,7 +12636,7 @@
     "why": "plenty of + اسم."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u7-l3",
@@ -13190,7 +13135,7 @@
     "why": "a risk of + حاجة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u7-test",
@@ -13630,7 +13575,7 @@
     "why": "lose weight = يخس."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u8-l1",
@@ -14131,7 +14076,7 @@
     "why": "teamwork = عمل جماعي."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u8-l2",
@@ -14630,7 +14575,7 @@
     "why": "tutor = المدرس المساعد."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u8-l3",
@@ -15133,7 +15078,7 @@
     "why": "earn a living = يكسب عيشه."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u8-test",
@@ -15576,7 +15521,7 @@
     "why": "سنة محددة = ماضي بسيط."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u9-l1",
@@ -16078,7 +16023,7 @@
     "why": "subscription = اشتراك."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u9-l2",
@@ -16578,7 +16523,7 @@
     "why": "followers = متابعين."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u9-l3",
@@ -17077,7 +17022,7 @@
     "why": "GPS = تحديد المواقع."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u9-test",
@@ -17518,7 +17463,7 @@
     "why": "satellite = قمر صناعي."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u10-l1",
@@ -18107,7 +18052,7 @@
     "why": "freezing = برد قارص."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u10-l2",
@@ -18698,7 +18643,7 @@
     "why": "الماضي backed out."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u10-l3",
@@ -19287,7 +19232,7 @@
     "why": "risky = فيه مخاطرة."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u10-test",
@@ -19727,7 +19672,7 @@
     "why": "damage = ضرر."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u11-l1",
@@ -20316,7 +20261,7 @@
     "why": "jealous = غيور."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u11-l2",
@@ -20905,7 +20850,7 @@
     "why": "divorced = مطلق."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u11-l3",
@@ -21495,7 +21440,7 @@
     "why": "shrug = يرفع كتفه."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u11-test",
@@ -21936,7 +21881,7 @@
     "why": "such a + صفة + اسم."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u12-l1",
@@ -22526,7 +22471,7 @@
     "why": "heritage = تراث."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u12-l2",
@@ -23115,7 +23060,7 @@
     "why": "overcrowded = مزدحم أوي."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u12-l3",
@@ -23710,7 +23655,7 @@
     "why": "challenge = تحدي."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  },
  {
   "id": "en-a2-u12-test",
@@ -24153,6 +24098,6 @@
     "why": "a rise in."
    }
   ],
-  "rev": 2026120130
+  "rev": 2026120131
  }
 ]

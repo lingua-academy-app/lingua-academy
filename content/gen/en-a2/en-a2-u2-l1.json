@@ -17,7 +17,7 @@
    "pos": "noun",
    "ex": "I went to a concert last night and it finished at midnight.",
    "ex_ar": "رحت حفلة موسيقية امبارح بالليل وخلصت نص الليل.",
-   "rel": "show (مرادف قريب) · rehearsal (مختلف)",
+   "rel": "show (مرادف قريب) · practice (مختلف)",
    "use": "go to a concert. مابنقولش attend a concert في الكلام العادي.",
    "ex2": "The concert starts at eight.",
    "ex2_ar": "الحفلة الموسيقية بتبدأ التمانية."
@@ -187,7 +187,7 @@
    "ex": "We invited twenty guests to the wedding.",
    "ex_ar": "عزمنا عشرين ضيف على الفرح.",
    "rel": "visitors (مرادف) · hosts (عكس)",
-   "use": "المفرد guest. الضيف اللي بيستقبل host.",
+   "use": "المفرد guest. الضيف اللي بيستقبل have.",
    "ant": "hosts",
    "ex2": "We had eight guests for dinner.",
    "ex2_ar": "كان عندنا تمانية ضيوف على العشا."
@@ -246,7 +246,7 @@
     "ذاكرت ساعتين امبارح."
    ],
    [
-    "She stopped the car near the stadium.",
+    "She stopped the car near the park.",
     "وقفت العربية جنب الاستاد."
    ],
    [
@@ -274,9 +274,9 @@
     "بعد did الفعل في المصدر."
    ],
    [
-    "We went to a picnic last week.",
-    "We went on a picnic last week.",
-    "التركيب الصح: go on a picnic."
+    "We went to a trip last week.",
+    "We went on a trip last week.",
+    "التركيب الصح: go on a trip."
    ]
   ]
  },
@@ -288,8 +288,8 @@
   },
   {
    "spk": "B",
-   "text": "Busy! On Saturday we had a barbecue with twenty guests.",
-   "ar": "مشغول! يوم السبت عملنا شوي وعزمنا عشرين ضيف."
+   "text": "Busy! On Saturday we walked in town and then had lunch with twenty guests.",
+   "ar": "مشغول! يوم السبت مشينا في البلد وبعدين اتغدينا مع عشرين ضيف."
   },
   {
    "spk": "A",
@@ -308,8 +308,8 @@
   },
   {
    "spk": "B",
-   "text": "We visited an exhibition in the morning, then watched the match at a café.",
-   "ar": "زرنا معرض الصبح، وبعدين اتفرجنا على الماتش في كافيه."
+   "text": "We saw a painting in a small gallery, then watched the match at a café.",
+   "ar": "شوفنا لوحة في جاليري صغير، وبعدين اتفرجنا على الماتش في كافيه."
   },
   {
    "spk": "A",
@@ -349,18 +349,6 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: There was a two-hour delay",
-   "options": [
-    "كان في تأخير ساعتين",
-    "كان في انتظار ساعتين",
-    "كان في خصم ساعتين",
-    "كان في اجتماع ساعتين"
-   ],
-   "answer": 0,
-   "why": "delay = تأخير."
-  },
-  {
-   "type": "mcq",
    "q": "The beach was very ___ , so we couldn't find a place.",
    "options": [
     "crowded",
@@ -384,46 +372,36 @@
    "why": "بعد didn't الفعل في المصدر: didn't watch."
   },
   {
-   "type": "translate",
-   "dir": "t2ar",
-   "prompt": "The performance started late because of the traffic.",
-   "answers": [
-    "العرض بدأ متأخر بسبب الزحمة.",
-    "العرض بدأ متأخر عشان الزحمة"
-   ],
-   "why": "started = بدأ، because of = بسبب."
-  },
-  {
    "type": "mcq",
-   "q": "What does \"camping\" mean?",
+   "q": "What does \"sun\" mean?",
    "options": [
     "حركة المرور / زحمة",
-    "مزدحم",
-    "أغنية",
-    "تخييم"
+    "يمشي / مشية",
+    "عصير",
+    "شمس"
    ],
    "answer": 3,
-   "why": "camping = تخييم"
+   "why": "sun = شمس"
   },
   {
    "type": "mcq",
-   "q": "What does \"crowded\" mean?",
+   "q": "What does \"walk\" mean?",
    "options": [
-    "مزدحم",
-    "بحر",
+    "يمشي / مشية",
+    "يرقص / رقصة",
     "حفلة موسيقية",
-    "لوحة مرسومة"
+    "أغنية"
    ],
    "answer": 0,
-   "why": "crowded = مزدحم"
+   "why": "walk = يمشي / مشية"
   },
   {
    "type": "mcq",
    "q": "What does \"festival\" mean?",
    "options": [
-    "عصير",
-    "يمشي / مشية",
+    "مزدحم",
     "بلدة / مدينة صغيرة",
+    "تخييم",
     "مهرجان"
    ],
    "answer": 3,
@@ -436,6 +414,22 @@
     "concert"
    ],
    "why": "الكلمة المناسبة هنا: concert"
+  },
+  {
+   "type": "fill",
+   "q": "We watched the ___ at a café.",
+   "answers": [
+    "match"
+   ],
+   "why": "الكلمة المناسبة هنا: match"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was terrible on Friday evening.",
+   "answers": [
+    "traffic"
+   ],
+   "why": "الكلمة المناسبة هنا: traffic"
   }
  ],
  "quiz": [
@@ -477,27 +471,27 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: the seaside",
+   "q": "What does \"song\" mean?",
    "options": [
-    "وسط البلد",
-    "ساحل البحر",
-    "الصحرا",
-    "الجبال"
+    "أغنية",
+    "مهرجان",
+    "يرقص / رقصة",
+    "مزدحم"
    ],
-   "answer": 1,
-   "why": "seaside = ساحل البحر."
+   "answer": 0,
+   "why": "song = أغنية"
   },
   {
    "type": "mcq",
-   "q": "What does \"painting\" mean?",
+   "q": "What does \"guitar\" mean?",
    "options": [
+    "جيتار",
+    "عصير",
     "لوحة مرسومة",
-    "مهرجان",
-    "بحر",
-    "عصير"
+    "فرح / زفاف"
    ],
    "answer": 0,
-   "why": "painting = لوحة مرسومة"
+   "why": "guitar = جيتار"
   }
  ]
 }

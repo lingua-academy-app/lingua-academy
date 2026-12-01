@@ -7,7 +7,7 @@
  "order": 4,
  "title": "Unit 1 review test: habits, frequency and temporary situations",
  "goal": "Prove you can choose between the present simple and the present continuous, place frequency words correctly, and use the unit's words about habits and free time.",
- "explain_ar": "ده اختبار الوحدة الأولى. بيراجع تلات حاجات: (1) الفرق بين المضارع البسيط للعادة والمضارع المستمر للحاجة اللي بتحصل دلوقتي أو المؤقتة، (2) مكان كلمات التكرار في الجملة قبل الفعل الأساسي وبعد فعل be، (3) كلمات الوحدة زي habit و commute و keen on و oversleep و flexible. اقرا السؤال للآخر وخد بالك من الفاعل (he/she/it بياخد s في البسيط) ومن الكلمات الدالة زي now و usually و at the moment و these days. لو غلطت في سؤال، ارجع للدرس بتاعه قبل ما تكمل.",
+ "explain_ar": "ده اختبار الوحدة الأولى. بيراجع تلات حاجات: (1) الفرق بين المضارع البسيط للعادة والمضارع المستمر للحاجة اللي بتحصل دلوقتي أو المؤقتة، (2) مكان كلمات التكرار في الجملة قبل الفعل الأساسي وبعد فعل be، (3) كلمات الوحدة زي habit و travel و good at و wake up late و free. اقرا السؤال للآخر وخد بالك من الفاعل (he/she/it بياخد s في البسيط) ومن الكلمات الدالة زي now و usually و at the moment و these days. لو غلطت في سؤال، ارجع للدرس بتاعه قبل ما تكمل.",
  "vocab": [
   {
    "w": "move",
@@ -122,7 +122,7 @@
  ],
  "grammar": {
   "title": "Review: present simple, present continuous, frequency",
-  "ar": "مراجعة سريعة: البسيط للعادة (I work, she works)، المستمر للحظة أو الفترة المؤقتة (I'm working this week). كلمات دالة على البسيط: every day, usually, often, sometimes, never. وكلمات دالة على المستمر: now, at the moment, these days, currently, this week. كلمات التكرار قبل الفعل الأساسي وبعد be. أفعال الحالة (know, like, want, need) مابتاخدش ing.",
+  "ar": "مراجعة سريعة: البسيط للعادة (I work, she works)، المستمر للحظة أو الفترة المؤقتة (I'm working this week). كلمات دالة على البسيط: every day, usually, often, sometimes, never. وكلمات دالة على المستمر: now, at the moment, these days, now, this week. كلمات التكرار قبل الفعل الأساسي وبعد be. أفعال الحالة (know, like, want, need) مابتاخدش ing.",
   "examples": [
    [
     "I usually walk, but today I'm taking the bus.",
@@ -137,7 +137,7 @@
     "بتشتغل الويكند ده؟"
    ],
    [
-    "He is often busy on weekdays.",
+    "He is often busy during the week.",
     "هو غالباً مشغول في أيام الأسبوع."
    ],
    [
@@ -180,7 +180,7 @@
   },
   {
    "spk": "A",
-   "text": "Is the course flexible?",
+   "text": "Is the course free?",
    "ar": "الكورس مرن؟"
   },
   {
@@ -190,28 +190,16 @@
   },
   {
    "spk": "A",
-   "text": "I hardly ever study. I oversleep and miss my alarm.",
+   "text": "I never study. I wake up late and miss my alarm.",
    "ar": "أنا تقريباً مابذاكرش. بنام زيادة والمنبه مابيصحصنيش."
   },
   {
    "spk": "B",
-   "text": "Try ten minutes in a row every morning. It's a habit, not a plan.",
+   "text": "Try ten minutes every day every morning. It's a habit, not a plan.",
    "ar": "جرب عشر دقايق ورا بعض كل صباح. دي عادة مش خطة."
   }
  ],
  "exercises": [
-  {
-   "type": "mcq",
-   "q": "My sister ___ to work by train, but this week she ___ by car.",
-   "options": [
-    "commutes / is going",
-    "is commuting / goes",
-    "commutes / goes",
-    "commute / is going"
-   ],
-   "answer": 0,
-   "why": "عادة = commutes، وأسبوع مؤقت = is going."
-  },
   {
    "type": "mcq",
    "q": "He ___ late, so he sets two alarms.",
@@ -223,18 +211,6 @@
    ],
    "answer": 1,
    "why": "بعد be بنحط الكلمة بعدها: is never."
-  },
-  {
-   "type": "mcq",
-   "q": "ما معنى: I'm keen on football",
-   "options": [
-    "بلعب كورة محترف",
-    "بحب الكورة جداً",
-    "مش بحب الكورة",
-    "بشاهد الكورة أحياناً"
-   ],
-   "answer": 1,
-   "why": "keen on = متحمس لـ."
   },
   {
    "type": "mcq",
@@ -262,25 +238,9 @@
   },
   {
    "type": "tf",
-   "q": "\"Flexible hours\" means the hours can change.",
-   "answer": true,
-   "why": "flexible = مرن، يعني مش ثابتة."
-  },
-  {
-   "type": "tf",
    "q": "We say: I'm wanting a coffee now.",
    "answer": false,
    "why": "want من أفعال الحالة: I want a coffee now."
-  },
-  {
-   "type": "translate",
-   "dir": "t2ar",
-   "prompt": "He hardly ever commutes by car because he is keen on cycling.",
-   "answers": [
-    "هو تقريباً مابيتنقلش بالعربية لأنه بيحب العجلة جداً.",
-    "هو تقريباً مابيركبش العربية للشغل لأنه بيحب العجلة جداً"
-   ],
-   "why": "hardly ever = تقريباً أبداً، keen on = بيحب جداً."
   },
   {
    "type": "mcq",
@@ -308,48 +268,36 @@
   },
   {
    "type": "mcq",
-   "q": "Which is the best answer to: How often do you see your cousins?",
-   "options": [
-    "Yes, I do.",
-    "Once in a while, maybe twice a year.",
-    "I saw them yesterday.",
-    "They are my cousins."
-   ],
-   "answer": 1,
-   "why": "السؤال عن التكرار، والرد لازم يقول كام مرة."
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"quickly\" mean?",
+   "q": "What does \"habit\" mean?",
    "options": [
     "لسه (في النفي والسؤال)",
     "يتحسن / يطوّر",
-    "بسرعة",
-    "بينما / في الوقت اللي"
+    "عادة",
+    "بصوت عالي"
    ],
    "answer": 2,
-   "why": "quickly = بسرعة"
+   "why": "habit = عادة"
   },
   {
    "type": "mcq",
-   "q": "What does \"loudly\" mean?",
+   "q": "What does \"sort out\" mean?",
    "options": [
-    "عادة",
+    "بسرعة",
     "يتحرك / ينقل",
-    "بصوت عالي",
+    "يرتب / يحل مشكلة",
     "لسه (في النفي والسؤال)"
    ],
    "answer": 2,
-   "why": "loudly = بصوت عالي"
+   "why": "sort out = يرتب / يحل مشكلة"
   },
   {
    "type": "mcq",
    "q": "What does \"move\" mean?",
    "options": [
     "لسه (في النفي والسؤال)",
-    "عادة",
+    "بسرعة",
     "يتحرك / ينقل",
-    "بسرعة"
+    "عادة"
    ],
    "answer": 2,
    "why": "move = يتحرك / ينقل"
@@ -361,6 +309,22 @@
     "move"
    ],
    "why": "الكلمة المناسبة هنا: move"
+  },
+  {
+   "type": "fill",
+   "q": "He ___ finished his tea.",
+   "answers": [
+    "quickly"
+   ],
+   "why": "الكلمة المناسبة هنا: quickly"
+  },
+  {
+   "type": "fill",
+   "q": "I listen to English ___ I walk.",
+   "answers": [
+    "while"
+   ],
+   "why": "الكلمة المناسبة هنا: while"
   },
   {
    "type": "fill",
@@ -377,6 +341,38 @@
     "sorted"
    ],
    "why": "الكلمة المناسبة هنا: sorted"
+  },
+  {
+   "type": "fill",
+   "q": "The music was playing ___.",
+   "answers": [
+    "loudly"
+   ],
+   "why": "الكلمة المناسبة هنا: loudly"
+  },
+  {
+   "type": "fill",
+   "q": "I haven't finished ___.",
+   "answers": [
+    "yet"
+   ],
+   "why": "الكلمة المناسبة هنا: yet"
+  },
+  {
+   "type": "order",
+   "words": [
+    "I",
+    "move",
+    "my",
+    "window",
+    "summer",
+    "desk",
+    "near",
+    "in",
+    "the"
+   ],
+   "answer": "I move my desk near the window in summer",
+   "hint": "رتّب الجملة."
   }
  ],
  "quiz": [
@@ -406,39 +402,39 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: once in a while",
+   "q": "What does \"while\" mean?",
    "options": [
-    "مرة واحدة بس",
-    "من وقت للتاني",
-    "طول الوقت",
-    "أبداً"
-   ],
-   "answer": 1,
-   "why": "once in a while = من وقت للتاني."
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"move\" mean?",
-   "options": [
-    "بصوت عالي",
-    "عادة",
-    "يتحسن / يطوّر",
-    "يتحرك / ينقل"
-   ],
-   "answer": 3,
-   "why": "move = يتحرك / ينقل"
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"habit\" mean?",
-   "options": [
-    "عادة",
+    "بينما / في الوقت اللي",
     "لسه (في النفي والسؤال)",
-    "بصوت عالي",
+    "يرتب / يحل مشكلة",
     "يتحسن / يطوّر"
    ],
    "answer": 0,
-   "why": "habit = عادة"
+   "why": "while = بينما / في الوقت اللي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"improve\" mean?",
+   "options": [
+    "يتحرك / ينقل",
+    "عادة",
+    "يتحسن / يطوّر",
+    "بسرعة"
+   ],
+   "answer": 2,
+   "why": "improve = يتحسن / يطوّر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quickly\" mean?",
+   "options": [
+    "يرتب / يحل مشكلة",
+    "بسرعة",
+    "عادة",
+    "يتحسن / يطوّر"
+   ],
+   "answer": 1,
+   "why": "quickly = بسرعة"
   }
  ]
 }

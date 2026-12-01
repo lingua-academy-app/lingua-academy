@@ -17,9 +17,9 @@
    "pos": "noun phrase",
    "ex": "I'm an early bird, so I study at six in the morning.",
    "ex_ar": "أنا بصحى بدري، فبذاكر الساعة ستة الصبح.",
-   "rel": "morning person (مرادف) · night owl (عكس)",
+   "rel": "morning person (مرادف) · work at night (عكس)",
    "use": "تعبير وصفي، والجمع early birds.",
-   "ant": "night owl",
+   "ant": "work at night",
    "ex2": "My father is an early bird; he wakes at five.",
    "ex2_ar": "أبويا بيصحى بدري، بيقوم الخمسة."
   },
@@ -328,7 +328,7 @@
   },
   {
    "spk": "B",
-   "text": "I'm trying to keep it up for ten days in a row. After that it's easier.",
+   "text": "I'm trying to keep it up for ten days every day. After that it's easier.",
    "ar": "بحاول أكملها عشرة أيام على التوالي. بعد كده بتبقى أسهل."
   }
  ],
@@ -405,39 +405,39 @@
   },
   {
    "type": "mcq",
-   "q": "What does \"carefully\" mean?",
-   "options": [
-    "ضغط / توتر",
-    "بحذر / باهتمام",
-    "عضو",
-    "على الأقل"
-   ],
-   "answer": 1,
-   "why": "carefully = بحذر / باهتمام"
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"burn out\" mean?",
-   "options": [
-    "يقضي وقت",
-    "يتنهك من الشغل الزيادة",
-    "بحذر / باهتمام",
-    "بهدوء"
-   ],
-   "answer": 1,
-   "why": "burn out = يتنهك من الشغل الزيادة"
-  },
-  {
-   "type": "mcq",
-   "q": "What does \"wait\" mean?",
+   "q": "What does \"diary\" mean?",
    "options": [
     "يستنى",
-    "يكسر عادة",
+    "مفكرة / أجندة",
+    "عضو",
+    "ضغط / توتر"
+   ],
+   "answer": 1,
+   "why": "diary = مفكرة / أجندة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stay\" mean?",
+   "options": [
+    "يقضي وقت",
+    "يفضل / يقعد",
+    "مفكرة / أجندة",
+    "بحذر / باهتمام"
+   ],
+   "answer": 1,
+   "why": "stay = يفضل / يقعد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quietly\" mean?",
+   "options": [
     "بهدوء",
-    "مفكرة / أجندة"
+    "على الأقل",
+    "بحذر / باهتمام",
+    "يرتب / يحل مشكلة"
    ],
    "answer": 0,
-   "why": "wait = يستنى"
+   "why": "quietly = بهدوء"
   },
   {
    "type": "fill",
@@ -449,18 +449,6 @@
   }
  ],
  "quiz": [
-  {
-   "type": "mcq",
-   "q": "We ___ a weekly meeting on Sundays, but this week we ___ on Tuesday.",
-   "options": [
-    "have / are meeting",
-    "are having / meet",
-    "have / meet",
-    "are having / are meeting"
-   ],
-   "answer": 0,
-   "why": "العادة بسيط، والاستثناء المستمر."
-  },
   {
    "type": "mcq",
    "q": "I'm an ___ bird, so I study before work.",
@@ -499,14 +487,26 @@
   },
   {
    "type": "mcq",
-   "q": "What does \"at least\" mean?",
+   "q": "What does \"stress\" mean?",
    "options": [
-    "على الأقل",
-    "ببطء",
+    "ضغط / توتر",
+    "يكسر عادة",
     "عضو",
-    "جوة"
+    "بصوت عالي"
    ],
    "answer": 0,
+   "why": "stress = ضغط / توتر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"at least\" mean?",
+   "options": [
+    "بحذر / باهتمام",
+    "على الأقل",
+    "شخص بيصحى بدري",
+    "عضو"
+   ],
+   "answer": 1,
    "why": "at least = على الأقل"
   }
  ]

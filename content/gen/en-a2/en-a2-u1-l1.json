@@ -7,7 +7,7 @@
  "order": 1,
  "title": "Habits and what is happening now",
  "goal": "Talk about your habits with the present simple and about things happening now with the present continuous, and tell the two apart.",
- "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, currently. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
+ "explain_ar": "في A1 اتعلمت تتكلم عن يومك. في A2 بتفرّق بين حاجتين: الحاجة اللي بتعملها كل يوم (عادة) والحاجة اللي بتحصل دلوقتي. العادة بنقولها بالمضارع البسيط: I work in a shop. وبنحط معاها كلمات زي usually و often و sometimes. الحاجة اللي بتحصل دلوقتي أو الأيام دي بنقولها بـ am/is/are + الفعل + ing: I'm working in a shop this month. وكلماتها: now, at the moment, this week, now. الفرق مش في الفعل بس، الفرق في المعنى: العادة ثابتة، واللي بيحصل دلوقتي مؤقت.",
  "vocab": [
   {
    "w": "routine",
@@ -243,7 +243,7 @@
  ],
  "grammar": {
   "title": "Present simple vs present continuous",
-  "ar": "المضارع البسيط (I work) للعادة والحقيقة الثابتة: I work in a bank. He works in a bank. المضارع المستمر (I am working) لحاجة بتحصل دلوقتي أو في الفترة دي: I'm working from home this week. التكوين: am/is/are + الفعل + ing. أفعال زي know و like و want و need مابنستخدمهاش مع ing في المعنى ده: مابنقولش I am knowing. كلمات بتدل على البسيط: every day, usually, often, sometimes, never. وكلمات بتدل على المستمر: now, right now, at the moment, this week, nowadays, currently. سؤال مهم: Do you work here? بيسأل عن العادة، و Are you working today? بيسأل عن النهاردة بالذات.",
+  "ar": "المضارع البسيط (I work) للعادة والحقيقة الثابتة: I work in a bank. He works in a bank. المضارع المستمر (I am working) لحاجة بتحصل دلوقتي أو في الفترة دي: I'm working from home this week. التكوين: am/is/are + الفعل + ing. أفعال زي know و like و want و need مابنستخدمهاش مع ing في المعنى ده: مابنقولش I am knowing. كلمات بتدل على البسيط: every day, usually, often, sometimes, never. وكلمات بتدل على المستمر: now, right now, at the moment, this week, today, now. سؤال مهم: Do you work here? بيسأل عن العادة، و Are you working today? بيسأل عن النهاردة بالذات.",
   "examples": [
    [
     "I usually start work at nine.",
@@ -316,7 +316,7 @@
   },
   {
    "spk": "B",
-   "text": "Nice. My colleague studies here too. He hardly ever misses a class.",
+   "text": "Nice. My colleague studies here too. He never misses a class.",
    "ar": "جميل. زميلي في الشغل بيذاكر هنا كمان. تقريباً مابيغيبش أي حصة."
   },
   {
@@ -357,18 +357,6 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: I hardly ever eat fast food",
-   "options": [
-    "باكل أكل سريع كتير",
-    "تقريباً ماباكلش أكل سريع",
-    "باكل أكل سريع أحياناً",
-    "ماباكلش أكل سريع خالص"
-   ],
-   "answer": 1,
-   "why": "hardly ever = تقريباً أبداً، أقوى من rarely."
-  },
-  {
-   "type": "mcq",
    "q": "Which sentence is about a habit?",
    "options": [
     "She's working in Cairo this week.",
@@ -381,61 +369,45 @@
   },
   {
    "type": "tf",
-   "q": "\"Currently\" usually goes with the present continuous.",
-   "answer": true,
-   "why": "currently = حالياً، زي at the moment، فبتاخد ing."
-  },
-  {
-   "type": "tf",
    "q": "We say: I am knowing the answer.",
    "answer": false,
    "why": "know من أفعال الحالة ومابياخدش ing: I know the answer."
-  },
-  {
-   "type": "translate",
-   "dir": "t2ar",
-   "prompt": "He is currently working on a new project.",
-   "answers": [
-    "هو حالياً بيشتغل على مشروع جديد.",
-    "هو حاليا بيشتغل على مشروع جديد"
-   ],
-   "why": "currently + مستمر = حالياً + بيشتغل."
   },
   {
    "type": "mcq",
    "q": "What does \"give up\" mean?",
    "options": [
     "يبطل / يستسلم",
-    "بينما / في الوقت اللي",
-    "أغلب الوقت / غالباً",
-    "لسه / ما زال"
+    "يحافظ على لياقته",
+    "خطة / يخطط",
+    "يتكلم / دردشة"
    ],
    "answer": 0,
    "why": "give up = يبطل / يستسلم"
   },
   {
    "type": "mcq",
-   "q": "What does \"keep fit\" mean?",
+   "q": "What does \"slow\" mean?",
    "options": [
     "روتين / نظام ثابت",
-    "خلال / في وقت",
-    "يحافظ على لياقته",
-    "متعة / ممتع"
+    "أغلب الوقت / غالباً",
+    "بطيء / يهدّي",
+    "عادة"
    ],
    "answer": 2,
-   "why": "keep fit = يحافظ على لياقته"
+   "why": "slow = بطيء / يهدّي"
   },
   {
    "type": "mcq",
-   "q": "What does \"habit\" mean?",
+   "q": "What does \"relax\" mean?",
    "options": [
     "يبدأ يمارس حاجة جديدة",
-    "عادة",
-    "خلال / في وقت",
-    "خطة / يخطط"
+    "يرتاح / يهدي",
+    "أغلب الوقت / غالباً",
+    "لسه / ما زال"
    ],
    "answer": 1,
-   "why": "habit = عادة"
+   "why": "relax = يرتاح / يهدي"
   },
   {
    "type": "fill",
@@ -444,6 +416,30 @@
     "routine"
    ],
    "why": "الكلمة المناسبة هنا: routine"
+  },
+  {
+   "type": "fill",
+   "q": "My favourite ___ is photography.",
+   "answers": [
+    "hobby"
+   ],
+   "why": "الكلمة المناسبة هنا: hobby"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ with music after work.",
+   "answers": [
+    "relax"
+   ],
+   "why": "الكلمة المناسبة هنا: relax"
+  },
+  {
+   "type": "fill",
+   "q": "My ___ for Sunday is simple: rest and read.",
+   "answers": [
+    "plan"
+   ],
+   "why": "الكلمة المناسبة هنا: plan"
   }
  ],
  "quiz": [
@@ -485,27 +481,27 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: Nowadays",
-   "options": [
-    "في الماضي",
-    "في أيامنا دي",
-    "بكرة",
-    "أبداً"
-   ],
-   "answer": 1,
-   "why": "nowadays = في أيامنا دي، بتقارن الحاضر بالماضي."
-  },
-  {
-   "type": "mcq",
    "q": "What does \"take up\" mean?",
    "options": [
-    "أغلب الوقت / غالباً",
+    "خطة / يخطط",
     "يبدأ يمارس حاجة جديدة",
-    "بينما / في الوقت اللي",
-    "خلال / في وقت"
+    "يحافظ على لياقته",
+    "أغلب الوقت / غالباً"
    ],
    "answer": 1,
    "why": "take up = يبدأ يمارس حاجة جديدة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"relax\" mean?",
+   "options": [
+    "خطة / يخطط",
+    "أغلب الوقت / غالباً",
+    "يتكلم / دردشة",
+    "يرتاح / يهدي"
+   ],
+   "answer": 3,
+   "why": "relax = يرتاح / يهدي"
   }
  ]
 }

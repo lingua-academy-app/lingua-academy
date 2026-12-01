@@ -7,7 +7,7 @@
  "order": 3,
  "title": "Did you...? Questions and telling the story",
  "goal": "Ask and answer questions about the past, and tell a short story in the right order.",
- "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي luckily و unfortunately بتحط إحساس للقصة.",
+ "explain_ar": "السؤال في الماضي بيبدأ بـ Did: Did you go out on Friday? والرد المختصر: Yes, I did. / No, I didn't. ولو السؤال فيه كلمة استفهام، بتيجي قبل did: Where did you go? What did you eat? Who did you meet? وخد بالك: بعد did الفعل بيرجع للمصدر، مابنزودش ed. مع فعل be مابنستخدمش did: Were you at home? مش Did you were. ولما تحكي قصة، ترتيب الأحداث مهم: بنبدأ بـ at first أو first، وبعدها then أو after that، وبعدين suddenly للحاجة المفاجئة، و finally أو in the end للنهاية. وكلمات زي happily و unfortunately بتحط إحساس للقصة.",
  "vocab": [
   {
    "w": "describe",
@@ -28,7 +28,7 @@
    "ar": "يشتكي",
    "pron": "كُمبلين",
    "pos": "verb",
-   "ex": "We complained about the noise at the hostel.",
+   "ex": "We complained about the noise at the hotel.",
    "ex_ar": "اشتكينا من الضوضاء في بيت الشباب.",
    "rel": "object to (مرادف رسمي) · praise (عكس)",
    "use": "complain about something / complain to someone.",
@@ -125,9 +125,9 @@
    "pos": "adverb",
    "ex": "Unfortunately, the gallery was closed.",
    "ex_ar": "للأسف الجاليري كان مقفول.",
-   "rel": "sadly (مرادف) · luckily (عكس)",
+   "rel": "sadly (مرادف) · happily (عكس)",
    "use": "بتيجي في أول الجملة مع فاصلة، أو قبل الفعل.",
-   "ant": "luckily",
+   "ant": "happily",
    "ex2": "Unfortunately, the museum was closed.",
    "ex2_ar": "للأسف المتحف كان مقفول."
   },
@@ -205,7 +205,7 @@
    "pos": "adjective",
    "ex": "She was pleased with the gift.",
    "ex_ar": "كانت مبسوطة بالهدية.",
-   "rel": "happy (أعم) · annoyed (عكس في المعنى)",
+   "rel": "happy (أعم) · upset (عكس في المعنى)",
    "use": "pleased = راضي عن حاجة حصلت، وبنقول pleased with.",
    "ex2": "I'm pleased to meet you.",
    "ex2_ar": "أنا مبسوط إني قابلتك."
@@ -239,7 +239,7 @@
  ],
  "grammar": {
   "title": "Past simple questions, negatives and story order",
-  "ar": "السؤال: Did + فاعل + فعل مصدر + باقي الجملة؟ Did you enjoy the trip? الرد: Yes, I did. / No, I didn't. وكلمة الاستفهام بتيجي الأول: Where did you go? What did she say? How long did it take? النفي: didn't + مصدر: We didn't stay long. مع be: Was the hotel nice? Were the guests happy? — ومابنقولش Did you were. ترتيب الحكاية: at first / first → then / after that → suddenly → in the end / finally. وكلمات المشاعر بتحكي رأيك: luckily, unfortunately, I was disappointed, she was annoyed.",
+  "ar": "السؤال: Did + فاعل + فعل مصدر + باقي الجملة؟ Did you enjoy the trip? الرد: Yes, I did. / No, I didn't. وكلمة الاستفهام بتيجي الأول: Where did you go? What did she say? How long did it take? النفي: didn't + مصدر: We didn't stay long. مع be: Was the hotel nice? Were the guests happy? — ومابنقولش Did you were. ترتيب الحكاية: at first / first → then / after that → suddenly → in the end / finally. وكلمات المشاعر بتحكي رأيك: happily, unfortunately, I was unhappy, she was upset.",
   "examples": [
    [
     "Did you go to the festival? — Yes, I did.",
@@ -250,11 +250,11 @@
     "قعدت فين في إسكندرية؟"
    ],
    [
-    "What did you eat at the barbecue?",
+    "What did you eat at the party?",
     "أكلت إيه في الشوي؟"
    ],
    [
-    "We didn't see the fireworks.",
+    "We didn't see the shows.",
     "ماشفناش الألعاب النارية."
    ],
    [
@@ -278,8 +278,8 @@
     "كلمة الاستفهام الأول، وبعدها did + فاعل."
    ],
    [
-    "I didn't liked the hostel.",
-    "I didn't like the hostel.",
+    "I didn't liked the hotel.",
+    "I didn't like the hotel.",
     "بعد didn't الفعل مصدر من غير ed."
    ]
   ]
@@ -292,8 +292,8 @@
   },
   {
    "spk": "B",
-   "text": "Not really. At first it was fun, but then everything went wrong.",
-   "ar": "مش أوي. في الأول كان حلو، بس بعدين كل حاجة باظت."
+   "text": "Not really. At first it was fun, but then everything went wrong and everybody was unhappy.",
+   "ar": "مش أوي. في الأول كان حلو، بس بعدين كل حاجة باظت وكل الناس كانت مش مبسوطة."
   },
   {
    "spk": "A",
@@ -302,8 +302,8 @@
   },
   {
    "spk": "B",
-   "text": "Unfortunately, our bus was two hours late, and we missed the parade.",
-   "ar": "للأسف الباص اتأخر ساعتين، وفوّتنا الاستعراض."
+   "text": "Unfortunately, our bus was two hours late, and we missed the concert.",
+   "ar": "للأسف الباص اتأخر ساعتين، وفوّتنا الحفلة الموسيقية."
   },
   {
    "spk": "A",
@@ -312,33 +312,21 @@
   },
   {
    "spk": "B",
-   "text": "We complained to the company, and they apologized and refused to refund us.",
-   "ar": "اشتكينا للشركة، واعتذروا ورفضوا يرجعوا الفلوس."
+   "text": "We complained to the company, and they said sorry but refused to help.",
+   "ar": "اشتكينا للشركة، وقالوا آسفين بس رفضوا يساعدوا."
   },
   {
    "spk": "A",
-   "text": "That's annoying. Did you see the fireworks at least?",
-   "ar": "ده مضايق. شفتوا الألعاب النارية على الأقل؟"
+   "text": "That's bad. Were you scared?",
+   "ar": "ده وحش. كنتوا خايفين؟"
   },
   {
    "spk": "B",
-   "text": "Luckily, yes. Suddenly the sky was full of light, and afterwards we felt much better.",
-   "ar": "لحسن الحظ أيوه. فجأة السما امتلت نور، وبعد كده حسينا أحسن بكتير."
+   "text": "Happily, no. Suddenly the sky was full of light, and we were pleased with the evening.",
+   "ar": "لحسن الحظ لأ. فجأة السما اتملت نور، وكنا مبسوطين بالليلة."
   }
  ],
  "exercises": [
-  {
-   "type": "mcq",
-   "q": "___ you enjoy the barbecue?",
-   "options": [
-    "Do",
-    "Did",
-    "Were",
-    "Was"
-   ],
-   "answer": 1,
-   "why": "سؤال عن الماضي بفعل عادي = Did."
-  },
   {
    "type": "mcq",
    "q": "Where ___ you stay in Alexandria?",
@@ -382,20 +370,14 @@
    "why": "بعد did الفعل مصدر."
   },
   {
-   "type": "tf",
-   "q": "We say: Did you were at the parade?",
-   "answer": false,
-   "why": "مع be مابنستخدمش did: Were you at the parade?"
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
-   "prompt": "He apologized and promised to send the photos.",
+   "prompt": "He said sorry and promised to send the photos.",
    "answers": [
     "اعتذر ووعد يبعت الصور.",
     "هو اعتذر ووعد إنه يبعت الصور"
    ],
-   "why": "apologized = اعتذر، promised = وعد."
+   "why": "said sorry = اعتذر، promised = وعد."
   },
   {
    "type": "mcq",
@@ -440,21 +422,25 @@
     "describe"
    ],
    "why": "الكلمة المناسبة هنا: describe"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ about the noise at the hotel.",
+   "answers": [
+    "complained"
+   ],
+   "why": "الكلمة المناسبة هنا: complained"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ that the gallery was free on Fridays.",
+   "answers": [
+    "mentioned"
+   ],
+   "why": "الكلمة المناسبة هنا: mentioned"
   }
  ],
  "quiz": [
-  {
-   "type": "mcq",
-   "q": "___ the ceremony long?",
-   "options": [
-    "Did",
-    "Was",
-    "Were",
-    "Does"
-   ],
-   "answer": 1,
-   "why": "ceremony مفرد + be في الماضي = Was."
-  },
   {
    "type": "mcq",
    "q": "They ___ about the price for twenty minutes.",
@@ -481,18 +467,6 @@
   },
   {
    "type": "mcq",
-   "q": "ما معنى: I was disappointed",
-   "options": [
-    "كنت مبسوط",
-    "كنت محبط",
-    "كنت متوتر",
-    "كنت مشغول"
-   ],
-   "answer": 1,
-   "why": "disappointed = محبط / مخيَّب."
-  },
-  {
-   "type": "mcq",
    "q": "What does \"argue\" mean?",
    "options": [
     "يقبل / يوافق",
@@ -502,6 +476,30 @@
    ],
    "answer": 3,
    "why": "argue = يتجادل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pleased\" mean?",
+   "options": [
+    "مبسوط / راضي",
+    "بسعادة",
+    "يشتكي",
+    "يوصف"
+   ],
+   "answer": 0,
+   "why": "pleased = مبسوط / راضي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"unfortunately\" mean?",
+   "options": [
+    "مبسوط / راضي",
+    "خايف",
+    "يزعق / ينادي بصوت عالي",
+    "للأسف"
+   ],
+   "answer": 3,
+   "why": "unfortunately = للأسف"
   }
  ]
 }
