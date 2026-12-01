@@ -4916,7 +4916,7 @@
     "why": "requirements = متطلبات"
    }
   ],
-  "rev": 2026120147
+  "rev": 2026120148
  },
  {
   "id": "en-b2-u6-l2",
@@ -5467,6 +5467,975 @@
     "why": "proposed = مقترح / اقترح"
    }
   ],
-  "rev": 2026120147
+  "rev": 2026120148
+ },
+ {
+  "id": "en-b2-u6-l3",
+  "lang": "en",
+  "level": "B2",
+  "unit": 6,
+  "unit_title": "Industry and public life",
+  "order": 3,
+  "title": "Media and documents: cleft sentences",
+  "goal": "Talk about media, publishing and documents, and emphasise information with cleft sentences.",
+  "explain_ar": "الدرس ده عن الإعلام والنشر والمستندات: journalist, coverage, editorial, archive, transcript, copyright, allegation, plagiarism, censorship, bias, manuscript, subscription. وهنتعلم الجملة المشقوقة (cleft sentence) اللي بتخليك تبرز معلومة معينة: It was the journalist who found the manuscript. / What we need is proof that verifies the story. الصيغة دي أساسية في الأخبار والتقارير لأنها بتنقل التركيز لكلمة واحدة. هتلاقي محادثة عن خبر ومصدر مجهول ومخطوطة في الأرشيف، وتمارين على الكلمات والقاعدة.",
+  "vocab": [
+   {
+    "w": "broadcast",
+    "ipa": "/ˈbrɔːdkɑːst/",
+    "pron": "برودكاست",
+    "pos": "verb / noun",
+    "ar": "يبث / بث",
+    "ex": "The match will be broadcast live tonight.",
+    "ex_ar": "الماتش هيتذاع مباشر النهاردة.",
+    "use": "broadcast = يبث أو بث. الماضي برضه broadcast.",
+    "ex2": "The interview was broadcast to millions of viewers.",
+    "ex2_ar": "المقابلة اتذاعت لملايين المشاهدين.",
+    "rel": "transmit (يبث) · air (يعرض)"
+   },
+   {
+    "w": "journalist",
+    "ipa": "/ˈdʒɜːnəlɪst/",
+    "pron": "جُرنَلِست",
+    "pos": "noun",
+    "ar": "صحفي",
+    "ex": "A journalist asked the minister two questions.",
+    "ex_ar": "صحفي سأل الوزير سؤالين.",
+    "use": "journalist = صحفي. journalism = مهنة الصحافة.",
+    "ex2": "She works as a journalist for a daily paper.",
+    "ex2_ar": "هي بتشتغل صحفية في جريدة يومية.",
+    "rel": "reporter (مراسل) · correspondent (مراسل)"
+   },
+   {
+    "w": "coverage",
+    "ipa": "/ˈkʌvərɪdʒ/",
+    "pron": "كَفَرِج",
+    "pos": "noun",
+    "ar": "تغطية",
+    "ex": "The event received wide media coverage.",
+    "ex_ar": "الحدث أخد تغطية إعلامية واسعة.",
+    "use": "coverage = تغطية إعلامية أو مدى التغطية.",
+    "ex2": "Mobile coverage is poor in the village.",
+    "ex2_ar": "تغطية الموبايل ضعيفة في القرية.",
+    "rel": "reporting (تغطية) · attention (اهتمام)"
+   },
+   {
+    "w": "editorial",
+    "ipa": "/ˌedɪˈtɔːriəl/",
+    "pron": "إدِيتوريَل",
+    "pos": "noun / adjective",
+    "ar": "مقال افتتاحي / تحريري",
+    "ex": "The editorial criticised the new law.",
+    "ex_ar": "المقال الافتتاحي انتقد القانون الجديد.",
+    "use": "editorial = مقال افتتاحي، أو حاجة خاصة بتحرير الجريدة.",
+    "ex2": "She joined the editorial team last year.",
+    "ex2_ar": "هي انضمت لفريق التحرير السنة اللي فاتت.",
+    "rel": "article (مقال) · opinion piece (مقال رأي)"
+   },
+   {
+    "w": "archive",
+    "ipa": "/ˈɑːkaɪv/",
+    "pron": "آركايف",
+    "pos": "noun",
+    "ar": "أرشيف",
+    "ex": "The archive keeps newspapers from 1950.",
+    "ex_ar": "الأرشيف بيحفظ جرانين من 1950.",
+    "use": "archive = أرشيف، مكان أو مجموعة الوثائق القديمة.",
+    "ex2": "The photos are stored in the online archive.",
+    "ex2_ar": "الصور محفوظة في الأرشيف الإلكتروني.",
+    "rel": "records (سجلات) · collection (مجموعة)"
+   },
+   {
+    "w": "transcript",
+    "ipa": "/ˈtrænskrɪpt/",
+    "pron": "ترانسكريبت",
+    "pos": "noun",
+    "ar": "نص مكتوب / كشف درجات",
+    "ex": "The transcript of the interview is twenty pages.",
+    "ex_ar": "نص المقابلة عشرين صفحة.",
+    "use": "transcript = النص المكتوب لكلام أو تسجيل، أو كشف الدرجات.",
+    "ex2": "You can request your transcript from the university.",
+    "ex2_ar": "تقدر تطلب كشف درجاتك من الجامعة.",
+    "rel": "record (سجل) · text (نص)"
+   },
+   {
+    "w": "correspondence",
+    "ipa": "/ˌkɒrəˈspɒndəns/",
+    "pron": "كُورِسبُوندَنس",
+    "pos": "noun",
+    "ar": "مراسلات",
+    "ex": "All correspondence with the office is kept on file.",
+    "ex_ar": "كل المراسلات مع المكتب محفوظة في الملف.",
+    "use": "correspondence = مراسلات مكتوبة. correspondent = مراسل.",
+    "ex2": "There was no correspondence between the two dates.",
+    "ex2_ar": "مفيش مراسلات بين التاريخين.",
+    "rel": "letters (خطابات) · messages (رسائل)"
+   },
+   {
+    "w": "circulate",
+    "ipa": "/ˈsɜːkjəleɪt/",
+    "pron": "سِركيُوليت",
+    "pos": "verb",
+    "ar": "يتداول / يوزّع",
+    "ex": "The report was circulated to all staff.",
+    "ex_ar": "التقرير اتوزّع على كل الموظفين.",
+    "use": "circulate = يوزّع على مجموعة، أو يدور.",
+    "ex2": "Rumours circulate quickly on social media.",
+    "ex2_ar": "الشائعات بتنتشر بسرعة على السوشيال ميديا.",
+    "rel": "distribute (يوزع) · spread (ينتشر)"
+   },
+   {
+    "w": "disclose",
+    "ipa": "/dɪsˈkləʊz/",
+    "pron": "دِيسكلوز",
+    "pos": "verb",
+    "ar": "يفصح عن",
+    "ex": "The company refused to disclose the final price.",
+    "ex_ar": "الشركة رفضت تفصح عن السعر النهائي.",
+    "use": "disclose = يفصح عن معلومة كانت مخفية.",
+    "ex2": "He disclosed that he had applied for the job.",
+    "ex2_ar": "هو أفصح إنه قدم على الوظيفة.",
+    "rel": "reveal (يكشف) · admit (يعترف)",
+    "ant": "hide (يخفي)"
+   },
+   {
+    "w": "verify",
+    "ipa": "/ˈverɪfaɪ/",
+    "pron": "فيرِفاي",
+    "pos": "verb",
+    "ar": "يتحقق من",
+    "ex": "We must verify the numbers before we publish.",
+    "ex_ar": "لازم نتحقق من الأرقام قبل ما ننشر.",
+    "use": "verify = يتأكد من صحة حاجة. verification = تحقق.",
+    "ex2": "The office will verify your documents by phone.",
+    "ex2_ar": "المكتب هيتحقق من ورقك بالتليفون.",
+    "rel": "confirm (يؤكد) · check (يتأكد)"
+   },
+   {
+    "w": "bulletin",
+    "ipa": "/ˈbʊlətɪn/",
+    "pron": "بُولِتِن",
+    "pos": "noun",
+    "ar": "نشرة إخبارية",
+    "ex": "A news bulletin is broadcast every hour.",
+    "ex_ar": "في نشرة أخبار بتتذاع كل ساعة.",
+    "use": "bulletin = نشرة قصيرة أو إعلان داخلي.",
+    "ex2": "The school posts a weekly bulletin online.",
+    "ex2_ar": "المدرسة بتنشر نشرة أسبوعية على النت.",
+    "rel": "update (تحديث) · notice (إشعار)"
+   },
+   {
+    "w": "copyright",
+    "ipa": "/ˈkɒpiraɪt/",
+    "pron": "كُوبيرَايت",
+    "pos": "noun",
+    "ar": "حقوق النشر",
+    "ex": "The photos are protected by copyright.",
+    "ex_ar": "الصور محمية بحقوق النشر.",
+    "use": "copyright = حقوق النشر. copyright © = حقوق محفوظة.",
+    "ex2": "They bought the copyright to the song.",
+    "ex2_ar": "اشتروا حقوق نشر الأغنية.",
+    "rel": "ownership (ملكية) · rights (حقوق)"
+   },
+   {
+    "w": "anonymous",
+    "ipa": "/əˈnɒnɪməs/",
+    "pron": "أنُونِمَس",
+    "pos": "adjective",
+    "ar": "مجهول الاسم",
+    "ex": "The letter was signed by an anonymous reader.",
+    "ex_ar": "الخطاب كان موقّع من قارئ مجهول.",
+    "use": "anonymous = مجهول الاسم. anonymity = إنك تفضل مجهول.",
+    "ex2": "She received an anonymous message.",
+    "ex2_ar": "هي استلمت رسالة من مجهول.",
+    "rel": "unnamed (غير مسمى) · unknown (غير معروف)",
+    "ant": "named (مسمى)"
+   },
+   {
+    "w": "allegation",
+    "ipa": "/ˌæləˈɡeɪʃn/",
+    "pron": "ألِيجيشَن",
+    "pos": "noun",
+    "ar": "ادعاء / اتهام غير مثبت",
+    "ex": "The paper printed an allegation without proof.",
+    "ex_ar": "الجريدة نشرت ادعاء من غير دليل.",
+    "use": "allegation = اتهام لسه مش مثبت. allege = يدّعي.",
+    "ex2": "He denied every allegation against him.",
+    "ex2_ar": "هو أنكر كل اتهام ضده.",
+    "rel": "claim (ادعاء) · accusation (اتهام)"
+   },
+   {
+    "w": "plagiarism",
+    "ipa": "/ˈpleɪdʒərɪzəm/",
+    "pron": "بليجَرِيزَم",
+    "pos": "noun",
+    "ar": "انتحال / سرقة كلام",
+    "ex": "The student was punished for plagiarism.",
+    "ex_ar": "الطالب اتعاقب بسبب الانتحال.",
+    "use": "plagiarism = إنك تنسب كلام حد لنفسك. الفعل plagiarise.",
+    "ex2": "Plagiarism is taken very seriously at universities.",
+    "ex2_ar": "الانتحال بيتاخد بجدية كبيرة في الجامعات.",
+    "rel": "copying (نسخ) · cheating (غش)",
+    "ant": "originality (أصالة)"
+   },
+   {
+    "w": "censorship",
+    "ipa": "/ˈsensəʃɪp/",
+    "pron": "سنسَرشِيب",
+    "pos": "noun",
+    "ar": "رقابة",
+    "ex": "The film was banned because of censorship rules.",
+    "ex_ar": "الفيلم اتمنع بسبب قواعد الرقابة.",
+    "use": "censorship = رقابة على المحتوى. censor = يرقّب.",
+    "ex2": "Journalists protested against censorship.",
+    "ex2_ar": "الصحفيين احتجوا على الرقابة.",
+    "rel": "control (تحكم) · restriction (تقييد)",
+    "ant": "freedom (حرية)"
+   },
+   {
+    "w": "columnist",
+    "ipa": "/ˈkɒləmnɪst/",
+    "pron": "كُولَمنِست",
+    "pos": "noun",
+    "ar": "كاتب عمود",
+    "ex": "The columnist writes about city life every Friday.",
+    "ex_ar": "كاتب العمود بيكتب عن حياة المدينة كل جمعة.",
+    "use": "columnist = كاتب عمود رأي في جريدة. column = عمود.",
+    "ex2": "She became a famous columnist at thirty.",
+    "ex2_ar": "هي بقت كاتبة عمود مشهورة عند التلاتين.",
+    "rel": "writer (كاتب) · journalist (صحفي)"
+   },
+   {
+    "w": "bias",
+    "ipa": "/ˈbaɪəs/",
+    "pron": "بَايَس",
+    "pos": "noun",
+    "ar": "تحيّز",
+    "ex": "The report shows a clear bias against small shops.",
+    "ex_ar": "التقرير بيوضح تحيّز واضح ضد المحلات الصغيرة.",
+    "use": "bias = تحيّز لمصلحة طرف. biased = متحيّز.",
+    "ex2": "Good journalists try to avoid bias.",
+    "ex2_ar": "الصحفيين الشاطرين بيحاولوا يتجنبوا التحيّز.",
+    "rel": "prejudice (تحامل) · unfairness (عدم إنصاف)",
+    "ant": "fairness (إنصاف)"
+   },
+   {
+    "w": "manuscript",
+    "ipa": "/ˈmænjuskrɪpt/",
+    "pron": "مَانيُوسكريبت",
+    "pos": "noun",
+    "ar": "مخطوطة / نص الكتاب",
+    "ex": "The manuscript arrived at the office by post.",
+    "ex_ar": "المخطوطة وصلت المكتب بالبريد.",
+    "use": "manuscript = النص الأصلي للكتاب قبل الطباعة.",
+    "ex2": "She finished the manuscript after two years.",
+    "ex2_ar": "هي خلصت المخطوطة بعد سنتين.",
+    "rel": "draft (مسودة) · text (نص)"
+   },
+   {
+    "w": "subscription",
+    "ipa": "/səbˈskrɪpʃn/",
+    "pron": "سَبسكريبتشَن",
+    "pos": "noun",
+    "ar": "اشتراك",
+    "ex": "The newspaper subscription costs ten pounds a month.",
+    "ex_ar": "اشتراك الجريدة بعشرة جنيه في الشهر.",
+    "use": "subscription = اشتراك. subscribe = يشترك.",
+    "ex2": "I cancelled my subscription last week.",
+    "ex2_ar": "أنا لغيت اشتراكي الأسبوع اللي فات.",
+    "rel": "membership (عضوية) · payment (دفع)"
+   }
+  ],
+  "grammar": {
+   "title": "Cleft sentences: It was X that..., What I need is...",
+   "ar": "الجملة المشقوقة (cleft sentence) بنقسمها جزئين عشان نأكد على حاجة معينة. الصيغة الأولى: It was + الكلمة المهمة + that/who + باقي الجملة. مثال: It was the editor who approved the headline. الصيغة التانية: What + جملة + is/was + الكلمة المهمة. مثال: What we need is a clear statement. الصيغة دي بتستخدمها كتير في الإعلام والمقالات والتقارير لما تحب تبرز معلومة معينة بدل ما تقولها في جملة عادية.",
+   "examples": [
+    [
+     "It was the journalist who found the manuscript.",
+     "الصحفي هو اللي لقى المخطوطة."
+    ],
+    [
+     "It was in the archive that we found the old photos.",
+     "في الأرشيف إحنا لقينا الصور القديمة."
+    ],
+    [
+     "What the public wants is the whole story.",
+     "اللي الجمهور عايزه هو القصة كاملة."
+    ],
+    [
+     "What the report discloses is a serious problem.",
+     "اللي التقرير بيفصح عنه مشكلة خطيرة."
+    ],
+    [
+     "It was not the price that worried them, but the delay.",
+     "مش السعر اللي كان قلقهم، لكن التأخير."
+    ],
+    [
+     "What we must verify is the source of the story.",
+     "اللي لازم نتحقق منه هو مصدر الخبر."
+    ]
+   ],
+   "mistakes": [
+    [
+     "It was the editor which approved it.",
+     "It was the editor who approved it.",
+     "للعاقل بنقول who مش which."
+    ],
+    [
+     "What we need a clear statement.",
+     "What we need is a clear statement.",
+     "لازم فعل is/was في النص."
+    ],
+    [
+     "It was the document who was lost.",
+     "It was the document that was lost.",
+     "لغير العاقل بنقول that."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Did you read the new columnist this morning?",
+    "ar": "قريت كاتب العمود الجديد الصبح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. It was the editorial that started the whole discussion.",
+    "ar": "أيوه. المقال الافتتاحي هو اللي بدأ النقاش كله."
+   },
+   {
+    "spk": "A",
+    "text": "He used an anonymous source, which is risky.",
+    "ar": "هو استخدم مصدر مجهول، وده خطر."
+   },
+   {
+    "spk": "B",
+    "text": "What we need is proof that verifies the story.",
+    "ar": "اللي محتاجينه دليل يتحقق من الخبر."
+   },
+   {
+    "spk": "A",
+    "text": "The archive may have the original manuscript.",
+    "ar": "يمكن الأرشيف فيه المخطوطة الأصلية."
+   },
+   {
+    "spk": "B",
+    "text": "Then we should circulate a short bulletin before the deadline.",
+    "ar": "يبقى لازم نوزّع نشرة قصيرة قبل الموعد النهائي."
+   },
+   {
+    "spk": "A",
+    "text": "And the subscription price? Will they disclose the numbers?",
+    "ar": "وسعر الاشتراك؟ هما هيفصحوا عن الأرقام؟"
+   },
+   {
+    "spk": "B",
+    "text": "They must, otherwise the allegation will spread and censorship will follow.",
+    "ar": "لازم، وإلا الادعاء هينتشر والرقابة هتجي بعدها."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "It was the editor ___ approved the manuscript.",
+    "options": [
+     "who",
+     "which",
+     "what",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "للعاقل بنقول who."
+   },
+   {
+    "type": "mcq",
+    "q": "What we need ___ a clear statement.",
+    "options": [
+     "is",
+     "are",
+     "be",
+     "being"
+    ],
+    "answer": 0,
+    "why": "What ... is + الاسم."
+   },
+   {
+    "type": "mcq",
+    "q": "It was in the archive ___ we found the photos.",
+    "options": [
+     "that",
+     "who",
+     "what",
+     "where"
+    ],
+    "answer": 0,
+    "why": "للمكان في الجملة المشقوقة بنستخدم that."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"to make information public that was hidden\"?",
+    "options": [
+     "disclose",
+     "circulate",
+     "verify",
+     "quote"
+    ],
+    "answer": 0,
+    "why": "disclose = يفصح عن."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a written text of something that was spoken\"?",
+    "options": [
+     "transcript",
+     "headline",
+     "edition",
+     "copyright"
+    ],
+    "answer": 0,
+    "why": "transcript = نص مكتوب لكلام."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"allegation\" mean?",
+    "options": [
+     "نشرة إخبارية",
+     "ادعاء / اتهام غير مثبت",
+     "اشتراك",
+     "كاتب عمود"
+    ],
+    "answer": 1,
+    "why": "allegation = ادعاء / اتهام غير مثبت"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"anonymous\" mean?",
+    "options": [
+     "مقال افتتاحي / تحريري",
+     "تغطية",
+     "صحفي",
+     "مجهول الاسم"
+    ],
+    "answer": 3,
+    "why": "anonymous = مجهول الاسم"
+   },
+   {
+    "type": "fill",
+    "q": "The match will be ___ live tonight.",
+    "answers": [
+     "broadcast"
+    ],
+    "why": "الكلمة المناسبة هنا: broadcast (يبث / بث)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ arrived at the office by post.",
+    "answers": [
+     "manuscript"
+    ],
+    "why": "الكلمة المناسبة هنا: manuscript (مخطوطة / نص الكتاب)"
+   },
+   {
+    "type": "fill",
+    "q": "We must ___ the numbers before we publish.",
+    "answers": [
+     "verify"
+    ],
+    "why": "الكلمة المناسبة هنا: verify (يتحقق من)"
+   },
+   {
+    "type": "fill",
+    "q": "The report shows a clear ___ against small shops.",
+    "answers": [
+     "bias"
+    ],
+    "why": "الكلمة المناسبة هنا: bias (تحيّز)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"archive\" mean?",
+    "options": [
+     "أرشيف",
+     "تغطية",
+     "انتحال / سرقة كلام",
+     "رقابة"
+    ],
+    "answer": 0,
+    "why": "archive = أرشيف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"copyright\" mean?",
+    "options": [
+     "حقوق النشر",
+     "نشرة إخبارية",
+     "يفصح عن",
+     "صحفي"
+    ],
+    "answer": 0,
+    "why": "copyright = حقوق النشر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"circulate\" mean?",
+    "options": [
+     "يتداول / يوزّع",
+     "ادعاء / اتهام غير مثبت",
+     "يبث / بث",
+     "كاتب عمود"
+    ],
+    "answer": 0,
+    "why": "circulate = يتداول / يوزّع"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"subscription\" mean?",
+    "options": [
+     "اشتراك",
+     "مجهول الاسم",
+     "يتحقق من",
+     "تحيّز"
+    ],
+    "answer": 0,
+    "why": "subscription = اشتراك"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"plagiarism\" mean?",
+    "options": [
+     "انتحال / سرقة كلام",
+     "نص مكتوب / كشف درجات",
+     "مراسلات",
+     "مقال افتتاحي / تحريري"
+    ],
+    "answer": 0,
+    "why": "plagiarism = انتحال / سرقة كلام"
+   }
+  ],
+  "rev": 2026120148
+ },
+ {
+  "id": "en-b2-u6-test",
+  "lang": "en",
+  "level": "B2",
+  "unit": 6,
+  "unit_title": "Industry and public life",
+  "order": 4,
+  "title": "Unit 6 review test: Industry and public life",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة السادسة: كلمات الصناعة والخدمات العامة والإعلام والمستندات، وقواعد الوحدة (participle clauses، الـ hedging، cleft sentences). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "protection",
+    "ipa": "/prəˈtekʃn/",
+    "pron": "پرِتيكشِن",
+    "pos": "noun",
+    "ar": "حماية",
+    "ex": "Workers need protection from the heat.",
+    "ex_ar": "العمال محتاجين حماية من الحرارة.",
+    "use": "protection = حماية. protect = يحمي.",
+    "ex2": "Data protection is a legal requirement.",
+    "ex2_ar": "حماية البيانات متطلب قانوني.",
+    "rel": "safety (أمان) · defence (دفاع)"
+   },
+   {
+    "w": "assistance",
+    "ipa": "/əˈsɪstəns/",
+    "pron": "أسِستِنس",
+    "pos": "noun",
+    "ar": "مساعدة",
+    "ex": "The office offers free assistance.",
+    "ex_ar": "المكتب بيقدم مساعدة مجانية.",
+    "use": "assistance = مساعدة (رسمي). assist = يساعد.",
+    "ex2": "He asked for assistance with the form.",
+    "ex2_ar": "طلب مساعدة في الاستمارة.",
+    "rel": "help (مساعدة) · support (دعم)"
+   },
+   {
+    "w": "limited",
+    "ipa": "/ˈlɪmɪtɪd/",
+    "pron": "لِيمِتِد",
+    "pos": "adjective",
+    "ar": "محدود",
+    "ex": "Seats are limited, so book early.",
+    "ex_ar": "الأماكن محدودة، فاحجز بدري.",
+    "use": "limited = محدود. limited company = شركة مساهمة محدودة.",
+    "ex2": "My free time is very limited this month.",
+    "ex2_ar": "وقت فراغي محدود جدًا الشهر ده.",
+    "rel": "restricted (مقيّد) · small (صغير)",
+    "ant": "unlimited (غير محدود)"
+   },
+   {
+    "w": "verify",
+    "ipa": "/ˈverɪfaɪ/",
+    "pron": "فيرِفاي",
+    "pos": "verb",
+    "ar": "يتحقق من",
+    "ex": "We must verify the numbers before we publish.",
+    "ex_ar": "لازم نتحقق من الأرقام قبل ما ننشر.",
+    "use": "verify = يتأكد من صحة حاجة. verification = تحقق.",
+    "ex2": "The office will verify your documents by phone.",
+    "ex2_ar": "المكتب هيتحقق من ورقك بالتليفون.",
+    "rel": "confirm (يؤكد) · check (يتأكد)"
+   },
+   {
+    "w": "additional",
+    "ipa": "/əˈdɪʃənl/",
+    "pron": "أدِيشَنَل",
+    "pos": "adjective",
+    "ar": "إضافي",
+    "ex": "We need additional staff in summer.",
+    "ex_ar": "محتاجين موظفين إضافيين في الصيف.",
+    "use": "additional = إضافي، زي extra بس أكتر رسمية.",
+    "ex2": "There is an additional charge for delivery.",
+    "ex2_ar": "في رسوم إضافية للتوصيل.",
+    "rel": "extra (زيادة) · further (إضافي)",
+    "ant": "basic (أساسي)"
+   },
+   {
+    "w": "copyright",
+    "ipa": "/ˈkɒpiraɪt/",
+    "pron": "كُوبيرَايت",
+    "pos": "noun",
+    "ar": "حقوق النشر",
+    "ex": "The photos are protected by copyright.",
+    "ex_ar": "الصور محمية بحقوق النشر.",
+    "use": "copyright = حقوق النشر. copyright © = حقوق محفوظة.",
+    "ex2": "They bought the copyright to the song.",
+    "ex2_ar": "اشتروا حقوق نشر الأغنية.",
+    "rel": "ownership (ملكية) · rights (حقوق)"
+   },
+   {
+    "w": "editorial",
+    "ipa": "/ˌedɪˈtɔːriəl/",
+    "pron": "إدِيتوريَل",
+    "pos": "noun / adjective",
+    "ar": "مقال افتتاحي / تحريري",
+    "ex": "The editorial criticised the new law.",
+    "ex_ar": "المقال الافتتاحي انتقد القانون الجديد.",
+    "use": "editorial = مقال افتتاحي، أو حاجة خاصة بتحرير الجريدة.",
+    "ex2": "She joined the editorial team last year.",
+    "ex2_ar": "هي انضمت لفريق التحرير السنة اللي فاتت.",
+    "rel": "article (مقال) · opinion piece (مقال رأي)"
+   },
+   {
+    "w": "approved",
+    "ipa": "/əˈpruːvd/",
+    "pron": "أبرُوفد",
+    "pos": "adjective / verb",
+    "ar": "معتمد / وافق على",
+    "ex": "The approved plan starts in June.",
+    "ex_ar": "الخطة المعتمدة بتبدأ في يونيو.",
+    "use": "approved = معتمد. approve of = يوافق على.",
+    "ex2": "The manager approved the request.",
+    "ex2_ar": "المدير وافق على الطلب.",
+    "rel": "accepted (مقبول) · confirmed (مؤكد)",
+    "ant": "rejected (مرفوض)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 6 review",
+   "ar": "مراجعة قواعد الوحدة كلها: participle clauses، hedging (tend to / may well / arguably / appear to)، cleft sentences.",
+   "examples": [
+    [
+     "Having checked the plan, the committee approved it.",
+     "بعد ما راجعوا الخطة، اللجنة وافقت عليها."
+    ],
+    [
+     "The results appear to support the proposal.",
+     "يبدو إن النتايج بتدعم المقترح."
+    ],
+    [
+     "What the report discloses is a serious problem.",
+     "اللي التقرير بيفصح عنه مشكلة خطيرة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The proposed plan needs a formal statement.",
+    "ar": "الخطة المقترحة محتاجة بيان رسمي."
+   },
+   {
+    "spk": "B",
+    "text": "Arguably, yes, but the additional costs may well be refused.",
+    "ar": "من الممكن القول إن ده صح، بس التكاليف الإضافية ممكن جدًا تترفض."
+   },
+   {
+    "spk": "A",
+    "text": "It was the committee that asked for the figures.",
+    "ar": "اللجنة هي اللي طلبت الأرقام."
+   },
+   {
+    "spk": "B",
+    "text": "Then we must verify them before we circulate anything.",
+    "ar": "يبقى لازم نتحقق منها قبل ما نوزّع أي حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "The archive has last year's manuscript, if that helps.",
+    "ar": "الأرشيف فيه مخطوطة السنة اللي فاتت، لو ده يفيد."
+   },
+   {
+    "spk": "B",
+    "text": "Good. What we need is a clear record of the approved budget.",
+    "ar": "كويس. اللي محتاجينه سجل واضح للميزانية المعتمدة."
+   },
+   {
+    "spk": "A",
+    "text": "I will submit it today, otherwise the deadline will pass.",
+    "ar": "هقدمه النهاردة، وإلا الموعد النهائي هيفوت."
+   },
+   {
+    "spk": "B",
+    "text": "Perfect. Registered members will get the full report.",
+    "ar": "تمام. الأعضاء المسجلين هيوصلهم التقرير الكامل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ finished the report, she left.",
+    "options": [
+     "Having",
+     "Have",
+     "Had",
+     "Being"
+    ],
+    "answer": 0,
+    "why": "Having + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "Prices ___ to rise before holidays.",
+    "options": [
+     "tend",
+     "tends",
+     "tending",
+     "tended"
+    ],
+    "answer": 0,
+    "why": "tend to = غالبًا."
+   },
+   {
+    "type": "mcq",
+    "q": "What we need ___ a clear plan.",
+    "options": [
+     "is",
+     "are",
+     "be",
+     "been"
+    ],
+    "answer": 0,
+    "why": "What ... is + الاسم."
+   },
+   {
+    "type": "mcq",
+    "q": "The delay ___ well be caused by the storm.",
+    "options": [
+     "may",
+     "can",
+     "must",
+     "should"
+    ],
+    "answer": 0,
+    "why": "may well = ممكن جدًا."
+   },
+   {
+    "type": "mcq",
+    "q": "It was the editor ___ approved the plan.",
+    "options": [
+     "who",
+     "which",
+     "what",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "للعاقل بنقول who."
+   },
+   {
+    "type": "mcq",
+    "q": "___ in 1990, the factory is still in use.",
+    "options": [
+     "Built",
+     "Building",
+     "Build",
+     "To build"
+    ],
+    "answer": 0,
+    "why": "Built = اللي اتبنى."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"protection\" mean?",
+    "options": [
+     "توزيع",
+     "مرافق",
+     "صناعي",
+     "حماية"
+    ],
+    "answer": 3,
+    "why": "protection = حماية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"assistance\" mean?",
+    "options": [
+     "مساعدة",
+     "بناء / إنشاء",
+     "متطلبات",
+     "حجم / كمية"
+    ],
+    "answer": 0,
+    "why": "assistance = مساعدة"
+   },
+   {
+    "type": "fill",
+    "q": "Seats are ___, so book early.",
+    "answers": [
+     "limited"
+    ],
+    "why": "الكلمة المناسبة هنا: limited (محدود)"
+   },
+   {
+    "type": "fill",
+    "q": "We must ___ the numbers before we publish.",
+    "answers": [
+     "verify"
+    ],
+    "why": "الكلمة المناسبة هنا: verify (يتحقق من)"
+   },
+   {
+    "type": "fill",
+    "q": "We need ___ staff in summer.",
+    "answers": [
+     "additional"
+    ],
+    "why": "الكلمة المناسبة هنا: additional (إضافي)"
+   },
+   {
+    "type": "fill",
+    "q": "The photos are protected by ___.",
+    "answers": [
+     "copyright"
+    ],
+    "why": "الكلمة المناسبة هنا: copyright (حقوق النشر)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"editorial\" mean?",
+    "options": [
+     "قسم / تقسيم",
+     "مقال افتتاحي / تحريري",
+     "لجنة",
+     "جمعية / ارتباط"
+    ],
+    "answer": 1,
+    "why": "editorial = مقال افتتاحي / تحريري"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"approved\" mean?",
+    "options": [
+     "مهمة / رسالة",
+     "مدني",
+     "مجلس محلي",
+     "معتمد / وافق على"
+    ],
+    "answer": 3,
+    "why": "approved = معتمد / وافق على"
+   },
+   {
+    "type": "fill",
+    "q": "Workers need ___ from the heat.",
+    "answers": [
+     "protection"
+    ],
+    "why": "الكلمة المناسبة هنا: protection (حماية)"
+   },
+   {
+    "type": "fill",
+    "q": "The office offers free ___.",
+    "answers": [
+     "assistance"
+    ],
+    "why": "الكلمة المناسبة هنا: assistance (مساعدة)"
+   },
+   {
+    "type": "fill",
+    "q": "Seats are ___, so book early.",
+    "answers": [
+     "limited"
+    ],
+    "why": "الكلمة المناسبة هنا: limited (محدود)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"protection\" mean?",
+    "options": [
+     "حماية",
+     "مهمة / رسالة",
+     "مجلس محلي",
+     "مدني"
+    ],
+    "answer": 0,
+    "why": "protection = حماية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"assistance\" mean?",
+    "options": [
+     "رئيسي / رئيس",
+     "مساعدة",
+     "أقدم / كبير",
+     "عدالة"
+    ],
+    "answer": 1,
+    "why": "assistance = مساعدة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"limited\" mean?",
+    "options": [
+     "مشروع / منشأة",
+     "مناسب",
+     "محدود",
+     "توفر"
+    ],
+    "answer": 2,
+    "why": "limited = محدود"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"verify\" mean?",
+    "options": [
+     "يتحقق من",
+     "سرطان",
+     "ناضج / ينضج",
+     "بروتين"
+    ],
+    "answer": 0,
+    "why": "verify = يتحقق من"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"additional\" mean?",
+    "options": [
+     "إضافي",
+     "إلكترونيات",
+     "كابل / سلك",
+     "وسيلة / وسائل"
+    ],
+    "answer": 0,
+    "why": "additional = إضافي"
+   }
+  ],
+  "rev": 2026120148
  }
 ]
