@@ -5,9 +5,9 @@
  "unit": 9,
  "unit_title": "Education and learning",
  "order": 2,
- "title": "Feelings about learning: verb patterns",
- "goal": "Describe how you feel about studying and use the right verb pattern after common verbs.",
- "explain_ar": "الدرس ده بيعلمك تتكلم عن مشاعرك في الدراسة: annoyed (متضايق)، confused (لخبطان)، disappointed (مخدول)، embarrassed (محرج)، frightened (خايف)، keen (متحمس)، mad (غضبان)، pleasant (لطيف)، unpleasant (غير لطيف)، uncomfortable (غير مريح)، smart (ذكي)، careless (مهمل)، honest (أمين)، amazed (مندهش)، bother (يزعج)، give up (يستسلم)، keep up with (يلاحق) — وقاعدة الفعل بعد الفعل: enjoy doing / want to do / suggest doing.",
+ "title": "Feelings about learning: may, might and must",
+ "goal": "Describe feelings about studying and say how possible or certain something is.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن مشاعرك في الدراسة: annoyed (متضايق)، confused (لخبطان)، disappointed (مخدول)، embarrassed (محرج)، frightened (خايف)، keen (متحمس)، mad (غضبان)، pleasant (لطيف)، unpleasant (غير لطيف)، uncomfortable (غير مريح)، smart (ذكي)، careless (مهمل)، honest (أمين)، amazed (مندهش)، bother (يزعج)، give up (يستسلم)، keep up with (يلاحق) — وقاعدة الاحتمال والاستنتاج: might / may / could للممكن، must للأكيد، can't للمستحيل، و might have + p.p. للماضي.",
  "vocab": [
   {
    "w": "give up",
@@ -289,49 +289,49 @@
   }
  ],
  "grammar": {
-  "title": "Verb patterns: enjoy doing, want to do, suggest doing",
-  "ar": "بعض الأفعال بعدها -ing: enjoy, finish, avoid, keep, mind, suggest, practise. وبعضها بعدها to + فعل: want, need, decide, hope, plan, learn, try, promise. بعض الأفعال تنفع الاتنين بمعنى مختلف: stop doing = يبطل، stop to do = يقف عشان يعمل حاجة. بعد حروف الجر دايمًا -ing: good at learning, interested in reading. after enjoy مفيش to.",
+  "title": "Modals of possibility: may, might, must",
+  "ar": "might / may / could = ممكن: The test might be difficult. must = أكيد (استنتاج قوي): She looks tired, so she must be ill. can't = مستحيل: He can't be at home, his car is here. الفرق: might أضعف من may في الرسمي، وcould بتدي احتمال عام. بعد might/must بنستخدم have + p.p. للماضي: She might have forgotten.",
   "examples": [
    [
-    "I enjoy learning new words.",
-    "أنا بستمتع بتعلم كلمات جديدة."
+    "The exam might be difficult, but I am not sure.",
+    "الامتحان ممكن يكون صعب، لكني مش متأكد."
    ],
    [
-    "She finished reading the chapter.",
-    "خلصت قراية الفصل."
+    "You studied hard, so you may pass easily.",
+    "ذاكرت كويس، فممكن تنجح بسهولة."
    ],
    [
-    "We decided to study in the laboratory.",
-    "قررنا نذاكر في المعمل."
+    "She looks tired. She must be exhausted.",
+    "شكلها تعبانة. أكيد هي مجهدة."
    ],
    [
-    "He suggested doing the practical part first.",
-    "اقترح نعمل الجزء العملي الأول."
+    "He cannot be at home; his car is outside.",
+    "مستحيل يكون في البيت؛ عربيته برة."
    ],
    [
-    "I am interested in Japanese literature.",
-    "أنا مهتم بالأدب الياباني."
+    "They might have forgotten the meeting.",
+    "ممكن يكونوا نسوا الاجتماع."
    ],
    [
-    "They kept asking questions until the teacher explained.",
-    "فضلوا يسألوا لحد ما المدرس شرح."
+    "This book could help you with the theory.",
+    "الكتاب ده ممكن يساعدك في النظرية."
    ]
   ],
   "mistakes": [
    [
-    "I enjoy to read.",
-    "I enjoy reading.",
-    "enjoy + -ing."
+    "She must be ill? Maybe yes.",
+    "She must be ill.",
+    "must = أكيد، مش احتمال."
    ],
    [
-    "She suggested to go early.",
-    "She suggested going early.",
-    "suggest + -ing."
+    "He can be at home, I am not sure.",
+    "He might be at home, I am not sure.",
+    "الاحتمال بـ might/may، مش can."
    ],
    [
-    "He wants learning Japanese.",
-    "He wants to learn Japanese.",
-    "want + to + فعل."
+    "She might forgot it.",
+    "She might have forgotten it.",
+    "للماضي: might have + p.p."
    ]
   ]
  },
@@ -358,8 +358,8 @@
   },
   {
    "spk": "A",
-   "text": "That is normal. I was frightened of asking too.",
-   "ar": "ده طبيعي. أنا كمان كنت خايف أسأل."
+   "text": "That is normal. You might feel better after a few weeks.",
+   "ar": "ده طبيعي. ممكن تحس أحسن بعد كام أسبوع."
   },
   {
    "spk": "B",
@@ -380,39 +380,39 @@
  "exercises": [
   {
    "type": "mcq",
-   "q": "I enjoy ___ new words.",
+   "q": "The exam ___ be difficult, but I am not sure.",
    "options": [
-    "learning",
-    "to learn",
-    "learn",
-    "learned"
+    "might",
+    "must",
+    "can",
+    "should"
    ],
    "answer": 0,
-   "why": "enjoy + -ing."
+   "why": "احتمال = might."
   },
   {
    "type": "mcq",
-   "q": "We decided ___ in the laboratory.",
+   "q": "She looks tired. She ___ be exhausted.",
    "options": [
-    "to study",
-    "studying",
-    "study",
-    "studied"
+    "must",
+    "might",
+    "can",
+    "could"
    ],
    "answer": 0,
-   "why": "decide + to + فعل."
+   "why": "استنتاج قوي = must."
   },
   {
    "type": "mcq",
-   "q": "He suggested ___ the practical part first.",
+   "q": "He ___ be at home; his car is outside.",
    "options": [
-    "doing",
-    "to do",
-    "do",
-    "did"
+    "cannot",
+    "might",
+    "may",
+    "must"
    ],
    "answer": 0,
-   "why": "suggest + -ing."
+   "why": "مستحيل = cannot."
   },
   {
    "type": "mcq",

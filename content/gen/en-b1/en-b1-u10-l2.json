@@ -5,9 +5,9 @@
  "unit": 10,
  "unit_title": "Work and money",
  "order": 2,
- "title": "Prices and shopping: comparing with much and as ... as",
- "goal": "Compare prices and products, and talk about money in shops, banks and trade.",
- "explain_ar": "الدرس ده بيعلمك تقارن الأسعار والمنتجات وتتكلم عن الفلوس في المحلات والبنوك والتجارة: balance (رصيد)، goods (بضايع)، consumer (مستهلك)، producer (منتج)، production (إنتاج)، commercial (تجاري)، luxury (رفاهية)، exchange (يصرف/يستبدل)، export (يصدّر)، import (يستورد)، trade (تجارة)، till (كاشير)، queue (صف)، addition (إضافة)، percentage (نسبة مئوية)، approximately (تقريبًا)، fairly (إلى حد ما)، save up (يدخر)، pay off (يسدد)، shop around (يقارن الأسعار).",
+ "title": "Prices and shopping: too and enough",
+ "goal": "Compare prices and products, and say when something is too much or not enough.",
+ "explain_ar": "الدرس ده بيعلمك تقارن الأسعار والمنتجات وتتكلم عن الفلوس في المحلات والبنوك والتجارة: balance (رصيد)، goods (بضايع)، consumer (مستهلك)، producer (منتج)، production (إنتاج)، commercial (تجاري)، luxury (رفاهية)، exchange (يصرف/يستبدل)، export (يصدّر)، import (يستورد)، trade (تجارة)، till (كاشير)، queue (صف)، addition (إضافة)، percentage (نسبة مئوية)، approximately (تقريبًا)، fairly (إلى حد ما)، save up (يدخر)، pay off (يسدد)، shop around (يقارن الأسعار). وقاعدة too وenough: too + صفة، too much + غير معدود، too many + جمع، not ... enough = مش كفاية.",
  "vocab": [
   {
    "w": "pay off",
@@ -282,49 +282,49 @@
   }
  ],
  "grammar": {
-  "title": "Comparing prices: much better, as cheap as, the most useful",
-  "ar": "بنقوي المقارنة بـ much / far / a lot / a bit / slightly: This phone is much cheaper. وبنسأل بـ as ... as: Is it as cheap as that one? والنفي not as ... as = مش زي. التفضيل: the cheapest / the most expensive / the best. بنقول twice as expensive as = أغلى مرتين. وقارن بـ than: cheaper than, more useful than.",
+  "title": "too, too much, too many and not enough",
+  "ar": "too + صفة = أكتر من اللازم: This is too expensive. too much + غير معدود: too much sugar. too many + جمع: too many shops. not ... enough = مش كفاية: It is not cheap enough. enough بعد الصفة وقبل الاسم: cheap enough / enough money. الفرق بين too وvery: too معناها مشكلة، very مجرد تأكيد: very expensive (غالي) / too expensive (أغلى من قدرتي).",
   "examples": [
    [
-    "This shop is much cheaper than the one in the mall.",
-    "المحل ده أرخص بكتير من اللي في المول."
+    "This laptop is too expensive for me.",
+    "اللابتوب ده غالي أوي عليّا."
    ],
    [
-    "Is the online price as low as the shop price?",
-    "سعر النت زي سعر المحل؟"
+    "There is too much sugar in the tea.",
+    "فيه سكر زيادة في الشاي."
    ],
    [
-    "The market is not as expensive as the supermarket.",
-    "السوق مش غالي زي السوبرماركت."
+    "There are too many shops in this street.",
+    "فيه محلات كتير أوي في الشارع ده."
    ],
    [
-    "That is the most useful offer this month.",
-    "ده أحسن عرض مفيد الشهر ده."
+    "The shop is not cheap enough for students.",
+    "المحل مش رخيص كفاية للطلبة."
    ],
    [
-    "A new phone is twice as expensive as a repair.",
-    "الموبايل الجديد أغلى مرتين من التصليح."
+    "We do not have enough money for a new phone.",
+    "معناش فلوس كفاية لموبايل جديد."
    ],
    [
-    "Delivery is a bit slower but far cheaper.",
-    "التوصيل أبطأ شوية لكن أرخص بكتير."
+    "The queue was too long, so we left.",
+    "الصف كان طويل أوي، فمشينا."
    ]
   ],
   "mistakes": [
    [
-    "This is more cheaper.",
-    "This is much cheaper.",
-    "cheap خدت -er، فمفيش more."
+    "It is too much expensive.",
+    "It is too expensive.",
+    "too + صفة من غير much."
    ],
    [
-    "It is not so expensive than that.",
-    "It is not as expensive as that.",
-    "not as ... as."
+    "There are too much people.",
+    "There are too many people.",
+    "الجمع المعدود بـ too many."
    ],
    [
-    "He is the most cheap worker.",
-    "He is the cheapest worker.",
-    "صفة قصيرة: the + est."
+    "It is not enough cheap.",
+    "It is not cheap enough.",
+    "enough بعد الصفة."
    ]
   ]
  },
@@ -356,8 +356,8 @@
   },
   {
    "spk": "B",
-   "text": "Shop around first. The goods online are fairly cheaper.",
-   "ar": "قارن الأول. البضايع على النت أرخص إلى حد ما."
+   "text": "Shop around first. The goods online are a bit cheaper, but delivery is too slow.",
+   "ar": "قارن الأول. البضايع على النت أرخص شوية، لكن التوصيل بطيء أوي."
   },
   {
    "spk": "A",
@@ -373,39 +373,39 @@
  "exercises": [
   {
    "type": "mcq",
-   "q": "This shop is ___ cheaper than the mall.",
+   "q": "This laptop is ___ expensive for me.",
    "options": [
-    "much",
-    "more",
-    "most",
-    "very"
+    "too",
+    "too much",
+    "enough",
+    "very much"
    ],
    "answer": 0,
-   "why": "much + comparative."
+   "why": "too + صفة."
   },
   {
    "type": "mcq",
-   "q": "The market is not as expensive ___ the supermarket.",
+   "q": "There is ___ sugar in the tea.",
    "options": [
-    "as",
-    "than",
-    "that",
-    "like"
+    "too much",
+    "too many",
+    "too",
+    "enough"
    ],
    "answer": 0,
-   "why": "not as ... as."
+   "why": "غير معدود = too much."
   },
   {
    "type": "mcq",
-   "q": "It is the ___ useful offer this month.",
+   "q": "The shop is not cheap ___ for students.",
    "options": [
-    "most",
-    "more",
+    "enough",
+    "too",
     "much",
-    "best"
+    "many"
    ],
    "answer": 0,
-   "why": "صفة طويلة: the most."
+   "why": "enough بعد الصفة."
   },
   {
    "type": "mcq",
