@@ -1,0 +1,519 @@
+{
+ "id": "en-b2-u27-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 27,
+ "unit_title": "Geography and heritage",
+ "order": 1,
+ "title": "Landforms and seas: articles with place names",
+ "goal": "Describe landscapes and bodies of water, and use the or no article with geographical names.",
+ "explain_ar": "الدرس ده عن التضاريس والمسطحات المائية: peninsula, archipelago, plateau, gorge, cape, bay, gulf, strait, delta, basin, summit, ridge, slope, iceberg, tundra, savanna, oasis, dune, continent, hemisphere. وفي القواعد: استخدام the مع الأسماء الجغرافية.",
+ "vocab": [
+  {
+   "w": "peninsula",
+   "ipa": "/pəˈnɪnsjələ/",
+   "pron": "بينينسيولا",
+   "pos": "noun",
+   "ar": "شبه جزيرة",
+   "ex": "Sinai is a peninsula between two seas.",
+   "ex_ar": "سينا شبه جزيرة بين بحرين.",
+   "use": "peninsula = أرض محاطة بالمية من 3 جهات.",
+   "ex2": "The Iberian Peninsula includes Spain.",
+   "ex2_ar": "شبه الجزيرة الأيبيرية فيها إسبانيا.",
+   "rel": "cape (رأس) · headland (رأس)"
+  },
+  {
+   "w": "archipelago",
+   "ipa": "/ˌɑːkɪˈpeləɡəʊ/",
+   "pron": "أركيپيلاجو",
+   "pos": "noun",
+   "ar": "أرخبيل",
+   "ex": "Indonesia is a huge archipelago.",
+   "ex_ar": "إندونيسيا أرخبيل ضخم.",
+   "use": "archipelago = مجموعة جزر.",
+   "ex2": "The archipelago has over a hundred islands.",
+   "ex2_ar": "الأرخبيل فيه أكتر من مية جزيرة.",
+   "rel": "island chain (سلسلة جزر)"
+  },
+  {
+   "w": "plateau",
+   "ipa": "/ˈplætəʊ/",
+   "pron": "پلاتو",
+   "pos": "noun",
+   "ar": "هضبة",
+   "ex": "The village sits on a high plateau.",
+   "ex_ar": "القرية قاعدة على هضبة عالية.",
+   "use": "plateau = أرض عالية مستوية. وكفعل: يستقر.",
+   "ex2": "Sales have reached a plateau.",
+   "ex2_ar": "المبيعات وصلت لمرحلة استقرار.",
+   "rel": "highland (مرتفعات) · tableland (هضبة)",
+   "ant": "valley (وادي)"
+  },
+  {
+   "w": "gorge",
+   "ipa": "/ɡɔːdʒ/",
+   "pron": "جورج",
+   "pos": "noun",
+   "ar": "مضيق صخري",
+   "ex": "A river runs through the gorge.",
+   "ex_ar": "نهر بيجري في المضيق الصخري.",
+   "use": "gorge = وادي ضيق وعميق. وكفعل: يلتهم.",
+   "ex2": "They gorged themselves on cake.",
+   "ex2_ar": "التهموا الكيك.",
+   "rel": "canyon (وادي عميق) · ravine (خانق)"
+  },
+  {
+   "w": "cape",
+   "ipa": "/keɪp/",
+   "pron": "كيب",
+   "pos": "noun",
+   "ar": "رأس بحري",
+   "ex": "Ships sail around the Cape of Good Hope.",
+   "ex_ar": "السفن بتبحر حوالين رأس الرجاء الصالح.",
+   "use": "cape = جزء من اليابسة داخل في البحر. وكمان عباءة.",
+   "ex2": "The hero wore a red cape.",
+   "ex2_ar": "البطل لبس عباءة حمرا.",
+   "rel": "headland (رأس) · point (نقطة)"
+  },
+  {
+   "w": "bay",
+   "ipa": "/beɪ/",
+   "pron": "باي",
+   "pos": "noun",
+   "ar": "خليج صغير",
+   "ex": "We swam in a quiet bay.",
+   "ex_ar": "سبحنا في خليج هادي.",
+   "use": "bay = جزء من البحر داخل الأرض، أصغر من gulf.",
+   "ex2": "The ship anchored in the bay.",
+   "ex2_ar": "السفينة رست في الخليج.",
+   "rel": "cove (خليج صغير) · inlet (مدخل)"
+  },
+  {
+   "w": "gulf",
+   "ipa": "/ɡʌlf/",
+   "pron": "جالف",
+   "pos": "noun",
+   "ar": "خليج كبير",
+   "ex": "The Gulf of Suez lies near Egypt.",
+   "ex_ar": "خليج السويس جنب مصر.",
+   "use": "gulf = خليج كبير. وكمان فجوة كبيرة.",
+   "ex2": "There is a gulf between rich and poor.",
+   "ex2_ar": "فيه فجوة بين الغني والفقير.",
+   "rel": "bay (خليج) · chasm (هوة)"
+  },
+  {
+   "w": "strait",
+   "ipa": "/streɪt/",
+   "pron": "ستريت",
+   "pos": "noun",
+   "ar": "مضيق مائي",
+   "ex": "Ships pass through the strait every day.",
+   "ex_ar": "السفن بتعدي المضيق كل يوم.",
+   "use": "strait = ممر مائي ضيق بين بحرين. وكمان in dire straits.",
+   "ex2": "The company is in dire straits.",
+   "ex2_ar": "الشركة في ورطة كبيرة.",
+   "rel": "channel (قناة) · passage (ممر)"
+  },
+  {
+   "w": "delta",
+   "ipa": "/ˈdeltə/",
+   "pron": "ديلتا",
+   "pos": "noun",
+   "ar": "دلتا",
+   "ex": "The Nile delta is very fertile.",
+   "ex_ar": "دلتا النيل خصبة جداً.",
+   "use": "delta = أرض مثلثة عند مصب نهر.",
+   "ex2": "Farmers live in the delta.",
+   "ex2_ar": "المزارعين عايشين في الدلتا.",
+   "rel": "estuary (مصب) · mouth (فم)"
+  },
+  {
+   "w": "basin",
+   "ipa": "/ˈbeɪsn/",
+   "pron": "بيسن",
+   "pos": "noun",
+   "ar": "حوض",
+   "ex": "The Amazon basin is vast.",
+   "ex_ar": "حوض الأمازون واسع.",
+   "use": "basin = منطقة منخفضة بيتجمع فيها مية. وكمان حوض مغسلة.",
+   "ex2": "She washed her face in the basin.",
+   "ex2_ar": "غسلت وشها في الحوض.",
+   "rel": "bowl (وعاء) · valley (وادي)"
+  },
+  {
+   "w": "summit",
+   "ipa": "/ˈsʌmɪt/",
+   "pron": "سامِت",
+   "pos": "noun",
+   "ar": "قمة",
+   "ex": "They reached the summit at dawn.",
+   "ex_ar": "وصلوا القمة عند الفجر.",
+   "use": "summit = أعلى نقطة. وكمان اجتماع قادة.",
+   "ex2": "World leaders attended the summit.",
+   "ex2_ar": "قادة العالم حضروا القمة.",
+   "rel": "peak (قمة) · top (قمة)",
+   "ant": "base (قاعدة)"
+  },
+  {
+   "w": "ridge",
+   "ipa": "/rɪdʒ/",
+   "pron": "ريدج",
+   "pos": "noun",
+   "ar": "سلسلة جبلية ضيقة",
+   "ex": "We walked along the ridge.",
+   "ex_ar": "مشينا على طول الحيد.",
+   "use": "ridge = خط مرتفع طويل وضيق.",
+   "ex2": "A ridge of high pressure is coming.",
+   "ex2_ar": "ضغط جوي مرتفع جاي.",
+   "rel": "crest (قمة) · hilltop (قمة تل)"
+  },
+  {
+   "w": "slope",
+   "ipa": "/sləʊp/",
+   "pron": "سلوب",
+   "pos": "noun",
+   "ar": "منحدر",
+   "ex": "The slope was covered with snow.",
+   "ex_ar": "المنحدر كان مغطى بالتلج.",
+   "use": "slope = سطح مائل. وكفعل: يميل.",
+   "ex2": "The road slopes down to the sea.",
+   "ex2_ar": "الطريق بينحدر لحد البحر.",
+   "rel": "incline (ميل) · hillside (سفح)"
+  },
+  {
+   "w": "iceberg",
+   "ipa": "/ˈaɪsbɜːɡ/",
+   "pron": "آيس بيرج",
+   "pos": "noun",
+   "ar": "جبل جليدي",
+   "ex": "Only a tenth of an iceberg is visible.",
+   "ex_ar": "عُشر الجبل الجليدي بس هو اللي بيبان.",
+   "use": "iceberg = كتلة ثلج ضخمة عايمة في البحر.",
+   "ex2": "The ship hit an iceberg.",
+   "ex2_ar": "السفينة خبطت في جبل جليدي.",
+   "rel": "glacier (نهر جليدي) · floe (كتلة جليد)"
+  },
+  {
+   "w": "tundra",
+   "ipa": "/ˈtʌndrə/",
+   "pron": "تاندرا",
+   "pos": "noun",
+   "ar": "التندرا",
+   "ex": "Nothing grows tall in the tundra.",
+   "ex_ar": "مفيش حاجة بتطول في التندرا.",
+   "use": "tundra = أرض باردة من غير شجر.",
+   "ex2": "Reindeer live on the tundra.",
+   "ex2_ar": "الرنة عايشة في التندرا.",
+   "rel": "steppe (سهوب) · wilderness (برية)"
+  },
+  {
+   "w": "savanna",
+   "ipa": "/səˈvænə/",
+   "pron": "سافانا",
+   "pos": "noun",
+   "ar": "سافانا",
+   "ex": "Lions hunt on the African savanna.",
+   "ex_ar": "الأسود بتصطاد في سافانا أفريقيا.",
+   "use": "savanna = أرض عشب واسعة فيها شجر قليل. savannah كمان.",
+   "ex2": "The savanna is dry in summer.",
+   "ex2_ar": "السافانا جافة في الصيف.",
+   "rel": "grassland (مراعي) · plain (سهل)"
+  },
+  {
+   "w": "oasis",
+   "ipa": "/əʊˈeɪsɪs/",
+   "pron": "أويسس",
+   "pos": "noun",
+   "ar": "واحة",
+   "ex": "They rested at an oasis in the desert.",
+   "ex_ar": "ارتاحوا في واحة في الصحرا.",
+   "use": "oasis = مكان فيه مية وشجر وسط صحرا. الجمع oases.",
+   "ex2": "The garden was an oasis of calm.",
+   "ex2_ar": "الجنينة كانت واحة هدوء.",
+   "rel": "haven (ملاذ) · refuge (مأوى)"
+  },
+  {
+   "w": "dune",
+   "ipa": "/djuːn/",
+   "pron": "ديون",
+   "pos": "noun",
+   "ar": "كثيب رملي",
+   "ex": "The wind moved the sand dune.",
+   "ex_ar": "الريح حركت الكثيب الرملي.",
+   "use": "dune = تل رمل بتعمله الريح.",
+   "ex2": "We climbed the highest dune.",
+   "ex2_ar": "طلعنا أعلى كثيب.",
+   "rel": "sandhill (تل رمل) · mound (كومة)"
+  },
+  {
+   "w": "continent",
+   "ipa": "/ˈkɒntɪnənt/",
+   "pron": "كونتينَنت",
+   "pos": "noun",
+   "ar": "قارة",
+   "ex": "Africa is the second largest continent.",
+   "ex_ar": "أفريقيا ثاني أكبر قارة.",
+   "use": "continent = قارة. the Continent = أوروبا عند البريطانيين.",
+   "ex2": "She has lived on three continents.",
+   "ex2_ar": "عاشت في تلات قارات.",
+   "rel": "landmass (كتلة أرضية) · mainland (البر الرئيسي)"
+  },
+  {
+   "w": "hemisphere",
+   "ipa": "/ˈhemɪsfɪə/",
+   "pron": "هيميسفير",
+   "pos": "noun",
+   "ar": "نصف الكرة",
+   "ex": "Egypt is in the northern hemisphere.",
+   "ex_ar": "مصر في نصف الكرة الشمالي.",
+   "use": "hemisphere = نصف الأرض، أو نصف المخ.",
+   "ex2": "The left hemisphere controls speech.",
+   "ex2_ar": "النصف الأيسر بيتحكم في الكلام.",
+   "rel": "half (نصف) · region (منطقة)"
+  }
+ ],
+ "grammar": {
+  "title": "Articles with geographical names",
+  "ar": "من غير أداة (zero article) مع: قارات وبلاد مفردة وجبال مفردة وبحيرات: Africa, Egypt, Mount Everest, Lake Victoria. مع the: جموع (the Alps, the Netherlands)، وصحاري (the Sahara)، وبحار ومحيطات وأنهار (the Nile, the Red Sea)، وخلجان ومضايق (the Gulf of Suez)، وجزر مجموعات (the Canary Islands)، وبلاد فيها republic/kingdom (the United Kingdom).",
+  "examples": [
+   [
+    "The Nile flows through Egypt into the Mediterranean.",
+    "النيل بيجري في مصر ويصب في المتوسط."
+   ],
+   [
+    "Mount Everest is in the Himalayas.",
+    "إفرست في جبال الهيمالايا."
+   ],
+   [
+    "The Gulf of Suez lies between Africa and Sinai.",
+    "خليج السويس بين أفريقيا وسينا."
+   ],
+   [
+    "Lake Victoria is bigger than the Dead Sea.",
+    "بحيرة فيكتوريا أكبر من البحر الميت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is Sinai a peninsula?",
+   "ar": "هل سينا شبه جزيرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it lies between the Gulf of Suez and the Gulf of Aqaba.",
+   "ar": "أيوه، بين خليج السويس وخليج العقبة."
+  },
+  {
+   "spk": "A",
+   "text": "And the Nile delta is in the north?",
+   "ar": "ودلتا النيل في الشمال؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, where the Nile meets the Mediterranean.",
+   "ar": "أيوه، حيث بيقابل النيل المتوسط."
+  },
+  {
+   "spk": "A",
+   "text": "Which is higher, Mount Everest or the Alps?",
+   "ar": "أيهم أعلى، إفرست ولا الألب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Everest, of course. Its summit is in the Himalayas.",
+   "ar": "إفرست طبعاً. قمته في الهيمالايا."
+  },
+  {
+   "spk": "A",
+   "text": "I'd love to see an oasis in the Sahara.",
+   "ar": "نفسي أشوف واحة في الصحرا الكبرى."
+  },
+  {
+   "spk": "B",
+   "text": "Egypt has several, including Siwa.",
+   "ar": "مصر فيها عدة واحات، منها سيوة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ Nile flows through Egypt.",
+   "options": [
+    "The",
+    "A",
+    "-",
+    "An"
+   ],
+   "answer": 0,
+   "why": "الأنهار مع the."
+  },
+  {
+   "type": "mcq",
+   "q": "We climbed ___ Mount Everest.",
+   "options": [
+    "-",
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": 0,
+   "why": "جبل مفرد من غير the."
+  },
+  {
+   "type": "mcq",
+   "q": "She travelled across ___ Alps.",
+   "options": [
+    "the",
+    "-",
+    "a",
+    "one"
+   ],
+   "answer": 0,
+   "why": "سلاسل الجبال مع the."
+  },
+  {
+   "type": "mcq",
+   "q": "I'd like to visit ___ Lake Victoria.",
+   "options": [
+    "-",
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": 0,
+   "why": "بحيرة مفردة من غير the."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a very narrow sea passage between two seas?",
+   "options": [
+    "strait",
+    "dune",
+    "ridge",
+    "plateau"
+   ],
+   "answer": 0,
+   "why": "strait = مضيق مائي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plateau\" mean?",
+   "options": [
+    "خليج صغير",
+    "هضبة",
+    "رأس بحري",
+    "مضيق صخري"
+   ],
+   "answer": 1,
+   "why": "plateau = هضبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"basin\" mean?",
+   "options": [
+    "قمة",
+    "سلسلة جبلية ضيقة",
+    "منحدر",
+    "حوض"
+   ],
+   "answer": 3,
+   "why": "basin = حوض"
+  },
+  {
+   "type": "fill",
+   "q": "Sinai is a ___ between two seas.",
+   "answers": [
+    "peninsula"
+   ],
+   "why": "الكلمة المناسبة هنا: peninsula (شبه جزيرة)"
+  },
+  {
+   "type": "fill",
+   "q": "A river runs through the ___.",
+   "answers": [
+    "gorge"
+   ],
+   "why": "الكلمة المناسبة هنا: gorge (مضيق صخري)"
+  },
+  {
+   "type": "fill",
+   "q": "Ships sail around the ___ of Good Hope.",
+   "answers": [
+    "Cape"
+   ],
+   "why": "الكلمة المناسبة هنا: cape (رأس بحري)"
+  },
+  {
+   "type": "fill",
+   "q": "Only a tenth of an ___ is visible.",
+   "answers": [
+    "iceberg"
+   ],
+   "why": "الكلمة المناسبة هنا: iceberg (جبل جليدي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"archipelago\" mean?",
+   "options": [
+    "منحدر",
+    "دلتا",
+    "رأس بحري",
+    "أرخبيل"
+   ],
+   "answer": 3,
+   "why": "archipelago = أرخبيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gulf\" mean?",
+   "options": [
+    "خليج كبير",
+    "حوض",
+    "جبل جليدي",
+    "كثيب رملي"
+   ],
+   "answer": 0,
+   "why": "gulf = خليج كبير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ridge\" mean?",
+   "options": [
+    "سلسلة جبلية ضيقة",
+    "هضبة",
+    "التندرا",
+    "قارة"
+   ],
+   "answer": 0,
+   "why": "ridge = سلسلة جبلية ضيقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"savanna\" mean?",
+   "options": [
+    "هضبة",
+    "سافانا",
+    "خليج كبير",
+    "قارة"
+   ],
+   "answer": 1,
+   "why": "savanna = سافانا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hemisphere\" mean?",
+   "options": [
+    "هضبة",
+    "نصف الكرة",
+    "خليج كبير",
+    "قمة"
+   ],
+   "answer": 1,
+   "why": "hemisphere = نصف الكرة"
+  }
+ ]
+}
