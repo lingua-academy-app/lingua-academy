@@ -10,6 +10,58 @@
  "explain_ar": "اختبار الوحدة التانية بيراجع الماضي: الأفعال المنتظمة بـ ed (visited, stopped, studied)، والأفعال الشاذة (went, bought, had, met)، و was/were، والسؤال بـ Did والنفي بـ didn't + مصدر، وكلمات الوحدة زي barbecue و delay و hostel و fireworks. خد بالك من الفاعل: he/she/it كان بياخد s في المضارع، لكن في الماضي مافيش s خالص: she went مش she wents. واقرا الجملة كلها قبل ما تختار، لأن كلمة زي yesterday أو last night بتحكم على الزمن.",
  "vocab": [
   {
+   "w": "sea",
+   "ipa": "/siː/",
+   "ar": "بحر",
+   "pron": "سي",
+   "pos": "noun",
+   "ex": "We walked by the sea and watched the boats.",
+   "ex_ar": "مشينا جانب البحر واتفرجنا على المراكب.",
+   "rel": "beach (قريب) · mountain (مختلف)",
+   "use": "by the sea = جانب البحر، وجوّه الماية = in the sea.",
+   "ex2": "The sea was cold, so we didn't swim.",
+   "ex2_ar": "البحر كان بارد، فما سبحناش."
+  },
+  {
+   "w": "song",
+   "ipa": "/sɒŋ/",
+   "ar": "أغنية",
+   "pron": "سونج",
+   "pos": "noun",
+   "ex": "They played my favourite song at the party.",
+   "ex_ar": "شغّلوا أغنيتي المفضلة في الحفلة.",
+   "rel": "music (أعم) · singer (الشخص)",
+   "use": "song = الأغنية نفسها، والفعل sing يعني يغني.",
+   "ex2": "She sang a song in English.",
+   "ex2_ar": "هي غنّت أغنية بالإنجليزي."
+  },
+  {
+   "w": "dance",
+   "ipa": "/dɑːns/",
+   "ar": "يرقص / رقصة",
+   "pron": "دانس",
+   "pos": "verb",
+   "ex": "We danced for two hours at the wedding.",
+   "ex_ar": "رقصنا ساعتين في الفرح.",
+   "rel": "dancer (الشخص) · sing (نشاط قريب)",
+   "use": "dance = يرقص، والشخص اللي بيرقص اسمه dancer.",
+   "ex2": "I can't dance very well.",
+   "ex2_ar": "أنا مابعرفش أرقص كويس."
+  },
+  {
+   "w": "flower",
+   "ipa": "/ˈflaʊə/",
+   "ar": "زهرة",
+   "pron": "فلاور",
+   "pos": "noun",
+   "ex": "He bought some flowers for his mother.",
+   "ex_ar": "اشترى ورد لمامته.",
+   "rel": "garden (مكان) · tree (أكبر)",
+   "use": "flower = زهرة واحدة، وflowers = ورد بالجملة.",
+   "ex2": "The flowers in the garden are beautiful.",
+   "ex2_ar": "الورد اللي في الجنينة جميل."
+  },
+  {
    "w": "whole",
    "ipa": "/həʊl/",
    "ar": "كامل / كله",
@@ -24,97 +76,43 @@
    "ex2_ar": "قضينا اليوم كله على البحر."
   },
   {
-   "w": "queue",
-   "ipa": "/kjuː/",
-   "ar": "طابور",
-   "pron": "كيو",
-   "pos": "noun / verb",
-   "ex": "We waited in a queue for half an hour.",
-   "ex_ar": "استنينا في طابور نص ساعة.",
-   "rel": "line (مرادف أمريكي) · no wait (عكس)",
-   "use": "stand in a queue / queue for tickets.",
-   "ant": "no queue",
-   "ex2": "There was a long queue at the ticket office.",
-   "ex2_ar": "كان في طابور طويل عند شباك التذاكر."
-  },
-  {
-   "w": "apologize",
-   "ipa": "/əˈpɒlədʒaɪz/",
-   "ar": "يعتذر",
-   "pron": "أبولُجايز",
-   "pos": "verb",
-   "ex": "The guide apologized for the delay.",
-   "ex_ar": "المرشد اعتذر عن التأخير.",
-   "rel": "say sorry (مرادف) · thank (مختلف)",
-   "use": "apologize for + سبب.",
-   "ex2": "He apologized for being late.",
-   "ex2_ar": "هو اعتذر إنه اتأخر."
-  },
-  {
-   "w": "disappointed",
-   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
-   "ar": "محبط / مخيَّب",
-   "pron": "دِسَبوينتِد",
+   "w": "unhappy",
+   "ipa": "/ʌnˈhæpi/",
+   "ar": "مش مبسوط",
+   "pron": "أنهابّي",
    "pos": "adjective",
-   "ex": "I was disappointed because we missed the parade.",
-   "ex_ar": "كنت محبط لأننا فوّتنا الاستعراض.",
-   "rel": "sad (مرادف) · delighted (عكس)",
-   "use": "disappointed with/about something.",
-   "ant": "delighted",
-   "ex2": "I was disappointed with the film.",
-   "ex2_ar": "كنت مخيَّب من الفيلم."
+   "ex": "He was unhappy because he missed the concert.",
+   "ex_ar": "كان مش مبسوط عشان فاته الحفلة.",
+   "rel": "sad (أقوى شوية) · happy (عكس في المعنى)",
+   "use": "unhappy أهدى من sad، وعكسها happy.",
+   "ex2": "She looked unhappy after the phone call.",
+   "ex2_ar": "كان شكلها مش مبسوطة بعد التليفون."
   },
   {
-   "w": "delay",
-   "ipa": "/dɪˈleɪ/",
-   "ar": "تأخير / يتأخر",
-   "pron": "ديلاي",
-   "pos": "noun / verb",
-   "ex": "There was a long delay because of the traffic.",
-   "ex_ar": "كان في تأخير طويل بسبب الزحمة.",
-   "rel": "late (مرادف قريب) · on time (عكس)",
-   "use": "a delay of two hours / a two-hour delay.",
-   "ex2": "Our flight had a two-hour delay.",
-   "ex2_ar": "طيارتنا اتأخرت ساعتين."
+   "w": "scared",
+   "ipa": "/skeəd/",
+   "ar": "خايف",
+   "pron": "سكيرد",
+   "pos": "adjective",
+   "ex": "I was scared when the lights went off.",
+   "ex_ar": "كنت خايف لما النور قطع.",
+   "rel": "afraid (مرادف) · brave (عكس في المعنى)",
+   "use": "scared = خايف، وbe scared of = يخاف من حاجة.",
+   "ex2": "My sister is scared of dogs.",
+   "ex2_ar": "أختي بتخاف من الكلاب."
   },
   {
-   "w": "fireworks",
-   "ipa": "/ˈfaɪəwɜːks/",
-   "ar": "ألعاب نارية",
-   "pron": "فايَوركس",
-   "pos": "noun",
-   "ex": "The fireworks were beautiful, but they were very loud.",
-   "ex_ar": "الألعاب النارية كانت جميلة، بس صوتها كان عالي جداً.",
-   "rel": "celebration (مرتبط) · silence (عكس)",
-   "use": "دايماً جمع: a fireworks display.",
-   "ex2": "The fireworks started after dark.",
-   "ex2_ar": "الألعاب النارية بدأت بعد ما ظلم."
-  },
-  {
-   "w": "barbecue",
-   "ipa": "/ˈbɑːbɪkjuː/",
-   "ar": "شوي / حفلة شوي",
-   "pron": "باربيكيو",
-   "pos": "noun / verb",
-   "ex": "We had a barbecue on Friday and invited the whole family.",
-   "ex_ar": "عملنا شوي يوم الجمعة وعزمنا العيلة كلها.",
-   "rel": "grill (مرادف قريب) · picnic (مختلف)",
-   "use": "have a barbecue / go to a barbecue.",
-   "ex2": "We had a barbecue in the garden on Friday.",
-   "ex2_ar": "عملنا شوي في الجنينة يوم الجمعة."
-  },
-  {
-   "w": "hostel",
-   "ipa": "/ˈhɒstl/",
-   "ar": "بيت شباب",
-   "pron": "هوستِل",
-   "pos": "noun",
-   "ex": "The hostel was cheap, but it was very crowded.",
-   "ex_ar": "بيت الشباب كان رخيص، بس كان مزدحم جداً.",
-   "rel": "hotel (مقابل) · guesthouse (مرادف قريب)",
-   "use": "stay at a hostel.",
-   "ex2": "We slept in a cheap hostel near the station.",
-   "ex2_ar": "نومنا في بيت شباب رخيص جنب المحطة."
+   "w": "smile",
+   "ipa": "/smaɪl/",
+   "ar": "يبتسم / ابتسامة",
+   "pron": "سمايل",
+   "pos": "verb",
+   "ex": "She smiled when she saw the gift.",
+   "ex_ar": "هي ابتسمت لما شافت الهدية.",
+   "rel": "laugh (بصوت) · face (مرتبط)",
+   "use": "smile = يبتسم من غير صوت، وlaugh = يضحك بصوت.",
+   "ex2": "He had a big smile on his face.",
+   "ex2_ar": "كان في وشه ابتسامة كبيرة."
   }
  ],
  "grammar": {
@@ -270,67 +268,6 @@
    "why": "guests جمع: There were a lot of guests."
   },
   {
-   "type": "fill",
-   "q": "They ___ (stay) at a hostel near the station.",
-   "answers": [
-    "stayed"
-   ],
-   "why": "ماضي منتظم: stayed."
-  },
-  {
-   "type": "fill",
-   "q": "Where ___ you ___ (go) after the concert?",
-   "answers": [
-    "did go",
-    "did, go"
-   ],
-   "why": "Where + did + فاعل + مصدر."
-  },
-  {
-   "type": "fill",
-   "q": "He ___ (apologize) for the delay.",
-   "answers": [
-    "apologized"
-   ],
-   "why": "ماضي منتظم: apologized."
-  },
-  {
-   "type": "order",
-   "words": [
-    "in",
-    "waited",
-    "We",
-    "queue",
-    "a",
-    "long"
-   ],
-   "answer": "We waited in a long queue",
-   "why": "فاعل + فعل + مكان/وصف."
-  },
-  {
-   "type": "order",
-   "words": [
-    "did",
-    "Where",
-    "stay",
-    "you",
-    "weekend",
-    "last"
-   ],
-   "answer": "Where did you stay last weekend",
-   "why": "كلمة استفهام + did + فاعل + مصدر + زمن."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "كان في تأخير ساعتين، وفوّتنا الاستعراض.",
-   "answers": [
-    "There was a two-hour delay, and we missed the parade.",
-    "There was a delay of two hours, and we missed the parade"
-   ],
-   "why": "There was + تأخير، missed = فوّت."
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
    "prompt": "The whole family went to the wedding and the guests were delighted.",
@@ -365,13 +302,72 @@
    "why": "on Sunday + ماضي = visited."
   },
   {
-   "type": "fill",
-   "q": "We ___ (not / have) time to see the gallery.",
-   "answers": [
-    "didn't have",
-    "did not have"
+   "type": "mcq",
+   "q": "What does \"unhappy\" mean?",
+   "options": [
+    "يرقص / رقصة",
+    "خايف",
+    "مش مبسوط",
+    "يبتسم / ابتسامة"
    ],
-   "why": "النفي في الماضي: didn't + have."
+   "answer": 2,
+   "why": "unhappy = مش مبسوط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scared\" mean?",
+   "options": [
+    "يرقص / رقصة",
+    "خايف",
+    "أغنية",
+    "مش مبسوط"
+   ],
+   "answer": 1,
+   "why": "scared = خايف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sea\" mean?",
+   "options": [
+    "بحر",
+    "زهرة",
+    "أغنية",
+    "يبتسم / ابتسامة"
+   ],
+   "answer": 0,
+   "why": "sea = بحر"
+  },
+  {
+   "type": "fill",
+   "q": "We spent the ___ evening at the concert.",
+   "answers": [
+    "whole"
+   ],
+   "why": "الكلمة المناسبة هنا: whole"
+  },
+  {
+   "type": "fill",
+   "q": "We walked by the ___ and watched the boats.",
+   "answers": [
+    "sea"
+   ],
+   "why": "الكلمة المناسبة هنا: sea"
+  },
+  {
+   "type": "fill",
+   "q": "He was ___ because he missed the concert.",
+   "answers": [
+    "unhappy"
+   ],
+   "why": "الكلمة المناسبة هنا: unhappy"
+  },
+  {
+   "type": "fill",
+   "q": "I was ___ when the lights went off.",
+   "answers": [
+    "scared"
+   ],
+   "why": "الكلمة المناسبة هنا: scared"
   }
  ],
  "quiz": [
@@ -400,31 +396,6 @@
    "why": "be في الماضي مع مفرد = Was."
   },
   {
-   "type": "order",
-   "words": [
-    "bought",
-    "I",
-    "postcard",
-    "a",
-    "gallery",
-    "the",
-    "at"
-   ],
-   "answer": "I bought a postcard at the gallery",
-   "why": "فاعل + فعل + مفعول + مكان."
-  },
-  {
-   "type": "order",
-   "words": [
-    "were",
-    "The",
-    "tired",
-    "guests"
-   ],
-   "answer": "The guests were tired",
-   "why": "فاعل جمع + were + صفة."
-  },
-  {
    "type": "mcq",
    "q": "ما معنى: queue",
    "options": [
@@ -435,6 +406,30 @@
    ],
    "answer": 0,
    "why": "queue = طابور."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dance\" mean?",
+   "options": [
+    "يرقص / رقصة",
+    "بحر",
+    "خايف",
+    "مش مبسوط"
+   ],
+   "answer": 0,
+   "why": "dance = يرقص / رقصة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scared\" mean?",
+   "options": [
+    "أغنية",
+    "خايف",
+    "يبتسم / ابتسامة",
+    "بحر"
+   ],
+   "answer": 1,
+   "why": "scared = خايف"
   }
  ]
 }
