@@ -460,7 +460,7 @@
     "why": "nowadays = في أيامنا دي، بتقارن الحاضر بالماضي."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u1-l2",
@@ -924,7 +924,7 @@
     "why": "come round = تعالى البيت / عدّي عليّ."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u1-l3",
@@ -1391,7 +1391,7 @@
     "why": "burn out = إنهاك من الضغط والشغل."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u1-test",
@@ -1817,7 +1817,7 @@
     "why": "once in a while = من وقت للتاني."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u2-l1",
@@ -2283,7 +2283,7 @@
     "why": "seaside = ساحل البحر."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u2-l2",
@@ -2746,7 +2746,7 @@
     "why": "rehearsal = بروفة قبل العرض."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u2-l3",
@@ -3211,7 +3211,7 @@
     "why": "disappointed = محبط / مخيَّب."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u2-test",
@@ -3633,569 +3633,1832 @@
     "why": "queue = طابور."
    }
   ],
-  "rev": 2026120111
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u3-l1",
   "lang": "en",
   "level": "A2",
   "unit": 3,
-  "unit_title": "Places and Travel",
+  "unit_title": "Holidays and Travel Stories",
   "order": 1,
-  "title": "Asking for directions",
-  "goal": "Learn how to ask for and understand directions in the city using polite phrases and basic prepositions.",
-  "explain_ar": "لو أنت ماشي في الشارع في مكان جديد ومش عارف تروح فين، الدرس ده هيعلمك إزاي تسأل عن الطريق باللغة الإنجليزية بطريقة سهلة ومؤدبة. هنستخدم جمل زي 'Excuse me, where is the station?' (لو سمحت، فين المحطة؟) وكلمات وصف المكان زي 'next to' (جنب) و 'turn left' (لف شمال). المهم تكون عارف الاتجاهات الأساسية وتستخدم كلمات مهذبة زي 'Excuse me' عشان تفتح كلام مع أي حد في الشارع.",
+  "title": "Getting there: travel words and the past continuous",
+  "goal": "Describe what was happening during a trip with the past continuous, and use the unit's travel words.",
+  "explain_ar": "الماضي المستمر (past continuous) بيتكون من was/were + الفعل + ing، وبيوصف حاجة كانت شغالة في وقت معين في الماضي: At nine we were waiting at the airport. I was checking in when my phone rang. الفرق عن الماضي البسيط: البسيط حدث خلص (I arrived)، والمستمر كان شغال في الخلفية (I was waiting). بنستخدم while مع المستمر (While I was waiting...) و when مع البسيط (when the announcement came). وفي نفس الجملة: While we were boarding, the gate changed.",
   "vocab": [
    {
-    "w": "straight ahead",
-    "ar": "على طول / للأمام مباشرة",
-    "pron": "ستريت أهيد",
-    "pos": "adv",
-    "ex": "Go straight ahead to find the bank.",
-    "ex_ar": "امشي على طول عشان تلاقي البنك."
-   },
-   {
-    "w": "turn left",
-    "ar": "لف شمال",
-    "pron": "تيرن ليفت",
-    "pos": "phrase",
-    "ex": "Turn left at the traffic lights.",
-    "ex_ar": "لف شمال عند إشارات المرور."
-   },
-   {
-    "w": "turn right",
-    "ar": "لف يمين",
-    "pron": "تيرن رايت",
-    "pos": "phrase",
-    "ex": "Turn right after the supermarket.",
-    "ex_ar": "لف يمين بعد السوبر ماركت."
-   },
-   {
-    "w": "next to",
-    "ar": "بجانب",
-    "pron": "نيكست تو",
-    "pos": "prep",
-    "ex": "The pharmacy is next to the hospital.",
-    "ex_ar": "الصيدلية جنب المستشفى."
-   },
-   {
-    "w": "opposite",
-    "ar": "مقابل / في وش",
-    "pron": "أوبوزيت",
-    "pos": "prep",
-    "ex": "The hotel is opposite the station.",
-    "ex_ar": "الفندق في وش المحطة."
-   },
-   {
-    "w": "corner",
-    "ar": "ناصية / ركن",
-    "pron": "كورنر",
+    "w": "departure",
+    "ipa": "/dɪˈpɑːtʃə/",
+    "ar": "مغادرة / إقلاع",
+    "pron": "دِبَاتشَه",
     "pos": "noun",
-    "ex": "The cafe is on the corner.",
-    "ex_ar": "المقهى على الناصية."
+    "ex": "Our departure was at six in the morning.",
+    "ex_ar": "مغادرتنا كانت الساعة ستة الصبح.",
+    "rel": "arrival (عكس) · leave (فعل مرتبط)",
+    "use": "departure time / departure gate. في المطار بيقولوا departures."
    },
    {
-    "w": "map",
-    "ar": "خريطة",
-    "pron": "ماب",
+    "w": "arrival",
+    "ipa": "/əˈraɪvl/",
+    "ar": "وصول",
+    "pron": "أرايفِل",
     "pos": "noun",
-    "ex": "Let's check the map on my phone.",
-    "ex_ar": "تعال نبص في الخريطة اللي على موبايلي."
+    "ex": "Our arrival was late because of the fog.",
+    "ex_ar": "وصولنا كان متأخر بسبب الشبورة.",
+    "rel": "departure (عكس) · arrive (فعل مرتبط)",
+    "use": "arrival time / arrivals hall."
    },
    {
-    "w": "lost",
-    "ar": "تايه",
-    "pron": "لوست",
-    "pos": "adjective",
-    "ex": "Excuse me, I think I am lost.",
-    "ex_ar": "لو سمحت، أنا أعتقد إني تايه."
+    "w": "resort",
+    "ipa": "/rɪˈzɔːt/",
+    "ar": "منتجع",
+    "pron": "رِزورت",
+    "pos": "noun",
+    "ex": "We stayed at a resort by the sea for five days.",
+    "ex_ar": "قعدنا في منتجع على البحر خمس أيام.",
+    "rel": "hotel (أعم) · hostel (أرخص)",
+    "use": "a beach resort / a ski resort."
+   },
+   {
+    "w": "itinerary",
+    "ipa": "/aɪˈtɪnərəri/",
+    "ar": "برنامج الرحلة",
+    "pron": "آيتِنَرَري",
+    "pos": "noun",
+    "ex": "Our itinerary included three cities in one week.",
+    "ex_ar": "برنامج رحلتنا كان فيه تلات مدن في أسبوع.",
+    "rel": "plan (مرادف) · schedule (مرادف قريب)",
+    "use": "الجمع itineraries. بتستخدم أكتر في السفر المنظم."
+   },
+   {
+    "w": "cruise",
+    "ipa": "/kruːz/",
+    "ar": "رحلة بحرية",
+    "pron": "كروز",
+    "pos": "noun / verb",
+    "ex": "They went on a cruise in the Mediterranean.",
+    "ex_ar": "راحوا رحلة بحرية في البحر المتوسط.",
+    "rel": "boat trip (مرادف قريب) · flight (مختلف)",
+    "use": "go on a cruise. الفعل cruise = يبحر."
+   },
+   {
+    "w": "backpack",
+    "ipa": "/ˈbækpæk/",
+    "ar": "شنطة ظهر",
+    "pron": "باكباك",
+    "pos": "noun",
+    "ex": "I travelled with one backpack for two weeks.",
+    "ex_ar": "سافرت بشنطة ظهر واحدة لمدة أسبوعين.",
+    "rel": "suitcase (مقابل) · bag (أعم)",
+    "use": "backpacking = السفر بشنطة ظهر بميزانية صغيرة."
+   },
+   {
+    "w": "check-in",
+    "ipa": "/ˈtʃek ɪn/",
+    "ar": "تسجيل الوصول",
+    "pron": "تشيك إن",
+    "pos": "noun / verb",
+    "ex": "The check-in opened two hours before the flight.",
+    "ex_ar": "تسجيل الوصول فتح ساعتين قبل الطيارة.",
+    "rel": "boarding (اللي بعده) · check-out (في الفندق)",
+    "use": "check-in desk / online check-in. الفعل check in (من غير شرطة)."
+   },
+   {
+    "w": "customs",
+    "ipa": "/ˈkʌstəmz/",
+    "ar": "الجمارك",
+    "pron": "كستَمز",
+    "pos": "noun",
+    "ex": "We waited twenty minutes at customs.",
+    "ex_ar": "استنينا عشرين دقيقة في الجمارك.",
+    "rel": "security (مرادف قريب) · passport control (مرتبط)",
+    "use": "go through customs. دايماً جمع."
+   },
+   {
+    "w": "currency",
+    "ipa": "/ˈkʌrənsi/",
+    "ar": "عملة",
+    "pron": "كارَنسي",
+    "pos": "noun",
+    "ex": "What's the local currency in Turkey?",
+    "ex_ar": "إيه العملة المحلية في تركيا؟",
+    "rel": "money (أعم) · exchange rate (مرتبط)",
+    "use": "foreign currency = عملة أجنبية."
+   },
+   {
+    "w": "exchange",
+    "ipa": "/ɪksˈtʃeɪndʒ/",
+    "ar": "يستبدل / صرف",
+    "pron": "إكستشينج",
+    "pos": "verb / noun",
+    "ex": "I exchanged some money at the airport.",
+    "ex_ar": "صرفت شوية فلوس في المطار.",
+    "rel": "change (مرادف قريب) · keep (عكس)",
+    "use": "exchange rate = سعر الصرف. exchange money = يصرف."
+   },
+   {
+    "w": "guidebook",
+    "ipa": "/ˈɡaɪdbʊk/",
+    "ar": "دليل / كتاب سياحي",
+    "pron": "جايدبوك",
+    "pos": "noun",
+    "ex": "The guidebook had a map of the old city.",
+    "ex_ar": "الدليل كان فيه خريطة المدينة القديمة.",
+    "rel": "guide (الشخص) · map (مرتبط)",
+    "use": "كتاب فيه معلومات عن مكان."
+   },
+   {
+    "w": "landmark",
+    "ipa": "/ˈlændmɑːk/",
+    "ar": "معلم سياحي / علامة مميزة",
+    "pron": "لاندمارك",
+    "pos": "noun",
+    "ex": "We visited the most famous landmark in the city.",
+    "ex_ar": "زرنا أشهر معلم سياحي في المدينة.",
+    "rel": "monument (مرادف قريب) · ordinary building (عكس)",
+    "use": "a famous landmark. كمان بمعنى علامة تعرف بها المكان."
+   },
+   {
+    "w": "sunset",
+    "ipa": "/ˈsʌnset/",
+    "ar": "غروب الشمس",
+    "pron": "سَنسِت",
+    "pos": "noun",
+    "ex": "We watched the sunset from the boat.",
+    "ex_ar": "اتفرجنا على الغروب من المركب.",
+    "rel": "sunrise (عكس) · dusk (مرادف)",
+    "use": "at sunset = وقت الغروب."
+   },
+   {
+    "w": "view",
+    "ipa": "/vjuː/",
+    "ar": "منظر / إطلالة",
+    "pron": "فيو",
+    "pos": "noun",
+    "ex": "Our room had a view of the mountains.",
+    "ex_ar": "أوضتنا كان ليها إطلالة على الجبال.",
+    "rel": "sight (مرادف) · blind wall (عكس)",
+    "use": "a view of + مكان. كمان بمعنى رأي: in my view."
+   },
+   {
+    "w": "adventure",
+    "ipa": "/ədˈventʃə/",
+    "ar": "مغامرة",
+    "pron": "أدفنتشَه",
+    "pos": "noun",
+    "ex": "The trip was a real adventure from start to finish.",
+    "ex_ar": "الرحلة كانت مغامرة حقيقية من أولها لآخرها.",
+    "rel": "experience (مرادف قريب) · routine (عكس)",
+    "use": "an adventure / a sense of adventure."
+   },
+   {
+    "w": "boat",
+    "ipa": "/bəʊt/",
+    "ar": "مركب / قارب",
+    "pron": "بوت",
+    "pos": "noun",
+    "ex": "We took a small boat to the island.",
+    "ex_ar": "ركبنا مركب صغير للجزيرة.",
+    "rel": "ship (أكبر) · ferry (مركب كبير للركاب)",
+    "use": "by boat = بالمركب."
+   },
+   {
+    "w": "ferry",
+    "ipa": "/ˈferi/",
+    "ar": "معدية / عبّارة",
+    "pron": "فيري",
+    "pos": "noun",
+    "ex": "The ferry leaves every hour from the harbour.",
+    "ex_ar": "المعدية بتمشي كل ساعة من الميناء.",
+    "rel": "boat (أعم) · plane (مختلف)",
+    "use": "take the ferry / by ferry."
    }
   ],
   "grammar": {
-   "title": "Imperatives for Directions & Where is...",
-   "ar": "عشان نسأل عن مكان بنستخدم الصيغة 'Where is...' ولما نيدي تعليمات أو اتجاهات لشخص بنستخدم صيغة الأمر (Imperative) اللي بتبدأ بالفعل في المصدر علطول بدون فاعل، زي 'Go' أو 'Turn'.",
+   "title": "Past continuous: was / were + verb-ing",
+   "ar": "التكوين: was/were + الفعل + ing. الاستخدام: حاجة كانت شغالة في وقت معين في الماضي (At eight we were having breakfast)، أو خلفية لحدث تاني (I was checking in when the phone rang). الفرق: الماضي البسيط بيحكي حدث كامل خلص، والمستمر بيحكي الوضع اللي كان موجود. while + المستمر: While we were waiting, it started to rain. when + البسيط: When the announcement came, everyone stood up. النفي: wasn't/weren't + ing. السؤال: What were you doing at six? — I was sleeping.",
    "examples": [
     [
-     "Where is the nearest bank?",
-     "فين أقرب بنك؟"
+     "At nine we were still waiting at customs.",
+     "الساعة تسعة كنا لسه بنستنى في الجمارك."
     ],
     [
-     "Turn left at the corner.",
-     "لف شمال عند الناصية."
+     "I was looking at the guidebook when I heard my name.",
+     "كنت ببص في الدليل لما سمعت اسمي."
     ],
     [
-     "Go straight ahead.",
-     "امشي على طول."
+     "While we were boarding, the gate changed.",
+     "وأحنا بنطلع الطيارة، البوابة اتغيرت."
     ],
     [
-     "Cross the street.",
-     "اعبر الشارع."
+     "They weren't staying at a resort, they were camping.",
+     "هما مكانوش قاعدين في منتجع، كانوا في تخييم."
+    ],
+    [
+     "What were you doing at sunset? — We were watching it from the boat.",
+     "كنت بتعمل إيه وقت الغروب؟ — كنا بنتفرج عليه من المركب."
+    ],
+    [
+     "It was raining when we arrived at the island.",
+     "كانت بتمطر لما وصلنا الجزيرة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I was wait at the airport.",
+     "I was waiting at the airport.",
+     "المستمر محتاج ing على الفعل."
+    ],
+    [
+     "While I waited, the phone rang.",
+     "While I was waiting, the phone rang.",
+     "بعد while بنستخدم المستمر للخلفية."
+    ],
+    [
+     "We were go to the beach.",
+     "We were going to the beach.",
+     "were + ing، مش were + مصدر."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Excuse me, where is the train station?",
-    "ar": "لو سمحت، فين محطة القطر؟"
+    "text": "How was your trip? Did everything go well?",
+    "ar": "رحلتك كانت عاملة إيه؟ كل حاجة مشيت تمام؟"
    },
    {
     "spk": "B",
-    "text": "Go straight ahead, then turn left at the corner.",
-    "ar": "امشي على طول، بعدين لف شمال عند الناصية."
+    "text": "Not exactly. At six in the morning we were checking in when they announced a delay.",
+    "ar": "مش بالظبط. الساعة ستة الصبح كنا بنسجل الوصول لما أعلنوا تأخير."
    },
    {
     "spk": "A",
-    "text": "Is it far from here?",
-    "ar": "هل هي بعيدة من هنا؟"
+    "text": "Why? What was happening?",
+    "ar": "ليه؟ كان بيحصل إيه؟"
    },
    {
     "spk": "B",
-    "text": "No, it's very close. It's next to the big hotel.",
-    "ar": "لا، قريبة جداً. هي جنب الفندق الكبير."
+    "text": "There was fog, and they were checking the runway. We waited three hours.",
+    "ar": "كان في شبورة، وكانوا بيراجعوا المدرج. استنينا تلات ساعات."
    },
    {
     "spk": "A",
-    "text": "Thank you so much for your help.",
-    "ar": "شكراً جزيلاً لمساعدتك."
+    "text": "And the resort? Was it good?",
+    "ar": "والمنتجع؟ كان حلو؟"
    },
    {
     "spk": "B",
-    "text": "You're welcome. Have a nice day!",
-    "ar": "العفو. أتمنى لك يوم لطيف!"
+    "text": "Yes, it was lovely. Our room had a view of the sea and we watched the sunset every evening.",
+    "ar": "أيوه، كان جميل. أوضتنا كان ليها إطلالة على البحر وكنا بنتفرج على الغروب كل مسا."
+   },
+   {
+    "spk": "A",
+    "text": "Did you exchange money at the airport?",
+    "ar": "صرفت فلوس في المطار؟"
+   },
+   {
+    "spk": "B",
+    "text": "Unfortunately yes, and the rate was terrible. Next time I'll use the local currency exchange in town.",
+    "ar": "للأسف أيوه، والسعر كان فظيع. المرة الجاية هستخدم محل الصرف في البلد."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Which phrase is used to ask for a place?",
+    "q": "At eight o'clock we ___ breakfast at the hotel.",
     "options": [
-     "The museum is big.",
-     "I like the museum.",
-     "Where is the museum?",
-     "Open the museum."
+     "had",
+     "were having",
+     "have",
+     "are having"
     ],
-    "answer": 2,
-    "why": "بنستخدم Where is للسؤال عن مكان أي شيء."
+    "answer": 1,
+    "why": "وقت معين في الماضي + وصف الوضع = past continuous."
+   },
+   {
+    "type": "mcq",
+    "q": "While we ___ for the ferry, it started to rain.",
+    "options": [
+     "waited",
+     "were waiting",
+     "wait",
+     "are waiting"
+    ],
+    "answer": 1,
+    "why": "بعد while بنستخدم الماضي المستمر."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: Our room had a view of the mountains",
+    "options": [
+     "أوضتنا كانت جنب الجبل",
+     "أوضتنا كان ليها إطلالة على الجبال",
+     "أوضتنا كانت في الجبل",
+     "أوضتنا كانت من غير شبابيك"
+    ],
+    "answer": 1,
+    "why": "a view of = إطلالة على."
+   },
+   {
+    "type": "mcq",
+    "q": "I ___ some money at the airport before the flight.",
+    "options": [
+     "exchanged",
+     "exchange",
+     "exchanging",
+     "exchanges"
+    ],
+    "answer": 0,
+    "why": "ماضي منتظم: exchanged."
    },
    {
     "type": "tf",
-    "q": "To tell someone to go straight, you say 'Turn left'.",
+    "q": "\"Customs\" is where you show your passport and bags at a border.",
+    "answer": true,
+    "why": "customs = الجمارك."
+   },
+   {
+    "type": "tf",
+    "q": "We say: I was wait for the boat.",
     "answer": false,
-    "why": "Go straight تعني امشي على طول، وليس لف شمال."
+    "why": "المستمر: was waiting."
    },
    {
     "type": "fill",
-    "q": "The bank is ___ to the post office.",
+    "q": "They ___ (not / stay) at a resort; they were camping.",
     "answers": [
-     "next"
+     "weren't staying",
+     "were not staying"
     ],
-    "why": "التعبير الصحيح هو next to بمعني بجانب."
+    "why": "نفي المستمر: weren't + ing."
+   },
+   {
+    "type": "fill",
+    "q": "We waited twenty minutes at ___ before we got our bags.",
+    "answers": [
+     "customs"
+    ],
+    "why": "الجمارك = customs."
    },
    {
     "type": "order",
     "words": [
-     "left",
-     "turn",
-     "at",
-     "corner",
-     "the"
+     "was",
+     "She",
+     "the",
+     "reading",
+     "when",
+     "guidebook",
+     "I",
+     "arrived"
     ],
-    "answer": "turn left at the corner",
-    "hint": "رتب الجملة لتعني: لف شمال عند الناصية"
+    "answer": "She was reading the guidebook when I arrived",
+    "why": "خلفية مستمرة + when + حدث بسيط."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "لف يمين بعد البنك.",
+    "prompt": "كنا بنتفرج على الغروب من المركب لما بدأنا نرجع.",
     "answers": [
-     "Turn right after the bank."
+     "We were watching the sunset from the boat when we started to go back.",
+     "We were watching the sunset from the boat when we started going back"
     ],
-    "why": "لف يمين تعني Turn right وبعد البنك تعني after the bank."
+    "why": "were watching للمستمر، when + ماضي بسيط."
    },
    {
-    "type": "mcq",
-    "q": "If you don't know where you are, you feel...",
-    "options": [
-     "lost",
-     "happy",
-     "hungry",
-     "early"
-    ],
-    "answer": 0,
-    "why": "كلمة lost تعني تايه."
-   },
-   {
-    "type": "tf",
-    "q": "'Opposite' means something is facing or across from another place.",
-    "answer": true,
-    "why": "معناها مقابل أو في وش المكان."
-   },
-   {
-    "type": "fill",
-    "q": "Excuse ___, where is the hospital?",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Our itinerary included a cruise and two days at a resort.",
     "answers": [
-     "me"
+     "برنامج رحلتنا كان فيه رحلة بحرية ويومين في منتجع.",
+     "برنامجنا كان فيه رحلة بحرية ويومين في منتجع"
     ],
-    "why": "العبارة الشهيرة لبدء الكلام هي Excuse me."
-   },
-   {
-    "type": "order",
-    "words": [
-     "ahead",
-     "straight",
-     "Go"
-    ],
-    "answer": "Go straight ahead",
-    "hint": "رتب الجملة لتعني: امشي على طول"
+    "why": "itinerary = برنامج الرحلة، cruise = رحلة بحرية."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Choose the correct question to ask for the station:",
+    "q": "What ___ you ___ at ten last night?",
     "options": [
-     "The station where is?",
-     "Station is the where?",
-     "Where is the station?",
-     "Is where the station?"
+     "did / do",
+     "were / doing",
+     "was / doing",
+     "are / doing"
     ],
-    "answer": 2,
-    "why": "التكوين الصحيح للسؤال هو Where is the station?"
+    "answer": 1,
+    "why": "you + المستمر = were doing."
    },
    {
     "type": "mcq",
-    "q": "What do you say when someone helps you with directions?",
+    "q": "The check-in desk ___ closed when we arrived.",
     "options": [
-     "Thank you",
-     "Sorry",
-     "Hello",
-     "Goodbye"
+     "was",
+     "were",
+     "is",
+     "be"
     ],
     "answer": 0,
-    "why": "بتقول Thank you للشكر."
+    "why": "desk مفرد = was."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means the place you go through when you leave a country?",
+    "options": [
+     "departure",
+     "arrival",
+     "landmark",
+     "currency"
+    ],
+    "answer": 0,
+    "why": "departure = المغادرة."
    },
    {
     "type": "order",
     "words": [
-     "station",
-     "train",
-     "is",
-     "Where",
-     "the"
+     "were",
+     "They",
+     "at",
+     "waiting",
+     "customs"
     ],
-    "answer": "Where is the train station",
-    "hint": "رتب الكلمات لتكون سؤالاً صحيحاً"
+    "answer": "They were waiting at customs",
+    "why": "were + ing + مكان."
    },
    {
     "type": "mcq",
-    "q": "Which word means 'في وش' or facing?",
+    "q": "ما معنى: landmark",
     "options": [
-     "behind",
-     "opposite",
-     "on",
-     "under"
+     "علامة على الخريطة بس",
+     "معلم سياحي مشهور",
+     "محل صرف",
+     "تأشيرة"
     ],
     "answer": 1,
-    "why": "كلمة opposite تعني مقابل أو في وش المكان."
+    "why": "landmark = معلم سياحي / علامة مميزة."
    }
   ],
-  "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [],
-   "at": "2026-11-30",
-   "humanReviewed": false
-  }
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u3-l2",
   "lang": "en",
   "level": "A2",
   "unit": 3,
-  "unit_title": "Places and Travel",
+  "unit_title": "Holidays and Travel Stories",
   "order": 2,
-  "title": "Transport and tickets",
-  "goal": "Learn how to ask for tickets, talk about transport, and understand travel times and prices in English.",
-  "explain_ar": "أهلاً بيك يا صديقي في درس جديد! النهاردة هنتكلم عن المواصلات (Transport) وإزاي تقطع تذكرة (Ticket) وأنت بتسافر. مثلاً لما تحب تسأل: (How much is a ticket to Cairo?) يعني \"بكام التذكرة للقاهرة؟\"، أو تقول: (I want a return ticket, please) يعني \"عايز تذكرة ذهاب وعودة لو سمحت\". الكلمات دي هتساعدك جداً في محطة القطر أو الأتوبيس. يلا بينا نتعلم الكلمات الجديدة ونسافر سوا!",
+  "title": "Places and weather: when and while",
+  "goal": "Describe places and weather on a trip, and join a background action with a sudden event using when and while.",
+  "explain_ar": "لما بتحكي رحلة، بتحتاج توصف المكان والجو: the mountains, the desert, an island, fog, a thunderstorm. وكمان بتحتاج تربط حدثين: حاجة كانت شغالة (مستمر) وحاجة حصلت فجأة (بسيط). while + المستمر: While we were walking in the valley, we saw a waterfall. when + البسيط: When the thunderstorm started, we ran to the car. لاحظ إن when ممكن تيجي مع المستمر كمان لو المقصود اللحظة: When we were exploring the ruins, a guide called us. الفرق الأساسي: المستمر = خلفية، البسيط = الحدث اللي بيغيّر الحكاية.",
   "vocab": [
    {
-    "w": "ticket",
-    "ar": "تذكرة",
-    "pron": "تِكِت",
+    "w": "mountain",
+    "ipa": "/ˈmaʊntən/",
+    "ar": "جبل",
+    "pron": "ماونتِن",
     "pos": "noun",
-    "ex": "I need a ticket to Alexandria.",
-    "ex_ar": "أنا محتاج تذكرة لإسكندرية."
+    "ex": "We drove through the mountains for three hours.",
+    "ex_ar": "سوقنا في الجبال تلات ساعات.",
+    "rel": "hill (أصغر) · valley (عكس في الارتفاع)",
+    "use": "in the mountains = في الجبال. الجمع mountains."
    },
    {
-    "w": "station",
-    "ar": "محطة",
-    "pron": "ستِيشِن",
+    "w": "desert",
+    "ipa": "/ˈdezət/",
+    "ar": "صحرا",
+    "pron": "ديزَت",
     "pos": "noun",
-    "ex": "The train station is very busy today.",
-    "ex_ar": "محطة القطار زحمة جداً النهاردة."
+    "ex": "The desert was beautiful at sunset.",
+    "ex_ar": "الصحرا كانت جميلة وقت الغروب.",
+    "rel": "oasis (مرتبط) · forest (عكس)",
+    "use": "خد بالك: desert (صحرا) بتتنطق ديزَت، و dessert (حلو) بتتنطق دِزيرت."
    },
    {
-    "w": "platform",
-    "ar": "رصيف القطار",
-    "pron": "بلاتفُورم",
+    "w": "island",
+    "ipa": "/ˈaɪlənd/",
+    "ar": "جزيرة",
+    "pron": "آيلَند",
     "pos": "noun",
-    "ex": "Our train leaves from platform 3.",
-    "ex_ar": "قطارنا ماشي من رصيف 3."
+    "ex": "The island has no cars, only small boats.",
+    "ex_ar": "الجزيرة مافيهاش عربيات، بس مراكب صغيرة.",
+    "rel": "coast (مرتبط) · mainland (عكس)",
+    "use": "الحرف s مش بيتنطق: آيلَند."
    },
    {
-    "w": "return ticket",
-    "ar": "تذكرة ذهاب وعودة",
-    "pron": "ريتيرن تِكِت",
-    "pos": "noun",
-    "ex": "A return ticket is cheaper than two singles.",
-    "ex_ar": "تذكرة الذهاب والعودة أرخص من تذكرتين ذهاب فقط."
+    "w": "forecast",
+    "ipa": "/ˈfɔːkɑːst/",
+    "ar": "توقعات الجو",
+    "pron": "فوكاست",
+    "pos": "noun / verb",
+    "ex": "The forecast said rain for the whole week.",
+    "ex_ar": "توقعات الجو قالت مطر الأسبوع كله.",
+    "rel": "prediction (مرادف) · fact (عكس)",
+    "use": "the weather forecast. الماضي forecast (زي ما هي)."
    },
    {
-    "w": "single ticket",
-    "ar": "تذكرة ذهاب فقط",
-    "pron": "سِينگُل تِكِت",
+    "w": "thunderstorm",
+    "ipa": "/ˈθʌndəstɔːm/",
+    "ar": "عاصفة رعدية",
+    "pron": "ثَندَستوم",
     "pos": "noun",
-    "ex": "Can I have a single ticket to Giza?",
-    "ex_ar": "ممكن تذكرة ذهاب بس للجيزة؟"
+    "ex": "A thunderstorm started while we were on the boat.",
+    "ex_ar": "عاصفة رعدية بدأت وأحنا في المركب.",
+    "rel": "storm (مرادف قريب) · clear sky (عكس)",
+    "use": "thunder = الرعد، lightning = البرق."
    },
    {
-    "w": "schedule",
-    "ar": "جدول المواعيد",
-    "pron": "شِديول / سِديول",
+    "w": "fog",
+    "ipa": "/fɒɡ/",
+    "ar": "شبورة / ضباب",
+    "pron": "فوج",
     "pos": "noun",
-    "ex": "Let's check the bus schedule.",
-    "ex_ar": "تعال نشوف جدول مواعيد الأتوبيسات."
+    "ex": "There was heavy fog, so the ferry stopped.",
+    "ex_ar": "كان في شبورة كثيفة، فالمعدية وقفت.",
+    "rel": "mist (أخف) · clear weather (عكس)",
+    "use": "غير معدود: thick fog."
    },
    {
-    "w": "arrive",
-    "ar": "يصل",
-    "pron": "أَرَاايڤ",
+    "w": "explore",
+    "ipa": "/ɪkˈsplɔː/",
+    "ar": "يستكشف",
+    "pron": "إكسبلور",
     "pos": "verb",
-    "ex": "When does the train arrive?",
-    "ex_ar": "القطار بيوصل امتى؟"
+    "ex": "We explored the old town on foot.",
+    "ex_ar": "استكشفنا البلدة القديمة مشي.",
+    "rel": "discover (مرادف قريب) · stay indoors (عكس)",
+    "use": "explore a place. الاسم exploration."
    },
    {
-    "w": "leave",
-    "ar": "يغادر / يرحل",
-    "pron": "لِيڤ",
-    "pos": "verb",
-    "ex": "The bus leaves in ten minutes.",
-    "ex_ar": "الأتوبيس ماشي (بيتحرك) خلال عشر دقايق."
+    "w": "scenery",
+    "ipa": "/ˈsiːnəri/",
+    "ar": "مناظر طبيعية",
+    "pron": "سينَري",
+    "pos": "noun",
+    "ex": "The scenery on the coast road is amazing.",
+    "ex_ar": "المناظر على طريق الساحل رائعة.",
+    "rel": "view (مرادف قريب) · city (مختلف)",
+    "use": "غير معدود: beautiful scenery. مابنقولش sceneries."
+   },
+   {
+    "w": "valley",
+    "ipa": "/ˈvæli/",
+    "ar": "وادي",
+    "pron": "فالي",
+    "pos": "noun",
+    "ex": "We walked down into the valley and found a small river.",
+    "ex_ar": "نزلنا الوادي ولقينا نهر صغير.",
+    "rel": "canyon (مرادف قريب) · mountain (عكس)",
+    "use": "الجمع valleys."
+   },
+   {
+    "w": "waterfall",
+    "ipa": "/ˈwɔːtəfɔːl/",
+    "ar": "شلال",
+    "pron": "ووتَفوول",
+    "pos": "noun",
+    "ex": "The waterfall was the best part of the trip.",
+    "ex_ar": "الشلال كان أحلى حاجة في الرحلة.",
+    "rel": "river (مرتبط) · dry land (عكس)",
+    "use": "الجمع waterfalls."
+   },
+   {
+    "w": "ruins",
+    "ipa": "/ˈruːɪnz/",
+    "ar": "أطلال / آثار",
+    "pron": "روإنز",
+    "pos": "noun",
+    "ex": "We visited the Roman ruins near the coast.",
+    "ex_ar": "زرنا الآثار الرومانية جنب الساحل.",
+    "rel": "monument (مرادف قريب) · new buildings (عكس)",
+    "use": "دايماً جمع في المعنى ده. المفرد ruin = خراب."
+   },
+   {
+    "w": "temple",
+    "ipa": "/ˈtempl/",
+    "ar": "معبد",
+    "pron": "تيمپِل",
+    "pos": "noun",
+    "ex": "The temple was built more than two thousand years ago.",
+    "ex_ar": "المعبد اتبنى من أكتر من ألفين سنة.",
+    "rel": "mosque/church (مقابل) · shrine (مرادف قريب)",
+    "use": "an ancient temple."
+   },
+   {
+    "w": "castle",
+    "ipa": "/ˈkɑːsl/",
+    "ar": "قلعة",
+    "pron": "كاسِل",
+    "pos": "noun",
+    "ex": "The castle stands on a hill above the town.",
+    "ex_ar": "القلعة واقفة على تلة فوق البلد.",
+    "rel": "fortress (مرادف) · palace (مختلف)",
+    "use": "الحرف t مش بيتنطق: كاسِل."
+   },
+   {
+    "w": "monument",
+    "ipa": "/ˈmɒnjumənt/",
+    "ar": "نصب تذكاري",
+    "pron": "مونيومَنت",
+    "pos": "noun",
+    "ex": "There is a monument in the middle of the square.",
+    "ex_ar": "في نصب تذكاري في نص الميدان.",
+    "rel": "landmark (مرادف قريب) · ordinary statue (مختلف)",
+    "use": "a monument to + شخص أو حدث."
+   },
+   {
+    "w": "pyramid",
+    "ipa": "/ˈpɪrəmɪd/",
+    "ar": "هرم",
+    "pron": "بيرَمِد",
+    "pos": "noun",
+    "ex": "We saw the pyramids at sunrise.",
+    "ex_ar": "شفنا الأهرامات وقت الشروق.",
+    "rel": "temple (مرتبط) · modern building (عكس)",
+    "use": "الجمع pyramids."
+   },
+   {
+    "w": "sail",
+    "ipa": "/seɪl/",
+    "ar": "يبحر / يبحر بمركب شراعي",
+    "pron": "سيل",
+    "pos": "verb / noun",
+    "ex": "We sailed along the coast for two hours.",
+    "ex_ar": "أبحرنا على الساحل ساعتين.",
+    "rel": "cruise (مرادف قريب) · anchor (عكس)",
+    "use": "sail to + مكان. الاسم sailing."
+   },
+   {
+    "w": "trek",
+    "ipa": "/trek/",
+    "ar": "مشية طويلة شاقة",
+    "pron": "تريك",
+    "pos": "noun / verb",
+    "ex": "The trek to the top took five hours.",
+    "ex_ar": "المشية للقمة خدت خمس ساعات.",
+    "rel": "hike (مرادف قريب) · drive (عكس)",
+    "use": "go trekking. أطول وأصعب من hike."
    }
   ],
   "grammar": {
-   "title": "Asking for Information and Tickets (Present Simple & Questions)",
-   "ar": "لما بنسأل عن مواعيد أو أسعار التذاكر، بنستخدم أفعال مساعدة زي (Do/Does) أو (When/How much). بنستخدم (How much is...) للسعر و (When does... leave/arrive) للمواعيد.",
+   "title": "when and while: background and sudden events",
+   "ar": "when + الماضي البسيط = الحدث اللي حصل (When the fog came, the ferry stopped). while + الماضي المستمر = الخلفية اللي كانت شغالة (While we were waiting, we met a guide). وممكن when تيجي مع المستمر لو بتحدد لحظة: When we were exploring the ruins, it started to rain. لو الحدثين طويلين بنستخدم while للاتنين: While I was taking photos, she was reading the guidebook. وخد بالك من ترتيب الجملة: الجملة اللي فيها while ممكن تيجي في الأول أو في الآخر، والفاصلة بتتحط لو بدأت بـ while.",
    "examples": [
     [
-     "How much is a ticket to Luxor?",
-     "بكام تذكرة الأقصر؟"
+     "While we were sailing, we saw dolphins.",
+     "وأحنا بنبحر شفنا دلافين."
     ],
     [
-     "When does the train leave?",
-     "امتى القطر بيتحرك؟"
+     "When the thunderstorm started, everyone ran inside.",
+     "لما العاصفة الرعدية بدأت، الكل جري لجوه."
     ],
     [
-     "Do you take credit cards?",
-     "هل بتاخدوا كروت كيديت؟"
+     "I was taking photos when my battery died.",
+     "كنت بصوّر لما البطارية خلصت."
     ],
     [
-     "I would like a return ticket, please.",
-     "أنا أحب أخد تذكرة ذهاب وعودة لو سمحت."
+     "While I was exploring the valley, she was resting at the hotel.",
+     "وأنا بستكشف الوادي، هي كانت بترتاح في الفندق."
+    ],
+    [
+     "The forecast was wrong: it rained all day.",
+     "توقعات الجو كانت غلط: مطّرت اليوم كله."
+    ],
+    [
+     "We walked to the waterfall and then had lunch by the river.",
+     "مشينا للشلال وبعدين اتغدينا جنب النهر."
+    ]
+   ],
+   "mistakes": [
+    [
+     "While I walked, I saw a castle.",
+     "While I was walking, I saw a castle.",
+     "while + المستمر."
+    ],
+    [
+     "When the storm was starting, we left.",
+     "When the storm started, we left.",
+     "الحدث المفاجئ بالبسيط."
+    ],
+    [
+     "The scenery were beautiful.",
+     "The scenery was beautiful.",
+     "scenery غير معدود = مفرد."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Good morning. Can I have a ticket to Aswan, please?",
-    "ar": "صباح الخير. ممكن تذكرة لأسوان لو سمحت؟"
+    "text": "What was the best part of the trip?",
+    "ar": "إيه أحلى حاجة في الرحلة؟"
    },
    {
     "spk": "B",
-    "text": "Good morning. Single or return?",
-    "ar": "صباح الخير. ذهاب بس ولا ذهاب وعودة؟"
+    "text": "The valley. While we were walking down, we found a waterfall.",
+    "ar": "الوادي. وأحنا نازلين لقينا شلال."
    },
    {
     "spk": "A",
-    "text": "A return ticket, please. How much is it?",
-    "ar": "تذكرة ذهاب وعودة لو سمحت. بكام؟"
+    "text": "Was the weather good?",
+    "ar": "الجو كان حلو؟"
    },
    {
     "spk": "B",
-    "text": "It is 300 pounds. The train leaves from platform 2.",
-    "ar": "300 جنيه. القطر بيتحرك من رصيف 2."
+    "text": "Mostly. But one afternoon a thunderstorm started while we were on a boat.",
+    "ar": "أغلبه. بس يوم بعد الضهر عاصفة رعدية بدأت وأحنا في مركب."
    },
    {
     "spk": "A",
-    "text": "Great. When does it arrive in Aswan?",
-    "ar": "عظيم. بيوصل أسوان امتى؟"
+    "text": "What did you do?",
+    "ar": "عملتوا إيه؟"
    },
    {
     "spk": "B",
-    "text": "It arrives at 4 o'clock in the afternoon.",
-    "ar": "بيوصل الساعة 4 العصر."
+    "text": "We sailed back quickly and waited in a café. The forecast said sun, so nobody expected it.",
+    "ar": "رجعنا بالمركب بسرعة واستنينا في كافيه. التوقعات قالت شمس، فمحدش توقعها."
    },
    {
     "spk": "A",
-    "text": "Thank you very much.",
-    "ar": "شكراً جزيلاً لك."
+    "text": "Did you see the ruins too?",
+    "ar": "شفتوا الآثار كمان؟"
    },
    {
     "spk": "B",
-    "text": "You're welcome. Have a safe trip!",
-    "ar": "العفو. رحلة سعيدة!"
+    "text": "Yes, on the last day. We explored the temple and the castle in one morning.",
+    "ar": "أيوه، في آخر يوم. استكشفنا المعبد والقلعة في صباح واحد."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "What do you call a ticket for going and coming back?",
+    "q": "While we ___ in the valley, we found a waterfall.",
     "options": [
-     "Return ticket",
-     "Bus ticket",
-     "Single ticket",
-     "Platform ticket"
+     "walked",
+     "were walking",
+     "walk",
+     "are walking"
+    ],
+    "answer": 1,
+    "why": "while + المستمر للخلفية."
+   },
+   {
+    "type": "mcq",
+    "q": "When the thunderstorm ___ , we were still on the boat.",
+    "options": [
+     "started",
+     "was starting",
+     "starts",
+     "is starting"
     ],
     "answer": 0,
-    "why": "تذكرة الذهاب والعودة اسمها Return ticket."
+    "why": "الحدث المفاجئ بالماضي البسيط."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: The scenery was amazing",
+    "options": [
+     "المناظر كانت رائعة",
+     "الجو كان رائع",
+     "الأكل كان رائع",
+     "الفندق كان رائع"
+    ],
+    "answer": 0,
+    "why": "scenery = مناظر طبيعية."
+   },
+   {
+    "type": "mcq",
+    "q": "The ___ said rain, but the sky was clear.",
+    "options": [
+     "forecast",
+     "fog",
+     "view",
+     "ruins"
+    ],
+    "answer": 0,
+    "why": "forecast = توقعات الجو."
    },
    {
     "type": "tf",
-    "q": "The place where you catch a train is called a station.",
-    "answer": true,
-    "why": "نعم، station تعني محطة قطار."
+    "q": "\"desert\" and \"dessert\" are pronounced the same.",
+    "answer": false,
+    "why": "desert = ديزَت (صحرا)، dessert = دِزيرت (حلو)."
+   },
+   {
+    "type": "tf",
+    "q": "We say: The scenery were beautiful.",
+    "answer": false,
+    "why": "scenery غير معدود = was."
    },
    {
     "type": "fill",
-    "q": "When ___ the train arrive?",
+    "q": "I ___ (take) photos when my battery died.",
     "answers": [
-     "does",
-     "DOES"
+     "was taking"
     ],
-    "why": "مع المفرد (the train) بنستخدم الفعل المساعد does في السؤال."
+    "why": "خلفية مستمرة + when + حدث بسيط."
+   },
+   {
+    "type": "fill",
+    "q": "We visited the Roman ___ near the coast.",
+    "answers": [
+     "ruins"
+    ],
+    "why": "ruins = آثار/أطلال."
    },
    {
     "type": "order",
     "words": [
-     "much",
-     "How",
-     "is",
-     "ticket",
-     "a",
-     "to",
-     "Cairo?"
+     "were",
+     "While",
+     "sailing",
+     "we",
+     "dolphins",
+     "saw",
+     "we"
     ],
-    "answer": "How much is a ticket to Cairo?",
-    "why": "السؤال عن السعر يبدأ بـ How much is وبعدها الشيء."
+    "answer": "While we were sailing we saw dolphins",
+    "why": "While + مستمر + الحدث البسيط."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "أنا عايز تذكرة ذهاب وعودة لو سمحت.",
+    "prompt": "لما الشبورة جت، المعدية وقفت.",
     "answers": [
-     "I want a return ticket, please.",
-     "I would like a return ticket, please."
+     "When the fog came, the ferry stopped.",
+     "When the fog arrived, the ferry stopped"
     ],
-    "why": "ترجمة \"عايز\" هي I want أو I would like، وتذكرة ذهاب وعودة هي return ticket."
+    "why": "When + ماضي بسيط للحدثين."
    },
    {
-    "type": "mcq",
-    "q": "Choose the correct question for the price:",
-    "options": [
-     "How many is the ticket?",
-     "How much is the ticket?",
-     "Where is the ticket?",
-     "When is the ticket?"
-    ],
-    "answer": 1,
-    "why": "بنستخدم How much للسؤال عن السعر والأثمان."
-   },
-   {
-    "type": "tf",
-    "q": "A single ticket allows you to go and return.",
-    "answer": false,
-    "why": "خطأ، Single ticket هي ذهاب فقط (Single)."
-   },
-   {
-    "type": "fill",
-    "q": "Our train leaves ___ platform 4.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "We explored the temple and then walked up the mountain.",
     "answers": [
-     "from",
-     "FROM"
+     "استكشفنا المعبد وبعدين طلعنا الجبل مشي.",
+     "استكشفنا المعبد وبعد كده مشينا فوق الجبل"
     ],
-    "why": "حرف الجر المناسب مع الأرصفة والمحطات هنا هو from."
-   },
-   {
-    "type": "order",
-    "words": [
-     "train",
-     "The",
-     "leaves",
-     "at",
-     "six",
-     "o'clock."
-    ],
-    "answer": "The train leaves at six o'clock.",
-    "why": "الجملة الخبرية تبدأ بالفاعل (The train) ثم الفعل (leaves) ثم الوقت."
+    "why": "explored = استكشف، mountain = جبل."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Which word means مكان وصول أو قيام القطار؟",
+    "q": "The island ___ only small boats, no cars.",
     "options": [
-     "Ticket",
-     "Station",
-     "Schedule",
-     "Platform"
+     "have",
+     "has",
+     "is",
+     "are"
     ],
     "answer": 1,
-    "why": "Station هي المحطة."
+    "why": "island مفرد = has."
+   },
+   {
+    "type": "mcq",
+    "q": "We ___ along the coast when the wind changed.",
+    "options": [
+     "sailed",
+     "were sailing",
+     "sail",
+     "are sailing"
+    ],
+    "answer": 1,
+    "why": "خلفية مستمرة مع when."
+   },
+   {
+    "type": "mcq",
+    "q": "Which place is a \"landmark\"?",
+    "options": [
+     "a small café",
+     "the pyramids",
+     "a bus stop",
+     "a supermarket"
+    ],
+    "answer": 1,
+    "why": "الأهرامات معلم مشهور."
    },
    {
     "type": "order",
     "words": [
-     "does",
-     "When",
-     "bus",
-     "the",
-     "leave?"
+     "a",
+     "castle",
+     "We",
+     "on",
+     "saw",
+     "hill",
+     "a"
     ],
-    "answer": "When does the bus leave?",
-    "why": "ترتيب السؤال: كلمة الاستفهام (When) + الفعل المساعد (does) + الفاعل (the bus) + الفعل الأساسي (leave)."
+    "answer": "We saw a castle on a hill",
+    "why": "فاعل + فعل + مفعول + مكان."
    },
    {
     "type": "mcq",
-    "q": "If you are buying a ticket just to go to a city without coming back today, you ask for a:",
+    "q": "ما معنى: trek",
     "options": [
-     "Return ticket",
-     "Single ticket",
-     "Free ticket",
-     "Platform ticket"
+     "رحلة بالعربية",
+     "مشية طويلة شاقة",
+     "رحلة بحرية",
+     "رحلة جوية"
     ],
     "answer": 1,
-    "why": "التذكرة في اتجاه واحد فقط هي Single ticket."
-   },
-   {
-    "type": "mcq",
-    "q": "Choose the correct sentence:",
-    "options": [
-     "How much do a ticket?",
-     "How much is a ticket?",
-     "How much is tickets?",
-     "How much are a ticket?"
-    ],
-    "answer": 1,
-    "why": "لأن ticket مفرد، بنستخدم معها is وليست are."
+    "why": "trek = مشية طويلة شاقة."
    }
   ],
-  "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [],
-   "at": "2026-11-30",
-   "humanReviewed": false
-  }
+  "rev": 2026120112
+ },
+ {
+  "id": "en-a2-u3-l3",
+  "lang": "en",
+  "level": "A2",
+  "unit": 3,
+  "unit_title": "Holidays and Travel Stories",
+  "order": 3,
+  "title": "Travel problems: asking, explaining, solving",
+  "goal": "Deal with problems on a trip: ask for help, explain what happened, and use the past continuous in questions.",
+  "explain_ar": "في السفر بتحصل مشاكل: الشنطة تضيع، الفلوس تخلص، الموبايل مايشحنش. الدرس ده بيعلمك تحكي المشكلة وتطلب مساعدة بأدب. السؤال في الماضي المستمر: What were you doing when you lost your bag? Were you waiting at the gate? ولما تطلب مساعدة: Could you help me, please? / Can you tell me where the lost property office is? ولما تشرح: I was waiting for my flight when I realized my bag was missing. وكلمات مهمة: get lost (تضيع الطريق)، run out of (يخلص منك حاجة)، signal (شبكة الموبايل)، announcement (إعلان في المطار)، embassy (السفارة)، insurance (تأمين).",
+  "vocab": [
+   {
+    "w": "meanwhile",
+    "ipa": "/ˈmiːnwaɪl/",
+    "ar": "في نفس الوقت / وفي الأثناء",
+    "pron": "مينوايل",
+    "pos": "adverb",
+    "ex": "I was looking for my bag. Meanwhile, my wife was calling the airline.",
+    "ex_ar": "كنت بدور على شنطتي. وفي نفس الوقت مراتي كانت بتتصل بالشركة.",
+    "rel": "at the same time (مرادف) · later (عكس في الترتيب)",
+    "use": "بتربط جملتين بيحصلوا في نفس الوقت."
+   },
+   {
+    "w": "noise",
+    "ipa": "/nɔɪz/",
+    "ar": "ضوضاء / صوت عالي",
+    "pron": "نويز",
+    "pos": "noun",
+    "ex": "There was a lot of noise from the street, so we changed rooms.",
+    "ex_ar": "كان في ضوضاء كتير من الشارع، فغيرنا الأوضة.",
+    "rel": "sound (أعم) · silence (عكس)",
+    "use": "make a noise / a lot of noise. الصفة noisy."
+   },
+   {
+    "w": "crowd",
+    "ipa": "/kraʊd/",
+    "ar": "زحمة ناس / جمهور",
+    "pron": "كراود",
+    "pos": "noun",
+    "ex": "A big crowd was waiting outside the station.",
+    "ex_ar": "زحمة كبيرة كانت بتستنى برا المحطة.",
+    "rel": "group (أعم) · empty space (عكس)",
+    "use": "a crowd of people. الصفة crowded."
+   },
+   {
+    "w": "get lost",
+    "ipa": "/ɡet lɒst/",
+    "ar": "تضيع / يتوه",
+    "pron": "جيت لوست",
+    "pos": "phrase",
+    "ex": "We got lost in the old town and asked a shopkeeper for directions.",
+    "ex_ar": "توهنا في البلدة القديمة وسألنا صاحب محل عن الطريق.",
+    "rel": "lose your way (مرادف) · find your way (عكس)",
+    "use": "get lost = تتوه. الماضي got lost."
+   },
+   {
+    "w": "run out of",
+    "ipa": "/rʌn aʊt ɒv/",
+    "ar": "يخلص منه حاجة",
+    "pron": "رَن أوت أوف",
+    "pos": "phrase",
+    "ex": "We ran out of cash on the last day.",
+    "ex_ar": "خلصت الكاش معانا في آخر يوم.",
+    "rel": "use up (مرادف) · have plenty (عكس)",
+    "use": "run out of + اسم. الماضي ran out of."
+   },
+   {
+    "w": "charge",
+    "ipa": "/tʃɑːdʒ/",
+    "ar": "يشحن / شحن",
+    "pron": "تشارج",
+    "pos": "verb / noun",
+    "ex": "My phone wasn't charging, so I couldn't call the hotel.",
+    "ex_ar": "موبايلي ماكانش بيشحن، فمقدرتش أتصل بالفندق.",
+    "rel": "power (مرادف قريب) · empty battery (عكس)",
+    "use": "charge your phone / a phone charger."
+   },
+   {
+    "w": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "ar": "شبكة / إشارة",
+    "pron": "سيجنَل",
+    "pos": "noun",
+    "ex": "There was no signal in the mountains.",
+    "ex_ar": "ماكانش في شبكة في الجبال.",
+    "rel": "connection (مرادف) · no service (عكس)",
+    "use": "phone signal / a weak signal."
+   },
+   {
+    "w": "emergency",
+    "ipa": "/ɪˈmɜːdʒənsi/",
+    "ar": "طارئ / حالة طارئة",
+    "pron": "إمِرجَنسي",
+    "pos": "noun",
+    "ex": "In an emergency, call this number.",
+    "ex_ar": "في حالة طارئة، اتصل بالرقم ده.",
+    "rel": "crisis (مرادف) · normal situation (عكس)",
+    "use": "in an emergency / an emergency exit. الجمع emergencies."
+   },
+   {
+    "w": "insurance",
+    "ipa": "/ɪnˈʃʊərəns/",
+    "ar": "تأمين",
+    "pron": "إنشورَنس",
+    "pos": "noun",
+    "ex": "Travel insurance covered the lost bag.",
+    "ex_ar": "تأمين السفر غطى الشنطة الضايعة.",
+    "rel": "cover (فعل مرتبط) · no protection (عكس)",
+    "use": "غير معدود: travel insurance."
+   },
+   {
+    "w": "embassy",
+    "ipa": "/ˈembəsi/",
+    "ar": "سفارة",
+    "pron": "إمبَسي",
+    "pos": "noun",
+    "ex": "I went to the embassy to replace my passport.",
+    "ex_ar": "رحت السفارة عشان أستخرج بدل جواز السفر.",
+    "rel": "consulate (مرادف قريب) · local office (مختلف)",
+    "use": "the Egyptian embassy in + بلد. الجمع embassies."
+   },
+   {
+    "w": "announcement",
+    "ipa": "/əˈnaʊnsmənt/",
+    "ar": "إعلان",
+    "pron": "أنونسمَنت",
+    "pos": "noun",
+    "ex": "We heard an announcement about our gate.",
+    "ex_ar": "سمعنا إعلان عن بوابتنا.",
+    "rel": "notice (مرادف) · silence (عكس)",
+    "use": "make an announcement. الفعل announce."
+   },
+   {
+    "w": "boarding gate",
+    "ipa": "/ˈbɔːdɪŋ ɡeɪt/",
+    "ar": "بوابة الصعود",
+    "pron": "بوردينج جيت",
+    "pos": "noun phrase",
+    "ex": "Our boarding gate changed from 12 to 20.",
+    "ex_ar": "بوابة الصعود اتغيرت من 12 لـ 20.",
+    "rel": "check-in (قبلها) · runway (بعدها)",
+    "use": "go to the boarding gate."
+   },
+   {
+    "w": "lost property",
+    "ipa": "/lɒst ˈprɒpəti/",
+    "ar": "مكتب المفقودات",
+    "pron": "لوست بروبَتي",
+    "pos": "noun phrase",
+    "ex": "The lost property office found my backpack.",
+    "ex_ar": "مكتب المفقودات لقى شنطة ظهري.",
+    "rel": "found (عكس) · lost and found (مرادف أمريكي)",
+    "use": "ask at lost property."
+   },
+   {
+    "w": "ask for help",
+    "ipa": "/ɑːsk fə help/",
+    "ar": "يطلب مساعدة",
+    "pron": "أسك فَ هيلب",
+    "pos": "phrase",
+    "ex": "Don't wait: ask for help at the information desk.",
+    "ex_ar": "ماتستناش: اطلب مساعدة في مكتب المعلومات.",
+    "rel": "request (مرادف رسمي) · refuse help (عكس)",
+    "use": "ask someone for help / ask for help with something."
+   },
+   {
+    "w": "keep calm",
+    "ipa": "/kiːp kɑːm/",
+    "ar": "يفضل هادي",
+    "pron": "كيب كام",
+    "pos": "phrase",
+    "ex": "Keep calm and check your documents again.",
+    "ex_ar": "خليك هادي وراجع أوراقك تاني.",
+    "rel": "stay relaxed (مرادف) · panic (عكس)",
+    "use": "keep calm = افضل هادي. الصفة calm."
+   },
+   {
+    "w": "panic",
+    "ipa": "/ˈpænɪk/",
+    "ar": "يهلع / هلع",
+    "pron": "بانِك",
+    "pos": "verb / noun",
+    "ex": "Don't panic if your flight is delayed.",
+    "ex_ar": "ماتهلعش لو طيارتك اتأخرت.",
+    "rel": "worry (مرادف) · keep calm (عكس)",
+    "use": "الماضي panicked (بـ k قبل ed)."
+   },
+   {
+    "w": "refund",
+    "ipa": "/ˈriːfʌnd/",
+    "ar": "استرداد الفلوس",
+    "pron": "ريفَند",
+    "pos": "noun / verb",
+    "ex": "The airline gave us a refund for the cancelled flight.",
+    "ex_ar": "الشركة رجعتلنا فلوس الطيارة الملغية.",
+    "rel": "money back (مرادف) · charge (عكس)",
+    "use": "ask for a refund / get a refund. الفعل بتتنطق رِفَند."
+   }
+  ],
+  "grammar": {
+   "title": "Past continuous questions and polite requests",
+   "ar": "السؤال في الماضي المستمر: Was/Were + فاعل + فعل ing؟ Were you waiting at the gate? What were you doing at nine? الرد: Yes, I was. / No, I wasn't. النفي: I wasn't carrying my passport. ولما تطلب مساعدة بأدب: Could you help me, please? / Could you tell me where the lost property office is? (أدب أكتر من Can you). ولو بتشرح مشكلة، ترتيب الحكاية: I was ... when ... وبعدها I went to ... / They told me to ...",
+   "examples": [
+    [
+     "What were you doing when you noticed the bag was missing?",
+     "كنت بتعمل إيه لما لاحظت إن الشنطة ضايعة؟"
+    ],
+    [
+     "Were you waiting at gate 12? — Yes, I was.",
+     "كنت بتستنى على بوابة 12؟ — أيوه."
+    ],
+    [
+     "I wasn't carrying my ticket.",
+     "ماكنتش شايل تذكرتي."
+    ],
+    [
+     "Could you help me, please? I've lost my backpack.",
+     "تقدر تساعدني لو سمحت؟ شنطة ظهري ضاعت."
+    ],
+    [
+     "Could you tell me where lost property is?",
+     "تقدر تقوللي مكتب المفقودات فين؟"
+    ],
+    [
+     "They told me to wait, so I waited an hour.",
+     "قالولي أستنى، فاستنيت ساعة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "What you were doing?",
+     "What were you doing?",
+     "ترتيب السؤال: كلمة استفهام + were + فاعل + ing."
+    ],
+    [
+     "Were you wait at the gate?",
+     "Were you waiting at the gate?",
+     "المستمر محتاج ing."
+    ],
+    [
+     "Can you to help me?",
+     "Could you help me?",
+     "بعد can/could الفعل مصدر من غير to."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "You look tired. What happened?",
+    "ar": "شكلك تعبان. حصل إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "I was waiting at the boarding gate when I realized my backpack was gone.",
+    "ar": "كنت مستني على بوابة الصعود لما أدركت إن شنطة ظهري ضاعت."
+   },
+   {
+    "spk": "A",
+    "text": "What were you doing before that?",
+    "ar": "كنت بتعمل إيه قبل كده؟"
+   },
+   {
+    "spk": "B",
+    "text": "I was charging my phone at a café. Meanwhile, someone took the bag.",
+    "ar": "كنت بشحن موبايلي في كافيه. وفي نفس الوقت حد خد الشنطة."
+   },
+   {
+    "spk": "A",
+    "text": "Did you ask for help?",
+    "ar": "طلبت مساعدة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes. The staff were helpful and sent me to lost property, but there was no signal to call my family.",
+    "ar": "أيوه. الموظفين ساعدوني وبعتوني لمكتب المفقودات، بس ماكانش في شبكة أتصل بالعيلة."
+   },
+   {
+    "spk": "A",
+    "text": "And the bag?",
+    "ar": "والشنطة؟"
+   },
+   {
+    "spk": "B",
+    "text": "I got it back the next morning. My insurance covered the extra night at a hostel.",
+    "ar": "رجعتها الصبح التاني. التأمين غطى الليلة الزيادة في بيت الشباب."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ you waiting at the gate when they called your name?",
+    "options": [
+     "Did",
+     "Were",
+     "Was",
+     "Are"
+    ],
+    "answer": 1,
+    "why": "you + المستمر في السؤال = Were."
+   },
+   {
+    "type": "mcq",
+    "q": "What ___ you ___ at nine o'clock?",
+    "options": [
+     "did / do",
+     "were / doing",
+     "was / doing",
+     "are / doing"
+    ],
+    "answer": 1,
+    "why": "What + were + فاعل + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: We ran out of cash",
+    "options": [
+     "لقينا كاش",
+     "خلص الكاش معانا",
+     "صرفنا كاش",
+     "نسينا الكاش"
+    ],
+    "answer": 1,
+    "why": "run out of = يخلص منك."
+   },
+   {
+    "type": "mcq",
+    "q": "Could you ___ me where lost property is?",
+    "options": [
+     "to tell",
+     "tell",
+     "telling",
+     "told"
+    ],
+    "answer": 1,
+    "why": "بعد could الفعل مصدر."
+   },
+   {
+    "type": "tf",
+    "q": "\"Panic\" means stay calm.",
+    "answer": false,
+    "why": "panic = يهلع، عكس keep calm."
+   },
+   {
+    "type": "tf",
+    "q": "We say: I wasn't carrying my passport.",
+    "answer": true,
+    "why": "نفي المستمر: wasn't + ing."
+   },
+   {
+    "type": "fill",
+    "q": "We ___ (not / wait) long when the announcement came.",
+    "answers": [
+     "weren't waiting",
+     "were not waiting"
+    ],
+    "why": "نفي المستمر مع when."
+   },
+   {
+    "type": "fill",
+    "q": "Travel ___ covered the extra night at the hotel.",
+    "answers": [
+     "insurance"
+    ],
+    "why": "insurance = تأمين."
+   },
+   {
+    "type": "order",
+    "words": [
+     "were",
+     "What",
+     "doing",
+     "you",
+     "when",
+     "called",
+     "they"
+    ],
+    "answer": "What were you doing when they called",
+    "why": "كلمة استفهام + were + فاعل + ing + when + ماضي بسيط."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "توهنا في البلدة القديمة وطلبنا مساعدة من صاحب محل.",
+    "answers": [
+     "We got lost in the old town and asked a shopkeeper for help.",
+     "We got lost in the old town and asked the shopkeeper for help"
+    ],
+    "why": "get lost = يتوه، ask for help = يطلب مساعدة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "The airline gave us a refund because the flight was cancelled.",
+    "answers": [
+     "الشركة رجعتلنا الفلوس لأن الطيارة اتلغت.",
+     "شركة الطيران رجعتلنا الفلوس لأن الرحلة اتلغت"
+    ],
+    "why": "refund = استرداد الفلوس، cancelled = اتلغت."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "There was no ___ in the desert, so I couldn't call.",
+    "options": [
+     "signal",
+     "noise",
+     "crowd",
+     "refund"
+    ],
+    "answer": 0,
+    "why": "signal = شبكة الموبايل."
+   },
+   {
+    "type": "mcq",
+    "q": "She ___ for her bag when the announcement started.",
+    "options": [
+     "looked",
+     "was looking",
+     "looks",
+     "is looking"
+    ],
+    "answer": 1,
+    "why": "خلفية مستمرة + when."
+   },
+   {
+    "type": "mcq",
+    "q": "Which sentence is polite?",
+    "options": [
+     "Give me my bag.",
+     "Could you help me, please?",
+     "Where my bag?",
+     "You must help me."
+    ],
+    "answer": 1,
+    "why": "Could you... please = طلب مؤدب."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "went",
+     "embassy",
+     "I",
+     "to",
+     "the",
+     "morning",
+     "in"
+    ],
+    "answer": "I went to the embassy in the morning",
+    "why": "فاعل + فعل + مكان + زمن."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: lost property",
+    "options": [
+     "ملك ضايع",
+     "مكتب المفقودات",
+     "تأمين السفر",
+     "إعلان المطار"
+    ],
+    "answer": 1,
+    "why": "lost property = مكتب المفقودات."
+   }
+  ],
+  "rev": 2026120112
+ },
+ {
+  "id": "en-a2-u3-test",
+  "lang": "en",
+  "level": "A2",
+  "unit": 3,
+  "unit_title": "Holidays and Travel Stories",
+  "order": 4,
+  "title": "Unit 3 review test: past continuous and travel problems",
+  "goal": "Prove you can use the past continuous with when and while, ask past continuous questions, and talk about travel places and problems.",
+  "explain_ar": "اختبار الوحدة التالتة بيراجع: الماضي المستمر (was/were + ing) مع when و while، الأسئلة في الماضي المستمر، وكلمات السفر والمشاكل زي departure و resort و forecast و run out of و insurance و refund. افتكر: while + مستمر للخلفية، when + بسيط للحدث المفاجئ، وبعد could الفعل مصدر من غير to. واقرا الجملة كلها قبل ما تختار عشان تشوف مين الحدث ومين الخلفية.",
+  "vocab": [
+   {
+    "w": "departure",
+    "ipa": "/dɪˈpɑːtʃə/",
+    "ar": "مغادرة / إقلاع",
+    "pron": "دِبَاتشَه",
+    "pos": "noun",
+    "ex": "The departure was delayed because of the fog.",
+    "ex_ar": "المغادرة اتأخرت بسبب الشبورة.",
+    "rel": "arrival (عكس) · leave (فعل مرتبط)",
+    "use": "departure time / departures hall."
+   },
+   {
+    "w": "resort",
+    "ipa": "/rɪˈzɔːt/",
+    "ar": "منتجع",
+    "pron": "رِزورت",
+    "pos": "noun",
+    "ex": "We booked a resort for three nights.",
+    "ex_ar": "حجزنا منتجع تلات ليالي.",
+    "rel": "hotel (أعم) · hostel (أرخص)",
+    "use": "a beach resort."
+   },
+   {
+    "w": "forecast",
+    "ipa": "/ˈfɔːkɑːst/",
+    "ar": "توقعات الجو",
+    "pron": "فوكاست",
+    "pos": "noun / verb",
+    "ex": "The forecast was wrong and it rained all weekend.",
+    "ex_ar": "توقعات الجو كانت غلط ومطّرت الويكند كله.",
+    "rel": "prediction (مرادف) · fact (عكس)",
+    "use": "the weather forecast."
+   },
+   {
+    "w": "island",
+    "ipa": "/ˈaɪlənd/",
+    "ar": "جزيرة",
+    "pron": "آيلَند",
+    "pos": "noun",
+    "ex": "The ferry goes to the island twice a day.",
+    "ex_ar": "المعدية بتروح الجزيرة مرتين في اليوم.",
+    "rel": "coast (مرتبط) · mainland (عكس)",
+    "use": "الحرف s مش بيتنطق."
+   },
+   {
+    "w": "explore",
+    "ipa": "/ɪkˈsplɔː/",
+    "ar": "يستكشف",
+    "pron": "إكسبلور",
+    "pos": "verb",
+    "ex": "We explored the ruins on our first day.",
+    "ex_ar": "استكشفنا الآثار في أول يوم.",
+    "rel": "discover (مرادف قريب) · stay indoors (عكس)",
+    "use": "explore a place."
+   },
+   {
+    "w": "run out of",
+    "ipa": "/rʌn aʊt ɒv/",
+    "ar": "يخلص منه حاجة",
+    "pron": "رَن أوت أوف",
+    "pos": "phrase",
+    "ex": "We ran out of money and came home early.",
+    "ex_ar": "خلصت الفلوس معانا ورجعنا بدري.",
+    "rel": "use up (مرادف) · have plenty (عكس)",
+    "use": "run out of + اسم."
+   },
+   {
+    "w": "insurance",
+    "ipa": "/ɪnˈʃʊərəns/",
+    "ar": "تأمين",
+    "pron": "إنشورَنس",
+    "pos": "noun",
+    "ex": "Did your insurance cover the lost luggage?",
+    "ex_ar": "تأمينك غطى الشنط الضايعة؟",
+    "rel": "cover (فعل مرتبط) · no protection (عكس)",
+    "use": "travel insurance."
+   },
+   {
+    "w": "refund",
+    "ipa": "/ˈriːfʌnd/",
+    "ar": "استرداد الفلوس",
+    "pron": "ريفَند",
+    "pos": "noun / verb",
+    "ex": "We asked for a refund after the delay.",
+    "ex_ar": "طلبنا استرداد الفلوس بعد التأخير.",
+    "rel": "money back (مرادف) · charge (عكس)",
+    "use": "ask for a refund."
+   }
+  ],
+  "grammar": {
+   "title": "Review: past continuous, when / while, polite requests",
+   "ar": "مراجعة: الماضي المستمر was/were + ing للخلفية (While we were waiting...). الماضي البسيط للحدث المفاجئ (when the announcement came). السؤال: Were you waiting? / What were you doing? النفي: wasn't/weren't + ing. الطلب المؤدب: Could you help me, please? وبعد could الفعل مصدر.",
+   "examples": [
+    [
+     "While we were sailing, the wind changed.",
+     "وأحنا بنبحر الرياح اتغيرت."
+    ],
+    [
+     "Were you waiting at the boarding gate?",
+     "كنت بتستنى على بوابة الصعود؟"
+    ],
+    [
+     "I wasn't carrying my passport.",
+     "ماكنتش شايل جواز سفري."
+    ],
+    [
+     "Could you tell me where lost property is?",
+     "تقدر تقوللي مكتب المفقودات فين؟"
+    ],
+    [
+     "The forecast said sun, but it was raining when we arrived.",
+     "التوقعات قالت شمس، بس كانت بتمطر لما وصلنا."
+    ],
+    [
+     "We explored the temple and then took the ferry.",
+     "استكشفنا المعبد وبعدين ركبنا المعدية."
+    ]
+   ],
+   "mistakes": [
+    [
+     "While we waited, it started to rain.",
+     "While we were waiting, it started to rain.",
+     "while + المستمر."
+    ],
+    [
+     "What you were doing?",
+     "What were you doing?",
+     "ترتيب السؤال صح."
+    ],
+    [
+     "We run out of money yesterday.",
+     "We ran out of money yesterday.",
+     "الماضي ran."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "How was the island?",
+    "ar": "الجزيرة كانت عاملة إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Beautiful, but we had problems. We ran out of cash on the second day.",
+    "ar": "جميلة، بس حصلت مشاكل. الكاش خلص معانا في اليوم التاني."
+   },
+   {
+    "spk": "A",
+    "text": "What were you doing when you realized?",
+    "ar": "كنتوا بتعملوا إيه لما أدركتوا؟"
+   },
+   {
+    "spk": "B",
+    "text": "We were having lunch at a small restaurant near the harbour.",
+    "ar": "كنا بنتغدى في مطعم صغير جنب الميناء."
+   },
+   {
+    "spk": "A",
+    "text": "Did the insurance help?",
+    "ar": "التأمين ساعد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Not for cash, no. But the resort let us pay the next day, and the ferry company gave us a refund for the cancelled trip.",
+    "ar": "للكاش لأ. بس المنتجع خلانا ندفع اليوم اللي بعده، وشركة المعدية رجعتلنا فلوس الرحلة الملغية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "While we ___ for the ferry, it started to rain.",
+    "options": [
+     "waited",
+     "were waiting",
+     "wait",
+     "are waiting"
+    ],
+    "answer": 1,
+    "why": "while + الماضي المستمر."
+   },
+   {
+    "type": "mcq",
+    "q": "When the announcement ___ , we were at the café.",
+    "options": [
+     "came",
+     "was coming",
+     "comes",
+     "is coming"
+    ],
+    "answer": 0,
+    "why": "الحدث المفاجئ = ماضي بسيط."
+   },
+   {
+    "type": "mcq",
+    "q": "___ you waiting at gate 12?",
+    "options": [
+     "Did",
+     "Were",
+     "Was",
+     "Are"
+    ],
+    "answer": 1,
+    "why": "you + مستمر = Were."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: We asked for a refund",
+    "options": [
+     "طلبنا استرداد الفلوس",
+     "طلبنا خصم",
+     "طلبنا تأمين",
+     "طلبنا غرفة تانية"
+    ],
+    "answer": 0,
+    "why": "refund = استرداد الفلوس."
+   },
+   {
+    "type": "mcq",
+    "q": "Could you ___ me with my bag?",
+    "options": [
+     "to help",
+     "help",
+     "helping",
+     "helped"
+    ],
+    "answer": 1,
+    "why": "بعد could الفعل مصدر."
+   },
+   {
+    "type": "tf",
+    "q": "\"The scenery was beautiful\" is correct.",
+    "answer": true,
+    "why": "scenery غير معدود = was."
+   },
+   {
+    "type": "tf",
+    "q": "We say: What you were doing?",
+    "answer": false,
+    "why": "الترتيب الصح: What were you doing?"
+   },
+   {
+    "type": "fill",
+    "q": "They ___ (not / stay) at a resort; they were camping.",
+    "answers": [
+     "weren't staying",
+     "were not staying"
+    ],
+    "why": "نفي المستمر."
+   },
+   {
+    "type": "fill",
+    "q": "We ___ (explore) the ruins when we met a guide.",
+    "answers": [
+     "were exploring"
+    ],
+    "why": "خلفية مستمرة + when."
+   },
+   {
+    "type": "fill",
+    "q": "The ___ said rain, but it was sunny.",
+    "answers": [
+     "forecast"
+    ],
+    "why": "forecast = توقعات الجو."
+   },
+   {
+    "type": "order",
+    "words": [
+     "was",
+     "I",
+     "photos",
+     "taking",
+     "battery",
+     "my",
+     "when",
+     "died"
+    ],
+    "answer": "I was taking photos when my battery died",
+    "why": "خلفية مستمرة + when + ماضي بسيط."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "Were",
+     "the",
+     "at",
+     "waiting",
+     "gate"
+    ],
+    "answer": "Were you waiting at the gate",
+    "why": "Were + فاعل + ing + مكان."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "خلص الكاش معانا، فطلبنا مساعدة من مكتب المعلومات.",
+    "answers": [
+     "We ran out of cash, so we asked for help at the information desk.",
+     "We ran out of cash so we asked for help at the information desk"
+    ],
+    "why": "ran out of + asked for help."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "While we were exploring the island, we found a small temple.",
+    "answers": [
+     "وأحنا بنستكشف الجزيرة لقينا معبد صغير.",
+     "في أثناء استكشافنا الجزيرة لقينا معبد صغير"
+    ],
+    "why": "while + مستمر، found = لقى."
+   },
+   {
+    "type": "mcq",
+    "q": "The ferry ___ every hour from the harbour.",
+    "options": [
+     "leave",
+     "leaves",
+     "leaving",
+     "is leave"
+    ],
+    "answer": 1,
+    "why": "عادة + مفرد = leaves."
+   },
+   {
+    "type": "mcq",
+    "q": "I got lost, so I ___ a shopkeeper for directions.",
+    "options": [
+     "asked",
+     "ask",
+     "asking",
+     "asks"
+    ],
+    "answer": 0,
+    "why": "ماضي منتظم: asked."
+   },
+   {
+    "type": "fill",
+    "q": "There was a long ___ at customs, so we missed the bus.",
+    "answers": [
+     "queue",
+     "line"
+    ],
+    "why": "queue = طابور."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "At seven we ___ breakfast when the taxi arrived.",
+    "options": [
+     "had",
+     "were having",
+     "have",
+     "are having"
+    ],
+    "answer": 1,
+    "why": "خلفية مستمرة."
+   },
+   {
+    "type": "mcq",
+    "q": "The island ___ no cars.",
+    "options": [
+     "have",
+     "has",
+     "is",
+     "are"
+    ],
+    "answer": 1,
+    "why": "island مفرد = has."
+   },
+   {
+    "type": "order",
+    "words": [
+     "were",
+     "They",
+     "photos",
+     "taking",
+     "the",
+     "on",
+     "boat"
+    ],
+    "answer": "They were taking photos on the boat",
+    "why": "were + ing + مكان."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "asked",
+     "She",
+     "refund",
+     "for"
+    ],
+    "answer": "She asked for a refund",
+    "why": "فاعل + فعل + for + مفعول."
+   },
+   {
+    "type": "mcq",
+    "q": "ما معنى: departure",
+    "options": [
+     "وصول",
+     "مغادرة",
+     "تأخير",
+     "حجز"
+    ],
+    "answer": 1,
+    "why": "departure = مغادرة."
+   }
+  ],
+  "rev": 2026120112
  },
  {
   "id": "en-a2-u4-l1",
