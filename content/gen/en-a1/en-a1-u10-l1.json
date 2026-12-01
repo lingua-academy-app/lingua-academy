@@ -1,0 +1,456 @@
+{
+ "id": "en-a1-u10-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 10,
+ "unit_title": "Health and Body",
+ "order": 1,
+ "title": "The body: my head hurts",
+ "goal": "Name parts of the body and say what hurts.",
+ "explain_ar": "الدرس ده عن الجسم. head راس، nose مناخير، mouth بق، tooth سنة (جمعها teeth)، ear ودن، hand إيد، arm دراع، leg رجل، foot قدم (جمعها feet)، back ضهر، stomach معدة، face وش، finger صابع، neck رقبة، shoulder كتف، knee ركبة، body جسم. عشان تقول حاجة بتوجعك: My head hurts / My legs hurt. أو I have a headache. خد بالك من الجمع الشاذ: tooth → teeth، foot → feet.",
+ "vocab": [
+  {
+   "w": "head",
+   "ipa": "/hed/",
+   "ar": "راس",
+   "pron": "هيد",
+   "pos": "noun",
+   "ex": "My head hurts.",
+   "ex_ar": "راسي بيوجعني.",
+   "rel": "hair · face",
+   "use": "headache = صداع."
+  },
+  {
+   "w": "nose",
+   "ipa": "/nəʊz/",
+   "ar": "مناخير",
+   "pron": "نوز",
+   "pos": "noun",
+   "ex": "I have a cold and my nose is red.",
+   "ex_ar": "عندي برد ومناخيري حمرا.",
+   "rel": "face · breathe",
+   "use": "a runny nose = مناخير سايلة."
+  },
+  {
+   "w": "mouth",
+   "ipa": "/maʊθ/",
+   "ar": "بق / فم",
+   "pron": "ماوث",
+   "pos": "noun",
+   "ex": "Open your mouth, please.",
+   "ex_ar": "افتح بقك لو سمحت.",
+   "rel": "tooth · speak",
+   "use": "mouth (جمعها mouths)."
+  },
+  {
+   "w": "tooth",
+   "ipa": "/tuːθ/",
+   "ar": "سنة / ضرس",
+   "pron": "توث",
+   "pos": "noun",
+   "ex": "I have a bad tooth.",
+   "ex_ar": "عندي سنة وحشة.",
+   "rel": "teeth · dentist",
+   "use": "جمعها teeth."
+  },
+  {
+   "w": "ear",
+   "ipa": "/ɪə(r)/",
+   "ar": "ودن",
+   "pron": "إير",
+   "pos": "noun",
+   "ex": "My ear hurts.",
+   "ex_ar": "ودني بتوجعني.",
+   "rel": "hear · head",
+   "use": "an earache = وجع ودن."
+  },
+  {
+   "w": "hand",
+   "ipa": "/hænd/",
+   "ar": "إيد",
+   "pron": "هاند",
+   "pos": "noun",
+   "ex": "Wash your hands before you eat.",
+   "ex_ar": "اغسل إيديك قبل ما تاكل.",
+   "rel": "arm · finger",
+   "use": "hands = الإيدين."
+  },
+  {
+   "w": "arm",
+   "ipa": "/ɑːm/",
+   "ar": "دراع",
+   "pron": "أرم",
+   "pos": "noun",
+   "ex": "My arm is broken.",
+   "ex_ar": "دراعي مكسور.",
+   "rel": "hand · shoulder",
+   "use": "arm من الكتف للإيد."
+  },
+  {
+   "w": "leg",
+   "ipa": "/leɡ/",
+   "ar": "رجل",
+   "pron": "ليج",
+   "pos": "noun",
+   "ex": "My legs are tired.",
+   "ex_ar": "رجليا تعبانة.",
+   "rel": "foot · knee",
+   "use": "leg من الورك للقدم."
+  },
+  {
+   "w": "foot",
+   "ipa": "/fʊt/",
+   "ar": "قدم",
+   "pron": "فوت",
+   "pos": "noun",
+   "ex": "My foot hurts.",
+   "ex_ar": "قدمي بتوجعني.",
+   "rel": "feet · leg",
+   "use": "جمعها feet."
+  },
+  {
+   "w": "back",
+   "ipa": "/bæk/",
+   "ar": "ضهر",
+   "pron": "باك",
+   "pos": "noun",
+   "ex": "I have back pain.",
+   "ex_ar": "عندي وجع في ضهري.",
+   "rel": "body · pain",
+   "use": "backache = وجع ضهر."
+  },
+  {
+   "w": "stomach",
+   "ipa": "/ˈstʌmək/",
+   "ar": "معدة / بطن",
+   "pron": "ستَمَك",
+   "pos": "noun",
+   "ex": "My stomach hurts after lunch.",
+   "ex_ar": "معدتي بتوجعني بعد الغدا.",
+   "rel": "food · pain",
+   "use": "stomachache = وجع بطن."
+  },
+  {
+   "w": "face",
+   "ipa": "/feɪs/",
+   "ar": "وش",
+   "pron": "فيس",
+   "pos": "noun",
+   "ex": "Wash your face with cold water.",
+   "ex_ar": "اغسل وشك بماية باردة.",
+   "rel": "head · eyes",
+   "use": "face = الوش."
+  },
+  {
+   "w": "finger",
+   "ipa": "/ˈfɪŋɡə(r)/",
+   "ar": "صابع",
+   "pron": "فينجَر",
+   "pos": "noun",
+   "ex": "I cut my finger.",
+   "ex_ar": "جرحت صباعي.",
+   "rel": "hand · nail",
+   "use": "fingers = الصوابع."
+  },
+  {
+   "w": "neck",
+   "ipa": "/nek/",
+   "ar": "رقبة",
+   "pron": "نيك",
+   "pos": "noun",
+   "ex": "My neck is painful.",
+   "ex_ar": "رقبتي بتوجعني.",
+   "rel": "head · shoulder",
+   "use": "neck = الرقبة."
+  },
+  {
+   "w": "shoulder",
+   "ipa": "/ˈʃəʊldə(r)/",
+   "ar": "كتف",
+   "pron": "شولدر",
+   "pos": "noun",
+   "ex": "My shoulder hurts.",
+   "ex_ar": "كتفي بيوجعني.",
+   "rel": "arm · neck",
+   "use": "shoulders = الكتاف."
+  },
+  {
+   "w": "knee",
+   "ipa": "/niː/",
+   "ar": "ركبة",
+   "pron": "ني",
+   "pos": "noun",
+   "ex": "My knee hurts when I run.",
+   "ex_ar": "ركبتي بتوجعني لما أجري.",
+   "rel": "leg · foot",
+   "use": "knees = الركب."
+  },
+  {
+   "w": "body",
+   "ipa": "/ˈbɒdi/",
+   "ar": "جسم",
+   "pron": "بودي",
+   "pos": "noun",
+   "ex": "Exercise is good for your body.",
+   "ex_ar": "الرياضة حلوة لجسمك.",
+   "rel": "health · head",
+   "use": "body = الجسم كله."
+  }
+ ],
+ "grammar": {
+  "title": "hurt + body parts, and irregular plurals",
+  "ar": "بنقول My head hurts (راسي بيوجعني) — الفعل hurt بياخد s مع الجزء المفرد: My leg hurts. ومع الجمع بدون s: My legs hurt. أو بنقول I have a headache / a stomachache / an earache / backache. الجموع الشاذة: tooth → teeth، foot → feet، man → men، woman → women، child → children. أهم غلطة: My head hurt (نسيان s)، و I have pain in my head أكتر من اللازم — الأسهل My head hurts.",
+  "examples": [
+   [
+    "My head hurts and I'm tired.",
+    "راسي بيوجعني وأنا تعبان."
+   ],
+   [
+    "My feet hurt after work.",
+    "قدميا بتوجعني بعد الشغل."
+   ],
+   [
+    "I have a stomachache.",
+    "عندي وجع في المعدة."
+   ],
+   [
+    "Wash your hands before dinner.",
+    "اغسل إيديك قبل العشا."
+   ],
+   [
+    "My tooth hurts. I need a dentist.",
+    "سنّي بيوجعني. محتاج دكتور أسنان."
+   ]
+  ],
+  "mistakes": [
+   [
+    "My head hurt.",
+    "My head hurts.",
+    "مع المفرد بنزود s."
+   ],
+   [
+    "I have tooths pain.",
+    "My tooth hurts. / I have toothache.",
+    "tooth جمعها teeth، والوجع بنقوله بشكل أبسط."
+   ],
+   [
+    "My foots hurt.",
+    "My feet hurt.",
+    "جمع foot = feet."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What's the matter?",
+   "ar": "في إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "My head hurts and my neck is painful.",
+   "ar": "راسي بيوجعني ورقبتي بتوجعني."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have a temperature?",
+   "ar": "عندك حرارة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I don't know. My body feels hot.",
+   "ar": "مش عارف. جسمي حاسس إنه سخن."
+  },
+  {
+   "spk": "A",
+   "text": "Did you eat anything?",
+   "ar": "أكلت حاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only a little. My stomach hurts too.",
+   "ar": "شوية بس. معدتي بتوجعني كمان."
+  },
+  {
+   "spk": "A",
+   "text": "Wash your face and rest a little.",
+   "ar": "اغسل وشك وارتاح شوية."
+  },
+  {
+   "spk": "B",
+   "text": "OK. I think I need a doctor.",
+   "ar": "طيب. أعتقد محتاج دكتور."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My head ___.",
+   "options": [
+    "hurt",
+    "hurts",
+    "hurting",
+    "is hurt"
+   ],
+   "answer": 1,
+   "why": "المفرد + s: hurts."
+  },
+  {
+   "type": "mcq",
+   "q": "My feet ___.",
+   "options": [
+    "hurts",
+    "hurt",
+    "is hurt",
+    "hurting"
+   ],
+   "answer": 1,
+   "why": "الجمع بدون s."
+  },
+  {
+   "type": "mcq",
+   "q": "The plural of 'tooth' is ___.",
+   "options": [
+    "tooths",
+    "teeth",
+    "toothes",
+    "toths"
+   ],
+   "answer": 1,
+   "why": "tooth → teeth."
+  },
+  {
+   "type": "tf",
+   "q": "We say: my foots hurt.",
+   "answer": false,
+   "why": "الصح my feet hurt."
+  },
+  {
+   "type": "fill",
+   "q": "I wash my ___ before I eat. (إيدين)",
+   "answers": [
+    "hands"
+   ],
+   "why": "hands = الإيدين."
+  },
+  {
+   "type": "fill",
+   "q": "My ___ hurts — I ate too much. (معدة)",
+   "answers": [
+    "stomach"
+   ],
+   "why": "stomach = معدة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "hurts",
+    "My",
+    "back"
+   ],
+   "answer": "My back hurts",
+   "hint": "ضهري بيوجعني"
+  },
+  {
+   "type": "order",
+   "words": [
+    "your",
+    "Wash",
+    "face",
+    "cold",
+    "with",
+    "water"
+   ],
+   "answer": "Wash your face with cold water",
+   "hint": "اغسل وشك بماية باردة"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "قدميا بتوجعني بعد الشغل",
+   "answers": [
+    "My feet hurt after work",
+    "My feet are hurting after work"
+   ],
+   "why": "feet جمع → hurt بدون s."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "My knee hurts when I run.",
+   "answers": [
+    "ركبتي بتوجعني لما أجري",
+    "ركبتي تؤلمني عندما أجري",
+    "ركبتي بتوجعني لما بجري"
+   ],
+   "why": "hurts + when I run."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The plural of 'foot' is ___.",
+   "options": [
+    "foots",
+    "feet",
+    "footes",
+    "feets"
+   ],
+   "answer": 1,
+   "why": "foot → feet."
+  },
+  {
+   "type": "mcq",
+   "q": "I have a ___. (صداع)",
+   "options": [
+    "headache",
+    "head",
+    "hurts",
+    "tooth"
+   ],
+   "answer": 0,
+   "why": "headache = صداع."
+  },
+  {
+   "type": "order",
+   "words": [
+    "My",
+    "hurts",
+    "tooth"
+   ],
+   "answer": "My tooth hurts",
+   "hint": "سنّي بيوجعني"
+  },
+  {
+   "type": "order",
+   "words": [
+    "good",
+    "Exercise",
+    "body",
+    "is",
+    "your",
+    "for"
+   ],
+   "answer": "Exercise is good for your body",
+   "hint": "الرياضة حلوة لجسمك"
+  },
+  {
+   "type": "mcq",
+   "q": "I hear with my ___.",
+   "options": [
+    "ears",
+    "eyes",
+    "hands",
+    "legs"
+   ],
+   "answer": 0,
+   "why": "بنس مع الودان."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

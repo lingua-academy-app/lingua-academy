@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u10-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 10,
+ "unit_title": "Health and Body",
+ "order": 3,
+ "title": "At the doctor: you should / you shouldn't",
+ "goal": "Talk to a doctor and give advice with should and shouldn't.",
+ "explain_ar": "الدرس ده عن زيارة الدكتور. problem مشكلة، check يفحص، prescription روشتة، tablet قرص، temperature درجة الحرارة، blood دم، injection حقنة، breathe يتنفس، feel يحس، advice نصيحة، worried قلقان، careful حريص، safe آمن، danger خطر، emergency حالة طارئة، ambulance إسعاف، insurance تأمين. والنصيحة بـ should / shouldn't: You should rest. You shouldn't drink coffee at night. should + الفعل بدون to وبدون s.",
+ "vocab": [
+  {
+   "w": "problem",
+   "ipa": "/ˈprɒbləm/",
+   "ar": "مشكلة",
+   "pron": "بروبلَم",
+   "pos": "noun",
+   "ex": "What's the problem?",
+   "ex_ar": "في إيه / المشكلة إيه؟",
+   "rel": "trouble · help",
+   "use": "What's the problem? = في إيه؟"
+  },
+  {
+   "w": "check",
+   "ipa": "/tʃek/",
+   "ar": "يفحص",
+   "pron": "تشيك",
+   "pos": "verb",
+   "ex": "The doctor is going to check you.",
+   "ex_ar": "الدكتور هيفحصك.",
+   "rel": "test · doctor",
+   "use": "check = يفحص."
+  },
+  {
+   "w": "prescription",
+   "ipa": "/prɪˈskrɪpʃn/",
+   "ar": "روشتة",
+   "pron": "بريسكريبشن",
+   "pos": "noun",
+   "ex": "Here is your prescription.",
+   "ex_ar": "دي الروشتة بتاعتك.",
+   "rel": "medicine · pharmacy",
+   "use": "write a prescription."
+  },
+  {
+   "w": "tablet",
+   "ipa": "/ˈtæblət/",
+   "ar": "قرص دوا",
+   "pron": "تابلِت",
+   "pos": "noun",
+   "ex": "Take one tablet every day.",
+   "ex_ar": "خد قرص كل يوم.",
+   "rel": "medicine · pill",
+   "use": "a tablet = قرص."
+  },
+  {
+   "w": "temperature",
+   "ipa": "/ˈtemprətʃə(r)/",
+   "ar": "درجة الحرارة",
+   "pron": "تمبراتشَر",
+   "pos": "noun",
+   "ex": "The nurse takes your temperature.",
+   "ex_ar": "الممرضة بتقيس حرارتك.",
+   "rel": "fever · nurse",
+   "use": "take a temperature."
+  },
+  {
+   "w": "blood",
+   "ipa": "/blʌd/",
+   "ar": "دم",
+   "pron": "بلَد",
+   "pos": "noun",
+   "ex": "They need a blood test.",
+   "ex_ar": "محتاجين تحليل دم.",
+   "rel": "test · hospital",
+   "use": "a blood test."
+  },
+  {
+   "w": "injection",
+   "ipa": "/ɪnˈdʒekʃn/",
+   "ar": "حقنة",
+   "pron": "إنجيكشن",
+   "pos": "noun",
+   "ex": "I don't like injections.",
+   "ex_ar": "مش بحب الحقن.",
+   "rel": "nurse · hospital",
+   "use": "have an injection."
+  },
+  {
+   "w": "breathe",
+   "ipa": "/briːð/",
+   "ar": "يتنفس",
+   "pron": "بريذ",
+   "pos": "verb",
+   "ex": "Breathe slowly.",
+   "ex_ar": "اتنفس ببطء.",
+   "rel": "air · nose",
+   "use": "breathe (فعل) و breath (اسم)."
+  },
+  {
+   "w": "feel",
+   "ipa": "/fiːl/",
+   "ar": "يحس",
+   "pron": "فيل",
+   "pos": "verb",
+   "ex": "I feel tired.",
+   "ex_ar": "حاسس إني تعبان.",
+   "rel": "better · ill",
+   "use": "feel + صفة."
+  },
+  {
+   "w": "advice",
+   "ipa": "/ədˈvaɪs/",
+   "ar": "نصيحة",
+   "pron": "أدڤايس",
+   "pos": "noun",
+   "ex": "The doctor gave me advice.",
+   "ex_ar": "الدكتور أداني نصيحة.",
+   "rel": "should · help",
+   "use": "advice غير معدودة، والصح give advice."
+  },
+  {
+   "w": "worried",
+   "ipa": "/ˈwʌrid/",
+   "ar": "قلقان",
+   "pron": "وُريد",
+   "pos": "adjective",
+   "ex": "Don't be worried.",
+   "ex_ar": "متقلقش.",
+   "rel": "worry · calm",
+   "use": "worried about = قلقان على."
+  },
+  {
+   "w": "careful",
+   "ipa": "/ˈkeəfl/",
+   "ar": "حريص",
+   "pron": "كيرفُل",
+   "pos": "adjective",
+   "ex": "Be careful with hot water.",
+   "ex_ar": "خد بالك من الماية السخنة.",
+   "rel": "safe · danger",
+   "use": "be careful = خد بالك."
+  },
+  {
+   "w": "safe",
+   "ipa": "/seɪf/",
+   "ar": "آمن",
+   "pron": "سيف",
+   "pos": "adjective",
+   "ex": "It's safe to walk here.",
+   "ex_ar": "الأمان إنك تمشي هنا.",
+   "rel": "danger · careful",
+   "use": "safe عكس dangerous."
+  },
+  {
+   "w": "danger",
+   "ipa": "/ˈdeɪndʒə(r)/",
+   "ar": "خطر",
+   "pron": "دينجَر",
+   "pos": "noun",
+   "ex": "There is a danger of fire.",
+   "ex_ar": "في خطر حريق.",
+   "rel": "dangerous · safe",
+   "use": "danger اسم، dangerous صفة."
+  },
+  {
+   "w": "emergency",
+   "ipa": "/ɪˈmɜːdʒənsi/",
+   "ar": "حالة طارئة",
+   "pron": "إميرجنسي",
+   "pos": "noun",
+   "ex": "Call this number in an emergency.",
+   "ex_ar": "اتصل بالرقم ده في حالة طارئة.",
+   "rel": "ambulance · hospital",
+   "use": "in an emergency."
+  },
+  {
+   "w": "ambulance",
+   "ipa": "/ˈæmbjələns/",
+   "ar": "إسعاف",
+   "pron": "أمبيولانس",
+   "pos": "noun",
+   "ex": "Call an ambulance!",
+   "ex_ar": "اتصل بالإسعاف!",
+   "rel": "emergency · hospital",
+   "use": "call an ambulance."
+  },
+  {
+   "w": "insurance",
+   "ipa": "/ɪnˈʃʊərəns/",
+   "ar": "تأمين",
+   "pron": "إنشورانس",
+   "pos": "noun",
+   "ex": "Do you have health insurance?",
+   "ex_ar": "عندك تأمين صحي؟",
+   "rel": "hospital · pay",
+   "use": "health insurance."
+  }
+ ],
+ "grammar": {
+  "title": "should / shouldn't for advice",
+  "ar": "should معناها (لازم / الأحسن إنك) وبنستخدمها في النصيحة: You should drink water. shouldn't = مش الأحسن: You shouldn't eat a lot at night. بعد should الفعل الأساسي بدون to وبدون s: She should rest (مش rests). السؤال: Should I take this medicine? والرد: Yes, you should / No, you shouldn't. الفرق عن must: must = لازم (قاعدة)، should = نصيحة. أهم غلطة: You should to rest غلط، و He should rests غلط.",
+  "examples": [
+   [
+    "You should rest and drink water.",
+    "لازم ترتاح وتشرب ماية."
+   ],
+   [
+    "You shouldn't drink coffee at night.",
+    "مش الأحسن تشرب قهوة بالليل."
+   ],
+   [
+    "Should I take this tablet after food? — Yes, you should.",
+    "آخد القرص ده بعد الأكل؟ — أيوه."
+   ],
+   [
+    "He should see a doctor.",
+    "الأحسن يشوف دكتور."
+   ],
+   [
+    "In an emergency, call an ambulance.",
+    "في حالة طارئة اتصل بالإسعاف."
+   ]
+  ],
+  "mistakes": [
+   [
+    "You should to rest.",
+    "You should rest.",
+    "بعد should بدون to."
+   ],
+   [
+    "He should rests.",
+    "He should rest.",
+    "بعد should بدون s."
+   ],
+   [
+    "You shouldn't to eat late.",
+    "You shouldn't eat late.",
+    "بعد shouldn't بدون to."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What's the problem?",
+   "ar": "في إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I feel ill. I have a fever and my body hurts.",
+   "ar": "حاسس إني تعبان. عندي حرارة وجسمي بيوجعني."
+  },
+  {
+   "spk": "A",
+   "text": "Let me check your temperature.",
+   "ar": "خليني أقيس حرارتك."
+  },
+  {
+   "spk": "B",
+   "text": "Do I need a blood test?",
+   "ar": "محتاج تحليل دم؟"
+  },
+  {
+   "spk": "A",
+   "text": "No. Here is a prescription for some tablets.",
+   "ar": "لأ. دي روشتة لشوية أقراص."
+  },
+  {
+   "spk": "B",
+   "text": "Should I take them after food?",
+   "ar": "آخدهم بعد الأكل؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, and you should rest for two days. You shouldn't go to work.",
+   "ar": "أيوه، ولازم ترتاح يومين. مش الأحسن تروح الشغل."
+  },
+  {
+   "spk": "B",
+   "text": "Thank you, doctor.",
+   "ar": "شكراً يا دكتور."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "You ___ drink more water.",
+   "options": [
+    "should",
+    "should to",
+    "shoulds",
+    "are should"
+   ],
+   "answer": 0,
+   "why": "should + الفعل."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ rest today.",
+   "options": [
+    "should",
+    "should to",
+    "shoulds",
+    "is should"
+   ],
+   "answer": 0,
+   "why": "should زي ما هي مع كل الفواعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Here is your ___ for the pharmacy.",
+   "options": [
+    "prescription",
+    "temperature",
+    "insurance",
+    "injection"
+   ],
+   "answer": 0,
+   "why": "prescription = روشتة."
+  },
+  {
+   "type": "tf",
+   "q": "We say: You should to rest.",
+   "answer": false,
+   "why": "بعد should بدون to."
+  },
+  {
+   "type": "fill",
+   "q": "The nurse takes your ___ . (درجة الحرارة)",
+   "answers": [
+    "temperature"
+   ],
+   "why": "temperature = حرارة."
+  },
+  {
+   "type": "fill",
+   "q": "Call an ___ — it's an emergency! (إسعاف)",
+   "answers": [
+    "ambulance"
+   ],
+   "why": "ambulance = إسعاف."
+  },
+  {
+   "type": "order",
+   "words": [
+    "rest",
+    "You",
+    "should",
+    "two",
+    "for",
+    "days"
+   ],
+   "answer": "You should rest for two days",
+   "hint": "لازم ترتاح يومين"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Should",
+    "take",
+    "I",
+    "tablet",
+    "this"
+   ],
+   "answer": "Should I take this tablet",
+   "hint": "آخد القرص ده؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مش الأحسن تشرب قهوة بالليل",
+   "answers": [
+    "You shouldn't drink coffee at night",
+    "You should not drink coffee at night"
+   ],
+   "why": "shouldn't + الفعل."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "You should see a doctor.",
+   "answers": [
+    "لازم تشوف دكتور",
+    "الأفضل أن ترى طبيباً",
+    "الأحسن تشوف دكتور"
+   ],
+   "why": "should = نصيحة."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "You ___ eat a lot at night.",
+   "options": [
+    "shouldn't",
+    "shouldn't to",
+    "not should",
+    "don't should"
+   ],
+   "answer": 0,
+   "why": "shouldn't + الفعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Take one ___ twice a day.",
+   "options": [
+    "tablet",
+    "blood",
+    "advice",
+    "problem"
+   ],
+   "answer": 0,
+   "why": "tablet = قرص."
+  },
+  {
+   "type": "order",
+   "words": [
+    "careful",
+    "Be",
+    "hot",
+    "with",
+    "water"
+   ],
+   "answer": "Be careful with hot water",
+   "hint": "خد بالك من الماية السخنة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "have",
+    "Do",
+    "insurance",
+    "you",
+    "health"
+   ],
+   "answer": "Do you have health insurance",
+   "hint": "عندك تأمين صحي؟"
+  },
+  {
+   "type": "mcq",
+   "q": "Don't be ___ — everything is fine.",
+   "options": [
+    "worried",
+    "careful",
+    "safe",
+    "healthy"
+   ],
+   "answer": 0,
+   "why": "worried = قلقان."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

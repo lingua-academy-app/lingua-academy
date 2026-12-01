@@ -1,0 +1,455 @@
+{
+ "id": "en-a1-u10-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 10,
+ "unit_title": "Health and Body",
+ "order": 2,
+ "title": "Health problems: I have a cold",
+ "goal": "Say what is wrong with you and what helps.",
+ "explain_ar": "الدرس ده عن التعب والأمراض. medicine دوا، ill مريض، sick تعبان، headache صداع، fever حرارة، cold برد، cough كحة، pain وجع، hurt يوجع، rest يرتاح، better أحسن، worse أسوأ، dentist دكتور أسنان، healthy صحي، diet نظام أكل، exercise رياضة، sleep ينام. بنقول: I have a cold / a headache / a fever / a cough / a stomachache. وبنقول I feel better / I feel worse.",
+ "vocab": [
+  {
+   "w": "medicine",
+   "ipa": "/ˈmedsn/",
+   "ar": "دوا",
+   "pron": "ميدسِن",
+   "pos": "noun",
+   "ex": "Take this medicine after food.",
+   "ex_ar": "خد الدوا ده بعد الأكل.",
+   "rel": "pharmacy · doctor",
+   "use": "medicine غير معدودة."
+  },
+  {
+   "w": "ill",
+   "ipa": "/ɪl/",
+   "ar": "مريض",
+   "pron": "إل",
+   "pos": "adjective",
+   "ex": "He is ill and can't come.",
+   "ex_ar": "هو مريض ومش قادر ييجي.",
+   "rel": "sick · healthy",
+   "use": "ill في البريطاني، sick أكتر في الأمريكي."
+  },
+  {
+   "w": "sick",
+   "ipa": "/sɪk/",
+   "ar": "مريض / تعبان",
+   "pron": "سيك",
+   "pos": "adjective",
+   "ex": "I feel sick.",
+   "ex_ar": "حاسس إني تعبان.",
+   "rel": "ill · better",
+   "use": "feel sick = حاسس بتعب أو غثيان."
+  },
+  {
+   "w": "headache",
+   "ipa": "/ˈhedeɪk/",
+   "ar": "صداع",
+   "pron": "هيديك",
+   "pos": "noun",
+   "ex": "I have a bad headache.",
+   "ex_ar": "عندي صداع شديد.",
+   "rel": "head · pain",
+   "use": "have a headache."
+  },
+  {
+   "w": "fever",
+   "ipa": "/ˈfiːvə(r)/",
+   "ar": "حرارة",
+   "pron": "فيڤَر",
+   "pos": "noun",
+   "ex": "She has a high fever.",
+   "ex_ar": "عندها حرارة عالية.",
+   "rel": "temperature · ill",
+   "use": "have a fever."
+  },
+  {
+   "w": "cold",
+   "ipa": "/kəʊld/",
+   "ar": "برد / زكام",
+   "pron": "كولد",
+   "pos": "noun",
+   "ex": "I have a cold.",
+   "ex_ar": "عندي برد.",
+   "rel": "cough · ill",
+   "use": "catch a cold = يبرد."
+  },
+  {
+   "w": "cough",
+   "ipa": "/kɒf/",
+   "ar": "كحة",
+   "pron": "كوف",
+   "pos": "noun",
+   "ex": "He has a bad cough.",
+   "ex_ar": "عنده كحة شديدة.",
+   "rel": "cold · throat",
+   "use": "have a cough."
+  },
+  {
+   "w": "pain",
+   "ipa": "/peɪn/",
+   "ar": "وجع",
+   "pron": "بين",
+   "pos": "noun",
+   "ex": "I have pain in my back.",
+   "ex_ar": "عندي وجع في ضهري.",
+   "rel": "hurt · ache",
+   "use": "pain اسم، hurt فعل."
+  },
+  {
+   "w": "hurt",
+   "ipa": "/hɜːt/",
+   "ar": "يوجع / يجرح",
+   "pron": "هيرت",
+   "pos": "verb",
+   "ex": "My leg hurts.",
+   "ex_ar": "رجلي بتوجعني.",
+   "rel": "pain · injury",
+   "use": "hurt مابيتغيرش في الماضي."
+  },
+  {
+   "w": "rest",
+   "ipa": "/rest/",
+   "ar": "يرتاح",
+   "pron": "ريست",
+   "pos": "verb",
+   "ex": "Rest and drink water.",
+   "ex_ar": "ارتاح واشرب ماية.",
+   "rel": "sleep · relax",
+   "use": "have a rest = ياخد راحة."
+  },
+  {
+   "w": "better",
+   "ipa": "/ˈbetə(r)/",
+   "ar": "أحسن",
+   "pron": "بيتَر",
+   "pos": "adjective",
+   "ex": "I feel better today.",
+   "ex_ar": "حاسس إني أحسن النهاردة.",
+   "rel": "worse · good",
+   "use": "get better = يتحسن."
+  },
+  {
+   "w": "worse",
+   "ipa": "/wɜːs/",
+   "ar": "أسوأ",
+   "pron": "ويرس",
+   "pos": "adjective",
+   "ex": "The pain is worse at night.",
+   "ex_ar": "الوجع أسوأ بالليل.",
+   "rel": "better · bad",
+   "use": "worse = أسوأ من."
+  },
+  {
+   "w": "dentist",
+   "ipa": "/ˈdentɪst/",
+   "ar": "دكتور أسنان",
+   "pron": "دينتيست",
+   "pos": "noun",
+   "ex": "I have an appointment with the dentist.",
+   "ex_ar": "عندي ميعاد عند دكتور الأسنان.",
+   "rel": "tooth · doctor",
+   "use": "go to the dentist."
+  },
+  {
+   "w": "healthy",
+   "ipa": "/ˈhelθi/",
+   "ar": "صحي",
+   "pron": "هيلثي",
+   "pos": "adjective",
+   "ex": "Fruit is healthy food.",
+   "ex_ar": "الفاكهة أكل صحي.",
+   "rel": "ill · diet",
+   "use": "healthy food."
+  },
+  {
+   "w": "diet",
+   "ipa": "/ˈdaɪət/",
+   "ar": "نظام أكل",
+   "pron": "دايِت",
+   "pos": "noun",
+   "ex": "I'm on a diet.",
+   "ex_ar": "أنا عامل نظام أكل.",
+   "rel": "food · healthy",
+   "use": "be on a diet."
+  },
+  {
+   "w": "exercise",
+   "ipa": "/ˈeksəsaɪz/",
+   "ar": "رياضة / تمرين",
+   "pron": "إكسَسايز",
+   "pos": "noun",
+   "ex": "I do exercise every morning.",
+   "ex_ar": "بعمل رياضة كل صباح.",
+   "rel": "sport · healthy",
+   "use": "do exercise."
+  },
+  {
+   "w": "sleep",
+   "ipa": "/sliːp/",
+   "ar": "ينام / نوم",
+   "pron": "سليب",
+   "pos": "verb",
+   "ex": "I sleep seven hours a night.",
+   "ex_ar": "بنام سبع ساعات في الليل.",
+   "rel": "rest · tired",
+   "use": "sleep (فعل واسم)."
+  }
+ ],
+ "grammar": {
+  "title": "have a cold / a headache, feel better",
+  "ar": "بنقول I have a cold (عندي برد) — في الإنجليزي البرد مش (I have cold) لازم a. نفس الحكاية: a headache, a fever, a cough, a stomachache, a toothache, backache. وبنقول I feel ill / tired / better / worse. النصيحة البسيطة: Drink water. Rest. Take this medicine. أهم غلطة: I have cold (ناقص a)، و I am pain (الصح I have pain أو It hurts).",
+  "examples": [
+   [
+    "I have a cold and a cough.",
+    "عندي برد وكحة."
+   ],
+   [
+    "She has a high fever.",
+    "عندها حرارة عالية."
+   ],
+   [
+    "I feel better after a rest.",
+    "بحس إني أحسن بعد الراحة."
+   ],
+   [
+    "Take this medicine twice a day.",
+    "خد الدوا ده مرتين في اليوم."
+   ],
+   [
+    "Fruit and exercise are good for you.",
+    "الفاكهة والرياضة حلوين ليك."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I have cold.",
+    "I have a cold.",
+    "لازم a قبل cold."
+   ],
+   [
+    "I am pain in my leg.",
+    "My leg hurts. / I have pain in my leg.",
+    "pain اسم مش صفة."
+   ],
+   [
+    "I feel more better.",
+    "I feel better.",
+    "better مش بتاخد more."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You don't look well. What's wrong?",
+   "ar": "شكلك مش كويس. مالك؟"
+  },
+  {
+   "spk": "B",
+   "text": "I have a cold and a bad cough.",
+   "ar": "عندي برد وكحة شديدة."
+  },
+  {
+   "spk": "A",
+   "text": "Do you have a fever?",
+   "ar": "عندك حرارة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, a little. And my head hurts.",
+   "ar": "أيوه، شوية. وراسي بيوجعني."
+  },
+  {
+   "spk": "A",
+   "text": "Go home, take some medicine and rest.",
+   "ar": "روح البيت، خد دوا وارتاح."
+  },
+  {
+   "spk": "B",
+   "text": "I can't. I have an exam tomorrow.",
+   "ar": "مش قادر. عندي امتحان بكرة."
+  },
+  {
+   "spk": "A",
+   "text": "Then drink a lot of water and sleep early.",
+   "ar": "يبقى اشرب ماية كتير ونام بدري."
+  },
+  {
+   "spk": "B",
+   "text": "OK. I hope I feel better tomorrow.",
+   "ar": "طيب. أتمنى أبقى أحسن بكرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I have ___ cold.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "—"
+   ],
+   "answer": 0,
+   "why": "a cold."
+  },
+  {
+   "type": "mcq",
+   "q": "She has a high ___.",
+   "options": [
+    "fever",
+    "cough",
+    "pain",
+    "rest"
+   ],
+   "answer": 0,
+   "why": "high fever = حرارة عالية."
+  },
+  {
+   "type": "mcq",
+   "q": "I feel ___ today.",
+   "options": [
+    "better",
+    "more better",
+    "gooder",
+    "best"
+   ],
+   "answer": 0,
+   "why": "better = أحسن."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I am pain in my leg.",
+   "answer": false,
+   "why": "الصح My leg hurts."
+  },
+  {
+   "type": "fill",
+   "q": "Take this ___ after food. (دوا)",
+   "answers": [
+    "medicine"
+   ],
+   "why": "medicine = دوا."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ seven hours every night. (بنام)",
+   "answers": [
+    "sleep"
+   ],
+   "why": "sleep = ينام."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "have",
+    "I",
+    "headache",
+    "bad"
+   ],
+   "answer": "I have a bad headache",
+   "hint": "عندي صداع شديد"
+  },
+  {
+   "type": "order",
+   "words": [
+    "water",
+    "Drink",
+    "of",
+    "lot",
+    "a"
+   ],
+   "answer": "Drink a lot of water",
+   "hint": "اشرب ماية كتير"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عندي برد وكحة",
+   "answers": [
+    "I have a cold and a cough",
+    "I've got a cold and a cough"
+   ],
+   "why": "have a + المشكلة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Rest and you will feel better.",
+   "answers": [
+    "ارتاح وهتبقى أحسن",
+    "استرح وستشعر بتحسن",
+    "ارتاح وهتحس إنك أحسن"
+   ],
+   "why": "will feel better."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "My leg ___.",
+   "options": [
+    "hurt",
+    "hurts",
+    "pain",
+    "is pain"
+   ],
+   "answer": 1,
+   "why": "المفرد + hurts."
+  },
+  {
+   "type": "mcq",
+   "q": "He has a bad ___. (كحة)",
+   "options": [
+    "cough",
+    "cold",
+    "fever",
+    "rest"
+   ],
+   "answer": 0,
+   "why": "cough = كحة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "healthy",
+    "Fruit",
+    "is"
+   ],
+   "answer": "Fruit is healthy",
+   "hint": "الفاكهة صحية"
+  },
+  {
+   "type": "order",
+   "words": [
+    "on",
+    "I'm",
+    "diet",
+    "a"
+   ],
+   "answer": "I'm on a diet",
+   "hint": "أنا عامل نظام أكل"
+  },
+  {
+   "type": "mcq",
+   "q": "I have an appointment with the ___. My tooth hurts.",
+   "options": [
+    "dentist",
+    "doctor",
+    "nurse",
+    "pharmacy"
+   ],
+   "answer": 0,
+   "why": "دكتور الأسنان."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
