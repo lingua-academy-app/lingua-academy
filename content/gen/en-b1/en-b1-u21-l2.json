@@ -1,0 +1,575 @@
+{
+ "id": "en-b1-u21-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 21,
+ "unit_title": "News, shopping and publishing",
+ "order": 2,
+ "title": "Shopping and quantities: by and until",
+ "goal": "Talk about shopping, prices and quantities, and use by and until correctly.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن التسوق والكميات: series (سلسلة)، provided (وفر/بشرط)، required (مطلوب)، accessories (إكسسوارات)، browse (يتصفح)، major (رئيسي)، enter (يدخل)، powered (يعمل بالطاقة)، gifts (هدايا)، tips (نصائح)، cover (غلاف/يغطي)، percent (في المية)، unit (وحدة)، amount (مبلغ)، included (مشمول)، statistics (إحصاءات)، middle (وسط)، clothing (ملابس)، furniture (أثاث)، allow (يسمح)، releases (إصدارات)، male (ذكر) — وقاعدة by / until.",
+ "vocab": [
+  {
+   "w": "series",
+   "ipa": "/ˈsɪriːz/",
+   "pron": "سيـريز",
+   "pos": "noun",
+   "ar": "سلسلة / مسلسل",
+   "ex": "The app has a new series of lessons.",
+   "ex_ar": "التطبيق فيه سلسلة جديدة من الدروس.",
+   "use": "series = سلسلة (المفرد والجمع زي بعض).",
+   "ex2": "We watched the whole series in a week.",
+   "ex2_ar": "اتفرجنا على المسلسل كله في أسبوع.",
+   "rel": "set (طقم) · collection (مجموعة)"
+  },
+  {
+   "w": "provided",
+   "ipa": "/prəˈvaɪdɪd/",
+   "pron": "پرِڤايدِد",
+   "pos": "verb / conjunction",
+   "ar": "وفر / بشرط",
+   "ex": "The shop provided free bags.",
+   "ex_ar": "المحل وفر أكياس مجانية.",
+   "use": "provided = وفر (ماضي provide) أو بشرط (provided that).",
+   "ex2": "You can pay later, provided that you sign.",
+   "ex2_ar": "تقدر تدفع بعدين، بشرط إنك توقع.",
+   "rel": "supplied (وفر) · given (أعطى)"
+  },
+  {
+   "w": "major",
+   "ipa": "/ˈmeɪdʒər/",
+   "pron": "ميجَر",
+   "pos": "adjective / noun",
+   "ar": "رئيسي / كبير",
+   "ex": "Price is a major factor for students.",
+   "ex_ar": "السعر عامل رئيسي للطلبة.",
+   "use": "major = رئيسي أو تخصص دراسي.",
+   "ex2": "Her major is accounting.",
+   "ex2_ar": "تخصصها محاسبة.",
+   "rel": "main (رئيسي) · important (مهم)",
+   "ant": "minor (ثانوي)"
+  },
+  {
+   "w": "enter",
+   "ipa": "/ˈentər/",
+   "pron": "إنتَر",
+   "pos": "verb",
+   "ar": "يدخل / يسجل",
+   "ex": "Enter your email to log in.",
+   "ex_ar": "ادخل إيميلك عشان تسجل دخول.",
+   "use": "enter = يدخل أو يسجل (بيانات).",
+   "ex2": "He entered the competition twice.",
+   "ex2_ar": "هو دخل المنافسة مرتين.",
+   "rel": "go in (يدخل) · type in (يكتب)",
+   "ant": "leave (يخرج)"
+  },
+  {
+   "w": "powered",
+   "ipa": "/ˈpaʊərd/",
+   "pron": "پاوَرد",
+   "pos": "adjective",
+   "ar": "يعمل بالطاقة",
+   "ex": "The device is powered by a battery.",
+   "ex_ar": "الجهاز بيعمل ببطارية.",
+   "use": "powered = يعمل بالطاقة (solar-powered مثلًا).",
+   "ex2": "Solar-powered lights are cheaper to run.",
+   "ex2_ar": "النور اللي بيشتغل بالشمس تشغيله أرخص.",
+   "rel": "driven (مشغل) · electric (كهربائي)"
+  },
+  {
+   "w": "gifts",
+   "ipa": "/ɡɪfts/",
+   "pron": "گيفتس",
+   "pos": "noun",
+   "ar": "هدايا",
+   "ex": "The shop sells small gifts.",
+   "ex_ar": "المحل بيبيع هدايا صغيرة.",
+   "use": "gifts = هدايا (جمع gift).",
+   "ex2": "I bought two gifts for my sisters.",
+   "ex2_ar": "اشتريت هديتين لأخواتي.",
+   "rel": "presents (هدايا) · souvenirs (تذكارات)"
+  },
+  {
+   "w": "tips",
+   "ipa": "/tɪps/",
+   "pron": "تيپس",
+   "pos": "noun / verb",
+   "ar": "نصائح / بقشيش",
+   "ex": "The lesson gives tips for the exam.",
+   "ex_ar": "الدرس بيدي نصائح للاختبار.",
+   "use": "tips = نصائح أو بقشيش (جمع tip).",
+   "ex2": "He left a tip for the waiter.",
+   "ex2_ar": "ساب بقشيش للويتر.",
+   "rel": "advice (نصيحة) · hints (تلميحات)"
+  },
+  {
+   "w": "cover",
+   "ipa": "/ˈkʌvər/",
+   "pron": "كَڤَر",
+   "pos": "noun / verb",
+   "ar": "غلاف / يغطي",
+   "ex": "The cover of the book is blue.",
+   "ex_ar": "غلاف الكتاب أزرق.",
+   "use": "cover = غلاف (اسم) أو يغطي (فعل).",
+   "ex2": "The price covers delivery.",
+   "ex2_ar": "السعر بيغطي التوصيل.",
+   "rel": "wrap (يغلف) · hide (يخفي)"
+  },
+  {
+   "w": "unit",
+   "ipa": "/ˈjuːnɪt/",
+   "pron": "يونِت",
+   "pos": "noun",
+   "ar": "وحدة",
+   "ex": "Each unit has three lessons.",
+   "ex_ar": "كل وحدة فيها ثلاث دروس.",
+   "use": "unit = وحدة أو وحدة قياس.",
+   "ex2": "The price is per unit.",
+   "ex2_ar": "السعر للوحدة.",
+   "rel": "section (قسم) · part (جزء)"
+  },
+  {
+   "w": "amount",
+   "ipa": "/əˈmaʊnt/",
+   "pron": "أماونت",
+   "pos": "noun",
+   "ar": "مبلغ / كمية",
+   "ex": "Pay the exact amount.",
+   "ex_ar": "ادفع المبلغ بالظبط.",
+   "use": "amount = مبلغ أو كمية (غير معدودة).",
+   "ex2": "A large amount of water was wasted.",
+   "ex2_ar": "كمية كبيرة مية اتهدرت.",
+   "rel": "quantity (كمية) · sum (مبلغ)"
+  },
+  {
+   "w": "included",
+   "ipa": "/ɪnˈkluːdɪd/",
+   "pron": "إنكلودِد",
+   "pos": "adjective / verb",
+   "ar": "مشمول",
+   "ex": "Delivery is included in the price.",
+   "ex_ar": "التوصيل مشمول في السعر.",
+   "use": "included = مشمول. include = يشمل.",
+   "ex2": "All taxes are included.",
+   "ex2_ar": "كل الضرايب مشمولة.",
+   "rel": "covered (مغطى) · contained (محتوى)",
+   "ant": "excluded (مستبعد)"
+  },
+  {
+   "w": "middle",
+   "ipa": "/ˈmɪdl/",
+   "pron": "ميدِل",
+   "pos": "noun / adjective",
+   "ar": "وسط",
+   "ex": "The shop is in the middle of the street.",
+   "ex_ar": "المحل في وسط الشارع.",
+   "use": "middle = وسط. in the middle of = في وسط.",
+   "ex2": "He sat in the middle row.",
+   "ex2_ar": "قعد في الصف اللي في النص.",
+   "rel": "centre (مركز) · centre (وسط)",
+   "ant": "edge (حرف)"
+  },
+  {
+   "w": "clothing",
+   "ipa": "/ˈkloʊðɪŋ/",
+   "pron": "كلوذينج",
+   "pos": "noun",
+   "ar": "ملابس",
+   "ex": "The shop sells children's clothing.",
+   "ex_ar": "المحل بيبيع ملابس أطفال.",
+   "use": "clothing = ملابس (غير معدود، رسمي). clothes = هدوم.",
+   "ex2": "Warm clothing is required in winter.",
+   "ex2_ar": "ملابس دافية مطلوبة في الشتا.",
+   "rel": "clothes (هدوم) · dress (لبس)"
+  },
+  {
+   "w": "furniture",
+   "ipa": "/ˈfɜːrnɪtʃər/",
+   "pron": "فيرنيتشَر",
+   "pos": "noun",
+   "ar": "أثاث",
+   "ex": "We bought new furniture for the office.",
+   "ex_ar": "اشترينا أثاث جديد للمكتب.",
+   "use": "furniture = أثاث (غير معدود، مفيش furnitures).",
+   "ex2": "The furniture is made of wood.",
+   "ex2_ar": "الأثاث معمول من خشب.",
+   "rel": "items (قطع) · fittings (تجهيزات)"
+  },
+  {
+   "w": "allow",
+   "ipa": "/əˈlaʊ/",
+   "pron": "ألاو",
+   "pos": "verb",
+   "ar": "يسمح",
+   "ex": "The shop does not allow food inside.",
+   "ex_ar": "المحل مابيسمحش بأكل جوه.",
+   "use": "allow = يسمح. allow + somebody + to do.",
+   "ex2": "The app allows two devices.",
+   "ex2_ar": "التطبيق بيسمح بجهازين.",
+   "rel": "permit (يسمح) · let (يدع)",
+   "ant": "forbid (يمنع)"
+  },
+  {
+   "w": "male",
+   "ipa": "/meɪl/",
+   "pron": "ميل",
+   "pos": "adjective / noun",
+   "ar": "ذكر",
+   "ex": "The form asks for male or female.",
+   "ex_ar": "الاستمارة بتسأل ذكر ولا أنثى.",
+   "use": "male = ذكر. female = أنثى.",
+   "ex2": "Half the students are male.",
+   "ex2_ar": "نص الطلبة ذكور.",
+   "rel": "boy (ولد) · man (راجل)",
+   "ant": "female (أنثى)"
+  },
+  {
+   "w": "required",
+   "ipa": "/rɪˈkwaɪərd/",
+   "pron": "ريكوايَرد",
+   "pos": "adjective / verb",
+   "ar": "مطلوب",
+   "ex": "A photo is required for the application.",
+   "ex_ar": "صورة مطلوبة للطلب.",
+   "use": "required = مطلوب. require = يتطلب.",
+   "ex2": "The required amount is fifty pounds.",
+   "ex2_ar": "المبلغ المطلوب خمسين جنيه.",
+   "rel": "needed (محتاج) · necessary (ضروري)",
+   "ant": "optional (اختياري)"
+  },
+  {
+   "w": "accessories",
+   "ipa": "/əkˈsesəriz/",
+   "pron": "أكسيسَريز",
+   "pos": "noun",
+   "ar": "إكسسوارات",
+   "ex": "The shop sells phone accessories.",
+   "ex_ar": "المحل بيبيع إكسسوارات موبايل.",
+   "use": "accessories = إكسسوارات (جمع accessory).",
+   "ex2": "These accessories cost less than the phone.",
+   "ex2_ar": "الإكسسوارات دي أرخص من الموبايل.",
+   "rel": "extras (إضافات) · parts (أجزاء)"
+  },
+  {
+   "w": "browse",
+   "ipa": "/braʊz/",
+   "pron": "براوز",
+   "pos": "verb",
+   "ar": "يتصفح",
+   "ex": "I browse the shop before I buy.",
+   "ex_ar": "بتصفح المحل قبل ما أشتري.",
+   "use": "browse = يتصفح. browser = متصفح.",
+   "ex2": "She browsed the site for an hour.",
+   "ex2_ar": "هي تصفحت الموقع ساعة.",
+   "rel": "look around (يتفرج) · scan (يتصفح)"
+  },
+  {
+   "w": "percent",
+   "ipa": "/pərˈsent/",
+   "pron": "پِرسِنت",
+   "pos": "noun",
+   "ar": "في المية",
+   "ex": "Twenty percent of students study at night.",
+   "ex_ar": "عشرين في المية من الطلبة بيدرسوا بالليل.",
+   "use": "percent = في المية. percentage = نسبة مئوية.",
+   "ex2": "The price went up by ten percent.",
+   "ex2_ar": "السعر زاد عشرة في المية.",
+   "rel": "share (نسبة) · rate (معدل)"
+  },
+  {
+   "w": "statistics",
+   "ipa": "/stəˈtɪstɪks/",
+   "pron": "ستَتيسـتيكس",
+   "pos": "noun",
+   "ar": "إحصاءات",
+   "ex": "The statistics show fewer errors this month.",
+   "ex_ar": "الإحصاءات بتوضح أخطاء أقل الشهر ده.",
+   "use": "statistics = إحصاءات. statistical = إحصائي.",
+   "ex2": "The statistics are on the last page.",
+   "ex2_ar": "الإحصاءات في الصفحة الأخيرة.",
+   "rel": "numbers (أرقام) · data (بيانات)"
+  },
+  {
+   "w": "releases",
+   "ipa": "/rɪˈliːsɪz/",
+   "pron": "ريليسِز",
+   "pos": "noun / verb",
+   "ar": "إصدارات / يطلق",
+   "ex": "The company has two releases a year.",
+   "ex_ar": "الشركة عندها إصدارين في السنة.",
+   "use": "releases = إصدارات (جمع release) أو يطلق.",
+   "ex2": "The shop releases new gifts every month.",
+   "ex2_ar": "المحل بيطلق هدايا جديدة كل شهر.",
+   "rel": "versions (نسخ) · launches (إطلاق)"
+  }
+ ],
+ "grammar": {
+  "title": "by and until: deadlines and duration",
+  "ar": "by = قبل أو بحلول وقت معين (موعد نهائي): Finish it by Friday. until = لحد وقت معين (استمرار): I worked until Friday. الفرق: by بتحدد آخر موعد للحدث، until بتحدد نهاية فترة مستمرة. مع النفي: I will not finish it until Friday = مش هخلصه قبل الجمعة. كمان: by the time = بحلول الوقت اللي.",
+  "examples": [
+   [
+    "Please pay the amount by Sunday.",
+    "ادفع المبلغ بحلول الحد."
+   ],
+   [
+    "The shop is open until nine.",
+    "المحل فاتح لحد تسعة."
+   ],
+   [
+    "I will be at the office until five.",
+    "هكون في المكتب لحد خمسة."
+   ],
+   [
+    "Send the request by the end of the day.",
+    "ابعت الطلب بحلول آخر اليوم."
+   ],
+   [
+    "We waited until the manager arrived.",
+    "استنينا لحد ما المدير وصل."
+   ],
+   [
+    "The statistics will be ready by tomorrow.",
+    "الإحصاءات هتبقى جاهزة بحلول بكرة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Finish it until Friday.",
+    "Finish it by Friday.",
+    "الموعد النهائي: by."
+   ],
+   [
+    "I waited by five o'clock.",
+    "I waited until five o'clock.",
+    "الاستمرار: until."
+   ],
+   [
+    "Pay it by three days.",
+    "Pay it within three days.",
+    "مدة: within."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Can I browse the new series online?",
+   "ar": "أقدر أتصفح السلسلة الجديدة أونلاين؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the accessories are included in the price.",
+   "ar": "أيوه، والإكسسوارات مشمولة في السعر."
+  },
+  {
+   "spk": "A",
+   "text": "What amount is required for delivery?",
+   "ar": "إيه المبلغ المطلوب للتوصيل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Fifty pounds, and you must pay by Sunday.",
+   "ar": "خمسين جنيه، ولازم تدفع بحلول الحد."
+  },
+  {
+   "spk": "A",
+   "text": "The shop is open until nine, right?",
+   "ar": "المحل فاتح لحد تسعة، صح؟"
+  },
+  {
+   "spk": "B",
+   "text": "Until nine, but the middle section closes earlier.",
+   "ar": "لحد تسعة، لكن القسم اللي في النص بيقفل بدري."
+  },
+  {
+   "spk": "A",
+   "text": "Twenty percent off on clothing and furniture.",
+   "ar": "عشرين في المية خصم على الملابس والأثاث."
+  },
+  {
+   "spk": "B",
+   "text": "They also allow returns, and the statistics show few problems.",
+   "ar": "كمان بيسمحوا بالاسترجاع، والإحصاءات بتوضح مشاكل قليلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Finish the report ___ Friday.",
+   "options": [
+    "by",
+    "until",
+    "since",
+    "for"
+   ],
+   "answer": 0,
+   "why": "موعد نهائي: by."
+  },
+  {
+   "type": "mcq",
+   "q": "The shop is open ___ nine.",
+   "options": [
+    "until",
+    "by",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "why": "استمرار: until."
+  },
+  {
+   "type": "mcq",
+   "q": "Delivery is ___ in the price.",
+   "options": [
+    "included",
+    "including",
+    "include",
+    "includes"
+   ],
+   "answer": 0,
+   "why": "included = مشمول."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a part of a hundred\"?",
+   "options": [
+    "percent",
+    "amount",
+    "unit",
+    "series"
+   ],
+   "answer": 0,
+   "why": "percent = في المية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"required\" mean?",
+   "options": [
+    "رئيسي / كبير",
+    "في المية",
+    "وسط",
+    "مطلوب"
+   ],
+   "answer": 3,
+   "why": "required = مطلوب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"releases\" mean?",
+   "options": [
+    "إصدارات / يطلق",
+    "مشمول",
+    "يسمح",
+    "سلسلة / مسلسل"
+   ],
+   "answer": 0,
+   "why": "releases = إصدارات / يطلق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cover\" mean?",
+   "options": [
+    "مبلغ / كمية",
+    "ذكر",
+    "يتصفح",
+    "غلاف / يغطي"
+   ],
+   "answer": 3,
+   "why": "cover = غلاف / يغطي"
+  },
+  {
+   "type": "fill",
+   "q": "The app has a new ___ of lessons.",
+   "answers": [
+    "series"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: series"
+  },
+  {
+   "type": "fill",
+   "q": "The shop ___ free bags.",
+   "answers": [
+    "provided"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: provided"
+  },
+  {
+   "type": "fill",
+   "q": "Price is a ___ factor for students.",
+   "answers": [
+    "major"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: major"
+  },
+  {
+   "type": "fill",
+   "q": "___ your email to log in.",
+   "answers": [
+    "Enter"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Enter"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"things you wear\"?",
+   "options": [
+    "clothing",
+    "furniture",
+    "accessories",
+    "gifts"
+   ],
+   "answer": 0,
+   "why": "clothing = ملابس."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"unit\" mean?",
+   "options": [
+    "مبلغ / كمية",
+    "يسمح",
+    "وحدة",
+    "يدخل / يسجل"
+   ],
+   "answer": 2,
+   "why": "unit = وحدة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"male\" mean?",
+   "options": [
+    "يتصفح",
+    "يسمح",
+    "إصدارات / يطلق",
+    "ذكر"
+   ],
+   "answer": 3,
+   "why": "male = ذكر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"series\" mean?",
+   "options": [
+    "وحدة",
+    "ملابس",
+    "هدايا",
+    "سلسلة / مسلسل"
+   ],
+   "answer": 3,
+   "why": "series = سلسلة / مسلسل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"major\" mean?",
+   "options": [
+    "ملابس",
+    "سلسلة / مسلسل",
+    "رئيسي / كبير",
+    "إصدارات / يطلق"
+   ],
+   "answer": 2,
+   "why": "major = رئيسي / كبير"
+  }
+ ]
+}

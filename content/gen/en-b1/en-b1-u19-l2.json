@@ -1,0 +1,570 @@
+{
+ "id": "en-b1-u19-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 19,
+ "unit_title": "Society, health and technology",
+ "order": 2,
+ "title": "Health, industry and the environment: the more ..., the more ...",
+ "goal": "Talk about health, industry and the environment, and link two changes with the more ..., the more ...",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الصحة والصناعة والبيئة: medical (طبي)، disease (مرض)، patients (مرضى)، energy (طاقة)، environment (البيئة)، earth (الأرض)، nature (الطبيعة)، metal (معدن)، engine (محرك)، vehicle (مركبة)، ships (سفن)، material (مادة)، materials (مواد)، organization (منظمة)، existing (موجود)، operations (عمليات)، stage (مرحلة)، award (جايزة)، awards (جوايز)، race (سباق)، tool (أداة)، issues (مشاكل) — وقاعدة the more ... the more.",
+ "vocab": [
+  {
+   "w": "medical",
+   "ipa": "/ˈmedɪkl/",
+   "pron": "ميديكَل",
+   "pos": "adjective",
+   "ar": "طبي",
+   "ex": "She needs medical help quickly.",
+   "ex_ar": "محتاجة مساعدة طبية بسرعة.",
+   "use": "medical = طبي. medicine = دوا أو طب.",
+   "ex2": "He has no medical insurance.",
+   "ex2_ar": "ماعندوش تأمين طبي.",
+   "rel": "health (صحة) · clinical (سريري)"
+  },
+  {
+   "w": "disease",
+   "ipa": "/dɪˈziːz/",
+   "pron": "ديزيز",
+   "pos": "noun",
+   "ar": "مرض",
+   "ex": "The disease spreads through water.",
+   "ex_ar": "المرض بينتشر عن طريق المية.",
+   "use": "disease = مرض. ill = عيان.",
+   "ex2": "Doctors are studying the disease.",
+   "ex2_ar": "الأطباء بيدرسوا المرض.",
+   "rel": "illness (مرض) · sickness (مرض)",
+   "ant": "health (صحة)"
+  },
+  {
+   "w": "patients",
+   "ipa": "/ˈpeɪʃnts/",
+   "pron": "پيشِنتس",
+   "pos": "noun",
+   "ar": "مرضى",
+   "ex": "The hospital has forty patients today.",
+   "ex_ar": "المستشفى فيها أربعين مريض النهاردة.",
+   "use": "patients = مرضى (جمع patient). patient = صبور كمان.",
+   "ex2": "Doctors see patients from eight.",
+   "ex2_ar": "الأطباء بيشوفوا المرضى من تمانية.",
+   "rel": "cases (حالات) · sick people (مرضى)"
+  },
+  {
+   "w": "energy",
+   "ipa": "/ˈenərdʒi/",
+   "pron": "إنِرجي",
+   "pos": "noun",
+   "ar": "طاقة",
+   "ex": "Solar energy is clean and cheap.",
+   "ex_ar": "الطاقة الشمسية نضيفة ورخيصة.",
+   "use": "energy = طاقة أو نشاط.",
+   "ex2": "I have no energy after work.",
+   "ex2_ar": "ماعنديش طاقة بعد الشغل.",
+   "rel": "power (طاقة) · strength (قوة)"
+  },
+  {
+   "w": "environment",
+   "ipa": "/ɪnˈvaɪrənmənt/",
+   "pron": "إنڤايرِنمِنت",
+   "pos": "noun",
+   "ar": "البيئة",
+   "ex": "Plastic bags damage the environment.",
+   "ex_ar": "أكياس البلاستيك بتضر البيئة.",
+   "use": "environment = البيئة. environmental = بيئي.",
+   "ex2": "We must protect the environment.",
+   "ex2_ar": "لازم نحمي البيئة.",
+   "rel": "nature (طبيعة) · surroundings (محيط)"
+  },
+  {
+   "w": "earth",
+   "ipa": "/ɜːrθ/",
+   "pron": "إيرث",
+   "pos": "noun",
+   "ar": "الأرض",
+   "ex": "The earth goes around the sun.",
+   "ex_ar": "الأرض بتلف حول الشمس.",
+   "use": "earth = الأرض أو تراب.",
+   "ex2": "Plants grow in wet earth.",
+   "ex2_ar": "النباتات بتنمو في تراب مبلول.",
+   "rel": "world (عالم) · ground (أرض)"
+  },
+  {
+   "w": "nature",
+   "ipa": "/ˈneɪtʃər/",
+   "pron": "نيتشَر",
+   "pos": "noun",
+   "ar": "الطبيعة",
+   "ex": "I love walking in nature.",
+   "ex_ar": "بحب أمشي في الطبيعة.",
+   "use": "nature = الطبيعة. natural = طبيعي.",
+   "ex2": "Nature needs time to recover.",
+   "ex2_ar": "الطبيعة محتاجة وقت ترجع.",
+   "rel": "environment (بيئة) · the outdoors (الخلاء)"
+  },
+  {
+   "w": "metal",
+   "ipa": "/ˈmetl/",
+   "pron": "ميتَل",
+   "pos": "noun",
+   "ar": "معدن",
+   "ex": "The box is made of metal.",
+   "ex_ar": "العلبة معمولة من معدن.",
+   "use": "metal = معدن. metallic = معدني.",
+   "ex2": "Metal gets hot in the sun.",
+   "ex2_ar": "المعدن بيسخن في الشمس.",
+   "rel": "steel (صلب) · iron (حديد)"
+  },
+  {
+   "w": "engine",
+   "ipa": "/ˈendʒɪn/",
+   "pron": "إنجِن",
+   "pos": "noun",
+   "ar": "محرك / موتور",
+   "ex": "The engine makes a strange noise.",
+   "ex_ar": "الموتور بيعمل صوت غريب.",
+   "use": "engine = محرك. engineer = مهندس.",
+   "ex2": "He turned off the engine.",
+   "ex2_ar": "هو طفى الموتور.",
+   "rel": "motor (موتور) · machine (ماكينة)"
+  },
+  {
+   "w": "vehicle",
+   "ipa": "/ˈviːəkl/",
+   "pron": "ڤييكِل",
+   "pos": "noun",
+   "ar": "مركبة",
+   "ex": "No vehicles are allowed in this street.",
+   "ex_ar": "ممنوع المركبات في الشارع ده.",
+   "use": "vehicle = مركبة (عربية، أتوبيس، موتوسيكل).",
+   "ex2": "The vehicle was parked outside.",
+   "ex2_ar": "المركبة كانت واقفة برا.",
+   "rel": "car (عربية) · transport (نقل)"
+  },
+  {
+   "w": "ships",
+   "ipa": "/ʃɪps/",
+   "pron": "شيپس",
+   "pos": "noun",
+   "ar": "سفن",
+   "ex": "Two ships arrived at the port.",
+   "ex_ar": "سفينتين وصلوا الميناء.",
+   "use": "ships = سفن (جمع ship).",
+   "ex2": "The ships carry metal and grain.",
+   "ex2_ar": "السفن بتنقل معدن وحبوب.",
+   "rel": "boats (مراكب) · vessels (سفن)"
+  },
+  {
+   "w": "material",
+   "ipa": "/məˈtɪriəl/",
+   "pron": "مَتيـريَل",
+   "pos": "noun",
+   "ar": "مادة / خامة",
+   "ex": "This material is soft and light.",
+   "ex_ar": "الخامة دي طرية وخفيفة.",
+   "use": "material = مادة أو خامة أو معلومات (دراسية).",
+   "ex2": "The teacher gave us new material.",
+   "ex2_ar": "المدرس أدانا مادة جديدة.",
+   "rel": "substance (مادة) · fabric (قماش)"
+  },
+  {
+   "w": "materials",
+   "ipa": "/məˈtɪriəlz/",
+   "pron": "مَتيـريَلز",
+   "pos": "noun",
+   "ar": "مواد",
+   "ex": "The course materials are online.",
+   "ex_ar": "مواد الكورس أونلاين.",
+   "use": "materials = مواد (جمع material).",
+   "ex2": "Building materials are expensive now.",
+   "ex2_ar": "مواد البنا غالية دلوقتي.",
+   "rel": "supplies (مستلزمات) · resources (موارد)"
+  },
+  {
+   "w": "organization",
+   "ipa": "/ˌɔːrɡənəˈzeɪʃn/",
+   "pron": "أورگَنيزيشِن",
+   "pos": "noun",
+   "ar": "منظمة / تنظيم",
+   "ex": "The organization helps young students.",
+   "ex_ar": "المنظمة بتساعد الطلبة الشباب.",
+   "use": "organization = منظمة أو تنظيم. organize = ينظم.",
+   "ex2": "Good organization saves time.",
+   "ex2_ar": "التنظيم الكويس بيوفر وقت.",
+   "rel": "company (شركة) · group (مجموعة)"
+  },
+  {
+   "w": "existing",
+   "ipa": "/ɪɡˈzɪstɪŋ/",
+   "pron": "إجزيسـتينج",
+   "pos": "adjective",
+   "ar": "موجود حاليًا",
+   "ex": "We must not break the existing lessons.",
+   "ex_ar": "ممنوع نكسر الدروس الموجودة.",
+   "use": "existing = موجود حاليًا. exist = يوجد.",
+   "ex2": "The existing rules stay the same.",
+   "ex2_ar": "القواعد الموجودة تفضل زي ما هي.",
+   "rel": "current (حالي) · present (حاضر)",
+   "ant": "new (جديد)"
+  },
+  {
+   "w": "stage",
+   "ipa": "/steɪdʒ/",
+   "pron": "ستيج",
+   "pos": "noun",
+   "ar": "مرحلة / مسرح",
+   "ex": "The project is at an early stage.",
+   "ex_ar": "المشروع في مرحلة مبكرة.",
+   "use": "stage = مرحلة أو مسرح.",
+   "ex2": "She sang on the stage.",
+   "ex2_ar": "هي غنت على المسرح.",
+   "rel": "phase (مرحلة) · step (خطوة)"
+  },
+  {
+   "w": "award",
+   "ipa": "/əˈwɔːrd/",
+   "pron": "أوورد",
+   "pos": "noun / verb",
+   "ar": "جايزة / يمنح",
+   "ex": "He won an award for his research.",
+   "ex_ar": "كسب جايزة على بحثه.",
+   "use": "award = جايزة أو يمنح.",
+   "ex2": "The school awards prizes every year.",
+   "ex2_ar": "المدرسة بتمنح جوايز كل سنة.",
+   "rel": "prize (جايزة) · honour (تكريم)"
+  },
+  {
+   "w": "awards",
+   "ipa": "/əˈwɔːrdz/",
+   "pron": "أووردز",
+   "pos": "noun",
+   "ar": "جوايز",
+   "ex": "The film won three awards.",
+   "ex_ar": "الفيلم كسب ثلاث جوايز.",
+   "use": "awards = جوايز (جمع award).",
+   "ex2": "The awards ceremony is in June.",
+   "ex2_ar": "حفل الجوايز في يونيو.",
+   "rel": "prizes (جوايز) · honours (تكريمات)"
+  },
+  {
+   "w": "race",
+   "ipa": "/reɪs/",
+   "pron": "ريس",
+   "pos": "noun / verb",
+   "ar": "سباق / يسابق",
+   "ex": "The race starts at seven in the morning.",
+   "ex_ar": "السباق بيبدأ الساعة سبعة الصبح.",
+   "use": "race = سباق أو يسابق، أو عِرق (معنى تاني).",
+   "ex2": "He raced his brother to the door.",
+   "ex2_ar": "سابق أخوه لحد الباب.",
+   "rel": "competition (منافسة) · contest (مسابقة)"
+  },
+  {
+   "w": "tool",
+   "ipa": "/tuːl/",
+   "pron": "تول",
+   "pos": "noun",
+   "ar": "أداة",
+   "ex": "A dictionary is a useful tool.",
+   "ex_ar": "القاموس أداة مفيدة.",
+   "use": "tool = أداة. tools = أدوات.",
+   "ex2": "Use the right tool for the job.",
+   "ex2_ar": "استخدم الأداة الصح للشغل.",
+   "rel": "instrument (أداة) · device (جهاز)"
+  },
+  {
+   "w": "operations",
+   "ipa": "/ˌɑːpəˈreɪʃnz/",
+   "pron": "أوپِريشِنز",
+   "pos": "noun",
+   "ar": "عمليات / تشغيل",
+   "ex": "The factory stopped its operations for a day.",
+   "ex_ar": "المصنع وقف تشغيله يوم.",
+   "use": "operations = عمليات (جمع operation).",
+   "ex2": "Medical operations need clean rooms.",
+   "ex2_ar": "العمليات الطبية محتاجة أوض نضيفة.",
+   "rel": "processes (عمليات) · activities (أنشطة)"
+  },
+  {
+   "w": "issues",
+   "ipa": "/ˈɪʃuːz/",
+   "pron": "إيشوز",
+   "pos": "noun",
+   "ar": "مشاكل / قضايا",
+   "ex": "The report lists three main issues.",
+   "ex_ar": "التقرير بيسرد ثلاث مشاكل أساسية.",
+   "use": "issues = مشاكل أو قضايا أو أعداد (مجلة).",
+   "ex2": "Health issues worry the community.",
+   "ex2_ar": "مشاكل الصحة بتقلق المجتمع.",
+   "rel": "problems (مشاكل) · matters (مسائل)"
+  }
+ ],
+ "grammar": {
+  "title": "the more ..., the more ...",
+  "ar": "لما حاجتين بيتغيروا مع بعض: the + مقارنة + جملة, the + مقارنة + جملة. مثال: The more you practise, the faster you learn. (كل ما تتدرب أكتر، تتعلم أسرع). كمان: The older I get, the more patient I am. مع الأسماء: The more money he earns, the more he spends. خد بالك: الترتيب ثابت: the + مقارنة في أول كل جزء.",
+  "examples": [
+   [
+    "The more you listen, the better you speak.",
+    "كل ما تسمع أكتر، تتكلم أحسن."
+   ],
+   [
+    "The earlier we leave, the less traffic we meet.",
+    "كل ما نمشي بدري، الزحمة تبقى أقل."
+   ],
+   [
+    "The more energy we save, the cleaner the environment.",
+    "كل ما نوفر طاقة أكتر، البيئة تبقى أنضف."
+   ],
+   [
+    "The harder the material, the longer it takes to cut.",
+    "كل ما الخامة تبقى أصعب، القطع بياخد وقت أطول."
+   ],
+   [
+    "The more patients the hospital has, the longer the wait.",
+    "كل ما المرضى يزيدوا، الانتظار يطول."
+   ],
+   [
+    "The sooner you start, the better the result.",
+    "كل ما تبدأ أسرع، النتيجة تبقى أحسن."
+   ]
+  ],
+  "mistakes": [
+   [
+    "More you practise, more you learn.",
+    "The more you practise, the more you learn.",
+    "the قبل المقارنة."
+   ],
+   [
+    "The more you practise, you learn faster.",
+    "The more you practise, the faster you learn.",
+    "الجزء التاني كمان بـ the + مقارنة."
+   ],
+   [
+    "The most you study, the best you pass.",
+    "The more you study, the better you pass.",
+    "بنستخدم المقارنة مش التفضيل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The more energy we use, the worse the environment gets.",
+   "ar": "كل ما نستخدم طاقة أكتر، البيئة تسوأ."
+  },
+  {
+   "spk": "B",
+   "text": "True. And the more patients arrive, the longer the wait.",
+   "ar": "صح. وكل ما المرضى يزيدوا، الانتظار يطول."
+  },
+  {
+   "spk": "A",
+   "text": "Does the hospital have the right tools?",
+   "ar": "المستشفى عندها الأدوات الصح؟"
+  },
+  {
+   "spk": "B",
+   "text": "They need new medical material, but the existing tools still work.",
+   "ar": "محتاجين مواد طبية جديدة، لكن الأدوات الموجودة لسه شغالة."
+  },
+  {
+   "spk": "A",
+   "text": "The engine of the vehicle stopped near the ships.",
+   "ar": "موتور المركبة وقف جنب السفن."
+  },
+  {
+   "spk": "B",
+   "text": "Metal parts get hot. That is one of the issues.",
+   "ar": "أجزاء المعدن بتسخن. دي واحدة من المشاكل."
+  },
+  {
+   "spk": "A",
+   "text": "The organization won two awards this year.",
+   "ar": "المنظمة كسبت جايزتين السنة دي."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the race on the stage is next.",
+   "ar": "أيوه، والسباق على المسرح بعد كده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The more you practise, ___ you learn.",
+   "options": [
+    "the faster",
+    "faster",
+    "the fastest",
+    "more fast"
+   ],
+   "answer": 0,
+   "why": "the + مقارنة في الجزء التاني."
+  },
+  {
+   "type": "mcq",
+   "q": "___ earlier we leave, the less traffic we meet.",
+   "options": [
+    "The",
+    "A",
+    "More",
+    "Most"
+   ],
+   "answer": 0,
+   "why": "the earlier ... the less ..."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a serious illness\"?",
+   "options": [
+    "disease",
+    "stage",
+    "award",
+    "tool"
+   ],
+   "answer": 0,
+   "why": "disease = مرض."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"everything around us in the natural world\"?",
+   "options": [
+    "environment",
+    "organization",
+    "engine",
+    "race"
+   ],
+   "answer": 0,
+   "why": "environment = البيئة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"award\" mean?",
+   "options": [
+    "معدن",
+    "طبي",
+    "جوايز",
+    "جايزة / يمنح"
+   ],
+   "answer": 3,
+   "why": "award = جايزة / يمنح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"medical\" mean?",
+   "options": [
+    "مواد",
+    "طبي",
+    "موجود حاليًا",
+    "مرحلة / مسرح"
+   ],
+   "answer": 1,
+   "why": "medical = طبي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"materials\" mean?",
+   "options": [
+    "أداة",
+    "الطبيعة",
+    "منظمة / تنظيم",
+    "مواد"
+   ],
+   "answer": 3,
+   "why": "materials = مواد"
+  },
+  {
+   "type": "fill",
+   "q": "She needs ___ help quickly.",
+   "answers": [
+    "medical"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: medical"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ spreads through water.",
+   "answers": [
+    "disease"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: disease"
+  },
+  {
+   "type": "fill",
+   "q": "The hospital has forty ___ today.",
+   "answers": [
+    "patients"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: patients"
+  },
+  {
+   "type": "fill",
+   "q": "Solar ___ is clean and cheap.",
+   "answers": [
+    "energy"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: energy"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"people who are ill in a hospital\"?",
+   "options": [
+    "patients",
+    "owners",
+    "agents",
+    "leaders"
+   ],
+   "answer": 0,
+   "why": "patients = مرضى."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nature\" mean?",
+   "options": [
+    "مركبة",
+    "الطبيعة",
+    "طبي",
+    "جوايز"
+   ],
+   "answer": 1,
+   "why": "nature = الطبيعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"operations\" mean?",
+   "options": [
+    "طاقة",
+    "عمليات / تشغيل",
+    "سفن",
+    "معدن"
+   ],
+   "answer": 1,
+   "why": "operations = عمليات / تشغيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"patients\" mean?",
+   "options": [
+    "مركبة",
+    "أداة",
+    "مرضى",
+    "مواد"
+   ],
+   "answer": 2,
+   "why": "patients = مرضى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"disease\" mean?",
+   "options": [
+    "طبي",
+    "مرض",
+    "مركبة",
+    "مشاكل / قضايا"
+   ],
+   "answer": 1,
+   "why": "disease = مرض"
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "id": "en-b1-u20-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 20,
+ "unit_title": "Media, work and competition",
+ "order": 3,
+ "title": "Sport, competition and teams: adding ideas",
+ "goal": "Talk about sport, competition and teams, and add ideas with also, as well and besides.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الرياضة والمنافسة: tours (جولات)، guys (ناس)، expert (خبير)، experts (خبراء)، vehicles (مركبات)، strategies (استراتيجيات)، towards (نحو)، goals (أهداف)، avoid (يتجنب)، requests (طلبات)، viewed (شاهد)، baseball (بيسبول)، contacts (معارف)، posters (بوسترات)، assistant (مساعد)، headlines (عناوين)، codes (أكواد)، completely (بالكامل)، basketball (كرة سلة)، issued (أصدر)، passed (نجح)، promote (يروج) — وقاعدة also / as well / besides / in addition.",
+ "vocab": [
+  {
+   "w": "tours",
+   "ipa": "/tʊrz/",
+   "pron": "تورز",
+   "pos": "noun",
+   "ar": "جولات",
+   "ex": "The museum offers two tours a day.",
+   "ex_ar": "المتحف بيقدم جولتين في اليوم.",
+   "use": "tours = جولات (جمع tour). tour = جولة.",
+   "ex2": "We took a tour of the old city.",
+   "ex2_ar": "أخدنا جولة في المدينة القديمة.",
+   "rel": "trips (رحلات) · visits (زيارات)"
+  },
+  {
+   "w": "guys",
+   "ipa": "/ɡaɪz/",
+   "pron": "گايز",
+   "pos": "noun",
+   "ar": "شباب / ناس",
+   "ex": "You guys did a great job.",
+   "ex_ar": "إنتو عملتو شغل عظيم.",
+   "use": "guys = ناس أو شباب (غير رسمي، جمع guy).",
+   "ex2": "Those guys work in the same office.",
+   "ex2_ar": "الناس دول بيشتغلوا في نفس المكتب.",
+   "rel": "people (ناس) · folks (ناس)"
+  },
+  {
+   "w": "expert",
+   "ipa": "/ˈekspɜːrt/",
+   "pron": "إكسپيرت",
+   "pos": "noun / adjective",
+   "ar": "خبير",
+   "ex": "She is an expert in marketing.",
+   "ex_ar": "هي خبيرة في التسويق.",
+   "use": "expert = خبير. expertise = خبرة.",
+   "ex2": "Ask an expert before you decide.",
+   "ex2_ar": "اسأل خبير قبل ما تقرر.",
+   "rel": "specialist (متخصص) · professional (محترف)",
+   "ant": "beginner (مبتدئ)"
+  },
+  {
+   "w": "experts",
+   "ipa": "/ˈekspɜːrts/",
+   "pron": "إكسپيرتس",
+   "pos": "noun",
+   "ar": "خبراء",
+   "ex": "Experts say practice is more important than talent.",
+   "ex_ar": "الخبراء بيقولوا التدريب أهم من الموهبة.",
+   "use": "experts = خبراء (جمع expert).",
+   "ex2": "Two experts checked the results.",
+   "ex2_ar": "خبيرين راجعوا النتايج.",
+   "rel": "specialists (متخصصين) · professionals (محترفين)"
+  },
+  {
+   "w": "vehicles",
+   "ipa": "/ˈviːəklz/",
+   "pron": "ڤييكِلز",
+   "pos": "noun",
+   "ar": "مركبات",
+   "ex": "Electric vehicles are quieter.",
+   "ex_ar": "المركبات الكهربائية أهدى.",
+   "use": "vehicles = مركبات (جمع vehicle).",
+   "ex2": "The road is closed to heavy vehicles.",
+   "ex2_ar": "الطريق مقفول للمركبات التقيلة.",
+   "rel": "cars (عربيات) · transport (نقل)"
+  },
+  {
+   "w": "strategies",
+   "ipa": "/ˈstrætədʒiz/",
+   "pron": "ستراتِجيز",
+   "pos": "noun",
+   "ar": "استراتيجيات",
+   "ex": "Good strategies save time in the exam.",
+   "ex_ar": "الاستراتيجيات الكويسة بتوفر وقت في الاختبار.",
+   "use": "strategies = استراتيجيات (جمع strategy).",
+   "ex2": "The team tried three different strategies.",
+   "ex2_ar": "الفريق جرب ثلاث استراتيجيات مختلفة.",
+   "rel": "plans (خطط) · methods (طرق)"
+  },
+  {
+   "w": "towards",
+   "ipa": "/təˈwɔːrdz/",
+   "pron": "تِووردز",
+   "pos": "preposition",
+   "ar": "نحو",
+   "ex": "He walked towards the station.",
+   "ex_ar": "مشي نحو المحطة.",
+   "use": "towards = نحو (اتجاه أو هدف).",
+   "ex2": "Our efforts are towards a better level.",
+   "ex2_ar": "مجهوداتنا نحو مستوى أحسن.",
+   "rel": "to (إلى) · in the direction of (في اتجاه)",
+   "ant": "away from (بعيد عن)"
+  },
+  {
+   "w": "goals",
+   "ipa": "/ɡoʊlz/",
+   "pron": "جولز",
+   "pos": "noun",
+   "ar": "أهداف",
+   "ex": "Write your goals for the month.",
+   "ex_ar": "اكتب أهدافك للشهر.",
+   "use": "goals = أهداف (جمع goal).",
+   "ex2": "He scored two goals in the match.",
+   "ex2_ar": "سجل جونين في الماتش.",
+   "rel": "aims (أهداف) · targets (أهداف)"
+  },
+  {
+   "w": "avoid",
+   "ipa": "/əˈvɔɪd/",
+   "pron": "أڤويد",
+   "pos": "verb",
+   "ar": "يتجنب",
+   "ex": "Avoid using your phone during the test.",
+   "ex_ar": "اتجنب استخدام الموبايل وقت الاختبار.",
+   "use": "avoid + ing = يتجنب. avoidance = تجنب.",
+   "ex2": "She avoided answering the question.",
+   "ex2_ar": "هي تجنبت تجاوب على السؤال.",
+   "rel": "prevent (يمنع) · escape (يهرب من)",
+   "ant": "face (يواجه)"
+  },
+  {
+   "w": "requests",
+   "ipa": "/rɪˈkwests/",
+   "pron": "ريكويستس",
+   "pos": "noun / verb",
+   "ar": "طلبات / يطلب",
+   "ex": "The office received five requests today.",
+   "ex_ar": "المكتب استلم خمس طلبات النهاردة.",
+   "use": "requests = طلبات (جمع request).",
+   "ex2": "He requested more time.",
+   "ex2_ar": "هو طلب وقت أكتر.",
+   "rel": "applications (طلبات) · demands (مطالب)"
+  },
+  {
+   "w": "viewed",
+   "ipa": "/vjuːd/",
+   "pron": "ڤيوود",
+   "pos": "verb",
+   "ar": "شاهد / اعتبر",
+   "ex": "The video was viewed ten thousand times.",
+   "ex_ar": "الفيديو اتشاف عشرة آلاف مرة.",
+   "use": "viewed = شاهد (ماضي view) أو اعتبر.",
+   "ex2": "They viewed the problem differently.",
+   "ex2_ar": "هما شافوا المشكلة بشكل مختلف.",
+   "rel": "watched (شاهد) · seen (شاف)"
+  },
+  {
+   "w": "baseball",
+   "ipa": "/ˈbeɪsbɔːl/",
+   "pron": "بيسبول",
+   "pos": "noun",
+   "ar": "بيسبول",
+   "ex": "Baseball is popular in the United States.",
+   "ex_ar": "البيسبول منتشر في أمريكا.",
+   "use": "baseball = لعبة البيسبول.",
+   "ex2": "They play baseball on Fridays.",
+   "ex2_ar": "بيلعبوا بيسبول يوم الجمعة.",
+   "rel": "sport (رياضة) · game (لعبة)"
+  },
+  {
+   "w": "posters",
+   "ipa": "/ˈpoʊstərz/",
+   "pron": "پوستَرز",
+   "pos": "noun",
+   "ar": "بوسترات",
+   "ex": "The posters are on every wall.",
+   "ex_ar": "البوسترات على كل حيطة.",
+   "use": "posters = بوسترات (جمع poster).",
+   "ex2": "They designed two posters for the race.",
+   "ex2_ar": "صمموا بوسترين للسباق.",
+   "rel": "signs (لافتات) · notices (إعلانات)"
+  },
+  {
+   "w": "assistant",
+   "ipa": "/əˈsɪstənt/",
+   "pron": "أسِستِنت",
+   "pos": "noun",
+   "ar": "مساعد",
+   "ex": "My assistant books the meetings.",
+   "ex_ar": "المساعد بتاعي بيحجز الاجتماعات.",
+   "use": "assistant = مساعد. assist = يساعد.",
+   "ex2": "She works as a research assistant.",
+   "ex2_ar": "هي بتشتغل مساعدة بحث.",
+   "rel": "helper (مساعد) · secretary (سكرتير)"
+  },
+  {
+   "w": "codes",
+   "ipa": "/koʊdz/",
+   "pron": "كودز",
+   "pos": "noun",
+   "ar": "أكواد / رموز",
+   "ex": "The discount codes expire today.",
+   "ex_ar": "أكواد الخصم بتنتهي النهاردة.",
+   "use": "codes = أكواد أو رموز (جمع code).",
+   "ex2": "Every product has a code.",
+   "ex2_ar": "كل منتج ليه كود.",
+   "rel": "rules (قواعد) · symbols (رموز)"
+  },
+  {
+   "w": "completely",
+   "ipa": "/kəmˈpliːtli/",
+   "pron": "كَمپليتلي",
+   "pos": "adverb",
+   "ar": "بالكامل",
+   "ex": "The room was completely empty.",
+   "ex_ar": "الأوضة كانت فاضية بالكامل.",
+   "use": "completely = بالكامل. complete = كامل.",
+   "ex2": "I completely agree with you.",
+   "ex2_ar": "أنا متفق معاك بالكامل.",
+   "rel": "totally (تمامًا) · fully (بالكامل)",
+   "ant": "partly (جزئيًا)"
+  },
+  {
+   "w": "basketball",
+   "ipa": "/ˈbæskɪtbɔːl/",
+   "pron": "باسكِتبول",
+   "pos": "noun",
+   "ar": "كرة سلة",
+   "ex": "He plays basketball after school.",
+   "ex_ar": "بيلعب كرة سلة بعد المدرسة.",
+   "use": "basketball = كرة السلة.",
+   "ex2": "The basketball team won again.",
+   "ex2_ar": "فريق كرة السلة كسب تاني.",
+   "rel": "sport (رياضة) · game (لعبة)"
+  },
+  {
+   "w": "passed",
+   "ipa": "/pæst/",
+   "pron": "پاست",
+   "pos": "verb",
+   "ar": "نجح / عدّى",
+   "ex": "She passed the final exam.",
+   "ex_ar": "هي نجحت في الاختبار النهائي.",
+   "use": "passed = نجح أو عدّى (ماضي pass).",
+   "ex2": "He passed the ball to his teammate.",
+   "ex2_ar": "عدّى الكورة لزميله.",
+   "rel": "succeeded (نجح) · went by (عدّى)",
+   "ant": "failed (رسب)"
+  },
+  {
+   "w": "contacts",
+   "ipa": "/ˈkɑːntækts/",
+   "pron": "كونتاكتس",
+   "pos": "noun / verb",
+   "ar": "معارف / يتواصل",
+   "ex": "Save your contacts in the app.",
+   "ex_ar": "احفظ معارفك في التطبيق.",
+   "use": "contacts = معارف (اسم) أو يتواصل (فعل).",
+   "ex2": "He contacted the expert by email.",
+   "ex2_ar": "هو تواصل مع الخبير بالإيميل.",
+   "rel": "connections (اتصالات) · links (روابط)"
+  },
+  {
+   "w": "headlines",
+   "ipa": "/ˈhedlaɪnz/",
+   "pron": "هيدلاينز",
+   "pos": "noun",
+   "ar": "عناوين الأخبار",
+   "ex": "The headlines were about the race.",
+   "ex_ar": "العناوين كانت عن السباق.",
+   "use": "headlines = عناوين الأخبار (جمع headline).",
+   "ex2": "The story made the headlines.",
+   "ex2_ar": "القصة بقت عناوين الأخبار.",
+   "rel": "titles (عناوين) · news (أخبار)"
+  },
+  {
+   "w": "issued",
+   "ipa": "/ˈɪʃuːd/",
+   "pron": "إيشوود",
+   "pos": "verb",
+   "ar": "أصدر",
+   "ex": "The school issued new cards.",
+   "ex_ar": "المدرسة أصدرت كروت جديدة.",
+   "use": "issued = أصدر (ماضي issue).",
+   "ex2": "The report was issued last week.",
+   "ex2_ar": "التقرير اتصدر الأسبوع اللي فات.",
+   "rel": "published (نشر) · released (أطلق)"
+  },
+  {
+   "w": "promote",
+   "ipa": "/prəˈmoʊt/",
+   "pron": "پرِموت",
+   "pos": "verb",
+   "ar": "يروج / يرقّي",
+   "ex": "They promote the course on social media.",
+   "ex_ar": "بيروجوا للكورس على السوشيال ميديا.",
+   "use": "promote = يروج أو يرقّي حد. promotion = ترويج/ترقية.",
+   "ex2": "He was promoted to manager.",
+   "ex2_ar": "اترقی لمدير.",
+   "rel": "advertise (يعلن) · raise (يرفع)",
+   "ant": "demote (ينزل درجة)"
+  }
+ ],
+ "grammar": {
+  "title": "Adding ideas: also, as well, besides, in addition",
+  "ar": "لما تضيف فكرة جديدة: also (في وسط الجملة قبل الفعل الأساسي): She also plays tennis. as well (في آخر الجملة): She plays tennis as well. besides = بالإضافة لكده (في أول الجملة وبعدها فاصلة): Besides, the price is low. in addition = بالإضافة (رسمي): In addition, we offer audio. moreover = علاوة على كده (رسمي جدًا). خد بالك: too بتيجي في الآخر بعد فاصلة، و as well مش بتيجي في أول الجملة.",
+  "examples": [
+   [
+    "The app offers audio. It also offers tests.",
+    "التطبيق بيقدم صوت. بيقدم اختبارات كمان."
+   ],
+   [
+    "She speaks English and French as well.",
+    "هي بتتكلم إنجليزي وفرنساوي كمان."
+   ],
+   [
+    "The lesson is short. Besides, it is free.",
+    "الدرس قصير. بالإضافة لكده، مجاني."
+   ],
+   [
+    "In addition, we support two devices.",
+    "بالإضافة لكده، بندعم جهازين."
+   ],
+   [
+    "He plays basketball and baseball too.",
+    "هو بيلعب كرة سلة وبيسبول كمان."
+   ],
+   [
+    "Moreover, the results were excellent.",
+    "علاوة على كده، النتايج كانت ممتازة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "As well, the price is low.",
+    "Besides, the price is low.",
+    "as well مش في أول الجملة."
+   ],
+   [
+    "She also can drive.",
+    "She can also drive.",
+    "also بعد الفعل المساعد."
+   ],
+   [
+    "Besides of the price, it is free.",
+    "Besides the price, it is free.",
+    "besides من غير of."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Who won the basketball match?",
+   "ar": "مين كسب ماتش كرة السلة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The team with the new strategies. They also changed their coach.",
+   "ar": "الفريق اللي عنده الاستراتيجيات الجديدة. غيروا المدرب كمان."
+  },
+  {
+   "spk": "A",
+   "text": "The headlines were positive.",
+   "ar": "العناوين كانت إيجابية."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the posters were viewed thousands of times as well.",
+   "ar": "أيوه، والبوسترات اتشافت آلاف المرات كمان."
+  },
+  {
+   "spk": "A",
+   "text": "Do the tours include the galleries?",
+   "ar": "الجولات بتشمل الصالات؟"
+  },
+  {
+   "spk": "B",
+   "text": "They do. Besides, an expert explains each painting.",
+   "ar": "أيوه. بالإضافة لكده، خبير بيشرح كل لوحة."
+  },
+  {
+   "spk": "A",
+   "text": "We should avoid using old codes.",
+   "ar": "لازم نتجنب الأكواد القديمة."
+  },
+  {
+   "spk": "B",
+   "text": "Agreed. In addition, the assistant will contact the experts.",
+   "ar": "متفقين. بالإضافة لكده، المساعد هيتواصل مع الخبراء."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The lesson is short. ___, it is free.",
+   "options": [
+    "Besides",
+    "Also",
+    "Too",
+    "As well"
+   ],
+   "answer": 0,
+   "why": "besides في أول الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "She speaks French ___.",
+   "options": [
+    "as well",
+    "also",
+    "besides",
+    "in addition"
+   ],
+   "answer": 0,
+   "why": "as well في الآخر."
+  },
+  {
+   "type": "mcq",
+   "q": "He plays basketball and baseball ___.",
+   "options": [
+    "too",
+    "also",
+    "besides",
+    "as well as"
+   ],
+   "answer": 0,
+   "why": "too في الآخر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person with a lot of knowledge in a subject\"?",
+   "options": [
+    "expert",
+    "assistant",
+    "guys",
+    "tour"
+   ],
+   "answer": 0,
+   "why": "expert = خبير."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"contacts\" mean?",
+   "options": [
+    "استراتيجيات",
+    "بوسترات",
+    "شاهد / اعتبر",
+    "معارف / يتواصل"
+   ],
+   "answer": 3,
+   "why": "contacts = معارف / يتواصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"headlines\" mean?",
+   "options": [
+    "بوسترات",
+    "نحو",
+    "استراتيجيات",
+    "عناوين الأخبار"
+   ],
+   "answer": 3,
+   "why": "headlines = عناوين الأخبار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"codes\" mean?",
+   "options": [
+    "مركبات",
+    "يتجنب",
+    "أهداف",
+    "أكواد / رموز"
+   ],
+   "answer": 3,
+   "why": "codes = أكواد / رموز"
+  },
+  {
+   "type": "fill",
+   "q": "The museum offers two ___ a day.",
+   "answers": [
+    "tours"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: tours"
+  },
+  {
+   "type": "fill",
+   "q": "You ___ did a great job.",
+   "answers": [
+    "guys"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: guys"
+  },
+  {
+   "type": "fill",
+   "q": "She is an ___ in marketing.",
+   "answers": [
+    "expert"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: expert"
+  },
+  {
+   "type": "fill",
+   "q": "___ say practice is more important than talent.",
+   "answers": [
+    "Experts"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Experts"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which verb means \"to avoid something\"?",
+   "options": [
+    "avoid",
+    "promote",
+    "issue",
+    "pass"
+   ],
+   "answer": 0,
+   "why": "avoid = يتجنب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vehicles\" mean?",
+   "options": [
+    "مركبات",
+    "بالكامل",
+    "أكواد / رموز",
+    "يروج / يرقّي"
+   ],
+   "answer": 0,
+   "why": "vehicles = مركبات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"passed\" mean?",
+   "options": [
+    "كرة سلة",
+    "طلبات / يطلب",
+    "بيسبول",
+    "نجح / عدّى"
+   ],
+   "answer": 3,
+   "why": "passed = نجح / عدّى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"strategies\" mean?",
+   "options": [
+    "معارف / يتواصل",
+    "استراتيجيات",
+    "طلبات / يطلب",
+    "خبراء"
+   ],
+   "answer": 1,
+   "why": "strategies = استراتيجيات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"towards\" mean?",
+   "options": [
+    "بوسترات",
+    "مساعد",
+    "طلبات / يطلب",
+    "نحو"
+   ],
+   "answer": 3,
+   "why": "towards = نحو"
+  }
+ ]
+}

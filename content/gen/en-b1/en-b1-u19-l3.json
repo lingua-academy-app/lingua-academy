@@ -1,0 +1,577 @@
+{
+ "id": "en-b1-u19-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 19,
+ "unit_title": "Society, health and technology",
+ "order": 3,
+ "title": "Technology and devices: remember, forget and stop",
+ "goal": "Talk about technology, apps and devices, and use remember, forget and stop correctly.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن التقنية والأجهزة: users (مستخدمين)، mobile (محمول)، login (تسجيل دخول)، programs (برامج)، downloads (تحميلات)، calendar (تقويم)، server (سيرفر)، hosting (استضافة)، wireless (لاسلكي)، electronic (إلكتروني)، devices (أجهزة)، networks (شبكات)، tech (تقنية)، subscribe (يشترك)، updated (محدث)، requires (يتطلب)، provides (يوفر)، allows (يسمح)، functions (وظائف)، settings (إعدادات)، developer (مطور)، updates (تحديثات) — وقاعدة remember / forget / stop.",
+ "vocab": [
+  {
+   "w": "users",
+   "ipa": "/ˈjuːzərz/",
+   "pron": "يوزَرز",
+   "pos": "noun",
+   "ar": "مستخدمين",
+   "ex": "The app has thousands of users.",
+   "ex_ar": "التطبيق عنده آلاف المستخدمين.",
+   "use": "users = مستخدمين (جمع user). use = يستخدم.",
+   "ex2": "Users can change the language in settings.",
+   "ex2_ar": "المستخدمين يقدروا يغيروا اللغة من الإعدادات.",
+   "rel": "members (أعضاء) · clients (عملاء)"
+  },
+  {
+   "w": "mobile",
+   "ipa": "/ˈmoʊbl/",
+   "pron": "موبايِل",
+   "pos": "adjective / noun",
+   "ar": "محمول / موبايل",
+   "ex": "The mobile version works well.",
+   "ex_ar": "نسخة الموبايل شغالة كويس.",
+   "use": "mobile = محمول أو موبايل. mobile phone = موبايل.",
+   "ex2": "Do not use mobile data for the download.",
+   "ex2_ar": "ماتستخدمش داتا الموبايل في التحميل.",
+   "rel": "phone (تليفون) · portable (محمول)",
+   "ant": "fixed (ثابت)"
+  },
+  {
+   "w": "programs",
+   "ipa": "/ˈproʊɡræmz/",
+   "pron": "پروگرامز",
+   "pos": "noun",
+   "ar": "برامج",
+   "ex": "Some programs open these files.",
+   "ex_ar": "بعض البرامج بتفتح الملفات دي.",
+   "use": "programs = برامج (جمع program).",
+   "ex2": "The school runs two study programs.",
+   "ex2_ar": "المدرسة بتنظم برنامجين دراسيين.",
+   "rel": "applications (تطبيقات) · software (برمجيات)"
+  },
+  {
+   "w": "downloads",
+   "ipa": "/ˈdaʊnloʊdz/",
+   "pron": "داونلودز",
+   "pos": "noun",
+   "ar": "تحميلات",
+   "ex": "The downloads take two minutes.",
+   "ex_ar": "التحميلات بتاخد دقيقتين.",
+   "use": "downloads = تحميلات (جمع download). download = يحمّل.",
+   "ex2": "Check the downloads folder.",
+   "ex2_ar": "راجع فولدر التحميلات.",
+   "rel": "files (ملفات) · uploads (رفع)",
+   "ant": "uploads (رفع)"
+  },
+  {
+   "w": "electronic",
+   "ipa": "/ɪˌlekˈtrɑːnɪk/",
+   "pron": "إليكترونيك",
+   "pos": "adjective",
+   "ar": "إلكتروني",
+   "ex": "Electronic books are easy to carry.",
+   "ex_ar": "الكتب الإلكترونية سهلة الحمل.",
+   "use": "electronic = إلكتروني. electronics = إلكترونيات.",
+   "ex2": "Send an electronic copy of the form.",
+   "ex2_ar": "ابعت نسخة إلكترونية من الاستمارة.",
+   "rel": "digital (رقمي) · electric (كهربائي)",
+   "ant": "paper (ورقي)"
+  },
+  {
+   "w": "devices",
+   "ipa": "/dɪˈvaɪsɪz/",
+   "pron": "ديڤايسِز",
+   "pos": "noun",
+   "ar": "أجهزة",
+   "ex": "The app works on most devices.",
+   "ex_ar": "التطبيق بيشتغل على معظم الأجهزة.",
+   "use": "devices = أجهزة (جمع device).",
+   "ex2": "Turn off your devices during the test.",
+   "ex2_ar": "اطفي أجهزتك وقت الاختبار.",
+   "rel": "machines (ماكينات) · phones (تليفونات)"
+  },
+  {
+   "w": "networks",
+   "ipa": "/ˈnetwɜːrks/",
+   "pron": "نيتووركس",
+   "pos": "noun",
+   "ar": "شبكات",
+   "ex": "Social networks spread news fast.",
+   "ex_ar": "الشبكات الاجتماعية بتنشر الأخبار بسرعة.",
+   "use": "networks = شبكات (جمع network).",
+   "ex2": "The two networks are not connected.",
+   "ex2_ar": "الشبكتين مش متوصلين.",
+   "rel": "systems (أنظمة) · connections (اتصالات)"
+  },
+  {
+   "w": "provides",
+   "ipa": "/prəˈvaɪdz/",
+   "pron": "پرِڤايدز",
+   "pos": "verb",
+   "ar": "يوفر / يقدم",
+   "ex": "The app provides audio for every word.",
+   "ex_ar": "التطبيق بيوفر صوت لكل كلمة.",
+   "use": "provides = يوفر أو يقدم. provide somebody with.",
+   "ex2": "The school provides free books.",
+   "ex2_ar": "المدرسة بتوفر كتب مجانية.",
+   "rel": "gives (يعطي) · offers (يقدم)",
+   "ant": "takes (يأخذ)"
+  },
+  {
+   "w": "allows",
+   "ipa": "/əˈlaʊz/",
+   "pron": "ألاوز",
+   "pos": "verb",
+   "ar": "يسمح",
+   "ex": "The settings page allows you to change the language.",
+   "ex_ar": "صفحة الإعدادات بتسمحلك تغير اللغة.",
+   "use": "allows = يسمح. allow somebody to do.",
+   "ex2": "The rule allows two attempts.",
+   "ex2_ar": "القاعدة بتسمح بمحاولتين.",
+   "rel": "permits (يسمح) · lets (يدع)",
+   "ant": "prevents (يمنع)"
+  },
+  {
+   "w": "developer",
+   "ipa": "/dɪˈveləpər/",
+   "pron": "ديڤيلَپَر",
+   "pos": "noun",
+   "ar": "مطور",
+   "ex": "The developer fixed the bug quickly.",
+   "ex_ar": "المطور صلّح المشكلة بسرعة.",
+   "use": "developer = مطور. develop = يطور.",
+   "ex2": "She is the developer of the app.",
+   "ex2_ar": "هي مطورة التطبيق.",
+   "rel": "programmer (مبرمج) · designer (مصمم)"
+  },
+  {
+   "w": "login",
+   "ipa": "/ˈlɔːɡɪn/",
+   "pron": "لوجِن",
+   "pos": "noun",
+   "ar": "تسجيل الدخول",
+   "ex": "The login page asks for your email.",
+   "ex_ar": "صفحة تسجيل الدخول بتطلب إيميلك.",
+   "use": "login = تسجيل الدخول. log in = يسجل دخول.",
+   "ex2": "I forgot my login details.",
+   "ex2_ar": "نسيت بيانات الدخول بتاعتي.",
+   "rel": "sign in (دخول) · access (دخول)",
+   "ant": "logout (خروج)"
+  },
+  {
+   "w": "calendar",
+   "ipa": "/ˈkælɪndər/",
+   "pron": "كاليـندَر",
+   "pos": "noun",
+   "ar": "تقويم",
+   "ex": "Put the test date in your calendar.",
+   "ex_ar": "حط تاريخ الاختبار في التقويم.",
+   "use": "calendar = تقويم.",
+   "ex2": "The calendar shows all the lessons.",
+   "ex2_ar": "التقويم بيوضح كل الدروس.",
+   "rel": "schedule (جدول) · timetable (جدول)"
+  },
+  {
+   "w": "server",
+   "ipa": "/ˈsɜːrvər/",
+   "pron": "سيرڤَر",
+   "pos": "noun",
+   "ar": "سيرفر / خادم",
+   "ex": "The server was slow last night.",
+   "ex_ar": "السيرفر كان بطيء الليلة اللي فاتت.",
+   "use": "server = سيرفر أو خادم.",
+   "ex2": "All the files are on the server.",
+   "ex2_ar": "كل الملفات على السيرفر.",
+   "rel": "computer (كمبيوتر) · host (مضيف)"
+  },
+  {
+   "w": "hosting",
+   "ipa": "/ˈhoʊstɪŋ/",
+   "pron": "هوستينج",
+   "pos": "noun",
+   "ar": "استضافة",
+   "ex": "Hosting the app costs money every month.",
+   "ex_ar": "استضافة التطبيق بتكلف فلوس كل شهر.",
+   "use": "hosting = استضافة. host = يستضيف.",
+   "ex2": "They changed the hosting company.",
+   "ex2_ar": "غيروا شركة الاستضافة.",
+   "rel": "service (خدمة) · storage (تخزين)"
+  },
+  {
+   "w": "wireless",
+   "ipa": "/ˈwaɪərləs/",
+   "pron": "وايَرلِس",
+   "pos": "adjective",
+   "ar": "لاسلكي",
+   "ex": "The wireless connection is weak here.",
+   "ex_ar": "الاتصال اللاسلكي ضعيف هنا.",
+   "use": "wireless = لاسلكي. wire = سلك.",
+   "ex2": "Connect to the wireless network.",
+   "ex2_ar": "اتصل بالشبكة اللاسلكية.",
+   "rel": "wifi (واي فاي) · mobile (محمول)",
+   "ant": "wired (بسلك)"
+  },
+  {
+   "w": "tech",
+   "ipa": "/tek/",
+   "pron": "تيك",
+   "pos": "noun",
+   "ar": "تقنية / تكنولوجيا",
+   "ex": "Tech companies need good designers.",
+   "ex_ar": "شركات التقنية محتاجة مصممين شاطرين.",
+   "use": "tech = اختصار technology (غير رسمي).",
+   "ex2": "He works in tech.",
+   "ex2_ar": "هو بيشتغل في مجال التقنية.",
+   "rel": "technology (تكنولوجيا) · IT (تقنية معلومات)"
+  },
+  {
+   "w": "subscribe",
+   "ipa": "/səbˈskraɪb/",
+   "pron": "سَبسكرايب",
+   "pos": "verb",
+   "ar": "يشترك",
+   "ex": "You can subscribe to the newsletter.",
+   "ex_ar": "تقدر تشترك في النشرة.",
+   "use": "subscribe to = يشترك في. subscription = اشتراك.",
+   "ex2": "I subscribed to the audio lessons.",
+   "ex2_ar": "اشتركت في دروس الصوت.",
+   "rel": "join (ينضم) · register (يسجل)",
+   "ant": "cancel (يلغي)"
+  },
+  {
+   "w": "updated",
+   "ipa": "/ˌʌpˈdeɪtɪd/",
+   "pron": "أپديتِد",
+   "pos": "adjective",
+   "ar": "محدَّث",
+   "ex": "The updated version fixes the errors.",
+   "ex_ar": "النسخة المحدثة بتصلح الأخطاء.",
+   "use": "updated = محدَّث. update = يحدث. up to date = محدث.",
+   "ex2": "Keep the app updated.",
+   "ex2_ar": "خلي التطبيق محدث.",
+   "rel": "new (جديد) · improved (محسّن)",
+   "ant": "old (قديم)"
+  },
+  {
+   "w": "requires",
+   "ipa": "/rɪˈkwaɪərz/",
+   "pron": "ريكوايَرز",
+   "pos": "verb",
+   "ar": "يتطلب",
+   "ex": "The test requires a quiet room.",
+   "ex_ar": "الاختبار بيتطلب أوضة هادية.",
+   "use": "requires = يتطلب (جمع require). requirement = متطلب.",
+   "ex2": "This lesson requires a microphone.",
+   "ex2_ar": "الدرس ده بيتطلب مايك.",
+   "rel": "needs (يحتاج) · demands (يتطلب)"
+  },
+  {
+   "w": "functions",
+   "ipa": "/ˈfʌŋkʃnz/",
+   "pron": "فَنكشِنز",
+   "pos": "noun",
+   "ar": "وظائف",
+   "ex": "All the functions work on my phone.",
+   "ex_ar": "كل الوظائف شغالة على موبايلي.",
+   "use": "functions = وظائف (جمع function).",
+   "ex2": "The new functions save time.",
+   "ex2_ar": "الوظائف الجديدة بتوفر وقت.",
+   "rel": "features (مميزات) · tools (أدوات)"
+  },
+  {
+   "w": "settings",
+   "ipa": "/ˈsetɪŋz/",
+   "pron": "سيتينجز",
+   "pos": "noun",
+   "ar": "إعدادات",
+   "ex": "Open the settings and choose the language.",
+   "ex_ar": "افتح الإعدادات واختار اللغة.",
+   "use": "settings = إعدادات (جمع setting).",
+   "ex2": "The settings are saved on your account.",
+   "ex2_ar": "الإعدادات محفوظة على حسابك.",
+   "rel": "options (خيارات) · controls (تحكم)"
+  },
+  {
+   "w": "updates",
+   "ipa": "/ˈʌpdeɪts/",
+   "pron": "أپديتس",
+   "pos": "noun / verb",
+   "ar": "تحديثات",
+   "ex": "The updates arrive every month.",
+   "ex_ar": "التحديثات بتوصل كل شهر.",
+   "use": "updates = تحديثات (جمع update).",
+   "ex2": "Install the updates before the test.",
+   "ex2_ar": "ثبت التحديثات قبل الاختبار.",
+   "rel": "changes (تغييرات) · versions (نسخ)"
+  }
+ ],
+ "grammar": {
+  "title": "remember, forget and stop + -ing or to",
+  "ar": "بعض الأفعال بتغير معناها حسب اللي بعدها: remember to do = تفتكر تعمل حاجة: Remember to save the file. remember doing = تفتكر إنك عملت حاجة: I remember saving it. forget to do = تنسى تعمل: I forgot to send it. forget doing = تنسى إنك عملتها. stop doing = تبطل حاجة: Stop using your phone. stop to do = تقف عشان تعمل حاجة تانية: We stopped to check the map.",
+  "examples": [
+   [
+    "Remember to update the app before the test.",
+    "افتكر تحدّث التطبيق قبل الاختبار."
+   ],
+   [
+    "I remember using this program last year.",
+    "فاكر إني استخدمت البرنامج ده السنة اللي فاتت."
+   ],
+   [
+    "He forgot to subscribe to the audio.",
+    "نسي يشترك في الصوت."
+   ],
+   [
+    "Stop typing and read the question.",
+    "بطّل تكتب واقرا السؤال."
+   ],
+   [
+    "We stopped to read the settings.",
+    "وقفنا عشان نقرا الإعدادات."
+   ],
+   [
+    "Do not forget to check the downloads folder.",
+    "ماتنساش تراجع فولدر التحميلات."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Remember saving the file before you close it.",
+    "Remember to save the file before you close it.",
+    "الحاجة اللي لسه هتعملها: to + مصدر."
+   ],
+   [
+    "I remember to use this app last year.",
+    "I remember using this app last year.",
+    "حاجة حصلت في الماضي: ing."
+   ],
+   [
+    "Stop to use your phone in class.",
+    "Stop using your phone in class.",
+    "stop doing = يبطل حاجة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Does the app work on all devices?",
+   "ar": "التطبيق بيشتغل على كل الأجهزة؟"
+  },
+  {
+   "spk": "B",
+   "text": "On most of them. The developer provides updates every month.",
+   "ar": "على معظمها. المطور بيوفر تحديثات كل شهر."
+  },
+  {
+   "spk": "A",
+   "text": "Remember to update it before the test.",
+   "ar": "افتكر تحدّثه قبل الاختبار."
+  },
+  {
+   "spk": "B",
+   "text": "I remember updating it last week. The mobile version works.",
+   "ar": "فاكر إني حدثته الأسبوع اللي فات. نسخة الموبايل شغالة."
+  },
+  {
+   "spk": "A",
+   "text": "The login page requires a wireless connection.",
+   "ar": "صفحة الدخول بتتطلب اتصال لاسلكي."
+  },
+  {
+   "spk": "B",
+   "text": "The server allows it, but the calendar does not sync.",
+   "ar": "السيرفر بيسمح، لكن التقويم مش بيتزامن."
+  },
+  {
+   "spk": "A",
+   "text": "Stop using the old program, then.",
+   "ar": "يبقى بطّل تستخدم البرنامج القديم."
+  },
+  {
+   "spk": "B",
+   "text": "I will subscribe again so the downloads work on my phone.",
+   "ar": "هشترك تاني عشان التحميلات تشتغل على موبايلي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Remember ___ the file before you close it.",
+   "options": [
+    "to save",
+    "saving",
+    "save",
+    "saved"
+   ],
+   "answer": 0,
+   "why": "remember to do = تفتكر تعمل."
+  },
+  {
+   "type": "mcq",
+   "q": "I remember ___ this app last year.",
+   "options": [
+    "using",
+    "to use",
+    "use",
+    "used"
+   ],
+   "answer": 0,
+   "why": "remember doing = فاكر إنك عملتها."
+  },
+  {
+   "type": "mcq",
+   "q": "Stop ___ your phone in class.",
+   "options": [
+    "using",
+    "to use",
+    "use",
+    "used"
+   ],
+   "answer": 0,
+   "why": "stop doing = يبطل حاجة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a computer that stores data for others\"?",
+   "options": [
+    "server",
+    "calendar",
+    "login",
+    "device"
+   ],
+   "answer": 0,
+   "why": "server = سيرفر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"settings\" mean?",
+   "options": [
+    "تقنية / تكنولوجيا",
+    "إعدادات",
+    "تحميلات",
+    "لاسلكي"
+   ],
+   "answer": 1,
+   "why": "settings = إعدادات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mobile\" mean?",
+   "options": [
+    "تحديثات",
+    "محمول / موبايل",
+    "تقنية / تكنولوجيا",
+    "يوفر / يقدم"
+   ],
+   "answer": 1,
+   "why": "mobile = محمول / موبايل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"functions\" mean?",
+   "options": [
+    "تحديثات",
+    "لاسلكي",
+    "تسجيل الدخول",
+    "وظائف"
+   ],
+   "answer": 3,
+   "why": "functions = وظائف"
+  },
+  {
+   "type": "fill",
+   "q": "The app has thousands of ___.",
+   "answers": [
+    "users"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: users"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ version works well.",
+   "answers": [
+    "mobile"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: mobile"
+  },
+  {
+   "type": "fill",
+   "q": "Some ___ open these files.",
+   "answers": [
+    "programs"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: programs"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ take two minutes.",
+   "answers": [
+    "downloads"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: downloads"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which verb means \"to pay to receive something regularly\"?",
+   "options": [
+    "subscribe",
+    "provide",
+    "allow",
+    "update"
+   ],
+   "answer": 0,
+   "why": "subscribe = يشترك."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"networks\" mean?",
+   "options": [
+    "تسجيل الدخول",
+    "شبكات",
+    "يشترك",
+    "سيرفر / خادم"
+   ],
+   "answer": 1,
+   "why": "networks = شبكات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hosting\" mean?",
+   "options": [
+    "برامج",
+    "استضافة",
+    "تقنية / تكنولوجيا",
+    "إعدادات"
+   ],
+   "answer": 1,
+   "why": "hosting = استضافة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"requires\" mean?",
+   "options": [
+    "أجهزة",
+    "وظائف",
+    "يتطلب",
+    "محمول / موبايل"
+   ],
+   "answer": 2,
+   "why": "requires = يتطلب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"devices\" mean?",
+   "options": [
+    "استضافة",
+    "إلكتروني",
+    "يتطلب",
+    "أجهزة"
+   ],
+   "answer": 3,
+   "why": "devices = أجهزة"
+  }
+ ]
+}
