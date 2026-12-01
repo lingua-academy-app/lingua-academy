@@ -1,0 +1,519 @@
+{
+ "id": "en-c1-u15-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 15,
+ "unit_title": "History and civilization",
+ "order": 2,
+ "title": "The medieval world: modal + continuous infinitive",
+ "goal": "Describe medieval life and power, and deduce ongoing actions with must be and can't be + -ing.",
+ "explain_ar": "الدرس ده عن العصور الوسطى: kingdom, crown, reign, succession, aristocracy, nobility, peasant, serf, feudal, vassal, monastery, monk, crusade, knight, siege, conquest, invasion, colonization, dungeon, garrison. وفي القواعد: must be وcan't be + ing للاستنتاج عن فعل مستمر.",
+ "vocab": [
+  {
+   "w": "kingdom",
+   "ipa": "/ˈkɪŋdəm/",
+   "pron": "كينجدَم",
+   "pos": "noun",
+   "ar": "مملكة",
+   "ex": "The kingdom prospered for centuries.",
+   "ex_ar": "المملكة ازدهرت قرون.",
+   "use": "kingdom = بلد بيحكمها ملك أو ملكة.",
+   "ex2": "The kingdom fell to invaders.",
+   "ex2_ar": "المملكة وقعت في إيد الغزاة.",
+   "rel": "realm (مملكة) · monarchy (ملكية)"
+  },
+  {
+   "w": "crown",
+   "ipa": "/kraʊn/",
+   "pron": "كراون",
+   "pos": "noun",
+   "ar": "تاج",
+   "ex": "The crown passed to his son.",
+   "ex_ar": "التاج انتقل لابنه.",
+   "use": "crown = التاج الملكي، وبيترمز للسلطة الملكية كمان.",
+   "ex2": "The crown jewels are guarded.",
+   "ex2_ar": "جواهر التاج محروسة.",
+   "rel": "diadem (تاج) · throne (عرش)"
+  },
+  {
+   "w": "reign",
+   "ipa": "/reɪn/",
+   "pron": "رِين",
+   "pos": "noun",
+   "ar": "فترة حكم",
+   "ex": "Her reign lasted fifty years.",
+   "ex_ar": "فترة حكمها دامت خمسين سنة.",
+   "use": "reign = فترة حكم ملك أو ملكة.",
+   "ex2": "The reign saw great reforms.",
+   "ex2_ar": "فترة الحكم شهدت إصلاحات كبيرة.",
+   "rel": "rule (حكم) · era (عصر)"
+  },
+  {
+   "w": "succession",
+   "ipa": "/səkˈseʃn/",
+   "pron": "سَكسِشِن",
+   "pos": "noun",
+   "ar": "تعاقب الحكم",
+   "ex": "The succession was disputed.",
+   "ex_ar": "تعاقب الحكم كان محل نزاع.",
+   "use": "succession = انتقال الحكم من حاكم للي بعده، وليها معنى تاني: سلسلة متتالية.",
+   "ex2": "A smooth succession kept peace.",
+   "ex2_ar": "التعاقب السلس حافظ على السلام.",
+   "rel": "inheritance (وراثة) · line of descent (خط الخلافة)"
+  },
+  {
+   "w": "aristocracy",
+   "ipa": "/ˌærɪˈstɒkrəsi/",
+   "pron": "أرِستوكراسي",
+   "pos": "noun",
+   "ar": "أرستقراطية",
+   "ex": "The aristocracy owned the land.",
+   "ex_ar": "الأرستقراطية كانت مالكة الأرض.",
+   "use": "aristocracy = طبقة النبلاء الحاكمة وراثيًا.",
+   "ex2": "The aristocracy lost power gradually.",
+   "ex2_ar": "الأرستقراطية فقدت قوتها تدريجيًا.",
+   "rel": "nobility (نبلاء) · elite (نخبة)"
+  },
+  {
+   "w": "nobility",
+   "ipa": "/nəʊˈbɪləti/",
+   "pron": "نوبِلِتي",
+   "pos": "noun",
+   "ar": "النبلاء",
+   "ex": "The nobility attended the coronation.",
+   "ex_ar": "النبلاء حضروا التتويج.",
+   "use": "nobility = طبقة الأشراف والنبلاء، وليها معنى تاني: النُبل كصفة.",
+   "ex2": "Titles passed within the nobility.",
+   "ex2_ar": "الألقاب كانت بتتورث جوا النبلاء.",
+   "rel": "aristocracy (أرستقراطية) · gentry (وجهاء)"
+  },
+  {
+   "w": "peasant",
+   "ipa": "/ˈpeznt/",
+   "pron": "پِزَنت",
+   "pos": "noun",
+   "ar": "فلاح",
+   "ex": "The peasants worked the fields.",
+   "ex_ar": "الفلاحين اشتغلوا في الحقول.",
+   "use": "peasant = فلاح فقير في المجتمعات الزراعية القديمة.",
+   "ex2": "Peasants paid heavy tithes.",
+   "ex2_ar": "الفلاحين كانوا بيدفعوا أعشار تقيلة.",
+   "rel": "farmer (مزارع) · villager (قروي)"
+  },
+  {
+   "w": "serf",
+   "ipa": "/sɜːf/",
+   "pron": "سِيرف",
+   "pos": "noun",
+   "ar": "قن",
+   "ex": "The serf belonged to the manor.",
+   "ex_ar": "القن كان تابع للإقطاعية.",
+   "use": "serf = فلاح مربوط بأرض سيده الإقطاعي، مش حر.",
+   "ex2": "Serfs could not leave the land.",
+   "ex2_ar": "الأقنان مكانوش يقدروا يسيبوا الأرض.",
+   "rel": "bondsman (عبد أرض) · laborer (عامل)",
+   "ant": "freeman (حر)"
+  },
+  {
+   "w": "feudal",
+   "ipa": "/ˈfjuːdl/",
+   "pron": "فيودَل",
+   "pos": "adjective",
+   "ar": "إقطاعي",
+   "ex": "Feudal lords ruled the valley.",
+   "ex_ar": "الأسياد الإقطاعيين حكموا الوادي.",
+   "use": "feudal = متعلق بنظام الإقطاع في أوروبا الوسيطة.",
+   "ex2": "The feudal system lasted centuries.",
+   "ex2_ar": "النظام الإقطاعي استمر قرون.",
+   "rel": "medieval (وسيط) · manorial (إقطاعي)"
+  },
+  {
+   "w": "vassal",
+   "ipa": "/ˈvæsl/",
+   "pron": "ڤاسَل",
+   "pos": "noun",
+   "ar": "تابع إقطاعي",
+   "ex": "The vassal swore loyalty.",
+   "ex_ar": "التابع أقسم الولاء.",
+   "use": "vassal = نبيل ياخد أرض من سيد أكبر مقابل الولاء والخدمة.",
+   "ex2": "Every vassal owed military service.",
+   "ex2_ar": "كل تابع كان عليه خدمة عسكرية.",
+   "rel": "liegeman (تابع) · subordinate (مرؤوس)"
+  },
+  {
+   "w": "monastery",
+   "ipa": "/ˈmɒnəstri/",
+   "pron": "مونَستِري",
+   "pos": "noun",
+   "ar": "دير",
+   "ex": "The monastery preserved the books.",
+   "ex_ar": "الدير حفظ الكتب.",
+   "use": "monastery = مبنى مجتمع الرهبان للعبادة والعمل.",
+   "ex2": "The monastery's library was famous.",
+   "ex2_ar": "مكتبة الدير كانت مشهورة.",
+   "rel": "abbey (دير كبير) · convent (دير راهبات)"
+  },
+  {
+   "w": "monk",
+   "ipa": "/mʌŋk/",
+   "pron": "مَنك",
+   "pos": "noun",
+   "ar": "راهب",
+   "ex": "The monk copied manuscripts.",
+   "ex_ar": "الراهب نسخ المخطوطات.",
+   "use": "monk = رجل كرس حياته للعبادة في دير.",
+   "ex2": "The monks brewed medicine.",
+   "ex2_ar": "الرهبان حضّروا الدوا.",
+   "rel": "friar (راهب متجول) · brother (أخ راهب)"
+  },
+  {
+   "w": "crusade",
+   "ipa": "/kruːˈseɪd/",
+   "pron": "كروسِيد",
+   "pos": "noun",
+   "ar": "حملة صليبية",
+   "ex": "The crusade marched east.",
+   "ex_ar": "الحملة الصليبية مشيت شرق.",
+   "use": "crusade = حملة عسكرية دينية في العصور الوسطى، وبتتستخدم مجازيًا لأي حملة قوية.",
+   "ex2": "The king led a crusade.",
+   "ex2_ar": "الملك قاد حملة صليبية.",
+   "rel": "campaign (حملة) · holy war (حرب مقدسة)"
+  },
+  {
+   "w": "knight",
+   "ipa": "/naɪt/",
+   "pron": "نايت",
+   "pos": "noun",
+   "ar": "فارس",
+   "ex": "The knight wore heavy armor.",
+   "ex_ar": "الفارس لبس درع تقيل.",
+   "use": "knight = محارب نبيل في العصور الوسطى بيخدم سيده.",
+   "ex2": "The knight swore to protect the weak.",
+   "ex2_ar": "الفارس أقسم يحمي الضعفاء.",
+   "rel": "warrior (محارب) · cavalier (فارس)"
+  },
+  {
+   "w": "siege",
+   "ipa": "/siːdʒ/",
+   "pron": "سيج",
+   "pos": "noun",
+   "ar": "حصار",
+   "ex": "The siege lasted two years.",
+   "ex_ar": "الحصار استمر سنتين.",
+   "use": "siege = محاصرة مدينة أو قلعة لإجبارها على الاستسلام.",
+   "ex2": "The city survived the siege.",
+   "ex2_ar": "المدينة نجت من الحصار.",
+   "rel": "blockade (حصار) · encirclement (تطويق)"
+  },
+  {
+   "w": "conquest",
+   "ipa": "/ˈkɒŋkwest/",
+   "pron": "كونكوِست",
+   "pos": "noun",
+   "ar": "فتح وغزو",
+   "ex": "The conquest changed the region.",
+   "ex_ar": "الفتح غيّر المنطقة.",
+   "use": "conquest = السيطرة على أرض بالقوة العسكرية.",
+   "ex2": "The conquest brought new rulers.",
+   "ex2_ar": "الفتح جاب حكام جداد.",
+   "rel": "invasion (غزو) · occupation (احتلال)"
+  },
+  {
+   "w": "invasion",
+   "ipa": "/ɪnˈveɪʒn/",
+   "pron": "إنڤِيجِن",
+   "pos": "noun",
+   "ar": "غزو",
+   "ex": "The invasion began at dawn.",
+   "ex_ar": "الغزو بدأ عند الفجر.",
+   "use": "invasion = دخول جيش بلد بالقوة لاحتلالها.",
+   "ex2": "The invasion failed at the walls.",
+   "ex2_ar": "الغزو فشل عند الأسوار.",
+   "rel": "attack (هجوم) · incursion (توغل)"
+  },
+  {
+   "w": "colonization",
+   "ipa": "/ˌkɒlənaɪˈzeɪʃn/",
+   "pron": "كولونايزِشِن",
+   "pos": "noun",
+   "ar": "استعمار",
+   "ex": "Colonization redrew the maps.",
+   "ex_ar": "الاستعمار أعاد رسم الخرايط.",
+   "use": "colonization = السيطرة على أرض واستيطانها واستغلالها.",
+   "ex2": "Colonization erased local languages.",
+   "ex2_ar": "الاستعمار مسح لغات محلية.",
+   "rel": "settlement (استيطان) · imperialism (إمبريالية)"
+  },
+  {
+   "w": "dungeon",
+   "ipa": "/ˈdʌndʒən/",
+   "pron": "دَنجَن",
+   "pos": "noun",
+   "ar": "زنزانة تحت الأرض",
+   "ex": "The prisoner rotted in the dungeon.",
+   "ex_ar": "السجين تعفّن في الزنزانة.",
+   "use": "dungeon = سجن تحت الأرض في القلاع القديمة.",
+   "ex2": "The dungeon was cold and dark.",
+   "ex2_ar": "الزنزانة كانت سقعة وضلمة.",
+   "rel": "cell (زنزانة) · prison (سجن)"
+  },
+  {
+   "w": "garrison",
+   "ipa": "/ˈɡærɪsn/",
+   "pron": "جارِسِن",
+   "pos": "noun",
+   "ar": "حامية عسكرية",
+   "ex": "The garrison held the fort.",
+   "ex_ar": "الحامية مسكت القلعة.",
+   "use": "garrison = جنود متمركزين لحماية مدينة أو قلعة.",
+   "ex2": "The garrison surrendered after weeks.",
+   "ex2_ar": "الحامية استسلمت بعد أسابيع.",
+   "rel": "troops (قوات) · guard (حرس)"
+  }
+ ],
+ "grammar": {
+  "title": "Modal + continuous infinitive: must be hiding, can't be working",
+  "ar": "للاستنتاج عن حاجة شغالة دلوقتي أو في وقت معين: must be + ing = أكيد بيـ: The soldiers must be guarding the walls = الجنود أكيد بيحرسوا الأسوار. can't be + ing = مستحيل يكون بيـ: He can't be lying. may/might be + ing = ممكن يكون بيـ. والماضي: must have been + ing: The monks must have been copying books for years.",
+  "examples": [
+   [
+    "The garrison must be preparing for a siege.",
+    "الحامية أكيد بتجهز لحصار."
+   ],
+   [
+    "The peasants can't be resting during harvest.",
+    "الفلاحين مستحيل يكونوا بيرتاحوا في الحصاد."
+   ],
+   [
+    "The knight might be training in the yard.",
+    "الفارس ممكن يكون بيتدرب في الساحة."
+   ],
+   [
+    "The scribes must have been writing all night.",
+    "الكتبة أكيد كانوا بيكتبوا طول الليل."
+   ]
+  ],
+  "note": "الفرق: must be + اسم/صفة (استنتاج عن هوية أو حالة) وmust be + ing (استنتاج عن فعل مستمر). الاتنين استنتاج قوي."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why is the gate closed?",
+   "ar": "ليه البوابة مقفولة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The garrison must be expecting a siege.",
+   "ar": "الحامية أكيد متوقعة حصار."
+  },
+  {
+   "spk": "A",
+   "text": "Are the peasants in the fields?",
+   "ar": "الفلاحين في الحقول؟"
+  },
+  {
+   "spk": "B",
+   "text": "They can't be resting; it is harvest time.",
+   "ar": "مستحيل يكونوا بيرتاحوا؛ ده وقت الحصاد."
+  },
+  {
+   "spk": "A",
+   "text": "What is the knight doing?",
+   "ar": "الفارس بيعمل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "He might be training in the yard.",
+   "ar": "ممكن يكون بيتدرب في الساحة."
+  },
+  {
+   "spk": "A",
+   "text": "How did the monastery keep the books?",
+   "ar": "الدير حفظ الكتب إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "The monks must have been copying them for centuries.",
+   "ar": "الرهبان أكيد فضلوا ينسخوها قرون."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The soldiers must ___ the walls right now.",
+   "options": [
+    "be guarding",
+    "guard",
+    "be guard",
+    "have guard"
+   ],
+   "answer": 0,
+   "why": "must be + ing للاستنتاج عن فعل مستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "He can't ___ lying; the facts prove it.",
+   "options": [
+    "be",
+    "have",
+    "being",
+    "been"
+   ],
+   "answer": 0,
+   "why": "can't be + ing = مستحيل يكون بيـ."
+  },
+  {
+   "type": "mcq",
+   "q": "A farm worker tied to his lord's land in medieval times was a ___.",
+   "options": [
+    "serf",
+    "vassal",
+    "knight",
+    "monk"
+   ],
+   "answer": 0,
+   "why": "serf = قن مربوط بالأرض."
+  },
+  {
+   "type": "mcq",
+   "q": "Soldiers stationed to defend a town or fort form a ___.",
+   "options": [
+    "garrison",
+    "crusade",
+    "guild",
+    "manor"
+   ],
+   "answer": 0,
+   "why": "garrison = حامية عسكرية."
+  },
+  {
+   "type": "mcq",
+   "q": "The system where lords granted land for service was the ___ system.",
+   "options": [
+    "feudal",
+    "royal",
+    "monastic",
+    "colonial"
+   ],
+   "answer": 0,
+   "why": "feudal = إقطاعي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reign\" mean?",
+   "options": [
+    "النبلاء",
+    "فترة حكم",
+    "أرستقراطية",
+    "تعاقب الحكم"
+   ],
+   "answer": 1,
+   "why": "reign = فترة حكم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vassal\" mean?",
+   "options": [
+    "دير",
+    "راهب",
+    "حملة صليبية",
+    "تابع إقطاعي"
+   ],
+   "answer": 3,
+   "why": "vassal = تابع إقطاعي"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ passed to his son.",
+   "answers": [
+    "crown"
+   ],
+   "why": "الكلمة المناسبة هنا: crown (تاج)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ worked the fields.",
+   "answers": [
+    "peasants"
+   ],
+   "why": "الكلمة المناسبة هنا: peasant (فلاح)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ copied manuscripts.",
+   "answers": [
+    "monk"
+   ],
+   "why": "الكلمة المناسبة هنا: monk (راهب)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ began at dawn.",
+   "answers": [
+    "invasion"
+   ],
+   "why": "الكلمة المناسبة هنا: invasion (غزو)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"kingdom\" mean?",
+   "options": [
+    "مملكة",
+    "تعاقب الحكم",
+    "راهب",
+    "قن"
+   ],
+   "answer": 0,
+   "why": "kingdom = مملكة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"feudal\" mean?",
+   "options": [
+    "حامية عسكرية",
+    "إقطاعي",
+    "راهب",
+    "فتح وغزو"
+   ],
+   "answer": 1,
+   "why": "feudal = إقطاعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"crusade\" mean?",
+   "options": [
+    "حملة صليبية",
+    "حامية عسكرية",
+    "فتح وغزو",
+    "تعاقب الحكم"
+   ],
+   "answer": 0,
+   "why": "crusade = حملة صليبية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"siege\" mean?",
+   "options": [
+    "استعمار",
+    "النبلاء",
+    "تاج",
+    "حصار"
+   ],
+   "answer": 3,
+   "why": "siege = حصار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"garrison\" mean?",
+   "options": [
+    "فترة حكم",
+    "حامية عسكرية",
+    "فلاح",
+    "دير"
+   ],
+   "answer": 1,
+   "why": "garrison = حامية عسكرية"
+  }
+ ]
+}

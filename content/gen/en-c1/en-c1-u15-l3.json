@@ -1,0 +1,523 @@
+{
+ "id": "en-c1-u15-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 15,
+ "unit_title": "History and civilization",
+ "order": 3,
+ "title": "Modern history: noun + of + -ing in academic style",
+ "goal": "Discuss revolutions and turning points, and write formally with noun + of + -ing.",
+ "explain_ar": "الدرس ده عن التاريخ الحديث: reformation, enlightenment, slavery, abolition, armistice, ceasefire, era, epoch, millennium, independence, declaration, colony, abdication, coronation, revolt, overthrow, annexation, secession, unification, manifesto. وفي القواعد: اسم المصدر + of + المفعول في الأسلوب الأكاديمي.",
+ "vocab": [
+  {
+   "w": "reformation",
+   "ipa": "/ˌrefəˈmeɪʃn/",
+   "pron": "ريفورمِشِن",
+   "pos": "noun",
+   "ar": "إصلاح ديني",
+   "ex": "The Reformation split the church.",
+   "ex_ar": "الإصلاح الديني قسّم الكنيسة.",
+   "use": "reformation = حركة الإصلاح الديني في أوروبا في القرن الستاشر، وأي إصلاح شامل.",
+   "ex2": "The reformation of the law took years.",
+   "ex2_ar": "إصلاح القانون خد سنين.",
+   "rel": "reform (إصلاح) · transformation (تحول)"
+  },
+  {
+   "w": "enlightenment",
+   "ipa": "/ɪnˈlaɪtnmənt/",
+   "pron": "إنلايتِنمِنت",
+   "pos": "noun",
+   "ar": "عصر التنوير",
+   "ex": "The Enlightenment prized reason.",
+   "ex_ar": "عصر التنوير قدّر العقل.",
+   "use": "enlightenment = حركة فكرية أوروبية في القرن 18 بتقدّس العقل والعلم، والتنوير كحالة.",
+   "ex2": "Enlightenment ideas spread fast.",
+   "ex2_ar": "أفكار التنوير انتشرت بسرعة.",
+   "rel": "age of reason (عصر العقل) · awakening (يقظة)"
+  },
+  {
+   "w": "slavery",
+   "ipa": "/ˈsleɪvəri/",
+   "pron": "سلِيڤَري",
+   "pos": "noun",
+   "ar": "عبودية",
+   "ex": "Slavery scarred entire nations.",
+   "ex_ar": "العبودية شوّهت شعوب كاملة.",
+   "use": "slavery = نظام امتلاك البشر واستغلالهم بالقوة.",
+   "ex2": "Slavery built the plantations.",
+   "ex2_ar": "العبودية بنت المزارع الكبرى.",
+   "rel": "bondage (استرقاق) · servitude (استعباد)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "abolition",
+   "ipa": "/ˌæbəˈlɪʃn/",
+   "pron": "أبولِشِن",
+   "pos": "noun",
+   "ar": "إلغاء رسمي",
+   "ex": "The abolition of slavery was slow.",
+   "ex_ar": "إلغاء العبودية كان بطيء.",
+   "use": "abolition = الإلغاء الرسمي الكامل لنظام أو قانون.",
+   "ex2": "Abolition came after long struggle.",
+   "ex2_ar": "الإلغاء جه بعد نضال طويل.",
+   "rel": "ending (إنهاء) · termination (إبطال)",
+   "ant": "establishment (تأسيس)"
+  },
+  {
+   "w": "armistice",
+   "ipa": "/ˈɑːmɪstɪs/",
+   "pron": "أرمِستِس",
+   "pos": "noun",
+   "ar": "هدنة",
+   "ex": "The armistice silenced the guns.",
+   "ex_ar": "الهدنة أسكتت المدافع.",
+   "use": "armistice = اتفاق وقف إطلاق النار بين أطراف متحاربة.",
+   "ex2": "The armistice was signed in November.",
+   "ex2_ar": "الهدنة اتوقعت في نوفمبر.",
+   "rel": "ceasefire (وقف نار) · truce (هدنة)"
+  },
+  {
+   "w": "ceasefire",
+   "ipa": "/ˈsiːsfaɪə/",
+   "pron": "سيسفاير",
+   "pos": "noun",
+   "ar": "وقف إطلاق نار",
+   "ex": "The ceasefire held for months.",
+   "ex_ar": "وقف إطلاق النار صمد شهور.",
+   "use": "ceasefire = توقف مؤقت أو دائم للقتال باتفاق الطرفين.",
+   "ex2": "Both sides observed the ceasefire.",
+   "ex2_ar": "الطرفين التزموا بوقف النار.",
+   "rel": "truce (هدنة) · armistice (هدنة رسمية)"
+  },
+  {
+   "w": "era",
+   "ipa": "/ˈɪərə/",
+   "pron": "إيرا",
+   "pos": "noun",
+   "ar": "عصر",
+   "ex": "The era of steam ended.",
+   "ex_ar": "عصر البخار انتهى.",
+   "use": "era = فترة تاريخية طويلة ليها ملامح مميزة.",
+   "ex2": "A new era began with electricity.",
+   "ex2_ar": "عصر جديد بدأ مع الكهرباء.",
+   "rel": "age (عصر) · epoch (حقبة)"
+  },
+  {
+   "w": "epoch",
+   "ipa": "/ˈiːpɒk/",
+   "pron": "إيپوك",
+   "pos": "noun",
+   "ar": "حقبة",
+   "ex": "The invention marked an epoch.",
+   "ex_ar": "الاختراع مثّل حقبة جديدة.",
+   "use": "epoch = حقبة تاريخية مهمة، أكاديمي أكتر من era.",
+   "ex2": "The war closed an epoch.",
+   "ex2_ar": "الحرب قفلت حقبة.",
+   "rel": "era (عصر) · period (فترة)"
+  },
+  {
+   "w": "millennium",
+   "ipa": "/mɪˈleniəm/",
+   "pron": "مِلِنيَم",
+   "pos": "noun",
+   "ar": "ألفية",
+   "ex": "The temple stood for a millennium.",
+   "ex_ar": "المعبد وقف ألف سنة.",
+   "use": "millennium = فترة ألف سنة.",
+   "ex2": "The tradition lasted a millennium.",
+   "ex2_ar": "التقليد استمر ألفية كاملة.",
+   "rel": "thousand years (ألف سنة)"
+  },
+  {
+   "w": "independence",
+   "ipa": "/ˌɪndɪˈpendəns/",
+   "pron": "إندِپِندَنس",
+   "pos": "noun",
+   "ar": "استقلال",
+   "ex": "Independence came after decades.",
+   "ex_ar": "الاستقلال جه بعد عقود.",
+   "use": "independence = تحرر بلد أو شخص من سيطرة غيره.",
+   "ex2": "The nation celebrates independence day.",
+   "ex2_ar": "الشعب بيحتفل بيوم الاستقلال.",
+   "rel": "freedom (حرية) · self-rule (حكم ذاتي)",
+   "ant": "dependence (تبعية)"
+  },
+  {
+   "w": "declaration",
+   "ipa": "/ˌdekləˈreɪʃn/",
+   "pron": "دِكلارِشِن",
+   "pos": "noun",
+   "ar": "إعلان رسمي",
+   "ex": "The declaration was read aloud.",
+   "ex_ar": "الإعلان اتقري بصوت عالي.",
+   "use": "declaration = إعلان رسمي علني لقرار أو مبادئ.",
+   "ex2": "The declaration of independence inspired millions.",
+   "ex2_ar": "إعلان الاستقلال ألهم الملايين.",
+   "rel": "proclamation (إعلان) · announcement (بيان)"
+  },
+  {
+   "w": "colony",
+   "ipa": "/ˈkɒləni/",
+   "pron": "كولَني",
+   "pos": "noun",
+   "ar": "مستعمرة",
+   "ex": "The colony supplied raw materials.",
+   "ex_ar": "المستعمرة كانت بتوفر مواد خام.",
+   "use": "colony = أرض تحت سيطرة دولة بعيدة بتستغلها.",
+   "ex2": "The colony rebelled twice.",
+   "ex2_ar": "المستعمرة ثارت مرتين.",
+   "rel": "settlement (مستوطنة) · territory (إقليم)"
+  },
+  {
+   "w": "abdication",
+   "ipa": "/ˌæbdɪˈkeɪʃn/",
+   "pron": "أبدِكِشِن",
+   "pos": "noun",
+   "ar": "تنازل عن العرش",
+   "ex": "The abdication stunned the nation.",
+   "ex_ar": "التنازل عن العرش صدم الشعب.",
+   "use": "abdication = تنازل ملك رسميًا عن العرش.",
+   "ex2": "His abdication ended the crisis.",
+   "ex2_ar": "تنازله أنهى الأزمة.",
+   "rel": "resignation (استقالة) · renunciation (تخلي)"
+  },
+  {
+   "w": "coronation",
+   "ipa": "/ˌkɒrəˈneɪʃn/",
+   "pron": "كورونِشِن",
+   "pos": "noun",
+   "ar": "تتويج",
+   "ex": "The coronation drew huge crowds.",
+   "ex_ar": "التتويج جذب حشود ضخمة.",
+   "use": "coronation = حفل تتويج ملك أو ملكة رسميًا بالتاج.",
+   "ex2": "The coronation took place in spring.",
+   "ex2_ar": "التتويج حصل في الربيع.",
+   "rel": "crowning (تتويج) · enthronement (تنصيب)"
+  },
+  {
+   "w": "revolt",
+   "ipa": "/rɪˈvəʊlt/",
+   "pron": "رِڤولت",
+   "pos": "noun",
+   "ar": "تمرد",
+   "ex": "The revolt spread to the cities.",
+   "ex_ar": "التمرد انتشر للمدن.",
+   "use": "revolt = تمرد شعبي مسلح ضد السلطة.",
+   "ex2": "The revolt was crushed in weeks.",
+   "ex2_ar": "التمرد اتسحق في أسابيع.",
+   "rel": "uprising (انتفاضة) · rebellion (ثورة)"
+  },
+  {
+   "w": "overthrow",
+   "ipa": "/ˈəʊvəθrəʊ/",
+   "pron": "أوڤَرثرو",
+   "pos": "noun",
+   "ar": "إطاحة",
+   "ex": "The overthrow of the king followed.",
+   "ex_ar": "إطاحة الملك جت بعدها.",
+   "use": "overthrow = إسقاط حاكم أو نظام بالقوة.",
+   "ex2": "The overthrow led to chaos.",
+   "ex2_ar": "الإطاحة قادت للفوضى.",
+   "rel": "toppling (إسقاط) · removal (إزاحة)"
+  },
+  {
+   "w": "annexation",
+   "ipa": "/ˌænekˈseɪʃn/",
+   "pron": "أنِكسِشِن",
+   "pos": "noun",
+   "ar": "ضم أراضي",
+   "ex": "The annexation provoked outrage.",
+   "ex_ar": "الضم استفز الغضب.",
+   "use": "annexation = ضم دولة لأرض دولة تانية بالقوة.",
+   "ex2": "The annexation was never recognized.",
+   "ex2_ar": "الضم ماتعترفش بيه أبد.",
+   "rel": "takeover (استيلاء) · occupation (احتلال)"
+  },
+  {
+   "w": "secession",
+   "ipa": "/sɪˈseʃn/",
+   "pron": "سِسِشِن",
+   "pos": "noun",
+   "ar": "انفصال",
+   "ex": "Secession triggered the civil war.",
+   "ex_ar": "الانفصال أشعل الحرب الأهلية.",
+   "use": "secession = انفصال إقليم رسميًا عن دولة.",
+   "ex2": "The region voted for secession.",
+   "ex2_ar": "الإقليم صوّت للانفصال.",
+   "rel": "separation (انفصال) · split (انقسام)",
+   "ant": "unification (توحيد)"
+  },
+  {
+   "w": "unification",
+   "ipa": "/ˌjuːnɪfɪˈkeɪʃn/",
+   "pron": "يونِفِكِشِن",
+   "pos": "noun",
+   "ar": "توحيد",
+   "ex": "Unification merged the two states.",
+   "ex_ar": "التوحيد دمج الدولتين.",
+   "use": "unification = توحيد كيانات منفصلة في كيان واحد.",
+   "ex2": "The unification of Italy took decades.",
+   "ex2_ar": "توحيد إيطاليا خد عقود.",
+   "rel": "merger (دمج) · union (اتحاد)",
+   "ant": "secession (انفصال)"
+  },
+  {
+   "w": "manifesto",
+   "ipa": "/ˌmænɪˈfestəʊ/",
+   "pron": "مانيفِستو",
+   "pos": "noun",
+   "ar": "بيان مبادئ",
+   "ex": "The manifesto promised reform.",
+   "ex_ar": "البيان وعد بالإصلاح.",
+   "use": "manifesto = بيان علني بمبادئ وأهداف حزب أو حركة.",
+   "ex2": "The party published its manifesto.",
+   "ex2_ar": "الحزب نشر بيانه.",
+   "rel": "platform (برنامج) · declaration (إعلان)"
+  }
+ ],
+ "grammar": {
+  "title": "Noun + of + -ing in academic style",
+  "ar": "الكتابة الأكاديمية والتاريخية بتفضّل تحويل الفعل لجملة اسمية: بدل The king abdicated and the nation was stunned نقول The abdication of the king stunned the nation = تنازل الملك عن العرش صدم الشعب. التركيب: اسم مصدر + of + مفعول: the abolition of slavery, the signing of the armistice. ولو الفاعل مذكور: the arrival of the king.",
+  "examples": [
+   [
+    "The abolition of slavery took decades.",
+    "إلغاء العبودية خد عقود."
+   ],
+   [
+    "The signing of the armistice ended the war.",
+    "توقيع الهدنة أنهى الحرب."
+   ],
+   [
+    "The coronation of the queen drew crowds.",
+    "تتويج الملكة جذب الحشود."
+   ],
+   [
+    "The annexation of the province provoked outrage.",
+    "ضم المقاطعة استفز الغضب."
+   ]
+  ],
+  "note": "الصيغة دي بتخلي الكتابة أثقل وأرسم؛ في الكلام بنستخدم الفعل العادي: They abolished slavery."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What ended the war?",
+   "ar": "إيه اللي أنهى الحرب؟"
+  },
+  {
+   "spk": "B",
+   "text": "The signing of the armistice.",
+   "ar": "توقيع الهدنة."
+  },
+  {
+   "spk": "A",
+   "text": "And after the overthrow of the king?",
+   "ar": "وبعد إطاحة الملك؟"
+  },
+  {
+   "spk": "B",
+   "text": "The declaration of a republic.",
+   "ar": "إعلان الجمهورية."
+  },
+  {
+   "spk": "A",
+   "text": "Did secession really cause the civil war?",
+   "ar": "الانفصال فعلًا سبب الحرب الأهلية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, the secession of the south ignited it.",
+   "ar": "أيوه، انفصال الجنوب أشعلها."
+  },
+  {
+   "spk": "A",
+   "text": "How long did unification take?",
+   "ar": "التوحيد خد وقت قد إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "The unification of the two states took decades.",
+   "ar": "توحيد الدولتين خد عقود."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The ___ of slavery took decades.",
+   "options": [
+    "abolition",
+    "abolishing",
+    "abolish",
+    "abolished"
+   ],
+   "answer": 0,
+   "why": "اسم مصدر + of في الأسلوب الأكاديمي."
+  },
+  {
+   "type": "mcq",
+   "q": "The signing of the armistice ___ the war.",
+   "options": [
+    "ended",
+    "end",
+    "ending",
+    "were ending"
+   ],
+   "answer": 0,
+   "why": "الفعل مفرد لأن الفاعل signing."
+  },
+  {
+   "type": "mcq",
+   "q": "A king formally giving up the throne is an ___.",
+   "options": [
+    "abdication",
+    "coronation",
+    "overthrow",
+    "secession"
+   ],
+   "answer": 0,
+   "why": "abdication = تنازل عن العرش."
+  },
+  {
+   "type": "mcq",
+   "q": "A region formally leaving a state is ___.",
+   "options": [
+    "secession",
+    "unification",
+    "annexation",
+    "revolt"
+   ],
+   "answer": 0,
+   "why": "secession = انفصال."
+  },
+  {
+   "type": "mcq",
+   "q": "A public statement of a movement's principles is a ___.",
+   "options": [
+    "manifesto",
+    "colony",
+    "epoch",
+    "decree"
+   ],
+   "answer": 0,
+   "why": "manifesto = بيان مبادئ."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slavery\" mean?",
+   "options": [
+    "وقف إطلاق نار",
+    "عبودية",
+    "هدنة",
+    "إلغاء رسمي"
+   ],
+   "answer": 1,
+   "why": "slavery = عبودية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"independence\" mean?",
+   "options": [
+    "إعلان رسمي",
+    "مستعمرة",
+    "تنازل عن العرش",
+    "استقلال"
+   ],
+   "answer": 3,
+   "why": "independence = استقلال"
+  },
+  {
+   "type": "fill",
+   "q": "___ scarred entire nations.",
+   "answers": [
+    "Slavery"
+   ],
+   "why": "الكلمة المناسبة هنا: slavery (عبودية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ held for months.",
+   "answers": [
+    "ceasefire"
+   ],
+   "why": "الكلمة المناسبة هنا: ceasefire (وقف إطلاق نار)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was read aloud.",
+   "answers": [
+    "declaration"
+   ],
+   "why": "الكلمة المناسبة هنا: declaration (إعلان رسمي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ spread to the cities.",
+   "answers": [
+    "revolt"
+   ],
+   "why": "الكلمة المناسبة هنا: revolt (تمرد)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"enlightenment\" mean?",
+   "options": [
+    "تنازل عن العرش",
+    "ألفية",
+    "هدنة",
+    "عصر التنوير"
+   ],
+   "answer": 3,
+   "why": "enlightenment = عصر التنوير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"epoch\" mean?",
+   "options": [
+    "حقبة",
+    "تمرد",
+    "إعلان رسمي",
+    "توحيد"
+   ],
+   "answer": 0,
+   "why": "epoch = حقبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"abdication\" mean?",
+   "options": [
+    "تنازل عن العرش",
+    "بيان مبادئ",
+    "إطاحة",
+    "إلغاء رسمي"
+   ],
+   "answer": 0,
+   "why": "abdication = تنازل عن العرش"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"secession\" mean?",
+   "options": [
+    "ألفية",
+    "هدنة",
+    "انفصال",
+    "إصلاح ديني"
+   ],
+   "answer": 2,
+   "why": "secession = انفصال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"manifesto\" mean?",
+   "options": [
+    "عبودية",
+    "بيان مبادئ",
+    "عصر",
+    "إعلان رسمي"
+   ],
+   "answer": 1,
+   "why": "manifesto = بيان مبادئ"
+  }
+ ]
+}

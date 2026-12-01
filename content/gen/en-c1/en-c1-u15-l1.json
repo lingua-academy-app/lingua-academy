@@ -1,0 +1,519 @@
+{
+ "id": "en-c1-u15-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 15,
+ "unit_title": "History and civilization",
+ "order": 1,
+ "title": "Ancient civilizations: the historical present",
+ "goal": "Describe ancient Egypt and archaeology, and narrate history with the historical present.",
+ "explain_ar": "الدرس ده عن الحضارات القديمة: emperor, pharaoh, pyramid, tomb, mummy, hieroglyphics, papyrus, scribe, sphinx, obelisk, sarcophagus, artifact, archaeology, inscription, parchment, necropolis, mausoleum, amulet, cartouche, cuneiform. وفي القواعد: المضارع التاريخي في السرد.",
+ "vocab": [
+  {
+   "w": "emperor",
+   "ipa": "/ˈempərə/",
+   "pron": "إمپَرَر",
+   "pos": "noun",
+   "ar": "إمبراطور",
+   "ex": "The emperor ruled for decades.",
+   "ex_ar": "الإمبراطور حكم عقود.",
+   "use": "emperor = حاكم إمبراطورية، أعلى من الملك.",
+   "ex2": "The emperor built vast roads.",
+   "ex2_ar": "الإمبراطور بنى طرق واسعة.",
+   "rel": "ruler (حاكم) · sovereign (سيد)",
+   "ant": "subject (رعية)"
+  },
+  {
+   "w": "pharaoh",
+   "ipa": "/ˈfeərəʊ/",
+   "pron": "فارو",
+   "pos": "noun",
+   "ar": "فرعون",
+   "ex": "The pharaoh ordered the pyramid.",
+   "ex_ar": "الفرعون أمر ببناء الهرم.",
+   "use": "pharaoh = لقب ملوك مصر القديمة.",
+   "ex2": "The pharaoh was worshipped as a god.",
+   "ex2_ar": "الفرعون كان بيتعبد كإله.",
+   "rel": "king (ملك) · ruler (حاكم)"
+  },
+  {
+   "w": "pyramid",
+   "ipa": "/ˈpɪrəmɪd/",
+   "pron": "پيرامِد",
+   "pos": "noun",
+   "ar": "هرم",
+   "ex": "The pyramid took twenty years.",
+   "ex_ar": "الهرم خد عشرين سنة بناء.",
+   "use": "pyramid = بناء حجري هرمي الشكل، مقبرة للملوك القدماء.",
+   "ex2": "The pyramid aligned with the stars.",
+   "ex2_ar": "الهرم متجه ناحية النجوم.",
+   "rel": "tomb (قبر) · monument (أثر)"
+  },
+  {
+   "w": "tomb",
+   "ipa": "/tuːm/",
+   "pron": "توم",
+   "pos": "noun",
+   "ar": "قبر",
+   "ex": "The tomb hid golden treasures.",
+   "ex_ar": "القبر خبّى كنوز دهب.",
+   "use": "tomb = مكان دفن مبني أو منحوت للموتى.",
+   "ex2": "The tomb was sealed for millennia.",
+   "ex2_ar": "القبر اتقفل آلاف السنين.",
+   "rel": "grave (قبر) · burial chamber (حجرة دفن)"
+  },
+  {
+   "w": "mummy",
+   "ipa": "/ˈmʌmi/",
+   "pron": "مَمي",
+   "pos": "noun",
+   "ar": "مومياء",
+   "ex": "The mummy survived intact.",
+   "ex_ar": "المومياء فضلت سليمة.",
+   "use": "mummy = جثة محنطة محفوظة من التحلل.",
+   "ex2": "The mummy lies in a glass case.",
+   "ex2_ar": "المومياء نايمة في فترينة زجاج.",
+   "rel": "preserved body (جثة محنطة)"
+  },
+  {
+   "w": "hieroglyphics",
+   "ipa": "/ˌhaɪərəˈɡlɪfɪks/",
+   "pron": "هايروجليفِكس",
+   "pos": "noun",
+   "ar": "هيروغليفية",
+   "ex": "Hieroglyphics covered the walls.",
+   "ex_ar": "الهيروغليفية غطّت الحيطان.",
+   "use": "hieroglyphics = نظام الكتابة المصري القديم بالصور والرموز.",
+   "ex2": "Scholars decoded the hieroglyphics.",
+   "ex2_ar": "العلماء فكوا شفرة الهيروغليفية.",
+   "rel": "script (خط) · symbols (رموز)"
+  },
+  {
+   "w": "papyrus",
+   "ipa": "/pəˈpaɪrəs/",
+   "pron": "پاپايرَس",
+   "pos": "noun",
+   "ar": "بردي",
+   "ex": "The papyrus is 3000 years old.",
+   "ex_ar": "البردي عمره 3000 سنة.",
+   "use": "papyrus = نبات وورق قديم مصنوع منه استخدمه المصريون.",
+   "ex2": "The papyrus lists the pharaoh's deeds.",
+   "ex2_ar": "البردي بيسجل أعمال الفرعون.",
+   "rel": "scroll (لفافة) · manuscript (مخطوط)"
+  },
+  {
+   "w": "scribe",
+   "ipa": "/skraɪb/",
+   "pron": "سكرايب",
+   "pos": "noun",
+   "ar": "كاتب قديم",
+   "ex": "The scribe copied the decree.",
+   "ex_ar": "الكاتب نسخ المرسوم.",
+   "use": "scribe = كاتب محترف في العصور القديمة بينسخ النصوص.",
+   "ex2": "Scribes held high status in Egypt.",
+   "ex2_ar": "الكتبة كان ليهم مكانة عالية في مصر.",
+   "rel": "copyist (نساخ) · clerk (كاتب)"
+  },
+  {
+   "w": "sphinx",
+   "ipa": "/sfɪŋks/",
+   "pron": "سفينكس",
+   "pos": "noun",
+   "ar": "أبو الهول",
+   "ex": "The sphinx guards the plateau.",
+   "ex_ar": "أبو الهول حارس الهضبة.",
+   "use": "sphinx = تمثال أسطوري بجسم أسد ورأس إنسان.",
+   "ex2": "The sphinx lost its nose.",
+   "ex2_ar": "أبو الهول فقد أنفه.",
+   "rel": "statue (تمثال) · monument (أثر)"
+  },
+  {
+   "w": "obelisk",
+   "ipa": "/ˈɒbəlɪsk/",
+   "pron": "أوبِلِسك",
+   "pos": "noun",
+   "ar": "مسلة",
+   "ex": "The obelisk pierces the sky.",
+   "ex_ar": "المسلة واخزة السما.",
+   "use": "obelisk = عمود حجري طويل مدبب القمة منحوت من حجر واحد.",
+   "ex2": "The obelisk weighs 300 tons.",
+   "ex2_ar": "المسلة وزنها 300 طن.",
+   "rel": "pillar (عمود) · monolith (حجر ضخم)"
+  },
+  {
+   "w": "sarcophagus",
+   "ipa": "/sɑːˈkɒfəɡəs/",
+   "pron": "ساركوفاجَس",
+   "pos": "noun",
+   "ar": "تابوت حجري",
+   "ex": "The sarcophagus held the king.",
+   "ex_ar": "التابوت الحجري شال الملك.",
+   "use": "sarcophagus = تابوت حجري منحوت للموتى المهمين.",
+   "ex2": "They opened the sarcophagus carefully.",
+   "ex2_ar": "فتحوا التابوت الحجري بحذر.",
+   "rel": "coffin (تابوت) · tomb (قبر)"
+  },
+  {
+   "w": "artifact",
+   "ipa": "/ˈɑːtɪfækt/",
+   "pron": "أرتِفاكت",
+   "pos": "noun",
+   "ar": "قطعة أثرية",
+   "ex": "The artifact dates to 2000 BC.",
+   "ex_ar": "القطعة الأثرية ترجع لسنة 2000 قبل الميلاد.",
+   "use": "artifact = أي غرض صنعه الإنسان وله قيمة تاريخية.",
+   "ex2": "Every artifact was catalogued.",
+   "ex2_ar": "كل قطعة أثرية اتسجلت.",
+   "rel": "relic (أثر) · object (قطعة)"
+  },
+  {
+   "w": "archaeology",
+   "ipa": "/ˌɑːkiˈɒlədʒi/",
+   "pron": "أركيولوجي",
+   "pos": "noun",
+   "ar": "علم الآثار",
+   "ex": "Archaeology rewrites history.",
+   "ex_ar": "علم الآثار بيعيد كتابة التاريخ.",
+   "use": "archaeology = علم دراسة الماضي من خلال بقاياه المادية.",
+   "ex2": "She teaches archaeology in Cairo.",
+   "ex2_ar": "بتدرس علم الآثار في القاهرة.",
+   "rel": "antiquities study (دراسة الآثار) · excavation science (علم التنقيب)"
+  },
+  {
+   "w": "inscription",
+   "ipa": "/ɪnˈskrɪpʃn/",
+   "pron": "إنسكرِپشِن",
+   "pos": "noun",
+   "ar": "نقش",
+   "ex": "The inscription names the builder.",
+   "ex_ar": "النقش بيذكر اسم الباني.",
+   "use": "inscription = كلمات منقوشة أو محفورة على حجر أو معدن.",
+   "ex2": "The inscription was in two languages.",
+   "ex2_ar": "النقش كان بلغتين.",
+   "rel": "carving (نحت) · engraving (حفر)"
+  },
+  {
+   "w": "parchment",
+   "ipa": "/ˈpɑːtʃmənt/",
+   "pron": "پارتشمِنت",
+   "pos": "noun",
+   "ar": "رق",
+   "ex": "The map was drawn on parchment.",
+   "ex_ar": "الخريطة اترسمت على رق.",
+   "use": "parchment = جلد حيوان معالج كان بيتكتب عليه قبل الورق.",
+   "ex2": "Medieval books used parchment.",
+   "ex2_ar": "كتب العصور الوسطى استخدمت الرق.",
+   "rel": "vellum (رق فاخر) · scroll (لفافة)"
+  },
+  {
+   "w": "necropolis",
+   "ipa": "/nəˈkrɒpəlɪs/",
+   "pron": "نِكروپولِس",
+   "pos": "noun",
+   "ar": "مدينة الموتى",
+   "ex": "The necropolis stretches for miles.",
+   "ex_ar": "مدينة الموتى ممتدة أميال.",
+   "use": "necropolis = مقبرة قديمة ضخمة منظمة كمدينة.",
+   "ex2": "The necropolis held a thousand tombs.",
+   "ex2_ar": "مدينة الموتى فيها ألف قبر.",
+   "rel": "cemetery (مقبرة) · burial ground (مدفن)"
+  },
+  {
+   "w": "mausoleum",
+   "ipa": "/ˌmɔːzəˈliːəm/",
+   "pron": "موزوليَم",
+   "pos": "noun",
+   "ar": "ضريح",
+   "ex": "The mausoleum attracts pilgrims.",
+   "ex_ar": "الضريح بيجذب الزوار.",
+   "use": "mausoleum = مبنى فخم فوق قبر شخصية مهمة.",
+   "ex2": "The mausoleum glows at sunset.",
+   "ex2_ar": "الضريح بيلمع وقت الغروب.",
+   "rel": "tomb (قبر) · shrine (مقام)"
+  },
+  {
+   "w": "amulet",
+   "ipa": "/ˈæmjʊlət/",
+   "pron": "أميولِت",
+   "pos": "noun",
+   "ar": "تميمة",
+   "ex": "The amulet was pure gold.",
+   "ex_ar": "التميمة كانت دهب خالص.",
+   "use": "amulet = تميمة صغيرة بتتلبس للحماية من الشر.",
+   "ex2": "The mummy wore an amulet.",
+   "ex2_ar": "المومياء كانت لابسة تميمة.",
+   "rel": "charm (تميمة) · talisman (طلسم)"
+  },
+  {
+   "w": "cartouche",
+   "ipa": "/kɑːˈtuːʃ/",
+   "pron": "كارتوش",
+   "pos": "noun",
+   "ar": "خرطوش ملكي",
+   "ex": "The cartouche bears the pharaoh's name.",
+   "ex_ar": "الخرطوش حامل اسم الفرعون.",
+   "use": "cartouche = إطار بيضاوي بيحيط بأسماء الملوك في الهيروغليفية.",
+   "ex2": "The cartouche helped decode the script.",
+   "ex2_ar": "الخرطوش ساعد في فك الخط.",
+   "rel": "oval frame (إطار بيضاوي) · name ring (حلقة الاسم)"
+  },
+  {
+   "w": "cuneiform",
+   "ipa": "/kjuːˈneɪfɔːm/",
+   "pron": "كيونِفورم",
+   "pos": "noun",
+   "ar": "مسمارية",
+   "ex": "Cuneiform tablets record trade.",
+   "ex_ar": "الألواح المسمارية بتسجل التجارة.",
+   "use": "cuneiform = نظام كتابة مسماري قديم في بلاد الرافدين.",
+   "ex2": "Cuneiform is the oldest writing.",
+   "ex2_ar": "المسمارية أقدم كتابة معروفة.",
+   "rel": "script (خط) · writing system (نظام كتابة)"
+  }
+ ],
+ "grammar": {
+  "title": "The historical present",
+  "ar": "في السرد التاريخي والقصص بنستخدم المضارع البسيط للماضي عشان نخلّي الحدث حي قدام القارئ: In 1922, Carter opens the tomb and finds gold everywhere = سنة 1922 كارتر يفتح القبر ويلاقي دهب في كل حتة. الصيغة دي بتخلي القارئ يعيش اللحظة، وشائعة في الأفلام الوثائقية والسرد الأدبي.",
+  "examples": [
+   [
+    "In 1922, Carter opens the tomb and finds gold everywhere.",
+    "سنة 1922 كارتر يفتح القبر ويلاقي دهب في كل حتة."
+   ],
+   [
+    "The pharaoh dies, and the priests begin mummification.",
+    "الفرعون يموت، والكهنة يبدأوا التحنيط."
+   ],
+   [
+    "A scribe copies the decree onto papyrus.",
+    "كاتب ينسخ المرسوم على البردي."
+   ],
+   [
+    "The army marches for days and reaches the necropolis.",
+    "الجيش يمشي أيام ويوصل مدينة الموتى."
+   ]
+  ],
+  "note": "المضارع التاريخي بيتماشى مع ظروف زمان ماضية واضحة زي in 1922. في الكتابة الأكاديمية الرسمية الأفضل الماضي البسيط."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What happened in 1922?",
+   "ar": "إيه اللي حصل سنة 1922؟"
+  },
+  {
+   "spk": "B",
+   "text": "Carter opens the tomb and finds gold everywhere.",
+   "ar": "كارتر يفتح القبر ويلاقي دهب في كل حتة."
+  },
+  {
+   "spk": "A",
+   "text": "And the mummy?",
+   "ar": "والمومياء؟"
+  },
+  {
+   "spk": "B",
+   "text": "It lies intact in its sarcophagus.",
+   "ar": "نايمة سليمة في تابوتها الحجري."
+  },
+  {
+   "spk": "A",
+   "text": "What does the inscription say?",
+   "ar": "النقش بيقول إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "It names the pharaoh in a cartouche.",
+   "ar": "بيذكر اسم الفرعون جوا خرطوش."
+  },
+  {
+   "spk": "A",
+   "text": "Were the scribes important?",
+   "ar": "الكتبة كانوا مهمين؟"
+  },
+  {
+   "spk": "B",
+   "text": "They record everything on papyrus.",
+   "ar": "بيسجلوا كل حاجة على البردي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "In 1922, Carter ___ the tomb and finds gold.",
+   "options": [
+    "opens",
+    "opened",
+    "was opening",
+    "had opened"
+   ],
+   "answer": 0,
+   "why": "المضارع التاريخي للسرد الحي."
+  },
+  {
+   "type": "mcq",
+   "q": "The pharaoh dies, and the priests ___ mummification.",
+   "options": [
+    "begin",
+    "began",
+    "had begun",
+    "were beginning"
+   ],
+   "answer": 0,
+   "why": "مضارع بسيط في السرد التاريخي."
+  },
+  {
+   "type": "mcq",
+   "q": "Ancient Egyptian picture writing is called ___.",
+   "options": [
+    "hieroglyphics",
+    "cuneiform",
+    "papyrus",
+    "cartouche"
+   ],
+   "answer": 0,
+   "why": "hieroglyphics = الهيروغليفية."
+  },
+  {
+   "type": "mcq",
+   "q": "An oval frame around a pharaoh's name is a ___.",
+   "options": [
+    "cartouche",
+    "amulet",
+    "obelisk",
+    "stele"
+   ],
+   "answer": 0,
+   "why": "cartouche = خرطوش ملكي."
+  },
+  {
+   "type": "mcq",
+   "q": "A grand building over an important person's grave is a ___.",
+   "options": [
+    "mausoleum",
+    "necropolis",
+    "pyramid",
+    "sphinx"
+   ],
+   "answer": 0,
+   "why": "mausoleum = ضريح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pyramid\" mean?",
+   "options": [
+    "هيروغليفية",
+    "هرم",
+    "مومياء",
+    "قبر"
+   ],
+   "answer": 1,
+   "why": "pyramid = هرم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"obelisk\" mean?",
+   "options": [
+    "تابوت حجري",
+    "قطعة أثرية",
+    "علم الآثار",
+    "مسلة"
+   ],
+   "answer": 3,
+   "why": "obelisk = مسلة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ ruled for decades.",
+   "answers": [
+    "emperor"
+   ],
+   "why": "الكلمة المناسبة هنا: emperor (إمبراطور)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ hid golden treasures.",
+   "answers": [
+    "tomb"
+   ],
+   "why": "الكلمة المناسبة هنا: tomb (قبر)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ copied the decree.",
+   "answers": [
+    "scribe"
+   ],
+   "why": "الكلمة المناسبة هنا: scribe (كاتب قديم)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ names the builder.",
+   "answers": [
+    "inscription"
+   ],
+   "why": "الكلمة المناسبة هنا: inscription (نقش)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"pyramid\" mean?",
+   "options": [
+    "نقش",
+    "هيروغليفية",
+    "هرم",
+    "مسلة"
+   ],
+   "answer": 2,
+   "why": "pyramid = هرم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hieroglyphics\" mean?",
+   "options": [
+    "ضريح",
+    "علم الآثار",
+    "أبو الهول",
+    "هيروغليفية"
+   ],
+   "answer": 3,
+   "why": "hieroglyphics = هيروغليفية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sarcophagus\" mean?",
+   "options": [
+    "فرعون",
+    "تميمة",
+    "تابوت حجري",
+    "نقش"
+   ],
+   "answer": 2,
+   "why": "sarcophagus = تابوت حجري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"necropolis\" mean?",
+   "options": [
+    "هرم",
+    "مدينة الموتى",
+    "بردي",
+    "خرطوش ملكي"
+   ],
+   "answer": 1,
+   "why": "necropolis = مدينة الموتى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cartouche\" mean?",
+   "options": [
+    "فرعون",
+    "مسلة",
+    "خرطوش ملكي",
+    "هيروغليفية"
+   ],
+   "answer": 2,
+   "why": "cartouche = خرطوش ملكي"
+  }
+ ]
+}
