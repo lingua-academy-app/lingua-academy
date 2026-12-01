@@ -1,0 +1,545 @@
+{
+ "id": "en-b1-u8-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 8,
+ "unit_title": "The natural world",
+ "order": 1,
+ "title": "In the garden: nature words and quantifiers",
+ "goal": "Talk about plants, animals and materials, and use much, many, a little and a few correctly.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الطبيعة وتحدد الكميات: a little sand، a few leaves، how much water. وكلمات الطبيعة: bee (نحلة)، leaf (ورقة شجر)، seed (بذرة)، soil (تربة)، sand (رمل)، shell (صدفة)، wing (جناح)، tail (ذيل)، fur (فرو)، wool (صوف)، mud (طين)، dust (تراب ناعم)، grain (حبة)، powder (بودرة)، liquid (سائل)، substance (مادة)، cotton (قطن)، leather (جلد)، iron (حديد)، surface (سطح).",
+ "vocab": [
+  {
+   "w": "bee",
+   "ipa": "/biː/",
+   "pron": "بي",
+   "pos": "noun",
+   "ar": "نحلة",
+   "ex": "A bee flew into the kitchen.",
+   "ex_ar": "نحلة طارت جوّه المطبخ.",
+   "use": "bee = النحلة. جمعها bees. honey = العسل.",
+   "ex2": "Bees are important for fruit trees.",
+   "ex2_ar": "النحل مهم لشجر الفاكهة.",
+   "rel": "insect (حشرة) · honey (عسل)"
+  },
+  {
+   "w": "leaf",
+   "ipa": "/liːf/",
+   "pron": "ليف",
+   "pos": "noun",
+   "ar": "ورقة شجر",
+   "ex": "A dry leaf fell on the table.",
+   "ex_ar": "ورقة ناشفة وقعت على الترابيزة.",
+   "use": "leaf = ورقة الشجر. جمعها الشاذ leaves.",
+   "ex2": "The leaves turn yellow in autumn.",
+   "ex2_ar": "الورق بيصفر في الخريف.",
+   "rel": "plant (نبات) · tree (شجرة)"
+  },
+  {
+   "w": "seed",
+   "ipa": "/siːd/",
+   "pron": "سيد",
+   "pos": "noun",
+   "ar": "بذرة",
+   "ex": "She planted a seed in a small pot.",
+   "ex_ar": "زرعت بذرة في أصيص صغير.",
+   "use": "seed = البذرة اللي منها بيطلع النبات.",
+   "ex2": "These seeds need water every day.",
+   "ex2_ar": "البذور دي محتاجة مية كل يوم.",
+   "rel": "plant (نبات) · grow (ينمو)"
+  },
+  {
+   "w": "soil",
+   "ipa": "/sɔɪl/",
+   "pron": "سويل",
+   "pos": "noun",
+   "ar": "تربة",
+   "ex": "The soil here is good for vegetables.",
+   "ex_ar": "التربة هنا كويسة للخضار.",
+   "use": "soil = التربة اللي بينمو فيها الزرع.",
+   "ex2": "The soil is too dry for this plant.",
+   "ex2_ar": "التربة ناشفة أكتر من اللازم للنبات ده.",
+   "rel": "earth (تراب) · ground (أرض)"
+  },
+  {
+   "w": "sand",
+   "ipa": "/sænd/",
+   "pron": "ساند",
+   "pos": "noun",
+   "ar": "رمل",
+   "ex": "The children played in the sand all morning.",
+   "ex_ar": "الأطفال لعبوا في الرمل الصبح كله.",
+   "use": "sand غير معدودة. sandy = رملي.",
+   "ex2": "The beach has soft white sand.",
+   "ex2_ar": "الشط فيه رمل أبيض ناعم.",
+   "rel": "beach (شط) · desert (صحرا)"
+  },
+  {
+   "w": "shell",
+   "ipa": "/ʃel/",
+   "pron": "شيل",
+   "pos": "noun",
+   "ar": "قشرة / صدفة",
+   "ex": "We found a beautiful shell on the beach.",
+   "ex_ar": "لقينا صدفة جميلة على الشط.",
+   "use": "shell = صدفة أو قشرة بيضة أو قشرة فاكهة.",
+   "ex2": "The egg shell broke in my hand.",
+   "ex2_ar": "قشرة البيضة اتكسرت في إيدي.",
+   "rel": "cover (غطاء) · skin (قشرة)"
+  },
+  {
+   "w": "wing",
+   "ipa": "/wɪŋ/",
+   "pron": "وينج",
+   "pos": "noun",
+   "ar": "جناح",
+   "ex": "The bird hurt one wing and could not fly.",
+   "ex_ar": "العصفورة جرحت جناح ومقدرتش تطير.",
+   "use": "wing = جناح طير أو طيارة.",
+   "ex2": "The plane has two wings and a tail.",
+   "ex2_ar": "الطيارة ليها جناحين وذيل.",
+   "rel": "feather (ريشة) · fly (يطير)"
+  },
+  {
+   "w": "tail",
+   "ipa": "/teɪl/",
+   "pron": "تيل",
+   "pos": "noun",
+   "ar": "ذيل",
+   "ex": "The cat moved its tail slowly.",
+   "ex_ar": "القطة حرّكت ديلها بالراحة.",
+   "use": "tail = ذيل حيوان أو مؤخرة طيارة.",
+   "ex2": "The dog has a long tail.",
+   "ex2_ar": "الكلب ليه ديل طويل.",
+   "rel": "end (نهاية) · head (رأس)",
+   "ant": "head (رأس)"
+  },
+  {
+   "w": "fur",
+   "ipa": "/fɜːr/",
+   "pron": "فِر",
+   "pos": "noun",
+   "ar": "فرو",
+   "ex": "The cat has soft white fur.",
+   "ex_ar": "القطة ليها فرو أبيض ناعم.",
+   "use": "fur = فرو الحيوانات. غير معدودة.",
+   "ex2": "In winter the rabbit grows thick fur.",
+   "ex2_ar": "في الشتا الأرنب بينمو له فرو تخين.",
+   "rel": "hair (شعر) · wool (صوف)"
+  },
+  {
+   "w": "wool",
+   "ipa": "/wʊl/",
+   "pron": "وول",
+   "pos": "noun",
+   "ar": "صوف",
+   "ex": "This sweater is made of wool.",
+   "ex_ar": "البلوفر ده معمول من صوف.",
+   "use": "wool = صوف. woolen = صوفي.",
+   "ex2": "Wool keeps you warm in winter.",
+   "ex2_ar": "الصوف بيدفيك في الشتا.",
+   "rel": "cotton (قطن) · fur (فرو)"
+  },
+  {
+   "w": "mud",
+   "ipa": "/mʌd/",
+   "pron": "مَد",
+   "pos": "noun",
+   "ar": "طين",
+   "ex": "Our shoes were full of mud after the rain.",
+   "ex_ar": "جزمتنا كانت مليانة طين بعد المطر.",
+   "use": "mud = طين مبلول. muddy = مليان طين.",
+   "ex2": "The path was mud after the storm.",
+   "ex2_ar": "الدرب كان طين بعد العاصفة.",
+   "rel": "dirt (تراب) · soil (تربة)"
+  },
+  {
+   "w": "dust",
+   "ipa": "/dʌst/",
+   "pron": "دَست",
+   "pos": "noun",
+   "ar": "تراب ناعم / غبار",
+   "ex": "There was dust on every shelf.",
+   "ex_ar": "كان في تراب على كل رف.",
+   "use": "dust غير معدودة. dusty = مليان تراب.",
+   "ex2": "Clean the dust from the screen carefully.",
+   "ex2_ar": "نضّف التراب من الشاشة بالراحة.",
+   "rel": "dirt (تراب) · powder (بودرة)"
+  },
+  {
+   "w": "grain",
+   "ipa": "/ɡreɪn/",
+   "pron": "جرين",
+   "pos": "noun",
+   "ar": "حبة / حبوب",
+   "ex": "The farmer grows grain in that field.",
+   "ex_ar": "الفلاح بيزرع حبوب في الحقل ده.",
+   "use": "grain = حبة صغيرة أو حبوب الزرع. a grain of salt.",
+   "ex2": "Add a grain of salt to the water.",
+   "ex2_ar": "ضيف حبة ملح للمية.",
+   "rel": "seed (بذرة) · crop (محصول)"
+  },
+  {
+   "w": "powder",
+   "ipa": "/ˈpaʊdər/",
+   "pron": "باودَر",
+   "pos": "noun",
+   "ar": "بودرة / مسحوق",
+   "ex": "Mix the powder with warm water.",
+   "ex_ar": "اخلط البودرة بمية دافية.",
+   "use": "powder = مادة ناعمة زي الدقيق. powdered = بودرة (صفة).",
+   "ex2": "The medicine is a white powder.",
+   "ex2_ar": "الدوا بودرة بيضا.",
+   "rel": "dust (تراب) · flour (دقيق)"
+  },
+  {
+   "w": "liquid",
+   "ipa": "/ˈlɪkwɪd/",
+   "pron": "ليكوِد",
+   "pos": "noun / adjective",
+   "ar": "سائل",
+   "ex": "Water is a liquid, but ice is solid.",
+   "ex_ar": "المية سائل، لكن التلج صلب.",
+   "use": "liquid = سائل. solid = صلب. gas = غاز.",
+   "ex2": "Keep the liquid in a cool place.",
+   "ex2_ar": "خلي السائل في مكان بارد.",
+   "rel": "water (مية) · fluid (سائل)",
+   "ant": "solid (صلب)"
+  },
+  {
+   "w": "substance",
+   "ipa": "/ˈsʌbstəns/",
+   "pron": "سَبستَنس",
+   "pos": "noun",
+   "ar": "مادة",
+   "ex": "This substance is dangerous near fire.",
+   "ex_ar": "المادة دي خطيرة جنب النار.",
+   "use": "substance = مادة كيميائية أو مادية.",
+   "ex2": "The bottle contained a dark substance.",
+   "ex2_ar": "الزجاجة كان فيها مادة غامقة.",
+   "rel": "material (مادة) · chemical (مادة كيميائية)"
+  },
+  {
+   "w": "cotton",
+   "ipa": "/ˈkɑːtn/",
+   "pron": "كوتِن",
+   "pos": "noun",
+   "ar": "قطن",
+   "ex": "I prefer cotton shirts in summer.",
+   "ex_ar": "بفضّل قمصان القطن في الصيف.",
+   "use": "cotton = قطن. غير معدودة.",
+   "ex2": "Egypt grows a lot of cotton.",
+   "ex2_ar": "مصر بتزرع قطن كتير.",
+   "rel": "wool (صوف) · cloth (قماش)"
+  },
+  {
+   "w": "leather",
+   "ipa": "/ˈleðər/",
+   "pron": "ليذَر",
+   "pos": "noun",
+   "ar": "جلد",
+   "ex": "He bought a brown leather bag.",
+   "ex_ar": "اشترى شنطة جلد بني.",
+   "use": "leather = جلد طبيعي. غير معدودة.",
+   "ex2": "These leather shoes are very old.",
+   "ex2_ar": "الجزم الجلد دي قديمة جدًا.",
+   "rel": "skin (جلد) · material (مادة)"
+  },
+  {
+   "w": "iron",
+   "ipa": "/ˈaɪərn/",
+   "pron": "آيرن",
+   "pos": "noun",
+   "ar": "حديد",
+   "ex": "The gate is made of iron.",
+   "ex_ar": "البوابة معمولة من حديد.",
+   "use": "iron = حديد. كمان = مكواة الملابس.",
+   "ex2": "The old bridge has iron rails.",
+   "ex2_ar": "الكوبري القديم فيه قضبان حديد.",
+   "rel": "metal (معدن) · steel (فولاذ)"
+  },
+  {
+   "w": "surface",
+   "ipa": "/ˈsɜːrfɪs/",
+   "pron": "سِرفِس",
+   "pos": "noun",
+   "ar": "سطح",
+   "ex": "The surface of the lake was calm.",
+   "ex_ar": "سطح البحيرة كان هادي.",
+   "use": "surface = السطح الخارجي لحاجة.",
+   "ex2": "Do not put the cup on a wet surface.",
+   "ex2_ar": "ماتحطش الكوباية على سطح مبلول.",
+   "rel": "top (أعلى) · outside (خارج)",
+   "ant": "inside (جوّه)"
+  }
+ ],
+ "grammar": {
+  "title": "Countable and uncountable nouns with quantifiers",
+  "ar": "بعض الأسماء غير معدودة (uncountable) وما بتاخدش a ولا جمع: sand, wool, dust, mud, cotton, leather, water. معاها بنستخدم much / a little / a lot of: a little sand. والأسماء المعدودة بتاخد many / a few: a few leaves. ولما نحدد كمية بنستخدم وحدة: a grain of salt، a piece of leather، a drop of water، a sheet of paper.",
+  "examples": [
+   [
+    "There is a little sand on the floor.",
+    "في شوية رمل على الأرض."
+   ],
+   [
+    "We need a few leaves for the project.",
+    "محتاجين شوية ورق شجر للمشروع."
+   ],
+   [
+    "How much wool do you need?",
+    "محتاج قد إيه صوف؟"
+   ],
+   [
+    "How many bees are there in the garden?",
+    "في كام نحلة في الجنينة؟"
+   ],
+   [
+    "Add a grain of salt, not a lot.",
+    "ضيف حبة ملح، مش كتير."
+   ],
+   [
+    "I bought two pieces of leather.",
+    "اشتريت قطعتين جلد."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I need a sand for the garden.",
+    "I need some sand for the garden.",
+    "sand غير معدودة، مالهاش a."
+   ],
+   [
+    "How many wool do you want?",
+    "How much wool do you want?",
+    "غير المعدود بياخد how much."
+   ],
+   [
+    "She bought three cottons.",
+    "She bought three cotton shirts.",
+    "بنحدد بوحدة: pieces of cotton."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Your garden looks different. What did you do?",
+   "ar": "جنينتك شكلها اتغير. عملت إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I planted a few seeds in new soil.",
+   "ar": "زرعت شوية بذور في تربة جديدة."
+  },
+  {
+   "spk": "A",
+   "text": "How much water do they need?",
+   "ar": "محتاجين قد إيه مية؟"
+  },
+  {
+   "spk": "B",
+   "text": "A little every morning, not too much.",
+   "ar": "شوية كل صبح، مش كتير."
+  },
+  {
+   "spk": "A",
+   "text": "Did you use sand or mud?",
+   "ar": "استخدمت رمل ولا طين؟"
+  },
+  {
+   "spk": "B",
+   "text": "Some sand and a little mud from the field.",
+   "ar": "شوية رمل وشوية طين من الحقل."
+  },
+  {
+   "spk": "A",
+   "text": "And the bees? I saw many of them.",
+   "ar": "والنحل؟ شفت منه كتير."
+  },
+  {
+   "spk": "B",
+   "text": "They love the flowers, and their wings carry dust from plant to plant.",
+   "ar": "بيحبوا الورد، وأجنحتهم بتنقل التراب من نبات لنبات."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "There is ___ sand on the floor.",
+   "options": [
+    "a little",
+    "a few",
+    "many",
+    "a"
+   ],
+   "answer": 0,
+   "why": "sand غير معدودة → a little."
+  },
+  {
+   "type": "mcq",
+   "q": "How ___ wool do you need?",
+   "options": [
+    "much",
+    "many",
+    "few",
+    "a"
+   ],
+   "answer": 0,
+   "why": "غير معدود → how much."
+  },
+  {
+   "type": "mcq",
+   "q": "We need ___ leaves for the project.",
+   "options": [
+    "a few",
+    "a little",
+    "much",
+    "a"
+   ],
+   "answer": 0,
+   "why": "leaves معدودة → a few."
+  },
+  {
+   "type": "mcq",
+   "q": "Add a ___ of salt.",
+   "options": [
+    "grain",
+    "piece",
+    "sheet",
+    "drop"
+   ],
+   "answer": 0,
+   "why": "a grain of salt."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sand\" mean?",
+   "options": [
+    "رمل",
+    "نحلة",
+    "سائل",
+    "قشرة / صدفة"
+   ],
+   "answer": 0,
+   "why": "sand = رمل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fur\" mean?",
+   "options": [
+    "طين",
+    "بودرة / مسحوق",
+    "فرو",
+    "سطح"
+   ],
+   "answer": 2,
+   "why": "fur = فرو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soil\" mean?",
+   "options": [
+    "قطن",
+    "حبة / حبوب",
+    "فرو",
+    "تربة"
+   ],
+   "answer": 3,
+   "why": "soil = تربة"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ flew into the kitchen.",
+   "answers": [
+    "bee"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: bee"
+  },
+  {
+   "type": "fill",
+   "q": "A dry ___ fell on the table.",
+   "answers": [
+    "leaf"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: leaf"
+  },
+  {
+   "type": "fill",
+   "q": "She planted a ___ in a small pot.",
+   "answers": [
+    "seed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: seed"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ here is good for vegetables.",
+   "answers": [
+    "soil"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: soil"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the top layer of earth where plants grow\"?",
+   "options": [
+    "soil",
+    "dust",
+    "shell",
+    "wing"
+   ],
+   "answer": 0,
+   "why": "soil = تربة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"substance\" mean?",
+   "options": [
+    "تربة",
+    "صوف",
+    "حديد",
+    "مادة"
+   ],
+   "answer": 3,
+   "why": "substance = مادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grain\" mean?",
+   "options": [
+    "سائل",
+    "قطن",
+    "نحلة",
+    "حبة / حبوب"
+   ],
+   "answer": 3,
+   "why": "grain = حبة / حبوب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"leather\" mean?",
+   "options": [
+    "جلد",
+    "حبة / حبوب",
+    "تراب ناعم / غبار",
+    "سطح"
+   ],
+   "answer": 0,
+   "why": "leather = جلد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"surface\" mean?",
+   "options": [
+    "سطح",
+    "رمل",
+    "فرو",
+    "طين"
+   ],
+   "answer": 0,
+   "why": "surface = سطح"
+  }
+ ]
+}

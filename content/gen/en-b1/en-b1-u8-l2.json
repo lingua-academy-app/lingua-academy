@@ -1,0 +1,548 @@
+{
+ "id": "en-b1-u8-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 8,
+ "unit_title": "The natural world",
+ "order": 2,
+ "title": "Under threat: the environment and the passive",
+ "goal": "Talk about environmental problems with the passive voice, and describe causes and results.",
+ "explain_ar": "الدرس ده بيعلمك تحكي عن مشاكل البيئة بالمبني للمجهول: The river was polluted. / Plastic must be recycled. وكلمات البيئة: chemical (مادة كيميائية)، poison (سم)، poisonous (سام)، nuclear (نووي)، fuel (وقود)، coal (فحم)، heating (تدفئة)، hurricane (إعصار)، earthquake (زلزال)، environmental (بيئي)، global (عالمي)، resource (مورد)، powerful (قوي)، explode (ينفجر)، explosion (انفجار)، bomb (قنبلة)، weapon (سلاح)، victim (ضحية)، protest (احتجاج)، illegal (غير قانوني).",
+ "vocab": [
+  {
+   "w": "chemical",
+   "ipa": "/ˈkemɪkl/",
+   "pron": "كيميكَل",
+   "pos": "noun / adjective",
+   "ar": "مادة كيميائية / كيميائي",
+   "ex": "The factory put chemicals into the river.",
+   "ex_ar": "المصنع رمى مواد كيميائية في النهر.",
+   "use": "chemical = مادة كيميائية. chemistry = الكيمياء.",
+   "ex2": "Read the chemical information on the bottle.",
+   "ex2_ar": "اقرا المعلومات الكيميائية على الزجاجة.",
+   "rel": "substance (مادة) · poison (سم)"
+  },
+  {
+   "w": "poison",
+   "ipa": "/ˈpɔɪzn/",
+   "pron": "بويزِن",
+   "pos": "noun / verb",
+   "ar": "سم / يسمم",
+   "ex": "Some plants contain poison.",
+   "ex_ar": "فيه نباتات فيها سم.",
+   "use": "poison = سم. poisoned = مسمم. poisonous = سام.",
+   "ex2": "The water was poisoned by waste.",
+   "ex2_ar": "المية اتسممت من المخلفات.",
+   "rel": "chemical (مادة كيميائية) · dangerous (خطير)"
+  },
+  {
+   "w": "poisonous",
+   "ipa": "/ˈpɔɪzənəs/",
+   "pron": "بويزَنَس",
+   "pos": "adjective",
+   "ar": "سام",
+   "ex": "That snake is poisonous, so stay back.",
+   "ex_ar": "التعبان ده سام، فابعد.",
+   "use": "poisonous = سام، بيأذي لو لمسته أو أكلته.",
+   "ex2": "Do not eat those poisonous plants.",
+   "ex2_ar": "ماتكلش النباتات السامة دي.",
+   "rel": "dangerous (خطير) · deadly (قاتل)",
+   "ant": "safe (آمن)"
+  },
+  {
+   "w": "nuclear",
+   "ipa": "/ˈnuːkliər/",
+   "pron": "نوكليَر",
+   "pos": "adjective",
+   "ar": "نووي",
+   "ex": "The country built a nuclear power station.",
+   "ex_ar": "البلد بنى محطة طاقة نووية.",
+   "use": "nuclear = متعلق بالطاقة النووية. nuclear energy.",
+   "ex2": "Many people are against nuclear power.",
+   "ex2_ar": "ناس كتير ضد الطاقة النووية.",
+   "rel": "energy (طاقة) · power (طاقة)"
+  },
+  {
+   "w": "fuel",
+   "ipa": "/ˈfjuːəl/",
+   "pron": "فيوَل",
+   "pos": "noun",
+   "ar": "وقود",
+   "ex": "The price of fuel went up again.",
+   "ex_ar": "سعر الوقود زاد تاني.",
+   "use": "fuel = وقود للعربيات أو الطيارات.",
+   "ex2": "We need fuel before the long drive.",
+   "ex2_ar": "محتاجين وقود قبل المشوار الطويل.",
+   "rel": "petrol (بنزين) · energy (طاقة)"
+  },
+  {
+   "w": "coal",
+   "ipa": "/koʊl/",
+   "pron": "كول",
+   "pos": "noun",
+   "ar": "فحم",
+   "ex": "Old trains used coal for power.",
+   "ex_ar": "القطرات القديمة كانت بتستخدم الفحم للطاقة.",
+   "use": "coal = فحم. غير معدودة.",
+   "ex2": "Coal is bad for the environment.",
+   "ex2_ar": "الفحم وحش للبيئة.",
+   "rel": "fuel (وقود) · wood (خشب)"
+  },
+  {
+   "w": "heating",
+   "ipa": "/ˈhiːtɪŋ/",
+   "pron": "هيتِنج",
+   "pos": "noun",
+   "ar": "تدفئة",
+   "ex": "The heating is too high in this room.",
+   "ex_ar": "التدفئة عالية أوي في الأوضة دي.",
+   "use": "heating = نظام التدفئة في البيت. turn on the heating.",
+   "ex2": "We turned the heating off in April.",
+   "ex2_ar": "قفلنا التدفئة في أبريل.",
+   "rel": "heat (حرارة) · cooling (تبريد)",
+   "ant": "cooling (تبريد)"
+  },
+  {
+   "w": "hurricane",
+   "ipa": "/ˈhɜːrəkeɪn/",
+   "pron": "هَريكين",
+   "pos": "noun",
+   "ar": "إعصار",
+   "ex": "The hurricane destroyed hundreds of houses.",
+   "ex_ar": "الإعصار دمّر مئات البيوت.",
+   "use": "hurricane = إعصار قوي في المحيط الأطلنطي.",
+   "ex2": "A hurricane is coming towards the coast.",
+   "ex2_ar": "إعصار جاي ناحية الساحل.",
+   "rel": "storm (عاصفة) · wind (ريح)"
+  },
+  {
+   "w": "earthquake",
+   "ipa": "/ˈɜːrθkweɪk/",
+   "pron": "إرثكويك",
+   "pos": "noun",
+   "ar": "زلزال",
+   "ex": "The earthquake lasted only twenty seconds.",
+   "ex_ar": "الزلزال استمر عشرين ثانية بس.",
+   "use": "earthquake = زلزال. earth = الأرض، quake = اهتزاز.",
+   "ex2": "Many buildings fell in the earthquake.",
+   "ex2_ar": "مباني كتير وقعت في الزلزال.",
+   "rel": "disaster (كارثة) · shake (يهتز)"
+  },
+  {
+   "w": "environmental",
+   "ipa": "/ɪnˌvaɪrənˈmentl/",
+   "pron": "إنڤايرنمِنتَل",
+   "pos": "adjective",
+   "ar": "بيئي",
+   "ex": "Environmental problems need global action.",
+   "ex_ar": "المشاكل البيئية محتاجة تحرك عالمي.",
+   "use": "environmental = متعلق بالبيئة. environment = البيئة.",
+   "ex2": "They started an environmental campaign.",
+   "ex2_ar": "بدأوا حملة بيئية.",
+   "rel": "green (أخضر بيئي) · ecological (بيئي)"
+  },
+  {
+   "w": "global",
+   "ipa": "/ˈɡloʊbl/",
+   "pron": "جلوبَل",
+   "pos": "adjective",
+   "ar": "عالمي",
+   "ex": "Global temperatures are rising.",
+   "ex_ar": "درجات الحرارة العالمية بتزيد.",
+   "use": "global = عالمي. globe = الكرة الأرضية.",
+   "ex2": "This is a global problem, not a local one.",
+   "ex2_ar": "دي مشكلة عالمية، مش محلية.",
+   "rel": "worldwide (عالمي) · international (دولي)",
+   "ant": "local (محلي)"
+  },
+  {
+   "w": "resource",
+   "ipa": "/ˈriːsɔːrs/",
+   "pron": "ريسورس",
+   "pos": "noun",
+   "ar": "مورد",
+   "ex": "Water is our most important resource.",
+   "ex_ar": "المية أهم مورد عندنا.",
+   "use": "resource = مورد طبيعي أو مصدر فايدة.",
+   "ex2": "The country has few natural resources.",
+   "ex2_ar": "البلد عنده موارد طبيعية قليلة.",
+   "rel": "material (مادة) · supply (إمداد)"
+  },
+  {
+   "w": "powerful",
+   "ipa": "/ˈpaʊərfl/",
+   "pron": "باودَرفَل",
+   "pos": "adjective",
+   "ar": "قوي / ذو نفوذ",
+   "ex": "The wind was powerful last night.",
+   "ex_ar": "الريح كانت قوية امبارح بالليل.",
+   "use": "powerful = قوي فيزيائيًا أو في النفوذ. power الاسم.",
+   "ex2": "A powerful storm hit the coast.",
+   "ex2_ar": "عاصفة قوية ضربت الساحل.",
+   "rel": "strong (قوي) · mighty (عظيم)",
+   "ant": "weak (ضعيف)"
+  },
+  {
+   "w": "explode",
+   "ipa": "/ɪkˈsploʊd/",
+   "pron": "إكسبلود",
+   "pos": "verb",
+   "ar": "ينفجر",
+   "ex": "The old battery exploded in the heat.",
+   "ex_ar": "البطارية القديمة انفجرت من الحرارة.",
+   "use": "explode = ينفجر. explosion الاسم.",
+   "ex2": "The gas exploded after the accident.",
+   "ex2_ar": "الغاز انفجر بعد الحادثة.",
+   "rel": "blow up (ينفجر) · burst (ينفجر)"
+  },
+  {
+   "w": "explosion",
+   "ipa": "/ɪkˈsploʊʒn/",
+   "pron": "إكسبلوجِن",
+   "pos": "noun",
+   "ar": "انفجار",
+   "ex": "The explosion was heard across the city.",
+   "ex_ar": "الانفجار اتسمع في المدينة كلها.",
+   "use": "explosion = انفجار. explode الفعل.",
+   "ex2": "There was an explosion near the port.",
+   "ex2_ar": "كان في انفجار جنب المينا.",
+   "rel": "blast (انفجار) · bang (دوي)"
+  },
+  {
+   "w": "bomb",
+   "ipa": "/bɑːm/",
+   "pron": "بوم",
+   "pos": "noun",
+   "ar": "قنبلة",
+   "ex": "The police found an old bomb in the field.",
+   "ex_ar": "الشرطة لقت قنبلة قديمة في الحقل.",
+   "use": "bomb = قنبلة. bombing = تفجير.",
+   "ex2": "The bomb was not dangerous.",
+   "ex2_ar": "القنبلة ماكانتش خطيرة.",
+   "rel": "weapon (سلاح) · explosion (انفجار)"
+  },
+  {
+   "w": "weapon",
+   "ipa": "/ˈwepən/",
+   "pron": "ويبِن",
+   "pos": "noun",
+   "ar": "سلاح",
+   "ex": "The police took the weapon away.",
+   "ex_ar": "الشرطة شالت السلاح.",
+   "use": "weapon = سلاح بمعناه العام، وأسلحة زي السكينة.",
+   "ex2": "A knife can be a dangerous weapon.",
+   "ex2_ar": "السكينة ممكن تكون سلاح خطير.",
+   "rel": "gun (مسدس) · knife (سكينة)"
+  },
+  {
+   "w": "victim",
+   "ipa": "/ˈvɪktɪm/",
+   "pron": "ڤيكتِم",
+   "pos": "noun",
+   "ar": "ضحية",
+   "ex": "The victims of the storm need help.",
+   "ex_ar": "ضحايا العاصفة محتاجين مساعدة.",
+   "use": "victim = ضحية جريمة أو كارثة.",
+   "ex2": "He was a victim of the flood.",
+   "ex2_ar": "كان ضحية الفيضان.",
+   "rel": "sufferer (متضرر) · survivor (ناجي)"
+  },
+  {
+   "w": "protest",
+   "ipa": "/ˈproʊtest/",
+   "pron": "بروتِست",
+   "pos": "noun / verb",
+   "ar": "احتجاج / يحتج",
+   "ex": "They held a protest against the new road.",
+   "ex_ar": "عملوا احتجاج ضد الطريق الجديد.",
+   "use": "protest against something. كفعل النطق /prəˈtest/.",
+   "ex2": "Hundreds of people protested outside the factory.",
+   "ex2_ar": "مئات الناس احتجوا بره المصنع.",
+   "rel": "object (يعترض) · complain (يشكي)",
+   "ant": "support (يدعم)"
+  },
+  {
+   "w": "illegal",
+   "ipa": "/ɪˈliːɡl/",
+   "pron": "إليجَل",
+   "pos": "adjective",
+   "ar": "غير قانوني",
+   "ex": "It is illegal to throw waste in the river.",
+   "ex_ar": "غير قانوني ترمي مخلفات في النهر.",
+   "use": "illegal = غير قانوني. عكسها legal.",
+   "ex2": "The factory did something illegal.",
+   "ex2_ar": "المصنع عمل حاجة غير قانونية.",
+   "rel": "against the law (ضد القانون) · banned (محظور)",
+   "ant": "legal (قانوني)"
+  }
+ ],
+ "grammar": {
+  "title": "The passive voice: present and past",
+  "ar": "المبني للمجهول بنستخدمه لما المهم الحاجة اللي حصلت مش اللي عملها: The river was polluted by the factory. التكوين: be + التصريف التالت. مضارع: is/are + done. ماضي: was/were + done. ولو عايزين نقول مين عملها بنستخدم by. وكمان مع الأفعال الناقصة: must be stopped، can be recycled.",
+  "examples": [
+   [
+    "The river was polluted by the factory.",
+    "النهر اتلوّث من المصنع."
+   ],
+   [
+    "Waste is thrown into the sea every day.",
+    "المخلفات بترمى في البحر كل يوم."
+   ],
+   [
+    "The forest was destroyed by fire.",
+    "الغابة اتدمرت بالنار."
+   ],
+   [
+    "Plastic must be recycled.",
+    "البلاستيك لازم يتعاد تدويره."
+   ],
+   [
+    "The new law was announced last week.",
+    "القانون الجديد اتعلن الأسبوع اللي فات."
+   ],
+   [
+    "Millions of trees are cut down every year.",
+    "ملايين الشجر بيتقطع كل سنة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The river was pollute by the factory.",
+    "The river was polluted by the factory.",
+    "المجهول: be + التصريف التالت."
+   ],
+   [
+    "The trees was cut down.",
+    "The trees were cut down.",
+    "جمع → were."
+   ],
+   [
+    "It must stopped.",
+    "It must be stopped.",
+    "مع must بنحط be."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you hear about the factory near the river?",
+   "ar": "سمعت عن المصنع اللي جنب النهر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The water was polluted by chemicals for months.",
+   "ar": "أيوه. المية اتلوّثت بمواد كيميائية لشهور."
+  },
+  {
+   "spk": "A",
+   "text": "Is anything being done?",
+   "ar": "في حاجة بتتعمل؟"
+  },
+  {
+   "spk": "B",
+   "text": "A protest was organised last Friday, and the factory must be closed.",
+   "ar": "احتجاج اتنظم الجمعة اللي فاتت، ولازم المصنع يتقفل."
+  },
+  {
+   "spk": "A",
+   "text": "Are the fish safe to eat?",
+   "ar": "السمك آمن للأكل؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, some of them are poisonous now. It is a global problem, not only ours.",
+   "ar": "لأ، بعضه بقى سام. دي مشكلة عالمية، مش بتاعتنا بس."
+  },
+  {
+   "spk": "A",
+   "text": "What can people do?",
+   "ar": "الناس تقدر تعمل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Waste must be reduced, and fuel and coal must be replaced by cleaner energy.",
+   "ar": "المخلفات لازم تقل، والوقود والفحم لازم يتبدلوا بطاقة أنضف."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The river ___ polluted by the factory.",
+   "options": [
+    "was",
+    "were",
+    "is being",
+    "did"
+   ],
+   "answer": 0,
+   "why": "ماضي مجهول: was + التصريف التالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Millions of trees ___ cut down every year.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "answer": 0,
+   "why": "جمع + مضارع مجهول: are."
+  },
+  {
+   "type": "mcq",
+   "q": "Plastic must ___ recycled.",
+   "options": [
+    "be",
+    "is",
+    "was",
+    "been"
+   ],
+   "answer": 0,
+   "why": "مع must بنحط be."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person hurt by an event or crime\"?",
+   "options": [
+    "victim",
+    "weapon",
+    "protest",
+    "resource"
+   ],
+   "answer": 0,
+   "why": "victim = ضحية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"earthquake\" mean?",
+   "options": [
+    "زلزال",
+    "تدفئة",
+    "غير قانوني",
+    "وقود"
+   ],
+   "answer": 0,
+   "why": "earthquake = زلزال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"protest\" mean?",
+   "options": [
+    "غير قانوني",
+    "ضحية",
+    "احتجاج / يحتج",
+    "إعصار"
+   ],
+   "answer": 2,
+   "why": "protest = احتجاج / يحتج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nuclear\" mean?",
+   "options": [
+    "ضحية",
+    "تدفئة",
+    "نووي",
+    "سام"
+   ],
+   "answer": 2,
+   "why": "nuclear = نووي"
+  },
+  {
+   "type": "fill",
+   "q": "The factory put ___ into the river.",
+   "answers": [
+    "chemicals"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: chemicals"
+  },
+  {
+   "type": "fill",
+   "q": "Some plants contain ___.",
+   "answers": [
+    "poison"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: poison"
+  },
+  {
+   "type": "fill",
+   "q": "That snake is ___, so stay back.",
+   "answers": [
+    "poisonous"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: poisonous"
+  },
+  {
+   "type": "fill",
+   "q": "The country built a ___ power station.",
+   "answers": [
+    "nuclear"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: nuclear"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"against the law\"?",
+   "options": [
+    "illegal",
+    "global",
+    "powerful",
+    "environmental"
+   ],
+   "answer": 0,
+   "why": "illegal = غير قانوني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"explode\" mean?",
+   "options": [
+    "بيئي",
+    "مورد",
+    "ينفجر",
+    "مادة كيميائية / كيميائي"
+   ],
+   "answer": 2,
+   "why": "explode = ينفجر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"powerful\" mean?",
+   "options": [
+    "ينفجر",
+    "قوي / ذو نفوذ",
+    "مورد",
+    "نووي"
+   ],
+   "answer": 1,
+   "why": "powerful = قوي / ذو نفوذ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fuel\" mean?",
+   "options": [
+    "بيئي",
+    "سلاح",
+    "وقود",
+    "سام"
+   ],
+   "answer": 2,
+   "why": "fuel = وقود"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"global\" mean?",
+   "options": [
+    "قنبلة",
+    "مورد",
+    "عالمي",
+    "زلزال"
+   ],
+   "answer": 2,
+   "why": "global = عالمي"
+  }
+ ]
+}
