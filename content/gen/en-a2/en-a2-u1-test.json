@@ -10,18 +10,18 @@
  "explain_ar": "ده اختبار الوحدة الأولى. بيراجع تلات حاجات: (1) الفرق بين المضارع البسيط للعادة والمضارع المستمر للحاجة اللي بتحصل دلوقتي أو المؤقتة، (2) مكان كلمات التكرار في الجملة قبل الفعل الأساسي وبعد فعل be، (3) كلمات الوحدة زي habit و commute و keen on و oversleep و flexible. اقرا السؤال للآخر وخد بالك من الفاعل (he/she/it بياخد s في البسيط) ومن الكلمات الدالة زي now و usually و at the moment و these days. لو غلطت في سؤال، ارجع للدرس بتاعه قبل ما تكمل.",
  "vocab": [
   {
-   "w": "once in a while",
-   "ipa": "/wʌns ɪn ə waɪl/",
-   "ar": "من وقت للتاني",
-   "pron": "وَنس إن أ وايل",
-   "pos": "adverb phrase",
-   "ex": "We meet once in a while, maybe every two months.",
-   "ex_ar": "بنتقابل من وقت للتاني، يمكن كل شهرين.",
-   "rel": "from time to time (مرادف) · all the time (عكس)",
-   "use": "بتيجي في آخر الجملة.",
-   "ant": "always",
-   "ex2": "Once in a while we eat out.",
-   "ex2_ar": "من وقت للتاني بنتاكل برة."
+   "w": "move",
+   "ipa": "/muːv/",
+   "pron": "مُوف",
+   "pos": "verb",
+   "ar": "يتحرك / ينقل",
+   "ex": "I move my desk near the window in summer.",
+   "ex_ar": "بنقل مكتبي جنب الشباك في الصيف.",
+   "use": "move = يتحرك أو ينتقل. move house = ينقل بيت.",
+   "ex2": "We moved to a new flat last year.",
+   "ex2_ar": "انتقلنا لشقة جديدة السنة اللي فاتت.",
+   "rel": "go (يمشي)",
+   "ant": "stay (يفضل)"
   },
   {
    "w": "improve",
@@ -36,6 +36,34 @@
    "ant": "worsen",
    "ex2": "My listening improved after a month of practice.",
    "ex2_ar": "الاستماع عندي اتحسن بعد شهر تدريب."
+  },
+  {
+   "w": "quickly",
+   "ipa": "/ˈkwɪkli/",
+   "pron": "كْوِيكلي",
+   "pos": "adverb",
+   "ar": "بسرعة",
+   "ex": "He quickly finished his tea.",
+   "ex_ar": "هو خلّص شايه بسرعة.",
+   "use": "quickly = بسرعة (ظرف). quick = سريع (صفة).",
+   "ex2": "Please answer quickly.",
+   "ex2_ar": "رد بسرعة لو سمحت.",
+   "rel": "fast (بسرعة)",
+   "ant": "slowly (ببطء)"
+  },
+  {
+   "w": "while",
+   "ipa": "/waɪl/",
+   "pron": "وايل",
+   "pos": "conjunction / noun",
+   "ar": "بينما / في الوقت اللي",
+   "ex": "I listen to English while I walk.",
+   "ex_ar": "بسمع إنجليزي بينما بمشي.",
+   "use": "while + جملة كاملة. for a while = لمدة قصيرة.",
+   "ex2": "She cooked while he cleaned.",
+   "ex2_ar": "هي طبخت وهو نظّف.",
+   "rel": "during (خلال)",
+   "ant": null
   },
   {
    "w": "habit",
@@ -64,58 +92,32 @@
    "ex2_ar": "محتاج أرتب ورقي قبل الحد."
   },
   {
-   "w": "keen on",
-   "ipa": "/kiːn ɒn/",
-   "ar": "متحمس لـ / بيحب حاجة",
-   "pron": "كين أون",
-   "pos": "adjective phrase",
-   "ex": "She's keen on learning Japanese.",
-   "ex_ar": "هي متحمسة تتعلم ياباني.",
-   "rel": "interested in (مرادف) · bored by (عكس)",
-   "use": "keen on + اسم أو فعل بـ ing.",
-   "ex2": "She is keen on learning Japanese.",
-   "ex2_ar": "هي متحمسة لتعلم الياباني."
+   "w": "loudly",
+   "ipa": "/ˈlaʊdli/",
+   "pron": "لاودلي",
+   "pos": "adverb",
+   "ar": "بصوت عالي",
+   "ex": "The music was playing loudly.",
+   "ex_ar": "الموسيقى كانت شغالة بصوت عالي.",
+   "use": "loudly = بصوت عالي. loud = عالي (صفة).",
+   "ex2": "Don't talk loudly in the library.",
+   "ex2_ar": "متتكلمش بصوت عالي في المكتبة.",
+   "rel": "noisily (بضوضاء)",
+   "ant": "quietly (بهدوء)"
   },
   {
-   "w": "flexible",
-   "ipa": "/ˈfleksəbl/",
-   "ar": "مرن",
-   "pron": "فليكسِبل",
-   "pos": "adjective",
-   "ex": "My schedule is flexible, so I can study at night.",
-   "ex_ar": "مواعيدي مرنة، فأقدر أذاكر بالليل.",
-   "rel": "fixed (عكس) · adaptable (مرادف)",
-   "use": "بتقال عن الوقت أو الشخص.",
-   "ant": "fixed",
-   "ex2": "My new job has flexible hours.",
-   "ex2_ar": "شغلي الجديد ساعاته مرنة."
-  },
-  {
-   "w": "commute",
-   "ipa": "/kəˈmjuːt/",
-   "ar": "يتنقل بين البيت والشغل",
-   "pron": "كَميوت",
-   "pos": "verb / noun",
-   "ex": "My commute takes forty minutes by metro.",
-   "ex_ar": "مشواري للشغل بياخد أربعين دقيقة بالمترو.",
-   "rel": "travel (أعم) · work from home (عكس)",
-   "use": "اسم وفعل. مابنقولش commute to home.",
-   "ant": "stay home",
-   "ex2": "She commutes to work by metro every day.",
-   "ex2_ar": "هي بتتنقل للشغل بالمترو كل يوم."
-  },
-  {
-   "w": "oversleep",
-   "ipa": "/ˌəʊvəˈsliːp/",
-   "ar": "ينام زيادة ويتأخر",
-   "pron": "أوفَ سليب",
-   "pos": "verb",
-   "ex": "I overslept and arrived late for the meeting.",
-   "ex_ar": "نمت زيادة ووصلت متأخر للاجتماع.",
-   "rel": "sleep in (مرادف قريب) · wake up early (عكس)",
-   "use": "الماضي overslept، ومابتاخدش مفعول.",
-   "ex2": "I overslept and missed the bus.",
-   "ex2_ar": "نمت زيادة وفوّتت الأتوبيس."
+   "w": "yet",
+   "ipa": "/jet/",
+   "pron": "يِت",
+   "pos": "adverb",
+   "ar": "لسه (في النفي والسؤال)",
+   "ex": "I haven't finished yet.",
+   "ex_ar": "لسه مخلصتش.",
+   "use": "yet في النفي = لسه. في السؤال = خلاص؟ في الإيجابي = لسه فاضل.",
+   "ex2": "Has the bus arrived yet?",
+   "ex2_ar": "الباص وصل خلاص؟",
+   "rel": "still (لسه)",
+   "ant": "already (خلاص)"
   }
  ],
  "grammar": {
@@ -271,59 +273,6 @@
    "why": "want من أفعال الحالة: I want a coffee now."
   },
   {
-   "type": "fill",
-   "q": "I ___ (stay) with a friend until I find a flat.",
-   "answers": [
-    "am staying",
-    "'m staying"
-   ],
-   "why": "مؤقت = is/am + ing."
-  },
-  {
-   "type": "fill",
-   "q": "She ___ (hardly ever / eat) meat.",
-   "answers": [
-    "hardly ever eats"
-   ],
-   "why": "hardly ever قبل الفعل، والفعل بياخد s مع she."
-  },
-  {
-   "type": "order",
-   "words": [
-    "usually",
-    "I",
-    "at",
-    "home",
-    "am",
-    "Friday",
-    "on"
-   ],
-   "answer": "I am usually at home on Friday",
-   "why": "usually بعد am، والتعبير الزمني في الآخر."
-  },
-  {
-   "type": "order",
-   "words": [
-    "often",
-    "does",
-    "How",
-    "she",
-    "exercise"
-   ],
-   "answer": "How often does she exercise",
-   "why": "How often + does + فاعل + فعل في المصدر."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "بشتغل في كافيه دلوقتي، وبذاكر إنجليزي كل يوم.",
-   "answers": [
-    "I'm working in a café at the moment, and I study English every day.",
-    "I am working in a café at the moment, and I study English every day"
-   ],
-   "why": "المستمر للمؤقت والبسيط للعادة."
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
    "prompt": "He hardly ever commutes by car because he is keen on cycling.",
@@ -358,15 +307,6 @@
    "why": "days جمع معدود = fewer."
   },
   {
-   "type": "fill",
-   "q": "Don't call at seven; I ___ (have) dinner then.",
-   "answers": [
-    "am having",
-    "'m having"
-   ],
-   "why": "ترتيب في وقت محدد = مستمر."
-  },
-  {
    "type": "mcq",
    "q": "Which is the best answer to: How often do you see your cousins?",
    "options": [
@@ -377,6 +317,66 @@
    ],
    "answer": 1,
    "why": "السؤال عن التكرار، والرد لازم يقول كام مرة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quickly\" mean?",
+   "options": [
+    "لسه (في النفي والسؤال)",
+    "يتحسن / يطوّر",
+    "بسرعة",
+    "بينما / في الوقت اللي"
+   ],
+   "answer": 2,
+   "why": "quickly = بسرعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loudly\" mean?",
+   "options": [
+    "عادة",
+    "يتحرك / ينقل",
+    "بصوت عالي",
+    "لسه (في النفي والسؤال)"
+   ],
+   "answer": 2,
+   "why": "loudly = بصوت عالي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"move\" mean?",
+   "options": [
+    "لسه (في النفي والسؤال)",
+    "عادة",
+    "يتحرك / ينقل",
+    "بسرعة"
+   ],
+   "answer": 2,
+   "why": "move = يتحرك / ينقل"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ my desk near the window in summer.",
+   "answers": [
+    "move"
+   ],
+   "why": "الكلمة المناسبة هنا: move"
+  },
+  {
+   "type": "fill",
+   "q": "Checking your phone at night is a bad ___.",
+   "answers": [
+    "habit"
+   ],
+   "why": "الكلمة المناسبة هنا: habit"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ out the problem with my bank.",
+   "answers": [
+    "sorted"
+   ],
+   "why": "الكلمة المناسبة هنا: sorted"
   }
  ],
  "quiz": [
@@ -405,31 +405,6 @@
    "why": "Look! بتدل على لحظة حدوث = is coming."
   },
   {
-   "type": "order",
-   "words": [
-    "weekdays",
-    "on",
-    "work",
-    "I",
-    "always"
-   ],
-   "answer": "I always work on weekdays",
-   "why": "always قبل الفعل، on weekdays في الآخر."
-  },
-  {
-   "type": "order",
-   "words": [
-    "out",
-    "need",
-    "to",
-    "I",
-    "sort",
-    "this"
-   ],
-   "answer": "I need to sort this out",
-   "why": "sort out فعل مركب في آخره out."
-  },
-  {
    "type": "mcq",
    "q": "ما معنى: once in a while",
    "options": [
@@ -440,6 +415,30 @@
    ],
    "answer": 1,
    "why": "once in a while = من وقت للتاني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"move\" mean?",
+   "options": [
+    "بصوت عالي",
+    "عادة",
+    "يتحسن / يطوّر",
+    "يتحرك / ينقل"
+   ],
+   "answer": 3,
+   "why": "move = يتحرك / ينقل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"habit\" mean?",
+   "options": [
+    "عادة",
+    "لسه (في النفي والسؤال)",
+    "بصوت عالي",
+    "يتحسن / يطوّر"
+   ],
+   "answer": 0,
+   "why": "habit = عادة"
   }
  ]
 }

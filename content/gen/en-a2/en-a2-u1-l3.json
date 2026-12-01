@@ -64,6 +64,34 @@
    "ex2_ar": "بقضي وقت مع عيلتي كل مساء."
   },
   {
+   "w": "wait",
+   "ipa": "/weɪt/",
+   "pron": "وِيت",
+   "pos": "verb",
+   "ar": "يستنى",
+   "ex": "I wait for the bus at seven.",
+   "ex_ar": "بستنى الباص الساعة سبعة.",
+   "use": "wait for + حد/حاجة. wait to + فعل.",
+   "ex2": "We waited ten minutes for a taxi.",
+   "ex2_ar": "استنينا عشر دقايق تاكسي.",
+   "rel": "stay (يفضل)",
+   "ant": "leave (يمشي)"
+  },
+  {
+   "w": "stay",
+   "ipa": "/steɪ/",
+   "pron": "سْتِيه",
+   "pos": "verb",
+   "ar": "يفضل / يقعد",
+   "ex": "I stay at home on Friday mornings.",
+   "ex_ar": "بقعد في البيت صباح الجمعة.",
+   "use": "stay = يفضل في مكان أو حالة. stay up = يسهر.",
+   "ex2": "She stayed late at the office.",
+   "ex2_ar": "هي فضلت متأخر في المكتب.",
+   "rel": "remain (يفضل)",
+   "ant": "leave (يمشي)"
+  },
+  {
    "w": "stress",
    "ipa": "/stres/",
    "ar": "ضغط / توتر",
@@ -145,98 +173,74 @@
    "ex2_ar": "بكتب كل اجتماع في المفكرة."
   },
   {
-   "w": "in a row",
-   "ipa": "/ɪn ə rəʊ/",
-   "ar": "على التوالي / ورا بعض",
-   "pron": "إن أ رو",
-   "pos": "phrase",
-   "ex": "I studied for ten days in a row.",
-   "ex_ar": "ذاكرت عشرة أيام على التوالي.",
-   "rel": "one after another (مرادف) · with breaks (عكس)",
-   "use": "بتقال بعد الرقم والمدة: three days in a row.",
-   "ex2": "He won three games in a row.",
-   "ex2_ar": "هو كسب تلات ماتشات على التوالي."
+   "w": "slowly",
+   "ipa": "/ˈsloʊli/",
+   "pron": "سْلُولي",
+   "pos": "adverb",
+   "ar": "ببطء",
+   "ex": "Please speak slowly.",
+   "ex_ar": "اتكلم ببطء لو سمحت.",
+   "use": "slowly = ببطء (ظرف). slow = بطيء (صفة).",
+   "ex2": "He slowly opened the door.",
+   "ex2_ar": "هو فتح الباب ببطء.",
+   "rel": "quietly (بهدوء)",
+   "ant": "quickly (بسرعة)"
   },
   {
-   "w": "leisure",
-   "ipa": "/ˈleʒə/",
-   "ar": "وقت الفراغ / ترفيه",
-   "pron": "ليجَه",
-   "pos": "noun",
-   "ex": "We don't have much leisure time during exams.",
-   "ex_ar": "ماعندناش وقت فراغ كتير أيام الامتحانات.",
-   "rel": "free time (مرادف) · work (عكس)",
-   "use": "leisure time / leisure activities. أكتر رسمية من free time.",
-   "ex2": "He paints in his leisure time.",
-   "ex2_ar": "هو بيرسم في وقت فراغه."
+   "w": "carefully",
+   "ipa": "/ˈkerfəli/",
+   "pron": "كيرفُلي",
+   "pos": "adverb",
+   "ar": "بحذر / باهتمام",
+   "ex": "Read the question carefully.",
+   "ex_ar": "اقرا السؤال باهتمام.",
+   "use": "carefully = بتركيز وحذر. careful = حذر (صفة).",
+   "ex2": "She drives carefully at night.",
+   "ex2_ar": "هي بتسوق بحذر بالليل.",
+   "rel": "with care (باهتمام)",
+   "ant": "carelessly (بلا مبالاة)"
   },
   {
-   "w": "flexible",
-   "ipa": "/ˈfleksəbl/",
-   "ar": "مرن",
-   "pron": "فليكسِبل",
-   "pos": "adjective",
-   "ex": "My working hours are flexible, so I can study in the morning.",
-   "ex_ar": "مواعيد شغلي مرنة، فأقدر أذاكر الصبح.",
-   "rel": "fixed (عكس) · adaptable (مرادف)",
-   "use": "بتقال عن الوقت أو الشخص اللي بيقدر يتأقلم.",
-   "ant": "fixed",
-   "ex2": "My new job has flexible hours.",
-   "ex2_ar": "شغلي الجديد ساعاته مرنة."
+   "w": "loudly",
+   "ipa": "/ˈlaʊdli/",
+   "pron": "لاودلي",
+   "pos": "adverb",
+   "ar": "بصوت عالي",
+   "ex": "The music was playing loudly.",
+   "ex_ar": "الموسيقى كانت شغالة بصوت عالي.",
+   "use": "loudly = بصوت عالي. loud = عالي (صفة).",
+   "ex2": "Don't talk loudly in the library.",
+   "ex2_ar": "متتكلمش بصوت عالي في المكتبة.",
+   "rel": "noisily (بضوضاء)",
+   "ant": "quietly (بهدوء)"
   },
   {
-   "w": "on weekdays",
-   "ipa": "/ɒn ˈwiːkdeɪz/",
-   "ar": "في أيام الأسبوع",
-   "pron": "أون ويكديز",
-   "pos": "phrase",
-   "ex": "On weekdays I'm usually at the office.",
-   "ex_ar": "في أيام الأسبوع عادةً بكون في المكتب.",
-   "rel": "at weekends (مقابل) · every day (أعم)",
-   "use": "weekdays = من الاتنين للجمعة. at/on weekends للويكند.",
-   "ant": "at weekends",
-   "ex2": "I study English on weekdays.",
-   "ex2_ar": "بذاكر إنجليزي في أيام الأسبوع."
+   "w": "quietly",
+   "ipa": "/ˈkwaɪətli/",
+   "pron": "كْوايِتلي",
+   "pos": "adverb",
+   "ar": "بهدوء",
+   "ex": "He closed the door quietly.",
+   "ex_ar": "هو قفل الباب بهدوء.",
+   "use": "quietly = بهدوء. quiet = هادي (صفة).",
+   "ex2": "We spoke quietly so the baby would sleep.",
+   "ex2_ar": "اتكلمنا بهدوء عشان البيبي ينام.",
+   "rel": "silently (بصمت)",
+   "ant": "loudly (بصوت عالي)"
   },
   {
-   "w": "night owl",
-   "ipa": "/naɪt aʊl/",
-   "ar": "شخص بيسهر بالليل",
-   "pron": "نايت أول",
-   "pos": "noun phrase",
-   "ex": "My brother is a night owl and works after midnight.",
-   "ex_ar": "أخويا بيسهر بالليل وبيشتغل بعد نص الليل.",
-   "rel": "late riser (مرادف قريب) · early bird (عكس)",
-   "use": "بتقال عن اللي بيركز بالليل.",
-   "ant": "early bird",
-   "ex2": "My sister is a night owl and studies after midnight.",
-   "ex2_ar": "أختي بتسهر، بتذاكر بعد نص الليل."
-  },
-  {
-   "w": "unwind",
-   "ipa": "/ˌʌnˈwaɪnd/",
-   "ar": "يرتاح ويخفف التوتر",
-   "pron": "أنـوايند",
-   "pos": "verb",
-   "ex": "I unwind by walking along the river.",
-   "ex_ar": "برتاح بالمشي جنب النهر.",
-   "rel": "relax (مرادف) · stress out (عكس)",
-   "use": "الماضي unwound. بيتقال بعد شغل أو ضغط.",
-   "ex2": "A hot shower helps me unwind.",
-   "ex2_ar": "الدش السخن بيساعدني أرتاح."
-  },
-  {
-   "w": "chill",
-   "ipa": "/tʃɪl/",
-   "ar": "يهدى / يسترخي",
-   "pron": "تشيل",
-   "pos": "verb / adjective",
-   "ex": "We chilled at home after the exam.",
-   "ex_ar": "هدّينا في البيت بعد الامتحان.",
-   "rel": "relax (مرادف) · rush (عكس)",
-   "use": "كلام غير رسمي: chill out. chill as an adjective = هادي.",
-   "ex2": "We chilled at home and watched a film.",
-   "ex2_ar": "اتهدينا في البيت واتفرجنا على فيلم."
+   "w": "inside",
+   "ipa": "/ˌɪnˈsaɪd/",
+   "pron": "إِنساید",
+   "pos": "adverb / preposition",
+   "ar": "جوة",
+   "ex": "It is cold, so let's stay inside.",
+   "ex_ar": "الجو برد، فخلينا نقعد جوة.",
+   "use": "inside = جوة المكان. inside out = مقلوب.",
+   "ex2": "The keys are inside my bag.",
+   "ex2_ar": "المفاتيح جوة شنطتي.",
+   "rel": "indoors (جوة البيت)",
+   "ant": "outside (برة)"
   }
  ],
  "grammar": {
@@ -390,48 +394,6 @@
    "why": "know مابتاخدش ing."
   },
   {
-   "type": "fill",
-   "q": "He ___ (stay) with a friend for two weeks.",
-   "answers": [
-    "is staying",
-    "'s staying"
-   ],
-   "why": "مدة محددة مؤقتة = is staying."
-  },
-  {
-   "type": "fill",
-   "q": "I need to ___ out my visa before Friday.",
-   "answers": [
-    "sort"
-   ],
-   "why": "sort out = يرتب/يحل."
-  },
-  {
-   "type": "order",
-   "words": [
-    "working",
-    "I",
-    "a",
-    "in",
-    "this",
-    "am",
-    "café",
-    "month"
-   ],
-   "answer": "I am working in a café this month",
-   "why": "المستمر: am + ing + التعبير الزمني في الآخر."
-  },
-  {
-   "type": "translate",
-   "dir": "ar2t",
-   "prompt": "أنا قاعد مع ابن عمي لمدة شهرين لحد ما ألاقي شقة.",
-   "answers": [
-    "I'm staying with my cousin for two months until I find a flat.",
-    "I am staying with my cousin for two months until I find a flat"
-   ],
-   "why": "مؤقت + for + مدة، و until = لحد ما."
-  },
-  {
    "type": "translate",
    "dir": "t2ar",
    "prompt": "My English is improving because I spend twenty minutes on it daily.",
@@ -440,6 +402,50 @@
     "إنجليزيتي بتتحسن لأني بقضي عشرين دقيقة عليها يومياً"
    ],
    "why": "is improving = بتتحسن، spend time on = يقضي وقت على."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"carefully\" mean?",
+   "options": [
+    "ضغط / توتر",
+    "بحذر / باهتمام",
+    "عضو",
+    "على الأقل"
+   ],
+   "answer": 1,
+   "why": "carefully = بحذر / باهتمام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"burn out\" mean?",
+   "options": [
+    "يقضي وقت",
+    "يتنهك من الشغل الزيادة",
+    "بحذر / باهتمام",
+    "بهدوء"
+   ],
+   "answer": 1,
+   "why": "burn out = يتنهك من الشغل الزيادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"wait\" mean?",
+   "options": [
+    "يستنى",
+    "يكسر عادة",
+    "بهدوء",
+    "مفكرة / أجندة"
+   ],
+   "answer": 0,
+   "why": "wait = يستنى"
+  },
+  {
+   "type": "fill",
+   "q": "I'm an ___ bird, so I study at six in the morning.",
+   "answers": [
+    "early"
+   ],
+   "why": "الكلمة المناسبة هنا: early"
   }
  ],
  "quiz": [
@@ -480,19 +486,6 @@
    "why": "for six months + المستمر = مؤقت."
   },
   {
-   "type": "order",
-   "words": [
-    "is",
-    "She",
-    "at",
-    "working",
-    "the",
-    "moment"
-   ],
-   "answer": "She is working at the moment",
-   "why": "at the moment في آخر الجملة."
-  },
-  {
    "type": "mcq",
    "q": "ما معنى: burn out",
    "options": [
@@ -503,6 +496,18 @@
    ],
    "answer": 1,
    "why": "burn out = إنهاك من الضغط والشغل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"at least\" mean?",
+   "options": [
+    "على الأقل",
+    "ببطء",
+    "عضو",
+    "جوة"
+   ],
+   "answer": 0,
+   "why": "at least = على الأقل"
   }
  ]
 }
