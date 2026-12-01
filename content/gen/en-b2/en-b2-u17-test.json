@@ -1,0 +1,442 @@
+{
+ "id": "en-b2-u17-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 17,
+ "unit_title": "Travel and tourism",
+ "order": 4,
+ "title": "Unit 17 review test: Travel and tourism",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة السابعة عشر: كلمات السفر والسياحة والثقافة، وقواعد الوحدة (future continuous وfuture perfect، وnon-defining relative clauses، وparticiple clauses). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "waterfall",
+   "ipa": "/ˈwɔːtəfɔːl/",
+   "pron": "ووتَرفول",
+   "pos": "noun",
+   "ar": "شلال",
+   "ex": "The waterfall is over a hundred metres high.",
+   "ex_ar": "الشلال ارتفاعه أكتر من مية متر.",
+   "use": "waterfall = مياه بتنزل من مكان عالي.",
+   "ex2": "We swam below the waterfall.",
+   "ex2_ar": "عومنا تحت الشلال.",
+   "rel": "cascade (شلال صغير) · stream (جدول)"
+  },
+  {
+   "w": "authentic",
+   "ipa": "/ɔːˈθentɪk/",
+   "pron": "أوثِنتِك",
+   "pos": "adjective",
+   "ar": "أصلي",
+   "ex": "We wanted to try authentic local food.",
+   "ex_ar": "كنا عايزين نجرب أكل محلي أصلي.",
+   "use": "authentic = حقيقي مش مقلد.",
+   "ex2": "The restaurant serves authentic Italian pizza.",
+   "ex2_ar": "المطعم بيقدم بيتزا إيطالي أصلية.",
+   "rel": "genuine (حقيقي) · real (حقيقي)",
+   "ant": "fake (مزيف)"
+  },
+  {
+   "w": "embassy",
+   "ipa": "/ˈembəsi/",
+   "pron": "إمبَسي",
+   "pos": "noun",
+   "ar": "سفارة",
+   "ex": "He lost his passport and went to the embassy.",
+   "ex_ar": "ضيّع جواز سفره وراح السفارة.",
+   "use": "embassy = مبنى تمثيل دولة في دولة تانية.",
+   "ex2": "The embassy issued a new document the same day.",
+   "ex2_ar": "السفارة أصدرت وثيقة جديدة في نفس اليوم.",
+   "rel": "consulate (قنصلية) · mission (بعثة)"
+  },
+  {
+   "w": "mosquito",
+   "ipa": "/məˈskiːtəʊ/",
+   "pron": "مَسكيتو",
+   "pos": "noun",
+   "ar": "بعوضة",
+   "ex": "A mosquito kept me awake all night.",
+   "ex_ar": "بعوضة سهّرتني الليل كله.",
+   "use": "mosquito = حشرة صغيرة بتقرص وبتنقل أمراض. الجمع: mosquitoes.",
+   "ex2": "Bring spray to keep mosquitoes away.",
+   "ex2_ar": "هات بخاخ يبعد البعوض.",
+   "rel": "insect (حشرة) · bug (حشرة)"
+  },
+  {
+   "w": "refund",
+   "ipa": "/ˈriːfʌnd/",
+   "pron": "ريفاند",
+   "pos": "noun",
+   "ar": "استرداد المبلغ",
+   "ex": "The airline offered a full refund.",
+   "ex_ar": "شركة الطيران عرضت استرداد كامل.",
+   "use": "refund = فلوس بترجعلك بعد إلغاء أو مشكلة. وبتتقال كفعل كمان: /rɪˈfʌnd/.",
+   "ex2": "I asked for a refund after the delay.",
+   "ex2_ar": "طلبت استرداد المبلغ بعد التأخير.",
+   "rel": "reimbursement (تعويض) · money back (استرداد)"
+  },
+  {
+   "w": "gesture",
+   "ipa": "/ˈdʒestʃə/",
+   "pron": "جِستشَر",
+   "pos": "noun",
+   "ar": "إيماءة",
+   "ex": "A smile is a friendly gesture everywhere.",
+   "ex_ar": "الابتسامة إيماءة ودودة في كل مكان.",
+   "use": "gesture = حركة باليد أو الراس بتعبر عن معنى. وكمان تصرف لطيف: a kind gesture.",
+   "ex2": "The same gesture can be rude in another country.",
+   "ex2_ar": "نفس الإيماءة ممكن تبقى وقحة في بلد تانية.",
+   "rel": "sign (علامة) · signal (إشارة)"
+  },
+  {
+   "w": "etiquette",
+   "ipa": "/ˈetɪket/",
+   "pron": "إتِكِت",
+   "pos": "noun",
+   "ar": "آداب السلوك",
+   "ex": "Table etiquette differs from country to country.",
+   "ex_ar": "آداب المائدة بتختلف من بلد للتانية.",
+   "use": "etiquette = قواعد التصرف المهذب في مجتمع.",
+   "ex2": "It is good etiquette to remove your shoes.",
+   "ex2_ar": "من الأدب إنك تقلع جزمتك.",
+   "rel": "manners (أخلاق) · protocol (بروتوكول)"
+  },
+  {
+   "w": "sunburn",
+   "ipa": "/ˈsʌnbɜːn/",
+   "pron": "سان بيرن",
+   "pos": "noun",
+   "ar": "حروق الشمس",
+   "ex": "He got bad sunburn on the first day.",
+   "ex_ar": "اتحرق من الشمس حرق وحش في أول يوم.",
+   "use": "sunburn = احمرار وألم في الجلد بسبب الشمس.",
+   "ex2": "Wear a hat to prevent sunburn.",
+   "ex2_ar": "البس طاقية عشان تتفادى حروق الشمس.",
+   "rel": "tan (سمرة) · burn (حرق)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 17 review",
+  "ar": "مراجعة قواعد الوحدة: future continuous وfuture perfect، وnon-defining relative clauses، وparticiple clauses.",
+  "examples": [
+   [
+    "By Friday, we will have visited all the museums.",
+    "بحلول الجمعة هنكون زرنا كل المتاحف."
+   ],
+   [
+    "Luxor, which is on the Nile, has amazing temples.",
+    "الأقصر، اللي على النيل، فيها معابد رائعة."
+   ],
+   [
+    "Having booked the tickets, we relaxed.",
+    "بعد ما حجزنا التذاكر، ارتحنا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "This time next week, we will be flying to Rome.",
+   "ar": "في نفس الوقت الأسبوع الجاي هنكون بنطير على روما."
+  },
+  {
+   "spk": "B",
+   "text": "Have you booked the hostel?",
+   "ar": "حجزت النزل؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes. By tonight, I will have paid for the ferry too.",
+   "ar": "أيوه. بحلول الليلة هكون دفعت للعبّارة كمان."
+  },
+  {
+   "spk": "B",
+   "text": "Rome, which is full of ruins, is wonderful in spring.",
+   "ar": "روما، اللي مليانة آثار، حلوة في الربيع."
+  },
+  {
+   "spk": "A",
+   "text": "Having read the guide, I made a long itinerary.",
+   "ar": "بعد ما قريت الدليل، عملت برنامج طويل."
+  },
+  {
+   "spk": "B",
+   "text": "Walking through the bustling market, try the local cuisine.",
+   "ar": "وإنت ماشي في السوق المزدحم، جرب المطبخ المحلي."
+  },
+  {
+   "spk": "A",
+   "text": "Our host, who loves visitors, will be waiting at the airport.",
+   "ar": "مضيفنا، اللي بيحب الزوار، هيكون مستنينا في المطار."
+  },
+  {
+   "spk": "B",
+   "text": "That's real hospitality. Enjoy the trip!",
+   "ar": "ده كرم ضيافة حقيقي. استمتع بالرحلة!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "This time tomorrow, we ___ across the desert.",
+   "options": [
+    "will be driving",
+    "will have driven",
+    "drive",
+    "have driven"
+   ],
+   "answer": 0,
+   "why": "future continuous: will be + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "By Friday, they ___ all the museums.",
+   "options": [
+    "will have visited",
+    "will be visiting",
+    "visit",
+    "are visiting"
+   ],
+   "answer": 0,
+   "why": "future perfect: will have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Luxor, ___ is on the Nile, has amazing temples.",
+   "options": [
+    "which",
+    "that",
+    "who",
+    "what"
+   ],
+   "answer": 0,
+   "why": "non-defining: which مع الأشياء."
+  },
+  {
+   "type": "mcq",
+   "q": "My guide, ___ spoke five languages, knew every story.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "answer": 0,
+   "why": "who للأشخاص."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the tickets, we went to the airport.",
+   "options": [
+    "Having booked",
+    "Booked having",
+    "Having been book",
+    "To have book"
+   ],
+   "answer": 0,
+   "why": "having + تصريف تالت لحاجة حصلت قبل."
+  },
+  {
+   "type": "mcq",
+   "q": "___ in 1890, the hotel is still popular.",
+   "options": [
+    "Built",
+    "Building",
+    "Having build",
+    "To build"
+   ],
+   "answer": 0,
+   "why": "past participle للمبني للمجهول."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a longer route taken instead of the main road?",
+   "options": [
+    "detour",
+    "toll",
+    "runway",
+    "refund"
+   ],
+   "answer": 0,
+   "why": "detour = طريق التفافي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the bags you travel with?",
+   "options": [
+    "baggage",
+    "carousel",
+    "customs",
+    "crew"
+   ],
+   "answer": 0,
+   "why": "baggage = الأمتعة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"waterfall\" mean?",
+   "options": [
+    "شنطة ظهر",
+    "منتجع",
+    "برنامج الرحلة",
+    "شلال"
+   ],
+   "answer": 3,
+   "why": "waterfall = شلال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"authentic\" mean?",
+   "options": [
+    "أصلي",
+    "نُزل شبابي",
+    "الجمارك",
+    "توقف قصير بين رحلتين"
+   ],
+   "answer": 0,
+   "why": "authentic = أصلي"
+  },
+  {
+   "type": "fill",
+   "q": "He lost his passport and went to the ___.",
+   "answers": [
+    "embassy"
+   ],
+   "why": "الكلمة المناسبة هنا: embassy (سفارة)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ kept me awake all night.",
+   "answers": [
+    "mosquito"
+   ],
+   "why": "الكلمة المناسبة هنا: mosquito (بعوضة)"
+  },
+  {
+   "type": "fill",
+   "q": "The airline offered a full ___.",
+   "answers": [
+    "refund"
+   ],
+   "why": "الكلمة المناسبة هنا: refund (استرداد المبلغ)"
+  },
+  {
+   "type": "fill",
+   "q": "A smile is a friendly ___ everywhere.",
+   "answers": [
+    "gesture"
+   ],
+   "why": "الكلمة المناسبة هنا: gesture (إيماءة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"etiquette\" mean?",
+   "options": [
+    "محطة توقف",
+    "آداب السلوك",
+    "عبّارة",
+    "رحلة بحرية سياحية"
+   ],
+   "answer": 1,
+   "why": "etiquette = آداب السلوك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sunburn\" mean?",
+   "options": [
+    "طريق التفافي",
+    "رسوم عبور",
+    "رحلة بحرية طويلة",
+    "حروق الشمس"
+   ],
+   "answer": 3,
+   "why": "sunburn = حروق الشمس"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is over a hundred metres high.",
+   "answers": [
+    "waterfall"
+   ],
+   "why": "الكلمة المناسبة هنا: waterfall (شلال)"
+  },
+  {
+   "type": "fill",
+   "q": "We wanted to try ___ local food.",
+   "answers": [
+    "authentic"
+   ],
+   "why": "الكلمة المناسبة هنا: authentic (أصلي)"
+  },
+  {
+   "type": "fill",
+   "q": "He lost his passport and went to the ___.",
+   "answers": [
+    "embassy"
+   ],
+   "why": "الكلمة المناسبة هنا: embassy (سفارة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"waterfall\" mean?",
+   "options": [
+    "شلال",
+    "طريق التفافي",
+    "رحلة بحرية طويلة",
+    "رسوم عبور"
+   ],
+   "answer": 0,
+   "why": "waterfall = شلال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"authentic\" mean?",
+   "options": [
+    "سير الأمتعة",
+    "أصلي",
+    "الأمتعة",
+    "طريق سريع"
+   ],
+   "answer": 1,
+   "why": "authentic = أصلي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"embassy\" mean?",
+   "options": [
+    "مقصورة",
+    "اضطراب جوي",
+    "سفارة",
+    "مدرج الطيران"
+   ],
+   "answer": 2,
+   "why": "embassy = سفارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mosquito\" mean?",
+   "options": [
+    "بعوضة",
+    "نصب تذكاري",
+    "آثار وأطلال",
+    "معلم بارز"
+   ],
+   "answer": 0,
+   "why": "mosquito = بعوضة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"refund\" mean?",
+   "options": [
+    "استرداد المبلغ",
+    "المشهد الطبيعي",
+    "رحلة مشي طويلة",
+    "المناظر الطبيعية"
+   ],
+   "answer": 0,
+   "why": "refund = استرداد المبلغ"
+  }
+ ]
+}
