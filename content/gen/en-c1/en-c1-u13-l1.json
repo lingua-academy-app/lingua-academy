@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u13-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 13,
+ "unit_title": "Science and technology",
+ "order": 1,
+ "title": "Computing and cybersecurity: inversion with so and such",
+ "goal": "Talk about computers and cybersecurity, and use formal inversion with so and such.",
+ "explain_ar": "الدرس ده عن الكمبيوتر والأمن السيبراني: processor, microchip, semiconductor, transistor, robotics, quantum, supercomputer, mainframe, compiler, debugger, kernel, cache, pixel, spyware, trojan, antivirus, botnet, datacenter, motherboard, metadata. وفي القواعد: القلب مع so وsuch للتأكيد الرسمي.",
+ "vocab": [
+  {
+   "w": "processor",
+   "ipa": "/ˈprəʊsesə/",
+   "pron": "پروسِسَر",
+   "pos": "noun",
+   "ar": "معالج",
+   "ex": "The processor runs billions of operations.",
+   "ex_ar": "المعالج بيشغّل مليارات العمليات.",
+   "use": "processor = شريحة المعالجة المركزية اللي بتنفذ تعليمات الكمبيوتر.",
+   "ex2": "A faster processor cut the render time.",
+   "ex2_ar": "معالج أسرع قلّل وقت التصيير.",
+   "rel": "CPU (وحدة معالجة) · chip (شريحة)"
+  },
+  {
+   "w": "microchip",
+   "ipa": "/ˈmaɪkrəʊtʃɪp/",
+   "pron": "مايكروتشِپ",
+   "pos": "noun",
+   "ar": "رقاقة إلكترونية",
+   "ex": "The microchip holds the data.",
+   "ex_ar": "الرقاقة شايلة البيانات.",
+   "use": "microchip = رقاقة صغيرة جدًا فيها دوائر إلكترونية متكاملة.",
+   "ex2": "Pets carry an ID microchip.",
+   "ex2_ar": "الحيوانات الأليفة شايلة رقاقة تعريف.",
+   "rel": "chip (شريحة) · integrated circuit (دائرة متكاملة)"
+  },
+  {
+   "w": "semiconductor",
+   "ipa": "/ˌsemiˈkɒndʌktə/",
+   "pron": "سِميكوندَكتَر",
+   "pos": "noun",
+   "ar": "شبه موصل",
+   "ex": "Semiconductors power every phone.",
+   "ex_ar": "أشباه الموصلات بتشغّل كل موبايل.",
+   "use": "semiconductor = مادة توصيلها للكهرباء بين الموصل والعازل، أساس الشرائح.",
+   "ex2": "The semiconductor industry is strategic.",
+   "ex2_ar": "صناعة أشباه الموصلات استراتيجية.",
+   "rel": "silicon chip (شريحة سيليكون)"
+  },
+  {
+   "w": "transistor",
+   "ipa": "/trænˈzɪstə/",
+   "pron": "ترانزِستَر",
+   "pos": "noun",
+   "ar": "ترانزستور",
+   "ex": "A chip has billions of transistors.",
+   "ex_ar": "الشريحة فيها مليارات الترانزستورات.",
+   "use": "transistor = مفتاح إلكتروني صغير بيكبّر أو بيفتح ويقفل الإشارة.",
+   "ex2": "The transistor replaced vacuum tubes.",
+   "ex2_ar": "الترانزستور حل محل الصمامات المفرغة.",
+   "rel": "switch (مفتاح) · component (مكوّن)"
+  },
+  {
+   "w": "robotics",
+   "ipa": "/rəʊˈbɒtɪks/",
+   "pron": "روبوتِكس",
+   "pos": "noun",
+   "ar": "علم الروبوتات",
+   "ex": "Robotics transformed the factory.",
+   "ex_ar": "علم الروبوتات غيّر المصنع.",
+   "use": "robotics = مجال تصميم وبناء وتشغيل الروبوتات.",
+   "ex2": "She studies robotics at university.",
+   "ex2_ar": "بتدرس علم الروبوتات في الجامعة.",
+   "rel": "automation (أتمتة) · mechatronics (ميكاترونكس)"
+  },
+  {
+   "w": "quantum",
+   "ipa": "/ˈkwɒntəm/",
+   "pron": "كوانتَم",
+   "pos": "adjective",
+   "ar": "كمّي",
+   "ex": "Quantum computing is still young.",
+   "ex_ar": "الحوسبة الكمّية لسه في بدايتها.",
+   "use": "quantum = متعلق بميكانيكا الكم: سلوك الجسيمات دون الذرية.",
+   "ex2": "Quantum effects appear at tiny scales.",
+   "ex2_ar": "التأثيرات الكمّية بتظهر عند الأحجام الدقيقة.",
+   "rel": "subatomic (دون ذري) · nanoscale (نانوي)"
+  },
+  {
+   "w": "supercomputer",
+   "ipa": "/ˈsuːpəkəmpjuːtə/",
+   "pron": "سوپَركومپيوتَر",
+   "pos": "noun",
+   "ar": "حاسوب عملاق",
+   "ex": "The supercomputer simulates the climate.",
+   "ex_ar": "الحاسوب العملاق بيحاكي المناخ.",
+   "use": "supercomputer = أقوى أجهزة الكمبيوتر للحسابات الضخمة المعقدة.",
+   "ex2": "The lab bought a new supercomputer.",
+   "ex2_ar": "المعمل اشترى حاسوب عملاق جديد.",
+   "rel": "mainframe (حاسوب مركزي) · cluster (عنقود)"
+  },
+  {
+   "w": "mainframe",
+   "ipa": "/ˈmeɪnfreɪm/",
+   "pron": "مَينفرِيم",
+   "pos": "noun",
+   "ar": "حاسوب مركزي",
+   "ex": "The bank keeps a mainframe.",
+   "ex_ar": "البنك محتفظ بحاسوب مركزي.",
+   "use": "mainframe = حاسوب ضخم قديم الطراز بيشغّل أنظمة البنوك والحكومات.",
+   "ex2": "The mainframe processes every transaction.",
+   "ex2_ar": "الحاسوب المركزي بيعالج كل معاملة.",
+   "rel": "server (خادم) · supercomputer (حاسوب عملاق)"
+  },
+  {
+   "w": "compiler",
+   "ipa": "/kəmˈpaɪlə/",
+   "pron": "كومپايلَر",
+   "pos": "noun",
+   "ar": "مترجم برمجي",
+   "ex": "The compiler found three errors.",
+   "ex_ar": "المترجم البرمجي لقى تلات أخطاء.",
+   "use": "compiler = برنامج بيحوّل الكود المكتوب للغة الآلة.",
+   "ex2": "The compiler optimized the code.",
+   "ex2_ar": "المترجم حسّن الكود.",
+   "rel": "translator (مترجم) · interpreter (مفسر)"
+  },
+  {
+   "w": "debugger",
+   "ipa": "/diːˈbʌɡə/",
+   "pron": "ديبَجَر",
+   "pos": "noun",
+   "ar": "أداة تتبع الأخطاء",
+   "ex": "The debugger traced the crash.",
+   "ex_ar": "أداة التتبع تتبعت سبب الانهيار.",
+   "use": "debugger = أداة بتخلي المبرمج يتتبع الكود سطر سطر ويلاقي الأخطاء.",
+   "ex2": "He set a breakpoint in the debugger.",
+   "ex2_ar": "حط نقطة توقف في أداة التتبع.",
+   "rel": "tracer (متتبع) · testing tool (أداة اختبار)"
+  },
+  {
+   "w": "kernel",
+   "ipa": "/ˈkɜːnl/",
+   "pron": "كِيرنَل",
+   "pos": "noun",
+   "ar": "نواة النظام",
+   "ex": "The kernel manages the memory.",
+   "ex_ar": "النواة بتدير الذاكرة.",
+   "use": "kernel = قلب نظام التشغيل اللي بيتحكم في العتاد والموارد.",
+   "ex2": "A kernel update fixed the bug.",
+   "ex2_ar": "تحديث النواة صلّح العطل.",
+   "rel": "core (نواة) · heart (قلب)"
+  },
+  {
+   "w": "cache",
+   "ipa": "/kæʃ/",
+   "pron": "كاش",
+   "pos": "noun",
+   "ar": "ذاكرة مؤقتة",
+   "ex": "The cache speeds up loading.",
+   "ex_ar": "الكاش بيسرّع التحميل.",
+   "use": "cache = ذاكرة مؤقتة سريعة بتحتفظ بالبيانات المستخدمة كتير.",
+   "ex2": "Clear the cache and try again.",
+   "ex2_ar": "امسح الكاش وجرب تاني.",
+   "rel": "buffer (مخزن مؤقت) · memory (ذاكرة)"
+  },
+  {
+   "w": "pixel",
+   "ipa": "/ˈpɪksl/",
+   "pron": "پِكسِل",
+   "pos": "noun",
+   "ar": "بكسل",
+   "ex": "One dead pixel ruined the screen.",
+   "ex_ar": "بكسل ميت واحد بوّظ الشاشة.",
+   "use": "pixel = أصغر نقطة ضوئية بتكوّن الصورة على الشاشة.",
+   "ex2": "The image is a million pixels wide.",
+   "ex2_ar": "الصورة عرضها مليون بكسل.",
+   "rel": "dot (نقطة) · dot element (عنصر صورة)"
+  },
+  {
+   "w": "spyware",
+   "ipa": "/ˈspaɪweə/",
+   "pron": "سپايوِير",
+   "pos": "noun",
+   "ar": "برنامج تجسس",
+   "ex": "Spyware stole his passwords.",
+   "ex_ar": "برنامج التجسس سرق كلمات السر.",
+   "use": "spyware = برنامج خبيث بيتجسس على المستخدم من غير علمه.",
+   "ex2": "The scan found spyware on the laptop.",
+   "ex2_ar": "الفحص لقى برنامج تجسس على اللابتوب.",
+   "rel": "malware (برمجية خبيثة) · tracker (متعقب)"
+  },
+  {
+   "w": "trojan",
+   "ipa": "/ˈtrəʊdʒən/",
+   "pron": "تروجَن",
+   "pos": "noun",
+   "ar": "حصان طروادة",
+   "ex": "A trojan opened a back door.",
+   "ex_ar": "حصان طروادة فتح باب خلفي.",
+   "use": "trojan = برنامج خبيث بيتخفى في شكل برنامج مفيد.",
+   "ex2": "The trojan hid inside a free game.",
+   "ex2_ar": "حصان طروادة اختبأ جوا لعبة مجانية.",
+   "rel": "malware (برمجية خبيثة) · virus (فيروس)"
+  },
+  {
+   "w": "antivirus",
+   "ipa": "/ˌæntiˈvaɪrəs/",
+   "pron": "أنتيڤايرَس",
+   "pos": "noun",
+   "ar": "مضاد فيروسات",
+   "ex": "The antivirus blocked the download.",
+   "ex_ar": "مضاد الفيروسات منع التحميل.",
+   "use": "antivirus = برنامج بيكتشف ويحذف البرامج الخبيثة.",
+   "ex2": "Update your antivirus weekly.",
+   "ex2_ar": "حدّث مضاد الفيروسات كل أسبوع.",
+   "rel": "security software (برنامج حماية)"
+  },
+  {
+   "w": "botnet",
+   "ipa": "/ˈbɒtnet/",
+   "pron": "بوتنِت",
+   "pos": "noun",
+   "ar": "شبكة أجهزة مخترقة",
+   "ex": "The botnet attacked the website.",
+   "ex_ar": "شبكة الأجهزة المخترقة هاجمت الموقع.",
+   "use": "botnet = شبكة أجهزة مخترقة بيتحكم فيها مهاجم عن بُعد.",
+   "ex2": "Police shut down the botnet.",
+   "ex2_ar": "الشرطة قفلت الشبكة المخترقة.",
+   "rel": "zombie network (شبكة زومبي)"
+  },
+  {
+   "w": "datacenter",
+   "ipa": "/ˈdeɪtəsentə/",
+   "pron": "داتاسِنتَر",
+   "pos": "noun",
+   "ar": "مركز بيانات",
+   "ex": "The datacenter never sleeps.",
+   "ex_ar": "مركز البيانات مش بي نام أبد.",
+   "use": "datacenter = مبنى مليان سيرفرات بتخزن وتشغّل بيانات الإنترنت.",
+   "ex2": "The datacenter uses huge cooling systems.",
+   "ex2_ar": "مركز البيانات بيستخدم تبريد ضخم.",
+   "rel": "server farm (مزرعة سيرفرات) · data hub (مركز بيانات)"
+  },
+  {
+   "w": "motherboard",
+   "ipa": "/ˈmʌðəbɔːd/",
+   "pron": "مَذَربورد",
+   "pos": "noun",
+   "ar": "اللوحة الأم",
+   "ex": "The motherboard connects everything.",
+   "ex_ar": "اللوحة الأم بتوصل كل حاجة.",
+   "use": "motherboard = اللوحة الرئيسية اللي بتركب عليها كل قطع الكمبيوتر.",
+   "ex2": "He replaced the burnt motherboard.",
+   "ex2_ar": "غيّر اللوحة الأم المحروقة.",
+   "rel": "mainboard (لوحة رئيسية) · circuit board (لوحة دوائر)"
+  },
+  {
+   "w": "metadata",
+   "ipa": "/ˈmetədeɪtə/",
+   "pron": "مِتادِيتا",
+   "pos": "noun",
+   "ar": "بيانات وصفية",
+   "ex": "The photo's metadata showed the location.",
+   "ex_ar": "البيانات الوصفية للصورة وضّحت المكان.",
+   "use": "metadata = بيانات عن البيانات: توصيف زي التاريخ والمكان والحجم.",
+   "ex2": "Metadata revealed when the file was edited.",
+   "ex2_ar": "البيانات الوصفية كشفت امتى الملف اتعدّل.",
+   "rel": "file properties (خصائص الملف) · tags (وسوم)"
+  }
+ ],
+ "grammar": {
+  "title": "Inversion with so and such",
+  "ar": "للتأكيد الرسمي بنبدأ الجملة بـ So + صفة أو Such + اسم وبعدين نعكس الفعل والفاعل زي السؤال: So rapid was the change that nobody noticed it = كان التغيير سريع جدًا لدرجة إن محدش لاحظه. Such was the demand that servers crashed = كان الطلب شديد لدرجة إن السيرفرات وقعت. الترتيب العادي: The change was so rapid that...",
+  "examples": [
+   [
+    "So advanced is the processor that it never heats up.",
+    "المعالج متقدم جدًا لدرجة إنه مش بيسخن أبد."
+   ],
+   [
+    "Such was the demand that the site crashed.",
+    "كان الطلب شديد لدرجة إن الموقع وقع."
+   ],
+   [
+    "So tiny is the transistor that millions fit on a chip.",
+    "الترانزستور صغير جدًا لدرجة إن الملايين بتدخل في شريحة."
+   ],
+   [
+    "Such was the damage that the datacenter shut down.",
+    "كان الضرر كبير لدرجة إن مركز البيانات اتقفل."
+   ]
+  ],
+  "note": "الصيغة دي رسمية جدًا وبتتستخدم في الكتابة والأخبار، مش في الكلام اليومي. الفعل المساعد بييجي قبل الفاعل: was the change مش the change was."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why did the website crash?",
+   "ar": "ليه الموقع وقع؟"
+  },
+  {
+   "spk": "B",
+   "text": "Such was the demand that the servers failed.",
+   "ar": "الطلب كان شديد لدرجة إن السيرفرات وقعت."
+  },
+  {
+   "spk": "A",
+   "text": "Was it an attack?",
+   "ar": "كان هجوم؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but a botnet attacked us last month.",
+   "ar": "لأ، بس شبكة مخترقة هاجمتنا الشهر اللي فات."
+  },
+  {
+   "spk": "A",
+   "text": "Did the antivirus catch anything?",
+   "ar": "مضاد الفيروسات مسك حاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It found spyware hiding in the cache.",
+   "ar": "لقى برنامج تجسس مختبي في الكاش."
+  },
+  {
+   "spk": "A",
+   "text": "So advanced is this malware!",
+   "ar": "البرمجية الخبيثة دي متقدمة جدًا!"
+  },
+  {
+   "spk": "B",
+   "text": "We moved everything to a new datacenter.",
+   "ar": "نقلنا كل حاجة لمركز بيانات جديد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ was the demand that the site crashed.",
+   "options": [
+    "Such",
+    "So",
+    "Very",
+    "Too"
+   ],
+   "answer": 0,
+   "why": "Such + was + الفاعل: صيغة تأكيد معكوسة."
+  },
+  {
+   "type": "mcq",
+   "q": "So rapid ___ that nobody noticed it.",
+   "options": [
+    "was the change",
+    "the change was",
+    "did the change",
+    "the change is"
+   ],
+   "answer": 0,
+   "why": "بعد So + صفة بنعكس: was the change."
+  },
+  {
+   "type": "mcq",
+   "q": "A network of hacked computers controlled remotely is a ___.",
+   "options": [
+    "botnet",
+    "cache",
+    "kernel",
+    "compiler"
+   ],
+   "answer": 0,
+   "why": "botnet = شبكة أجهزة مخترقة."
+  },
+  {
+   "type": "mcq",
+   "q": "The main circuit board of a computer is the ___.",
+   "options": [
+    "motherboard",
+    "microchip",
+    "pixel",
+    "mainframe"
+   ],
+   "answer": 0,
+   "why": "motherboard = اللوحة الأم."
+  },
+  {
+   "type": "mcq",
+   "q": "Data about data, like a file's date and location, is ___.",
+   "options": [
+    "metadata",
+    "bytecode",
+    "cache",
+    "runtime"
+   ],
+   "answer": 0,
+   "why": "metadata = بيانات وصفية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"semiconductor\" mean?",
+   "options": [
+    "كمّي",
+    "شبه موصل",
+    "علم الروبوتات",
+    "ترانزستور"
+   ],
+   "answer": 1,
+   "why": "semiconductor = شبه موصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"debugger\" mean?",
+   "options": [
+    "نواة النظام",
+    "ذاكرة مؤقتة",
+    "بكسل",
+    "أداة تتبع الأخطاء"
+   ],
+   "answer": 3,
+   "why": "debugger = أداة تتبع الأخطاء"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ runs billions of operations.",
+   "answers": [
+    "processor"
+   ],
+   "why": "الكلمة المناسبة هنا: processor (معالج)"
+  },
+  {
+   "type": "fill",
+   "q": "The bank keeps a ___.",
+   "answers": [
+    "mainframe"
+   ],
+   "why": "الكلمة المناسبة هنا: mainframe (حاسوب مركزي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ manages the memory.",
+   "answers": [
+    "kernel"
+   ],
+   "why": "الكلمة المناسبة هنا: kernel (نواة النظام)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ attacked the website.",
+   "answers": [
+    "botnet"
+   ],
+   "why": "الكلمة المناسبة هنا: botnet (شبكة أجهزة مخترقة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"semiconductor\" mean?",
+   "options": [
+    "برنامج تجسس",
+    "كمّي",
+    "شبه موصل",
+    "أداة تتبع الأخطاء"
+   ],
+   "answer": 2,
+   "why": "semiconductor = شبه موصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quantum\" mean?",
+   "options": [
+    "شبكة أجهزة مخترقة",
+    "بكسل",
+    "مترجم برمجي",
+    "كمّي"
+   ],
+   "answer": 3,
+   "why": "quantum = كمّي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pixel\" mean?",
+   "options": [
+    "بكسل",
+    "بيانات وصفية",
+    "مضاد فيروسات",
+    "ترانزستور"
+   ],
+   "answer": 0,
+   "why": "pixel = بكسل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trojan\" mean?",
+   "options": [
+    "مركز بيانات",
+    "كمّي",
+    "رقاقة إلكترونية",
+    "حصان طروادة"
+   ],
+   "answer": 3,
+   "why": "trojan = حصان طروادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"metadata\" mean?",
+   "options": [
+    "شبه موصل",
+    "بيانات وصفية",
+    "حاسوب عملاق",
+    "نواة النظام"
+   ],
+   "answer": 1,
+   "why": "metadata = بيانات وصفية"
+  }
+ ]
+}

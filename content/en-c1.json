@@ -18391,5 +18391,2006 @@
    }
   ],
   "rev": 2026120207
+ },
+ {
+  "id": "en-c1-u13-l1",
+  "lang": "en",
+  "level": "C1",
+  "unit": 13,
+  "unit_title": "Science and technology",
+  "order": 1,
+  "title": "Computing and cybersecurity: inversion with so and such",
+  "goal": "Talk about computers and cybersecurity, and use formal inversion with so and such.",
+  "explain_ar": "الدرس ده عن الكمبيوتر والأمن السيبراني: processor, microchip, semiconductor, transistor, robotics, quantum, supercomputer, mainframe, compiler, debugger, kernel, cache, pixel, spyware, trojan, antivirus, botnet, datacenter, motherboard, metadata. وفي القواعد: القلب مع so وsuch للتأكيد الرسمي.",
+  "vocab": [
+   {
+    "w": "processor",
+    "ipa": "/ˈprəʊsesə/",
+    "pron": "پروسِسَر",
+    "pos": "noun",
+    "ar": "معالج",
+    "ex": "The processor runs billions of operations.",
+    "ex_ar": "المعالج بيشغّل مليارات العمليات.",
+    "use": "processor = شريحة المعالجة المركزية اللي بتنفذ تعليمات الكمبيوتر.",
+    "ex2": "A faster processor cut the render time.",
+    "ex2_ar": "معالج أسرع قلّل وقت التصيير.",
+    "rel": "CPU (وحدة معالجة) · chip (شريحة)"
+   },
+   {
+    "w": "microchip",
+    "ipa": "/ˈmaɪkrəʊtʃɪp/",
+    "pron": "مايكروتشِپ",
+    "pos": "noun",
+    "ar": "رقاقة إلكترونية",
+    "ex": "The microchip holds the data.",
+    "ex_ar": "الرقاقة شايلة البيانات.",
+    "use": "microchip = رقاقة صغيرة جدًا فيها دوائر إلكترونية متكاملة.",
+    "ex2": "Pets carry an ID microchip.",
+    "ex2_ar": "الحيوانات الأليفة شايلة رقاقة تعريف.",
+    "rel": "chip (شريحة) · integrated circuit (دائرة متكاملة)"
+   },
+   {
+    "w": "semiconductor",
+    "ipa": "/ˌsemiˈkɒndʌktə/",
+    "pron": "سِميكوندَكتَر",
+    "pos": "noun",
+    "ar": "شبه موصل",
+    "ex": "Semiconductors power every phone.",
+    "ex_ar": "أشباه الموصلات بتشغّل كل موبايل.",
+    "use": "semiconductor = مادة توصيلها للكهرباء بين الموصل والعازل، أساس الشرائح.",
+    "ex2": "The semiconductor industry is strategic.",
+    "ex2_ar": "صناعة أشباه الموصلات استراتيجية.",
+    "rel": "silicon chip (شريحة سيليكون)"
+   },
+   {
+    "w": "transistor",
+    "ipa": "/trænˈzɪstə/",
+    "pron": "ترانزِستَر",
+    "pos": "noun",
+    "ar": "ترانزستور",
+    "ex": "A chip has billions of transistors.",
+    "ex_ar": "الشريحة فيها مليارات الترانزستورات.",
+    "use": "transistor = مفتاح إلكتروني صغير بيكبّر أو بيفتح ويقفل الإشارة.",
+    "ex2": "The transistor replaced vacuum tubes.",
+    "ex2_ar": "الترانزستور حل محل الصمامات المفرغة.",
+    "rel": "switch (مفتاح) · component (مكوّن)"
+   },
+   {
+    "w": "robotics",
+    "ipa": "/rəʊˈbɒtɪks/",
+    "pron": "روبوتِكس",
+    "pos": "noun",
+    "ar": "علم الروبوتات",
+    "ex": "Robotics transformed the factory.",
+    "ex_ar": "علم الروبوتات غيّر المصنع.",
+    "use": "robotics = مجال تصميم وبناء وتشغيل الروبوتات.",
+    "ex2": "She studies robotics at university.",
+    "ex2_ar": "بتدرس علم الروبوتات في الجامعة.",
+    "rel": "automation (أتمتة) · mechatronics (ميكاترونكس)"
+   },
+   {
+    "w": "quantum",
+    "ipa": "/ˈkwɒntəm/",
+    "pron": "كوانتَم",
+    "pos": "adjective",
+    "ar": "كمّي",
+    "ex": "Quantum computing is still young.",
+    "ex_ar": "الحوسبة الكمّية لسه في بدايتها.",
+    "use": "quantum = متعلق بميكانيكا الكم: سلوك الجسيمات دون الذرية.",
+    "ex2": "Quantum effects appear at tiny scales.",
+    "ex2_ar": "التأثيرات الكمّية بتظهر عند الأحجام الدقيقة.",
+    "rel": "subatomic (دون ذري) · nanoscale (نانوي)"
+   },
+   {
+    "w": "supercomputer",
+    "ipa": "/ˈsuːpəkəmpjuːtə/",
+    "pron": "سوپَركومپيوتَر",
+    "pos": "noun",
+    "ar": "حاسوب عملاق",
+    "ex": "The supercomputer simulates the climate.",
+    "ex_ar": "الحاسوب العملاق بيحاكي المناخ.",
+    "use": "supercomputer = أقوى أجهزة الكمبيوتر للحسابات الضخمة المعقدة.",
+    "ex2": "The lab bought a new supercomputer.",
+    "ex2_ar": "المعمل اشترى حاسوب عملاق جديد.",
+    "rel": "mainframe (حاسوب مركزي) · cluster (عنقود)"
+   },
+   {
+    "w": "mainframe",
+    "ipa": "/ˈmeɪnfreɪm/",
+    "pron": "مَينفرِيم",
+    "pos": "noun",
+    "ar": "حاسوب مركزي",
+    "ex": "The bank keeps a mainframe.",
+    "ex_ar": "البنك محتفظ بحاسوب مركزي.",
+    "use": "mainframe = حاسوب ضخم قديم الطراز بيشغّل أنظمة البنوك والحكومات.",
+    "ex2": "The mainframe processes every transaction.",
+    "ex2_ar": "الحاسوب المركزي بيعالج كل معاملة.",
+    "rel": "server (خادم) · supercomputer (حاسوب عملاق)"
+   },
+   {
+    "w": "compiler",
+    "ipa": "/kəmˈpaɪlə/",
+    "pron": "كومپايلَر",
+    "pos": "noun",
+    "ar": "مترجم برمجي",
+    "ex": "The compiler found three errors.",
+    "ex_ar": "المترجم البرمجي لقى تلات أخطاء.",
+    "use": "compiler = برنامج بيحوّل الكود المكتوب للغة الآلة.",
+    "ex2": "The compiler optimized the code.",
+    "ex2_ar": "المترجم حسّن الكود.",
+    "rel": "translator (مترجم) · interpreter (مفسر)"
+   },
+   {
+    "w": "debugger",
+    "ipa": "/diːˈbʌɡə/",
+    "pron": "ديبَجَر",
+    "pos": "noun",
+    "ar": "أداة تتبع الأخطاء",
+    "ex": "The debugger traced the crash.",
+    "ex_ar": "أداة التتبع تتبعت سبب الانهيار.",
+    "use": "debugger = أداة بتخلي المبرمج يتتبع الكود سطر سطر ويلاقي الأخطاء.",
+    "ex2": "He set a breakpoint in the debugger.",
+    "ex2_ar": "حط نقطة توقف في أداة التتبع.",
+    "rel": "tracer (متتبع) · testing tool (أداة اختبار)"
+   },
+   {
+    "w": "kernel",
+    "ipa": "/ˈkɜːnl/",
+    "pron": "كِيرنَل",
+    "pos": "noun",
+    "ar": "نواة النظام",
+    "ex": "The kernel manages the memory.",
+    "ex_ar": "النواة بتدير الذاكرة.",
+    "use": "kernel = قلب نظام التشغيل اللي بيتحكم في العتاد والموارد.",
+    "ex2": "A kernel update fixed the bug.",
+    "ex2_ar": "تحديث النواة صلّح العطل.",
+    "rel": "core (نواة) · heart (قلب)"
+   },
+   {
+    "w": "cache",
+    "ipa": "/kæʃ/",
+    "pron": "كاش",
+    "pos": "noun",
+    "ar": "ذاكرة مؤقتة",
+    "ex": "The cache speeds up loading.",
+    "ex_ar": "الكاش بيسرّع التحميل.",
+    "use": "cache = ذاكرة مؤقتة سريعة بتحتفظ بالبيانات المستخدمة كتير.",
+    "ex2": "Clear the cache and try again.",
+    "ex2_ar": "امسح الكاش وجرب تاني.",
+    "rel": "buffer (مخزن مؤقت) · memory (ذاكرة)"
+   },
+   {
+    "w": "pixel",
+    "ipa": "/ˈpɪksl/",
+    "pron": "پِكسِل",
+    "pos": "noun",
+    "ar": "بكسل",
+    "ex": "One dead pixel ruined the screen.",
+    "ex_ar": "بكسل ميت واحد بوّظ الشاشة.",
+    "use": "pixel = أصغر نقطة ضوئية بتكوّن الصورة على الشاشة.",
+    "ex2": "The image is a million pixels wide.",
+    "ex2_ar": "الصورة عرضها مليون بكسل.",
+    "rel": "dot (نقطة) · dot element (عنصر صورة)"
+   },
+   {
+    "w": "spyware",
+    "ipa": "/ˈspaɪweə/",
+    "pron": "سپايوِير",
+    "pos": "noun",
+    "ar": "برنامج تجسس",
+    "ex": "Spyware stole his passwords.",
+    "ex_ar": "برنامج التجسس سرق كلمات السر.",
+    "use": "spyware = برنامج خبيث بيتجسس على المستخدم من غير علمه.",
+    "ex2": "The scan found spyware on the laptop.",
+    "ex2_ar": "الفحص لقى برنامج تجسس على اللابتوب.",
+    "rel": "malware (برمجية خبيثة) · tracker (متعقب)"
+   },
+   {
+    "w": "trojan",
+    "ipa": "/ˈtrəʊdʒən/",
+    "pron": "تروجَن",
+    "pos": "noun",
+    "ar": "حصان طروادة",
+    "ex": "A trojan opened a back door.",
+    "ex_ar": "حصان طروادة فتح باب خلفي.",
+    "use": "trojan = برنامج خبيث بيتخفى في شكل برنامج مفيد.",
+    "ex2": "The trojan hid inside a free game.",
+    "ex2_ar": "حصان طروادة اختبأ جوا لعبة مجانية.",
+    "rel": "malware (برمجية خبيثة) · virus (فيروس)"
+   },
+   {
+    "w": "antivirus",
+    "ipa": "/ˌæntiˈvaɪrəs/",
+    "pron": "أنتيڤايرَس",
+    "pos": "noun",
+    "ar": "مضاد فيروسات",
+    "ex": "The antivirus blocked the download.",
+    "ex_ar": "مضاد الفيروسات منع التحميل.",
+    "use": "antivirus = برنامج بيكتشف ويحذف البرامج الخبيثة.",
+    "ex2": "Update your antivirus weekly.",
+    "ex2_ar": "حدّث مضاد الفيروسات كل أسبوع.",
+    "rel": "security software (برنامج حماية)"
+   },
+   {
+    "w": "botnet",
+    "ipa": "/ˈbɒtnet/",
+    "pron": "بوتنِت",
+    "pos": "noun",
+    "ar": "شبكة أجهزة مخترقة",
+    "ex": "The botnet attacked the website.",
+    "ex_ar": "شبكة الأجهزة المخترقة هاجمت الموقع.",
+    "use": "botnet = شبكة أجهزة مخترقة بيتحكم فيها مهاجم عن بُعد.",
+    "ex2": "Police shut down the botnet.",
+    "ex2_ar": "الشرطة قفلت الشبكة المخترقة.",
+    "rel": "zombie network (شبكة زومبي)"
+   },
+   {
+    "w": "datacenter",
+    "ipa": "/ˈdeɪtəsentə/",
+    "pron": "داتاسِنتَر",
+    "pos": "noun",
+    "ar": "مركز بيانات",
+    "ex": "The datacenter never sleeps.",
+    "ex_ar": "مركز البيانات مش بي نام أبد.",
+    "use": "datacenter = مبنى مليان سيرفرات بتخزن وتشغّل بيانات الإنترنت.",
+    "ex2": "The datacenter uses huge cooling systems.",
+    "ex2_ar": "مركز البيانات بيستخدم تبريد ضخم.",
+    "rel": "server farm (مزرعة سيرفرات) · data hub (مركز بيانات)"
+   },
+   {
+    "w": "motherboard",
+    "ipa": "/ˈmʌðəbɔːd/",
+    "pron": "مَذَربورد",
+    "pos": "noun",
+    "ar": "اللوحة الأم",
+    "ex": "The motherboard connects everything.",
+    "ex_ar": "اللوحة الأم بتوصل كل حاجة.",
+    "use": "motherboard = اللوحة الرئيسية اللي بتركب عليها كل قطع الكمبيوتر.",
+    "ex2": "He replaced the burnt motherboard.",
+    "ex2_ar": "غيّر اللوحة الأم المحروقة.",
+    "rel": "mainboard (لوحة رئيسية) · circuit board (لوحة دوائر)"
+   },
+   {
+    "w": "metadata",
+    "ipa": "/ˈmetədeɪtə/",
+    "pron": "مِتادِيتا",
+    "pos": "noun",
+    "ar": "بيانات وصفية",
+    "ex": "The photo's metadata showed the location.",
+    "ex_ar": "البيانات الوصفية للصورة وضّحت المكان.",
+    "use": "metadata = بيانات عن البيانات: توصيف زي التاريخ والمكان والحجم.",
+    "ex2": "Metadata revealed when the file was edited.",
+    "ex2_ar": "البيانات الوصفية كشفت امتى الملف اتعدّل.",
+    "rel": "file properties (خصائص الملف) · tags (وسوم)"
+   }
+  ],
+  "grammar": {
+   "title": "Inversion with so and such",
+   "ar": "للتأكيد الرسمي بنبدأ الجملة بـ So + صفة أو Such + اسم وبعدين نعكس الفعل والفاعل زي السؤال: So rapid was the change that nobody noticed it = كان التغيير سريع جدًا لدرجة إن محدش لاحظه. Such was the demand that servers crashed = كان الطلب شديد لدرجة إن السيرفرات وقعت. الترتيب العادي: The change was so rapid that...",
+   "examples": [
+    [
+     "So advanced is the processor that it never heats up.",
+     "المعالج متقدم جدًا لدرجة إنه مش بيسخن أبد."
+    ],
+    [
+     "Such was the demand that the site crashed.",
+     "كان الطلب شديد لدرجة إن الموقع وقع."
+    ],
+    [
+     "So tiny is the transistor that millions fit on a chip.",
+     "الترانزستور صغير جدًا لدرجة إن الملايين بتدخل في شريحة."
+    ],
+    [
+     "Such was the damage that the datacenter shut down.",
+     "كان الضرر كبير لدرجة إن مركز البيانات اتقفل."
+    ]
+   ],
+   "note": "الصيغة دي رسمية جدًا وبتتستخدم في الكتابة والأخبار، مش في الكلام اليومي. الفعل المساعد بييجي قبل الفاعل: was the change مش the change was."
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Why did the website crash?",
+    "ar": "ليه الموقع وقع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Such was the demand that the servers failed.",
+    "ar": "الطلب كان شديد لدرجة إن السيرفرات وقعت."
+   },
+   {
+    "spk": "A",
+    "text": "Was it an attack?",
+    "ar": "كان هجوم؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, but a botnet attacked us last month.",
+    "ar": "لأ، بس شبكة مخترقة هاجمتنا الشهر اللي فات."
+   },
+   {
+    "spk": "A",
+    "text": "Did the antivirus catch anything?",
+    "ar": "مضاد الفيروسات مسك حاجة؟"
+   },
+   {
+    "spk": "B",
+    "text": "It found spyware hiding in the cache.",
+    "ar": "لقى برنامج تجسس مختبي في الكاش."
+   },
+   {
+    "spk": "A",
+    "text": "So advanced is this malware!",
+    "ar": "البرمجية الخبيثة دي متقدمة جدًا!"
+   },
+   {
+    "spk": "B",
+    "text": "We moved everything to a new datacenter.",
+    "ar": "نقلنا كل حاجة لمركز بيانات جديد."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ was the demand that the site crashed.",
+    "options": [
+     "Such",
+     "So",
+     "Very",
+     "Too"
+    ],
+    "answer": 0,
+    "why": "Such + was + الفاعل: صيغة تأكيد معكوسة."
+   },
+   {
+    "type": "mcq",
+    "q": "So rapid ___ that nobody noticed it.",
+    "options": [
+     "was the change",
+     "the change was",
+     "did the change",
+     "the change is"
+    ],
+    "answer": 0,
+    "why": "بعد So + صفة بنعكس: was the change."
+   },
+   {
+    "type": "mcq",
+    "q": "A network of hacked computers controlled remotely is a ___.",
+    "options": [
+     "botnet",
+     "cache",
+     "kernel",
+     "compiler"
+    ],
+    "answer": 0,
+    "why": "botnet = شبكة أجهزة مخترقة."
+   },
+   {
+    "type": "mcq",
+    "q": "The main circuit board of a computer is the ___.",
+    "options": [
+     "motherboard",
+     "microchip",
+     "pixel",
+     "mainframe"
+    ],
+    "answer": 0,
+    "why": "motherboard = اللوحة الأم."
+   },
+   {
+    "type": "mcq",
+    "q": "Data about data, like a file's date and location, is ___.",
+    "options": [
+     "metadata",
+     "bytecode",
+     "cache",
+     "runtime"
+    ],
+    "answer": 0,
+    "why": "metadata = بيانات وصفية."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"semiconductor\" mean?",
+    "options": [
+     "كمّي",
+     "شبه موصل",
+     "علم الروبوتات",
+     "ترانزستور"
+    ],
+    "answer": 1,
+    "why": "semiconductor = شبه موصل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"debugger\" mean?",
+    "options": [
+     "نواة النظام",
+     "ذاكرة مؤقتة",
+     "بكسل",
+     "أداة تتبع الأخطاء"
+    ],
+    "answer": 3,
+    "why": "debugger = أداة تتبع الأخطاء"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ runs billions of operations.",
+    "answers": [
+     "processor"
+    ],
+    "why": "الكلمة المناسبة هنا: processor (معالج)"
+   },
+   {
+    "type": "fill",
+    "q": "The bank keeps a ___.",
+    "answers": [
+     "mainframe"
+    ],
+    "why": "الكلمة المناسبة هنا: mainframe (حاسوب مركزي)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ manages the memory.",
+    "answers": [
+     "kernel"
+    ],
+    "why": "الكلمة المناسبة هنا: kernel (نواة النظام)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ attacked the website.",
+    "answers": [
+     "botnet"
+    ],
+    "why": "الكلمة المناسبة هنا: botnet (شبكة أجهزة مخترقة)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"semiconductor\" mean?",
+    "options": [
+     "برنامج تجسس",
+     "كمّي",
+     "شبه موصل",
+     "أداة تتبع الأخطاء"
+    ],
+    "answer": 2,
+    "why": "semiconductor = شبه موصل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"quantum\" mean?",
+    "options": [
+     "شبكة أجهزة مخترقة",
+     "بكسل",
+     "مترجم برمجي",
+     "كمّي"
+    ],
+    "answer": 3,
+    "why": "quantum = كمّي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"pixel\" mean?",
+    "options": [
+     "بكسل",
+     "بيانات وصفية",
+     "مضاد فيروسات",
+     "ترانزستور"
+    ],
+    "answer": 0,
+    "why": "pixel = بكسل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"trojan\" mean?",
+    "options": [
+     "مركز بيانات",
+     "كمّي",
+     "رقاقة إلكترونية",
+     "حصان طروادة"
+    ],
+    "answer": 3,
+    "why": "trojan = حصان طروادة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"metadata\" mean?",
+    "options": [
+     "شبه موصل",
+     "بيانات وصفية",
+     "حاسوب عملاق",
+     "نواة النظام"
+    ],
+    "answer": 1,
+    "why": "metadata = بيانات وصفية"
+   }
+  ],
+  "rev": 2026120208
+ },
+ {
+  "id": "en-c1-u13-l2",
+  "lang": "en",
+  "level": "C1",
+  "unit": 13,
+  "unit_title": "Science and technology",
+  "order": 2,
+  "title": "Scientific research: but for and if it had not been for",
+  "goal": "Discuss scientific research and particles, and express (لولا) with but for and if it had not been for.",
+  "explain_ar": "الدرس ده عن البحث العلمي والجسيمات: specimen, microscope, telescope, replication, causation, outlier, reliability, electron, proton, neutron, nucleus, isotope, alkali, catalyst, fossil, seismology, taxonomy, genus, theorem, conjecture. وفي القواعد: but for وif it had not been for بمعنى لولا.",
+  "vocab": [
+   {
+    "w": "specimen",
+    "ipa": "/ˈspesɪmən/",
+    "pron": "سبِسِمِن",
+    "pos": "noun",
+    "ar": "عينة",
+    "ex": "The specimen arrived frozen.",
+    "ex_ar": "العينة وصلت متجمدة.",
+    "use": "specimen = عينة من نبات أو حيوان أو مادة للفحص والدراسة.",
+    "ex2": "Each specimen was labelled.",
+    "ex2_ar": "كل عينة اتعلّمت بملصق.",
+    "rel": "sample (عينة) · example (نموذج)"
+   },
+   {
+    "w": "microscope",
+    "ipa": "/ˈmaɪkrəskəʊp/",
+    "pron": "مايكروسكوب",
+    "pos": "noun",
+    "ar": "مجهر",
+    "ex": "The microscope revealed bacteria.",
+    "ex_ar": "المجهر كشف البكتيريا.",
+    "use": "microscope = جهاز تكبير الأشياء الدقيقة اللي العين ماتشوفهاش.",
+    "ex2": "She adjusted the microscope lens.",
+    "ex2_ar": "ظبطت عدسة المجهر.",
+    "rel": "magnifier (مكبر) · scope (منظار)"
+   },
+   {
+    "w": "telescope",
+    "ipa": "/ˈtelɪskəʊp/",
+    "pron": "تِلِسكوب",
+    "pos": "noun",
+    "ar": "تلسكوب",
+    "ex": "The telescope captured a new moon.",
+    "ex_ar": "التلسكوب صوّر قمر جديد.",
+    "use": "telescope = جهاز مراقبة الأجسام البعيدة في السماء.",
+    "ex2": "They built the telescope on a mountain.",
+    "ex2_ar": "بنوا التلسكوب على جبل.",
+    "rel": "observatory tool (أداة مرصد)"
+   },
+   {
+    "w": "replication",
+    "ipa": "/ˌreplɪˈkeɪʃn/",
+    "pron": "ريبلِكِشِن",
+    "pos": "noun",
+    "ar": "تكرار التجربة",
+    "ex": "Replication confirmed the results.",
+    "ex_ar": "تكرار التجربة أكد النتائج.",
+    "use": "replication = إعادة التجربة بنفس الطريقة للتأكد من صحة النتائج.",
+    "ex2": "Replication failed in three labs.",
+    "ex2_ar": "التكرار فشل في تلات معامل.",
+    "rel": "repetition (تكرار) · duplication (مضاعفة)"
+   },
+   {
+    "w": "causation",
+    "ipa": "/kɔːˈzeɪʃn/",
+    "pron": "كوزِشِن",
+    "pos": "noun",
+    "ar": "علاقة سببية",
+    "ex": "Correlation is not causation.",
+    "ex_ar": "الارتباط مش سببية.",
+    "use": "causation = إن حاجة تكون السبب المباشر في حاجة تانية.",
+    "ex2": "The study proved causation, not just a link.",
+    "ex2_ar": "الدراسة أثبتت سببية مش مجرد ارتباط.",
+    "rel": "cause (سبب) · cause-and-effect (سبب ونتيجة)"
+   },
+   {
+    "w": "outlier",
+    "ipa": "/ˈaʊtlaɪə/",
+    "pron": "أوتلايَر",
+    "pos": "noun",
+    "ar": "قيمة شاذة",
+    "ex": "One outlier skewed the average.",
+    "ex_ar": "قيمة شاذة واحدة بوّظت المتوسط.",
+    "use": "outlier = قيمة بعيدة جدًا عن باقي البيانات.",
+    "ex2": "The chart excluded the outlier.",
+    "ex2_ar": "الرسم استبعد القيمة الشاذة.",
+    "rel": "exception (استثناء) · anomaly (شذوذ)"
+   },
+   {
+    "w": "reliability",
+    "ipa": "/rɪˌlaɪəˈbɪləti/",
+    "pron": "ريلايابِلِتي",
+    "pos": "noun",
+    "ar": "ثبات النتائج",
+    "ex": "The test has high reliability.",
+    "ex_ar": "الاختبار ثباته عالي.",
+    "use": "reliability = إن الأداة أو الاختبار يدّي نفس النتيجة كل مرة.",
+    "ex2": "They measured the scale's reliability.",
+    "ex2_ar": "قاسوا ثبات المقياس.",
+    "rel": "consistency (ثبات) · dependability (اعتمادية)",
+    "ant": "unreliability (عدم ثبات)"
+   },
+   {
+    "w": "electron",
+    "ipa": "/ɪˈlektrɒn/",
+    "pron": "إلِكترون",
+    "pos": "noun",
+    "ar": "إلكترون",
+    "ex": "The electron carries a negative charge.",
+    "ex_ar": "الإلكترون شايل شحنة سالبة.",
+    "use": "electron = جسيم سالب الشحنة بيدور حوالين نواة الذرة.",
+    "ex2": "Electrons flow through the wire.",
+    "ex2_ar": "الإلكترونات بتجري في السلك.",
+    "rel": "particle (جسيم) · charge carrier (حامل شحنة)"
+   },
+   {
+    "w": "proton",
+    "ipa": "/ˈprəʊtɒn/",
+    "pron": "پروتون",
+    "pos": "noun",
+    "ar": "بروتون",
+    "ex": "The proton is positively charged.",
+    "ex_ar": "البروتون شحنته موجبة.",
+    "use": "proton = جسيم موجب الشحنة جوا نواة الذرة.",
+    "ex2": "A hydrogen nucleus is one proton.",
+    "ex2_ar": "نواة الهيدروجين بروتون واحد.",
+    "rel": "particle (جسيم) · nucleon (نكليون)"
+   },
+   {
+    "w": "neutron",
+    "ipa": "/ˈnjuːtrɒn/",
+    "pron": "نيوترون",
+    "pos": "noun",
+    "ar": "نيوترون",
+    "ex": "The neutron has no charge.",
+    "ex_ar": "النيوترون مالوش شحنة.",
+    "use": "neutron = جسيم متعادل الشحنة جوا نواة الذرة.",
+    "ex2": "Neutrons split the uranium nucleus.",
+    "ex2_ar": "النيوترونات شقّت نواة اليورانيوم.",
+    "rel": "particle (جسيم) · nucleon (نكليون)"
+   },
+   {
+    "w": "nucleus",
+    "ipa": "/ˈnjuːkliəs/",
+    "pron": "نيوكليَس",
+    "pos": "noun",
+    "ar": "نواة",
+    "ex": "The nucleus holds protons and neutrons.",
+    "ex_ar": "النواة فيها البروتونات والنيوترونات.",
+    "use": "nucleus = مركز الذرة أو مركز الخلية.",
+    "ex2": "The cell nucleus contains DNA.",
+    "ex2_ar": "نواة الخلية فيها الحمض النووي.",
+    "rel": "core (مركز) · center (وسط)"
+   },
+   {
+    "w": "isotope",
+    "ipa": "/ˈaɪsətəʊp/",
+    "pron": "آيزوتوب",
+    "pos": "noun",
+    "ar": "نظير مشع",
+    "ex": "Carbon-14 is an isotope.",
+    "ex_ar": "الكربون-14 نظير.",
+    "use": "isotope = نسخة من عنصر بنفس البروتونات لكن نيوترونات مختلفة.",
+    "ex2": "The isotope dates ancient bones.",
+    "ex2_ar": "النظير بيحدد عمر العظام القديمة.",
+    "rel": "variant (متغير) · form (صورة)"
+   },
+   {
+    "w": "alkali",
+    "ipa": "/ˈælkəlaɪ/",
+    "pron": "ألكَلاي",
+    "pos": "noun",
+    "ar": "قلوي",
+    "ex": "The alkali neutralized the acid.",
+    "ex_ar": "القلوي عادّل الحمض.",
+    "use": "alkali = مادة قاعدية بتذوب في المية، عكس الحمض.",
+    "ex2": "Test the soil for alkali.",
+    "ex2_ar": "اختبر التربة للقلوية.",
+    "rel": "base (قاعدة)",
+    "ant": "acid (حمض)"
+   },
+   {
+    "w": "catalyst",
+    "ipa": "/ˈkætəlɪst/",
+    "pron": "كاتالِست",
+    "pos": "noun",
+    "ar": "محفز",
+    "ex": "The catalyst sped up the reaction.",
+    "ex_ar": "المحفز سرّع التفاعل.",
+    "use": "catalyst = مادة بتسرّع التفاعل الكيميائي من غير ما تستهلك.",
+    "ex2": "The discovery was a catalyst for change.",
+    "ex2_ar": "الاكتشاف كان محفز للتغيير.",
+    "rel": "accelerant (مسرّع) · trigger (مطلق)"
+   },
+   {
+    "w": "fossil",
+    "ipa": "/ˈfɒsl/",
+    "pron": "فوسِل",
+    "pos": "noun",
+    "ar": "أحفورة",
+    "ex": "The fossil is a million years old.",
+    "ex_ar": "الأحفورة عمرها مليون سنة.",
+    "use": "fossil = بقايا أو أثر متحجر لكائن قديم.",
+    "ex2": "They dug up a dinosaur fossil.",
+    "ex2_ar": "طلّعوا أحفورة ديناصور.",
+    "rel": "remains (بقايا) · imprint (أثر)"
+   },
+   {
+    "w": "seismology",
+    "ipa": "/saɪzˈmɒlədʒi/",
+    "pron": "سايزمولوجي",
+    "pos": "noun",
+    "ar": "علم الزلازل",
+    "ex": "Seismology tracks the Earth's tremors.",
+    "ex_ar": "علم الزلازل بيتتبع هزات الأرض.",
+    "use": "seismology = علم دراسة الزلازل وموجات الأرض.",
+    "ex2": "Advances in seismology save lives.",
+    "ex2_ar": "تقدم علم الزلازل بينقذ أرواح.",
+    "rel": "earth science (علوم الأرض) · geophysics (جيوفيزياء)"
+   },
+   {
+    "w": "taxonomy",
+    "ipa": "/tækˈsɒnəmi/",
+    "pron": "تاكسونومي",
+    "pos": "noun",
+    "ar": "علم التصنيف",
+    "ex": "Taxonomy groups all living things.",
+    "ex_ar": "علم التصنيف بيجمّع كل الكائنات الحية.",
+    "use": "taxonomy = علم تصنيف الكائنات في مجموعات ورتب.",
+    "ex2": "The new species needed a taxonomy review.",
+    "ex2_ar": "النوع الجديد احتاج مراجعة تصنيفية.",
+    "rel": "classification (تصنيف) · systematics (نظميات)"
+   },
+   {
+    "w": "genus",
+    "ipa": "/ˈdʒiːnəs/",
+    "pron": "جينَس",
+    "pos": "noun",
+    "ar": "جنس",
+    "ex": "The wolf belongs to the genus Canis.",
+    "ex_ar": "الذئب تابع لجنس كانيس.",
+    "use": "genus = رتبة تصنيفية فوق النوع وتحت الفصيلة.",
+    "ex2": "The genus includes ten species.",
+    "ex2_ar": "الجنس ده فيه عشر أنواع.",
+    "rel": "category (فئة) · group (مجموعة)"
+   },
+   {
+    "w": "theorem",
+    "ipa": "/ˈθɪərəm/",
+    "pron": "ثِيورِم",
+    "pos": "noun",
+    "ar": "نظرية رياضية مبرهنة",
+    "ex": "The theorem took years to prove.",
+    "ex_ar": "النظرية المبرهنة خدت سنين عشان تتثبت.",
+    "use": "theorem = قضية رياضية اتثبتت بالبرهان المنطقي.",
+    "ex2": "Pythagoras' theorem is famous.",
+    "ex2_ar": "نظرية فيثاغورس مشهورة.",
+    "rel": "proposition (قضية) · law (قانون)"
+   },
+   {
+    "w": "conjecture",
+    "ipa": "/kənˈdʒektʃə/",
+    "pron": "كونجِكتشَر",
+    "pos": "noun",
+    "ar": "تخمين رياضي",
+    "ex": "The conjecture remains unproven.",
+    "ex_ar": "التخمين لسه من غير برهان.",
+    "use": "conjecture = قضية يُعتقد إنها صحيحة لكن لم تُثبت بعد.",
+    "ex2": "Goldbach's conjecture puzzles mathematicians.",
+    "ex2_ar": "تخمين جولدباخ محيّر الرياضيين.",
+    "rel": "hypothesis (فرضية) · guess (تخمين)"
+   }
+  ],
+  "grammar": {
+   "title": "but for and if it had not been for",
+   "ar": "عشان تقول (لولا): but for + اسم بمعنى لولا وجود الشيء ده: But for the telescope, we would know nothing = لولا التلسكوب ما كنا هنعرف حاجة. وIf it had not been for + اسم: If it had not been for the catalyst, the reaction would have failed. وللمضارع: If it were not for + اسم: If it were not for funding, the lab would close.",
+   "examples": [
+    [
+     "But for the microscope, the bacteria would be invisible.",
+     "لولا المجهر كانت البكتيريا هتفضل مش متشافية."
+    ],
+    [
+     "If it had not been for replication, the error would have spread.",
+     "لولا تكرار التجربة كان الخطأ هينتشر."
+    ],
+    [
+     "But for one outlier, the data was perfect.",
+     "لولا قيمة شاذة واحدة كانت البيانات مثالية."
+    ],
+    [
+     "If it were not for seismology, we could not predict quakes.",
+     "لولا علم الزلازل ما كناش هنقدر نتنبأ بالهزات."
+    ]
+   ],
+   "note": "but for أقصر وأكثر أدبية من if it had not been for. الاتنين بيتبعهم would have + تصريف تالت للماضي."
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "How did they prove causation?",
+    "ar": "أثبتوا السببية إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "If it had not been for replication, we would still doubt it.",
+    "ar": "لولا تكرار التجربة كنا هنفضل شاكين."
+   },
+   {
+    "spk": "A",
+    "text": "Any problems with the data?",
+    "ar": "في مشاكل في البيانات؟"
+   },
+   {
+    "spk": "B",
+    "text": "But for one outlier, the results were clean.",
+    "ar": "لولا قيمة شاذة واحدة كانت النتايج نضيفة."
+   },
+   {
+    "spk": "A",
+    "text": "What did the microscope show?",
+    "ar": "المجهر أظهر إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "A specimen with an unusual nucleus.",
+    "ar": "عينة بنواة غير معتادة."
+   },
+   {
+    "spk": "A",
+    "text": "Will the isotope dating help?",
+    "ar": "التأريخ بالنظائر هيساعد؟"
+   },
+   {
+    "spk": "B",
+    "text": "But for that method, the fossil would stay a mystery.",
+    "ar": "لولا الطريقة دي كانت الأحفورة هتفضل لغز."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ the telescope, we would know nothing of that moon.",
+    "options": [
+     "But for",
+     "Despite",
+     "Because",
+     "Unless"
+    ],
+    "answer": 0,
+    "why": "But for + اسم = لولا."
+   },
+   {
+    "type": "mcq",
+    "q": "If it had not been for the catalyst, the reaction ___ failed.",
+    "options": [
+     "would have",
+     "will have",
+     "would",
+     "had"
+    ],
+    "answer": 0,
+    "why": "لولا + would have + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "A value far from the rest of the data is an ___.",
+    "options": [
+     "outlier",
+     "isotope",
+     "genus",
+     "alkali"
+    ],
+    "answer": 0,
+    "why": "outlier = قيمة شاذة."
+   },
+   {
+    "type": "mcq",
+    "q": "A substance that speeds a reaction without being consumed is a ___.",
+    "options": [
+     "catalyst",
+     "electron",
+     "fossil",
+     "specimen"
+    ],
+    "answer": 0,
+    "why": "catalyst = محفز."
+   },
+   {
+    "type": "mcq",
+    "q": "An unproven mathematical statement is a ___.",
+    "options": [
+     "conjecture",
+     "theorem",
+     "genus",
+     "isotope"
+    ],
+    "answer": 0,
+    "why": "conjecture = تخمين لم يُثبت."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"telescope\" mean?",
+    "options": [
+     "قيمة شاذة",
+     "تلسكوب",
+     "علاقة سببية",
+     "تكرار التجربة"
+    ],
+    "answer": 1,
+    "why": "telescope = تلسكوب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"neutron\" mean?",
+    "options": [
+     "نواة",
+     "نظير مشع",
+     "قلوي",
+     "نيوترون"
+    ],
+    "answer": 3,
+    "why": "neutron = نيوترون"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ arrived frozen.",
+    "answers": [
+     "specimen"
+    ],
+    "why": "الكلمة المناسبة هنا: specimen (عينة)"
+   },
+   {
+    "type": "fill",
+    "q": "___ confirmed the results.",
+    "answers": [
+     "Replication"
+    ],
+    "why": "الكلمة المناسبة هنا: replication (تكرار التجربة)"
+   },
+   {
+    "type": "fill",
+    "q": "The test has high ___.",
+    "answers": [
+     "reliability"
+    ],
+    "why": "الكلمة المناسبة هنا: reliability (ثبات النتائج)"
+   },
+   {
+    "type": "fill",
+    "q": "Carbon-14 is an ___.",
+    "answers": [
+     "isotope"
+    ],
+    "why": "الكلمة المناسبة هنا: isotope (نظير مشع)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"microscope\" mean?",
+    "options": [
+     "قلوي",
+     "بروتون",
+     "علاقة سببية",
+     "مجهر"
+    ],
+    "answer": 3,
+    "why": "microscope = مجهر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"causation\" mean?",
+    "options": [
+     "علاقة سببية",
+     "إلكترون",
+     "نظير مشع",
+     "علم الزلازل"
+    ],
+    "answer": 0,
+    "why": "causation = علاقة سببية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"catalyst\" mean?",
+    "options": [
+     "عينة",
+     "علاقة سببية",
+     "محفز",
+     "علم التصنيف"
+    ],
+    "answer": 2,
+    "why": "catalyst = محفز"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"seismology\" mean?",
+    "options": [
+     "تلسكوب",
+     "علم الزلازل",
+     "ثبات النتائج",
+     "نظرية رياضية مبرهنة"
+    ],
+    "answer": 1,
+    "why": "seismology = علم الزلازل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"theorem\" mean?",
+    "options": [
+     "مجهر",
+     "نيوترون",
+     "نظرية رياضية مبرهنة",
+     "قيمة شاذة"
+    ],
+    "answer": 2,
+    "why": "theorem = نظرية رياضية مبرهنة"
+   }
+  ],
+  "rev": 2026120208
+ },
+ {
+  "id": "en-c1-u13-l3",
+  "lang": "en",
+  "level": "C1",
+  "unit": 13,
+  "unit_title": "Science and technology",
+  "order": 3,
+  "title": "Space exploration: adjectives with to-infinitive",
+  "goal": "Talk about space missions and celestial bodies, and predict with bound to, certain to, due to and likely to.",
+  "explain_ar": "الدرس ده عن الفضاء: orbit, spacecraft, cosmonaut, asteroid, comet, meteor, meteorite, nebula, supernova, eclipse, observatory, probe, rover, lander, module, payload, thruster, booster, propulsion, trajectory. وفي القواعد: bound to وcertain to وdue to وlikely to للتنبؤ.",
+  "vocab": [
+   {
+    "w": "orbit",
+    "ipa": "/ˈɔːbɪt/",
+    "pron": "أوربِت",
+    "pos": "noun",
+    "ar": "مدار",
+    "ex": "The satellite entered orbit.",
+    "ex_ar": "القمر الصناعي دخل المدار.",
+    "use": "orbit = مسار جسم بيدور حوالين جسم أكبر بفعل الجاذبية.",
+    "ex2": "The station circles in low orbit.",
+    "ex2_ar": "المحطة بتدور في مدار منخفض.",
+    "rel": "path (مسار) · trajectory (مسار حركة)"
+   },
+   {
+    "w": "spacecraft",
+    "ipa": "/ˈspeɪskrɑːft/",
+    "pron": "سبِيسكرافت",
+    "pos": "noun",
+    "ar": "مركبة فضائية",
+    "ex": "The spacecraft docked safely.",
+    "ex_ar": "المركبة الفضائية التحمت بأمان.",
+    "use": "spacecraft = أي مركبة مصممة للسفر في الفضاء.",
+    "ex2": "The spacecraft carried four astronauts.",
+    "ex2_ar": "المركبة شالت أربع رواد.",
+    "rel": "spaceship (سفينة فضاء) · vehicle (مركبة)"
+   },
+   {
+    "w": "cosmonaut",
+    "ipa": "/ˈkɒzmənɔːt/",
+    "pron": "كوزمونوت",
+    "pos": "noun",
+    "ar": "رائد فضاء روسي",
+    "ex": "The cosmonaut waved from the window.",
+    "ex_ar": "رائد الفضاء لوّح من الشباك.",
+    "use": "cosmonaut = رائد فضاء روسي، زي astronaut الأمريكية.",
+    "ex2": "The cosmonaut spent a year in orbit.",
+    "ex2_ar": "رائد الفضاء قضى سنة في المدار.",
+    "rel": "astronaut (رائد فضاء) · spaceman (رجل فضاء)"
+   },
+   {
+    "w": "asteroid",
+    "ipa": "/ˈæstərɔɪd/",
+    "pron": "أستَرويد",
+    "pos": "noun",
+    "ar": "كويكب",
+    "ex": "The asteroid missed the Earth.",
+    "ex_ar": "الكويكب عدّى جنب الأرض.",
+    "use": "asteroid = صخرة فضائية صغيرة بتدور حوالين الشمس.",
+    "ex2": "Telescopes track every asteroid.",
+    "ex2_ar": "التلسكوبات بتتتبع كل كويكب.",
+    "rel": "minor planet (كوكب صغير) · rock (صخرة)"
+   },
+   {
+    "w": "comet",
+    "ipa": "/ˈkɒmɪt/",
+    "pron": "كومِت",
+    "pos": "noun",
+    "ar": "مذنب",
+    "ex": "The comet glowed for weeks.",
+    "ex_ar": "المذنب فضل مضيء أسابيع.",
+    "use": "comet = جسم جليدي بيدور حوالين الشمس وليه ذيل مضيء.",
+    "ex2": "The comet returns every 76 years.",
+    "ex2_ar": "المذنب بيرجع كل 76 سنة.",
+    "rel": "asteroid (كويكب) · meteor (شهاب)"
+   },
+   {
+    "w": "meteor",
+    "ipa": "/ˈmiːtiə/",
+    "pron": "مِيتيَر",
+    "pos": "noun",
+    "ar": "شهاب",
+    "ex": "A meteor lit up the sky.",
+    "ex_ar": "شهاب نور السماء.",
+    "use": "meteor = خط ضوء من حجر فضائي بيحترق في الغلاف الجوي.",
+    "ex2": "We watched a meteor shower.",
+    "ex2_ar": "اتفرجنا على زخة شهب.",
+    "rel": "shooting star (نجم ساقط)"
+   },
+   {
+    "w": "meteorite",
+    "ipa": "/ˈmiːtiəraɪt/",
+    "pron": "مِيتيَرايت",
+    "pos": "noun",
+    "ar": "نيزك",
+    "ex": "The meteorite hit the desert.",
+    "ex_ar": "النيزك وقع في الصحرا.",
+    "use": "meteorite = قطعة من حجر فضائي بتصل لسطح الأرض.",
+    "ex2": "The museum displays the meteorite.",
+    "ex2_ar": "المتحف بيعرض النيزك.",
+    "rel": "meteor (شهاب) · rock (صخرة)"
+   },
+   {
+    "w": "nebula",
+    "ipa": "/ˈnebjələ/",
+    "pron": "نِبيولا",
+    "pos": "noun",
+    "ar": "سديم",
+    "ex": "The nebula glows in pink.",
+    "ex_ar": "السديم بيلمع باللون الوردي.",
+    "use": "nebula = سحابة غاز وغبار ضخمة بين النجوم، ومنها بتولد نجوم.",
+    "ex2": "The telescope photographed the nebula.",
+    "ex2_ar": "التلسكوب صوّر السديم.",
+    "rel": "cloud (سحابة) · star cluster (عنقود نجمي)"
+   },
+   {
+    "w": "supernova",
+    "ipa": "/ˌsuːpəˈnəʊvə/",
+    "pron": "سوپَرنوڤا",
+    "pos": "noun",
+    "ar": "مستعر أعظم",
+    "ex": "A supernova outshines a galaxy.",
+    "ex_ar": "المستعر الأعظم بيفوق المجرة لمعانًا.",
+    "use": "supernova = انفجار نجم ضخم في نهاية عمره.",
+    "ex2": "The supernova scattered heavy elements.",
+    "ex2_ar": "المستعر الأعظم نثر العناصر الثقيلة.",
+    "rel": "explosion (انفجار) · stellar blast (انفجار نجمي)"
+   },
+   {
+    "w": "eclipse",
+    "ipa": "/ɪˈklɪps/",
+    "pron": "إكلِپس",
+    "pos": "noun",
+    "ar": "كسوف",
+    "ex": "The eclipse darkened the city.",
+    "ex_ar": "الكسوف ظلّم المدينة.",
+    "use": "eclipse = حجب جسم لضوء جسم تاني: كسوف شمس أو خسوف قمر.",
+    "ex2": "Millions watched the eclipse.",
+    "ex2_ar": "ملايين اتفرجوا على الكسوف.",
+    "rel": "occultation (احتجاب)"
+   },
+   {
+    "w": "observatory",
+    "ipa": "/əbˈzɜːvətri/",
+    "pron": "أوبزِيرڤَتوري",
+    "pos": "noun",
+    "ar": "مرصد",
+    "ex": "The observatory sits on a peak.",
+    "ex_ar": "المرصد واقف على قمة.",
+    "use": "observatory = مبنى فيه تلسكوبات لمراقبة السماء.",
+    "ex2": "The observatory opened its dome.",
+    "ex2_ar": "المرصد فتح قبته.",
+    "rel": "telescope station (محطة تلسكوب)"
+   },
+   {
+    "w": "probe",
+    "ipa": "/prəʊb/",
+    "pron": "پروب",
+    "pos": "noun",
+    "ar": "مسبار",
+    "ex": "The probe sent back photos.",
+    "ex_ar": "المسبار بعت صور.",
+    "use": "probe = مركبة فضائية من غير طاقم بتمشي بعيد لاستكشاف الكواكب.",
+    "ex2": "The probe landed on the comet.",
+    "ex2_ar": "المسبار هبط على المذنب.",
+    "rel": "explorer (مستكشف) · spacecraft (مركبة فضائية)"
+   },
+   {
+    "w": "rover",
+    "ipa": "/ˈrəʊvə/",
+    "pron": "روڤَر",
+    "pos": "noun",
+    "ar": "مركبة جوالة",
+    "ex": "The rover crossed the crater.",
+    "ex_ar": "المركبة الجوالة عبرت الفوهة.",
+    "use": "rover = عربية آلية بتمشي على سطح كوكب أو قمر وتحلل التربة.",
+    "ex2": "The rover drilled into the rock.",
+    "ex2_ar": "الجوالة حفرت في الصخر.",
+    "rel": "vehicle (مركبة) · explorer (مستكشف)"
+   },
+   {
+    "w": "lander",
+    "ipa": "/ˈlændə/",
+    "pron": "لاندَر",
+    "pos": "noun",
+    "ar": "مركبة هبوط",
+    "ex": "The lander touched down gently.",
+    "ex_ar": "مركبة الهبوط نزلت بهدوء.",
+    "use": "lander = مركبة مصممة تهبط على سطح جسم فضائي.",
+    "ex2": "The lander unfolded its panels.",
+    "ex2_ar": "مركبة الهبوط فتحت ألواحها.",
+    "rel": "descent module (وحدة هبوط)"
+   },
+   {
+    "w": "module",
+    "ipa": "/ˈmɒdjuːl/",
+    "pron": "موديول",
+    "pos": "noun",
+    "ar": "وحدة مركبة",
+    "ex": "The module detached from the ship.",
+    "ex_ar": "الوحدة انفصلت عن المركبة.",
+    "use": "module = جزء مستقل من مركبة فضائية أو محطة.",
+    "ex2": "A new module joined the station.",
+    "ex2_ar": "وحدة جديدة انضمت للمحطة.",
+    "rel": "component (مكوّن) · section (قسم)"
+   },
+   {
+    "w": "payload",
+    "ipa": "/ˈpeɪləʊd/",
+    "pron": "پَيلود",
+    "pos": "noun",
+    "ar": "حمولة",
+    "ex": "The rocket carried a heavy payload.",
+    "ex_ar": "الصاروخ شال حمولة تقيلة.",
+    "use": "payload = الحمولة المفيدة اللي الصاروخ أو المركبة بيشيلها.",
+    "ex2": "The payload included two satellites.",
+    "ex2_ar": "الحمولة شملت قمرين صناعيين.",
+    "rel": "cargo (شحنة) · load (حمل)"
+   },
+   {
+    "w": "thruster",
+    "ipa": "/ˈθrʌstə/",
+    "pron": "ثرَستَر",
+    "pos": "noun",
+    "ar": "دافع",
+    "ex": "The thrusters corrected the course.",
+    "ex_ar": "الدفاعات صححت المسار.",
+    "use": "thruster = محرك صغير بيتحكم في اتجاه المركبة في الفضاء.",
+    "ex2": "One thruster failed during docking.",
+    "ex2_ar": "دافع واحد عطل أثناء الالتحام.",
+    "rel": "engine (محرك) · jet (نفاث)"
+   },
+   {
+    "w": "booster",
+    "ipa": "/ˈbuːstə/",
+    "pron": "بوستَر",
+    "pos": "noun",
+    "ar": "معزز صاروخي",
+    "ex": "The boosters fell into the sea.",
+    "ex_ar": "المعززات وقعت في البحر.",
+    "use": "booster = صاروخ إضافي بيدّي دفعة قوية عند الإقلاع وبعدين بينفصل.",
+    "ex2": "The booster detached after two minutes.",
+    "ex2_ar": "المعزز انفصل بعد دقيقتين.",
+    "rel": "rocket stage (مرحلة صاروخ)"
+   },
+   {
+    "w": "propulsion",
+    "ipa": "/prəˈpʌlʃn/",
+    "pron": "پروپَلشِن",
+    "pos": "noun",
+    "ar": "دفع",
+    "ex": "Ion propulsion is slow but efficient.",
+    "ex_ar": "الدفع الأيوني بطيء بس كفء.",
+    "use": "propulsion = أنظمة دفع المركبة للأمام.",
+    "ex2": "The lab tests electric propulsion.",
+    "ex2_ar": "المعمل بيختبر الدفع الكهربائي.",
+    "rel": "thrust (دفعة) · drive (قيادة)"
+   },
+   {
+    "w": "trajectory",
+    "ipa": "/trəˈdʒektəri/",
+    "pron": "تراجِكتوري",
+    "pos": "noun",
+    "ar": "مسار الحركة",
+    "ex": "The trajectory missed the planet.",
+    "ex_ar": "مسار الحركة عدّى جنب الكوكب.",
+    "use": "trajectory = المسار المنحني لجسم متحرك في الفضاء أو الهوا.",
+    "ex2": "Computers plotted the trajectory.",
+    "ex2_ar": "الكمبيوترات رسمت المسار.",
+    "rel": "path (مسار) · course (اتجاه)"
+   }
+  ],
+  "grammar": {
+   "title": "Adjectives with to-infinitive: bound, certain, due, likely",
+   "ar": "صفات بتيجي وراها to + مصدر للتنبؤ: bound to = أكيد هـ (شبه مؤكد): The probe is bound to find ice = المسبار أكيد هيلاقي تلج. certain to = مؤكد: The mission is certain to succeed. likely to = مرجح: The launch is likely to be delayed. due to = مقرر له: The rover is due to land tomorrow. unlikely to = غير مرجح.",
+   "examples": [
+    [
+     "The comet is bound to return.",
+     "المذنب أكيد هيرجع."
+    ],
+    [
+     "The probe is certain to reach the nebula.",
+     "المسبار مؤكد هيوصل للسديم."
+    ],
+    [
+     "The launch is likely to be postponed.",
+     "الإطلاق مرجح يتأجل."
+    ],
+    [
+     "The lander is due to touch down at dawn.",
+     "مركبة الهبوط مقرر لها تنزل عند الفجر."
+    ]
+   ],
+   "note": "bound to أقوى من likely to. due to هنا معناها (مقرر) + مصدر، ومتتلخبطش مع due to + اسم اللي معناها (بسبب)."
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "When is the launch?",
+    "ar": "الإطلاق امتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is due to happen at dawn.",
+    "ar": "مقرر له الفجر."
+   },
+   {
+    "spk": "A",
+    "text": "Will the weather hold?",
+    "ar": "الجو هيسمح؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is likely to stay clear.",
+    "ar": "مرجح يفضل صافي."
+   },
+   {
+    "spk": "A",
+    "text": "What does the payload carry?",
+    "ar": "الحمولة شايلة إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "A probe bound for the asteroid.",
+    "ar": "مسبار متجه للكويكب."
+   },
+   {
+    "spk": "A",
+    "text": "Is success guaranteed?",
+    "ar": "النجاح مضمون؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is bound to succeed; the thrusters are new.",
+    "ar": "أكيد هينجح؛ الدفاعات جديدة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The probe is bound ___ ice under the surface.",
+    "options": [
+     "to find",
+     "finding",
+     "find",
+     "to finding"
+    ],
+    "answer": 0,
+    "why": "bound to + مصدر = أكيد هـ."
+   },
+   {
+    "type": "mcq",
+    "q": "The rover is ___ to land tomorrow.",
+    "options": [
+     "due",
+     "bound for",
+     "certain of",
+     "likely for"
+    ],
+    "answer": 0,
+    "why": "due to + مصدر = مقرر له."
+   },
+   {
+    "type": "mcq",
+    "q": "A burning streak of light in the sky is a ___.",
+    "options": [
+     "meteor",
+     "meteorite",
+     "comet",
+     "nebula"
+    ],
+    "answer": 0,
+    "why": "meteor = شهاب بيحترق في الغلاف الجوي."
+   },
+   {
+    "type": "mcq",
+    "q": "A vehicle that drives on another planet's surface is a ___.",
+    "options": [
+     "rover",
+     "lander",
+     "booster",
+     "module"
+    ],
+    "answer": 0,
+    "why": "rover = مركبة جوالة."
+   },
+   {
+    "type": "mcq",
+    "q": "A cloud of gas and dust where stars are born is a ___.",
+    "options": [
+     "nebula",
+     "supernova",
+     "eclipse",
+     "asteroid"
+    ],
+    "answer": 0,
+    "why": "nebula = سديم."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"cosmonaut\" mean?",
+    "options": [
+     "شهاب",
+     "رائد فضاء روسي",
+     "مذنب",
+     "كويكب"
+    ],
+    "answer": 1,
+    "why": "cosmonaut = رائد فضاء روسي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"eclipse\" mean?",
+    "options": [
+     "مرصد",
+     "مسبار",
+     "مركبة جوالة",
+     "كسوف"
+    ],
+    "answer": 3,
+    "why": "eclipse = كسوف"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ docked safely.",
+    "answers": [
+     "spacecraft"
+    ],
+    "why": "الكلمة المناسبة هنا: spacecraft (مركبة فضائية)"
+   },
+   {
+    "type": "fill",
+    "q": "A ___ lit up the sky.",
+    "answers": [
+     "meteor"
+    ],
+    "why": "الكلمة المناسبة هنا: meteor (شهاب)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ sent back photos.",
+    "answers": [
+     "probe"
+    ],
+    "why": "الكلمة المناسبة هنا: probe (مسبار)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ fell into the sea.",
+    "answers": [
+     "boosters"
+    ],
+    "why": "الكلمة المناسبة هنا: booster (معزز صاروخي)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"orbit\" mean?",
+    "options": [
+     "مدار",
+     "كويكب",
+     "مسبار",
+     "سديم"
+    ],
+    "answer": 0,
+    "why": "orbit = مدار"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"asteroid\" mean?",
+    "options": [
+     "كويكب",
+     "مرصد",
+     "وحدة مركبة",
+     "نيزك"
+    ],
+    "answer": 0,
+    "why": "asteroid = كويكب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"supernova\" mean?",
+    "options": [
+     "مسار الحركة",
+     "مستعر أعظم",
+     "مسبار",
+     "حمولة"
+    ],
+    "answer": 1,
+    "why": "supernova = مستعر أعظم"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"lander\" mean?",
+    "options": [
+     "مدار",
+     "مذنب",
+     "مركبة هبوط",
+     "دافع"
+    ],
+    "answer": 2,
+    "why": "lander = مركبة هبوط"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"thruster\" mean?",
+    "options": [
+     "دافع",
+     "كويكب",
+     "سديم",
+     "مسار الحركة"
+    ],
+    "answer": 0,
+    "why": "thruster = دافع"
+   }
+  ],
+  "rev": 2026120208
+ },
+ {
+  "id": "en-c1-u13-test",
+  "lang": "en",
+  "level": "C1",
+  "unit": 13,
+  "unit_title": "Science and technology",
+  "order": 4,
+  "title": "Unit 13 review test: Science and technology",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة 13: كلمات العلم والتكنولوجيا والفضاء، وقواعد الوحدة (القلب مع so/such، وbut for بمعنى لولا، وbound/certain/due/likely + to). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "cache",
+    "ipa": "/kæʃ/",
+    "pron": "كاش",
+    "pos": "noun",
+    "ar": "ذاكرة مؤقتة",
+    "ex": "The cache speeds up loading.",
+    "ex_ar": "الكاش بيسرّع التحميل.",
+    "use": "cache = ذاكرة مؤقتة سريعة بتحتفظ بالبيانات المستخدمة كتير.",
+    "ex2": "Clear the cache and try again.",
+    "ex2_ar": "امسح الكاش وجرب تاني.",
+    "rel": "buffer (مخزن مؤقت) · memory (ذاكرة)"
+   },
+   {
+    "w": "theorem",
+    "ipa": "/ˈθɪərəm/",
+    "pron": "ثِيورِم",
+    "pos": "noun",
+    "ar": "نظرية رياضية مبرهنة",
+    "ex": "The theorem took years to prove.",
+    "ex_ar": "النظرية المبرهنة خدت سنين عشان تتثبت.",
+    "use": "theorem = قضية رياضية اتثبتت بالبرهان المنطقي.",
+    "ex2": "Pythagoras' theorem is famous.",
+    "ex2_ar": "نظرية فيثاغورس مشهورة.",
+    "rel": "proposition (قضية) · law (قانون)"
+   },
+   {
+    "w": "telescope",
+    "ipa": "/ˈtelɪskəʊp/",
+    "pron": "تِلِسكوب",
+    "pos": "noun",
+    "ar": "تلسكوب",
+    "ex": "The telescope captured a new moon.",
+    "ex_ar": "التلسكوب صوّر قمر جديد.",
+    "use": "telescope = جهاز مراقبة الأجسام البعيدة في السماء.",
+    "ex2": "They built the telescope on a mountain.",
+    "ex2_ar": "بنوا التلسكوب على جبل.",
+    "rel": "observatory tool (أداة مرصد)"
+   },
+   {
+    "w": "conjecture",
+    "ipa": "/kənˈdʒektʃə/",
+    "pron": "كونجِكتشَر",
+    "pos": "noun",
+    "ar": "تخمين رياضي",
+    "ex": "The conjecture remains unproven.",
+    "ex_ar": "التخمين لسه من غير برهان.",
+    "use": "conjecture = قضية يُعتقد إنها صحيحة لكن لم تُثبت بعد.",
+    "ex2": "Goldbach's conjecture puzzles mathematicians.",
+    "ex2_ar": "تخمين جولدباخ محيّر الرياضيين.",
+    "rel": "hypothesis (فرضية) · guess (تخمين)"
+   },
+   {
+    "w": "observatory",
+    "ipa": "/əbˈzɜːvətri/",
+    "pron": "أوبزِيرڤَتوري",
+    "pos": "noun",
+    "ar": "مرصد",
+    "ex": "The observatory sits on a peak.",
+    "ex_ar": "المرصد واقف على قمة.",
+    "use": "observatory = مبنى فيه تلسكوبات لمراقبة السماء.",
+    "ex2": "The observatory opened its dome.",
+    "ex2_ar": "المرصد فتح قبته.",
+    "rel": "telescope station (محطة تلسكوب)"
+   },
+   {
+    "w": "payload",
+    "ipa": "/ˈpeɪləʊd/",
+    "pron": "پَيلود",
+    "pos": "noun",
+    "ar": "حمولة",
+    "ex": "The rocket carried a heavy payload.",
+    "ex_ar": "الصاروخ شال حمولة تقيلة.",
+    "use": "payload = الحمولة المفيدة اللي الصاروخ أو المركبة بيشيلها.",
+    "ex2": "The payload included two satellites.",
+    "ex2_ar": "الحمولة شملت قمرين صناعيين.",
+    "rel": "cargo (شحنة) · load (حمل)"
+   },
+   {
+    "w": "kernel",
+    "ipa": "/ˈkɜːnl/",
+    "pron": "كِيرنَل",
+    "pos": "noun",
+    "ar": "نواة النظام",
+    "ex": "The kernel manages the memory.",
+    "ex_ar": "النواة بتدير الذاكرة.",
+    "use": "kernel = قلب نظام التشغيل اللي بيتحكم في العتاد والموارد.",
+    "ex2": "A kernel update fixed the bug.",
+    "ex2_ar": "تحديث النواة صلّح العطل.",
+    "rel": "core (نواة) · heart (قلب)"
+   },
+   {
+    "w": "proton",
+    "ipa": "/ˈprəʊtɒn/",
+    "pron": "پروتون",
+    "pos": "noun",
+    "ar": "بروتون",
+    "ex": "The proton is positively charged.",
+    "ex_ar": "البروتون شحنته موجبة.",
+    "use": "proton = جسيم موجب الشحنة جوا نواة الذرة.",
+    "ex2": "A hydrogen nucleus is one proton.",
+    "ex2_ar": "نواة الهيدروجين بروتون واحد.",
+    "rel": "particle (جسيم) · nucleon (نكليون)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 13 review",
+   "ar": "مراجعة: القلب مع so وsuch، وbut for وif it had not been for، والصفات + to للتنبؤ.",
+   "examples": [
+    [
+     "So advanced is the processor that it never heats up.",
+     "المعالج متقدم جدًا لدرجة إنه مش بيسخن أبد."
+    ],
+    [
+     "But for the microscope, the bacteria would be invisible.",
+     "لولا المجهر كانت البكتيريا هتفضل مش متشافية."
+    ],
+    [
+     "The launch is likely to be postponed.",
+     "الإطلاق مرجح يتأجل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Why did the website crash?",
+    "ar": "ليه الموقع وقع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Such was the demand that the servers failed.",
+    "ar": "الطلب كان شديد لدرجة إن السيرفرات وقعت."
+   },
+   {
+    "spk": "A",
+    "text": "How did they prove causation?",
+    "ar": "أثبتوا السببية إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "If it had not been for replication, we would still doubt it.",
+    "ar": "لولا تكرار التجربة كنا هنفضل شاكين."
+   },
+   {
+    "spk": "A",
+    "text": "When is the launch?",
+    "ar": "الإطلاق امتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is due to happen at dawn.",
+    "ar": "مقرر له الفجر."
+   },
+   {
+    "spk": "A",
+    "text": "Is success guaranteed?",
+    "ar": "النجاح مضمون؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is bound to succeed; the thrusters are new.",
+    "ar": "أكيد هينجح؛ الدفاعات جديدة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ was the demand that the site crashed.",
+    "options": [
+     "Such",
+     "So",
+     "Very",
+     "Too"
+    ],
+    "answer": 0,
+    "why": "Such + was + الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "So rapid ___ that nobody noticed it.",
+    "options": [
+     "was the change",
+     "the change was",
+     "did the change",
+     "the change is"
+    ],
+    "answer": 0,
+    "why": "بعد So + صفة بنعكس."
+   },
+   {
+    "type": "mcq",
+    "q": "___ the telescope, we would know nothing of that moon.",
+    "options": [
+     "But for",
+     "Despite",
+     "Because",
+     "Unless"
+    ],
+    "answer": 0,
+    "why": "But for + اسم = لولا."
+   },
+   {
+    "type": "mcq",
+    "q": "If it had not been for replication, the error ___ spread.",
+    "options": [
+     "would have",
+     "will have",
+     "would",
+     "had"
+    ],
+    "answer": 0,
+    "why": "لولا + would have + تصريف تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "The probe is bound ___ ice under the surface.",
+    "options": [
+     "to find",
+     "finding",
+     "find",
+     "to finding"
+    ],
+    "answer": 0,
+    "why": "bound to + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "A network of hacked computers controlled remotely is a ___.",
+    "options": [
+     "botnet",
+     "cache",
+     "kernel",
+     "compiler"
+    ],
+    "answer": 0,
+    "why": "botnet = شبكة أجهزة مخترقة."
+   },
+   {
+    "type": "mcq",
+    "q": "A substance that speeds a reaction without being consumed is a ___.",
+    "options": [
+     "catalyst",
+     "electron",
+     "fossil",
+     "specimen"
+    ],
+    "answer": 0,
+    "why": "catalyst = محفز."
+   },
+   {
+    "type": "mcq",
+    "q": "A cloud of gas and dust where stars are born is a ___.",
+    "options": [
+     "nebula",
+     "supernova",
+     "eclipse",
+     "asteroid"
+    ],
+    "answer": 0,
+    "why": "nebula = سديم."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"cache\" mean?",
+    "options": [
+     "شبه موصل",
+     "رقاقة إلكترونية",
+     "معالج",
+     "ذاكرة مؤقتة"
+    ],
+    "answer": 3,
+    "why": "cache = ذاكرة مؤقتة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"theorem\" mean?",
+    "options": [
+     "نظرية رياضية مبرهنة",
+     "ترانزستور",
+     "علم الروبوتات",
+     "كمّي"
+    ],
+    "answer": 0,
+    "why": "theorem = نظرية رياضية مبرهنة"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ captured a new moon.",
+    "answers": [
+     "telescope"
+    ],
+    "why": "الكلمة المناسبة هنا: telescope (تلسكوب)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ remains unproven.",
+    "answers": [
+     "conjecture"
+    ],
+    "why": "الكلمة المناسبة هنا: conjecture (تخمين رياضي)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ sits on a peak.",
+    "answers": [
+     "observatory"
+    ],
+    "why": "الكلمة المناسبة هنا: observatory (مرصد)"
+   },
+   {
+    "type": "fill",
+    "q": "The rocket carried a heavy ___.",
+    "answers": [
+     "payload"
+    ],
+    "why": "الكلمة المناسبة هنا: payload (حمولة)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"kernel\" mean?",
+    "options": [
+     "حاسوب عملاق",
+     "نواة النظام",
+     "مترجم برمجي",
+     "حاسوب مركزي"
+    ],
+    "answer": 1,
+    "why": "kernel = نواة النظام"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"proton\" mean?",
+    "options": [
+     "بكسل",
+     "برنامج تجسس",
+     "أداة تتبع الأخطاء",
+     "بروتون"
+    ],
+    "answer": 3,
+    "why": "proton = بروتون"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ speeds up loading.",
+    "answers": [
+     "cache"
+    ],
+    "why": "الكلمة المناسبة هنا: cache (ذاكرة مؤقتة)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ took years to prove.",
+    "answers": [
+     "theorem"
+    ],
+    "why": "الكلمة المناسبة هنا: theorem (نظرية رياضية مبرهنة)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ captured a new moon.",
+    "answers": [
+     "telescope"
+    ],
+    "why": "الكلمة المناسبة هنا: telescope (تلسكوب)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"cache\" mean?",
+    "options": [
+     "ذاكرة مؤقتة",
+     "بكسل",
+     "أداة تتبع الأخطاء",
+     "برنامج تجسس"
+    ],
+    "answer": 0,
+    "why": "cache = ذاكرة مؤقتة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"theorem\" mean?",
+    "options": [
+     "شبكة أجهزة مخترقة",
+     "نظرية رياضية مبرهنة",
+     "مضاد فيروسات",
+     "حصان طروادة"
+    ],
+    "answer": 1,
+    "why": "theorem = نظرية رياضية مبرهنة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"telescope\" mean?",
+    "options": [
+     "بيانات وصفية",
+     "مركز بيانات",
+     "تلسكوب",
+     "اللوحة الأم"
+    ],
+    "answer": 2,
+    "why": "telescope = تلسكوب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"conjecture\" mean?",
+    "options": [
+     "تخمين رياضي",
+     "مجهر",
+     "تكرار التجربة",
+     "عينة"
+    ],
+    "answer": 0,
+    "why": "conjecture = تخمين رياضي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"observatory\" mean?",
+    "options": [
+     "مرصد",
+     "قيمة شاذة",
+     "ثبات النتائج",
+     "علاقة سببية"
+    ],
+    "answer": 0,
+    "why": "observatory = مرصد"
+   }
+  ],
+  "rev": 2026120208
  }
 ]
