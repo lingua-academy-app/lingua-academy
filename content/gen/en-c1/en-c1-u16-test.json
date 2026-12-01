@@ -1,0 +1,441 @@
+{
+ "id": "en-c1-u16-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 16,
+ "unit_title": "Land, farming and buildings",
+ "order": 4,
+ "title": "Unit 16 review test: Land, farming and buildings",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 16: كلمات الزراعة والعمارة، وقواعد الوحدة (أفعال الإدراك، وnot so much as، وbe it X or Y). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "beam",
+   "ipa": "/biːm/",
+   "pron": "بيم",
+   "pos": "noun",
+   "ar": "عارضة",
+   "ex": "The oak beam cracked.",
+   "ex_ar": "عارضة البلوط اتشقت.",
+   "use": "beam = عارضة خشبية أو معدنية بتحمل السقف.",
+   "ex2": "Steel beams hold the roof.",
+   "ex2_ar": "عوارض الصلب شايلة السقف.",
+   "rel": "girder (جسر عارضة) · rafter (جائز)"
+  },
+  {
+   "w": "sty",
+   "ipa": "/staɪ/",
+   "pron": "سْتاي",
+   "pos": "noun",
+   "ar": "زريبة خنازير",
+   "ex": "The pigs rolled in the sty.",
+   "ex_ar": "الخنازير اتمرغت في الزريبة.",
+   "use": "sty = حظيرة صغيرة للخنازير.",
+   "ex2": "The sty needs cleaning daily.",
+   "ex2_ar": "الزريبة محتاجة تنضيف كل يوم.",
+   "rel": "pigpen (حظيرة خنازير) · pen (حظيرة)"
+  },
+  {
+   "w": "agriculture",
+   "ipa": "/ˈæɡrɪkʌltʃə/",
+   "pron": "أجرِكَلتشَر",
+   "pos": "noun",
+   "ar": "زراعة",
+   "ex": "Agriculture feeds the nation.",
+   "ex_ar": "الزراعة بتطعم الشعب.",
+   "use": "agriculture = علم وصناعة الزراعة وتربية الحيوان.",
+   "ex2": "Agriculture employs millions here.",
+   "ex2_ar": "الزراعة بتشغّل ملايين هنا.",
+   "rel": "farming (فلاحة) · cultivation (استصلاح)"
+  },
+  {
+   "w": "vault",
+   "ipa": "/vɔːlt/",
+   "pron": "ڤولت",
+   "pos": "noun",
+   "ar": "قبو مقوس",
+   "ex": "The vault spans the hall.",
+   "ex_ar": "القبو المقوس مغطي القاعة.",
+   "use": "vault = سقف أو قبو مقوس من حجر أو طوب، ومعنى تاني: خزنة.",
+   "ex2": "The stone vault survived the fire.",
+   "ex2_ar": "القبو الحجري نجا من الحريق.",
+   "rel": "arched ceiling (سقف مقوس) · crypt (سراديب)"
+  },
+  {
+   "w": "pavilion",
+   "ipa": "/pəˈvɪliən/",
+   "pron": "پاڤِليَن",
+   "pos": "noun",
+   "ar": "جناح مفتوح",
+   "ex": "The pavilion hosts the exhibitions.",
+   "ex_ar": "الجناح بيستضيف المعارض.",
+   "use": "pavilion = مبنى خفيف مفتوح للمعارض أو الحدائق أو الرياضة.",
+   "ex2": "They rested in the garden pavilion.",
+   "ex2_ar": "استريحوا في جناح الجنينة.",
+   "rel": "kiosk (كشك كبير) · gazebo (مظلة حديقة)"
+  },
+  {
+   "w": "scaffold",
+   "ipa": "/ˈskæfəʊld/",
+   "pron": "سكافولد",
+   "pos": "noun",
+   "ar": "سقالة",
+   "ex": "The workers climbed the scaffold.",
+   "ex_ar": "العمال طلعوا السقالة.",
+   "use": "scaffold = هيكل مؤقت بيوقف عليه العمال أثناء البناء.",
+   "ex2": "The scaffold shook in the wind.",
+   "ex2_ar": "السقالة اهتزت في الهوا.",
+   "rel": "scaffolding (سقالات) · platform (منصة)"
+  },
+  {
+   "w": "cupola",
+   "ipa": "/ˈkjuːpələ/",
+   "pron": "كيوپَلا",
+   "pos": "noun",
+   "ar": "قبة صغيرة",
+   "ex": "The cupola crowns the chapel.",
+   "ex_ar": "القبة الصغيرة متوّجة الكنيسة.",
+   "use": "cupola = قبة صغيرة فوق سقف أو قبة أكبر.",
+   "ex2": "Light enters through the cupola.",
+   "ex2_ar": "النور بيدخل من القبة الصغيرة.",
+   "rel": "dome (قبة) · lantern (فانوس قبة)"
+  },
+  {
+   "w": "furrow",
+   "ipa": "/ˈfʌrəʊ/",
+   "pron": "فَرو",
+   "pos": "noun",
+   "ar": "أتون حرث",
+   "ex": "The plough cut deep furrows.",
+   "ex_ar": "المحراث فتح أتونات عميقة.",
+   "use": "furrow = خط طويل ضيق بيعمله المحراث في الأرض.",
+   "ex2": "Seeds fell into the furrows.",
+   "ex2_ar": "البذور وقعت في الأتونات.",
+   "rel": "groove (أخدود) · trench (خندق)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 16 review",
+  "ar": "مراجعة: أفعال الإدراك مع المصدر أو ing، وnot so much X as Y، وbe it X or Y.",
+  "examples": [
+   [
+    "I watched the farmers sow the whole field.",
+    "اتفرجت على الفلاحين وهم بيزرعوا الحقل كله."
+   ],
+   [
+    "It is not so much a farm as a factory.",
+    "مش مزرعة بقدر ما هي مصنع."
+   ],
+   [
+    "Be it rain or drought, the farmers keep working.",
+    "سواء مطر أو جفاف، الفلاحين بيشتغلوا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What did you see at the farm?",
+   "ar": "شفت إيه في المزرعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I watched the farmers sow the whole field.",
+   "ar": "اتفرجت على الفلاحين وهم بيزرعوا الحقل كله."
+  },
+  {
+   "spk": "A",
+   "text": "Is that place a farm?",
+   "ar": "المكان ده مزرعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is not so much a farm as a factory.",
+   "ar": "مش مزرعة بقدر ما هو مصنع."
+  },
+  {
+   "spk": "A",
+   "text": "Do you only restore mosques?",
+   "ar": "بترمموا جوامع بس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Every building, be it mosque or church, gets our care.",
+   "ar": "كل مبنى، سواء جامع أو كنيسة، بياخد عنايتنا."
+  },
+  {
+   "spk": "A",
+   "text": "What holds that huge wall?",
+   "ar": "إيه اللي ماسك الحيطة الضخمة دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "A buttress on each side.",
+   "ar": "دعامة على كل جنب."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I watched them ___ the whole field from start to finish.",
+   "options": [
+    "sow",
+    "sowing",
+    "sown",
+    "to sow"
+   ],
+   "answer": 0,
+   "why": "مصدر مجرد للحدث الكامل."
+  },
+  {
+   "type": "mcq",
+   "q": "I heard the rain ___ on the roof as I slept.",
+   "options": [
+    "falling",
+    "fall",
+    "fell",
+    "to fall"
+   ],
+   "answer": 0,
+   "why": "ing لحدث مستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "It is not so much a farm ___ a factory.",
+   "options": [
+    "as",
+    "than",
+    "like",
+    "but"
+   ],
+   "answer": 0,
+   "why": "not so much A as B."
+  },
+  {
+   "type": "mcq",
+   "q": "___ it rain or drought, the farmers keep working.",
+   "options": [
+    "Be",
+    "Is",
+    "Being",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "be it X or Y."
+  },
+  {
+   "type": "mcq",
+   "q": "A glass building that keeps plants warm is a ___.",
+   "options": [
+    "greenhouse",
+    "barn",
+    "granary",
+    "orchard"
+   ],
+   "answer": 0,
+   "why": "greenhouse = صوبة."
+  },
+  {
+   "type": "mcq",
+   "q": "Cutting the wool off sheep is called ___.",
+   "options": [
+    "shearing",
+    "threshing",
+    "winnowing",
+    "ploughing"
+   ],
+   "answer": 0,
+   "why": "shearing = جز الصوف."
+  },
+  {
+   "type": "mcq",
+   "q": "An external stone support for a wall is a ___.",
+   "options": [
+    "buttress",
+    "girder",
+    "scaffold",
+    "beam"
+   ],
+   "answer": 0,
+   "why": "buttress = دعامة خارجية."
+  },
+  {
+   "type": "mcq",
+   "q": "A small dome on top of a roof is a ___.",
+   "options": [
+    "cupola",
+    "spire",
+    "belfry",
+    "atrium"
+   ],
+   "answer": 0,
+   "why": "cupola = قبة صغيرة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"beam\" mean?",
+   "options": [
+    "غلة وإنتاجية",
+    "حصاد",
+    "محصول",
+    "عارضة"
+   ],
+   "answer": 3,
+   "why": "beam = عارضة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sty\" mean?",
+   "options": [
+    "زريبة خنازير",
+    "يزرع ويبذر",
+    "يحصد",
+    "يحرث"
+   ],
+   "answer": 0,
+   "why": "sty = زريبة خنازير"
+  },
+  {
+   "type": "fill",
+   "q": "___ feeds the nation.",
+   "answers": [
+    "Agriculture"
+   ],
+   "why": "الكلمة المناسبة هنا: agriculture (زراعة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ spans the hall.",
+   "answers": [
+    "vault"
+   ],
+   "why": "الكلمة المناسبة هنا: vault (قبو مقوس)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ hosts the exhibitions.",
+   "answers": [
+    "pavilion"
+   ],
+   "why": "الكلمة المناسبة هنا: pavilion (جناح مفتوح)"
+  },
+  {
+   "type": "fill",
+   "q": "The workers climbed the ___.",
+   "answers": [
+    "scaffold"
+   ],
+   "why": "الكلمة المناسبة هنا: scaffold (سقالة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cupola\" mean?",
+   "options": [
+    "ري",
+    "قبة صغيرة",
+    "مبيد أعشاب",
+    "سماد"
+   ],
+   "answer": 1,
+   "why": "cupola = قبة صغيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"furrow\" mean?",
+   "options": [
+    "كمبوست",
+    "صوبة زراعية",
+    "روث الحيوانات",
+    "أتون حرث"
+   ],
+   "answer": 3,
+   "why": "furrow = أتون حرث"
+  },
+  {
+   "type": "fill",
+   "q": "The oak ___ cracked.",
+   "answers": [
+    "beam"
+   ],
+   "why": "الكلمة المناسبة هنا: beam (عارضة)"
+  },
+  {
+   "type": "fill",
+   "q": "The pigs rolled in the ___.",
+   "answers": [
+    "sty"
+   ],
+   "why": "الكلمة المناسبة هنا: sty (زريبة خنازير)"
+  },
+  {
+   "type": "fill",
+   "q": "___ feeds the nation.",
+   "answers": [
+    "Agriculture"
+   ],
+   "why": "الكلمة المناسبة هنا: agriculture (زراعة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"beam\" mean?",
+   "options": [
+    "عارضة",
+    "كمبوست",
+    "روث الحيوانات",
+    "صوبة زراعية"
+   ],
+   "answer": 0,
+   "why": "beam = عارضة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sty\" mean?",
+   "options": [
+    "ينبت",
+    "زريبة خنازير",
+    "شجيرة صغيرة",
+    "شتلة"
+   ],
+   "answer": 1,
+   "why": "sty = زريبة خنازير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"agriculture\" mean?",
+   "options": [
+    "جرار زراعي",
+    "زراعة واستصلاح",
+    "زراعة",
+    "علم المحاصيل"
+   ],
+   "answer": 2,
+   "why": "agriculture = زراعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vault\" mean?",
+   "options": [
+    "قبو مقوس",
+    "حوض علف",
+    "علف",
+    "تربية الحيوان"
+   ],
+   "answer": 0,
+   "why": "vault = قبو مقوس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pavilion\" mean?",
+   "options": [
+    "جناح مفتوح",
+    "جز الصوف",
+    "صوف الخروف",
+    "سيلاج"
+   ],
+   "answer": 0,
+   "why": "pavilion = جناح مفتوح"
+  }
+ ]
+}

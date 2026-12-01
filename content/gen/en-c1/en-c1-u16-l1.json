@@ -1,0 +1,520 @@
+{
+ "id": "en-c1-u16-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 16,
+ "unit_title": "Land, farming and buildings",
+ "order": 1,
+ "title": "Crops and cultivation: verbs of perception",
+ "goal": "Talk about farming and crops, and use verbs of perception with bare infinitive or -ing.",
+ "explain_ar": "الدرس ده عن الزراعة والمحاصيل: agriculture, crop, harvest, yield, sow, reap, plough, irrigation, fertilizer, herbicide, manure, compost, greenhouse, seedling, sapling, germinate, cultivation, agronomy, furrow, tractor. وفي القواعد: أفعال الإدراك مع المصدر أو ing.",
+ "vocab": [
+  {
+   "w": "agriculture",
+   "ipa": "/ˈæɡrɪkʌltʃə/",
+   "pron": "أجرِكَلتشَر",
+   "pos": "noun",
+   "ar": "زراعة",
+   "ex": "Agriculture feeds the nation.",
+   "ex_ar": "الزراعة بتطعم الشعب.",
+   "use": "agriculture = علم وصناعة الزراعة وتربية الحيوان.",
+   "ex2": "Agriculture employs millions here.",
+   "ex2_ar": "الزراعة بتشغّل ملايين هنا.",
+   "rel": "farming (فلاحة) · cultivation (استصلاح)"
+  },
+  {
+   "w": "crop",
+   "ipa": "/krɒp/",
+   "pron": "كروپ",
+   "pos": "noun",
+   "ar": "محصول",
+   "ex": "The crop failed in the drought.",
+   "ex_ar": "المحصول فشل في الجفاف.",
+   "use": "crop = نبات مزروع للحصاد زي القمح والقطن.",
+   "ex2": "This year's crop looks healthy.",
+   "ex2_ar": "محصول السنة دي شكله سليم.",
+   "rel": "produce (محاصيل) · yield (غلة)"
+  },
+  {
+   "w": "harvest",
+   "ipa": "/ˈhɑːvɪst/",
+   "pron": "هارڤِست",
+   "pos": "noun",
+   "ar": "حصاد",
+   "ex": "The harvest came early.",
+   "ex_ar": "الحصاد جه بدري.",
+   "use": "harvest = موسم جمع المحصول أو كمية المحصول نفسها.",
+   "ex2": "A good harvest lowers prices.",
+   "ex2_ar": "الحصاد الكويس بينزّل الأسعار.",
+   "rel": "reaping (حصاد) · gathering (جمع)"
+  },
+  {
+   "w": "yield",
+   "ipa": "/jiːld/",
+   "pron": "ييلد",
+   "pos": "noun",
+   "ar": "غلة وإنتاجية",
+   "ex": "The yield doubled this year.",
+   "ex_ar": "الغلة اتضاعفت السنة دي.",
+   "use": "yield = كمية المحصول المنتج من الأرض، وكفعل: ينتج أو يستسلم.",
+   "ex2": "High yield feeds more people.",
+   "ex2_ar": "الإنتاجية العالية بتطعم ناس أكتر.",
+   "rel": "output (إنتاج) · production (محصول)"
+  },
+  {
+   "w": "sow",
+   "ipa": "/səʊ/",
+   "pron": "سو",
+   "pos": "verb",
+   "ar": "يزرع ويبذر",
+   "ex": "They sow wheat in November.",
+   "ex_ar": "بيزرعوا القمح في نوفمبر.",
+   "use": "sow = بذر البذور في الأرض.",
+   "ex2": "Farmers sow before the rains.",
+   "ex2_ar": "الفلاحين بيزرعوا قبل المطرة.",
+   "rel": "plant (يزرع) · seed (يبذر)",
+   "ant": "reap (يحصد)"
+  },
+  {
+   "w": "reap",
+   "ipa": "/riːp/",
+   "pron": "ريپ",
+   "pos": "verb",
+   "ar": "يحصد",
+   "ex": "They reap what they sow.",
+   "ex_ar": "بيحصدوا اللي زرعوه.",
+   "use": "reap = حصاد المحصول، ومجازيًا: جني النتائج.",
+   "ex2": "She reaped the rewards of hard work.",
+   "ex2_ar": "حصدت ثمار شغلها الجاد.",
+   "rel": "harvest (يحصد) · gather (يجمع)",
+   "ant": "sow (يزرع)"
+  },
+  {
+   "w": "plough",
+   "ipa": "/plaʊ/",
+   "pron": "پلاو",
+   "pos": "verb",
+   "ar": "يحرث",
+   "ex": "They plough the field at dawn.",
+   "ex_ar": "بيحرثوا الحقل عند الفجر.",
+   "use": "plough = حرث الأرض وتقليبها قبل الزراعة (بالأمريكي plow).",
+   "ex2": "The tractor ploughs fast.",
+   "ex2_ar": "الجرار بيحرث بسرعة.",
+   "rel": "till (يفلح) · cultivate (يستصلح)"
+  },
+  {
+   "w": "irrigation",
+   "ipa": "/ˌɪrɪˈɡeɪʃn/",
+   "pron": "إرِجِشِن",
+   "pos": "noun",
+   "ar": "ري",
+   "ex": "Irrigation saved the valley.",
+   "ex_ar": "الري أنقذ الوادي.",
+   "use": "irrigation = توصيل المية للأرض الزراعية صناعيًا.",
+   "ex2": "Drip irrigation saves water.",
+   "ex2_ar": "الري بالتنقيط بيوفّر مية.",
+   "rel": "watering (سقي)"
+  },
+  {
+   "w": "fertilizer",
+   "ipa": "/ˈfɜːtɪlaɪzə/",
+   "pron": "فِيرتِلايزَر",
+   "pos": "noun",
+   "ar": "سماد",
+   "ex": "The fertilizer boosted growth.",
+   "ex_ar": "السماد زوّد النمو.",
+   "use": "fertilizer = مادة بتغذي التربة وتزود المحصول.",
+   "ex2": "They spread organic fertilizer.",
+   "ex2_ar": "وزعوا سماد عضوي.",
+   "rel": "manure (روث) · feed (غذاء نبات)"
+  },
+  {
+   "w": "herbicide",
+   "ipa": "/ˈhɜːbɪsaɪd/",
+   "pron": "هيربِسايد",
+   "pos": "noun",
+   "ar": "مبيد أعشاب",
+   "ex": "The herbicide killed the weeds.",
+   "ex_ar": "مبيد الأعشاب قضى على الحشائش.",
+   "use": "herbicide = مبيد كيميائي للأعشاب الضارة.",
+   "ex2": "Herbicide use is regulated.",
+   "ex2_ar": "استخدام مبيد الأعشاب منظم بقوانين.",
+   "rel": "weedkiller (مبيد حشائش) · pesticide (مبيد آفات)"
+  },
+  {
+   "w": "manure",
+   "ipa": "/məˈnjʊə/",
+   "pron": "مَنيُور",
+   "pos": "noun",
+   "ar": "روث الحيوانات",
+   "ex": "Manure enriches the soil.",
+   "ex_ar": "الروث بيغني التربة.",
+   "use": "manure = روث الحيوانات المستخدم كسماد طبيعي.",
+   "ex2": "They mix manure into the fields.",
+   "ex2_ar": "بيطينوا الحقول بالروث.",
+   "rel": "dung (روث) · fertilizer (سماد)"
+  },
+  {
+   "w": "compost",
+   "ipa": "/ˈkɒmpɒst/",
+   "pron": "كومپوست",
+   "pos": "noun",
+   "ar": "كمبوست",
+   "ex": "Compost feeds the garden.",
+   "ex_ar": "الكمبوست بيغذي الجنينة.",
+   "use": "compost = سماد عضوي من بقايا نباتات متحللة.",
+   "ex2": "She turns kitchen waste into compost.",
+   "ex2_ar": "بتحوّل بقايا المطبخ لكمبوست.",
+   "rel": "humus (دبال) · organic fertilizer (سماد عضوي)"
+  },
+  {
+   "w": "greenhouse",
+   "ipa": "/ˈɡriːnhaʊs/",
+   "pron": "جرينهاوس",
+   "pos": "noun",
+   "ar": "صوبة زراعية",
+   "ex": "Tomatoes grow in the greenhouse.",
+   "ex_ar": "الطماطم بتكبر في الصوبة.",
+   "use": "greenhouse = بيت زجاجي بيحمي النباتات ويدفّيها.",
+   "ex2": "The greenhouse stays warm all winter.",
+   "ex2_ar": "الصوبة بتفضل دافية طول الشتا.",
+   "rel": "glasshouse (بيت زجاجي) · hothouse (مشتل دافئ)"
+  },
+  {
+   "w": "seedling",
+   "ipa": "/ˈsiːdlɪŋ/",
+   "pron": "سيدلينج",
+   "pos": "noun",
+   "ar": "شتلة",
+   "ex": "The seedlings need shade.",
+   "ex_ar": "الشتلات محتاجة ظل.",
+   "use": "seedling = نبات صغير طالع من البذرة لسه.",
+   "ex2": "They transplanted the seedlings.",
+   "ex2_ar": "نقلوا الشتلات للأرض.",
+   "rel": "sprout (برعم) · young plant (نبات صغير)"
+  },
+  {
+   "w": "sapling",
+   "ipa": "/ˈsæplɪŋ/",
+   "pron": "ساپلينج",
+   "pos": "noun",
+   "ar": "شجيرة صغيرة",
+   "ex": "The sapling bent in the wind.",
+   "ex_ar": "الشجيرة الصغيرة اتثنت في الهوا.",
+   "use": "sapling = شجرة صغيرة لسه في أول عمرها.",
+   "ex2": "They planted a thousand saplings.",
+   "ex2_ar": "غرسوا ألف شجيرة.",
+   "rel": "young tree (شجرة صغيرة) · seedling (شتلة)"
+  },
+  {
+   "w": "germinate",
+   "ipa": "/ˈdʒɜːmɪneɪt/",
+   "pron": "جيرمِنِيت",
+   "pos": "verb",
+   "ar": "ينبت",
+   "ex": "The seeds germinate in spring.",
+   "ex_ar": "البذور بتنبت في الربيع.",
+   "use": "germinate = إنبات البذرة وبدء نموها.",
+   "ex2": "The beans germinated in a week.",
+   "ex2_ar": "الفاصوليا نبتت في أسبوع.",
+   "rel": "sprout (يبرعم) · shoot (ينبت)"
+  },
+  {
+   "w": "cultivation",
+   "ipa": "/ˌkʌltɪˈveɪʃn/",
+   "pron": "كَلتِڤِشِن",
+   "pos": "noun",
+   "ar": "زراعة واستصلاح",
+   "ex": "Rice cultivation needs water.",
+   "ex_ar": "زراعة الأرز محتاجة مية.",
+   "use": "cultivation = تجهيز الأرض وزراعتها والعناية بالمحصول.",
+   "ex2": "Terrace cultivation saves the hills.",
+   "ex2_ar": "الزراعة المدرجة بتحافظ على الهضاب.",
+   "rel": "farming (فلاحة) · tillage (حرث)"
+  },
+  {
+   "w": "agronomy",
+   "ipa": "/əˈɡrɒnəmi/",
+   "pron": "أجرونومي",
+   "pos": "noun",
+   "ar": "علم المحاصيل",
+   "ex": "She studies agronomy.",
+   "ex_ar": "بتدرس علم المحاصيل.",
+   "use": "agronomy = علم إنتاج المحاصيل وإدارة التربة.",
+   "ex2": "Agronomy improved the yields.",
+   "ex2_ar": "علم المحاصيل حسّن الغلة.",
+   "rel": "crop science (علم محاصيل) · soil science (علم تربة)"
+  },
+  {
+   "w": "furrow",
+   "ipa": "/ˈfʌrəʊ/",
+   "pron": "فَرو",
+   "pos": "noun",
+   "ar": "أتون حرث",
+   "ex": "The plough cut deep furrows.",
+   "ex_ar": "المحراث فتح أتونات عميقة.",
+   "use": "furrow = خط طويل ضيق بيعمله المحراث في الأرض.",
+   "ex2": "Seeds fell into the furrows.",
+   "ex2_ar": "البذور وقعت في الأتونات.",
+   "rel": "groove (أخدود) · trench (خندق)"
+  },
+  {
+   "w": "tractor",
+   "ipa": "/ˈtræktə/",
+   "pron": "تراكتَر",
+   "pos": "noun",
+   "ar": "جرار زراعي",
+   "ex": "The tractor broke down.",
+   "ex_ar": "الجرار عطل.",
+   "use": "tractor = عربية زراعية قوية بتشد المحراث والمعدات.",
+   "ex2": "One tractor does the work of twenty men.",
+   "ex2_ar": "جرار واحد بيعمل شغل عشرين راجل.",
+   "rel": "farm vehicle (مركبة زراعية)"
+  }
+ ],
+ "grammar": {
+  "title": "Verbs of perception + bare infinitive or -ing",
+  "ar": "بعد أفعال الإدراك (see, watch, hear, notice, feel) بنستخدم المصدر المجرد للفعل الكامل: I watched them sow the field = اتفرجت عليهم وهم بيزرعوا الحقل كله (من الأول للآخر). وبنستخدم ing لجزء من الحدث أثناء حدوثه: I watched them sowing the field = شفتهم وهما بيزرعوا (لقطت نص الحدث). hear the birds sing = تسمع العصافير بتغني كاملة؛ hear the birds singing = تسمعها وهي بتغني دلوقتي.",
+  "examples": [
+   [
+    "I watched the farmers sow the whole field.",
+    "اتفرجت على الفلاحين وهم بيزرعوا الحقل كله."
+   ],
+   [
+    "I watched them sowing when the storm hit.",
+    "كنت باتفرج عليهم وهم بيزرعوا لما العاصفة ضربت."
+   ],
+   [
+    "We heard the rain hit the greenhouse roof.",
+    "سمعنا المطر وهو بيضرب سقف الصوبة."
+   ],
+   [
+    "She noticed the seedlings sprouting through the soil.",
+    "لاحظت الشتلات وهي بتنبت خلال التربة."
+   ]
+  ],
+  "note": "بعد passive بيتغير الشكل: They were seen sowing. وفعل feel بيتبع نفس القاعدة: I felt the ground shake."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What did you see at the farm?",
+   "ar": "شفت إيه في المزرعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I watched the farmers sow the whole field.",
+   "ar": "اتفرجت على الفلاحين وهم بيزرعوا الحقل كله."
+  },
+  {
+   "spk": "A",
+   "text": "Did you see them finish?",
+   "ar": "شفتهم وهم بيخلصوا؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, I only saw them ploughing at noon.",
+   "ar": "لأ، شفتهم وهم بيحرثوا الضهر بس."
+  },
+  {
+   "spk": "A",
+   "text": "Did you hear anything at night?",
+   "ar": "سمعت حاجة بالليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "I heard the rain hit the greenhouse roof.",
+   "ar": "سمعت المطر وهو بيضرب سقف الصوبة."
+  },
+  {
+   "spk": "A",
+   "text": "How is the new irrigation?",
+   "ar": "الري الجديد عامل إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "I noticed the seedlings sprouting faster.",
+   "ar": "لاحظت الشتلات بتنبت أسرع."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I watched them ___ the whole field from start to finish.",
+   "options": [
+    "sow",
+    "sowing",
+    "sown",
+    "to sow"
+   ],
+   "answer": 0,
+   "why": "مصدر مجرد للحدث الكامل."
+  },
+  {
+   "type": "mcq",
+   "q": "I heard the rain ___ on the roof as I slept.",
+   "options": [
+    "falling",
+    "fall",
+    "fell",
+    "to fall"
+   ],
+   "answer": 0,
+   "why": "ing لجزء من حدث مستمر."
+  },
+  {
+   "type": "mcq",
+   "q": "A long narrow trench cut by a plough is a ___.",
+   "options": [
+    "furrow",
+    "sapling",
+    "silo",
+    "crop"
+   ],
+   "answer": 0,
+   "why": "furrow = أتون حرث."
+  },
+  {
+   "type": "mcq",
+   "q": "A glass building that keeps plants warm is a ___.",
+   "options": [
+    "greenhouse",
+    "barn",
+    "granary",
+    "orchard"
+   ],
+   "answer": 0,
+   "why": "greenhouse = صوبة زراعية."
+  },
+  {
+   "type": "mcq",
+   "q": "Rotting plant waste used as natural fertilizer is ___.",
+   "options": [
+    "compost",
+    "herbicide",
+    "furrow",
+    "yield"
+   ],
+   "answer": 0,
+   "why": "compost = كمبوست."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"harvest\" mean?",
+   "options": [
+    "يحصد",
+    "حصاد",
+    "يزرع ويبذر",
+    "غلة وإنتاجية"
+   ],
+   "answer": 1,
+   "why": "harvest = حصاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"herbicide\" mean?",
+   "options": [
+    "روث الحيوانات",
+    "كمبوست",
+    "صوبة زراعية",
+    "مبيد أعشاب"
+   ],
+   "answer": 3,
+   "why": "herbicide = مبيد أعشاب"
+  },
+  {
+   "type": "fill",
+   "q": "___ feeds the nation.",
+   "answers": [
+    "Agriculture"
+   ],
+   "why": "الكلمة المناسبة هنا: agriculture (زراعة)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ wheat in November.",
+   "answers": [
+    "sow"
+   ],
+   "why": "الكلمة المناسبة هنا: sow (يزرع ويبذر)"
+  },
+  {
+   "type": "fill",
+   "q": "___ enriches the soil.",
+   "answers": [
+    "Manure"
+   ],
+   "why": "الكلمة المناسبة هنا: manure (روث الحيوانات)"
+  },
+  {
+   "type": "fill",
+   "q": "Rice ___ needs water.",
+   "answers": [
+    "cultivation"
+   ],
+   "why": "الكلمة المناسبة هنا: cultivation (زراعة واستصلاح)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"harvest\" mean?",
+   "options": [
+    "شتلة",
+    "يحصد",
+    "حصاد",
+    "مبيد أعشاب"
+   ],
+   "answer": 2,
+   "why": "harvest = حصاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plough\" mean?",
+   "options": [
+    "يحرث",
+    "مبيد أعشاب",
+    "شتلة",
+    "علم المحاصيل"
+   ],
+   "answer": 0,
+   "why": "plough = يحرث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"greenhouse\" mean?",
+   "options": [
+    "صوبة زراعية",
+    "جرار زراعي",
+    "ينبت",
+    "غلة وإنتاجية"
+   ],
+   "answer": 0,
+   "why": "greenhouse = صوبة زراعية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sapling\" mean?",
+   "options": [
+    "علم المحاصيل",
+    "يحصد",
+    "محصول",
+    "شجيرة صغيرة"
+   ],
+   "answer": 3,
+   "why": "sapling = شجيرة صغيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tractor\" mean?",
+   "options": [
+    "حصاد",
+    "جرار زراعي",
+    "يحرث",
+    "روث الحيوانات"
+   ],
+   "answer": 1,
+   "why": "tractor = جرار زراعي"
+  }
+ ]
+}

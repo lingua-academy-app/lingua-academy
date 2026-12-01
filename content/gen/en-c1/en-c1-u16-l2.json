@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u16-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 16,
+ "unit_title": "Land, farming and buildings",
+ "order": 2,
+ "title": "Livestock and farm buildings: not so much X as Y",
+ "goal": "Describe livestock and farm buildings, and correct impressions with not so much X as Y.",
+ "explain_ar": "الدرس ده عن تربية الحيوان ومباني المزرعة: husbandry, trough, fodder, silage, shearing, fleece, coop, sty, hatchery, apiary, granary, threshing, winnowing, windmill, hayloft, stable, poultry, dairy, orchard, vineyard. وفي القواعد: not so much X as Y للتصويب.",
+ "vocab": [
+  {
+   "w": "husbandry",
+   "ipa": "/ˈhʌzbəndri/",
+   "pron": "هَزبَندري",
+   "pos": "noun",
+   "ar": "تربية الحيوان",
+   "ex": "Animal husbandry is his trade.",
+   "ex_ar": "تربية الحيوان هي شغلانته.",
+   "use": "husbandry = تربية الحيوانات والعناية بيها كمهنة زراعية.",
+   "ex2": "Good husbandry keeps herds healthy.",
+   "ex2_ar": "التربية الكويسة بتحافظ على القطعان.",
+   "rel": "stockbreeding (تربية مواشي) · animal rearing (تربية حيوان)"
+  },
+  {
+   "w": "trough",
+   "ipa": "/trɒf/",
+   "pron": "تروف",
+   "pos": "noun",
+   "ar": "حوض علف",
+   "ex": "The horses drank at the trough.",
+   "ex_ar": "الخيل شربت من الحوض.",
+   "use": "trough = حوض طويل للأكل أو الشرب للحيوانات.",
+   "ex2": "He filled the trough with water.",
+   "ex2_ar": "ملّى الحوض مية.",
+   "rel": "feeder (معلف) · basin (حوض)"
+  },
+  {
+   "w": "fodder",
+   "ipa": "/ˈfɒdə/",
+   "pron": "فودَر",
+   "pos": "noun",
+   "ar": "علف",
+   "ex": "Fodder ran low in winter.",
+   "ex_ar": "العلف قل في الشتا.",
+   "use": "fodder = علف الحيوانات المجفف أو المخزن.",
+   "ex2": "They store fodder in the barn.",
+   "ex2_ar": "بيخزنوا العلف في الحظيرة.",
+   "rel": "feed (علف) · forage (علف أخضر)"
+  },
+  {
+   "w": "silage",
+   "ipa": "/ˈsaɪlɪdʒ/",
+   "pron": "سايلِج",
+   "pos": "noun",
+   "ar": "سيلاج",
+   "ex": "Silage feeds the cows.",
+   "ex_ar": "السيلاج بياكّل البقر.",
+   "use": "silage = علف أخضر مخمر محفوظ في الصوامع.",
+   "ex2": "The silage fermented for weeks.",
+   "ex2_ar": "السيلاج اتخمر أسابيع.",
+   "rel": "fodder (علف) · feed (تغذية)"
+  },
+  {
+   "w": "shearing",
+   "ipa": "/ˈʃɪərɪŋ/",
+   "pron": "شيرينج",
+   "pos": "noun",
+   "ar": "جز الصوف",
+   "ex": "Shearing takes skill.",
+   "ex_ar": "جز الصوف محتاج حرفة.",
+   "use": "shearing = قص صوف الأغنام.",
+   "ex2": "Shearing happens every spring.",
+   "ex2_ar": "الجز بيحصل كل ربيع.",
+   "rel": "clipping (قص) · shearing season (موسم الجز)"
+  },
+  {
+   "w": "fleece",
+   "ipa": "/fliːs/",
+   "pron": "فليس",
+   "pos": "noun",
+   "ar": "صوف الخروف",
+   "ex": "The fleece was thick and white.",
+   "ex_ar": "الصوف كان كثيف وأبيض.",
+   "use": "fleece = غطاء الصوف الكامل على ظهر الخروف.",
+   "ex2": "One fleece makes two sweaters.",
+   "ex2_ar": "صوف خروف واحد يعمل بلوفرين.",
+   "rel": "wool (صوف) · coat (فراء)"
+  },
+  {
+   "w": "coop",
+   "ipa": "/kuːp/",
+   "pron": "كوپ",
+   "pos": "noun",
+   "ar": "قن دجاج",
+   "ex": "The hens sleep in the coop.",
+   "ex_ar": "الدجاج بينام في القن.",
+   "use": "coop = قفص أو بيت صغير للدجاج.",
+   "ex2": "A fox broke into the coop.",
+   "ex2_ar": "ثعلب دخل القن.",
+   "rel": "henhouse (بيت دجاج) · pen (حظيرة صغيرة)"
+  },
+  {
+   "w": "sty",
+   "ipa": "/staɪ/",
+   "pron": "سْتاي",
+   "pos": "noun",
+   "ar": "زريبة خنازير",
+   "ex": "The pigs rolled in the sty.",
+   "ex_ar": "الخنازير اتمرغت في الزريبة.",
+   "use": "sty = حظيرة صغيرة للخنازير.",
+   "ex2": "The sty needs cleaning daily.",
+   "ex2_ar": "الزريبة محتاجة تنضيف كل يوم.",
+   "rel": "pigpen (حظيرة خنازير) · pen (حظيرة)"
+  },
+  {
+   "w": "hatchery",
+   "ipa": "/ˈhætʃəri/",
+   "pron": "هاتشَري",
+   "pos": "noun",
+   "ar": "مفرخة",
+   "ex": "The hatchery supplies chicks.",
+   "ex_ar": "المفرخة بتوفر الكتاكيت.",
+   "use": "hatchery = مكان تفريخ البيض صناعيًا.",
+   "ex2": "The hatchery produces thousands weekly.",
+   "ex2_ar": "المفرخة بتنتج آلاف كل أسبوع.",
+   "rel": "incubator house (بيت تفريخ)"
+  },
+  {
+   "w": "apiary",
+   "ipa": "/ˈeɪpiəri/",
+   "pron": "إيپيَري",
+   "pos": "noun",
+   "ar": "منحل",
+   "ex": "The apiary hums in summer.",
+   "ex_ar": "المنحل بيطن في الصيف.",
+   "use": "apiary = مكان تربية خلايا النحل.",
+   "ex2": "The apiary yields fine honey.",
+   "ex2_ar": "المنحل بيدّي عسل فاخر.",
+   "rel": "beehouse (بيت نحل) · hive yard (ساحة خلايا)"
+  },
+  {
+   "w": "granary",
+   "ipa": "/ˈɡrænəri/",
+   "pron": "جرانَري",
+   "pos": "noun",
+   "ar": "مخزن حبوب",
+   "ex": "The granary is full of wheat.",
+   "ex_ar": "مخزن الحبوب مليان قمح.",
+   "use": "granary = مخزن الغلال والحبوب بعد الحصاد.",
+   "ex2": "Mice attacked the granary.",
+   "ex2_ar": "الفيران هاجمت المخزن.",
+   "rel": "storehouse (مخزن) · silo (صومعة)"
+  },
+  {
+   "w": "threshing",
+   "ipa": "/ˈθreʃɪŋ/",
+   "pron": "ثرِشينج",
+   "pos": "noun",
+   "ar": "دراس الغلال",
+   "ex": "Threshing separates grain from straw.",
+   "ex_ar": "الدراس بيفصل الحب عن التبن.",
+   "use": "threshing = دق المحصول لفصل الحبوب عن السنابل.",
+   "ex2": "The threshing machine saves days.",
+   "ex2_ar": "ماكينة الدراس بتوفر أيام.",
+   "rel": "winnowing (تذرية) · harvesting (حصاد)"
+  },
+  {
+   "w": "winnowing",
+   "ipa": "/ˈwɪnəʊɪŋ/",
+   "pron": "وينوينج",
+   "pos": "noun",
+   "ar": "تذرية",
+   "ex": "Winnowing cleans the grain.",
+   "ex_ar": "التذرية بتنضّف الحب.",
+   "use": "winnowing = تذرية الحبوب في الهوا لفصل القشر.",
+   "ex2": "The wind helps with winnowing.",
+   "ex2_ar": "الهوا بيساعد في التذرية.",
+   "rel": "sifting (غربلة) · cleaning (تنقية)"
+  },
+  {
+   "w": "windmill",
+   "ipa": "/ˈwɪndmɪl/",
+   "pron": "ويندمِل",
+   "pos": "noun",
+   "ar": "طاحونة هواء",
+   "ex": "The windmill turns slowly.",
+   "ex_ar": "الطاحونة بتلف ببطء.",
+   "use": "windmill = طاحونة بتشتغل بقوة الرياح لطحن الغلال أو ضخ المية.",
+   "ex2": "The old windmill pumps water.",
+   "ex2_ar": "الطاحونة القديمة بتضخ مية.",
+   "rel": "mill (طاحونة)"
+  },
+  {
+   "w": "hayloft",
+   "ipa": "/ˈheɪlɒft/",
+   "pron": "هَيلوفت",
+   "pos": "noun",
+   "ar": "علية تبن",
+   "ex": "The hayloft is packed.",
+   "ex_ar": "علية التبن محشية.",
+   "use": "hayloft = علوية فوق الحظيرة لتخزين التبن.",
+   "ex2": "The children hid in the hayloft.",
+   "ex2_ar": "الأطفال اختبوا في علية التبن.",
+   "rel": "loft (علية) · barn top (فوق الحظيرة)"
+  },
+  {
+   "w": "stable",
+   "ipa": "/ˈsteɪbl/",
+   "pron": "ستِيبَل",
+   "pos": "noun",
+   "ar": "إسطبل",
+   "ex": "The horses rest in the stable.",
+   "ex_ar": "الخيل بترتاح في الإسطبل.",
+   "use": "stable = مبنى تربية الخيل، وكصفة: مستقر.",
+   "ex2": "He cleaned the stable every morning.",
+   "ex2_ar": "كان بينضف الإسطبل كل صبح.",
+   "rel": "stall (حظيرة خيل) · barn (حظيرة)"
+  },
+  {
+   "w": "poultry",
+   "ipa": "/ˈpəʊltri/",
+   "pron": "پولتري",
+   "pos": "noun",
+   "ar": "دواجن",
+   "ex": "Poultry prices are rising.",
+   "ex_ar": "أسعار الدواجن بترتفع.",
+   "use": "poultry = الطيور المستأنسة للأكل: دجاج وبط ورومي.",
+   "ex2": "The farm raises poultry.",
+   "ex2_ar": "المزرعة بتربي دواجن.",
+   "rel": "fowl (طيور) · chickens (دجاج)"
+  },
+  {
+   "w": "dairy",
+   "ipa": "/ˈdeəri/",
+   "pron": "دِيري",
+   "pos": "noun",
+   "ar": "ألبان ومنتجاتها",
+   "ex": "The dairy sells fresh milk.",
+   "ex_ar": "المحلبة بتبيع لبن طازج.",
+   "use": "dairy = مكان إنتاج وبيع الألبان، أو منتجات الألبان كفئة.",
+   "ex2": "She avoids dairy for health.",
+   "ex2_ar": "بتتجنب الألبان لصحتها.",
+   "rel": "milk products (منتجات لبن) · creamery (محلبة)"
+  },
+  {
+   "w": "orchard",
+   "ipa": "/ˈɔːtʃəd/",
+   "pron": "أورتشَرد",
+   "pos": "noun",
+   "ar": "بستان فاكهة",
+   "ex": "The orchard blooms in April.",
+   "ex_ar": "البستان بيزهر في أبريل.",
+   "use": "orchard = أرض مزروعة أشجار فاكهة.",
+   "ex2": "They picked apples in the orchard.",
+   "ex2_ar": "قطفوا تفاح من البستان.",
+   "rel": "grove (بستان) · fruit garden (جنينة فاكهة)"
+  },
+  {
+   "w": "vineyard",
+   "ipa": "/ˈvɪnjəd/",
+   "pron": "ڤِنيَرد",
+   "pos": "noun",
+   "ar": "كرم عنب",
+   "ex": "The vineyard climbs the hill.",
+   "ex_ar": "الكرم طالع على الهضبة.",
+   "use": "vineyard = أرض مزروعة كروم عنب.",
+   "ex2": "The vineyard produces fine grapes.",
+   "ex2_ar": "الكرم بينتج عنب فاخر.",
+   "rel": "grape farm (مزرعة عنب) · winery (معصرة)"
+  }
+ ],
+ "grammar": {
+  "title": "not so much X as Y",
+  "ar": "تركيب للمقارنة والتصويب بمعنى (مش ... بقدر ما هو ...): It is not so much a farm as a factory = مش مزرعة بقدر ما هي مصنع. وبيجي مع أفعال: He does not so much farm the land as manage it = مش بيزرع الأرض بقدر ما بيديرها. وبنستخدمه لتصويب انطباع غلط.",
+  "examples": [
+   [
+    "It is not so much a farm as a factory.",
+    "مش مزرعة بقدر ما هي مصنع."
+   ],
+   [
+    "He is not so much a shepherd as a businessman.",
+    "مش راعي بقدر ما هو رجل أعمال."
+   ],
+   [
+    "They do not so much raise poultry as process it.",
+    "مش بيربوا دواجن بقدر ما بيعلّجوها."
+   ],
+   [
+    "It was not so much a barn as a warehouse.",
+    "مش حظيرة بقدر ما كانت مخزن."
+   ]
+  ],
+  "note": "التركيب دايمًا بالشكل not so much A as B، والترتيب بيأكد إن B أدق وصف من A."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is that place a farm?",
+   "ar": "المكان ده مزرعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is not so much a farm as a factory.",
+   "ar": "مش مزرعة بقدر ما هو مصنع."
+  },
+  {
+   "spk": "A",
+   "text": "What do they raise?",
+   "ar": "بيربوا إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Poultry mostly, and they keep an apiary.",
+   "ar": "دواجن غالبًا، وعندهم منحل."
+  },
+  {
+   "spk": "A",
+   "text": "Where is the grain stored?",
+   "ar": "الحبوب متخزنة فين؟"
+  },
+  {
+   "spk": "B",
+   "text": "In the granary and the silo.",
+   "ar": "في مخزن الحبوب والصومعة."
+  },
+  {
+   "spk": "A",
+   "text": "And the horses?",
+   "ar": "والخيل؟"
+  },
+  {
+   "spk": "B",
+   "text": "They rest in the stable beside the hayloft.",
+   "ar": "بترتاح في الإسطبل جنب علية التبن."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It is not so much a farm ___ a factory.",
+   "options": [
+    "as",
+    "than",
+    "like",
+    "but"
+   ],
+   "answer": 0,
+   "why": "not so much A as B."
+  },
+  {
+   "type": "mcq",
+   "q": "He does not so much farm the land ___ manage it.",
+   "options": [
+    "as",
+    "than",
+    "but",
+    "like"
+   ],
+   "answer": 0,
+   "why": "نفس التركيب مع الأفعال."
+  },
+  {
+   "type": "mcq",
+   "q": "A place where hens are kept is a ___.",
+   "options": [
+    "coop",
+    "sty",
+    "stable",
+    "apiary"
+   ],
+   "answer": 0,
+   "why": "coop = قن دجاج."
+  },
+  {
+   "type": "mcq",
+   "q": "Cutting the wool off sheep is called ___.",
+   "options": [
+    "shearing",
+    "threshing",
+    "winnowing",
+    "ploughing"
+   ],
+   "answer": 0,
+   "why": "shearing = جز الصوف."
+  },
+  {
+   "type": "mcq",
+   "q": "Fermented green feed stored for cattle is ___.",
+   "options": [
+    "silage",
+    "fleece",
+    "fodder",
+    "compost"
+   ],
+   "answer": 0,
+   "why": "silage = سيلاج."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fodder\" mean?",
+   "options": [
+    "صوف الخروف",
+    "علف",
+    "جز الصوف",
+    "سيلاج"
+   ],
+   "answer": 1,
+   "why": "fodder = علف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"apiary\" mean?",
+   "options": [
+    "مخزن حبوب",
+    "دراس الغلال",
+    "تذرية",
+    "منحل"
+   ],
+   "answer": 3,
+   "why": "apiary = منحل"
+  },
+  {
+   "type": "fill",
+   "q": "The horses drank at the ___.",
+   "answers": [
+    "trough"
+   ],
+   "why": "الكلمة المناسبة هنا: trough (حوض علف)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was thick and white.",
+   "answers": [
+    "fleece"
+   ],
+   "why": "الكلمة المناسبة هنا: fleece (صوف الخروف)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is full of wheat.",
+   "answers": [
+    "granary"
+   ],
+   "why": "الكلمة المناسبة هنا: granary (مخزن حبوب)"
+  },
+  {
+   "type": "fill",
+   "q": "The horses rest in the ___.",
+   "answers": [
+    "stable"
+   ],
+   "why": "الكلمة المناسبة هنا: stable (إسطبل)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"husbandry\" mean?",
+   "options": [
+    "تربية الحيوان",
+    "سيلاج",
+    "دراس الغلال",
+    "زريبة خنازير"
+   ],
+   "answer": 0,
+   "why": "husbandry = تربية الحيوان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"silage\" mean?",
+   "options": [
+    "سيلاج",
+    "مخزن حبوب",
+    "علية تبن",
+    "قن دجاج"
+   ],
+   "answer": 0,
+   "why": "silage = سيلاج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sty\" mean?",
+   "options": [
+    "زريبة خنازير",
+    "علية تبن",
+    "مخزن حبوب",
+    "بستان فاكهة"
+   ],
+   "answer": 0,
+   "why": "sty = زريبة خنازير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"winnowing\" mean?",
+   "options": [
+    "تذرية",
+    "كرم عنب",
+    "إسطبل",
+    "سيلاج"
+   ],
+   "answer": 0,
+   "why": "winnowing = تذرية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"orchard\" mean?",
+   "options": [
+    "حوض علف",
+    "منحل",
+    "بستان فاكهة",
+    "صوف الخروف"
+   ],
+   "answer": 2,
+   "why": "orchard = بستان فاكهة"
+  }
+ ]
+}

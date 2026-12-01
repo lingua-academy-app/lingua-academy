@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u16-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 16,
+ "unit_title": "Land, farming and buildings",
+ "order": 3,
+ "title": "Buildings and architecture: be it X or Y",
+ "goal": "Describe buildings and architecture, and use the formal concessive be it X or Y.",
+ "explain_ar": "الدرس ده عن العمارة والمباني: architect, blueprint, facade, vault, beam, girder, scaffold, masonry, mortar, slate, spire, belfry, cloister, arcade, portico, atrium, pavilion, rotunda, cupola, buttress. وفي القواعد: be it X or Y للتنازل الرسمي.",
+ "vocab": [
+  {
+   "w": "architect",
+   "ipa": "/ˈɑːkɪtekt/",
+   "pron": "أركِتِكت",
+   "pos": "noun",
+   "ar": "مهندس معماري",
+   "ex": "The architect drew the plans.",
+   "ex_ar": "المهندس المعماري رسم الخطط.",
+   "use": "architect = مصمم المباني والمشرف على بنائها.",
+   "ex2": "The architect restored the mosque.",
+   "ex2_ar": "المهندس رمّم الجامع.",
+   "rel": "designer (مصمم) · planner (مخطط)"
+  },
+  {
+   "w": "blueprint",
+   "ipa": "/ˈbluːprɪnt/",
+   "pron": "بلوپرِنت",
+   "pos": "noun",
+   "ar": "مخطط هندسي",
+   "ex": "The blueprint shows every wall.",
+   "ex_ar": "المخطط واضح فيه كل حيطة.",
+   "use": "blueprint = رسم هندسي تفصيلي للبناء، ومجازيًا خطة نموذجية.",
+   "ex2": "The plan became a blueprint for success.",
+   "ex2_ar": "الخطة بقت نموذج للنجاح.",
+   "rel": "plan (مخطط) · design (تصميم)"
+  },
+  {
+   "w": "facade",
+   "ipa": "/fəˈsɑːd/",
+   "pron": "فاساد",
+   "pos": "noun",
+   "ar": "واجهة",
+   "ex": "The facade gleams with marble.",
+   "ex_ar": "الواجهة بتلمع بالرخام.",
+   "use": "facade = واجهة المبنى الأمامية، ومجازيًا مظهر خارجي مخادع.",
+   "ex2": "Behind the facade, cracks spread.",
+   "ex2_ar": "ورا الواجهة، الشروخ منتشرة.",
+   "rel": "front (واجهة) · exterior (خارجية)"
+  },
+  {
+   "w": "vault",
+   "ipa": "/vɔːlt/",
+   "pron": "ڤولت",
+   "pos": "noun",
+   "ar": "قبو مقوس",
+   "ex": "The vault spans the hall.",
+   "ex_ar": "القبو المقوس مغطي القاعة.",
+   "use": "vault = سقف أو قبو مقوس من حجر أو طوب، ومعنى تاني: خزنة.",
+   "ex2": "The stone vault survived the fire.",
+   "ex2_ar": "القبو الحجري نجا من الحريق.",
+   "rel": "arched ceiling (سقف مقوس) · crypt (سراديب)"
+  },
+  {
+   "w": "beam",
+   "ipa": "/biːm/",
+   "pron": "بيم",
+   "pos": "noun",
+   "ar": "عارضة",
+   "ex": "The oak beam cracked.",
+   "ex_ar": "عارضة البلوط اتشقت.",
+   "use": "beam = عارضة خشبية أو معدنية بتحمل السقف.",
+   "ex2": "Steel beams hold the roof.",
+   "ex2_ar": "عوارض الصلب شايلة السقف.",
+   "rel": "girder (جسر عارضة) · rafter (جائز)"
+  },
+  {
+   "w": "girder",
+   "ipa": "/ˈɡɜːdə/",
+   "pron": "جيردَر",
+   "pos": "noun",
+   "ar": "جسر معدني",
+   "ex": "The girders arrived by truck.",
+   "ex_ar": "الجسور المعدنية وصلت بالنقل.",
+   "use": "girder = عارضة معدنية كبيرة للكباري والعمارات.",
+   "ex2": "The bridge rests on girders.",
+   "ex2_ar": "الكوبري مرتكز على جسور معدنية.",
+   "rel": "beam (عارضة) · support (دعامة)"
+  },
+  {
+   "w": "scaffold",
+   "ipa": "/ˈskæfəʊld/",
+   "pron": "سكافولد",
+   "pos": "noun",
+   "ar": "سقالة",
+   "ex": "The workers climbed the scaffold.",
+   "ex_ar": "العمال طلعوا السقالة.",
+   "use": "scaffold = هيكل مؤقت بيوقف عليه العمال أثناء البناء.",
+   "ex2": "The scaffold shook in the wind.",
+   "ex2_ar": "السقالة اهتزت في الهوا.",
+   "rel": "scaffolding (سقالات) · platform (منصة)"
+  },
+  {
+   "w": "masonry",
+   "ipa": "/ˈmeɪsnri/",
+   "pron": "مِيسَنري",
+   "pos": "noun",
+   "ar": "بناء بالحجر",
+   "ex": "The masonry is centuries old.",
+   "ex_ar": "المبنى الحجري عمره قرون.",
+   "use": "masonry = حرفة البناء بالحجر والطوب والمونة.",
+   "ex2": "The masonry crumbled in the quake.",
+   "ex2_ar": "المبنى اتهدّم في الزلزال.",
+   "rel": "stonework (حجارة) · brickwork (طوب)"
+  },
+  {
+   "w": "mortar",
+   "ipa": "/ˈmɔːtə/",
+   "pron": "مورتَر",
+   "pos": "noun",
+   "ar": "مونة",
+   "ex": "The mortar binds the bricks.",
+   "ex_ar": "المونة ماسكة الطوب.",
+   "use": "mortar = خلطة الأسمنت والرمل اللي بتلزق الطوب.",
+   "ex2": "Fresh mortar filled the gaps.",
+   "ex2_ar": "مونة جديدة ملّت الفراغات.",
+   "rel": "cement (أسمنت) · plaster (محارة)"
+  },
+  {
+   "w": "slate",
+   "ipa": "/sleɪt/",
+   "pron": "سْلِيت",
+   "pos": "noun",
+   "ar": "أردواز",
+   "ex": "The roof is made of slate.",
+   "ex_ar": "السقف معمول من أردواز.",
+   "use": "slate = حجر رقيق رمادي للأسقف والألواح.",
+   "ex2": "Slate tiles last a century.",
+   "ex2_ar": "بلاط الأردواز بيعيش قرن.",
+   "rel": "tile (بلاط) · stone slab (لوح حجري)"
+  },
+  {
+   "w": "spire",
+   "ipa": "/ˈspaɪə/",
+   "pron": "سپاير",
+   "pos": "noun",
+   "ar": "برج مدبب",
+   "ex": "The spire pierces the clouds.",
+   "ex_ar": "البرج المدبب واخز السحاب.",
+   "use": "spire = قمة مدببة طويلة فوق برج كنيسة أو مبنى.",
+   "ex2": "The spire collapsed in the storm.",
+   "ex2_ar": "البرج وقع في العاصفة.",
+   "rel": "steeple (برج كنيسة) · pinnacle (قمة مدببة)"
+  },
+  {
+   "w": "belfry",
+   "ipa": "/ˈbelfri/",
+   "pron": "بِلفري",
+   "pos": "noun",
+   "ar": "برج أجراس",
+   "ex": "The belfry rings at noon.",
+   "ex_ar": "برج الأجراس بيدق الضهر.",
+   "use": "belfry = برج أو جزء من برج فيه أجراس.",
+   "ex2": "Bats nested in the belfry.",
+   "ex2_ar": "الخفافيش عششت في برج الأجراس.",
+   "rel": "bell tower (برج جرس) · tower (برج)"
+  },
+  {
+   "w": "cloister",
+   "ipa": "/ˈklɔɪstə/",
+   "pron": "كلويستَر",
+   "pos": "noun",
+   "ar": "رواق دير",
+   "ex": "The monks walked the cloister.",
+   "ex_ar": "الرهبان مشيوا في الرواق.",
+   "use": "cloister = ممر مسقوف مفتوح على فناء في الأديرة والكليات القديمة.",
+   "ex2": "The cloister stays cool in summer.",
+   "ex2_ar": "الرواق بيفضل بارد في الصيف.",
+   "rel": "arcade (رواق مقوس) · courtyard (فناء)"
+  },
+  {
+   "w": "arcade",
+   "ipa": "/ɑːˈkeɪd/",
+   "pron": "أركِيد",
+   "pos": "noun",
+   "ar": "رواق مقوس",
+   "ex": "The arcade shelters the shops.",
+   "ex_ar": "الرواق المقوس بيظلّل المحلات.",
+   "use": "arcade = صف أعمدة متتالية بأقواس، ومعنى تاني: صالة ألعاب.",
+   "ex2": "We strolled under the arcade.",
+   "ex2_ar": "تمشينا تحت الرواق.",
+   "rel": "colonnade (صف أعمدة) · gallery (ممر)"
+  },
+  {
+   "w": "portico",
+   "ipa": "/ˈpɔːtɪkəʊ/",
+   "pron": "پورتِكو",
+   "pos": "noun",
+   "ar": "رواق مدخل",
+   "ex": "The portico has six columns.",
+   "ex_ar": "رواق المدخل فيه ست أعمدة.",
+   "use": "portico = مظلة مدخل محمولة على أعمدة.",
+   "ex2": "They waited under the portico.",
+   "ex2_ar": "استنوا تحت رواق المدخل.",
+   "rel": "porch (شرفة مدخل) · colonnade (أعمدة)"
+  },
+  {
+   "w": "atrium",
+   "ipa": "/ˈeɪtriəm/",
+   "pron": "إيتريَم",
+   "pos": "noun",
+   "ar": "بهو",
+   "ex": "The atrium floods with light.",
+   "ex_ar": "البهو غرقان نور.",
+   "use": "atrium = بهو مركزي مفتوح أو بسقف زجاجي في المباني.",
+   "ex2": "The hotel atrium is stunning.",
+   "ex2_ar": "بهو الفندق مبهج.",
+   "rel": "lobby (ردهة) · court (فناء)"
+  },
+  {
+   "w": "pavilion",
+   "ipa": "/pəˈvɪliən/",
+   "pron": "پاڤِليَن",
+   "pos": "noun",
+   "ar": "جناح مفتوح",
+   "ex": "The pavilion hosts the exhibitions.",
+   "ex_ar": "الجناح بيستضيف المعارض.",
+   "use": "pavilion = مبنى خفيف مفتوح للمعارض أو الحدائق أو الرياضة.",
+   "ex2": "They rested in the garden pavilion.",
+   "ex2_ar": "استريحوا في جناح الجنينة.",
+   "rel": "kiosk (كشك كبير) · gazebo (مظلة حديقة)"
+  },
+  {
+   "w": "rotunda",
+   "ipa": "/rəʊˈtʌndə/",
+   "pron": "روتَندا",
+   "pos": "noun",
+   "ar": "قاعة مستديرة",
+   "ex": "The rotunda echoes every word.",
+   "ex_ar": "القاعة المستديرة بتعمل صدى لكل كلمة.",
+   "use": "rotunda = مبنى أو قاعة مستديرة بقبة.",
+   "ex2": "The rotunda seats five hundred.",
+   "ex2_ar": "القاعة المستديرة بتسع خمسمية.",
+   "rel": "dome hall (قاعة قبة) · round hall (قاعة دائرية)"
+  },
+  {
+   "w": "cupola",
+   "ipa": "/ˈkjuːpələ/",
+   "pron": "كيوپَلا",
+   "pos": "noun",
+   "ar": "قبة صغيرة",
+   "ex": "The cupola crowns the chapel.",
+   "ex_ar": "القبة الصغيرة متوّجة الكنيسة.",
+   "use": "cupola = قبة صغيرة فوق سقف أو قبة أكبر.",
+   "ex2": "Light enters through the cupola.",
+   "ex2_ar": "النور بيدخل من القبة الصغيرة.",
+   "rel": "dome (قبة) · lantern (فانوس قبة)"
+  },
+  {
+   "w": "buttress",
+   "ipa": "/ˈbʌtrəs/",
+   "pron": "بَترِس",
+   "pos": "noun",
+   "ar": "دعامة خارجية",
+   "ex": "The buttress holds the wall.",
+   "ex_ar": "الدعامة ماسكة الحيطة.",
+   "use": "buttress = دعامة حجرية خارجية بتسند الحيطة، وكفعل مجازي: يدعم.",
+   "ex2": "Flying buttresses carry the vault.",
+   "ex2_ar": "الدعامات الطائرة شايلة القبو.",
+   "rel": "support (دعامة) · prop (سند)"
+  }
+ ],
+ "grammar": {
+  "title": "be it X or Y (formal concessive)",
+  "ar": "صيغة رسمية أدبية بمعنى (سواء كان ... أو ...): Be it rain or drought, the farmers keep working = سواء مطر أو جفاف، الفلاحين بيشتغلوا. هي شكل معكوس من whether it be: whether it be stone or brick = سواء حجر أو طوب. الفعل بييجي في صورة المصدر (be) حتى مع المفرد الغائب.",
+  "examples": [
+   [
+    "Be it stone or brick, the work is hard.",
+    "سواء حجر أو طوب، الشغل صعب."
+   ],
+   [
+    "Every building, be it mosque or church, needs care.",
+    "كل مبنى، سواء جامع أو كنيسة، محتاج عناية."
+   ],
+   [
+    "Be it summer or winter, the scaffold stays up.",
+    "سواء صيف أو شتا، السقالة واقفة."
+   ],
+   [
+    "All walls, be they thick or thin, need mortar.",
+    "كل الحيطان، سواء سميكة أو رفيعة، محتاجة مونة."
+   ]
+  ],
+  "note": "دي صيغة أدبية رسمية جدًا؛ في الكلام بنقول whether it is ... or .... ومع الجمع بتبقى be they."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Do you only restore mosques?",
+   "ar": "بترمموا جوامع بس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Every building, be it mosque or church, gets our care.",
+   "ar": "كل مبنى، سواء جامع أو كنيسة، بياخد عنايتنا."
+  },
+  {
+   "spk": "A",
+   "text": "What holds that huge wall?",
+   "ar": "إيه اللي ماسك الحيطة الضخمة دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "A buttress on each side.",
+   "ar": "دعامة على كل جنب."
+  },
+  {
+   "spk": "A",
+   "text": "And the roof?",
+   "ar": "والسقف؟"
+  },
+  {
+   "spk": "B",
+   "text": "A stone vault, with a cupola above.",
+   "ar": "قبو حجري، وفوقه قبة صغيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the scaffold safe in storms?",
+   "ar": "السقالة آمنة في العواصف؟"
+  },
+  {
+   "spk": "B",
+   "text": "Be it wind or rain, it does not move.",
+   "ar": "سواء هوا أو مطر، مش بتتحرك."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ it rain or drought, the farmers keep working.",
+   "options": [
+    "Be",
+    "Is",
+    "Being",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "be it X or Y = سواء كان."
+  },
+  {
+   "type": "mcq",
+   "q": "Every wall, be ___ thick or thin, needs mortar.",
+   "options": [
+    "they",
+    "it",
+    "them",
+    "their"
+   ],
+   "answer": 0,
+   "why": "مع الجمع: be they."
+  },
+  {
+   "type": "mcq",
+   "q": "An external stone support for a wall is a ___.",
+   "options": [
+    "buttress",
+    "girder",
+    "scaffold",
+    "beam"
+   ],
+   "answer": 0,
+   "why": "buttress = دعامة خارجية."
+  },
+  {
+   "type": "mcq",
+   "q": "A small dome on top of a roof is a ___.",
+   "options": [
+    "cupola",
+    "spire",
+    "belfry",
+    "atrium"
+   ],
+   "answer": 0,
+   "why": "cupola = قبة صغيرة."
+  },
+  {
+   "type": "mcq",
+   "q": "A covered walkway with a row of arches is an ___.",
+   "options": [
+    "arcade",
+    "atrium",
+    "rotunda",
+    "pavilion"
+   ],
+   "answer": 0,
+   "why": "arcade = رواق مقوس."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"facade\" mean?",
+   "options": [
+    "جسر معدني",
+    "واجهة",
+    "عارضة",
+    "قبو مقوس"
+   ],
+   "answer": 1,
+   "why": "facade = واجهة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slate\" mean?",
+   "options": [
+    "برج مدبب",
+    "برج أجراس",
+    "رواق دير",
+    "أردواز"
+   ],
+   "answer": 3,
+   "why": "slate = أردواز"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ gleams with marble.",
+   "answers": [
+    "facade"
+   ],
+   "why": "الكلمة المناسبة هنا: facade (واجهة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is centuries old.",
+   "answers": [
+    "masonry"
+   ],
+   "why": "الكلمة المناسبة هنا: masonry (بناء بالحجر)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ rings at noon.",
+   "answers": [
+    "belfry"
+   ],
+   "why": "الكلمة المناسبة هنا: belfry (برج أجراس)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ echoes every word.",
+   "answers": [
+    "rotunda"
+   ],
+   "why": "الكلمة المناسبة هنا: rotunda (قاعة مستديرة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"architect\" mean?",
+   "options": [
+    "مهندس معماري",
+    "قبو مقوس",
+    "برج أجراس",
+    "بناء بالحجر"
+   ],
+   "answer": 0,
+   "why": "architect = مهندس معماري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"beam\" mean?",
+   "options": [
+    "عارضة",
+    "بناء بالحجر",
+    "برج أجراس",
+    "بهو"
+   ],
+   "answer": 0,
+   "why": "beam = عارضة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"spire\" mean?",
+   "options": [
+    "مخطط هندسي",
+    "قاعة مستديرة",
+    "برج مدبب",
+    "رواق مقوس"
+   ],
+   "answer": 2,
+   "why": "spire = برج مدبب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"portico\" mean?",
+   "options": [
+    "قاعة مستديرة",
+    "جسر معدني",
+    "مخطط هندسي",
+    "رواق مدخل"
+   ],
+   "answer": 3,
+   "why": "portico = رواق مدخل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"buttress\" mean?",
+   "options": [
+    "واجهة",
+    "دعامة خارجية",
+    "سقالة",
+    "برج مدبب"
+   ],
+   "answer": 1,
+   "why": "buttress = دعامة خارجية"
+  }
+ ]
+}
