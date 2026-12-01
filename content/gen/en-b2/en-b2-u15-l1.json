@@ -1,0 +1,521 @@
+{
+ "id": "en-b2-u15-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 15,
+ "unit_title": "Media, news and information",
+ "order": 1,
+ "title": "News and journalism: reported speech",
+ "goal": "Report what people said about the news, and use the vocabulary of journalism.",
+ "explain_ar": "الوحدة الجديدة عن الإعلام والأخبار: headline, coverage, journalist, source, deadline, editorial, broadcast, bulletin, correspondent, tabloid, censorship, bias, allegation, scrutiny, scoop, rumour, verify, eyewitness, circulation, freelance, column, retract, slander, anonymity, watchdog, press release, embargo, breaking news, exclusive, correction. وفي القواعد: الكلام المنقول (reported speech) وتغيير الأزمنة والضمائر والظروف.",
+ "vocab": [
+  {
+   "w": "source",
+   "ipa": "/sɔːs/",
+   "pron": "سورس",
+   "pos": "noun",
+   "ar": "مصدر المعلومة",
+   "ex": "The reporter refused to name her source.",
+   "ex_ar": "المراسل رفض يقول اسم مصدره.",
+   "use": "source = الشخص أو المستند اللي بييجي منه الخبر.",
+   "ex2": "According to a reliable source, the deal is off.",
+   "ex2_ar": "حسب مصدر موثوق، الاتفاق اتلغى.",
+   "rel": "origin (أصل) · contact (جهة اتصال)"
+  },
+  {
+   "w": "correspondent",
+   "ipa": "/ˌkɒrəˈspɒndənt/",
+   "pron": "كورِسبوندِنت",
+   "pos": "noun",
+   "ar": "مراسل",
+   "ex": "Our correspondent in Cairo sent the report.",
+   "ex_ar": "مراسلنا في القاهرة بعت التقرير.",
+   "use": "correspondent = مراسل مقيم في مكان معين.",
+   "ex2": "She is the paper's war correspondent.",
+   "ex2_ar": "هي مراسلة الجريدة في الحروب.",
+   "rel": "reporter (مراسل) · journalist (صحفي)"
+  },
+  {
+   "w": "tabloid",
+   "ipa": "/ˈtæblɔɪd/",
+   "pron": "تابلويد",
+   "pos": "noun",
+   "ar": "صحيفة شعبية",
+   "ex": "The tabloid printed photos of the wedding.",
+   "ex_ar": "الصحيفة الشعبية نشرت صور الفرح.",
+   "use": "tabloid = صحيفة شعبية بتركز على الفضائح والصور.",
+   "ex2": "Tabloids love stories like this.",
+   "ex2_ar": "الصحف الشعبية بتحب الأخبار دي.",
+   "rel": "popular press (صحافة شعبية)",
+   "ant": "broadsheet (صحيفة جادة)"
+  },
+  {
+   "w": "scrutiny",
+   "ipa": "/ˈskruːtəni/",
+   "pron": "سكروتِني",
+   "pos": "noun",
+   "ar": "تدقيق وفحص",
+   "ex": "The deal is under public scrutiny.",
+   "ex_ar": "الاتفاق تحت التدقيق العام.",
+   "use": "under scrutiny = تحت الفحص الدقيق.",
+   "ex2": "Her figures did not survive scrutiny.",
+   "ex2_ar": "أرقامها ماتحملتش الفحص.",
+   "rel": "examination (فحص) · inspection (تفتيش)"
+  },
+  {
+   "w": "scoop",
+   "ipa": "/skuːp/",
+   "pron": "سكوب",
+   "pos": "noun",
+   "ar": "سبق صحفي",
+   "ex": "The paper got a scoop on the merger.",
+   "ex_ar": "الجريدة جابت سبق صحفي عن الاندماج.",
+   "use": "scoop = خبر حصري قبل أي جهة تانية.",
+   "ex2": "It was the biggest scoop of the year.",
+   "ex2_ar": "كان أكبر سبق في السنة.",
+   "rel": "exclusive (خبر حصري)"
+  },
+  {
+   "w": "eyewitness",
+   "ipa": "/ˈaɪwɪtnəs/",
+   "pron": "آي وِتْنِس",
+   "pos": "noun",
+   "ar": "شاهد عيان",
+   "ex": "An eyewitness described the crash.",
+   "ex_ar": "شاهد عيان وصف الحادثة.",
+   "use": "eyewitness = اللي شاف الحدث بنفسه.",
+   "ex2": "Eyewitness accounts differed.",
+   "ex2_ar": "روايات شهود العيان اختلفت.",
+   "rel": "witness (شاهد) · observer (ملاحظ)"
+  },
+  {
+   "w": "circulation",
+   "ipa": "/ˌsɜːkjəˈleɪʃn/",
+   "pron": "سِرْكيوليشِن",
+   "pos": "noun",
+   "ar": "عدد النسخ الموزعة",
+   "ex": "The paper's circulation fell by ten percent.",
+   "ex_ar": "توزيع الجريدة قل عشرة في المية.",
+   "use": "circulation = عدد النسخ اللي بتتباع.",
+   "ex2": "The magazine has a circulation of 40,000.",
+   "ex2_ar": "المجلة توزيعها 40 ألف نسخة.",
+   "rel": "distribution (توزيع) · readership (عدد القرّاء)"
+  },
+  {
+   "w": "retract",
+   "ipa": "/rɪˈtrækt/",
+   "pron": "رِتراكت",
+   "pos": "verb",
+   "ar": "يسحب كلام منشور",
+   "ex": "The magazine retracted the story.",
+   "ex_ar": "المجلة سحبت الخبر.",
+   "use": "retract = يسحب تصريح أو خبر بعد نشره.",
+   "ex2": "He refused to retract his comment.",
+   "ex2_ar": "رفض يسحب تعليقه.",
+   "rel": "withdraw (يسحب) · deny (ينفي)",
+   "ant": "confirm (يؤكد)"
+  },
+  {
+   "w": "slander",
+   "ipa": "/ˈslɑːndə/",
+   "pron": "سلاندَر",
+   "pos": "noun",
+   "ar": "تشهير بالكلام",
+   "ex": "He sued the presenter for slander.",
+   "ex_ar": "قاضى المذيع بتهمة تشهير.",
+   "use": "slander = تشهير بكلام مش مكتوب.",
+   "ex2": "The claim was pure slander.",
+   "ex2_ar": "الكلام ده كان تشهير صافي.",
+   "rel": "defamation (تشهير) · libel (تشهير مكتوب)"
+  },
+  {
+   "w": "anonymity",
+   "ipa": "/ˌænəˈnɪməti/",
+   "pron": "أنُونيمِتي",
+   "pos": "noun",
+   "ar": "إخفاء الهوية",
+   "ex": "Anonymity protects vulnerable sources.",
+   "ex_ar": "إخفاء الهوية بيحمي المصادر الضعيفة.",
+   "use": "anonymity = إن الاسم يفضل مخفي.",
+   "ex2": "He asked for anonymity.",
+   "ex2_ar": "طلب إن اسمه مايتذكرش.",
+   "rel": "privacy (خصوصية)",
+   "ant": "publicity (شهرة)"
+  },
+  {
+   "w": "watchdog",
+   "ipa": "/ˈwɒtʃdɒɡ/",
+   "pron": "ووتش دوج",
+   "pos": "noun",
+   "ar": "جهة رقابية",
+   "ex": "The agency acts as a watchdog for banks.",
+   "ex_ar": "الوكالة بتعمل جهة رقابية على البنوك.",
+   "use": "watchdog = جهة بتراقب وتحاسب.",
+   "ex2": "A consumer watchdog warned about the fees.",
+   "ex2_ar": "جهة حماية المستهلك حذرت من الرسوم.",
+   "rel": "regulator (جهة تنظيمية) · monitor (مراقب)"
+  },
+  {
+   "w": "press release",
+   "ipa": "/ˈpres rɪliːs/",
+   "pron": "برِس رِليس",
+   "pos": "noun",
+   "ar": "بيان صحفي",
+   "ex": "The ministry sent a press release.",
+   "ex_ar": "الوزارة بعتت بيان صحفي.",
+   "use": "press release = بيان رسمي بيتوزع على الصحافة.",
+   "ex2": "The press release said nothing about the delay.",
+   "ex2_ar": "البيان ماقالش حاجة عن التأخير.",
+   "rel": "statement (بيان) · announcement (إعلان)"
+  },
+  {
+   "w": "embargo",
+   "ipa": "/ɪmˈbɑːɡəʊ/",
+   "pron": "إمبارجو",
+   "pos": "noun",
+   "ar": "حظر نشر مؤقت",
+   "ex": "The report was under embargo until noon.",
+   "ex_ar": "التقرير كان ممنوع نشره لحد الظهر.",
+   "use": "embargo = اتفاق على عدم النشر قبل وقت معين.",
+   "ex2": "They broke the embargo and lost access.",
+   "ex2_ar": "كسروا الحظر وفقدوا الوصول.",
+   "rel": "restriction (تقييد) · ban (حظر)"
+  },
+  {
+   "w": "breaking news",
+   "ipa": "/ˈbreɪkɪŋ njuːz/",
+   "pron": "بريكينج نيوز",
+   "pos": "noun",
+   "ar": "خبر عاجل",
+   "ex": "Breaking news interrupted the programme.",
+   "ex_ar": "خبر عاجل قطع البرنامج.",
+   "use": "breaking news = خبر لسه حاصل دلوقتي.",
+   "ex2": "We'll bring you breaking news as it arrives.",
+   "ex2_ar": "هننقلك الخبر العاجل أول ما يوصل.",
+   "rel": "latest (آخر خبر) · live (مباشر)"
+  },
+  {
+   "w": "exclusive",
+   "ipa": "/ɪkˈskluːsɪv/",
+   "pron": "إكسكلوسِف",
+   "pos": "noun",
+   "ar": "خبر أو مقابلة حصرية",
+   "ex": "The channel had an exclusive interview.",
+   "ex_ar": "القناة عملت مقابلة حصرية.",
+   "use": "exclusive = محتوى لجهة واحدة بس.",
+   "ex2": "The paper paid for the exclusive.",
+   "ex2_ar": "الجريدة دفعت تمن الحصري.",
+   "rel": "scoop (سبق)",
+   "ant": "shared (مشترك)"
+  },
+  {
+   "w": "correction",
+   "ipa": "/kəˈrekʃn/",
+   "pron": "كورِكشِن",
+   "pos": "noun",
+   "ar": "تصحيح منشور",
+   "ex": "The paper printed a correction the next day.",
+   "ex_ar": "الجريدة نشرت تصحيح تاني يوم.",
+   "use": "correction = تصحيح لخطأ في عدد سابق.",
+   "ex2": "Readers asked for a correction.",
+   "ex2_ar": "القرّاء طلبوا تصحيح.",
+   "rel": "fix (تصحيح) · erratum (خطأ مطبعي)"
+  },
+  {
+   "w": "press conference",
+   "ipa": "/ˈpres kɒnfərəns/",
+   "pron": "برِس كونفِرِنس",
+   "pos": "noun",
+   "ar": "مؤتمر صحفي",
+   "ex": "The minister held a press conference.",
+   "ex_ar": "الوزير عمل مؤتمر صحفي.",
+   "use": "press conference = مؤتمر للرد على أسئلة الصحفيين.",
+   "ex2": "The press conference lasted an hour.",
+   "ex2_ar": "المؤتمر الصحفي استمر ساعة.",
+   "rel": "briefing (إحاطة) · statement (بيان)"
+  },
+  {
+   "w": "media outlet",
+   "ipa": "/ˈmiːdiə ˈaʊtlet/",
+   "pron": "ميديا آوت لِت",
+   "pos": "noun",
+   "ar": "وسيلة إعلامية",
+   "ex": "Several media outlets reported the story.",
+   "ex_ar": "كذا وسيلة إعلامية نشرت الخبر.",
+   "use": "media outlet = قناة أو جريدة أو موقع إخباري.",
+   "ex2": "The media outlet apologised later.",
+   "ex2_ar": "الوسيلة الإعلامية اعتذرت بعدين.",
+   "rel": "channel (قناة) · publication (مطبوع)"
+  },
+  {
+   "w": "news agency",
+   "ipa": "/ˈnjuːz eɪdʒənsi/",
+   "pron": "نيوز إيدجِنسي",
+   "pos": "noun",
+   "ar": "وكالة أنباء",
+   "ex": "A news agency supplies stories to many papers.",
+   "ex_ar": "وكالة الأنباء بتوفر أخبار لجريدة كتير.",
+   "use": "news agency = جهة بتجمع الأخبار وتبيعها للصحف.",
+   "ex2": "The news agency has reporters in every capital.",
+   "ex2_ar": "الوكالة عندها مراسلين في كل عاصمة.",
+   "rel": "wire service (وكالة إخبارية)"
+  },
+  {
+   "w": "sound bite",
+   "ipa": "/ˈsaʊnd baɪt/",
+   "pron": "ساوند بايت",
+   "pos": "noun",
+   "ar": "مقطع صوتي مختصر",
+   "ex": "The speech was reduced to a sound bite.",
+   "ex_ar": "الخطاب اتلخص في مقطع صوتي قصير.",
+   "use": "sound bite = جملة قصيرة بتتاخد من كلام أطول.",
+   "ex2": "Politicians practise their sound bites.",
+   "ex2_ar": "السياسيين بيتدربوا على جملهم القصيرة.",
+   "rel": "quote (اقتباس) · clip (مقطع)"
+  }
+ ],
+ "grammar": {
+  "title": "Reported speech: backshift",
+  "ar": "الكلام المنقول (reported speech) بننقل بيه كلام حد تاني. لو فعل النقل في الماضي (said, told, announced)، الفعل اللي بعده بيرجع خطوة للماضي: present → past، past → past perfect، will → would، can → could. برضه بنغير الضمائر والظروف الزمنية: now → then، today → that day، tomorrow → the next day، yesterday → the day before، here → there. لكن لو الكلام لسه صح في الوقت الحالي، ممكن مانغيرش الفعل: She said the office is closed (لسه مقفول).",
+  "examples": [
+   [
+    "\"The talks have failed,\" the minister said.",
+    "الوزير قال: المحادثات فشلت."
+   ],
+   [
+    "The minister said the talks had failed.",
+    "الوزير قال إن المحادثات كانت فشلت."
+   ],
+   [
+    "\"I will call you tomorrow,\" she told me.",
+    "هي قالتلي: هكلمك بكرة."
+   ],
+   [
+    "She told me she would call me the next day.",
+    "هي قالتلي إنها هتكلمني اليوم اللي بعده."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you see the headline this morning?",
+   "ar": "شفت العنوان الرئيسي الصبح؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The minister said the talks had failed.",
+   "ar": "أيوه. الوزير قال إن المحادثات كانت فشلت."
+  },
+  {
+   "spk": "A",
+   "text": "Our correspondent in Cairo sent a different story.",
+   "ar": "مراسلنا في القاهرة بعت رواية مختلفة."
+  },
+  {
+   "spk": "B",
+   "text": "Then we need to verify it before the deadline.",
+   "ar": "يبقى لازم نتحقق منها قبل آخر موعد."
+  },
+  {
+   "spk": "A",
+   "text": "I called two sources. One asked for anonymity.",
+   "ar": "كلمت مصدرين. واحد طلب إخفاء هويته."
+  },
+  {
+   "spk": "B",
+   "text": "Fine, but the paper can't print a rumour as fact.",
+   "ar": "تمام، بس الجريدة ماتقدرش تنشر شائعة كحقيقة."
+  },
+  {
+   "spk": "A",
+   "text": "Agreed. If we can't confirm it, we drop the story.",
+   "ar": "متفقين. لو ماقدرناش نأكدها، بنلغي الخبر."
+  },
+  {
+   "spk": "B",
+   "text": "And if the tabloid prints it first, we run a correction.",
+   "ar": "ولو الصحيفة الشعبية نشرتها الأول، بننشر تصحيح."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "\"I am busy,\" he said. → He said he ___ busy.",
+   "options": [
+    "was",
+    "is",
+    "has been",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "في الكلام المنقول بنرجع الفعل خطوة: am → was."
+  },
+  {
+   "type": "mcq",
+   "q": "\"We will publish it tomorrow,\" she said. → She said they ___ publish it the next day.",
+   "options": [
+    "would",
+    "will",
+    "have",
+    "did"
+   ],
+   "answer": 0,
+   "why": "will → would في الكلام المنقول."
+  },
+  {
+   "type": "mcq",
+   "q": "The editor told me ___ the story before noon.",
+   "options": [
+    "to verify",
+    "verify",
+    "verifying",
+    "that verify"
+   ],
+   "answer": 0,
+   "why": "tell + someone + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a story printed before anyone else has it?",
+   "options": [
+    "scoop",
+    "correction",
+    "bulletin",
+    "column"
+   ],
+   "answer": 0,
+   "why": "scoop = سبق صحفي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the number of copies a paper sells?",
+   "options": [
+    "circulation",
+    "coverage",
+    "scrutiny",
+    "embargo"
+   ],
+   "answer": 0,
+   "why": "circulation = التوزيع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tabloid\" mean?",
+   "options": [
+    "شاهد عيان",
+    "صحيفة شعبية",
+    "سبق صحفي",
+    "تدقيق وفحص"
+   ],
+   "answer": 1,
+   "why": "tabloid = صحيفة شعبية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"anonymity\" mean?",
+   "options": [
+    "جهة رقابية",
+    "بيان صحفي",
+    "حظر نشر مؤقت",
+    "إخفاء الهوية"
+   ],
+   "answer": 3,
+   "why": "anonymity = إخفاء الهوية"
+  },
+  {
+   "type": "fill",
+   "q": "The paper got a ___ on the merger.",
+   "answers": [
+    "scoop"
+   ],
+   "why": "الكلمة المناسبة هنا: scoop (سبق صحفي)"
+  },
+  {
+   "type": "fill",
+   "q": "___ protects vulnerable sources.",
+   "answers": [
+    "Anonymity"
+   ],
+   "why": "الكلمة المناسبة هنا: anonymity (إخفاء الهوية)"
+  },
+  {
+   "type": "fill",
+   "q": "The minister held a ___.",
+   "answers": [
+    "press conference"
+   ],
+   "why": "الكلمة المناسبة هنا: press conference (مؤتمر صحفي)"
+  },
+  {
+   "type": "fill",
+   "q": "The speech was reduced to a ___.",
+   "answers": [
+    "sound bite"
+   ],
+   "why": "الكلمة المناسبة هنا: sound bite (مقطع صوتي مختصر)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"source\" mean?",
+   "options": [
+    "مصدر المعلومة",
+    "تدقيق وفحص",
+    "بيان صحفي",
+    "يسحب كلام منشور"
+   ],
+   "answer": 0,
+   "why": "source = مصدر المعلومة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"eyewitness\" mean?",
+   "options": [
+    "مؤتمر صحفي",
+    "حظر نشر مؤقت",
+    "تشهير بالكلام",
+    "شاهد عيان"
+   ],
+   "answer": 3,
+   "why": "eyewitness = شاهد عيان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"watchdog\" mean?",
+   "options": [
+    "مراسل",
+    "وسيلة إعلامية",
+    "جهة رقابية",
+    "خبر عاجل"
+   ],
+   "answer": 2,
+   "why": "watchdog = جهة رقابية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"correction\" mean?",
+   "options": [
+    "صحيفة شعبية",
+    "تصحيح منشور",
+    "عدد النسخ الموزعة",
+    "وكالة أنباء"
+   ],
+   "answer": 1,
+   "why": "correction = تصحيح منشور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sound bite\" mean?",
+   "options": [
+    "صحيفة شعبية",
+    "مقطع صوتي مختصر",
+    "عدد النسخ الموزعة",
+    "جهة رقابية"
+   ],
+   "answer": 1,
+   "why": "sound bite = مقطع صوتي مختصر"
+  }
+ ]
+}

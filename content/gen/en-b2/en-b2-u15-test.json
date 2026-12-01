@@ -1,0 +1,446 @@
+{
+ "id": "en-b2-u15-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 15,
+ "unit_title": "Media, news and information",
+ "order": 4,
+ "title": "Unit 15 review test: Media, news and information",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة الخماسية عشر: كلمات الصحافة والسوشيال ميديا والإعلان، وقواعد الوحدة (reported speech، أفعال النقل، والجمل المشقوقة). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "misleading",
+   "ipa": "/ˌmɪsˈliːdɪŋ/",
+   "pron": "مِسليدينج",
+   "pos": "adjective",
+   "ar": "مضلل",
+   "ex": "The claim was misleading but legal.",
+   "ex_ar": "الادعاء كان مضلل بس قانوني.",
+   "use": "misleading = بيوصل معلومة غلط من غير كذب صريح.",
+   "ex2": "Small print can be misleading.",
+   "ex2_ar": "الخط الصغير ممكن يكون مضلل.",
+   "rel": "deceptive (خادع) · confusing (مربك)",
+   "ant": "honest (صادق)"
+  },
+  {
+   "w": "misinformation",
+   "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+   "pron": "مِسينفورميشِن",
+   "pos": "noun",
+   "ar": "معلومات مضللة",
+   "ex": "Misinformation spread faster than the correction.",
+   "ex_ar": "المعلومات المضللة انتشرت أسرع من التصحيح.",
+   "use": "misinformation = معلومة غلط بتنتشر من غير سوء نية.",
+   "ex2": "The platform flagged the misinformation.",
+   "ex2_ar": "المنصة حذرت من المعلومة المضللة.",
+   "rel": "falsehood (باطل) · rumour (شائعة)",
+   "ant": "fact (حقيقة)"
+  },
+  {
+   "w": "analytics",
+   "ipa": "/ˌænəˈlɪtɪks/",
+   "pron": "أناليتِكس",
+   "pos": "noun",
+   "ar": "إحصاءات وتحليلات",
+   "ex": "The analytics show when people watch.",
+   "ex_ar": "التحليلات بتوضح الناس بتتفرج إمتى.",
+   "use": "analytics = بيانات أداء الحساب.",
+   "ex2": "Check the analytics before posting again.",
+   "ex2_ar": "بص على التحليلات قبل ماتنشر تاني.",
+   "rel": "statistics (إحصاءات) · metrics (مؤشرات)"
+  },
+  {
+   "w": "loyalty",
+   "ipa": "/ˈlɔɪəlti/",
+   "pron": "لوياْلتي",
+   "pos": "noun",
+   "ar": "ولاء العملاء",
+   "ex": "Loyalty cards reward repeat customers.",
+   "ex_ar": "كروت الولاء بتكافئ العملاء المتكررين.",
+   "use": "loyalty = إن العميل يفضل مع البراند.",
+   "ex2": "The brand earns loyalty through service.",
+   "ex2_ar": "البراند بيكسب الولاء بالخدمة.",
+   "rel": "commitment (التزام) · attachment (تعلق)",
+   "ant": "indifference (لا مبالاة)"
+  },
+  {
+   "w": "bot",
+   "ipa": "/bɒt/",
+   "pron": "بوت",
+   "pos": "noun",
+   "ar": "حساب آلي",
+   "ex": "Half the replies came from bots.",
+   "ex_ar": "نص الردود كانت من حسابات آلية.",
+   "use": "bot = حساب بيديره برنامج مش إنسان.",
+   "ex2": "The bot posted the same link hourly.",
+   "ex2_ar": "البوت كان بينشر نفس اللينك كل ساعة.",
+   "rel": "automation (أتمتة) · script (سكربت)"
+  },
+  {
+   "w": "anonymity",
+   "ipa": "/ˌænəˈnɪməti/",
+   "pron": "أنُونيمِتي",
+   "pos": "noun",
+   "ar": "إخفاء الهوية",
+   "ex": "Anonymity protects vulnerable sources.",
+   "ex_ar": "إخفاء الهوية بيحمي المصادر الضعيفة.",
+   "use": "anonymity = إن الاسم يفضل مخفي.",
+   "ex2": "He asked for anonymity.",
+   "ex2_ar": "طلب إن اسمه مايتذكرش.",
+   "rel": "privacy (خصوصية)",
+   "ant": "publicity (شهرة)"
+  },
+  {
+   "w": "persuasive",
+   "ipa": "/pəˈsweɪsɪv/",
+   "pron": "پِسويسِف",
+   "pos": "adjective",
+   "ar": "مقنع",
+   "ex": "Her argument was clear and persuasive.",
+   "ex_ar": "حجتها كانت واضحة ومقنعة.",
+   "use": "persuasive = بيقدر يقنع.",
+   "ex2": "The report is persuasive but incomplete.",
+   "ex2_ar": "التقرير مقنع بس ناقص.",
+   "rel": "convincing (مقنع) · compelling (قوي)",
+   "ant": "unconvincing (غير مقنع)"
+  },
+  {
+   "w": "echo chamber",
+   "ipa": "/ˈekəʊ tʃeɪmbə/",
+   "pron": "إيكو تشيمبَر",
+   "pos": "noun",
+   "ar": "غرفة صدى",
+   "ex": "Social media can become an echo chamber.",
+   "ex_ar": "السوشيال ميديا ممكن تبقى غرفة صدى.",
+   "use": "echo chamber = دايرة بتسمع فيها رأيك بس.",
+   "ex2": "He left the group to escape the echo chamber.",
+   "ex2_ar": "ساب الجروب عشان يهرب من غرفة الصدى.",
+   "rel": "bubble (فقاعة) · clique (شلة)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 15 review",
+  "ar": "مراجعة قواعد الوحدة: الكلام المنقول (reported speech)، أفعال النقل وتركيباتها، والجمل المشقوقة (it-cleft وwh-cleft).",
+  "examples": [
+   [
+    "The minister said the talks had failed.",
+    "الوزير قال إن المحادثات كانت فشلت."
+   ],
+   [
+    "They accused him of spreading misinformation.",
+    "اتهموه إنه نشر معلومات مضللة."
+   ],
+   [
+    "It was the slogan that annoyed me.",
+    "الشعار هو اللي ضايقني."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you see the headline about the school?",
+   "ar": "شفت العنوان الرئيسي عن المدرسة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, but a journalist told me it was unverified.",
+   "ar": "أيوه، بس صحفي قالي إنه غير مؤكد."
+  },
+  {
+   "spk": "A",
+   "text": "The school denied the allegation this morning.",
+   "ar": "المدرسة نفت الاتهام الصبح."
+  },
+  {
+   "spk": "B",
+   "text": "Then the paper will have to print a correction.",
+   "ar": "يبقى الجريدة هتضطر تنشر تصحيح."
+  },
+  {
+   "spk": "A",
+   "text": "What worries me is how fast the post went viral.",
+   "ar": "اللي قلقني هو سرعة انتشار البوست."
+  },
+  {
+   "spk": "B",
+   "text": "It was the clickbait headline that did it, not the facts.",
+   "ar": "العنوان المغرّي هو اللي عمل كده، مش الحقائق."
+  },
+  {
+   "spk": "A",
+   "text": "Should we reshare their statement?",
+   "ar": "نعيد نشر بيانهم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only after we verify it with a second source.",
+   "ar": "بعد ما نتحقق منه مع مصدر تاني بس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "\"I am busy,\" he said. → He said he ___ busy.",
+   "options": [
+    "was",
+    "is",
+    "has been",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "الكلام المنقول: am → was."
+  },
+  {
+   "type": "mcq",
+   "q": "\"We will publish it tomorrow,\" she said. → She said they ___ publish it the next day.",
+   "options": [
+    "would",
+    "will",
+    "have",
+    "did"
+   ],
+   "answer": 0,
+   "why": "will → would."
+  },
+  {
+   "type": "mcq",
+   "q": "She admitted ___ the photo without permission.",
+   "options": [
+    "posting",
+    "to post",
+    "post",
+    "posted"
+   ],
+   "answer": 0,
+   "why": "admit + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They accused him ___ spreading false news.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "why": "accuse somebody of + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the price that convinced me, not the design.",
+   "options": [
+    "It was",
+    "It is",
+    "There was",
+    "That was"
+   ],
+   "answer": 0,
+   "why": "it-cleft في الماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "What I liked most ___ the packaging.",
+   "options": [
+    "was",
+    "were",
+    "is being",
+    "been"
+   ],
+   "answer": 0,
+   "why": "wh-cleft: What ... was."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a story printed before any other outlet has it?",
+   "options": [
+    "scoop",
+    "correction",
+    "bulletin",
+    "thread"
+   ],
+   "answer": 0,
+   "why": "scoop = سبق صحفي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means content designed only to get clicks?",
+   "options": [
+    "clickbait",
+    "podcast",
+    "logo",
+    "jingle"
+   ],
+   "answer": 0,
+   "why": "clickbait = إغراء كليكات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"misleading\" mean?",
+   "options": [
+    "صحيفة شعبية",
+    "مراسل",
+    "مصدر المعلومة",
+    "مضلل"
+   ],
+   "answer": 3,
+   "why": "misleading = مضلل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"misinformation\" mean?",
+   "options": [
+    "معلومات مضللة",
+    "تدقيق وفحص",
+    "سبق صحفي",
+    "شاهد عيان"
+   ],
+   "answer": 0,
+   "why": "misinformation = معلومات مضللة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ show when people watch.",
+   "answers": [
+    "analytics"
+   ],
+   "why": "الكلمة المناسبة هنا: analytics (إحصاءات وتحليلات)"
+  },
+  {
+   "type": "fill",
+   "q": "___ cards reward repeat customers.",
+   "answers": [
+    "Loyalty"
+   ],
+   "why": "الكلمة المناسبة هنا: loyalty (ولاء العملاء)"
+  },
+  {
+   "type": "fill",
+   "q": "Half the replies came from ___.",
+   "answers": [
+    "bots"
+   ],
+   "why": "الكلمة المناسبة هنا: bot (حساب آلي)"
+  },
+  {
+   "type": "fill",
+   "q": "___ protects vulnerable sources.",
+   "answers": [
+    "Anonymity"
+   ],
+   "why": "الكلمة المناسبة هنا: anonymity (إخفاء الهوية)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"persuasive\" mean?",
+   "options": [
+    "عدد النسخ الموزعة",
+    "مقنع",
+    "تشهير بالكلام",
+    "يسحب كلام منشور"
+   ],
+   "answer": 1,
+   "why": "persuasive = مقنع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"echo chamber\" mean?",
+   "options": [
+    "بيان صحفي",
+    "حظر نشر مؤقت",
+    "جهة رقابية",
+    "غرفة صدى"
+   ],
+   "answer": 3,
+   "why": "echo chamber = غرفة صدى"
+  },
+  {
+   "type": "fill",
+   "q": "The claim was ___ but legal.",
+   "answers": [
+    "misleading"
+   ],
+   "why": "الكلمة المناسبة هنا: misleading (مضلل)"
+  },
+  {
+   "type": "fill",
+   "q": "___ spread faster than the correction.",
+   "answers": [
+    "Misinformation"
+   ],
+   "why": "الكلمة المناسبة هنا: misinformation (معلومات مضللة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ show when people watch.",
+   "answers": [
+    "analytics"
+   ],
+   "why": "الكلمة المناسبة هنا: analytics (إحصاءات وتحليلات)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"misleading\" mean?",
+   "options": [
+    "مضلل",
+    "بيان صحفي",
+    "جهة رقابية",
+    "حظر نشر مؤقت"
+   ],
+   "answer": 0,
+   "why": "misleading = مضلل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"misinformation\" mean?",
+   "options": [
+    "تصحيح منشور",
+    "معلومات مضللة",
+    "خبر أو مقابلة حصرية",
+    "خبر عاجل"
+   ],
+   "answer": 1,
+   "why": "misinformation = معلومات مضللة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"analytics\" mean?",
+   "options": [
+    "وكالة أنباء",
+    "مؤتمر صحفي",
+    "إحصاءات وتحليلات",
+    "وسيلة إعلامية"
+   ],
+   "answer": 2,
+   "why": "analytics = إحصاءات وتحليلات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loyalty\" mean?",
+   "options": [
+    "ولاء العملاء",
+    "منتشر بسرعة",
+    "متابع",
+    "مقطع صوتي مختصر"
+   ],
+   "answer": 0,
+   "why": "loyalty = ولاء العملاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bot\" mean?",
+   "options": [
+    "حساب آلي",
+    "هاشتاج",
+    "الأكثر تداولًا",
+    "تفاعل الجمهور"
+   ],
+   "answer": 0,
+   "why": "bot = حساب آلي"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "id": "en-b2-u15-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 15,
+ "unit_title": "Media, news and information",
+ "order": 2,
+ "title": "Social media and influence: reporting verbs",
+ "goal": "Talk about platforms, influence and online claims, and use reporting verbs with the right pattern.",
+ "explain_ar": "الدرس ده عن السوشيال ميديا والتأثير: influencer, viral, follower, engagement, hashtag, trending, troll, misinformation, clickbait, meme, livestream, podcast, subscriber, reshare, sponsorship, authenticity, reach, analytics, moderation, deepfake, bot, echo chamber, filter bubble, sentiment, feed, curation, audience, spam, impersonate, unfollow, thread, shareable, verified. وفي القواعد: أفعال النقل وتركيباتها (that / to + مصدر / ing / حرف جر + ing).",
+ "vocab": [
+  {
+   "w": "viral",
+   "ipa": "/ˈvaɪrəl/",
+   "pron": "ڤايرَل",
+   "pos": "adjective",
+   "ar": "منتشر بسرعة",
+   "ex": "The clip went viral overnight.",
+   "ex_ar": "المقطع انتشر بسرعة في ليلة.",
+   "use": "go viral = ينتشر بسرعة كبيرة على الإنترنت.",
+   "ex2": "Her video was viral within hours.",
+   "ex2_ar": "فيديوهاتها انتشرت في ساعات.",
+   "rel": "widespread (واسع الانتشار)",
+   "ant": "obscure (مغمور)"
+  },
+  {
+   "w": "follower",
+   "ipa": "/ˈfɒləʊə/",
+   "pron": "فولَوَر",
+   "pos": "noun",
+   "ar": "متابع",
+   "ex": "He gained ten thousand followers in a month.",
+   "ex_ar": "كسب عشرة آلاف متابع في شهر.",
+   "use": "follower = شخص بيتابع حساب.",
+   "ex2": "Most followers never comment.",
+   "ex2_ar": "معظم المتابعين مايتعاملوش.",
+   "rel": "fan (معجب) · subscriber (مشترك)"
+  },
+  {
+   "w": "engagement",
+   "ipa": "/ɪnˈɡeɪdʒmənt/",
+   "pron": "إنݘيدݘمِنت",
+   "pos": "noun",
+   "ar": "تفاعل الجمهور",
+   "ex": "Short videos get more engagement.",
+   "ex_ar": "الفيديوهات القصيرة بتجيب تفاعل أكتر.",
+   "use": "engagement = لايكات وتعليقات ومشاركات.",
+   "ex2": "Engagement dropped after the change.",
+   "ex2_ar": "التفاعل قل بعد التغيير.",
+   "rel": "interaction (تفاعل)",
+   "ant": "apathy (فتور)"
+  },
+  {
+   "w": "hashtag",
+   "ipa": "/ˈhæʃtæɡ/",
+   "pron": "هاشتاج",
+   "pos": "noun",
+   "ar": "هاشتاج",
+   "ex": "The campaign used one hashtag everywhere.",
+   "ex_ar": "الحملة استخدمت هاشتاج واحد في كل حتة.",
+   "use": "hashtag = كلمة بعد علامة # لتجميع المنشورات.",
+   "ex2": "Add a hashtag so people find the post.",
+   "ex2_ar": "ضيف هاشتاج عشان الناس تلاقي البوست.",
+   "rel": "tag (وسم) · label (تصنيف)"
+  },
+  {
+   "w": "trending",
+   "ipa": "/ˈtrendɪŋ/",
+   "pron": "تريندينج",
+   "pos": "adjective",
+   "ar": "الأكثر تداولًا",
+   "ex": "The topic was trending all morning.",
+   "ex_ar": "الموضوع كان الأكثر تداولًا طول الصبح.",
+   "use": "trending = بيتكلم عنه الناس دلوقتي.",
+   "ex2": "Their video is trending in Egypt.",
+   "ex2_ar": "الفيديو بتاعهم ترند في مصر.",
+   "rel": "popular (شائع) · current (حالي)"
+  },
+  {
+   "w": "troll",
+   "ipa": "/trəʊl/",
+   "pron": "ترول",
+   "pos": "noun",
+   "ar": "متصيد إلكتروني",
+   "ex": "A troll posted insults under every video.",
+   "ex_ar": "متصيد كان بينشر إساءات تحت كل فيديو.",
+   "use": "troll = شخص بيستفز الناس أونلاين.",
+   "ex2": "Don't argue with trolls.",
+   "ex2_ar": "ماتتخانقش مع المتصيدين.",
+   "rel": "provocateur (مستفز)"
+  },
+  {
+   "w": "misinformation",
+   "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+   "pron": "مِسينفورميشِن",
+   "pos": "noun",
+   "ar": "معلومات مضللة",
+   "ex": "Misinformation spread faster than the correction.",
+   "ex_ar": "المعلومات المضللة انتشرت أسرع من التصحيح.",
+   "use": "misinformation = معلومة غلط بتنتشر من غير سوء نية.",
+   "ex2": "The platform flagged the misinformation.",
+   "ex2_ar": "المنصة حذرت من المعلومة المضللة.",
+   "rel": "falsehood (باطل) · rumour (شائعة)",
+   "ant": "fact (حقيقة)"
+  },
+  {
+   "w": "clickbait",
+   "ipa": "/ˈklɪkbeɪt/",
+   "pron": "كليك بيت",
+   "pos": "noun",
+   "ar": "عنوان مغري مضلل",
+   "ex": "The headline was pure clickbait.",
+   "ex_ar": "العنوان كان إغراء للكليكات وبس.",
+   "use": "clickbait = عنوان بيوعد بحاجة مش موجودة.",
+   "ex2": "Sites use clickbait to sell ads.",
+   "ex2_ar": "المواقع بتستخدم الإغراء لبيع الإعلانات.",
+   "rel": "teaser (تشويق)"
+  },
+  {
+   "w": "meme",
+   "ipa": "/miːm/",
+   "pron": "ميم",
+   "pos": "noun",
+   "ar": "ميم",
+   "ex": "The meme was shared a million times.",
+   "ex_ar": "الميم اتشارك مليون مرة.",
+   "use": "meme = صورة أو جملة ساخرة بتنتشر.",
+   "ex2": "He makes memes about studying.",
+   "ex2_ar": "بيعمل ميمات عن المذاكرة.",
+   "rel": "joke (نكتة) · gag (طرفة)"
+  },
+  {
+   "w": "livestream",
+   "ipa": "/ˈlaɪvstriːm/",
+   "pron": "لايف ستريم",
+   "pos": "noun",
+   "ar": "بث مباشر",
+   "ex": "She answered questions in a livestream.",
+   "ex_ar": "ردت على الأسئلة في بث مباشر.",
+   "use": "livestream = بث مباشر على الإنترنت.",
+   "ex2": "The concert livestream crashed twice.",
+   "ex2_ar": "بث الحفلة وقع مرتين.",
+   "rel": "broadcast (بث) · stream (بث)"
+  },
+  {
+   "w": "podcast",
+   "ipa": "/ˈpɒdkɑːst/",
+   "pron": "بودكاست",
+   "pos": "noun",
+   "ar": "بودكاست",
+   "ex": "I listen to a podcast on the way to work.",
+   "ex_ar": "بسمع بودكاست في الطريق للشغل.",
+   "use": "podcast = برنامج صوتي بيتنشر على حلقات.",
+   "ex2": "Their podcast has fifty episodes.",
+   "ex2_ar": "البودكاست بتاعهم فيه خمسين حلقة.",
+   "rel": "show (برنامج) · episode (حلقة)"
+  },
+  {
+   "w": "subscriber",
+   "ipa": "/səbˈskraɪbə/",
+   "pron": "سبسكرايبر",
+   "pos": "noun",
+   "ar": "مشترك",
+   "ex": "The channel has two million subscribers.",
+   "ex_ar": "القناة عندها مليونين مشترك.",
+   "use": "subscriber = شخص مشترك في قناة أو نشرة.",
+   "ex2": "Subscribers get the episode early.",
+   "ex2_ar": "المشتركين بيوصلهم الحلقة بدري.",
+   "rel": "member (عضو) · follower (متابع)"
+  },
+  {
+   "w": "reshare",
+   "ipa": "/ˌriːˈʃeə/",
+   "pron": "ري شير",
+   "pos": "verb",
+   "ar": "يعيد النشر",
+   "ex": "Please reshare the post if it helps.",
+   "ex_ar": "لو البوست مفيد، اعمله ري شير.",
+   "use": "reshare = تنشر محتوى حد تاني عندك.",
+   "ex2": "The video was reshared thousands of times.",
+   "ex2_ar": "الفيديو اتعملّه ري شير آلاف المرات.",
+   "rel": "repost (إعادة نشر) · forward (تحويل)"
+  },
+  {
+   "w": "sponsorship",
+   "ipa": "/ˈspɒnsəʃɪp/",
+   "pron": "سبونسرشِب",
+   "pos": "noun",
+   "ar": "رعاية إعلانية",
+   "ex": "The podcast is funded by a sponsorship.",
+   "ex_ar": "البودكاست ممول برعاية إعلانية.",
+   "use": "sponsorship = شركة بتدفع مقابل ذكر منتجها.",
+   "ex2": "He turned down the sponsorship.",
+   "ex2_ar": "رفض الرعاية.",
+   "rel": "funding (تمويل) · backing (دعم)"
+  },
+  {
+   "w": "authenticity",
+   "ipa": "/ˌɔːθenˈtɪsəti/",
+   "pron": "أوثِنتِسِتي",
+   "pos": "noun",
+   "ar": "أصالة",
+   "ex": "Audiences reward authenticity.",
+   "ex_ar": "الجمهور بيكافئ الأصالة.",
+   "use": "authenticity = إن المحتوى يبان حقيقي مش مصطنع.",
+   "ex2": "Her authenticity made the channel popular.",
+   "ex2_ar": "أصالتها خلت القناة مشهورة.",
+   "rel": "sincerity (صدق)",
+   "ant": "pretence (تصنع)"
+  },
+  {
+   "w": "analytics",
+   "ipa": "/ˌænəˈlɪtɪks/",
+   "pron": "أناليتِكس",
+   "pos": "noun",
+   "ar": "إحصاءات وتحليلات",
+   "ex": "The analytics show when people watch.",
+   "ex_ar": "التحليلات بتوضح الناس بتتفرج إمتى.",
+   "use": "analytics = بيانات أداء الحساب.",
+   "ex2": "Check the analytics before posting again.",
+   "ex2_ar": "بص على التحليلات قبل ماتنشر تاني.",
+   "rel": "statistics (إحصاءات) · metrics (مؤشرات)"
+  },
+  {
+   "w": "moderation",
+   "ipa": "/ˌmɒdəˈreɪʃn/",
+   "pron": "مودِريشِن",
+   "pos": "noun",
+   "ar": "إشراف على المحتوى",
+   "ex": "Moderation removed the abusive comments.",
+   "ex_ar": "الإشراف شال التعليقات المسيئة.",
+   "use": "moderation = مراجعة المحتوى وإزالة المخالف.",
+   "ex2": "They hired a moderation team.",
+   "ex2_ar": "وظفوا فريق إشراف.",
+   "rel": "policing (ضبط) · review (مراجعة)"
+  },
+  {
+   "w": "deepfake",
+   "ipa": "/ˈdiːpfeɪk/",
+   "pron": "ديب فيك",
+   "pos": "noun",
+   "ar": "فيديو مزيف بالذكاء الاصطناعي",
+   "ex": "The deepfake looked almost real.",
+   "ex_ar": "الفيديو المزيف كان شبه حقيقي.",
+   "use": "deepfake = فيديو مزيف بيستخدم وش شخص حقيقي.",
+   "ex2": "Politicians warned about deepfakes.",
+   "ex2_ar": "السياسيين حذروا من الفيديوهات المزيفة.",
+   "rel": "fake (مزيف) · forgery (تزوير)"
+  },
+  {
+   "w": "bot",
+   "ipa": "/bɒt/",
+   "pron": "بوت",
+   "pos": "noun",
+   "ar": "حساب آلي",
+   "ex": "Half the replies came from bots.",
+   "ex_ar": "نص الردود كانت من حسابات آلية.",
+   "use": "bot = حساب بيديره برنامج مش إنسان.",
+   "ex2": "The bot posted the same link hourly.",
+   "ex2_ar": "البوت كان بينشر نفس اللينك كل ساعة.",
+   "rel": "automation (أتمتة) · script (سكربت)"
+  },
+  {
+   "w": "echo chamber",
+   "ipa": "/ˈekəʊ tʃeɪmbə/",
+   "pron": "إيكو تشيمبَر",
+   "pos": "noun",
+   "ar": "غرفة صدى",
+   "ex": "Social media can become an echo chamber.",
+   "ex_ar": "السوشيال ميديا ممكن تبقى غرفة صدى.",
+   "use": "echo chamber = دايرة بتسمع فيها رأيك بس.",
+   "ex2": "He left the group to escape the echo chamber.",
+   "ex2_ar": "ساب الجروب عشان يهرب من غرفة الصدى.",
+   "rel": "bubble (فقاعة) · clique (شلة)"
+  }
+ ],
+ "grammar": {
+  "title": "Reporting verbs and their patterns",
+  "ar": "أفعال النقل (reporting verbs) مش كلها بتاخد نفس التركيب. فيه أفعال بتاخد that + جملة: say, claim, admit, deny, insist, suggest. وأفعال بتاخد مفعول + to + مصدر: tell, ask, advise, warn, remind, persuade, encourage. وأفعال بتاخد ing: admit, deny, suggest, recommend, mention (بعدها -ing لو مافيش مفعول). وفيه أفعال بتاخد حرف جر + ing: accuse somebody of doing، blame somebody for doing، apologise for doing، insist on doing. اختيار التركيب الصح هو اللي بيفرق بين مستوى B1 وB2.",
+  "examples": [
+   [
+    "She admitted making a mistake.",
+    "اعترفت إنها عملت غلطة."
+   ],
+   [
+    "They accused him of spreading misinformation.",
+    "اتهموه إنه نشر معلومات مضللة."
+   ],
+   [
+    "The editor warned us not to publish the photo.",
+    "المحرر حذرنا من نشر الصورة."
+   ],
+   [
+    "He insisted on checking every source.",
+    "أصر إنه يراجع كل مصدر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "That video about the school went viral overnight.",
+   "ar": "الفيديو بتاع المدرسة ده انتشر في ليلة."
+  },
+  {
+   "spk": "B",
+   "text": "It's clickbait. The analytics show people leave after ten seconds.",
+   "ar": "ده إغراء كليكات. التحليلات بتقول الناس بتمشي بعد عشر ثواني."
+  },
+  {
+   "spk": "A",
+   "text": "Still, the reach is huge, and the engagement is real.",
+   "ar": "برضه الوصول ضخم، والتفاعل حقيقي."
+  },
+  {
+   "spk": "B",
+   "text": "Half the replies are bots repeating the same claim.",
+   "ar": "نص الردود بوتات بتكرر نفس الادعاء."
+  },
+  {
+   "spk": "A",
+   "text": "The school denied the allegation this morning.",
+   "ar": "المدرسة نفت الاتهام الصبح."
+  },
+  {
+   "spk": "B",
+   "text": "They accused the account of impersonating a teacher.",
+   "ar": "اتهموا الحساب إنه انتحل شخصية مدرس."
+  },
+  {
+   "spk": "A",
+   "text": "Should we reshare their statement?",
+   "ar": "نعيد نشر بيانهم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only after we verify it. I'd rather lose a scoop than spread misinformation.",
+   "ar": "بعد ما نتحقق بس. أفضل أخسر سبق على أنشر معلومة مضللة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She admitted ___ the photo without permission.",
+   "options": [
+    "posting",
+    "to post",
+    "post",
+    "posted"
+   ],
+   "answer": 0,
+   "why": "admit + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They accused him ___ spreading false news.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "why": "accuse somebody of + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "The editor warned us ___ the name.",
+   "options": [
+    "not to publish",
+    "to not publishing",
+    "not publish",
+    "don't publish"
+   ],
+   "answer": 0,
+   "why": "warn somebody not to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "He insisted ___ every figure himself.",
+   "options": [
+    "on checking",
+    "to check",
+    "check",
+    "for checking"
+   ],
+   "answer": 0,
+   "why": "insist on + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means content designed only to get clicks?",
+   "options": [
+    "clickbait",
+    "thread",
+    "podcast",
+    "reach"
+   ],
+   "answer": 0,
+   "why": "clickbait = إغراء كليكات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"engagement\" mean?",
+   "options": [
+    "متصيد إلكتروني",
+    "تفاعل الجمهور",
+    "الأكثر تداولًا",
+    "هاشتاج"
+   ],
+   "answer": 1,
+   "why": "engagement = تفاعل الجمهور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"livestream\" mean?",
+   "options": [
+    "بودكاست",
+    "مشترك",
+    "يعيد النشر",
+    "بث مباشر"
+   ],
+   "answer": 3,
+   "why": "livestream = بث مباشر"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ posted insults under every video.",
+   "answers": [
+    "troll"
+   ],
+   "why": "الكلمة المناسبة هنا: troll (متصيد إلكتروني)"
+  },
+  {
+   "type": "fill",
+   "q": "The channel has two million ___.",
+   "answers": [
+    "subscribers"
+   ],
+   "why": "الكلمة المناسبة هنا: subscriber (مشترك)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ looked almost real.",
+   "answers": [
+    "deepfake"
+   ],
+   "why": "الكلمة المناسبة هنا: deepfake (فيديو مزيف بالذكاء الاصطناعي)"
+  },
+  {
+   "type": "fill",
+   "q": "Social media can become an ___.",
+   "answers": [
+    "echo chamber"
+   ],
+   "why": "الكلمة المناسبة هنا: echo chamber (غرفة صدى)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"engagement\" mean?",
+   "options": [
+    "رعاية إعلانية",
+    "متصيد إلكتروني",
+    "تفاعل الجمهور",
+    "بث مباشر"
+   ],
+   "answer": 2,
+   "why": "engagement = تفاعل الجمهور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"clickbait\" mean?",
+   "options": [
+    "عنوان مغري مضلل",
+    "أصالة",
+    "بودكاست",
+    "حساب آلي"
+   ],
+   "answer": 0,
+   "why": "clickbait = عنوان مغري مضلل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reshare\" mean?",
+   "options": [
+    "يعيد النشر",
+    "غرفة صدى",
+    "إحصاءات وتحليلات",
+    "هاشتاج"
+   ],
+   "answer": 0,
+   "why": "reshare = يعيد النشر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"moderation\" mean?",
+   "options": [
+    "إشراف على المحتوى",
+    "هاشتاج",
+    "عنوان مغري مضلل",
+    "غرفة صدى"
+   ],
+   "answer": 0,
+   "why": "moderation = إشراف على المحتوى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"echo chamber\" mean?",
+   "options": [
+    "تفاعل الجمهور",
+    "غرفة صدى",
+    "معلومات مضللة",
+    "بودكاست"
+   ],
+   "answer": 1,
+   "why": "echo chamber = غرفة صدى"
+  }
+ ]
+}
