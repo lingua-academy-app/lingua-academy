@@ -1,0 +1,544 @@
+{
+ "id": "en-b1-u13-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 13,
+ "unit_title": "Arts, media and culture",
+ "order": 1,
+ "title": "Art and exhibitions: the passive with modals",
+ "goal": "Talk about art, music and exhibitions, and describe things with the passive voice.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الفن والمزيكا والمعارض: album (ألبوم)، ceremony (حفل)، costume (زي)، decorate (يزين)، documentary (فيلم وثائقي)، drum (طبل)، folk (شعبي)، journal (دورية)، magic (سحر)، mystery (لغز)، poem (قصيدة)، poet (شاعر)، poetry (الشعر)، portrait (صورة شخصية)، sculpture (نحت)، statue (تمثال)، studio (استوديو)، theme (موضوع)، plot (حبكة)، narrative (سرد) — وقاعدة المبني للمجهول مع الأفعال الناقصة والمضارع التام.",
+ "vocab": [
+  {
+   "w": "album",
+   "ipa": "/ˈælbəm/",
+   "pron": "آلبَم",
+   "pos": "noun",
+   "ar": "ألبوم",
+   "ex": "The band released a new album this year.",
+   "ex_ar": "الفريق نزّل ألبوم جديد السنة دي.",
+   "use": "album = ألبوم غنا أو صور.",
+   "ex2": "She keeps old photos in an album.",
+   "ex2_ar": "بتحفظ صور قديمة في ألبوم.",
+   "rel": "record (أسطوانة) · collection (مجموعة)"
+  },
+  {
+   "w": "ceremony",
+   "ipa": "/ˈserəməni/",
+   "pron": "سيرَموني",
+   "pos": "noun",
+   "ar": "حفل / مراسم",
+   "ex": "The opening ceremony started at six.",
+   "ex_ar": "حفل الافتتاح بدأ الساعة ستة.",
+   "use": "ceremony = حفل رسمي أو مراسم.",
+   "ex2": "The wedding ceremony was short.",
+   "ex2_ar": "مراسم الفرح كانت قصيرة.",
+   "rel": "event (حدث) · celebration (احتفال)"
+  },
+  {
+   "w": "costume",
+   "ipa": "/ˈkɒstjuːm/",
+   "pron": "كوستيوم",
+   "pos": "noun",
+   "ar": "زي / ملابس تنكرية",
+   "ex": "The actors wore beautiful costumes.",
+   "ex_ar": "الممثلين لبسوا أزياء جميلة.",
+   "use": "costume = زي مسرحي أو تنكري. suit = بدلة.",
+   "ex2": "Children wear costumes at the party.",
+   "ex2_ar": "الأطفال بيلبسوا أزياء في الحفلة.",
+   "rel": "dress (لبس) · clothes (هدوم)"
+  },
+  {
+   "w": "decorate",
+   "ipa": "/ˈdekəreɪt/",
+   "pron": "ديكوريت",
+   "pos": "verb",
+   "ar": "يزيّن",
+   "ex": "They decorated the hall with flowers.",
+   "ex_ar": "زينوا القاعة بالورد.",
+   "use": "decorate = يزين. decoration = زينة.",
+   "ex2": "We decorated the room before the ceremony.",
+   "ex2_ar": "زينا الأوضة قبل الحفل.",
+   "rel": "adorn (يزين) · paint (يدهن)"
+  },
+  {
+   "w": "documentary",
+   "ipa": "/ˌdɒkjuˈmentri/",
+   "pron": "دوكيومِنتري",
+   "pos": "noun",
+   "ar": "فيلم وثائقي",
+   "ex": "We watched a documentary about the desert.",
+   "ex_ar": "اتفرجنا على فيلم وثائقي عن الصحرا.",
+   "use": "documentary = فيلم وثائقي عن الحقيقة.",
+   "ex2": "The documentary showed the old port.",
+   "ex2_ar": "الفيلم الوثائقي عرض الميناء القديم.",
+   "rel": "film (فيلم) · report (تقرير)"
+  },
+  {
+   "w": "drum",
+   "ipa": "/drʌm/",
+   "pron": "درَم",
+   "pos": "noun",
+   "ar": "طبل",
+   "ex": "The drums started and everyone danced.",
+   "ex_ar": "الطبل بدأ والكل رقص.",
+   "use": "drum = الطبل. drummer = عازف طبلة.",
+   "ex2": "He plays the drum in a small band.",
+   "ex2_ar": "هو بيلعب طبلة في فرقة صغيرة.",
+   "rel": "beat (إيقاع) · music (مزيكا)"
+  },
+  {
+   "w": "folk",
+   "ipa": "/fəʊk/",
+   "pron": "فوك",
+   "pos": "noun / adjective",
+   "ar": "تراثي / شعبي",
+   "ex": "They sang folk songs from the south.",
+   "ex_ar": "غنّوا أغاني شعبية من الجنوب.",
+   "use": "folk = شعبي أو تراثي. folk music = مزيكا شعبية.",
+   "ex2": "The festival is full of folk art.",
+   "ex2_ar": "المهرجان مليان فن شعبي.",
+   "rel": "traditional (تقليدي) · popular (شعبي)",
+   "ant": "modern (حديث)"
+  },
+  {
+   "w": "journal",
+   "ipa": "/ˈdʒɜːrnl/",
+   "pron": "جيرنَل",
+   "pos": "noun",
+   "ar": "دورية / مجلة علمية",
+   "ex": "Her study appeared in a medical journal.",
+   "ex_ar": "دراستها ظهرت في دورية طبية.",
+   "use": "journal = مجلة علمية أو مذكرات شخصية.",
+   "ex2": "He writes in his journal every night.",
+   "ex2_ar": "هو بيكتب في مذكراته كل ليلة.",
+   "rel": "magazine (مجلة) · diary (مذكرات)"
+  },
+  {
+   "w": "magic",
+   "ipa": "/ˈmædʒɪk/",
+   "pron": "ماجيك",
+   "pos": "noun",
+   "ar": "سحر",
+   "ex": "The children loved the magic show.",
+   "ex_ar": "الأطفال حبوا عرض السحر.",
+   "use": "magic = السحر. magical = ساحر.",
+   "ex2": "There is no magic in the story, only tricks.",
+   "ex2_ar": "مافيش سحر في القصة، بس خدع.",
+   "rel": "trick (خدعة) · wonder (عجب)"
+  },
+  {
+   "w": "mystery",
+   "ipa": "/ˈmɪstri/",
+   "pron": "ميستري",
+   "pos": "noun",
+   "ar": "لغز",
+   "ex": "The film is a mystery about a missing painting.",
+   "ex_ar": "الفيلم لغز عن لوحة مفقودة.",
+   "use": "mystery = لغز. mysterious = غامض.",
+   "ex2": "The end of the story is still a mystery.",
+   "ex2_ar": "نهاية القصة لسه لغز.",
+   "rel": "puzzle (لغز) · secret (سر)",
+   "ant": "answer (إجابة)"
+  },
+  {
+   "w": "poem",
+   "ipa": "/ˈpəʊɪm/",
+   "pron": "پويم",
+   "pos": "noun",
+   "ar": "قصيدة",
+   "ex": "She wrote a poem about the river.",
+   "ex_ar": "كتبت قصيدة عن النهر.",
+   "use": "poem = القصيدة. poet = الشاعر. poetry = الشعر.",
+   "ex2": "He read a short poem at the ceremony.",
+   "ex2_ar": "قرا قصيدة قصيرة في الحفل.",
+   "rel": "verse (بيت شعر) · writing (كتابة)"
+  },
+  {
+   "w": "poet",
+   "ipa": "/ˈpəʊɪt/",
+   "pron": "پويت",
+   "pos": "noun",
+   "ar": "شاعر",
+   "ex": "The poet lived in this house.",
+   "ex_ar": "الشاعر عاش في البيت ده.",
+   "use": "poet = الشاعر (الشخص).",
+   "ex2": "A famous poet opened the festival.",
+   "ex2_ar": "شاعر مشهور افتتح المهرجان.",
+   "rel": "writer (كاتب) · author (مؤلف)"
+  },
+  {
+   "w": "poetry",
+   "ipa": "/ˈpəʊətri/",
+   "pron": "پويتري",
+   "pos": "noun",
+   "ar": "الشعر",
+   "ex": "He studies Arabic poetry at university.",
+   "ex_ar": "هو بيدرس الشعر العربي في الجامعة.",
+   "use": "poetry = الشعر كفن. مابنقولش a poetry.",
+   "ex2": "Poetry reading is popular here.",
+   "ex2_ar": "قراءة الشعر مشهورة هنا.",
+   "rel": "verse (شعر) · literature (أدب)"
+  },
+  {
+   "w": "portrait",
+   "ipa": "/ˈpɔːrtrət/",
+   "pron": "پورتريت",
+   "pos": "noun",
+   "ar": "صورة شخصية",
+   "ex": "There is a portrait of the founder in the hall.",
+   "ex_ar": "فيه صورة شخصية للمؤسس في القاعة.",
+   "use": "portrait = صورة لشخص (رسم أو تصوير).",
+   "ex2": "The artist painted a portrait of her mother.",
+   "ex2_ar": "الفنان رسم صورة لأمها.",
+   "rel": "picture (صورة) · painting (لوحة)"
+  },
+  {
+   "w": "sculpture",
+   "ipa": "/ˈskʌlptʃər/",
+   "pron": "سكَلپتشَر",
+   "pos": "noun",
+   "ar": "تمثال / نحت",
+   "ex": "A stone sculpture stands in the garden.",
+   "ex_ar": "فيه تمثال حجري واقف في الجنينة.",
+   "use": "sculpture = فن النحت أو العمل نفسه.",
+   "ex2": "The museum bought a modern sculpture.",
+   "ex2_ar": "المتحف اشترى تمثال حديث.",
+   "rel": "statue (تمثال) · art (فن)"
+  },
+  {
+   "w": "statue",
+   "ipa": "/ˈstætʃuː/",
+   "pron": "ستاتشو",
+   "pos": "noun",
+   "ar": "تمثال",
+   "ex": "A statue of the king is in the square.",
+   "ex_ar": "تمثال الملك في الميدان.",
+   "use": "statue = تمثال لشخص أو حيوان.",
+   "ex2": "They cleaned the statue last week.",
+   "ex2_ar": "نضفوا التمثال الأسبوع اللي فات.",
+   "rel": "sculpture (نحت) · figure (تمثال)"
+  },
+  {
+   "w": "studio",
+   "ipa": "/ˈstjuːdiəʊ/",
+   "pron": "ستيوديو",
+   "pos": "noun",
+   "ar": "استوديو",
+   "ex": "The band recorded the album in a studio.",
+   "ex_ar": "الفريق سجل الألبوم في استوديو.",
+   "use": "studio = استوديو تسجيل أو تصوير أو رسم.",
+   "ex2": "She paints in a small studio at home.",
+   "ex2_ar": "بترسم في استوديو صغير في البيت.",
+   "rel": "workshop (ورشة) · room (غرفة)"
+  },
+  {
+   "w": "theme",
+   "ipa": "/θiːm/",
+   "pron": "ثيم",
+   "pos": "noun",
+   "ar": "موضوع / فكرة رئيسية",
+   "ex": "The theme of the festival is water.",
+   "ex_ar": "موضوع المهرجان هو المية.",
+   "use": "theme = الموضوع أو الفكرة الرئيسية. theme song = أغنية العمل.",
+   "ex2": "Love is the main theme of his poetry.",
+   "ex2_ar": "الحب هو الموضوع الأساسي في شعره.",
+   "rel": "subject (موضوع) · topic (موضوع)"
+  },
+  {
+   "w": "plot",
+   "ipa": "/plɒt/",
+   "pron": "بلوت",
+   "pos": "noun",
+   "ar": "حبكة",
+   "ex": "The plot of the film is simple but strong.",
+   "ex_ar": "حبكة الفيلم بسيطة لكن قوية.",
+   "use": "plot = حبكة قصة أو فيلم.",
+   "ex2": "The plot changes in the last chapter.",
+   "ex2_ar": "الحبكة بتتغير في الفصل الأخير.",
+   "rel": "story (قصة) · story line (خط القصة)"
+  },
+  {
+   "w": "narrative",
+   "ipa": "/ˈnærətɪv/",
+   "pron": "نارَتِڤ",
+   "pos": "noun",
+   "ar": "سرد / حكاية",
+   "ex": "The narrative moves between past and present.",
+   "ex_ar": "السرد بيتنقل بين الماضي والحاضر.",
+   "use": "narrative = طريقة السرد أو الحكاية نفسها.",
+   "ex2": "She changed the narrative of the story.",
+   "ex2_ar": "غيّرت سرد القصة.",
+   "rel": "story (قصة) · account (رواية)"
+  }
+ ],
+ "grammar": {
+  "title": "Passive with modals and perfect: can be seen, has been sold",
+  "ar": "المبني للمجهول مع الأفعال الناقصة: modal + be + p.p. → The statue can be seen from the road / The hall must be decorated today. المضارع التام المجهول: has/have been + p.p. → The album has been sold out. الماضي التام المجهول: had been + p.p. → The painting had been stolen before the show. بنستخدم المجهول لما الفاعل مش مهم أو مش معروف.",
+  "examples": [
+   [
+    "The statue can be seen from the main road.",
+    "التمثال بيتشاف من الطريق الرئيسي."
+   ],
+   [
+    "The hall must be decorated before the ceremony.",
+    "القاعة لازم تتزين قبل الحفل."
+   ],
+   [
+    "The album has been sold out since Monday.",
+    "الألبوم خلص من يوم الاتنين."
+   ],
+   [
+    "The painting had been stolen before the exhibition opened.",
+    "اللوحة كانت اتسرقت قبل ما المعرض يفتح."
+   ],
+   [
+    "The film will be shown outdoors in summer.",
+    "الفيلم هيتعرض في الهواء الطلق في الصيف."
+   ],
+   [
+    "The poems have been translated into Arabic.",
+    "القصايد اترجمت للعربي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The statue can see from the road.",
+    "The statue can be seen from the road.",
+    "مجهول: can be + p.p."
+   ],
+   [
+    "The album has sold out (by the shop).",
+    "The album has been sold out.",
+    "المجهول: has been + p.p."
+   ],
+   [
+    "The hall must decorated.",
+    "The hall must be decorated.",
+    "be لازم تيجي بعد must."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you go to the exhibition?",
+   "ar": "رحت المعرض؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. A stone sculpture can be seen at the entrance.",
+   "ar": "أيوه. فيه تمثال حجري بيتشاف عند المدخل."
+  },
+  {
+   "spk": "A",
+   "text": "What is the theme?",
+   "ar": "الموضوع إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Folk art. There is a portrait, a statue and a short documentary.",
+   "ar": "الفن الشعبي. فيه صورة شخصية وتمثال وفيلم وثائقي قصير."
+  },
+  {
+   "spk": "A",
+   "text": "Is there music?",
+   "ar": "فيه مزيكا؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, drums and poetry reading in the studio.",
+   "ar": "أيوه، طبول وقراءة شعر في الاستوديو."
+  },
+  {
+   "spk": "A",
+   "text": "I heard the hall must be decorated tonight.",
+   "ar": "سمعت إن القاعة لازم تتزين الليلة."
+  },
+  {
+   "spk": "B",
+   "text": "True. The costumes have been brought already.",
+   "ar": "صح. الأزياء اتجابت خلاص."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The statue can ___ seen from the road.",
+   "options": [
+    "be",
+    "is",
+    "been",
+    "being"
+   ],
+   "answer": 0,
+   "why": "can be + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "The album has ___ sold out.",
+   "options": [
+    "been",
+    "be",
+    "being",
+    "is"
+   ],
+   "answer": 0,
+   "why": "has been + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "The hall must ___ decorated before the ceremony.",
+   "options": [
+    "be",
+    "is",
+    "been",
+    "have"
+   ],
+   "answer": 0,
+   "why": "must be + p.p."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the main idea of a story or event\"?",
+   "options": [
+    "theme",
+    "plot",
+    "costume",
+    "album"
+   ],
+   "answer": 0,
+   "why": "theme = الموضوع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"journal\" mean?",
+   "options": [
+    "فيلم وثائقي",
+    "تمثال / نحت",
+    "دورية / مجلة علمية",
+    "لغز"
+   ],
+   "answer": 2,
+   "why": "journal = دورية / مجلة علمية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"portrait\" mean?",
+   "options": [
+    "حفل / مراسم",
+    "فيلم وثائقي",
+    "تراثي / شعبي",
+    "صورة شخصية"
+   ],
+   "answer": 3,
+   "why": "portrait = صورة شخصية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"statue\" mean?",
+   "options": [
+    "ألبوم",
+    "يزيّن",
+    "فيلم وثائقي",
+    "تمثال"
+   ],
+   "answer": 3,
+   "why": "statue = تمثال"
+  },
+  {
+   "type": "fill",
+   "q": "The band released a new ___ this year.",
+   "answers": [
+    "album"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: album"
+  },
+  {
+   "type": "fill",
+   "q": "The opening ___ started at six.",
+   "answers": [
+    "ceremony"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: ceremony"
+  },
+  {
+   "type": "fill",
+   "q": "The actors wore beautiful ___.",
+   "answers": [
+    "costumes"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: costumes"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ the hall with flowers.",
+   "answers": [
+    "decorated"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: decorated"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a picture of a person\"?",
+   "options": [
+    "portrait",
+    "statue",
+    "sculpture",
+    "album"
+   ],
+   "answer": 0,
+   "why": "portrait = صورة شخصية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mystery\" mean?",
+   "options": [
+    "فيلم وثائقي",
+    "لغز",
+    "سرد / حكاية",
+    "حفل / مراسم"
+   ],
+   "answer": 1,
+   "why": "mystery = لغز"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"theme\" mean?",
+   "options": [
+    "استوديو",
+    "فيلم وثائقي",
+    "موضوع / فكرة رئيسية",
+    "سحر"
+   ],
+   "answer": 2,
+   "why": "theme = موضوع / فكرة رئيسية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"narrative\" mean?",
+   "options": [
+    "شاعر",
+    "دورية / مجلة علمية",
+    "موضوع / فكرة رئيسية",
+    "سرد / حكاية"
+   ],
+   "answer": 3,
+   "why": "narrative = سرد / حكاية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"album\" mean?",
+   "options": [
+    "ألبوم",
+    "موضوع / فكرة رئيسية",
+    "استوديو",
+    "الشعر"
+   ],
+   "answer": 0,
+   "why": "album = ألبوم"
+  }
+ ]
+}

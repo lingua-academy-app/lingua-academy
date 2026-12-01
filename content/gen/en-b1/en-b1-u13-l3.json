@@ -1,0 +1,551 @@
+{
+ "id": "en-b1-u13-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 13,
+ "unit_title": "Arts, media and culture",
+ "order": 3,
+ "title": "Stories and shows: question tags",
+ "goal": "Talk about entertainment, stories and shows, and check information with question tags.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الترفيه والحكايات والعروض: entertain (يسلّي)، entertainment (ترفيه)، romantic (رومانسي)، trick (خدعة)، ghost (شبح)، giant (عملاق)، favour (خدمة)، advise (ينصح)، host (يستضيف)، gather (يتجمع)، servant (خادم)، prince (أمير)، princess (أميرة)، royal (ملكي)، impression (انطباع)، spirit (روح)، show off (يتفاخر)، dress up (يتنكر) — وقاعدة الأسئلة القصيرة (question tags).",
+ "vocab": [
+  {
+   "w": "show off",
+   "ipa": "/ʃəʊ ɒf/",
+   "pron": "شو أوف",
+   "pos": "phrasal verb",
+   "ar": "يتفاخر",
+   "ex": "He bought the painting to show off.",
+   "ex_ar": "اشترى اللوحة عشان يتفاخر.",
+   "use": "show off = يتفاخر بحاجة عنده.",
+   "ex2": "She never shows off her voice.",
+   "ex2_ar": "عمرها ماتفاخرت بصوتها.",
+   "rel": "boast (يتفاخر) · brag (يتفاخر)",
+   "ant": "be modest (يتواضع)"
+  },
+  {
+   "w": "dress up",
+   "ipa": "/dres ʌp/",
+   "pron": "دريس أب",
+   "pos": "phrasal verb",
+   "ar": "يتنكر / يلبس رسمي",
+   "ex": "The actors dressed up as animals.",
+   "ex_ar": "الممثلين اتنكروا في شكل حيوانات.",
+   "use": "dress up = يلبس لبس تنكري أو رسمي.",
+   "ex2": "We dressed up for the ceremony.",
+   "ex2_ar": "لبسنا رسمي للحفل.",
+   "rel": "put on clothes (يلبس) · disguise (يتنكر)",
+   "ant": "dress down (يلبس عادي)"
+  },
+  {
+   "w": "entertain",
+   "ipa": "/ˌentəˈteɪn/",
+   "pron": "إنتَرتين",
+   "pos": "verb",
+   "ar": "يسلّي / يستضيف",
+   "ex": "The show entertained children and adults.",
+   "ex_ar": "العرض سلّى الأطفال والكبار.",
+   "use": "entertain = يسلّي أو يستضيف ضيوف.",
+   "ex2": "They entertained us with folk songs.",
+   "ex2_ar": "سلّونا بأغاني شعبية.",
+   "rel": "amuse (يسلي) · host (يستضيف)",
+   "ant": "bore (يملّل)"
+  },
+  {
+   "w": "entertainment",
+   "ipa": "/ˌentəˈteɪnmənt/",
+   "pron": "إنتَرتينمِنت",
+   "pos": "noun",
+   "ar": "ترفيه",
+   "ex": "The city needs more entertainment for young people.",
+   "ex_ar": "المدينة محتاجة ترفيه أكتر للشباب.",
+   "use": "entertainment = الترفيه. entertainment industry = صناعة الترفيه.",
+   "ex2": "The festival offers music and entertainment.",
+   "ex2_ar": "المهرجان بيقدم مزيكا وترفيه.",
+   "rel": "fun (متعة) · pleasure (متعة)",
+   "ant": "work (شغل)"
+  },
+  {
+   "w": "romantic",
+   "ipa": "/rəʊˈmæntɪk/",
+   "pron": "رومانتِك",
+   "pos": "adjective",
+   "ar": "رومانسي",
+   "ex": "It is a romantic film about two musicians.",
+   "ex_ar": "ده فيلم رومانسي عن موسيقيين.",
+   "use": "romantic = رومانسي. romance = قصة حب.",
+   "ex2": "The old port is romantic at night.",
+   "ex2_ar": "الميناء القديم رومانسي بالليل.",
+   "rel": "loving (محب) · emotional (عاطفي)",
+   "ant": "cold (بارد)"
+  },
+  {
+   "w": "trick",
+   "ipa": "/trɪk/",
+   "pron": "تريك",
+   "pos": "noun / verb",
+   "ar": "خدعة / يخدع",
+   "ex": "The magician did a simple trick with a coin.",
+   "ex_ar": "الساحر عمل خدعة بسيطة بعملة.",
+   "use": "trick = خدعة أو يخدع حد.",
+   "ex2": "They tricked him into buying a fake painting.",
+   "ex2_ar": "خدعوه يشتري لوحة مقلدة.",
+   "rel": "cheat (يغش) · joke (مزحة)"
+  },
+  {
+   "w": "ghost",
+   "ipa": "/ɡəʊst/",
+   "pron": "جوست",
+   "pos": "noun",
+   "ar": "شبح",
+   "ex": "The story is about a ghost in an old house.",
+   "ex_ar": "القصة عن شبح في بيت قديم.",
+   "use": "ghost = شبح. ghost story = قصة أشباح.",
+   "ex2": "The children love ghost stories.",
+   "ex2_ar": "الأطفال بيحبوا قصص الأشباح.",
+   "rel": "spirit (روح) · phantom (شبح)"
+  },
+  {
+   "w": "giant",
+   "ipa": "/ˈdʒaɪənt/",
+   "pron": "جاينت",
+   "pos": "adjective / noun",
+   "ar": "عملاق",
+   "ex": "A giant statue stands in the square.",
+   "ex_ar": "تمثال عملاق واقف في الميدان.",
+   "use": "giant = عملاق (صفة أو اسم).",
+   "ex2": "The festival had a giant drum.",
+   "ex2_ar": "المهرجان كان فيه طبل عملاق.",
+   "rel": "huge (ضخم) · enormous (ضخم)",
+   "ant": "tiny (صغير جدًا)"
+  },
+  {
+   "w": "favour",
+   "ipa": "/ˈfeɪvər/",
+   "pron": "فيڤَر",
+   "pos": "noun / verb",
+   "ar": "خدمة / يفضّل",
+   "ex": "Can you do me a favour and hold this?",
+   "ex_ar": "تقدر تعملي خدمة وتمسك ده؟",
+   "use": "favour = خدمة أو تفضيل. in favour of = مؤيد لـ.",
+   "ex2": "The audience was in favour of the new hall.",
+   "ex2_ar": "الجمهور كان مؤيد للقاعة الجديدة.",
+   "rel": "help (مساعدة) · preference (تفضيل)"
+  },
+  {
+   "w": "advise",
+   "ipa": "/ədˈvaɪz/",
+   "pron": "أدڤايز",
+   "pos": "verb",
+   "ar": "ينصح",
+   "ex": "The editor advised us to shorten the script.",
+   "ex_ar": "المحرر نصحنا نقصر النص.",
+   "use": "advise = ينصح. advice = نصيحة (اسم).",
+   "ex2": "She advised him to see the exhibition.",
+   "ex2_ar": "نصحته يشوف المعرض.",
+   "rel": "recommend (يوصي) · suggest (يقترح)"
+  },
+  {
+   "w": "host",
+   "ipa": "/həʊst/",
+   "pron": "هوست",
+   "pos": "noun / verb",
+   "ar": "مضيف / يستضيف",
+   "ex": "The museum hosts a festival every year.",
+   "ex_ar": "المتحف بيستضيف مهرجان كل سنة.",
+   "use": "host = المضيف أو يستضيف حدث.",
+   "ex2": "Our town hosted the ceremony last year.",
+   "ex2_ar": "مدينتنا استضافت الحفل السنة اللي فاتت.",
+   "rel": "organizer (منظم) · present (يقدم)"
+  },
+  {
+   "w": "gather",
+   "ipa": "/ˈɡæðər/",
+   "pron": "جادَر",
+   "pos": "verb",
+   "ar": "يتجمع",
+   "ex": "A crowd gathered in front of the statue.",
+   "ex_ar": "زحمة اتجمعت قدام التمثال.",
+   "use": "gather = يتجمع أو يجمع حاجات.",
+   "ex2": "They gathered old costumes for the show.",
+   "ex2_ar": "جمعوا أزياء قديمة للعرض.",
+   "rel": "collect (يجمع) · meet (يتقابل)",
+   "ant": "scatter (يتفرق)"
+  },
+  {
+   "w": "servant",
+   "ipa": "/ˈsɜːrvənt/",
+   "pron": "سيرڤَنت",
+   "pos": "noun",
+   "ar": "خادم",
+   "ex": "In the old story, a servant opens the door.",
+   "ex_ar": "في القصة القديمة، خادم بيفتح الباب.",
+   "use": "servant = خادم في بيت أو في قصر.",
+   "ex2": "The palace had many servants.",
+   "ex2_ar": "القصر كان فيه خدم كتير.",
+   "rel": "worker (عامل) · helper (مساعد)",
+   "ant": "master (سيد)"
+  },
+  {
+   "w": "prince",
+   "ipa": "/prɪns/",
+   "pron": "پرينس",
+   "pos": "noun",
+   "ar": "أمير",
+   "ex": "The prince opened the new theatre.",
+   "ex_ar": "الأمير افتتح المسرح الجديد.",
+   "use": "prince = الأمير. princess = الأميرة.",
+   "ex2": "The story is about a prince and a poet.",
+   "ex2_ar": "القصة عن أمير وشاعر.",
+   "rel": "royal (من الأسرة الملكية) · king (ملك)"
+  },
+  {
+   "w": "princess",
+   "ipa": "/ˌprɪnˈses/",
+   "pron": "پرينسِس",
+   "pos": "noun",
+   "ar": "أميرة",
+   "ex": "The princess visited the exhibition.",
+   "ex_ar": "الأميرة زارت المعرض.",
+   "use": "princess = الأميرة.",
+   "ex2": "Children love princess stories.",
+   "ex2_ar": "الأطفال بيحبوا قصص الأميرات.",
+   "rel": "royal (من الأسرة الملكية) · queen (ملكة)"
+  },
+  {
+   "w": "royal",
+   "ipa": "/ˈrɔɪəl/",
+   "pron": "رويَل",
+   "pos": "adjective",
+   "ar": "ملكي",
+   "ex": "The royal family lives in the old palace.",
+   "ex_ar": "الأسرة الملكية عايشة في القصر القديم.",
+   "use": "royal = ملكي. royalty = الملوك أو حق المؤلف.",
+   "ex2": "They attended a royal ceremony.",
+   "ex2_ar": "حضروا حفل ملكي.",
+   "rel": "kingly (ملكي) · official (رسمي)",
+   "ant": "ordinary (عادي)"
+  },
+  {
+   "w": "impression",
+   "ipa": "/ɪmˈpreʃn/",
+   "pron": "إمپريشِن",
+   "pos": "noun",
+   "ar": "انطباع",
+   "ex": "The exhibition made a strong impression on me.",
+   "ex_ar": "المعرض عملي انطباع قوي.",
+   "use": "impression = انطباع. impress = يبهر.",
+   "ex2": "My first impression of the film was wrong.",
+   "ex2_ar": "انطباعي الأول عن الفيلم كان غلط.",
+   "rel": "feeling (إحساس) · idea (فكرة)"
+  },
+  {
+   "w": "spirit",
+   "ipa": "/ˈspɪrɪt/",
+   "pron": "سبيرِت",
+   "pos": "noun",
+   "ar": "روح",
+   "ex": "The festival has a warm and friendly spirit.",
+   "ex_ar": "المهرجان فيه روح دافية وودودة.",
+   "use": "spirit = الروح أو المعنى الحقيقي لحاجة.",
+   "ex2": "The team showed a strong spirit.",
+   "ex2_ar": "الفريق أظهر روح قوية.",
+   "rel": "mood (مزاج) · soul (روح)"
+  },
+  {
+   "w": "priest",
+   "ipa": "/priːst/",
+   "pron": "بريست",
+   "pos": "noun",
+   "ar": "قس / كاهن",
+   "ex": "A priest opened the old ceremony.",
+   "ex_ar": "قس افتتح الحفل القديم.",
+   "use": "priest = رجل دين مسيحي. imam = إمام مسلم.",
+   "ex2": "The priest spoke about the history of the town.",
+   "ex2_ar": "القس تكلم عن تاريخ المدينة.",
+   "rel": "religious man (رجل دين) · leader (قائد)"
+  },
+  {
+   "w": "prayer",
+   "ipa": "/preər/",
+   "pron": "پرير",
+   "pos": "noun",
+   "ar": "صلاة / دعاء",
+   "ex": "The ceremony began with a prayer.",
+   "ex_ar": "الحفل بدأ بصلاة.",
+   "use": "prayer = الصلاة أو الدعاء. pray = يصلي.",
+   "ex2": "They said a short prayer before the show.",
+   "ex2_ar": "قالوا صلاة قصيرة قبل العرض.",
+   "rel": "worship (عبادة) · request (طلب)"
+  }
+ ],
+ "grammar": {
+  "title": "Question tags: is it, do you, did they?",
+  "ar": "الـ question tag سؤال قصير في آخر الجملة. لو الجملة مثبتة، التاج منفي، والعكس: The film is long, is not it? / You like poetry, do not you? / They did not come, did they? بنستخدم نفس الفعل المساعد في الجملة (is/are/was/do/does/did/have/will/can). مع I am بنقول are not I؟ لأ: I am late, am I not? (رسمي) أو I am late, are not I؟ غلط — الصح am I not. الجواب: Yes, it is / No, it is not.",
+  "examples": [
+   [
+    "The film is long, is not it?",
+    "الفيلم طويل، مش كده؟"
+   ],
+   [
+    "You like folk music, do not you?",
+    "انت بتحب المزيكا الشعبية، مش كده؟"
+   ],
+   [
+    "They did not come to the ceremony, did they?",
+    "مجوش الحفل، صح؟"
+   ],
+   [
+    "She has seen the exhibition, has not she?",
+    "شافت المعرض، مش كده؟"
+   ],
+   [
+    "The album will come out in June, will it not?",
+    "الألبوم هيطلع في يونيو، صح؟"
+   ],
+   [
+    "You cannot see the statue from here, can you?",
+    "مش قادر تشوف التمثال من هنا، صح؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "The film is long, is it?",
+    "The film is long, is not it?",
+    "جملة مثبتة = تاج منفي."
+   ],
+   [
+    "You like poetry, do you not like?",
+    "You like poetry, do not you?",
+    "التاج قصير: do not you."
+   ],
+   [
+    "They did not come, did not they?",
+    "They did not come, did they?",
+    "جملة منفية = تاج مثبت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You went to the folk festival, did you not?",
+   "ar": "رحت مهرجان الفن الشعبي، صح؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. They dressed up as princes and servants.",
+   "ar": "أيوه. اتنكروا في شكل أمراء وخدم."
+  },
+  {
+   "spk": "A",
+   "text": "Did it entertain the children?",
+   "ar": "سلّى الأطفال؟"
+  },
+  {
+   "spk": "B",
+   "text": "A lot. There was a giant drum and a ghost story.",
+   "ar": "كتير. كان فيه طبل عملاق وقصة أشباح."
+  },
+  {
+   "spk": "A",
+   "text": "The museum hosts it every year, does it not?",
+   "ar": "المتحف بيستضيفه كل سنة، صح؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The royal family gave them a hall as a favour.",
+   "ar": "أيوه. الأسرة الملكية ديتهم قاعة كخدمة."
+  },
+  {
+   "spk": "A",
+   "text": "My impression was that the show was too romantic.",
+   "ar": "انطباعي إن العرض كان رومانسي أوي."
+  },
+  {
+   "spk": "B",
+   "text": "Maybe. But the spirit was good, and nobody showed off.",
+   "ar": "ممكن. لكن الروح كانت حلوة، ومحدش تفاخر."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The film is long, ___?",
+   "options": [
+    "is not it",
+    "is it",
+    "does it",
+    "not it"
+   ],
+   "answer": 0,
+   "why": "مثبت = تاج منفي."
+  },
+  {
+   "type": "mcq",
+   "q": "You like folk music, ___?",
+   "options": [
+    "do not you",
+    "do you",
+    "are not you",
+    "not you"
+   ],
+   "answer": 0,
+   "why": "do not you."
+  },
+  {
+   "type": "mcq",
+   "q": "They did not come, ___?",
+   "options": [
+    "did they",
+    "did not they",
+    "do they",
+    "are they"
+   ],
+   "answer": 0,
+   "why": "منفي = تاج مثبت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which phrasal verb means \"to wear special clothes for a show\"?",
+   "options": [
+    "dress up",
+    "show off",
+    "come out",
+    "put out"
+   ],
+   "answer": 0,
+   "why": "dress up = يتنكر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"giant\" mean?",
+   "options": [
+    "مضيف / يستضيف",
+    "ترفيه",
+    "عملاق",
+    "ينصح"
+   ],
+   "answer": 2,
+   "why": "giant = عملاق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"entertainment\" mean?",
+   "options": [
+    "شبح",
+    "ترفيه",
+    "يتجمع",
+    "أمير"
+   ],
+   "answer": 1,
+   "why": "entertainment = ترفيه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"host\" mean?",
+   "options": [
+    "يتجمع",
+    "مضيف / يستضيف",
+    "يتفاخر",
+    "يتنكر / يلبس رسمي"
+   ],
+   "answer": 1,
+   "why": "host = مضيف / يستضيف"
+  },
+  {
+   "type": "fill",
+   "q": "He bought the painting to ___ off.",
+   "answers": [
+    "show"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: show"
+  },
+  {
+   "type": "fill",
+   "q": "The actors ___ up as animals.",
+   "answers": [
+    "dressed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: dressed"
+  },
+  {
+   "type": "fill",
+   "q": "The show ___ children and adults.",
+   "answers": [
+    "entertained"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: entertained"
+  },
+  {
+   "type": "fill",
+   "q": "The city needs more ___ for young people.",
+   "answers": [
+    "entertainment"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: entertainment"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a feeling or idea you get about something\"?",
+   "options": [
+    "impression",
+    "spirit",
+    "favour",
+    "trick"
+   ],
+   "answer": 0,
+   "why": "impression = انطباع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"servant\" mean?",
+   "options": [
+    "يسلّي / يستضيف",
+    "ترفيه",
+    "يتجمع",
+    "خادم"
+   ],
+   "answer": 3,
+   "why": "servant = خادم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"favour\" mean?",
+   "options": [
+    "يتجمع",
+    "خدمة / يفضّل",
+    "روح",
+    "يتنكر / يلبس رسمي"
+   ],
+   "answer": 1,
+   "why": "favour = خدمة / يفضّل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"romantic\" mean?",
+   "options": [
+    "رومانسي",
+    "خدمة / يفضّل",
+    "يتجمع",
+    "يتنكر / يلبس رسمي"
+   ],
+   "answer": 0,
+   "why": "romantic = رومانسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trick\" mean?",
+   "options": [
+    "خدعة / يخدع",
+    "خدمة / يفضّل",
+    "عملاق",
+    "ملكي"
+   ],
+   "answer": 0,
+   "why": "trick = خدعة / يخدع"
+  }
+ ]
+}
