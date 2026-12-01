@@ -1,0 +1,576 @@
+{
+ "id": "en-b2-u5-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 5,
+ "unit_title": "Science and research",
+ "order": 2,
+ "title": "Innovation and devices: negative inversion",
+ "goal": "Talk about hardware, software and devices, and use negative inversion for emphasis.",
+ "explain_ar": "الدرس ده عن التقنية والأجهزة: hardware, storage, database, interface, browser, desktop, virtual, graphics, display, input, output, default, filter, panel, session, multiple, external, internal, operating, programming, format, edition — وقاعدة القلب بعد النفي.",
+ "vocab": [
+  {
+   "w": "database",
+   "ipa": "/ˈdeɪtəbeɪs/",
+   "pron": "ديتابيس",
+   "pos": "noun",
+   "ar": "قاعدة بيانات",
+   "ex": "The database holds every lesson score.",
+   "ex_ar": "قاعدة البيانات بتحفظ درجة كل درس.",
+   "use": "database = قاعدة بيانات.",
+   "ex2": "Do not change the database structure.",
+   "ex2_ar": "ماتغيرش بنية قاعدة البيانات.",
+   "rel": "records (سجلات) · storage (تخزين)"
+  },
+  {
+   "w": "virtual",
+   "ipa": "/ˈvɜːrtʃuəl/",
+   "pron": "ڤيرتشوَل",
+   "pos": "adjective",
+   "ar": "افتراضي",
+   "ex": "We had a virtual meeting instead.",
+   "ex_ar": "عملنا اجتماع افتراضي بدل كده.",
+   "use": "virtual = افتراضي (على الإنترنت). virtually = تقريبًا.",
+   "ex2": "The virtual classroom works on mobile.",
+   "ex2_ar": "الفصل الافتراضي بيشتغل على الموبايل.",
+   "rel": "online (أونلاين) · digital (رقمي)",
+   "ant": "real (حقيقي)"
+  },
+  {
+   "w": "graphics",
+   "ipa": "/ˈɡræfɪks/",
+   "pron": "گرافيكس",
+   "pos": "noun",
+   "ar": "رسومات",
+   "ex": "The graphics make the lesson clearer.",
+   "ex_ar": "الرسومات بتخلي الدرس أوضح.",
+   "use": "graphics = رسومات أو جرافيك.",
+   "ex2": "High graphics use more power.",
+   "ex2_ar": "الرسومات العالية بتستهلك طاقة أكتر.",
+   "rel": "images (صور) · pictures (صور)"
+  },
+  {
+   "w": "display",
+   "ipa": "/dɪˈspleɪ/",
+   "pron": "ديسبلاي",
+   "pos": "noun / verb",
+   "ar": "شاشة / يعرض",
+   "ex": "The display shows your score.",
+   "ex_ar": "الشاشة بتوضح درجتك.",
+   "use": "display = شاشة (اسم) أو يعرض (فعل).",
+   "ex2": "The app displays the words in order.",
+   "ex2_ar": "التطبيق بيعرض الكلمات بالترتيب.",
+   "rel": "screen (شاشة) · show (يعرض)"
+  },
+  {
+   "w": "input",
+   "ipa": "/ˈɪnpʊt/",
+   "pron": "إنپوت",
+   "pos": "noun",
+   "ar": "مدخلات / إدخال",
+   "ex": "Your input helps us improve the lessons.",
+   "ex_ar": "مدخلاتك بتساعدنا نحسن الدروس.",
+   "use": "input = مدخلات أو إدخال بيانات.",
+   "ex2": "The input field accepts two digits.",
+   "ex2_ar": "خانة الإدخال بتاخد رقمين.",
+   "rel": "data (بيانات) · feedback (ملاحظات)",
+   "ant": "output (مخرجات)"
+  },
+  {
+   "w": "output",
+   "ipa": "/ˈaʊtpʊt/",
+   "pron": "آوتپوت",
+   "pos": "noun",
+   "ar": "مخرجات / ناتج",
+   "ex": "The output of the test was clear.",
+   "ex_ar": "ناتج الاختبار كان واضح.",
+   "use": "output = مخرجات أو ناتج إنتاج.",
+   "ex2": "The program saves its output as a file.",
+   "ex2_ar": "البرنامج بيحفظ ناتجه كملف.",
+   "rel": "result (نتيجة) · product (ناتج)",
+   "ant": "input (مدخلات)"
+  },
+  {
+   "w": "panel",
+   "ipa": "/ˈpænl/",
+   "pron": "پانِل",
+   "pos": "noun",
+   "ar": "لوحة / فريق",
+   "ex": "The settings panel opens on the right.",
+   "ex_ar": "لوحة الإعدادات بتفتح على اليمين.",
+   "use": "panel = لوحة أو فريق من الخبراء.",
+   "ex2": "A panel of teachers checked the lessons.",
+   "ex2_ar": "لجنة من المدرسين راجعت الدروس.",
+   "rel": "board (لوحة) · group (مجموعة)"
+  },
+  {
+   "w": "session",
+   "ipa": "/ˈseʃn/",
+   "pron": "سيشِن",
+   "pos": "noun",
+   "ar": "جلسة",
+   "ex": "Each study session lasts twenty minutes.",
+   "ex_ar": "كل جلسة مذاكرة بتاخد عشرين دقيقة.",
+   "use": "session = جلسة. a training session = جلسة تدريب.",
+   "ex2": "Your session ends when you close the app.",
+   "ex2_ar": "جلستك بتنتهي لما تقفل التطبيق.",
+   "rel": "meeting (اجتماع) · period (فترة)"
+  },
+  {
+   "w": "multiple",
+   "ipa": "/ˈmʌltɪpl/",
+   "pron": "مَلتيپِل",
+   "pos": "adjective",
+   "ar": "متعدد",
+   "ex": "The app supports multiple languages.",
+   "ex_ar": "التطبيق بيدعم لغات متعددة.",
+   "use": "multiple = متعدد (أكتر من واحد).",
+   "ex2": "You can take multiple attempts.",
+   "ex2_ar": "تقدر تعمل محاولات متعددة.",
+   "rel": "several (عدة) · many (كثير)",
+   "ant": "single (واحد)"
+  },
+  {
+   "w": "external",
+   "ipa": "/ɪkˈstɜːrnl/",
+   "pron": "إكستيرنَل",
+   "pos": "adjective",
+   "ar": "خارجي",
+   "ex": "The exam needs an external microphone.",
+   "ex_ar": "الاختبار محتاج مايك خارجي.",
+   "use": "external = خارجي.",
+   "ex2": "External links open in a new tab.",
+   "ex2_ar": "الروابط الخارجية بتفتح في تاب جديد.",
+   "rel": "outside (خارجي)",
+   "ant": "internal (داخلي)"
+  },
+  {
+   "w": "internal",
+   "ipa": "/ɪnˈtɜːrnl/",
+   "pron": "إنتيرنَل",
+   "pos": "adjective",
+   "ar": "داخلي",
+   "ex": "The internal test runs before the update.",
+   "ex_ar": "الاختبار الداخلي بيشتغل قبل التحديث.",
+   "use": "internal = داخلي.",
+   "ex2": "Internal messages stay inside the company.",
+   "ex2_ar": "الرسايل الداخلية بتفضل جوه الشركة.",
+   "rel": "inside (داخلي)",
+   "ant": "external (خارجي)"
+  },
+  {
+   "w": "operating",
+   "ipa": "/ˈɑːpəreɪtɪŋ/",
+   "pron": "أوپِريتينج",
+   "pos": "adjective",
+   "ar": "تشغيلي",
+   "ex": "The operating system is new.",
+   "ex_ar": "نظام التشغيل جديد.",
+   "use": "operating = تشغيلي. operating system = نظام تشغيل.",
+   "ex2": "The operating costs are too high.",
+   "ex2_ar": "تكاليف التشغيل عالية أوي.",
+   "rel": "running (تشغيل) · working (عامل)"
+  },
+  {
+   "w": "programming",
+   "ipa": "/ˈproʊɡræmɪŋ/",
+   "pron": "پروگرامينج",
+   "pos": "noun",
+   "ar": "برمجة",
+   "ex": "He is learning programming online.",
+   "ex_ar": "هو بيتعلم برمجة أونلاين.",
+   "use": "programming = برمجة. program = برنامج.",
+   "ex2": "Programming needs patience and practice.",
+   "ex2_ar": "البرمجة محتاجة صبر وتدريب.",
+   "rel": "coding (برمجة) · development (تطوير)"
+  },
+  {
+   "w": "format",
+   "ipa": "/ˈfɔːrmæt/",
+   "pron": "فورمات",
+   "pos": "noun / verb",
+   "ar": "صيغة / ينسق",
+   "ex": "The file format is not supported.",
+   "ex_ar": "صيغة الملف مش مدعومة.",
+   "use": "format = صيغة ملف أو شكل التنسيق.",
+   "ex2": "Format the page before you print it.",
+   "ex2_ar": "نسّق الصفحة قبل ما تطبعها.",
+   "rel": "layout (تنسيق) · style (ستايل)"
+  },
+  {
+   "w": "edition",
+   "ipa": "/ɪˈdɪʃn/",
+   "pron": "إديشِن",
+   "pos": "noun",
+   "ar": "طبعة / إصدار",
+   "ex": "The second edition fixed many errors.",
+   "ex_ar": "الطبعة التانية صلحت أخطاء كتير.",
+   "use": "edition = طبعة كتاب أو إصدار.",
+   "ex2": "This is the latest edition of the course.",
+   "ex2_ar": "دي أحدث إصدار من الكورس.",
+   "rel": "version (نسخة) · release (إصدار)"
+  },
+  {
+   "w": "hardware",
+   "ipa": "/ˈhɑːrdwer/",
+   "pron": "هاردوير",
+   "pos": "noun",
+   "ar": "عتاد / أجهزة",
+   "ex": "The hardware is old, but the software is new.",
+   "ex_ar": "العتاد قديم، لكن البرمجيات جديدة.",
+   "use": "hardware = العتاد المادي (عكس software).",
+   "ex2": "We need better hardware to run the tests.",
+   "ex2_ar": "محتاجين عتاد أحسن لتشغيل الاختبارات.",
+   "rel": "equipment (معدات) · devices (أجهزة)",
+   "ant": "software (برمجيات)"
+  },
+  {
+   "w": "storage",
+   "ipa": "/ˈstɔːrɪdʒ/",
+   "pron": "ستورِدج",
+   "pos": "noun",
+   "ar": "تخزين / مخزن",
+   "ex": "The app needs more storage for the audio.",
+   "ex_ar": "التطبيق محتاج تخزين أكتر للصوت.",
+   "use": "storage = تخزين أو مساحة تخزين.",
+   "ex2": "Cloud storage keeps your files safe.",
+   "ex2_ar": "التخزين السحابي بيحفظ ملفاتك بأمان.",
+   "rel": "space (مساحة) · memory (ذاكرة)",
+   "ant": "local (محلي)"
+  },
+  {
+   "w": "interface",
+   "ipa": "/ˈɪntərfeɪs/",
+   "pron": "إنتَرفيس",
+   "pos": "noun",
+   "ar": "واجهة",
+   "ex": "The interface is simple and fast.",
+   "ex_ar": "الواجهة بسيطة وسريعة.",
+   "use": "interface = واجهة المستخدم.",
+   "ex2": "The new interface has the same buttons.",
+   "ex2_ar": "الواجهة الجديدة فيها نفس الأزرار.",
+   "rel": "design (تصميم) · layout (تخطيط)"
+  },
+  {
+   "w": "browser",
+   "ipa": "/ˈbraʊzər/",
+   "pron": "براوزَر",
+   "pos": "noun",
+   "ar": "متصفح",
+   "ex": "Open the site in your browser.",
+   "ex_ar": "افتح الموقع في المتصفح بتاعك.",
+   "use": "browser = متصفح. browse = يتصفح.",
+   "ex2": "The browser saved my password.",
+   "ex2_ar": "المتصفح حفظ كلمة السر بتاعتي.",
+   "rel": "app (تطبيق) · window (نافذة)"
+  },
+  {
+   "w": "desktop",
+   "ipa": "/ˈdesktəp/",
+   "pron": "ديسكتوپ",
+   "pos": "noun",
+   "ar": "سطح المكتب",
+   "ex": "The desktop version has more options.",
+   "ex_ar": "نسخة الكمبيوتر فيها خيارات أكتر.",
+   "use": "desktop = سطح المكتب أو كمبيوتر مكتبي.",
+   "ex2": "Save the file on your desktop.",
+   "ex2_ar": "احفظ الملف على سطح المكتب.",
+   "rel": "computer (كمبيوتر) · screen (شاشة)"
+  },
+  {
+   "w": "default",
+   "ipa": "/dɪˈfɔːlt/",
+   "pron": "دِفولت",
+   "pos": "noun / adjective",
+   "ar": "افتراضي / الوضع الأساسي",
+   "ex": "The default language is English.",
+   "ex_ar": "اللغة الافتراضية إنجليزي.",
+   "use": "default = الوضع الافتراضي اللي بيشتغل لو ماغيرتش.",
+   "ex2": "The app uses the default settings first.",
+   "ex2_ar": "التطبيق بيستخدم الإعدادات الافتراضية الأول.",
+   "rel": "standard (قياسي) · normal (عادي)"
+  },
+  {
+   "w": "filter",
+   "ipa": "/ˈfɪltər/",
+   "pron": "فيلتَر",
+   "pos": "noun / verb",
+   "ar": "فلتر / يفلتر",
+   "ex": "Use the filter to show only B2 lessons.",
+   "ex_ar": "استخدم الفلتر عشان يوضح دروس B2 بس.",
+   "use": "filter = فلتر (اسم) أو يفلتر (فعل).",
+   "ex2": "The app filters the words by level.",
+   "ex2_ar": "التطبيق بيفلتر الكلمات حسب المستوى.",
+   "rel": "sort (يرتب) · select (ينتقي)"
+  }
+ ],
+ "grammar": {
+  "title": "Negative inversion: Never have I seen such a result",
+  "ar": "لما تبدأ الجملة بتعبير نفي أو شبه نفي، بنقلب ترتيب الفعل المساعد والفاعل: Never have I seen such speed. / Rarely does the app crash. / Not only did it work, but it was also faster. / No sooner had we started than the server stopped. التعبيرات الشائعة: never, rarely, seldom, hardly, no sooner, not only, little. لو مفيش فعل مساعد، بنستخدم do/does/did.",
+  "examples": [
+   [
+    "Never have I seen such a fast interface.",
+    "عمري ما شفت واجهة بالسرعة دي."
+   ],
+   [
+    "Rarely does the app need an update.",
+    "نادرًا ما التطبيق محتاج تحديث."
+   ],
+   [
+    "Not only did the test pass, but it also ran faster.",
+    "مش بس الاختبار نجح، لكنه كمان اشتغل أسرع."
+   ],
+   [
+    "No sooner had we started than the database failed.",
+    "لما بدأنا على طول قاعدة البيانات وقعت."
+   ],
+   [
+    "Little did he know that the file was damaged.",
+    "ماكانش يعرف إن الملف تالف."
+   ],
+   [
+    "Seldom do students read the guidelines.",
+    "نادرًا ما الطلبة بيقروا الإرشادات."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Never I have seen this.",
+    "Never have I seen this.",
+    "بعد Never بنقلب الترتيب."
+   ],
+   [
+    "Rarely the app crashes.",
+    "Rarely does the app crash.",
+    "من غير مساعد: do/does/did."
+   ],
+   [
+    "Not only it worked, but also faster.",
+    "Not only did it work, but it was also faster.",
+    "not only + مساعد + فاعل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Never have I seen a database problem like this.",
+   "ar": "عمري ما شفت مشكلة قاعدة بيانات زي دي."
+  },
+  {
+   "spk": "B",
+   "text": "Rarely does it happen, but the storage is full.",
+   "ar": "نادرًا ما بتحصل، لكن التخزين مليان."
+  },
+  {
+   "spk": "A",
+   "text": "Which format does the interface accept?",
+   "ar": "الواجهة بتقبل أنهي صيغة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The default one. Not only does it open faster, but it is also safer.",
+   "ar": "الافتراضية. مش بس بتفتح أسرع، لكنها كمان أأمن."
+  },
+  {
+   "spk": "A",
+   "text": "The graphics use a lot of power on my desktop.",
+   "ar": "الرسومات بتستهلك طاقة كتير على الكمبيوتر بتاعي."
+  },
+  {
+   "spk": "B",
+   "text": "Seldom do I use them on mobile. I keep the display simple.",
+   "ar": "نادرًا ما بستخدمها على الموبايل. بسيب الشاشة بسيطة."
+  },
+  {
+   "spk": "A",
+   "text": "No sooner had the session started than the browser closed.",
+   "ar": "لما بدأت الجلسة على طول المتصفح قفل."
+  },
+  {
+   "spk": "B",
+   "text": "Send me the input and output files and I will check the edition.",
+   "ar": "ابعتلي ملفات المدخلات والمخرجات وأنا هراجع الإصدار."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Never ___ I seen such speed.",
+   "options": [
+    "have",
+    "has",
+    "did",
+    "do"
+   ],
+   "answer": 0,
+   "why": "Never have I seen."
+  },
+  {
+   "type": "mcq",
+   "q": "Rarely ___ the app crash.",
+   "options": [
+    "does",
+    "do",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "why": "Rarely does the app crash."
+  },
+  {
+   "type": "mcq",
+   "q": "Not only ___ it work, but it was faster.",
+   "options": [
+    "did",
+    "does",
+    "was",
+    "has"
+   ],
+   "answer": 0,
+   "why": "not only did it work."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a program that shows web pages\"?",
+   "options": [
+    "browser",
+    "storage",
+    "database",
+    "panel"
+   ],
+   "answer": 0,
+   "why": "browser = متصفح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"session\" mean?",
+   "options": [
+    "جلسة",
+    "برمجة",
+    "واجهة",
+    "تخزين / مخزن"
+   ],
+   "answer": 0,
+   "why": "session = جلسة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"programming\" mean?",
+   "options": [
+    "عتاد / أجهزة",
+    "برمجة",
+    "رسومات",
+    "جلسة"
+   ],
+   "answer": 1,
+   "why": "programming = برمجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"input\" mean?",
+   "options": [
+    "خارجي",
+    "تشغيلي",
+    "مدخلات / إدخال",
+    "برمجة"
+   ],
+   "answer": 2,
+   "why": "input = مدخلات / إدخال"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ holds every lesson score.",
+   "answers": [
+    "database"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: database"
+  },
+  {
+   "type": "fill",
+   "q": "We had a ___ meeting instead.",
+   "answers": [
+    "virtual"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: virtual"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ make the lesson clearer.",
+   "answers": [
+    "graphics"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: graphics"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ shows your score.",
+   "answers": [
+    "display"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: display"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the standard setting used when nothing is chosen\"?",
+   "options": [
+    "default",
+    "format",
+    "edition",
+    "output"
+   ],
+   "answer": 0,
+   "why": "default = افتراضي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"graphics\" mean?",
+   "options": [
+    "خارجي",
+    "سطح المكتب",
+    "رسومات",
+    "جلسة"
+   ],
+   "answer": 2,
+   "why": "graphics = رسومات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"output\" mean?",
+   "options": [
+    "مخرجات / ناتج",
+    "تشغيلي",
+    "قاعدة بيانات",
+    "فلتر / يفلتر"
+   ],
+   "answer": 0,
+   "why": "output = مخرجات / ناتج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"virtual\" mean?",
+   "options": [
+    "خارجي",
+    "قاعدة بيانات",
+    "افتراضي",
+    "عتاد / أجهزة"
+   ],
+   "answer": 2,
+   "why": "virtual = افتراضي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hardware\" mean?",
+   "options": [
+    "شاشة / يعرض",
+    "عتاد / أجهزة",
+    "صيغة / ينسق",
+    "داخلي"
+   ],
+   "answer": 1,
+   "why": "hardware = عتاد / أجهزة"
+  }
+ ]
+}

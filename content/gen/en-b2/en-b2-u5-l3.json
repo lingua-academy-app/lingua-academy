@@ -1,0 +1,573 @@
+{
+ "id": "en-b2-u5-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 5,
+ "unit_title": "Science and research",
+ "order": 3,
+ "title": "Money and business: conditional inversion",
+ "goal": "Talk about finance, funding and business decisions, and use inverted conditionals.",
+ "explain_ar": "الدرس ده عن التمويل والأعمال: finance, investment, loans, mortgage, commission, corporate, agency, executive, sector, retail, housing, funds, grant, funding, rental, membership, annual, monthly, maximum, minimum, entire, overall — وقاعدة الشرط بالقلب.",
+ "vocab": [
+  {
+   "w": "finance",
+   "ipa": "/ˈfaɪnæns/",
+   "pron": "فاينانس",
+   "pos": "noun / verb",
+   "ar": "تمويل / مالية",
+   "ex": "She works in finance.",
+   "ex_ar": "هي بتشتغل في المالية.",
+   "use": "finance = المالية أو يمول. financial = مالي.",
+   "ex2": "The bank agreed to finance the project.",
+   "ex2_ar": "البنك وافق يمول المشروع.",
+   "rel": "money (فلوس) · funding (تمويل)"
+  },
+  {
+   "w": "investment",
+   "ipa": "/ɪnˈvestmənt/",
+   "pron": "إنڤيستـمِنت",
+   "pos": "noun",
+   "ar": "استثمار",
+   "ex": "The investment paid off after two years.",
+   "ex_ar": "الاستثمار جاب نتيجة بعد سنتين.",
+   "use": "investment = استثمار. invest = يستثمر.",
+   "ex2": "Education is the best investment.",
+   "ex2_ar": "التعليم أحسن استثمار.",
+   "rel": "funding (تمويل) · stake (حصة)"
+  },
+  {
+   "w": "loans",
+   "ipa": "/loʊnz/",
+   "pron": "لونز",
+   "pos": "noun",
+   "ar": "قروض",
+   "ex": "The bank offers small loans to students.",
+   "ex_ar": "البنك بيقدم قروض صغيرة للطلبة.",
+   "use": "loans = قروض (جمع loan).",
+   "ex2": "He paid back the loans in three years.",
+   "ex2_ar": "سدّد القروض في ثلاث سنين.",
+   "rel": "credit (ائتمان) · debts (ديون)"
+  },
+  {
+   "w": "mortgage",
+   "ipa": "/ˈmɔːrɡɪdʒ/",
+   "pron": "مورگِدج",
+   "pos": "noun",
+   "ar": "قرض عقاري",
+   "ex": "They took a mortgage to buy the flat.",
+   "ex_ar": "خدوا قرض عقاري عشان يشتروا الشقة.",
+   "use": "mortgage = قرض عقاري طويل المدى.",
+   "ex2": "The mortgage is for twenty years.",
+   "ex2_ar": "القرض العقاري لمدة عشرين سنة.",
+   "rel": "loan (قرض) · credit (ائتمان)"
+  },
+  {
+   "w": "commission",
+   "ipa": "/kəˈmɪʃn/",
+   "pron": "كَميشِن",
+   "pos": "noun",
+   "ar": "عمولة / لجنة",
+   "ex": "The seller takes a five percent commission.",
+   "ex_ar": "البائع بياخد عمولة خمسة في المية.",
+   "use": "commission = عمولة أو لجنة رسمية.",
+   "ex2": "A commission will study the results.",
+   "ex2_ar": "لجنة هتدرس النتايج.",
+   "rel": "fee (رسوم) · committee (لجنة)"
+  },
+  {
+   "w": "corporate",
+   "ipa": "/ˈkɔːrpərət/",
+   "pron": "كورپِرَت",
+   "pos": "adjective",
+   "ar": "خاص بالشركات",
+   "ex": "Corporate clients pay a different price.",
+   "ex_ar": "عملاء الشركات بيدفعوا سعر مختلف.",
+   "use": "corporate = خاص بالشركات.",
+   "ex2": "The corporate office is on the top floor.",
+   "ex2_ar": "مكتب الشركة في الدور الأخير.",
+   "rel": "business (تجاري) · company (شركة)"
+  },
+  {
+   "w": "agency",
+   "ipa": "/ˈeɪdʒənsi/",
+   "pron": "إيجِنسي",
+   "pos": "noun",
+   "ar": "وكالة",
+   "ex": "A travel agency booked the tickets.",
+   "ex_ar": "وكالة سفر حجزت التذاكر.",
+   "use": "agency = وكالة أو جهة.",
+   "ex2": "The agency sent three candidates.",
+   "ex2_ar": "الوكالة بعتت ثلاث مرشحين.",
+   "rel": "office (مكتب) · bureau (مكتب)"
+  },
+  {
+   "w": "executive",
+   "ipa": "/ɪɡˈzekjətɪv/",
+   "pron": "إجزيكيوتيڤ",
+   "pos": "noun / adjective",
+   "ar": "مدير تنفيذي",
+   "ex": "The executive approved the budget.",
+   "ex_ar": "المدير التنفيذي وافق على الميزانية.",
+   "use": "executive = مدير تنفيذي أو تنفيذي (صفة).",
+   "ex2": "She joined the executive team last year.",
+   "ex2_ar": "انضمت لفريق الإدارة السنة اللي فاتت.",
+   "rel": "director (مدير) · manager (مدير)"
+  },
+  {
+   "w": "sector",
+   "ipa": "/ˈsektər/",
+   "pron": "سيكتَر",
+   "pos": "noun",
+   "ar": "قطاع",
+   "ex": "The technology sector is growing fast.",
+   "ex_ar": "قطاع التقنية بينمو بسرعة.",
+   "use": "sector = قطاع في الاقتصاد.",
+   "ex2": "Jobs in the public sector are stable.",
+   "ex2_ar": "الوظايف في القطاع العام مستقرة.",
+   "rel": "area (مجال) · field (مجال)"
+  },
+  {
+   "w": "retail",
+   "ipa": "/ˈriːteɪl/",
+   "pron": "ريتيل",
+   "pos": "noun",
+   "ar": "تجارة التجزئة",
+   "ex": "She has ten years in retail.",
+   "ex_ar": "عندها عشر سنين في تجارة التجزئة.",
+   "use": "retail = بيع للمستهلك. wholesale = بيع بالجملة.",
+   "ex2": "Retail prices are higher than online prices.",
+   "ex2_ar": "أسعار التجزئة أعلى من أسعار أونلاين.",
+   "rel": "sales (مبيعات) · trade (تجارة)",
+   "ant": "wholesale (جملة)"
+  },
+  {
+   "w": "housing",
+   "ipa": "/ˈhaʊzɪŋ/",
+   "pron": "هاوزينج",
+   "pos": "noun",
+   "ar": "إسكان",
+   "ex": "Housing costs are rising in the city.",
+   "ex_ar": "تكاليف الإسكان بتزيد في المدينة.",
+   "use": "housing = إسكان أو مساكن.",
+   "ex2": "The council built new housing near the river.",
+   "ex2_ar": "المجلس بنى إسكان جديد جنب النهر.",
+   "rel": "homes (بيوت) · property (عقارات)"
+  },
+  {
+   "w": "funds",
+   "ipa": "/fʌndz/",
+   "pron": "فَندز",
+   "pos": "noun",
+   "ar": "أموال / صناديق",
+   "ex": "The project needs more funds.",
+   "ex_ar": "المشروع محتاج أموال أكتر.",
+   "use": "funds = أموال مخصصة (جمع fund).",
+   "ex2": "The funds were transferred on Monday.",
+   "ex2_ar": "الأموال اتحولت يوم الاثنين.",
+   "rel": "money (فلوس) · capital (رأس مال)"
+  },
+  {
+   "w": "grant",
+   "ipa": "/ɡrænt/",
+   "pron": "گرانت",
+   "pos": "noun / verb",
+   "ar": "منحة / يمنح",
+   "ex": "The institute received a research grant.",
+   "ex_ar": "المعهد أخد منحة بحث.",
+   "use": "grant = منحة (اسم) أو يمنح (فعل).",
+   "ex2": "They granted him permission to publish.",
+   "ex2_ar": "منحوه إذن ينشر.",
+   "rel": "award (جايزة) · funding (تمويل)"
+  },
+  {
+   "w": "funding",
+   "ipa": "/ˈfʌndɪŋ/",
+   "pron": "فَندينج",
+   "pos": "noun",
+   "ar": "تمويل",
+   "ex": "Funding for the lab ends in June.",
+   "ex_ar": "تمويل المعمل بينتهي في يونيو.",
+   "use": "funding = تمويل. fund = يمول.",
+   "ex2": "They found new funding for the project.",
+   "ex2_ar": "لقوا تمويل جديد للمشروع.",
+   "rel": "finance (مالية) · support (دعم)"
+  },
+  {
+   "w": "membership",
+   "ipa": "/ˈmembərʃɪp/",
+   "pron": "ميمبَرشيب",
+   "pos": "noun",
+   "ar": "عضوية",
+   "ex": "Membership gives you two free lessons.",
+   "ex_ar": "العضوية بتديك درسين مجانًا.",
+   "use": "membership = عضوية. member = عضو.",
+   "ex2": "My membership ends next month.",
+   "ex2_ar": "عضويتي بتنتهي الشهر الجاي.",
+   "rel": "subscription (اشتراك) · access (دخول)"
+  },
+  {
+   "w": "annual",
+   "ipa": "/ˈænjuəl/",
+   "pron": "آنيوَل",
+   "pos": "adjective",
+   "ar": "سنوي",
+   "ex": "The annual fee is paid once.",
+   "ex_ar": "الرسم السنوي بيتدفع مرة.",
+   "use": "annual = سنوي. annually = سنويًا.",
+   "ex2": "The annual report comes out in March.",
+   "ex2_ar": "التقرير السنوي بيطلع في مارس.",
+   "rel": "yearly (سنوي)",
+   "ant": "monthly (شهري)"
+  },
+  {
+   "w": "monthly",
+   "ipa": "/ˈmʌnθli/",
+   "pron": "مَنثلي",
+   "pos": "adjective / adverb",
+   "ar": "شهري",
+   "ex": "The monthly payment is small.",
+   "ex_ar": "الدفعة الشهرية صغيرة.",
+   "use": "monthly = شهري. month = شهر.",
+   "ex2": "We meet monthly to review progress.",
+   "ex2_ar": "بنتقابل شهريًا لمراجعة التقدم.",
+   "rel": "annual (سنوي) · weekly (أسبوعي)"
+  },
+  {
+   "w": "maximum",
+   "ipa": "/ˈmæksɪməm/",
+   "pron": "ماكسيمَم",
+   "pos": "noun / adjective",
+   "ar": "أقصى",
+   "ex": "The maximum score is one hundred.",
+   "ex_ar": "أقصى درجة مية.",
+   "use": "maximum = أقصى حد. minimum = أدنى حد.",
+   "ex2": "The room holds a maximum of forty people.",
+   "ex2_ar": "الأوضة بتاخد أربعين شخص كأقصى حد.",
+   "rel": "highest (الأعلى) · limit (حد)",
+   "ant": "minimum (أدنى)"
+  },
+  {
+   "w": "minimum",
+   "ipa": "/ˈmɪnɪməm/",
+   "pron": "مينيمَم",
+   "pos": "noun / adjective",
+   "ar": "أدنى",
+   "ex": "The minimum pass mark is eighty.",
+   "ex_ar": "أدنى درجة نجاح تمانين.",
+   "use": "minimum = أدنى حد.",
+   "ex2": "It takes a minimum of two days.",
+   "ex2_ar": "بياخد يومين كأدنى حد.",
+   "rel": "lowest (الأقل) · least (الأقل)",
+   "ant": "maximum (أقصى)"
+  },
+  {
+   "w": "entire",
+   "ipa": "/ɪnˈtaɪər/",
+   "pron": "إنتايَر",
+   "pos": "adjective",
+   "ar": "كامل",
+   "ex": "The entire unit was rewritten.",
+   "ex_ar": "الوحدة كلها اتعادت كتابتها.",
+   "use": "entire = كامل. entirely = بالكامل.",
+   "ex2": "She read the entire report in one day.",
+   "ex2_ar": "قرت التقرير كله في يوم.",
+   "rel": "whole (كامل) · complete (كامل)",
+   "ant": "partial (جزئي)"
+  },
+  {
+   "w": "overall",
+   "ipa": "/ˌoʊvərˈɔːl/",
+   "pron": "أوڤَرأول",
+   "pos": "adjective / adverb",
+   "ar": "إجمالي",
+   "ex": "The overall result was positive.",
+   "ex_ar": "النتيجة الإجمالية كانت إيجابية.",
+   "use": "overall = إجمالي أو بشكل عام.",
+   "ex2": "Overall, the project was a success.",
+   "ex2_ar": "بشكل عام، المشروع كان نجاح.",
+   "rel": "total (إجمالي) · general (عام)"
+  },
+  {
+   "w": "rental",
+   "ipa": "/ˈrentl/",
+   "pron": "رينتَل",
+   "pos": "noun",
+   "ar": "إيجار",
+   "ex": "The rental price includes the bills.",
+   "ex_ar": "سعر الإيجار شامل الفواتير.",
+   "use": "rental = إيجار. rent = يستأجر.",
+   "ex2": "Car rental is cheaper in winter.",
+   "ex2_ar": "إيجار العربيات أرخص في الشتا.",
+   "rel": "lease (إيجار) · hire (استئجار)"
+  }
+ ],
+ "grammar": {
+  "title": "Conditional inversion: Had I known, Were I you",
+  "ar": "في الأسلوب الرسمي بنشيل if ونقلب الترتيب: Had I known, I would have applied. (= If I had known) / Were I you, I would wait. (= If I were you) / Should you need help, call me. (= If you should need) / Had it not been for the funding, the lab would have closed. خد بالك: الشكل ده رسمي وأكتر في الكتابة، ومفيش فيه if.",
+  "examples": [
+   [
+    "Had I known about the grant, I would have applied.",
+    "لو كنت عرفت بالمنحة، كنت قدمت."
+   ],
+   [
+    "Were I the manager, I would change the system.",
+    "لو كنت المدير، كنت غيرت النظام."
+   ],
+   [
+    "Should you need more funds, write to the agency.",
+    "لو احتجت أموال أكتر، اكتب للوكالة."
+   ],
+   [
+    "Had it not been for the loan, we would have stopped.",
+    "لولا القرض، كنا وقفنا."
+   ],
+   [
+    "Were the fees lower, more students would join.",
+    "لو الرسوم أقل، طلبة أكتر كانوا انضموا."
+   ],
+   [
+    "Had the annual report been ready, we would have sent it.",
+    "لو التقرير السنوي كان جاهز، كنا بعتناه."
+   ]
+  ],
+  "mistakes": [
+   [
+    "If had I known, I would have applied.",
+    "Had I known, I would have applied.",
+    "من غير if."
+   ],
+   [
+    "Had I knew, I would have applied.",
+    "Had I known, I would have applied.",
+    "بعد Had بنستخدم التصريف التالت."
+   ],
+   [
+    "Were I am you, I would wait.",
+    "Were I you, I would wait.",
+    "Were I you (من غير am)."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Had I known about the grant, I would have applied earlier.",
+   "ar": "لو كنت عرفت بالمنحة، كنت قدمت بدري."
+  },
+  {
+   "spk": "B",
+   "text": "Should you need more funding, the agency can help.",
+   "ar": "لو احتجت تمويل أكتر، الوكالة تقدر تساعد."
+  },
+  {
+   "spk": "A",
+   "text": "Were the annual fees lower, we would take the mortgage.",
+   "ar": "لو الرسوم السنوية أقل، كنا أخدنا القرض العقاري."
+  },
+  {
+   "spk": "B",
+   "text": "The commission is small, and the monthly payment is fixed.",
+   "ar": "العمولة صغيرة، والدفعة الشهرية ثابتة."
+  },
+  {
+   "spk": "A",
+   "text": "The executive wants the overall figures by Sunday.",
+   "ar": "المدير التنفيذي عايز الأرقام الإجمالية بحلول الحد."
+  },
+  {
+   "spk": "B",
+   "text": "Had the retail sector report been ready, we would have sent it.",
+   "ar": "لو تقرير قطاع التجزئة كان جاهز، كنا بعتناه."
+  },
+  {
+   "spk": "A",
+   "text": "Housing costs are the maximum problem in this sector.",
+   "ar": "تكاليف الإسكان أكبر مشكلة في القطاع ده."
+  },
+  {
+   "spk": "B",
+   "text": "The membership covers the entire course, with a minimum of two months.",
+   "ar": "العضوية بتغطي الكورس كله، بحد أدنى شهرين."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ I known, I would have applied.",
+   "options": [
+    "Had",
+    "If",
+    "Have",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "Had I known."
+  },
+  {
+   "type": "mcq",
+   "q": "___ I you, I would wait.",
+   "options": [
+    "Were",
+    "Was",
+    "Had",
+    "If"
+   ],
+   "answer": 0,
+   "why": "Were I you."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you need help, call me.",
+   "options": [
+    "Should",
+    "Would",
+    "Had",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "Should you need."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a long loan used to buy a home\"?",
+   "options": [
+    "mortgage",
+    "commission",
+    "grant",
+    "retail"
+   ],
+   "answer": 0,
+   "why": "mortgage = قرض عقاري."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"monthly\" mean?",
+   "options": [
+    "تجارة التجزئة",
+    "استثمار",
+    "شهري",
+    "خاص بالشركات"
+   ],
+   "answer": 2,
+   "why": "monthly = شهري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"executive\" mean?",
+   "options": [
+    "أقصى",
+    "أدنى",
+    "عضوية",
+    "مدير تنفيذي"
+   ],
+   "answer": 3,
+   "why": "executive = مدير تنفيذي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loans\" mean?",
+   "options": [
+    "قروض",
+    "أدنى",
+    "عمولة / لجنة",
+    "شهري"
+   ],
+   "answer": 0,
+   "why": "loans = قروض"
+  },
+  {
+   "type": "fill",
+   "q": "She works in ___.",
+   "answers": [
+    "finance"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: finance"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ paid off after two years.",
+   "answers": [
+    "investment"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: investment"
+  },
+  {
+   "type": "fill",
+   "q": "The bank offers small ___ to students.",
+   "answers": [
+    "loans"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: loans"
+  },
+  {
+   "type": "fill",
+   "q": "They took a ___ to buy the flat.",
+   "answers": [
+    "mortgage"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: mortgage"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the highest possible amount\"?",
+   "options": [
+    "maximum",
+    "minimum",
+    "overall",
+    "entire"
+   ],
+   "answer": 0,
+   "why": "maximum = أقصى."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"membership\" mean?",
+   "options": [
+    "عضوية",
+    "سنوي",
+    "قروض",
+    "خاص بالشركات"
+   ],
+   "answer": 0,
+   "why": "membership = عضوية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"funding\" mean?",
+   "options": [
+    "كامل",
+    "إجمالي",
+    "تمويل",
+    "عضوية"
+   ],
+   "answer": 2,
+   "why": "funding = تمويل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rental\" mean?",
+   "options": [
+    "استثمار",
+    "إيجار",
+    "وكالة",
+    "أقصى"
+   ],
+   "answer": 1,
+   "why": "rental = إيجار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"agency\" mean?",
+   "options": [
+    "خاص بالشركات",
+    "تمويل",
+    "عضوية",
+    "وكالة"
+   ],
+   "answer": 3,
+   "why": "agency = وكالة"
+  }
+ ]
+}
