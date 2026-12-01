@@ -1,0 +1,449 @@
+{
+ "id": "en-c1-u5-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 5,
+ "unit_title": "Advanced ideas and qualities",
+ "order": 4,
+ "title": "Unit 5 review test: Advanced ideas and qualities",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 5: كلمات الصفات والأفعال المتقدمة، وقواعد الوحدة (الصفات العادية والقصوى، والمقارنات المتقدمة، وصيغة subjunctive). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "tangible",
+   "ipa": "/ˈtændʒəbl/",
+   "pron": "تانجِبَل",
+   "pos": "adjective",
+   "ar": "ملموس محسوس",
+   "ex": "We need tangible results, not promises.",
+   "ex_ar": "محتاجين نتايج ملموسة مش وعود.",
+   "use": "tangible = ممكن تلمسه أو تقيسه، عكسه معنوي.",
+   "ex2": "There was a tangible tension in the room.",
+   "ex2_ar": "كان فيه توتر محسوس في الأوضة.",
+   "rel": "concrete (ملموس) · real (حقيقي)",
+   "ant": "intangible (معنوي)"
+  },
+  {
+   "w": "cynical",
+   "ipa": "/ˈsɪnɪkl/",
+   "pron": "سينِكَل",
+   "pos": "adjective",
+   "ar": "متشائم ساخر",
+   "ex": "He is cynical about promises made before elections.",
+   "ex_ar": "هو متشكك في الوعود قبل الانتخابات.",
+   "use": "cynical = بيفترض إن الناس دايماً وراها مصلحة.",
+   "ex2": "A cynical smile crossed his face.",
+   "ex2_ar": "ابتسامة ساخرة عدت على وشه.",
+   "rel": "sceptical (متشكك) · distrustful (مرتاب)",
+   "ant": "trusting (واثق)"
+  },
+  {
+   "w": "astute",
+   "ipa": "/əˈstjuːt/",
+   "pron": "أستيوت",
+   "pos": "adjective",
+   "ar": "ذكي حاد الفطنة",
+   "ex": "She is an astute judge of character.",
+   "ex_ar": "هي بتقيّم الناس بذكاء حاد.",
+   "use": "astute = ذكي في فهم الناس والمواقف وبيعرف يستفيد، أقوى من clever.",
+   "ex2": "An astute investor bought early.",
+   "ex2_ar": "مستثمر ماهر اشترى بدري.",
+   "rel": "shrewd (داهية) · perceptive (ثاقب البصيرة)",
+   "ant": "naive (ساذج)"
+  },
+  {
+   "w": "redundant",
+   "ipa": "/rɪˈdʌndənt/",
+   "pron": "ريداندَنت",
+   "pos": "adjective",
+   "ar": "زائد عن الحاجة",
+   "ex": "The word free gift is redundant.",
+   "ex_ar": "كلمة free gift زيادة لأن الهدية مجانية أصلاً.",
+   "use": "redundant = زائد ملوش لازمة، وفي الشغل البريطاني: مفصول للاستغناء.",
+   "ex2": "Two hundred workers were made redundant.",
+   "ex2_ar": "ميتين عامل اتفصلوا للاستغناء.",
+   "rel": "superfluous (زائد) · unnecessary (غير ضروري)",
+   "ant": "essential (ضروري)"
+  },
+  {
+   "w": "jeopardize",
+   "ipa": "/ˈdʒepədaɪz/",
+   "pron": "جيپَردايز",
+   "pos": "verb",
+   "ar": "يعرض للخطر",
+   "ex": "One mistake could jeopardize the whole deal.",
+   "ex_ar": "غلطة واحدة ممكن تعرض الصفقة كلها للخطر.",
+   "use": "jeopardize = يحط حاجة في خطر.",
+   "ex2": "He jeopardized his career.",
+   "ex2_ar": "عرّض مستقبله للخطر.",
+   "rel": "endanger (يخطر) · risk (يغامر)",
+   "ant": "protect (يحمي)"
+  },
+  {
+   "w": "resilient",
+   "ipa": "/rɪˈzɪliənt/",
+   "pron": "ريزيليَنت",
+   "pos": "adjective",
+   "ar": "قادر على التعافي",
+   "ex": "Children are remarkably resilient.",
+   "ex_ar": "الأطفال بيتعافوا بسرعة مذهلة.",
+   "use": "resilient = بيقف على رجله بسرعة بعد الصدمات، للناس والمواد.",
+   "ex2": "This fabric is resilient and light.",
+   "ex2_ar": "القماش ده متين وخفيف.",
+   "rel": "tough (قوي) · adaptable (متكيف)",
+   "ant": "fragile (هش)"
+  },
+  {
+   "w": "manifest",
+   "ipa": "/ˈmænɪfest/",
+   "pron": "مانيفِست",
+   "pos": "verb",
+   "ar": "يظهر بوضوح",
+   "ex": "Stress manifests itself in many ways.",
+   "ex_ar": "الضغط بيظهر نفسه بطرق كتير.",
+   "use": "manifest = يبين ويوضح، وكصفة: واضح.",
+   "ex2": "The symptoms manifest slowly.",
+   "ex2_ar": "الأعراض بتظهر ببطء.",
+   "rel": "show (يظهر) · display (يعرض)",
+   "ant": "hide (يخفي)"
+  },
+  {
+   "w": "frugal",
+   "ipa": "/ˈfruːɡl/",
+   "pron": "فروجَل",
+   "pos": "adjective",
+   "ar": "مقتصد",
+   "ex": "My grandfather lived a frugal life.",
+   "ex_ar": "جدي عاش حياة مقتصدة.",
+   "use": "frugal = بيصرف بحكمة ومن غير إسراف، ومدح مش عيب.",
+   "ex2": "A frugal meal of bread and cheese.",
+   "ex2_ar": "أكلة بسيطة عيش وجبنة.",
+   "rel": "thrifty (مقتصد) · economical (موفر)",
+   "ant": "extravagant (مسرف)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 5 review",
+  "ar": "مراجعة: الصفات العادية والقصوى، و all the more / none the worse / so much the better، وصيغة subjunctive الرسمية.",
+  "examples": [
+   [
+    "The play was absolutely brilliant.",
+    "المسرحية كانت رائعة تماماً."
+   ],
+   [
+    "The rain made the match all the more exciting.",
+    "المطر خلّى الماتش أكثر إثارة."
+   ],
+   [
+    "It is vital that everyone remain calm.",
+    "مهم جداً إن الكل يفضل هادي."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The play was absolutely brilliant.",
+   "ar": "المسرحية كانت رائعة تماماً."
+  },
+  {
+   "spk": "B",
+   "text": "The playwright is remarkably witty.",
+   "ar": "الكاتب ظريف بشكل ملفت."
+  },
+  {
+   "spk": "A",
+   "text": "Smartphones are ubiquitous these days.",
+   "ar": "الموبايلات منتشرة في كل مكان الأيام دي."
+  },
+  {
+   "spk": "B",
+   "text": "True, and their impact is profound.",
+   "ar": "صح، وتأثيرها عميق."
+  },
+  {
+   "spk": "A",
+   "text": "It is vital that everyone remain calm.",
+   "ar": "مهم جداً إن الكل يفضل هادي."
+  },
+  {
+   "spk": "B",
+   "text": "I suggest that he see a doctor.",
+   "ar": "أنا أقترح إنه يشوف دكتور."
+  },
+  {
+   "spk": "A",
+   "text": "Prices fluctuate so much these days.",
+   "ar": "الأسعار بتتقلب كتير الأيام دي."
+  },
+  {
+   "spk": "B",
+   "text": "The drought will exacerbate the problem.",
+   "ar": "الجفاف هيزود المشكلة سوءاً."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The show was ___ fantastic!",
+   "options": [
+    "absolutely",
+    "very",
+    "a bit",
+    "fairly"
+   ],
+   "answer": 0,
+   "why": "fantastic صفة قصوى بتاخد absolutely."
+  },
+  {
+   "type": "mcq",
+   "q": "I am ___ tired after the long flight.",
+   "options": [
+    "very",
+    "absolutely",
+    "utterly",
+    "completely"
+   ],
+   "answer": 0,
+   "why": "tired صفة عادية بتاخد very."
+  },
+  {
+   "type": "mcq",
+   "q": "The bad weather made the flight ___ more stressful.",
+   "options": [
+    "all the",
+    "none the",
+    "so much",
+    "much as"
+   ],
+   "answer": 0,
+   "why": "all the more = أكثر حتى."
+  },
+  {
+   "type": "mcq",
+   "q": "If it rains, ___ the better for the crops.",
+   "options": [
+    "so much",
+    "all the",
+    "none",
+    "any"
+   ],
+   "answer": 0,
+   "why": "so much the better = ودي حاجة أحسن."
+  },
+  {
+   "type": "mcq",
+   "q": "It is essential that everyone ___ present tomorrow.",
+   "options": [
+    "be",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": 0,
+   "why": "بعد It is essential that الفعل في المصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "I suggest that he ___ a doctor.",
+   "options": [
+    "see",
+    "sees",
+    "saw",
+    "seeing"
+   ],
+   "answer": 0,
+   "why": "بعد suggest that الفعل في المصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means found everywhere?",
+   "options": [
+    "ubiquitous",
+    "sporadic",
+    "obscure",
+    "timid"
+   ],
+   "answer": 0,
+   "why": "ubiquitous = منتشر في كل مكان."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to make a bad situation worse?",
+   "options": [
+    "exacerbate",
+    "linger",
+    "emulate",
+    "evoke"
+   ],
+   "answer": 0,
+   "why": "exacerbate = يزيد سوءاً."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tangible\" mean?",
+   "options": [
+    "محايد",
+    "غريب الأطوار",
+    "صريح بصراحة",
+    "ملموس محسوس"
+   ],
+   "answer": 3,
+   "why": "tangible = ملموس محسوس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cynical\" mean?",
+   "options": [
+    "متشائم ساخر",
+    "عنيد",
+    "غريب مميز",
+    "خجول جبان شوية"
+   ],
+   "answer": 0,
+   "why": "cynical = متشائم ساخر"
+  },
+  {
+   "type": "fill",
+   "q": "She is an ___ judge of character.",
+   "answers": [
+    "astute"
+   ],
+   "why": "الكلمة المناسبة هنا: astute (ذكي حاد الفطنة)"
+  },
+  {
+   "type": "fill",
+   "q": "The word free gift is ___.",
+   "answers": [
+    "redundant"
+   ],
+   "why": "الكلمة المناسبة هنا: redundant (زائد عن الحاجة)"
+  },
+  {
+   "type": "fill",
+   "q": "One mistake could ___ the whole deal.",
+   "answers": [
+    "jeopardize"
+   ],
+   "why": "الكلمة المناسبة هنا: jeopardize (يعرض للخطر)"
+  },
+  {
+   "type": "fill",
+   "q": "Children are remarkably ___.",
+   "answers": [
+    "resilient"
+   ],
+   "why": "الكلمة المناسبة هنا: resilient (قادر على التعافي)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"manifest\" mean?",
+   "options": [
+    "حي واضح",
+    "يظهر بوضوح",
+    "دقيق جداً",
+    "مرهق"
+   ],
+   "answer": 1,
+   "why": "manifest = يظهر بوضوح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"frugal\" mean?",
+   "options": [
+    "عدائي",
+    "لامبالي",
+    "متحمس بقوة",
+    "مقتصد"
+   ],
+   "answer": 3,
+   "why": "frugal = مقتصد"
+  },
+  {
+   "type": "fill",
+   "q": "We need ___ results, not promises.",
+   "answers": [
+    "tangible"
+   ],
+   "why": "الكلمة المناسبة هنا: tangible (ملموس محسوس)"
+  },
+  {
+   "type": "fill",
+   "q": "He is ___ about promises made before elections.",
+   "answers": [
+    "cynical"
+   ],
+   "why": "الكلمة المناسبة هنا: cynical (متشائم ساخر)"
+  },
+  {
+   "type": "fill",
+   "q": "She is an ___ judge of character.",
+   "answers": [
+    "astute"
+   ],
+   "why": "الكلمة المناسبة هنا: astute (ذكي حاد الفطنة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"tangible\" mean?",
+   "options": [
+    "ملموس محسوس",
+    "عدائي",
+    "متحمس بقوة",
+    "لامبالي"
+   ],
+   "answer": 0,
+   "why": "tangible = ملموس محسوس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cynical\" mean?",
+   "options": [
+    "مندفع",
+    "متشائم ساخر",
+    "مؤدب لبق",
+    "مغرور"
+   ],
+   "answer": 1,
+   "why": "cynical = متشائم ساخر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"astute\" mean?",
+   "options": [
+    "متماسك منطقي",
+    "ظريف ذكي",
+    "ذكي حاد الفطنة",
+    "منتشر في كل مكان"
+   ],
+   "answer": 2,
+   "why": "astute = ذكي حاد الفطنة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"redundant\" mean?",
+   "options": [
+    "زائد عن الحاجة",
+    "ضروري جداً",
+    "حتمي لا مفر منه",
+    "متقن مفصل"
+   ],
+   "answer": 0,
+   "why": "redundant = زائد عن الحاجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"jeopardize\" mean?",
+   "options": [
+    "يعرض للخطر",
+    "ممل مرهق",
+    "متعدد الاستخدامات",
+    "عميق"
+   ],
+   "answer": 0,
+   "why": "jeopardize = يعرض للخطر"
+  }
+ ]
+}
