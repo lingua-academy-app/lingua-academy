@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u28-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 28,
+ "unit_title": "Arts and performance",
+ "order": 3,
+ "title": "Literature and storytelling: narrative linkers",
+ "goal": "Talk about books and stories, and link events with at first, meanwhile, eventually and afterwards.",
+ "explain_ar": "الدرس ده عن الأدب والحكي: fiction, metaphor, rhyme, fable, biography, satire, anthology, legend, myth, folklore, epic, prose, stanza, irony, parody, memoir, protagonist, antagonist, cliffhanger, genre. وفي القواعد: روابط السرد الزمنية.",
+ "vocab": [
+  {
+   "w": "fiction",
+   "ipa": "/ˈfɪkʃn/",
+   "pron": "فيكشن",
+   "pos": "noun",
+   "ar": "أدب خيالي",
+   "ex": "She reads a lot of science fiction.",
+   "ex_ar": "هي بتقرا أدب خيال علمي كتير.",
+   "use": "fiction = قصص من الخيال، وعكسها non-fiction أدب واقعي.",
+   "ex2": "The novel is a work of fiction.",
+   "ex2_ar": "الرواية عمل من الخيال.",
+   "rel": "novel (رواية) · literature (أدب)",
+   "ant": "fact (حقيقة)"
+  },
+  {
+   "w": "metaphor",
+   "ipa": "/ˈmetəfə/",
+   "pron": "ميتافَر",
+   "pos": "noun",
+   "ar": "استعارة",
+   "ex": "Calling the city a jungle is a metaphor.",
+   "ex_ar": "وصف المدينة بأنها غابة استعارة.",
+   "use": "metaphor = تشبيه من غير like أو as، أما مع like فيبقى simile.",
+   "ex2": "He used a metaphor to explain love.",
+   "ex2_ar": "استخدم استعارة عشان يشرح الحب.",
+   "rel": "simile (تشبيه) · symbol (رمز)"
+  },
+  {
+   "w": "rhyme",
+   "ipa": "/raɪm/",
+   "pron": "رايم",
+   "pos": "verb",
+   "ar": "يقفّي",
+   "ex": "The word cat rhymes with hat.",
+   "ex_ar": "كلمة cat بتقفّي مع hat.",
+   "use": "rhyme = قافية، وكفعل: يقفّي مع كلمة تانية.",
+   "ex2": "Children love songs that rhyme.",
+   "ex2_ar": "الأطفال بيحبوا الأغاني المقفّاة.",
+   "rel": "rhythm (إيقاع) · verse (بيت)"
+  },
+  {
+   "w": "fable",
+   "ipa": "/ˈfeɪbl/",
+   "pron": "فيبَل",
+   "pos": "noun",
+   "ar": "خرافة فيها عبرة",
+   "ex": "The fable of the tortoise and the hare is famous.",
+   "ex_ar": "خرافة السلحفاة والأرنب مشهورة.",
+   "use": "fable = قصة قصيرة أبطالها حيوانات وفيها عبرة أخلاقية.",
+   "ex2": "Aesop wrote many fables.",
+   "ex2_ar": "إيسوب كتب خرافات كتير.",
+   "rel": "tale (حكاية) · parable (مثل قصصي)"
+  },
+  {
+   "w": "biography",
+   "ipa": "/baɪˈɒɡrəfi/",
+   "pron": "بايوجرافي",
+   "pos": "noun",
+   "ar": "سيرة ذاتية",
+   "ex": "The biography of the singer sold a million copies.",
+   "ex_ar": "سيرة المطرب باعت مليون نسخة.",
+   "use": "biography = سيرة حياة شخص بيكتبها حد تاني، أما اللي بيكتب عن نفسه فـ autobiography.",
+   "ex2": "She is writing a biography of the president.",
+   "ex2_ar": "بتكتب سيرة الرئيس.",
+   "rel": "memoir (مذكرات) · life story (قصة حياة)"
+  },
+  {
+   "w": "satire",
+   "ipa": "/ˈsætaɪə/",
+   "pron": "ساتايَر",
+   "pos": "noun",
+   "ar": "هجاء ساخر",
+   "ex": "The play is a satire on modern politics.",
+   "ex_ar": "المسرحية هجاء ساخر للسياسة الحديثة.",
+   "use": "satire = نقد لاذع بالضحك، والصفة satirical.",
+   "ex2": "The show uses satire to criticise the news.",
+   "ex2_ar": "البرنامج بيستخدم الهجاء عشان ينتقد الأخبار.",
+   "rel": "parody (محاكاة ساخرة) · irony (سخرية)"
+  },
+  {
+   "w": "anthology",
+   "ipa": "/ænˈθɒlədʒi/",
+   "pron": "أنثولوجي",
+   "pos": "noun",
+   "ar": "مختارات أدبية",
+   "ex": "She bought an anthology of Arabic poetry.",
+   "ex_ar": "اشترت مختارات من الشعر العربي.",
+   "use": "anthology = كتاب بيجمع قصائد أو قصص مختارة لكتّاب كتير.",
+   "ex2": "His poem was chosen for the anthology.",
+   "ex2_ar": "قصيدته اتختارت للمختارات.",
+   "rel": "collection (مجموعة) · compilation (مختارات)"
+  },
+  {
+   "w": "legend",
+   "ipa": "/ˈledʒənd/",
+   "pron": "ليجَند",
+   "pos": "noun",
+   "ar": "أسطورة",
+   "ex": "The legend says the castle hides a treasure.",
+   "ex_ar": "الأسطورة بتقول إن القلعة مخبية كنز.",
+   "use": "legend = حكاية قديمة مش متأكدين منها، وكمان شخص مشهور جداً.",
+   "ex2": "The footballer is a living legend.",
+   "ex2_ar": "لاعب الكورة ده أسطورة حية.",
+   "rel": "myth (خرافة) · saga (ملحمة)"
+  },
+  {
+   "w": "myth",
+   "ipa": "/mɪθ/",
+   "pron": "ميث",
+   "pos": "noun",
+   "ar": "خرافة؛ معتقد خاطئ",
+   "ex": "Greek myths are full of gods and heroes.",
+   "ex_ar": "الأساطير اليونانية مليانة آلهة وأبطال.",
+   "use": "myth = قصة خرافية قديمة، وكمان فكرة منتشرة غلط.",
+   "ex2": "It is a myth that we use ten per cent of the brain.",
+   "ex2_ar": "معتقد خاطئ إننا بنستخدم عشرة في المية من المخ.",
+   "rel": "legend (أسطورة) · misconception (مفهوم خاطئ)"
+  },
+  {
+   "w": "folklore",
+   "ipa": "/ˈfəʊklɔː/",
+   "pron": "فولكلور",
+   "pos": "noun",
+   "ar": "تراث شعبي",
+   "ex": "Egyptian folklore is rich with stories and songs.",
+   "ex_ar": "الفولكلور المصري غني بالحكايات والأغاني.",
+   "use": "folklore = حكايات وأغانٍ وعادات شعب بيتورثها.",
+   "ex2": "She studies folklore at university.",
+   "ex2_ar": "بتدرس التراث الشعبي في الجامعة.",
+   "rel": "tradition (تقليد) · heritage (تراث)"
+  },
+  {
+   "w": "epic",
+   "ipa": "/ˈepɪk/",
+   "pron": "إبيك",
+   "pos": "noun",
+   "ar": "ملحمة",
+   "ex": "The epic tells the story of a long war.",
+   "ex_ar": "الملحمة بتحكي قصة حرب طويلة.",
+   "use": "epic = قصيدة أو قصة طويلة بطولية، وعامية: حاجة عظيمة.",
+   "ex2": "Their journey was truly epic.",
+   "ex2_ar": "رحلتهم كانت ملحمية بجد.",
+   "rel": "saga (ملحمة) · heroic tale (حكاية بطولية)"
+  },
+  {
+   "w": "prose",
+   "ipa": "/prəʊz/",
+   "pron": "پروز",
+   "pos": "noun",
+   "ar": "نثر",
+   "ex": "The book is written in simple prose.",
+   "ex_ar": "الكتاب مكتوب بنثر بسيط.",
+   "use": "prose = كتابة عادية مش شعر، وعكسها verse.",
+   "ex2": "He writes both prose and poetry.",
+   "ex2_ar": "بيكتب نثر وشعر.",
+   "rel": "text (نص) · writing (كتابة)",
+   "ant": "verse (شعر)"
+  },
+  {
+   "w": "stanza",
+   "ipa": "/ˈstænzə/",
+   "pron": "ستانزا",
+   "pos": "noun",
+   "ar": "مقطع شعري",
+   "ex": "The poem has four stanzas.",
+   "ex_ar": "القصيدة فيها أربع مقاطع.",
+   "use": "stanza = مجموعة سطور في القصيدة، زي الفقرة في النثر.",
+   "ex2": "Read the first stanza aloud.",
+   "ex2_ar": "اقرا المقطع الأول بصوت عالي.",
+   "rel": "verse (بيت) · canto (مقطع ملحمي)"
+  },
+  {
+   "w": "irony",
+   "ipa": "/ˈaɪrəni/",
+   "pron": "آيرَني",
+   "pos": "noun",
+   "ar": "مفارقة ساخرة",
+   "ex": "The irony is that the fire station burned down.",
+   "ex_ar": "المفارقة إن محطة المطافي هي اللي اتحرقت.",
+   "use": "irony = لما الواقع يعكس المتوقع، أو تقول عكس قصدك سخريةً.",
+   "ex2": "She spoke with gentle irony.",
+   "ex2_ar": "اتكلمت بسخرية هادية.",
+   "rel": "sarcasm (سخرية لاذعة) · paradox (مفارقة)"
+  },
+  {
+   "w": "parody",
+   "ipa": "/ˈpærədi/",
+   "pron": "پارَدي",
+   "pos": "noun",
+   "ar": "محاكاة ساخرة",
+   "ex": "The show is a parody of a famous film.",
+   "ex_ar": "البرنامج محاكاة ساخرة لفيلم مشهور.",
+   "use": "parody = تقليد مضحك لعمل معروف بغرض السخرية.",
+   "ex2": "He made a parody of the song.",
+   "ex2_ar": "عمل محاكاة ساخرة للأغنية.",
+   "rel": "spoof (تقليد هزلي) · satire (هجاء)"
+  },
+  {
+   "w": "memoir",
+   "ipa": "/ˈmemwɑː/",
+   "pron": "ميموار",
+   "pos": "noun",
+   "ar": "مذكرات شخصية",
+   "ex": "Her memoir describes her childhood in Cairo.",
+   "ex_ar": "مذكراتها بتوصف طفولتها في القاهرة.",
+   "use": "memoir = مذكرات عن فترة معينة من حياة الكاتب، أضيق من autobiography.",
+   "ex2": "The memoir became a bestseller.",
+   "ex2_ar": "المذكرات بقت الأكتر مبيعاً.",
+   "rel": "autobiography (سيرة ذاتية) · diary (يوميات)"
+  },
+  {
+   "w": "protagonist",
+   "ipa": "/prəˈtæɡənɪst/",
+   "pron": "پروتاجَنست",
+   "pos": "noun",
+   "ar": "البطل الرئيسي",
+   "ex": "The protagonist of the novel is a young doctor.",
+   "ex_ar": "بطل الرواية دكتور شاب.",
+   "use": "protagonist = الشخصية الرئيسية في قصة، وعكسها antagonist.",
+   "ex2": "The audience feels for the protagonist.",
+   "ex2_ar": "الجمهور بيتعاطف مع البطل.",
+   "rel": "hero (بطل) · main character (شخصية رئيسية)"
+  },
+  {
+   "w": "antagonist",
+   "ipa": "/ænˈtæɡənɪst/",
+   "pron": "أنتاجَنست",
+   "pos": "noun",
+   "ar": "الخصم الرئيسي",
+   "ex": "The antagonist tries to stop the hero.",
+   "ex_ar": "الخصم بيحاول يمنع البطل.",
+   "use": "antagonist = الشخصية اللي بتعادي البطل في القصة.",
+   "ex2": "A strong antagonist makes the story better.",
+   "ex2_ar": "خصم قوي بيخلي القصة أحسن.",
+   "rel": "villain (شرير) · rival (منافس)",
+   "ant": "protagonist (بطل)"
+  },
+  {
+   "w": "cliffhanger",
+   "ipa": "/ˈklɪfhæŋə/",
+   "pron": "كليف هانجَر",
+   "pos": "noun",
+   "ar": "نهاية مشوقة معلقة",
+   "ex": "The episode ended with a cliffhanger.",
+   "ex_ar": "الحلقة خلصت بنهاية معلقة مشوقة.",
+   "use": "cliffhanger = نهاية بتوقف عند لحظة خطر عشان تكمل الجزء الجاي.",
+   "ex2": "Every chapter closes with a cliffhanger.",
+   "ex2_ar": "كل فصل بيقفل بنهاية معلقة.",
+   "rel": "suspense (تشويق) · twist (مفاجأة)"
+  },
+  {
+   "w": "genre",
+   "ipa": "/ˈʒɒnrə/",
+   "pron": "جونرَا",
+   "pos": "noun",
+   "ar": "نوع أدبي أو فني",
+   "ex": "My favourite genre is historical fiction.",
+   "ex_ar": "نوعي المفضل هو الرواية التاريخية.",
+   "use": "genre = نوع الفيلم أو الكتاب: رعب، رومانسي، خيال علمي.",
+   "ex2": "The festival shows films of every genre.",
+   "ex2_ar": "المهرجان بيعرض أفلام من كل نوع.",
+   "rel": "category (فئة) · style (أسلوب)"
+  }
+ ],
+ "grammar": {
+  "title": "Narrative linkers: at first, meanwhile, eventually, afterwards",
+  "ar": "عشان نحكي قصة بالترتيب بنستخدم روابط زمنية: at first في البداية، then بعدين، meanwhile في نفس الوقت، afterwards بعد كده، eventually في الآخر بعد مدة، finally أخيراً. بنحط الفاصلة بعدها أول الجملة: Meanwhile, the hero escaped.",
+  "examples": [
+   [
+    "At first, nobody believed the old legend.",
+    "في البداية، محدش صدق الأسطورة القديمة."
+   ],
+   [
+    "Meanwhile, the antagonist was planning his revenge.",
+    "في نفس الوقت، الخصم كان بيخطط لانتقامه."
+   ],
+   [
+    "They searched for years and eventually found the manuscript.",
+    "دوروا سنين وفي الآخر لقوا المخطوط."
+   ],
+   [
+    "Afterwards, she wrote a memoir about the journey.",
+    "بعد كده، كتبت مذكرات عن الرحلة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What are you reading these days?",
+   "ar": "بتقرا إيه الفترة دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "A memoir about a writer's childhood in Alexandria.",
+   "ar": "مذكرات عن طفولة كاتب في إسكندرية."
+  },
+  {
+   "spk": "A",
+   "text": "I usually prefer fiction, especially the epic genre.",
+   "ar": "أنا عادة بفضل الأدب الخيالي، خصوصاً الملاحم."
+  },
+  {
+   "spk": "B",
+   "text": "At first I did too, but eventually I loved biographies.",
+   "ar": "في البداية أنا كمان، بس في الآخر حبيت السير الذاتية."
+  },
+  {
+   "spk": "A",
+   "text": "Does the memoir end with a cliffhanger?",
+   "ar": "المذكرات بتخلص بنهاية معلقة؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, the protagonist finally finds peace.",
+   "ar": "لا، البطل بيلاقي سلامه في الآخر."
+  },
+  {
+   "spk": "A",
+   "text": "Meanwhile, I am reading an anthology of short fables.",
+   "ar": "في نفس الوقت، أنا بقرا مختارات خرافات قصيرة."
+  },
+  {
+   "spk": "B",
+   "text": "Fables are nice. Every one has a lesson.",
+   "ar": "الخرافات حلوة. كل واحدة فيها عبرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___, the hero was afraid, but later he became brave.",
+   "options": [
+    "At first",
+    "Meanwhile",
+    "Eventually",
+    "Finally"
+   ],
+   "answer": 0,
+   "why": "At first = في البداية، وبييجي مع but later."
+  },
+  {
+   "type": "mcq",
+   "q": "She wrote for ten years and ___ published her novel.",
+   "options": [
+    "eventually",
+    "meanwhile",
+    "afterwards",
+    "at first"
+   ],
+   "answer": 0,
+   "why": "eventually = في الآخر بعد مدة طويلة."
+  },
+  {
+   "type": "mcq",
+   "q": "A story whose characters are animals and which teaches a lesson is a ___.",
+   "options": [
+    "fable",
+    "memoir",
+    "biography",
+    "stanza"
+   ],
+   "answer": 0,
+   "why": "fable = خرافة فيها عبرة."
+  },
+  {
+   "type": "mcq",
+   "q": "The main character of a story is the ___.",
+   "options": [
+    "protagonist",
+    "antagonist",
+    "genre",
+    "cliffhanger"
+   ],
+   "answer": 0,
+   "why": "protagonist = البطل الرئيسي."
+  },
+  {
+   "type": "mcq",
+   "q": "A comparison without like or as is a ___.",
+   "options": [
+    "metaphor",
+    "rhyme",
+    "satire",
+    "prose"
+   ],
+   "answer": 0,
+   "why": "metaphor = استعارة من غير أداة تشبيه."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rhyme\" mean?",
+   "options": [
+    "هجاء ساخر",
+    "يقفّي",
+    "سيرة ذاتية",
+    "خرافة فيها عبرة"
+   ],
+   "answer": 1,
+   "why": "rhyme = يقفّي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"folklore\" mean?",
+   "options": [
+    "ملحمة",
+    "نثر",
+    "مقطع شعري",
+    "تراث شعبي"
+   ],
+   "answer": 3,
+   "why": "folklore = تراث شعبي"
+  },
+  {
+   "type": "fill",
+   "q": "She reads a lot of science ___.",
+   "answers": [
+    "fiction"
+   ],
+   "why": "الكلمة المناسبة هنا: fiction (أدب خيالي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the tortoise and the hare is famous.",
+   "answers": [
+    "fable"
+   ],
+   "why": "الكلمة المناسبة هنا: fable (خرافة فيها عبرة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the singer sold a million copies.",
+   "answers": [
+    "biography"
+   ],
+   "why": "الكلمة المناسبة هنا: biography (سيرة ذاتية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is that the fire station burned down.",
+   "answers": [
+    "irony"
+   ],
+   "why": "الكلمة المناسبة هنا: irony (مفارقة ساخرة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"metaphor\" mean?",
+   "options": [
+    "مقطع شعري",
+    "خرافة؛ معتقد خاطئ",
+    "سيرة ذاتية",
+    "استعارة"
+   ],
+   "answer": 3,
+   "why": "metaphor = استعارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"anthology\" mean?",
+   "options": [
+    "مختارات أدبية",
+    "تراث شعبي",
+    "مفارقة ساخرة",
+    "الخصم الرئيسي"
+   ],
+   "answer": 0,
+   "why": "anthology = مختارات أدبية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"prose\" mean?",
+   "options": [
+    "نثر",
+    "يقفّي",
+    "محاكاة ساخرة",
+    "نهاية مشوقة معلقة"
+   ],
+   "answer": 0,
+   "why": "prose = نثر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"memoir\" mean?",
+   "options": [
+    "يقفّي",
+    "مذكرات شخصية",
+    "مختارات أدبية",
+    "نهاية مشوقة معلقة"
+   ],
+   "answer": 1,
+   "why": "memoir = مذكرات شخصية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"genre\" mean?",
+   "options": [
+    "يقفّي",
+    "نوع أدبي أو فني",
+    "مختارات أدبية",
+    "ملحمة"
+   ],
+   "answer": 1,
+   "why": "genre = نوع أدبي أو فني"
+  }
+ ]
+}

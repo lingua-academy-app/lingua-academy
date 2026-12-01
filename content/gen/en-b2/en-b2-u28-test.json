@@ -1,0 +1,444 @@
+{
+ "id": "en-b2-u28-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 28,
+ "unit_title": "Arts and performance",
+ "order": 4,
+ "title": "Unit 28 review test: Arts and performance",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 28: كلمات المسرح والفنون والأدب، وقواعد الوحدة (التأكيد بـ do/did، والأدوات مع الفنون، وروابط السرد). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "comedy",
+   "ipa": "/ˈkɒmədi/",
+   "pron": "كومِدي",
+   "pos": "noun",
+   "ar": "كوميديا",
+   "ex": "The comedy made the whole theatre laugh.",
+   "ex_ar": "الكوميديا ضحكت المسرح كله.",
+   "use": "comedy = فن مضحك، والممثل الكوميدي comedian.",
+   "ex2": "They watched a romantic comedy.",
+   "ex2_ar": "اتفرجوا على كوميديا رومانسية.",
+   "rel": "humour (فكاهة) · farce (هزلية)",
+   "ant": "tragedy (مأساة)"
+  },
+  {
+   "w": "lyrics",
+   "ipa": "/ˈlɪrɪks/",
+   "pron": "ليريكس",
+   "pos": "noun",
+   "ar": "كلمات أغنية",
+   "ex": "She wrote the lyrics of the song herself.",
+   "ex_ar": "هي كتبت كلمات الأغنية بنفسها.",
+   "use": "lyrics = كلمات الأغنية، بتيجي جمع دايماً، والمفرد lyric نادر ومعناه غنائي.",
+   "ex2": "I know the lyrics by heart.",
+   "ex2_ar": "عارف الكلمات عن ظهر قلب.",
+   "rel": "words (كلمات) · libretto (نص أوبرالي)"
+  },
+  {
+   "w": "conductor",
+   "ipa": "/kənˈdʌktə/",
+   "pron": "كَنداكتَر",
+   "pos": "noun",
+   "ar": "قائد أوركسترا",
+   "ex": "The conductor raised his baton and the hall fell silent.",
+   "ex_ar": "رفع قائد الأوركسترا عصاه وخيم الصمت على القاعة.",
+   "use": "conductor = قائد أوركسترا، وكمان محصل تذاكر، وفي العلوم: مادة موصلة للكهرباء.",
+   "ex2": "Copper is a good conductor of electricity.",
+   "ex2_ar": "النحاس موصل كويس للكهرباء.",
+   "rel": "maestro (مايسترو) · orchestra (أوركسترا)"
+  },
+  {
+   "w": "stanza",
+   "ipa": "/ˈstænzə/",
+   "pron": "ستانزا",
+   "pos": "noun",
+   "ar": "مقطع شعري",
+   "ex": "The poem has four stanzas.",
+   "ex_ar": "القصيدة فيها أربع مقاطع.",
+   "use": "stanza = مجموعة سطور في القصيدة، زي الفقرة في النثر.",
+   "ex2": "Read the first stanza aloud.",
+   "ex2_ar": "اقرا المقطع الأول بصوت عالي.",
+   "rel": "verse (بيت) · canto (مقطع ملحمي)"
+  },
+  {
+   "w": "solo",
+   "ipa": "/ˈsəʊləʊ/",
+   "pron": "سولو",
+   "pos": "noun",
+   "ar": "عزف منفرد",
+   "ex": "The guitarist played a long solo.",
+   "ex_ar": "عازف الجيتار عزف سولو طويل.",
+   "use": "solo = أداء منفرد، وكصفة: لوحدك، زي a solo flight.",
+   "ex2": "She flew solo across the Atlantic.",
+   "ex2_ar": "طارت لوحدها عبر الأطلنطي.",
+   "rel": "alone (منفرد) · single (فردي)",
+   "ant": "duet (ثنائي)"
+  },
+  {
+   "w": "remake",
+   "ipa": "/ˈriːmeɪk/",
+   "pron": "ريميك",
+   "pos": "noun",
+   "ar": "نسخة جديدة من فيلم",
+   "ex": "The remake is better than the original.",
+   "ex_ar": "النسخة الجديدة أحسن من الأصلي.",
+   "use": "remake = إعادة صنع فيلم قديم، وكفعل: to remake a classic.",
+   "ex2": "They plan to remake the 1960 film.",
+   "ex2_ar": "ناويين يعملوا نسخة جديدة من فيلم 1960.",
+   "rel": "reboot (إعادة إطلاق) · adaptation (اقتباس)"
+  },
+  {
+   "w": "antagonist",
+   "ipa": "/ænˈtæɡənɪst/",
+   "pron": "أنتاجَنست",
+   "pos": "noun",
+   "ar": "الخصم الرئيسي",
+   "ex": "The antagonist tries to stop the hero.",
+   "ex_ar": "الخصم بيحاول يمنع البطل.",
+   "use": "antagonist = الشخصية اللي بتعادي البطل في القصة.",
+   "ex2": "A strong antagonist makes the story better.",
+   "ex2_ar": "خصم قوي بيخلي القصة أحسن.",
+   "rel": "villain (شرير) · rival (منافس)",
+   "ant": "protagonist (بطل)"
+  },
+  {
+   "w": "choir",
+   "ipa": "/ˈkwaɪə/",
+   "pron": "كوايَر",
+   "pos": "noun",
+   "ar": "جوقة",
+   "ex": "The choir sang at the wedding.",
+   "ex_ar": "الجوقة غنت في الفرح.",
+   "use": "choir = مجموعة مغنيين منظمة، ونطقها kwaier مش cho-ir.",
+   "ex2": "She joined the school choir.",
+   "ex2_ar": "هي دخلت جوقة المدرسة.",
+   "rel": "chorus (كورس) · ensemble (فرقة)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 28 review",
+  "ar": "مراجعة: التأكيد بـ do/does/did، والأدوات مع الفنون والإعلام، وروابط السرد الزمنية.",
+  "examples": [
+   [
+    "I do enjoy live music.",
+    "والله بستمتع بالموسيقى الحية."
+   ],
+   [
+    "She plays the violin.",
+    "بتعزف الكمنجة."
+   ],
+   [
+    "Meanwhile, the antagonist was planning his revenge.",
+    "في نفس الوقت، الخصم كان بيخطط لانتقامه."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you enjoy the play last night?",
+   "ar": "عجبتك المسرحية مبارح؟"
+  },
+  {
+   "spk": "B",
+   "text": "I did like it, especially the last scene.",
+   "ar": "والله عجبتني، خصوصاً المشهد الأخير."
+  },
+  {
+   "spk": "A",
+   "text": "The curator showed us a huge tapestry.",
+   "ar": "أمين المعرض ورانا نسيج معلق ضخم."
+  },
+  {
+   "spk": "B",
+   "text": "She plays the violin in an orchestra.",
+   "ar": "بتعزف كمنجة في أوركسترا."
+  },
+  {
+   "spk": "A",
+   "text": "At first I liked fiction, but eventually I loved biographies.",
+   "ar": "في البداية حبيت الأدب الخيالي، بس في الآخر حبيت السير الذاتية."
+  },
+  {
+   "spk": "B",
+   "text": "Meanwhile, I am reading an anthology of fables.",
+   "ar": "في نفس الوقت، أنا بقرا مختارات خرافات."
+  },
+  {
+   "spk": "A",
+   "text": "The episode ended with a cliffhanger.",
+   "ar": "الحلقة خلصت بنهاية معلقة."
+  },
+  {
+   "spk": "B",
+   "text": "The trailer made me want to watch the film.",
+   "ar": "الإعلان خلاني عايز أتفرج على الفيلم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ enjoy the play. It was wonderful!",
+   "options": [
+    "did",
+    "does",
+    "do",
+    "done"
+   ],
+   "answer": 0,
+   "why": "الماضي بنستخدم did للتأكيد."
+  },
+  {
+   "type": "mcq",
+   "q": "She does ___ the violin very well.",
+   "options": [
+    "play",
+    "plays",
+    "played",
+    "playing"
+   ],
+   "answer": 0,
+   "why": "بعد does الفعل في المصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "She plays ___ violin in an orchestra.",
+   "options": [
+    "the",
+    "a",
+    "-",
+    "an"
+   ],
+   "answer": 0,
+   "why": "الآلات الموسيقية مع the."
+  },
+  {
+   "type": "mcq",
+   "q": "We went to ___ cinema to see the new film.",
+   "options": [
+    "the",
+    "a",
+    "-",
+    "an"
+   ],
+   "answer": 0,
+   "why": "go to the cinema لما نقصد النشاط."
+  },
+  {
+   "type": "mcq",
+   "q": "___, the hero was afraid, but later he became brave.",
+   "options": [
+    "At first",
+    "Meanwhile",
+    "Eventually",
+    "Afterwards"
+   ],
+   "answer": 0,
+   "why": "At first = في البداية."
+  },
+  {
+   "type": "mcq",
+   "q": "They searched for years and ___ found the manuscript.",
+   "options": [
+    "eventually",
+    "meanwhile",
+    "at first",
+    "then"
+   ],
+   "answer": 0,
+   "why": "eventually = في الآخر بعد مدة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a writer of plays?",
+   "options": [
+    "playwright",
+    "curator",
+    "composer",
+    "filmmaker"
+   ],
+   "answer": 0,
+   "why": "playwright = كاتب مسرحي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means an exciting ending that makes you want the next part?",
+   "options": [
+    "cliffhanger",
+    "anthology",
+    "cameo",
+    "stanza"
+   ],
+   "answer": 0,
+   "why": "cliffhanger = نهاية مشوقة معلقة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"comedy\" mean?",
+   "options": [
+    "ممثل",
+    "كاتب مسرحي",
+    "كشاف ضوئي",
+    "كوميديا"
+   ],
+   "answer": 3,
+   "why": "comedy = كوميديا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lyrics\" mean?",
+   "options": [
+    "كلمات أغنية",
+    "مشهد",
+    "كورس أغنية؛ جوقة",
+    "انسجام موسيقي؛ توافق"
+   ],
+   "answer": 0,
+   "why": "lyrics = كلمات أغنية"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ raised his baton and the hall fell silent.",
+   "answers": [
+    "conductor"
+   ],
+   "why": "الكلمة المناسبة هنا: conductor (قائد أوركسترا)"
+  },
+  {
+   "type": "fill",
+   "q": "The poem has four ___.",
+   "answers": [
+    "stanzas"
+   ],
+   "why": "الكلمة المناسبة هنا: stanza (مقطع شعري)"
+  },
+  {
+   "type": "fill",
+   "q": "The guitarist played a long ___.",
+   "answers": [
+    "solo"
+   ],
+   "why": "الكلمة المناسبة هنا: solo (عزف منفرد)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is better than the original.",
+   "answers": [
+    "remake"
+   ],
+   "why": "الكلمة المناسبة هنا: remake (نسخة جديدة من فيلم)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"antagonist\" mean?",
+   "options": [
+    "ملحن",
+    "الخصم الرئيسي",
+    "زيادة بطلب الجمهور",
+    "بيت شعر؛ مقطع أغنية"
+   ],
+   "answer": 1,
+   "why": "antagonist = الخصم الرئيسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"choir\" mean?",
+   "options": [
+    "ترومبيت",
+    "كواليس المسرح",
+    "كمنجة",
+    "جوقة"
+   ],
+   "answer": 3,
+   "why": "choir = جوقة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ made the whole theatre laugh.",
+   "answers": [
+    "comedy"
+   ],
+   "why": "الكلمة المناسبة هنا: comedy (كوميديا)"
+  },
+  {
+   "type": "fill",
+   "q": "She wrote the ___ of the song herself.",
+   "answers": [
+    "lyrics"
+   ],
+   "why": "الكلمة المناسبة هنا: lyrics (كلمات أغنية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ raised his baton and the hall fell silent.",
+   "answers": [
+    "conductor"
+   ],
+   "why": "الكلمة المناسبة هنا: conductor (قائد أوركسترا)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"comedy\" mean?",
+   "options": [
+    "كوميديا",
+    "ترومبيت",
+    "كمنجة",
+    "كواليس المسرح"
+   ],
+   "answer": 0,
+   "why": "comedy = كوميديا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lyrics\" mean?",
+   "options": [
+    "مأساة",
+    "كلمات أغنية",
+    "دراما",
+    "إشارة البدء"
+   ],
+   "answer": 1,
+   "why": "lyrics = كلمات أغنية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"conductor\" mean?",
+   "options": [
+    "حامل اللوحة",
+    "قماش رسم",
+    "قائد أوركسترا",
+    "يعرض"
+   ],
+   "answer": 2,
+   "why": "conductor = قائد أوركسترا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stanza\" mean?",
+   "options": [
+    "مقطع شعري",
+    "إعلان فيلم",
+    "صانع أفلام",
+    "خزفي"
+   ],
+   "answer": 0,
+   "why": "stanza = مقطع شعري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"solo\" mean?",
+   "options": [
+    "عزف منفرد",
+    "مونتاج",
+    "ظهور شرفي",
+    "لقطات مصورة"
+   ],
+   "answer": 0,
+   "why": "solo = عزف منفرد"
+  }
+ ]
+}
