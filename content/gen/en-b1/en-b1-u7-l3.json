@@ -1,0 +1,554 @@
+{
+ "id": "en-b1-u7-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 7,
+ "unit_title": "Technology and communication",
+ "order": 3,
+ "title": "How it works: relative clauses and describing technology",
+ "goal": "Join ideas with who, which, that and where, and describe how technology works or fails.",
+ "explain_ar": "الدرس ده بيعلمك توصف الأجهزة والمشاكل بجمل وصفية: the app that I use، the studio where they record، unless you confirm. وكلمات الوصف التقني: complex (معقد)، basic (أساسي)، effective (فعّال)، effectively (بفعالية)، fixed (ثابت)، flow (تدفق)، indicate (يدل على)، label (بطاقة)، limit (حد)، proper (مناسب)، properly (بشكل صحيح)، simply (ببساطة)، solid (متين)، suitable (مناسب)، typically (عادة)، unable (غير قادر)، unnecessary (غير ضروري)، unlikely (غير محتمل)، unless (إلا إذا)، whatever (أي حاجة).",
+ "vocab": [
+  {
+   "w": "complex",
+   "ipa": "/kəmˈpleks/",
+   "pron": "كَمبليكس",
+   "pos": "adjective",
+   "ar": "معقّد",
+   "ex": "The instructions were too complex for me.",
+   "ex_ar": "التعليمات كانت معقدة أكتر من قدرتي.",
+   "use": "complex = فيه أجزاء كتير ومش بسيط. عكسها simple.",
+   "ex2": "A phone is a complex machine.",
+   "ex2_ar": "التليفون جهاز معقد.",
+   "rel": "complicated (معقد) · difficult (صعب)",
+   "ant": "simple (بسيط)"
+  },
+  {
+   "w": "basic",
+   "ipa": "/ˈbeɪsɪk/",
+   "pron": "بيزِك",
+   "pos": "adjective",
+   "ar": "أساسي",
+   "ex": "You only need a basic phone for calls.",
+   "ex_ar": "محتاج تليفون أساسي بس للمكالمات.",
+   "use": "basic = أساسي أو بسيط. basics = الأساسيات.",
+   "ex2": "The basic package costs ten dollars.",
+   "ex2_ar": "الباقة الأساسية بعشرة دولار.",
+   "rel": "simple (بسيط) · essential (أساسي)",
+   "ant": "advanced (متقدم)"
+  },
+  {
+   "w": "effective",
+   "ipa": "/ɪˈfektɪv/",
+   "pron": "إفِكتِڤ",
+   "pos": "adjective",
+   "ar": "فعّال",
+   "ex": "This method is very effective for learning words.",
+   "ex_ar": "الطريقة دي فعالة جدًا لتعلم الكلمات.",
+   "use": "effective = بيحقق نتيجة. effect الاسم، effectively الظرف.",
+   "ex2": "The app is effective because it is simple.",
+   "ex2_ar": "التطبيق فعّال لأنه بسيط.",
+   "rel": "useful (مفيد) · successful (ناجح)",
+   "ant": "useless (بلا فايدة)"
+  },
+  {
+   "w": "effectively",
+   "ipa": "/ɪˈfektɪvli/",
+   "pron": "إفِكتِڤلي",
+   "pos": "adverb",
+   "ar": "بفعالية",
+   "ex": "She uses her time effectively.",
+   "ex_ar": "هي بتستخدم وقتها بفعالية.",
+   "use": "effectively = بشكل فعّال. كمان = عمليًا.",
+   "ex2": "We worked effectively and finished early.",
+   "ex2_ar": "اشتغلنا بفعالية وخلصنا بدري.",
+   "rel": "well (كويس) · efficiently (بكفاءة)"
+  },
+  {
+   "w": "fixed",
+   "ipa": "/fɪkst/",
+   "pron": "فيكست",
+   "pos": "adjective",
+   "ar": "ثابت / مُصلَّح",
+   "ex": "The price is fixed, so you cannot change it.",
+   "ex_ar": "السعر ثابت، فمش ممكن تغيره.",
+   "use": "fixed = ثابت أو تم إصلاحه. fix الفعل.",
+   "ex2": "They fixed the broken screen in an hour.",
+   "ex2_ar": "صلّحوا الشاشة المكسورة في ساعة.",
+   "rel": "repaired (مُصلَّح) · set (ثابت)",
+   "ant": "changeable (قابل للتغيير)"
+  },
+  {
+   "w": "flow",
+   "ipa": "/floʊ/",
+   "pron": "فلو",
+   "pos": "noun / verb",
+   "ar": "تدفق / يسير بسلاسة",
+   "ex": "The flow of information was slow.",
+   "ex_ar": "تدفق المعلومات كان بطيء.",
+   "use": "flow = تدفق ماء أو معلومات. كفعل = يجري.",
+   "ex2": "The lesson has a good flow from easy to hard.",
+   "ex2_ar": "الدرس فيه تسلسل حلو من السهل للصعب.",
+   "rel": "movement (حركة) · run (يجري)"
+  },
+  {
+   "w": "indicate",
+   "ipa": "/ˈɪndɪkeɪt/",
+   "pron": "إنديكيت",
+   "pos": "verb",
+   "ar": "يدل على / يوضح",
+   "ex": "The red light indicates a problem.",
+   "ex_ar": "النور الأحمر بيدل على مشكلة.",
+   "use": "indicate = يدل أو يوضح. indication الاسم.",
+   "ex2": "The numbers indicate how many people joined.",
+   "ex2_ar": "الأرقام بتوضح كام واحد انضم.",
+   "rel": "show (يوضح) · suggest (يشير)"
+  },
+  {
+   "w": "label",
+   "ipa": "/ˈleɪbl/",
+   "pron": "ليبَل",
+   "pos": "noun / verb",
+   "ar": "بطاقة تعريف / يلصق بطاقة",
+   "ex": "Read the label before you use the software.",
+   "ex_ar": "اقرا البطاقة قبل ما تستخدم السوفتوير.",
+   "use": "label = بطاقة على منتج أو ملف. كفعل = يكتب عليها.",
+   "ex2": "Label the files so you can find them.",
+   "ex2_ar": "سمّي الملفات عشان تلاقيها بسهولة.",
+   "rel": "tag (بطاقة) · name (اسم)"
+  },
+  {
+   "w": "limit",
+   "ipa": "/ˈlɪmɪt/",
+   "pron": "ليمِت",
+   "pos": "noun / verb",
+   "ar": "حد / يحدد",
+   "ex": "There is a limit on the file size.",
+   "ex_ar": "في حد لحجم الملف.",
+   "use": "limit = حد أقصى. limited = محدود.",
+   "ex2": "The app limits the number of photos.",
+   "ex2_ar": "التطبيق بيحدد عدد الصور.",
+   "rel": "maximum (أقصى) · restrict (يقيّد)"
+  },
+  {
+   "w": "proper",
+   "ipa": "/ˈprɑːpər/",
+   "pron": "بروبَر",
+   "pos": "adjective",
+   "ar": "مناسب / صح",
+   "ex": "You need a proper cable for this phone.",
+   "ex_ar": "محتاج كابل مناسب للتليفون ده.",
+   "use": "proper = مناسب أو صح. properly الظرف.",
+   "ex2": "This is not the proper way to do it.",
+   "ex2_ar": "دي مش الطريقة الصح لعمل كده.",
+   "rel": "right (صح) · suitable (مناسب)",
+   "ant": "wrong (غلط)"
+  },
+  {
+   "w": "properly",
+   "ipa": "/ˈprɑːpərli/",
+   "pron": "بروبَرلي",
+   "pos": "adverb",
+   "ar": "بشكل صحيح",
+   "ex": "The app does not work properly on my phone.",
+   "ex_ar": "التطبيق مايشتغلش صح على تليفوني.",
+   "use": "properly = بشكل صحيح أو كامل.",
+   "ex2": "Please read the instructions properly.",
+   "ex2_ar": "اقرا التعليمات كويس لو سمحت.",
+   "rel": "correctly (بشكل صحيح) · well (كويس)",
+   "ant": "badly (وحش)"
+  },
+  {
+   "w": "simply",
+   "ipa": "/ˈsɪmpli",
+   "pron": "سيمبلي",
+   "pos": "adverb",
+   "ar": "ببساطة",
+   "ex": "Simply press the green button.",
+   "ex_ar": "ببساطة اضغط الزرار الأخضر.",
+   "use": "simply = ببساطة أو لمجرد السبب. simple الصفة.",
+   "ex2": "I simply do not have time today.",
+   "ex2_ar": "أنا ببساطة ماعنديش وقت النهاردة.",
+   "rel": "just (مجرد) · easily (بسهولة)"
+  },
+  {
+   "w": "solid",
+   "ipa": "/ˈsɑːlɪd/",
+   "pron": "سولِد",
+   "pos": "adjective",
+   "ar": "صلب / متين",
+   "ex": "The phone case is solid and cheap.",
+   "ex_ar": "جراب التليفون متين ورخيص.",
+   "use": "solid = صلب أو متين. كمان = رأي قوي.",
+   "ex2": "We need solid proof, not guesses.",
+   "ex2_ar": "محتاجين دليل قوي، مش تخمين.",
+   "rel": "strong (قوي) · hard (صلب)",
+   "ant": "soft (طري)"
+  },
+  {
+   "w": "suitable",
+   "ipa": "/ˈsuːtəbl/",
+   "pron": "سوتَبَل",
+   "pos": "adjective",
+   "ar": "مناسب",
+   "ex": "This phone is suitable for older people.",
+   "ex_ar": "التليفون ده مناسب لكبار السن.",
+   "use": "suitable for a person or purpose. عكسها unsuitable.",
+   "ex2": "The room is suitable for a small class.",
+   "ex2_ar": "الأوضة مناسبة لفصل صغير.",
+   "rel": "right (مناسب) · proper (مناسب)",
+   "ant": "unsuitable (غير مناسب)"
+  },
+  {
+   "w": "typically",
+   "ipa": "/ˈtɪpɪkli/",
+   "pron": "تيبِكلي",
+   "pos": "adverb",
+   "ar": "عادة / عادةً",
+   "ex": "A lesson typically takes thirty minutes.",
+   "ex_ar": "الدرس عادة بياخد تلاتين دقيقة.",
+   "use": "typically = عادةً أو بشكل معتاد. typical الصفة.",
+   "ex2": "Students typically study at night here.",
+   "ex2_ar": "الطلبة هنا عادةً بيدرسوا بالليل.",
+   "rel": "usually (عادة) · normally (طبيعي)",
+   "ant": "rarely (نادرًا)"
+  },
+  {
+   "w": "unable",
+   "ipa": "/ʌnˈeɪbl/",
+   "pron": "أنيبَل",
+   "pos": "adjective",
+   "ar": "غير قادر",
+   "ex": "I was unable to open the file.",
+   "ex_ar": "مكنتش قادر أفتح الملف.",
+   "use": "be unable to do = مش قادر. عكسها able to.",
+   "ex2": "She was unable to log in for two days.",
+   "ex2_ar": "مكنتش قادرة تسجل الدخول يومين.",
+   "rel": "not able (مش قادر) · incapable (غير قادر)",
+   "ant": "able (قادر)"
+  },
+  {
+   "w": "unnecessary",
+   "ipa": "/ʌnˈnesəseri/",
+   "pron": "أننيسَسيري",
+   "pos": "adjective",
+   "ar": "غير ضروري",
+   "ex": "That update was unnecessary.",
+   "ex_ar": "التحديث ده كان غير ضروري.",
+   "use": "unnecessary = مش محتاج. عكسها necessary.",
+   "ex2": "Do not buy unnecessary apps.",
+   "ex2_ar": "ماتشتريش تطبيقات غير ضرورية.",
+   "rel": "needless (بلا داعي) · extra (زيادة)",
+   "ant": "necessary (ضروري)"
+  },
+  {
+   "w": "unlikely",
+   "ipa": "/ʌnˈlaɪkli/",
+   "pron": "أنلايكلي",
+   "pos": "adjective",
+   "ar": "غير محتمل",
+   "ex": "It is unlikely that the internet will fail today.",
+   "ex_ar": "غير محتمل إن الإنترنت يقطع النهاردة.",
+   "use": "unlikely = مش متوقع. عكسها likely.",
+   "ex2": "He is unlikely to answer after ten.",
+   "ex2_ar": "غير متوقع إنه يرد بعد العشرة.",
+   "rel": "doubtful (مش متوقع) · improbable (غير محتمل)",
+   "ant": "likely (محتمل)"
+  },
+  {
+   "w": "unless",
+   "ipa": "/ənˈles/",
+   "pron": "أنليس",
+   "pos": "conjunction",
+   "ar": "إلا إذا",
+   "ex": "You cannot log in unless you confirm your email.",
+   "ex_ar": "مش هتقدر تسجل الدخول إلا إذا أكدت إيميلك.",
+   "use": "unless = إلا إذا. بتحل محل if not.",
+   "ex2": "I will not buy it unless the price drops.",
+   "ex2_ar": "مش هشتريه إلا إذا السعر نزل.",
+   "rel": "if not (إذا لم) · except if (إلا إذا)"
+  },
+  {
+   "w": "whatever",
+   "ipa": "/wətˈevər/",
+   "pron": "ووت إيڤَر",
+   "pos": "pronoun / determiner",
+   "ar": "أي حاجة / مهما كان",
+   "ex": "Whatever you choose, back it up first.",
+   "ex_ar": "أي حاجة تختارها، اعملها نسخة احتياطية الأول.",
+   "use": "whatever = أي حاجة أو مهما كان. بتدي معنى اللامبالاة.",
+   "ex2": "Do whatever the instructions say.",
+   "ex2_ar": "اعمل أي حاجة التعليمات بتقولها.",
+   "rel": "anything (أي حاجة) · no matter what (مهما كان)"
+  }
+ ],
+ "grammar": {
+  "title": "Relative clauses: who, which, that, where, whose",
+  "ar": "بنوصل معلومة إضافية عن اسم بجملة وصفية: who للناس، which للأشياء، where للمكان، whose للملكية، وthat للاتنين في الكلام العادي. لو المعلومة مش أساسية بنحطها بين فاصلتين: My phone, which I bought last year, is slow. لو أساسية مافيش فاصل: The app that I use every day is free. خد بالك: مش بنكرر الضمير: The man who called me (مش who he called me).",
+  "examples": [
+   [
+    "The app that I use every day is free.",
+    "التطبيق اللي بستخدمه كل يوم ببلاش."
+   ],
+   [
+    "She is the photographer who took our photo.",
+    "هي المصورة اللي صوّرتنا."
+   ],
+   [
+    "This is the studio where they record the podcast.",
+    "ده الستوديو اللي بيسجلوا فيه البودكاست."
+   ],
+   [
+    "I met a student whose father works in IT.",
+    "قابلت طالب أبوه بيشتغل في تكنولوجيا المعلومات."
+   ],
+   [
+    "My phone, which I bought last year, is already slow.",
+    "تليفوني، اللي اشتريته السنة اللي فاتت، بقى بطيء."
+   ],
+   [
+    "The file that you sent was empty.",
+    "الملف اللي بعته كان فاضي."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The man who he called me was polite.",
+    "The man who called me was polite.",
+    "مابنكررش الضمير بعد who."
+   ],
+   [
+    "The app which I use it is free.",
+    "The app which I use is free.",
+    "بعد which مابنحطش it."
+   ],
+   [
+    "This is the studio which they record.",
+    "This is the studio where they record.",
+    "للمكان بنستخدم where."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is your new phone better than the old one?",
+   "ar": "تليفونك الجديد أحسن من القديم؟"
+  },
+  {
+   "spk": "B",
+   "text": "The one that I bought last month is faster, but the software is complex.",
+   "ar": "اللي اشتريته الشهر اللي فات أسرع، بس السوفتوير معقد."
+  },
+  {
+   "spk": "A",
+   "text": "Did you read the instructions properly?",
+   "ar": "قريت التعليمات كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "I did, but there is a limit on the storage, which is a real problem.",
+   "ar": "قريتها، بس في حد للتخزين، وده مشكلة حقيقية."
+  },
+  {
+   "spk": "A",
+   "text": "You can move the photos to a laptop.",
+   "ar": "تقدر تنقل الصور على لابتوب."
+  },
+  {
+   "spk": "B",
+   "text": "Good idea. I was unable to back them up because the cable was wrong.",
+   "ar": "فكرة حلوة. مكنتش قادر أعمل نسخة احتياطية لأن الكابل كان غلط."
+  },
+  {
+   "spk": "A",
+   "text": "Buy a proper cable; it is not expensive.",
+   "ar": "هات كابل مناسب؛ مش غالي."
+  },
+  {
+   "spk": "B",
+   "text": "I will, unless the shop is closed tonight.",
+   "ar": "هعمل كده، إلا إذا المحل قافل الليلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The app ___ I use every day is free.",
+   "options": [
+    "that",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "that للأشياء."
+  },
+  {
+   "type": "mcq",
+   "q": "She is the photographer ___ took our photo.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "who للناس."
+  },
+  {
+   "type": "mcq",
+   "q": "This is the studio ___ they record the podcast.",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "where للمكان."
+  },
+  {
+   "type": "mcq",
+   "q": "You cannot log in ___ you confirm your email.",
+   "options": [
+    "unless",
+    "if",
+    "when",
+    "because"
+   ],
+   "answer": 0,
+   "why": "unless = إلا إذا."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"solid\" mean?",
+   "options": [
+    "غير محتمل",
+    "بطاقة تعريف / يلصق بطاقة",
+    "إلا إذا",
+    "صلب / متين"
+   ],
+   "answer": 3,
+   "why": "solid = صلب / متين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"suitable\" mean?",
+   "options": [
+    "غير ضروري",
+    "مناسب",
+    "غير محتمل",
+    "معقّد"
+   ],
+   "answer": 1,
+   "why": "suitable = مناسب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"simply\" mean?",
+   "options": [
+    "ببساطة",
+    "ثابت / مُصلَّح",
+    "مناسب / صح",
+    "حد / يحدد"
+   ],
+   "answer": 0,
+   "why": "simply = ببساطة"
+  },
+  {
+   "type": "fill",
+   "q": "The instructions were too ___ for me.",
+   "answers": [
+    "complex"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: complex"
+  },
+  {
+   "type": "fill",
+   "q": "You only need a ___ phone for calls.",
+   "answers": [
+    "basic"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: basic"
+  },
+  {
+   "type": "fill",
+   "q": "This method is very ___ for learning words.",
+   "answers": [
+    "effective"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: effective"
+  },
+  {
+   "type": "fill",
+   "q": "She uses her time ___.",
+   "answers": [
+    "effectively"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: effectively"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"not working as it should\"?",
+   "options": [
+    "not properly",
+    "typically",
+    "effectively",
+    "simply"
+   ],
+   "answer": 0,
+   "why": "not properly = مش شغال صح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"indicate\" mean?",
+   "options": [
+    "أي حاجة / مهما كان",
+    "يدل على / يوضح",
+    "حد / يحدد",
+    "مناسب / صح"
+   ],
+   "answer": 1,
+   "why": "indicate = يدل على / يوضح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"effectively\" mean?",
+   "options": [
+    "غير ضروري",
+    "بشكل صحيح",
+    "معقّد",
+    "بفعالية"
+   ],
+   "answer": 3,
+   "why": "effectively = بفعالية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flow\" mean?",
+   "options": [
+    "معقّد",
+    "إلا إذا",
+    "بشكل صحيح",
+    "تدفق / يسير بسلاسة"
+   ],
+   "answer": 3,
+   "why": "flow = تدفق / يسير بسلاسة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"effective\" mean?",
+   "options": [
+    "ببساطة",
+    "غير ضروري",
+    "بطاقة تعريف / يلصق بطاقة",
+    "فعّال"
+   ],
+   "answer": 3,
+   "why": "effective = فعّال"
+  }
+ ]
+}

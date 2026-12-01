@@ -2674,7 +2674,7 @@
     "why": "marriage = جواز / زواج"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u5-l2",
@@ -3152,7 +3152,7 @@
     "why": "ambition = طموح"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u5-l3",
@@ -3630,7 +3630,7 @@
     "why": "obvious = واضح / باين"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u5-test",
@@ -4054,7 +4054,7 @@
     "why": "bride = العروسة (يوم الفرح)"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u6-l1",
@@ -4615,7 +4615,7 @@
     "why": "currency = عملة"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u6-l2",
@@ -5200,7 +5200,7 @@
     "why": "embarrassing = محرج"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u6-l3",
@@ -5780,7 +5780,7 @@
     "why": "cultural = ثقافي"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
  },
  {
   "id": "en-b1-u6-test",
@@ -6200,6 +6200,2076 @@
     "why": "historical = تاريخي"
    }
   ],
-  "rev": 2026120133
+  "rev": 2026120134
+ },
+ {
+  "id": "en-b1-u7-l1",
+  "lang": "en",
+  "level": "B1",
+  "unit": 7,
+  "unit_title": "Technology and communication",
+  "order": 1,
+  "title": "Getting online: technology words and modals of obligation",
+  "goal": "Talk about devices and the internet, and say what is necessary, forbidden or a good idea.",
+  "explain_ar": "الدرس ده بيعلمك تتكلم عن التكنولوجيا وتقول إيه اللازم وإيه الممنوع: must / have to / mustn't / don't have to / should. وكلمات التكنولوجيا: access (وصول)، attach (يرفق)، channel (قناة)، contact (تواصل)، content (محتوى)، file (ملف)، function (وظيفة)، scan (يمسح ضوئيًا)، software (برامج)، technical (تقني)، technique (أسلوب)، version (نسخة)، switch (يشغّل أو يغيّر)، communication (تواصل)، signal (إشارة)، studio (ستوديو)، tape (شريط لاصق)، tube (أنبوب)، log in (يسجل الدخول)، sign up (يسجل في خدمة)، back up (نسخة احتياطية).",
+  "vocab": [
+   {
+    "w": "back up",
+    "ipa": "/bæk ʌp/",
+    "pron": "باك أب",
+    "pos": "phrasal verb",
+    "ar": "يعمل نسخة احتياطية",
+    "ex": "Back up your photos every month.",
+    "ex_ar": "اعمل نسخة احتياطية لصورك كل شهر.",
+    "use": "back up data = يعمل نسخة احتياطية. backup الاسم.",
+    "ex2": "I backed up the files before the update.",
+    "ex2_ar": "عملت نسخة احتياطية للملفات قبل التحديث.",
+    "rel": "save (يحفظ) · copy (ينسخ)",
+    "ant": "delete (يمسح)"
+   },
+   {
+    "w": "sign up",
+    "ipa": "/saɪn ʌp/",
+    "pron": "ساين أب",
+    "pos": "phrasal verb",
+    "ar": "يسجل في خدمة",
+    "ex": "I signed up for an online English course.",
+    "ex_ar": "سجلت في كورس إنجليزي أونلاين.",
+    "use": "sign up for something = يسجل في خدمة أو كورس.",
+    "ex2": "Sign up with your email and start today.",
+    "ex2_ar": "سجل بإيميلك وابدأ النهاردة.",
+    "rel": "register (يسجل) · join (ينضم)",
+    "ant": "cancel (يلغي)"
+   },
+   {
+    "w": "access",
+    "ipa": "/ˈækses/",
+    "pron": "أكسِس",
+    "pos": "noun / verb",
+    "ar": "وصول / يدخل على",
+    "ex": "I lost access to my email for two days.",
+    "ex_ar": "فقدت الوصول لإيميلي يومين.",
+    "use": "have access to something = عنده وصول لحاجة. access the internet.",
+    "ex2": "You need a password to access the system.",
+    "ex2_ar": "محتاج باسورد تدخل بيه على النظام.",
+    "rel": "entry (دخول) · reach (يوصل)"
+   },
+   {
+    "w": "attach",
+    "ipa": "/əˈtætʃ/",
+    "pron": "أَتاتش",
+    "pos": "verb",
+    "ar": "يرفق / يثبّت",
+    "ex": "Please attach the file to your message.",
+    "ex_ar": "ارفق الملف برسالتك لو سمحت.",
+    "use": "attach a file to an email. attachment = المرفق نفسه.",
+    "ex2": "He attached two photos and sent them.",
+    "ex2_ar": "رفق صورتين وبعتهم.",
+    "rel": "join (يضيف) · add (يضيف)",
+    "ant": "remove (يشيل)"
+   },
+   {
+    "w": "channel",
+    "ipa": "/ˈtʃænl/",
+    "pron": "تشانِل",
+    "pos": "noun",
+    "ar": "قناة",
+    "ex": "The news channel showed the interview last night.",
+    "ex_ar": "قناة الأخبار عرضت المقابلة امبارح بالليل.",
+    "use": "channel = قناة تلفزيون أو وسيلة تواصل.",
+    "ex2": "We talk on a private channel.",
+    "ex2_ar": "بنكلم بعض على قناة خاصة.",
+    "rel": "station (محطة) · medium (وسيلة)"
+   },
+   {
+    "w": "contact",
+    "ipa": "/ˈkɑːntækt/",
+    "pron": "كونتاكـت",
+    "pos": "noun / verb",
+    "ar": "تواصل / يتواصل",
+    "ex": "I lost contact with my old teacher.",
+    "ex_ar": "فقدت التواصل مع مدرسي القديم.",
+    "use": "in contact with = على تواصل مع. contact somebody = يتواصل مع حد.",
+    "ex2": "Contact me on this number, please.",
+    "ex2_ar": "كلمني على الرقم ده لو سمحت.",
+    "rel": "communication (تواصل) · reach (يوصل لـ)",
+    "ant": "ignore (يتجاهل)"
+   },
+   {
+    "w": "content",
+    "ipa": "/ˈkɑːntent/",
+    "pron": "كونتِنت",
+    "pos": "noun",
+    "ar": "محتوى",
+    "ex": "The content of the course is very practical.",
+    "ex_ar": "محتوى الكورس عملي جدًا.",
+    "use": "content = المحتوى. contented = راضي (معنى تاني).",
+    "ex2": "They create content for social media.",
+    "ex2_ar": "بيعملوا محتوى للسوشيال ميديا.",
+    "rel": "material (مادة) · information (معلومات)"
+   },
+   {
+    "w": "file",
+    "ipa": "/faɪl/",
+    "pron": "فايل",
+    "pos": "noun / verb",
+    "ar": "ملف",
+    "ex": "Save the file before you close the program.",
+    "ex_ar": "احفظ الملف قبل ما تقفل البرنامج.",
+    "use": "file = ملف على الكمبيوتر أو مستند رسمي.",
+    "ex2": "I sent the file by email this morning.",
+    "ex2_ar": "بعتت الملف بالإيميل الصبح.",
+    "rel": "document (مستند) · folder (مجلد)"
+   },
+   {
+    "w": "function",
+    "ipa": "/ˈfʌŋkʃn/",
+    "pron": "فَنكشِن",
+    "pos": "noun / verb",
+    "ar": "وظيفة / يشتغل",
+    "ex": "This button has two functions.",
+    "ex_ar": "الزرار ده ليه وظيفتين.",
+    "use": "function = وظيفة أو الغرض. كفعل = يشتغل.",
+    "ex2": "The app does not function without the internet.",
+    "ex2_ar": "التطبيق مايشتغلش من غير إنترنت.",
+    "rel": "purpose (غرض) · work (يشتغل)"
+   },
+   {
+    "w": "scan",
+    "ipa": "/skæn/",
+    "pron": "سكان",
+    "pos": "verb / noun",
+    "ar": "يمسح ضوئيًا / يفحص",
+    "ex": "Can you scan the letter and send it to me?",
+    "ex_ar": "تقدر تمسح الجواب وتابعتهولي؟",
+    "use": "scan = يمسح ورقة بالماسح الضوئي أو يفحص بسرعة.",
+    "ex2": "I scanned the page into my phone.",
+    "ex2_ar": "مسحت الصفحة على تليفوني.",
+    "rel": "copy (ينسخ) · check (يفحص)"
+   },
+   {
+    "w": "software",
+    "ipa": "/ˈsɔːftwer/",
+    "pron": "سوفتوير",
+    "pos": "noun",
+    "ar": "برامج / سوفتوير",
+    "ex": "The software needs an update every month.",
+    "ex_ar": "السوفتوير محتاج تحديث كل شهر.",
+    "use": "software غير معدود: some software، مش softwares.",
+    "ex2": "They wrote the software in three months.",
+    "ex2_ar": "كتبوا السوفتوير في تلات شهور.",
+    "rel": "program (برنامج) · app (تطبيق)",
+    "ant": "hardware (هاردوير)"
+   },
+   {
+    "w": "technical",
+    "ipa": "/ˈteknɪkl/",
+    "pron": "تكنيكَل",
+    "pos": "adjective",
+    "ar": "تقني",
+    "ex": "We had a technical problem during the call.",
+    "ex_ar": "كان عندنا مشكلة تقنية في المكالمة.",
+    "use": "technical = متعلق بالتقنية أو التفاصيل الدقيقة.",
+    "ex2": "He explained the technical side in simple words.",
+    "ex2_ar": "شرح الجانب التقني بكلمات بسيطة.",
+    "rel": "practical (عملي) · detailed (مفصّل)"
+   },
+   {
+    "w": "technique",
+    "ipa": "/tekˈniːk/",
+    "pron": "تكنيك",
+    "pos": "noun",
+    "ar": "أسلوب / طريقة",
+    "ex": "This technique saves a lot of time.",
+    "ex_ar": "الأسلوب ده بيوفر وقت كتير.",
+    "use": "technique = طريقة محترفة لعمل حاجة. technology = التكنولوجيا.",
+    "ex2": "She learned a new technique for studying.",
+    "ex2_ar": "اتعلمت طريقة جديدة للمذاكرة.",
+    "rel": "method (طريقة) · way (وسيلة)"
+   },
+   {
+    "w": "version",
+    "ipa": "/ˈvɜːrʒn/",
+    "pron": "ڤيرجِن",
+    "pos": "noun",
+    "ar": "نسخة",
+    "ex": "The new version of the app is faster.",
+    "ex_ar": "النسخة الجديدة من التطبيق أسرع.",
+    "use": "version = نسخة من برنامج أو نص. the latest version = أحدث نسخة.",
+    "ex2": "Which version of the file did you send?",
+    "ex2_ar": "بعتت أنهي نسخة من الملف؟",
+    "rel": "copy (نسخة) · edition (إصدار)"
+   },
+   {
+    "w": "switch",
+    "ipa": "/swɪtʃ/",
+    "pron": "سويتش",
+    "pos": "verb / noun",
+    "ar": "يشغّل أو يغيّر / مفتاح",
+    "ex": "Switch off the computer before you leave.",
+    "ex_ar": "اقفل الكمبيوتر قبل ما تمشي.",
+    "use": "switch on/off = يشغّل أو يقفل. switch to = يتحول لـ.",
+    "ex2": "We switched to a cheaper internet package.",
+    "ex2_ar": "اتحولنا لباقة إنترنت أرخص.",
+    "rel": "change (يغيّر) · turn (يشغّل)"
+   },
+   {
+    "w": "communication",
+    "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+    "pron": "كَميونيكيشِن",
+    "pos": "noun",
+    "ar": "تواصل",
+    "ex": "Good communication saves hours of work.",
+    "ex_ar": "التواصل الحلو بيوفر ساعات شغل.",
+    "use": "communication = عملية التواصل. communications كمان = وسايل الاتصال.",
+    "ex2": "There was no communication between the teams.",
+    "ex2_ar": "ماكانش في تواصل بين الفرق.",
+    "rel": "contact (تواصل) · talk (كلام)"
+   },
+   {
+    "w": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pron": "سيجنَل",
+    "pos": "noun",
+    "ar": "إشارة / شبكة",
+    "ex": "There is no signal in the basement.",
+    "ex_ar": "مافيش شبكة في البدروم.",
+    "use": "signal = إشارة الموبايل أو إشارة بمعنى علامة.",
+    "ex2": "The signal was weak inside the building.",
+    "ex2_ar": "الشبكة كانت ضعيفة جوّه المبنى.",
+    "rel": "sign (علامة) · network (شبكة)"
+   },
+   {
+    "w": "studio",
+    "ipa": "/ˈstuːdioʊ/",
+    "pron": "ستوديو",
+    "pos": "noun",
+    "ar": "ستوديو",
+    "ex": "They recorded the song in a small studio.",
+    "ex_ar": "سجلوا الأغنية في ستوديو صغير.",
+    "use": "studio = مكان التسجيل أو التصوير أو شغل الفنان.",
+    "ex2": "The studio is on the third floor.",
+    "ex2_ar": "الستوديو في الدور التالت.",
+    "rel": "office (مكتب) · workshop (ورشة)"
+   },
+   {
+    "w": "tape",
+    "ipa": "/teɪp/",
+    "pron": "تيب",
+    "pos": "noun",
+    "ar": "شريط لاصق / شريط تسجيل",
+    "ex": "Use tape to fix the paper to the wall.",
+    "ex_ar": "استخدم شريط لاصق تثبت الورقة على الحيطة.",
+    "use": "tape = شريط لاصق أو شريط تسجيل قديم.",
+    "ex2": "The old interview is on tape.",
+    "ex2_ar": "المقابلة القديمة على شريط.",
+    "rel": "string (خيط) · recording (تسجيل)"
+   },
+   {
+    "w": "tube",
+    "ipa": "/tuːb/",
+    "pron": "تيوب",
+    "pos": "noun",
+    "ar": "أنبوب / تيوب",
+    "ex": "The internet cable runs inside a plastic tube.",
+    "ex_ar": "كابل الإنترنت ماشي جوّه أنبوب بلاستيك.",
+    "use": "tube = أنبوب أو ماسورة. في لندن the Tube = المترو.",
+    "ex2": "She bought a tube of toothpaste.",
+    "ex2_ar": "اشترت أنبوب معجون أسنان.",
+    "rel": "pipe (ماسورة) · cylinder (أسطوانة)"
+   }
+  ],
+  "grammar": {
+   "title": "Modals of obligation: must, have to, should",
+   "ar": "must وhave to بمعناهم الإلزام: You must log in / You have to log in. must أقوى وبيجي من المتكلم، وhave to من قاعدة أو نظام. النفي مختلف: mustn't = ممنوع، don't have to = مش لازم. should = نصيحة: You should back up your files. be allowed to = مسموح ليك.",
+   "examples": [
+    [
+     "You must back up your files every week.",
+     "لازم تعمل نسخة احتياطية لملفاتك كل أسبوع."
+    ],
+    [
+     "We have to change our password every month.",
+     "إحنا مضطرين نغير الباسورد كل شهر."
+    ],
+    [
+     "You mustn't share your password with anyone.",
+     "ممنوع تشارك الباسورد مع أي حد."
+    ],
+    [
+     "You don't have to come early.",
+     "مش لازم تيجي بدري."
+    ],
+    [
+     "You should log out when you finish.",
+     "الأحسن تسجل الخروج لما تخلص."
+    ],
+    [
+     "Students are not allowed to use phones in the exam.",
+     "الطلبة مش مسموح لهم يستخدموا الموبايل في الامتحان."
+    ]
+   ],
+   "mistakes": [
+    [
+     "You must to log in.",
+     "You must log in.",
+     "بعد must الفعل مصدر من غير to."
+    ],
+    [
+     "You don't must share it.",
+     "You mustn't share it.",
+     "النفي الصح: mustn't أو don't have to."
+    ],
+    [
+     "You should to back up the file.",
+     "You should back up the file.",
+     "بعد should الفعل مصدر من غير to."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Can you help me? I cannot log in to my account.",
+    "ar": "تقدر تساعدني؟ مش قادر أسجل الدخول لحسابي."
+   },
+   {
+    "spk": "B",
+    "text": "Did you change your password recently?",
+    "ar": "غيرت الباسورد قريب؟"
+   },
+   {
+    "spk": "A",
+    "text": "Yes, last week. Now there is no signal either.",
+    "ar": "أيوه، الأسبوع اللي فات. ودلوقتي مافيش شبكة كمان."
+   },
+   {
+    "spk": "B",
+    "text": "You should switch the phone off and on again.",
+    "ar": "الأحسن تقفل التليفون وتشغله تاني."
+   },
+   {
+    "spk": "A",
+    "text": "I did. The screen stays black.",
+    "ar": "عملت كده. الشاشة بتفضل سودا."
+   },
+   {
+    "spk": "B",
+    "text": "Then it is a technical problem, not your password.",
+    "ar": "يبقى دي مشكلة تقنية، مش الباسورد."
+   },
+   {
+    "spk": "A",
+    "text": "Do I have to go to the shop?",
+    "ar": "لازم أروح المحل؟"
+   },
+   {
+    "spk": "B",
+    "text": "No, you don't have to. Contact support and attach a photo of the screen.",
+    "ar": "لأ، مش لازم. كلم الدعم وارفق صورة للشاشة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "You ___ share your password with anyone.",
+    "options": [
+     "mustn't",
+     "don't have to",
+     "shouldn't to",
+     "not must"
+    ],
+    "answer": 0,
+    "why": "mustn't = ممنوع."
+   },
+   {
+    "type": "mcq",
+    "q": "You ___ come early; the lesson starts at nine.",
+    "options": [
+     "don't have to",
+     "mustn't",
+     "must not",
+     "shouldn't"
+    ],
+    "answer": 0,
+    "why": "مش لازم = don't have to."
+   },
+   {
+    "type": "mcq",
+    "q": "You ___ log out when you finish.",
+    "options": [
+     "should",
+     "should to",
+     "must to",
+     "ought"
+    ],
+    "answer": 0,
+    "why": "should + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"to make a copy of your files for safety\"?",
+    "options": [
+     "back up",
+     "sign up",
+     "log in",
+     "switch off"
+    ],
+    "answer": 0,
+    "why": "back up = نسخة احتياطية."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"scan\" mean?",
+    "options": [
+     "تقني",
+     "يمسح ضوئيًا / يفحص",
+     "شريط لاصق / شريط تسجيل",
+     "يسجل في خدمة"
+    ],
+    "answer": 1,
+    "why": "scan = يمسح ضوئيًا / يفحص"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"contact\" mean?",
+    "options": [
+     "تواصل / يتواصل",
+     "يشغّل أو يغيّر / مفتاح",
+     "وصول / يدخل على",
+     "إشارة / شبكة"
+    ],
+    "answer": 0,
+    "why": "contact = تواصل / يتواصل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"access\" mean?",
+    "options": [
+     "شريط لاصق / شريط تسجيل",
+     "يسجل في خدمة",
+     "ملف",
+     "وصول / يدخل على"
+    ],
+    "answer": 3,
+    "why": "access = وصول / يدخل على"
+   },
+   {
+    "type": "fill",
+    "q": "___ up your photos every month.",
+    "answers": [
+     "Back"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: Back"
+   },
+   {
+    "type": "fill",
+    "q": "I ___ up for an online English course.",
+    "answers": [
+     "signed"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: signed"
+   },
+   {
+    "type": "fill",
+    "q": "I lost ___ to my email for two days.",
+    "answers": [
+     "access"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: access"
+   },
+   {
+    "type": "fill",
+    "q": "Please ___ the file to your message.",
+    "answers": [
+     "attach"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: attach"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which word means \"a copy of a program at a certain time\"?",
+    "options": [
+     "version",
+     "signal",
+     "channel",
+     "tube"
+    ],
+    "answer": 0,
+    "why": "version = نسخة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"sign up\" mean?",
+    "options": [
+     "يسجل في خدمة",
+     "وصول / يدخل على",
+     "يعمل نسخة احتياطية",
+     "أنبوب / تيوب"
+    ],
+    "answer": 0,
+    "why": "sign up = يسجل في خدمة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"tube\" mean?",
+    "options": [
+     "أسلوب / طريقة",
+     "تقني",
+     "يشغّل أو يغيّر / مفتاح",
+     "أنبوب / تيوب"
+    ],
+    "answer": 3,
+    "why": "tube = أنبوب / تيوب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"function\" mean?",
+    "options": [
+     "وظيفة / يشتغل",
+     "يسجل في خدمة",
+     "إشارة / شبكة",
+     "تواصل / يتواصل"
+    ],
+    "answer": 0,
+    "why": "function = وظيفة / يشتغل"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"studio\" mean?",
+    "options": [
+     "يسجل في خدمة",
+     "يعمل نسخة احتياطية",
+     "يشغّل أو يغيّر / مفتاح",
+     "ستوديو"
+    ],
+    "answer": 3,
+    "why": "studio = ستوديو"
+   }
+  ],
+  "rev": 2026120134
+ },
+ {
+  "id": "en-b1-u7-l2",
+  "lang": "en",
+  "level": "B1",
+  "unit": 7,
+  "unit_title": "Technology and communication",
+  "order": 2,
+  "title": "Media and stories: gerunds and infinitives",
+  "goal": "Talk about films, news and books, and use the right verb form after enjoy, want, decide and prepositions.",
+  "explain_ar": "الدرس ده بيعلمك تتكلم عن الإعلام والقصص، وتستخدم الفعل الصح بعد الأفعال: enjoy watching، want to watch، good at drawing. وكلمات الإعلام والأدب: announce (يعلن)، editor (محرر)، episode (حلقة)، documentary (وثائقي)، viewer (مشاهد)، press (صحافة)، campaign (حملة)، commercial (إعلان)، release (يطلق)، photographer (مصور)، photography (تصوير)، script (سيناريو)، narrative (سرد)، plot (حبكة)، poem (قصيدة)، poet (شاعر)، poetry (شعر)، literature (أدب)، journal (مجلة علمية)، quote (يقتبس).",
+  "vocab": [
+   {
+    "w": "announce",
+    "ipa": "/əˈnaʊns/",
+    "pron": "أَناونس",
+    "pos": "verb",
+    "ar": "يعلن",
+    "ex": "They announced the results on Monday.",
+    "ex_ar": "أعلنوا النتايج يوم الاثنين.",
+    "use": "announce = يعلن خبر رسمي. announcement الاسم.",
+    "ex2": "The company announced a new phone.",
+    "ex2_ar": "الشركة أعلنت عن تليفون جديد.",
+    "rel": "declare (يعلن) · report (يبلغ)",
+    "ant": "hide (يخبي)"
+   },
+   {
+    "w": "editor",
+    "ipa": "/ˈedɪtər/",
+    "pron": "إديتَر",
+    "pos": "noun",
+    "ar": "محرر",
+    "ex": "The editor read my article and changed the title.",
+    "ex_ar": "المحرر قرأ مقالي وغيّر العنوان.",
+    "use": "editor = محرر في جريدة أو موقع، أو محرر برنامج.",
+    "ex2": "She works as an editor for a small magazine.",
+    "ex2_ar": "هي بتشتغل محررة في مجلة صغيرة.",
+    "rel": "writer (كاتب) · publisher (ناشر)"
+   },
+   {
+    "w": "episode",
+    "ipa": "/ˈepɪsoʊd/",
+    "pron": "إبِسود",
+    "pos": "noun",
+    "ar": "حلقة",
+    "ex": "The last episode was the best one.",
+    "ex_ar": "آخر حلقة كانت الأحلى.",
+    "use": "episode = حلقة من مسلسل أو بودكاست.",
+    "ex2": "We watched two episodes in one evening.",
+    "ex2_ar": "اتفرجنا على حلقتين في ليلة واحدة.",
+    "rel": "part (جزء) · chapter (فصل)"
+   },
+   {
+    "w": "documentary",
+    "ipa": "/ˌdɑːkjuˈmentri/",
+    "pron": "دوكيومِنتري",
+    "pos": "noun",
+    "ar": "فيلم وثائقي",
+    "ex": "I watched a documentary about the Nile.",
+    "ex_ar": "اتفرجت على فيلم وثائقي عن النيل.",
+    "use": "documentary = فيلم حقيقي عن موضوع واقعي.",
+    "ex2": "They are making a documentary about the old port.",
+    "ex2_ar": "بيعملوا فيلم وثائقي عن المينا القديمة.",
+    "rel": "film (فيلم) · report (تقرير)"
+   },
+   {
+    "w": "viewer",
+    "ipa": "/ˈvjuːər/",
+    "pron": "ڤيوَر",
+    "pos": "noun",
+    "ar": "مشاهد",
+    "ex": "Millions of viewers watched the match.",
+    "ex_ar": "ملايين المشاهدين اتفرجوا على الماتش.",
+    "use": "viewer = مشاهد تلفزيون. listener = مستمع راديو.",
+    "ex2": "The show lost half of its viewers.",
+    "ex2_ar": "البرنامج خسر نص مشاهديه.",
+    "rel": "audience (جمهور) · watcher (مشاهد)"
+   },
+   {
+    "w": "press",
+    "ipa": "/pres/",
+    "pron": "بريس",
+    "pos": "noun / verb",
+    "ar": "صحافة / يضغط",
+    "ex": "The story was all over the press.",
+    "ex_ar": "القصة كانت في كل الصحافة.",
+    "use": "the press = الصحافة. press a button = يضغط زرار.",
+    "ex2": "Press the button twice to confirm.",
+    "ex2_ar": "اضغط الزرار مرتين للتأكيد.",
+    "rel": "media (إعلام) · push (يضغط)"
+   },
+   {
+    "w": "campaign",
+    "ipa": "/kæmˈpeɪn/",
+    "pron": "كامبين",
+    "pos": "noun",
+    "ar": "حملة",
+    "ex": "They started a campaign to save the old cinema.",
+    "ex_ar": "بدأوا حملة لإنقاذ السينما القديمة.",
+    "use": "campaign = حملة إعلانية أو اجتماعية أو انتخابية.",
+    "ex2": "The campaign reached thousands of people.",
+    "ex2_ar": "الحملة وصلت لآلاف الناس.",
+    "rel": "movement (حركة) · drive (حملة)"
+   },
+   {
+    "w": "commercial",
+    "ipa": "/kəˈmɜːrʃl/",
+    "pron": "كَمِرشَل",
+    "pos": "noun / adjective",
+    "ar": "إعلان تجاري / تجاري",
+    "ex": "There are too many commercials on this channel.",
+    "ex_ar": "في إعلانات كتير أوي على القناة دي.",
+    "use": "commercial = إعلان في التلفزيون أو الراديو. كصفة = تجاري.",
+    "ex2": "The film was interrupted by a commercial.",
+    "ex2_ar": "الفيلم اتقطع بإعلان.",
+    "rel": "advertisement (إعلان) · ad (إعلان)"
+   },
+   {
+    "w": "release",
+    "ipa": "/rɪˈliːs/",
+    "pron": "رِليس",
+    "pos": "verb / noun",
+    "ar": "يطلق / إصدار",
+    "ex": "They released the new album on Friday.",
+    "ex_ar": "أطلقوا الألبوم الجديد يوم الجمعة.",
+    "use": "release = يطرح فيلم أو ألبوم أو برنامج. release date = تاريخ الإصدار.",
+    "ex2": "The game was released last month.",
+    "ex2_ar": "اللعبة اتنزلت الشهر اللي فات.",
+    "rel": "publish (ينشر) · launch (يطلق)",
+    "ant": "withdraw (يسحب)"
+   },
+   {
+    "w": "photographer",
+    "ipa": "/fəˈtɑːɡrəfər/",
+    "pron": "فَتُجرَفَر",
+    "pos": "noun",
+    "ar": "مصور",
+    "ex": "A photographer took pictures at the wedding.",
+    "ex_ar": "مصور صوّر في الفرح.",
+    "use": "photographer = اللي بيصوّر. photography = فن التصوير.",
+    "ex2": "She is a photographer for a news website.",
+    "ex2_ar": "هي مصورة في موقع أخبار.",
+    "rel": "camera (كاميرا) · photography (تصوير)"
+   },
+   {
+    "w": "photography",
+    "ipa": "/fəˈtɑːɡrəfi/",
+    "pron": "فَتُجرَفي",
+    "pos": "noun",
+    "ar": "تصوير",
+    "ex": "Photography is his favourite hobby.",
+    "ex_ar": "التصوير هوايته المفضلة.",
+    "use": "photography غير معدودة. photograph = صورة.",
+    "ex2": "She studied photography in Cairo.",
+    "ex2_ar": "درست التصوير في القاهرة.",
+    "rel": "photo (صورة) · photographer (مصور)"
+   },
+   {
+    "w": "script",
+    "ipa": "/skrɪpt/",
+    "pron": "سكريبت",
+    "pos": "noun",
+    "ar": "نص / سيناريو",
+    "ex": "The script of the film was written in a week.",
+    "ex_ar": "سيناريو الفيلم اتكتب في أسبوع.",
+    "use": "script = نص فيلم أو مسرحية، أو نص مكتوب.",
+    "ex2": "The actors read the script twice.",
+    "ex2_ar": "الممثلين قرأوا السيناريو مرتين.",
+    "rel": "text (نص) · screenplay (سيناريو)"
+   },
+   {
+    "w": "narrative",
+    "ipa": "/ˈnærətɪv/",
+    "pron": "نارَتِڤ",
+    "pos": "noun",
+    "ar": "سرد / حكاية",
+    "ex": "The narrative of the documentary is very clear.",
+    "ex_ar": "سرد الفيلم الوثائقي واضح جدًا.",
+    "use": "narrative = طريقة سرد الحكاية. narrate = يحكي.",
+    "ex2": "Every photo tells a small narrative.",
+    "ex2_ar": "كل صورة بتحكي حكاية صغيرة.",
+    "rel": "story (قصة) · account (سرد)"
+   },
+   {
+    "w": "plot",
+    "ipa": "/plɑːt/",
+    "pron": "بلوت",
+    "pos": "noun",
+    "ar": "حبكة / أحداث القصة",
+    "ex": "The plot of the series is easy to follow.",
+    "ex_ar": "حبكة المسلسل سهلة المتابعة.",
+    "use": "plot = أحداث القصة الرئيسية. كفعل = يدبر مخطط.",
+    "ex2": "The film has a simple plot but good acting.",
+    "ex2_ar": "الفيلم حبكته بسيطة بس التمثيل حلو.",
+    "rel": "story (قصة) · narrative (سرد)"
+   },
+   {
+    "w": "poem",
+    "ipa": "/ˈpoʊəm/",
+    "pron": "بووِم",
+    "pos": "noun",
+    "ar": "قصيدة",
+    "ex": "He wrote a poem about the sea.",
+    "ex_ar": "كتب قصيدة عن البحر.",
+    "use": "poem = قصيدة واحدة. poetry = الشعر كفن.",
+    "ex2": "She read the poem aloud.",
+    "ex2_ar": "قرأت القصيدة بصوت عالي.",
+    "rel": "poetry (شعر) · song (أغنية)"
+   },
+   {
+    "w": "poet",
+    "ipa": "/ˈpoʊət/",
+    "pron": "بووِت",
+    "pos": "noun",
+    "ar": "شاعر",
+    "ex": "The poet lived in this house for years.",
+    "ex_ar": "الشاعر عاش في البيت ده سنين.",
+    "use": "poet = الشاعر. poetry = الشعر.",
+    "ex2": "Naguib Mahfouz was a writer, not a poet.",
+    "ex2_ar": "نجيب محفوظ كان كاتب، مش شاعر.",
+    "rel": "writer (كاتب) · poetry (شعر)"
+   },
+   {
+    "w": "poetry",
+    "ipa": "/ˈpoʊətri/",
+    "pron": "بووِتري",
+    "pos": "noun",
+    "ar": "شعر",
+    "ex": "Arabic poetry is famous around the world.",
+    "ex_ar": "الشعر العربي مشهور حول العالم.",
+    "use": "poetry غير معدودة. poem = القصيدة الواحدة.",
+    "ex2": "She reads poetry before she sleeps.",
+    "ex2_ar": "بتقرأ شعر قبل ما تنام.",
+    "rel": "poem (قصيدة) · literature (أدب)"
+   },
+   {
+    "w": "literature",
+    "ipa": "/ˈlɪtrətʃər/",
+    "pron": "ليترَتشَر",
+    "pos": "noun",
+    "ar": "أدب",
+    "ex": "He studies English literature at university.",
+    "ex_ar": "بيدرس الأدب الإنجليزي في الجامعة.",
+    "use": "literature = الأدب المكتوب. literature review = مراجعة أبحاث.",
+    "ex2": "This book is a classic of modern literature.",
+    "ex2_ar": "الكتاب ده كلاسيكي من الأدب الحديث.",
+    "rel": "writing (كتابة) · poetry (شعر)"
+   },
+   {
+    "w": "journal",
+    "ipa": "/ˈdʒɜːrnl/",
+    "pron": "جِرنَل",
+    "pos": "noun",
+    "ar": "مجلة علمية / يوميات",
+    "ex": "Her research appeared in a medical journal.",
+    "ex_ar": "بحثها اتنشر في مجلة طبية.",
+    "use": "journal = مجلة علمية أو دفتر يوميات. journalist = صحفي.",
+    "ex2": "He keeps a journal of his trips.",
+    "ex2_ar": "بيحتفظ بدفتر يوميات لرحلاته.",
+    "rel": "magazine (مجلة) · diary (يوميات)"
+   },
+   {
+    "w": "quote",
+    "ipa": "/kwoʊt/",
+    "pron": "كووت",
+    "pos": "verb / noun",
+    "ar": "يقتبس / اقتباس",
+    "ex": "She quoted a line from the poem.",
+    "ex_ar": "اقتبست سطر من القصيدة.",
+    "use": "quote = يقتبس كلام حد بالحرف. quotation = الاقتباس.",
+    "ex2": "The article quotes three teachers.",
+    "ex2_ar": "المقال بيقتبس كلام تلات مدرسين.",
+    "rel": "cite (ينقل) · repeat (يكرر)"
+   }
+  ],
+  "grammar": {
+   "title": "Gerunds and infinitives: enjoy doing, want to do",
+   "ar": "بعض الأفعال بيتبعها الفعل + ing (gerund): enjoy, finish, avoid, mind, suggest, keep. وبعضها بيتبعها to + مصدر: want, need, decide, hope, plan, try, learn. وفيه أفعال بتاخد الاتنين بمعنى مختلف: stop doing (يبطّل) / stop to do (يقف عشان يعمل)، remember doing (يفتكر إنه عمل) / remember to do (يفتكر إنه لازم يعمل). وبعد حروف الجر دايمًا ing: good at drawing.",
+   "examples": [
+    [
+     "I enjoy watching documentaries.",
+     "أنا بستمتع بمشاهدة الأفلام الوثائقية."
+    ],
+    [
+     "She wants to publish her first novel.",
+     "هي عايزة تنشر أول رواية ليها."
+    ],
+    [
+     "He finished writing the script at midnight.",
+     "خلص كتابة السيناريو نص الليل."
+    ],
+    [
+     "They decided to start a campaign.",
+     "قرروا يبدأوا حملة."
+    ],
+    [
+     "I am good at taking photos.",
+     "أنا شاطر في التصوير."
+    ],
+    [
+     "She stopped reading and turned off the radio.",
+     "بطّلت القراية وقفلت الراديو."
+    ]
+   ],
+   "mistakes": [
+    [
+     "I enjoy to watch films.",
+     "I enjoy watching films.",
+     "enjoy + ing."
+    ],
+    [
+     "She wants publishing her book.",
+     "She wants to publish her book.",
+     "want + to + مصدر."
+    ],
+    [
+     "I am good at take photos.",
+     "I am good at taking photos.",
+     "بعد حرف الجر بنستخدم ing."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "What are you watching these days?",
+    "ar": "بتتفرج على إيه الأيام دي؟"
+   },
+   {
+    "spk": "B",
+    "text": "A documentary about photography. I enjoy learning from it.",
+    "ar": "فيلم وثائقي عن التصوير. بستمتع إني أتعلم منه."
+   },
+   {
+    "spk": "A",
+    "text": "Is the plot interesting?",
+    "ar": "الحبكة مثيرة؟"
+   },
+   {
+    "spk": "B",
+    "text": "It is not a story, so there is no plot. The narrative follows one photographer.",
+    "ar": "مش قصة، فمافيش حبكة. السرد بيتبع مصور واحد."
+   },
+   {
+    "spk": "A",
+    "text": "Did you read about it in the press?",
+    "ar": "قريت عنه في الصحافة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, an editor wrote a long article and quoted the director.",
+    "ar": "أيوه، محرر كتب مقال طويل واقتبس كلام المخرج."
+   },
+   {
+    "spk": "A",
+    "text": "I prefer poetry, but I want to watch it too.",
+    "ar": "أنا بفضّل الشعر، بس عايز أتفرج عليه كمان."
+   },
+   {
+    "spk": "B",
+    "text": "Then let us watch the first episode tonight and keep the volume low after ten.",
+    "ar": "يبقى نتفرج على أول حلقة الليلة ونخلي الصوت واطي بعد العشرة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I enjoy ___ documentaries.",
+    "options": [
+     "watching",
+     "to watch",
+     "watch",
+     "watched"
+    ],
+    "answer": 0,
+    "why": "enjoy + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "She wants ___ her first book.",
+    "options": [
+     "to publish",
+     "publishing",
+     "publish",
+     "published"
+    ],
+    "answer": 0,
+    "why": "want + to + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "He is good at ___ photos.",
+    "options": [
+     "taking",
+     "take",
+     "to take",
+     "took"
+    ],
+    "answer": 0,
+    "why": "بعد حرف الجر ing."
+   },
+   {
+    "type": "mcq",
+    "q": "They decided ___ a campaign.",
+    "options": [
+     "to start",
+     "starting",
+     "start",
+     "started"
+    ],
+    "answer": 0,
+    "why": "decide + to + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"narrative\" mean?",
+    "options": [
+     "سرد / حكاية",
+     "إعلان تجاري / تجاري",
+     "يقتبس / اقتباس",
+     "حبكة / أحداث القصة"
+    ],
+    "answer": 0,
+    "why": "narrative = سرد / حكاية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"viewer\" mean?",
+    "options": [
+     "صحافة / يضغط",
+     "مصور",
+     "مشاهد",
+     "مجلة علمية / يوميات"
+    ],
+    "answer": 2,
+    "why": "viewer = مشاهد"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"release\" mean?",
+    "options": [
+     "تصوير",
+     "حملة",
+     "يطلق / إصدار",
+     "نص / سيناريو"
+    ],
+    "answer": 2,
+    "why": "release = يطلق / إصدار"
+   },
+   {
+    "type": "fill",
+    "q": "They ___ the results on Monday.",
+    "answers": [
+     "announced"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: announced"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ read my article and changed the title.",
+    "answers": [
+     "editor"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: editor"
+   },
+   {
+    "type": "fill",
+    "q": "The last ___ was the best one.",
+    "answers": [
+     "episode"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: episode"
+   },
+   {
+    "type": "fill",
+    "q": "I watched a ___ about the Nile.",
+    "answers": [
+     "documentary"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: documentary"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which word means \"the main events of a story\"?",
+    "options": [
+     "plot",
+     "editor",
+     "viewer",
+     "script"
+    ],
+    "answer": 0,
+    "why": "plot = حبكة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"plot\" mean?",
+    "options": [
+     "أدب",
+     "حبكة / أحداث القصة",
+     "محرر",
+     "حملة"
+    ],
+    "answer": 1,
+    "why": "plot = حبكة / أحداث القصة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"documentary\" mean?",
+    "options": [
+     "تصوير",
+     "نص / سيناريو",
+     "حلقة",
+     "فيلم وثائقي"
+    ],
+    "answer": 3,
+    "why": "documentary = فيلم وثائقي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"campaign\" mean?",
+    "options": [
+     "فيلم وثائقي",
+     "يقتبس / اقتباس",
+     "يطلق / إصدار",
+     "حملة"
+    ],
+    "answer": 3,
+    "why": "campaign = حملة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"poet\" mean?",
+    "options": [
+     "تصوير",
+     "شاعر",
+     "قصيدة",
+     "حملة"
+    ],
+    "answer": 1,
+    "why": "poet = شاعر"
+   }
+  ],
+  "rev": 2026120134
+ },
+ {
+  "id": "en-b1-u7-l3",
+  "lang": "en",
+  "level": "B1",
+  "unit": 7,
+  "unit_title": "Technology and communication",
+  "order": 3,
+  "title": "How it works: relative clauses and describing technology",
+  "goal": "Join ideas with who, which, that and where, and describe how technology works or fails.",
+  "explain_ar": "الدرس ده بيعلمك توصف الأجهزة والمشاكل بجمل وصفية: the app that I use، the studio where they record، unless you confirm. وكلمات الوصف التقني: complex (معقد)، basic (أساسي)، effective (فعّال)، effectively (بفعالية)، fixed (ثابت)، flow (تدفق)، indicate (يدل على)، label (بطاقة)، limit (حد)، proper (مناسب)، properly (بشكل صحيح)، simply (ببساطة)، solid (متين)، suitable (مناسب)، typically (عادة)، unable (غير قادر)، unnecessary (غير ضروري)، unlikely (غير محتمل)، unless (إلا إذا)، whatever (أي حاجة).",
+  "vocab": [
+   {
+    "w": "complex",
+    "ipa": "/kəmˈpleks/",
+    "pron": "كَمبليكس",
+    "pos": "adjective",
+    "ar": "معقّد",
+    "ex": "The instructions were too complex for me.",
+    "ex_ar": "التعليمات كانت معقدة أكتر من قدرتي.",
+    "use": "complex = فيه أجزاء كتير ومش بسيط. عكسها simple.",
+    "ex2": "A phone is a complex machine.",
+    "ex2_ar": "التليفون جهاز معقد.",
+    "rel": "complicated (معقد) · difficult (صعب)",
+    "ant": "simple (بسيط)"
+   },
+   {
+    "w": "basic",
+    "ipa": "/ˈbeɪsɪk/",
+    "pron": "بيزِك",
+    "pos": "adjective",
+    "ar": "أساسي",
+    "ex": "You only need a basic phone for calls.",
+    "ex_ar": "محتاج تليفون أساسي بس للمكالمات.",
+    "use": "basic = أساسي أو بسيط. basics = الأساسيات.",
+    "ex2": "The basic package costs ten dollars.",
+    "ex2_ar": "الباقة الأساسية بعشرة دولار.",
+    "rel": "simple (بسيط) · essential (أساسي)",
+    "ant": "advanced (متقدم)"
+   },
+   {
+    "w": "effective",
+    "ipa": "/ɪˈfektɪv/",
+    "pron": "إفِكتِڤ",
+    "pos": "adjective",
+    "ar": "فعّال",
+    "ex": "This method is very effective for learning words.",
+    "ex_ar": "الطريقة دي فعالة جدًا لتعلم الكلمات.",
+    "use": "effective = بيحقق نتيجة. effect الاسم، effectively الظرف.",
+    "ex2": "The app is effective because it is simple.",
+    "ex2_ar": "التطبيق فعّال لأنه بسيط.",
+    "rel": "useful (مفيد) · successful (ناجح)",
+    "ant": "useless (بلا فايدة)"
+   },
+   {
+    "w": "effectively",
+    "ipa": "/ɪˈfektɪvli/",
+    "pron": "إفِكتِڤلي",
+    "pos": "adverb",
+    "ar": "بفعالية",
+    "ex": "She uses her time effectively.",
+    "ex_ar": "هي بتستخدم وقتها بفعالية.",
+    "use": "effectively = بشكل فعّال. كمان = عمليًا.",
+    "ex2": "We worked effectively and finished early.",
+    "ex2_ar": "اشتغلنا بفعالية وخلصنا بدري.",
+    "rel": "well (كويس) · efficiently (بكفاءة)"
+   },
+   {
+    "w": "fixed",
+    "ipa": "/fɪkst/",
+    "pron": "فيكست",
+    "pos": "adjective",
+    "ar": "ثابت / مُصلَّح",
+    "ex": "The price is fixed, so you cannot change it.",
+    "ex_ar": "السعر ثابت، فمش ممكن تغيره.",
+    "use": "fixed = ثابت أو تم إصلاحه. fix الفعل.",
+    "ex2": "They fixed the broken screen in an hour.",
+    "ex2_ar": "صلّحوا الشاشة المكسورة في ساعة.",
+    "rel": "repaired (مُصلَّح) · set (ثابت)",
+    "ant": "changeable (قابل للتغيير)"
+   },
+   {
+    "w": "flow",
+    "ipa": "/floʊ/",
+    "pron": "فلو",
+    "pos": "noun / verb",
+    "ar": "تدفق / يسير بسلاسة",
+    "ex": "The flow of information was slow.",
+    "ex_ar": "تدفق المعلومات كان بطيء.",
+    "use": "flow = تدفق ماء أو معلومات. كفعل = يجري.",
+    "ex2": "The lesson has a good flow from easy to hard.",
+    "ex2_ar": "الدرس فيه تسلسل حلو من السهل للصعب.",
+    "rel": "movement (حركة) · run (يجري)"
+   },
+   {
+    "w": "indicate",
+    "ipa": "/ˈɪndɪkeɪt/",
+    "pron": "إنديكيت",
+    "pos": "verb",
+    "ar": "يدل على / يوضح",
+    "ex": "The red light indicates a problem.",
+    "ex_ar": "النور الأحمر بيدل على مشكلة.",
+    "use": "indicate = يدل أو يوضح. indication الاسم.",
+    "ex2": "The numbers indicate how many people joined.",
+    "ex2_ar": "الأرقام بتوضح كام واحد انضم.",
+    "rel": "show (يوضح) · suggest (يشير)"
+   },
+   {
+    "w": "label",
+    "ipa": "/ˈleɪbl/",
+    "pron": "ليبَل",
+    "pos": "noun / verb",
+    "ar": "بطاقة تعريف / يلصق بطاقة",
+    "ex": "Read the label before you use the software.",
+    "ex_ar": "اقرا البطاقة قبل ما تستخدم السوفتوير.",
+    "use": "label = بطاقة على منتج أو ملف. كفعل = يكتب عليها.",
+    "ex2": "Label the files so you can find them.",
+    "ex2_ar": "سمّي الملفات عشان تلاقيها بسهولة.",
+    "rel": "tag (بطاقة) · name (اسم)"
+   },
+   {
+    "w": "limit",
+    "ipa": "/ˈlɪmɪt/",
+    "pron": "ليمِت",
+    "pos": "noun / verb",
+    "ar": "حد / يحدد",
+    "ex": "There is a limit on the file size.",
+    "ex_ar": "في حد لحجم الملف.",
+    "use": "limit = حد أقصى. limited = محدود.",
+    "ex2": "The app limits the number of photos.",
+    "ex2_ar": "التطبيق بيحدد عدد الصور.",
+    "rel": "maximum (أقصى) · restrict (يقيّد)"
+   },
+   {
+    "w": "proper",
+    "ipa": "/ˈprɑːpər/",
+    "pron": "بروبَر",
+    "pos": "adjective",
+    "ar": "مناسب / صح",
+    "ex": "You need a proper cable for this phone.",
+    "ex_ar": "محتاج كابل مناسب للتليفون ده.",
+    "use": "proper = مناسب أو صح. properly الظرف.",
+    "ex2": "This is not the proper way to do it.",
+    "ex2_ar": "دي مش الطريقة الصح لعمل كده.",
+    "rel": "right (صح) · suitable (مناسب)",
+    "ant": "wrong (غلط)"
+   },
+   {
+    "w": "properly",
+    "ipa": "/ˈprɑːpərli/",
+    "pron": "بروبَرلي",
+    "pos": "adverb",
+    "ar": "بشكل صحيح",
+    "ex": "The app does not work properly on my phone.",
+    "ex_ar": "التطبيق مايشتغلش صح على تليفوني.",
+    "use": "properly = بشكل صحيح أو كامل.",
+    "ex2": "Please read the instructions properly.",
+    "ex2_ar": "اقرا التعليمات كويس لو سمحت.",
+    "rel": "correctly (بشكل صحيح) · well (كويس)",
+    "ant": "badly (وحش)"
+   },
+   {
+    "w": "simply",
+    "ipa": "/ˈsɪmpli",
+    "pron": "سيمبلي",
+    "pos": "adverb",
+    "ar": "ببساطة",
+    "ex": "Simply press the green button.",
+    "ex_ar": "ببساطة اضغط الزرار الأخضر.",
+    "use": "simply = ببساطة أو لمجرد السبب. simple الصفة.",
+    "ex2": "I simply do not have time today.",
+    "ex2_ar": "أنا ببساطة ماعنديش وقت النهاردة.",
+    "rel": "just (مجرد) · easily (بسهولة)"
+   },
+   {
+    "w": "solid",
+    "ipa": "/ˈsɑːlɪd/",
+    "pron": "سولِد",
+    "pos": "adjective",
+    "ar": "صلب / متين",
+    "ex": "The phone case is solid and cheap.",
+    "ex_ar": "جراب التليفون متين ورخيص.",
+    "use": "solid = صلب أو متين. كمان = رأي قوي.",
+    "ex2": "We need solid proof, not guesses.",
+    "ex2_ar": "محتاجين دليل قوي، مش تخمين.",
+    "rel": "strong (قوي) · hard (صلب)",
+    "ant": "soft (طري)"
+   },
+   {
+    "w": "suitable",
+    "ipa": "/ˈsuːtəbl/",
+    "pron": "سوتَبَل",
+    "pos": "adjective",
+    "ar": "مناسب",
+    "ex": "This phone is suitable for older people.",
+    "ex_ar": "التليفون ده مناسب لكبار السن.",
+    "use": "suitable for a person or purpose. عكسها unsuitable.",
+    "ex2": "The room is suitable for a small class.",
+    "ex2_ar": "الأوضة مناسبة لفصل صغير.",
+    "rel": "right (مناسب) · proper (مناسب)",
+    "ant": "unsuitable (غير مناسب)"
+   },
+   {
+    "w": "typically",
+    "ipa": "/ˈtɪpɪkli/",
+    "pron": "تيبِكلي",
+    "pos": "adverb",
+    "ar": "عادة / عادةً",
+    "ex": "A lesson typically takes thirty minutes.",
+    "ex_ar": "الدرس عادة بياخد تلاتين دقيقة.",
+    "use": "typically = عادةً أو بشكل معتاد. typical الصفة.",
+    "ex2": "Students typically study at night here.",
+    "ex2_ar": "الطلبة هنا عادةً بيدرسوا بالليل.",
+    "rel": "usually (عادة) · normally (طبيعي)",
+    "ant": "rarely (نادرًا)"
+   },
+   {
+    "w": "unable",
+    "ipa": "/ʌnˈeɪbl/",
+    "pron": "أنيبَل",
+    "pos": "adjective",
+    "ar": "غير قادر",
+    "ex": "I was unable to open the file.",
+    "ex_ar": "مكنتش قادر أفتح الملف.",
+    "use": "be unable to do = مش قادر. عكسها able to.",
+    "ex2": "She was unable to log in for two days.",
+    "ex2_ar": "مكنتش قادرة تسجل الدخول يومين.",
+    "rel": "not able (مش قادر) · incapable (غير قادر)",
+    "ant": "able (قادر)"
+   },
+   {
+    "w": "unnecessary",
+    "ipa": "/ʌnˈnesəseri/",
+    "pron": "أننيسَسيري",
+    "pos": "adjective",
+    "ar": "غير ضروري",
+    "ex": "That update was unnecessary.",
+    "ex_ar": "التحديث ده كان غير ضروري.",
+    "use": "unnecessary = مش محتاج. عكسها necessary.",
+    "ex2": "Do not buy unnecessary apps.",
+    "ex2_ar": "ماتشتريش تطبيقات غير ضرورية.",
+    "rel": "needless (بلا داعي) · extra (زيادة)",
+    "ant": "necessary (ضروري)"
+   },
+   {
+    "w": "unlikely",
+    "ipa": "/ʌnˈlaɪkli/",
+    "pron": "أنلايكلي",
+    "pos": "adjective",
+    "ar": "غير محتمل",
+    "ex": "It is unlikely that the internet will fail today.",
+    "ex_ar": "غير محتمل إن الإنترنت يقطع النهاردة.",
+    "use": "unlikely = مش متوقع. عكسها likely.",
+    "ex2": "He is unlikely to answer after ten.",
+    "ex2_ar": "غير متوقع إنه يرد بعد العشرة.",
+    "rel": "doubtful (مش متوقع) · improbable (غير محتمل)",
+    "ant": "likely (محتمل)"
+   },
+   {
+    "w": "unless",
+    "ipa": "/ənˈles/",
+    "pron": "أنليس",
+    "pos": "conjunction",
+    "ar": "إلا إذا",
+    "ex": "You cannot log in unless you confirm your email.",
+    "ex_ar": "مش هتقدر تسجل الدخول إلا إذا أكدت إيميلك.",
+    "use": "unless = إلا إذا. بتحل محل if not.",
+    "ex2": "I will not buy it unless the price drops.",
+    "ex2_ar": "مش هشتريه إلا إذا السعر نزل.",
+    "rel": "if not (إذا لم) · except if (إلا إذا)"
+   },
+   {
+    "w": "whatever",
+    "ipa": "/wətˈevər/",
+    "pron": "ووت إيڤَر",
+    "pos": "pronoun / determiner",
+    "ar": "أي حاجة / مهما كان",
+    "ex": "Whatever you choose, back it up first.",
+    "ex_ar": "أي حاجة تختارها، اعملها نسخة احتياطية الأول.",
+    "use": "whatever = أي حاجة أو مهما كان. بتدي معنى اللامبالاة.",
+    "ex2": "Do whatever the instructions say.",
+    "ex2_ar": "اعمل أي حاجة التعليمات بتقولها.",
+    "rel": "anything (أي حاجة) · no matter what (مهما كان)"
+   }
+  ],
+  "grammar": {
+   "title": "Relative clauses: who, which, that, where, whose",
+   "ar": "بنوصل معلومة إضافية عن اسم بجملة وصفية: who للناس، which للأشياء، where للمكان، whose للملكية، وthat للاتنين في الكلام العادي. لو المعلومة مش أساسية بنحطها بين فاصلتين: My phone, which I bought last year, is slow. لو أساسية مافيش فاصل: The app that I use every day is free. خد بالك: مش بنكرر الضمير: The man who called me (مش who he called me).",
+   "examples": [
+    [
+     "The app that I use every day is free.",
+     "التطبيق اللي بستخدمه كل يوم ببلاش."
+    ],
+    [
+     "She is the photographer who took our photo.",
+     "هي المصورة اللي صوّرتنا."
+    ],
+    [
+     "This is the studio where they record the podcast.",
+     "ده الستوديو اللي بيسجلوا فيه البودكاست."
+    ],
+    [
+     "I met a student whose father works in IT.",
+     "قابلت طالب أبوه بيشتغل في تكنولوجيا المعلومات."
+    ],
+    [
+     "My phone, which I bought last year, is already slow.",
+     "تليفوني، اللي اشتريته السنة اللي فاتت، بقى بطيء."
+    ],
+    [
+     "The file that you sent was empty.",
+     "الملف اللي بعته كان فاضي."
+    ]
+   ],
+   "mistakes": [
+    [
+     "The man who he called me was polite.",
+     "The man who called me was polite.",
+     "مابنكررش الضمير بعد who."
+    ],
+    [
+     "The app which I use it is free.",
+     "The app which I use is free.",
+     "بعد which مابنحطش it."
+    ],
+    [
+     "This is the studio which they record.",
+     "This is the studio where they record.",
+     "للمكان بنستخدم where."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Is your new phone better than the old one?",
+    "ar": "تليفونك الجديد أحسن من القديم؟"
+   },
+   {
+    "spk": "B",
+    "text": "The one that I bought last month is faster, but the software is complex.",
+    "ar": "اللي اشتريته الشهر اللي فات أسرع، بس السوفتوير معقد."
+   },
+   {
+    "spk": "A",
+    "text": "Did you read the instructions properly?",
+    "ar": "قريت التعليمات كويس؟"
+   },
+   {
+    "spk": "B",
+    "text": "I did, but there is a limit on the storage, which is a real problem.",
+    "ar": "قريتها، بس في حد للتخزين، وده مشكلة حقيقية."
+   },
+   {
+    "spk": "A",
+    "text": "You can move the photos to a laptop.",
+    "ar": "تقدر تنقل الصور على لابتوب."
+   },
+   {
+    "spk": "B",
+    "text": "Good idea. I was unable to back them up because the cable was wrong.",
+    "ar": "فكرة حلوة. مكنتش قادر أعمل نسخة احتياطية لأن الكابل كان غلط."
+   },
+   {
+    "spk": "A",
+    "text": "Buy a proper cable; it is not expensive.",
+    "ar": "هات كابل مناسب؛ مش غالي."
+   },
+   {
+    "spk": "B",
+    "text": "I will, unless the shop is closed tonight.",
+    "ar": "هعمل كده، إلا إذا المحل قافل الليلة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "The app ___ I use every day is free.",
+    "options": [
+     "that",
+     "who",
+     "where",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "that للأشياء."
+   },
+   {
+    "type": "mcq",
+    "q": "She is the photographer ___ took our photo.",
+    "options": [
+     "who",
+     "which",
+     "where",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "who للناس."
+   },
+   {
+    "type": "mcq",
+    "q": "This is the studio ___ they record the podcast.",
+    "options": [
+     "where",
+     "which",
+     "who",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "where للمكان."
+   },
+   {
+    "type": "mcq",
+    "q": "You cannot log in ___ you confirm your email.",
+    "options": [
+     "unless",
+     "if",
+     "when",
+     "because"
+    ],
+    "answer": 0,
+    "why": "unless = إلا إذا."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"solid\" mean?",
+    "options": [
+     "غير محتمل",
+     "بطاقة تعريف / يلصق بطاقة",
+     "إلا إذا",
+     "صلب / متين"
+    ],
+    "answer": 3,
+    "why": "solid = صلب / متين"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"suitable\" mean?",
+    "options": [
+     "غير ضروري",
+     "مناسب",
+     "غير محتمل",
+     "معقّد"
+    ],
+    "answer": 1,
+    "why": "suitable = مناسب"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"simply\" mean?",
+    "options": [
+     "ببساطة",
+     "ثابت / مُصلَّح",
+     "مناسب / صح",
+     "حد / يحدد"
+    ],
+    "answer": 0,
+    "why": "simply = ببساطة"
+   },
+   {
+    "type": "fill",
+    "q": "The instructions were too ___ for me.",
+    "answers": [
+     "complex"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: complex"
+   },
+   {
+    "type": "fill",
+    "q": "You only need a ___ phone for calls.",
+    "answers": [
+     "basic"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: basic"
+   },
+   {
+    "type": "fill",
+    "q": "This method is very ___ for learning words.",
+    "answers": [
+     "effective"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: effective"
+   },
+   {
+    "type": "fill",
+    "q": "She uses her time ___.",
+    "answers": [
+     "effectively"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: effectively"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Which word means \"not working as it should\"?",
+    "options": [
+     "not properly",
+     "typically",
+     "effectively",
+     "simply"
+    ],
+    "answer": 0,
+    "why": "not properly = مش شغال صح."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"indicate\" mean?",
+    "options": [
+     "أي حاجة / مهما كان",
+     "يدل على / يوضح",
+     "حد / يحدد",
+     "مناسب / صح"
+    ],
+    "answer": 1,
+    "why": "indicate = يدل على / يوضح"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"effectively\" mean?",
+    "options": [
+     "غير ضروري",
+     "بشكل صحيح",
+     "معقّد",
+     "بفعالية"
+    ],
+    "answer": 3,
+    "why": "effectively = بفعالية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"flow\" mean?",
+    "options": [
+     "معقّد",
+     "إلا إذا",
+     "بشكل صحيح",
+     "تدفق / يسير بسلاسة"
+    ],
+    "answer": 3,
+    "why": "flow = تدفق / يسير بسلاسة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"effective\" mean?",
+    "options": [
+     "ببساطة",
+     "غير ضروري",
+     "بطاقة تعريف / يلصق بطاقة",
+     "فعّال"
+    ],
+    "answer": 3,
+    "why": "effective = فعّال"
+   }
+  ],
+  "rev": 2026120134
+ },
+ {
+  "id": "en-b1-u7-test",
+  "lang": "en",
+  "level": "B1",
+  "unit": 7,
+  "unit_title": "Technology and communication",
+  "order": 4,
+  "title": "Unit 7 review test: Technology and communication",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة: كلمات وقواعد ومحادثة من نفس الوحدة. لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "back up",
+    "ipa": "/bæk ʌp/",
+    "pron": "باك أب",
+    "pos": "phrasal verb",
+    "ar": "يعمل نسخة احتياطية",
+    "ex": "Back up your photos every month.",
+    "ex_ar": "اعمل نسخة احتياطية لصورك كل شهر.",
+    "use": "back up data = يعمل نسخة احتياطية. backup الاسم.",
+    "ex2": "I backed up the files before the update.",
+    "ex2_ar": "عملت نسخة احتياطية للملفات قبل التحديث.",
+    "rel": "save (يحفظ) · copy (ينسخ)",
+    "ant": "delete (يمسح)"
+   },
+   {
+    "w": "sign up",
+    "ipa": "/saɪn ʌp/",
+    "pron": "ساين أب",
+    "pos": "phrasal verb",
+    "ar": "يسجل في خدمة",
+    "ex": "I signed up for an online English course.",
+    "ex_ar": "سجلت في كورس إنجليزي أونلاين.",
+    "use": "sign up for something = يسجل في خدمة أو كورس.",
+    "ex2": "Sign up with your email and start today.",
+    "ex2_ar": "سجل بإيميلك وابدأ النهاردة.",
+    "rel": "register (يسجل) · join (ينضم)",
+    "ant": "cancel (يلغي)"
+   },
+   {
+    "w": "access",
+    "ipa": "/ˈækses/",
+    "pron": "أكسِس",
+    "pos": "noun / verb",
+    "ar": "وصول / يدخل على",
+    "ex": "I lost access to my email for two days.",
+    "ex_ar": "فقدت الوصول لإيميلي يومين.",
+    "use": "have access to something = عنده وصول لحاجة. access the internet.",
+    "ex2": "You need a password to access the system.",
+    "ex2_ar": "محتاج باسورد تدخل بيه على النظام.",
+    "rel": "entry (دخول) · reach (يوصل)"
+   },
+   {
+    "w": "attach",
+    "ipa": "/əˈtætʃ/",
+    "pron": "أَتاتش",
+    "pos": "verb",
+    "ar": "يرفق / يثبّت",
+    "ex": "Please attach the file to your message.",
+    "ex_ar": "ارفق الملف برسالتك لو سمحت.",
+    "use": "attach a file to an email. attachment = المرفق نفسه.",
+    "ex2": "He attached two photos and sent them.",
+    "ex2_ar": "رفق صورتين وبعتهم.",
+    "rel": "join (يضيف) · add (يضيف)",
+    "ant": "remove (يشيل)"
+   },
+   {
+    "w": "channel",
+    "ipa": "/ˈtʃænl/",
+    "pron": "تشانِل",
+    "pos": "noun",
+    "ar": "قناة",
+    "ex": "The news channel showed the interview last night.",
+    "ex_ar": "قناة الأخبار عرضت المقابلة امبارح بالليل.",
+    "use": "channel = قناة تلفزيون أو وسيلة تواصل.",
+    "ex2": "We talk on a private channel.",
+    "ex2_ar": "بنكلم بعض على قناة خاصة.",
+    "rel": "station (محطة) · medium (وسيلة)"
+   },
+   {
+    "w": "contact",
+    "ipa": "/ˈkɑːntækt/",
+    "pron": "كونتاكـت",
+    "pos": "noun / verb",
+    "ar": "تواصل / يتواصل",
+    "ex": "I lost contact with my old teacher.",
+    "ex_ar": "فقدت التواصل مع مدرسي القديم.",
+    "use": "in contact with = على تواصل مع. contact somebody = يتواصل مع حد.",
+    "ex2": "Contact me on this number, please.",
+    "ex2_ar": "كلمني على الرقم ده لو سمحت.",
+    "rel": "communication (تواصل) · reach (يوصل لـ)",
+    "ant": "ignore (يتجاهل)"
+   },
+   {
+    "w": "content",
+    "ipa": "/ˈkɑːntent/",
+    "pron": "كونتِنت",
+    "pos": "noun",
+    "ar": "محتوى",
+    "ex": "The content of the course is very practical.",
+    "ex_ar": "محتوى الكورس عملي جدًا.",
+    "use": "content = المحتوى. contented = راضي (معنى تاني).",
+    "ex2": "They create content for social media.",
+    "ex2_ar": "بيعملوا محتوى للسوشيال ميديا.",
+    "rel": "material (مادة) · information (معلومات)"
+   },
+   {
+    "w": "file",
+    "ipa": "/faɪl/",
+    "pron": "فايل",
+    "pos": "noun / verb",
+    "ar": "ملف",
+    "ex": "Save the file before you close the program.",
+    "ex_ar": "احفظ الملف قبل ما تقفل البرنامج.",
+    "use": "file = ملف على الكمبيوتر أو مستند رسمي.",
+    "ex2": "I sent the file by email this morning.",
+    "ex2_ar": "بعتت الملف بالإيميل الصبح.",
+    "rel": "document (مستند) · folder (مجلد)"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 7 review",
+   "ar": "مراجعة قواعد الوحدة كلها.",
+   "examples": [
+    [
+     "Unit 7 review.",
+     "مراجعة الوحدة 7."
+    ],
+    [
+     "Unit 7 review.",
+     "مراجعة الوحدة 7."
+    ],
+    [
+     "Unit 7 review.",
+     "مراجعة الوحدة 7."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Is your new phone better than the old one?",
+    "ar": "تليفونك الجديد أحسن من القديم؟"
+   },
+   {
+    "spk": "B",
+    "text": "The one that I bought last month is faster, but the software is complex.",
+    "ar": "اللي اشتريته الشهر اللي فات أسرع، بس السوفتوير معقد."
+   },
+   {
+    "spk": "A",
+    "text": "Did you read the instructions properly?",
+    "ar": "قريت التعليمات كويس؟"
+   },
+   {
+    "spk": "B",
+    "text": "I did, but there is a limit on the storage, which is a real problem.",
+    "ar": "قريتها، بس في حد للتخزين، وده مشكلة حقيقية."
+   },
+   {
+    "spk": "A",
+    "text": "You can move the photos to a laptop.",
+    "ar": "تقدر تنقل الصور على لابتوب."
+   },
+   {
+    "spk": "B",
+    "text": "Good idea. I was unable to back them up because the cable was wrong.",
+    "ar": "فكرة حلوة. مكنتش قادر أعمل نسخة احتياطية لأن الكابل كان غلط."
+   },
+   {
+    "spk": "A",
+    "text": "Buy a proper cable; it is not expensive.",
+    "ar": "هات كابل مناسب؛ مش غالي."
+   },
+   {
+    "spk": "B",
+    "text": "I will, unless the shop is closed tonight.",
+    "ar": "هعمل كده، إلا إذا المحل قافل الليلة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "You ___ share your password with anyone.",
+    "options": [
+     "mustn't",
+     "don't have to",
+     "shouldn't to",
+     "not must"
+    ],
+    "answer": 0,
+    "why": "mustn't = ممنوع."
+   },
+   {
+    "type": "mcq",
+    "q": "I enjoy ___ documentaries.",
+    "options": [
+     "watching",
+     "to watch",
+     "watch",
+     "watched"
+    ],
+    "answer": 0,
+    "why": "enjoy + ing."
+   },
+   {
+    "type": "mcq",
+    "q": "The app ___ I use every day is free.",
+    "options": [
+     "that",
+     "who",
+     "where",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "that للأشياء."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"to make a safety copy of files\"?",
+    "options": [
+     "back up",
+     "sign up",
+     "scan",
+     "attach"
+    ],
+    "answer": 0,
+    "why": "back up = نسخة احتياطية."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"not working as it should\"?",
+    "options": [
+     "not properly",
+     "typically",
+     "simply",
+     "solid"
+    ],
+    "answer": 0,
+    "why": "not properly = مش شغال صح."
+   },
+   {
+    "type": "mcq",
+    "q": "Which word means \"a copy of a program at a certain time\"?",
+    "options": [
+     "version",
+     "signal",
+     "channel",
+     "label"
+    ],
+    "answer": 0,
+    "why": "version = نسخة."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"technique\" mean?",
+    "options": [
+     "غير قادر",
+     "أي حاجة / مهما كان",
+     "أسلوب / طريقة",
+     "إعلان تجاري / تجاري"
+    ],
+    "answer": 2,
+    "why": "technique = أسلوب / طريقة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"poet\" mean?",
+    "options": [
+     "تصوير",
+     "إلا إذا",
+     "يشغّل أو يغيّر / مفتاح",
+     "شاعر"
+    ],
+    "answer": 3,
+    "why": "poet = شاعر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"attach\" mean?",
+    "options": [
+     "غير محتمل",
+     "مناسب",
+     "وصول / يدخل على",
+     "يرفق / يثبّت"
+    ],
+    "answer": 3,
+    "why": "attach = يرفق / يثبّت"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"channel\" mean?",
+    "options": [
+     "قناة",
+     "إلا إذا",
+     "قصيدة",
+     "تواصل"
+    ],
+    "answer": 0,
+    "why": "channel = قناة"
+   },
+   {
+    "type": "fill",
+    "q": "___ up your photos every month.",
+    "answers": [
+     "Back"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: Back"
+   },
+   {
+    "type": "fill",
+    "q": "I ___ up for an online English course.",
+    "answers": [
+     "signed"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: signed"
+   },
+   {
+    "type": "fill",
+    "q": "I lost ___ to my email for two days.",
+    "answers": [
+     "access"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: access"
+   },
+   {
+    "type": "fill",
+    "q": "Please ___ the file to your message.",
+    "answers": [
+     "attach"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: attach"
+   },
+   {
+    "type": "fill",
+    "q": "The news ___ showed the interview last night.",
+    "answers": [
+     "channel"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: channel"
+   },
+   {
+    "type": "fill",
+    "q": "I lost ___ with my old teacher.",
+    "answers": [
+     "contact"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: contact"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ of the course is very practical.",
+    "answers": [
+     "content"
+    ],
+    "why": "الفعل/الكلمة المناسبة هنا: content"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"indicate\" mean?",
+    "options": [
+     "وظيفة / يشتغل",
+     "يطلق / إصدار",
+     "يعمل نسخة احتياطية",
+     "يدل على / يوضح"
+    ],
+    "answer": 3,
+    "why": "indicate = يدل على / يوضح"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"photography\" mean?",
+    "options": [
+     "غير قادر",
+     "وصول / يدخل على",
+     "تصوير",
+     "عادة / عادةً"
+    ],
+    "answer": 2,
+    "why": "photography = تصوير"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"file\" mean?",
+    "options": [
+     "سرد / حكاية",
+     "عادة / عادةً",
+     "تدفق / يسير بسلاسة",
+     "ملف"
+    ],
+    "answer": 3,
+    "why": "file = ملف"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"documentary\" mean?",
+    "options": [
+     "قناة",
+     "ملف",
+     "أي حاجة / مهما كان",
+     "فيلم وثائقي"
+    ],
+    "answer": 3,
+    "why": "documentary = فيلم وثائقي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"sign up\" mean?",
+    "options": [
+     "تقني",
+     "بطاقة تعريف / يلصق بطاقة",
+     "حملة",
+     "يسجل في خدمة"
+    ],
+    "answer": 3,
+    "why": "sign up = يسجل في خدمة"
+   }
+  ],
+  "rev": 2026120134
  }
 ]

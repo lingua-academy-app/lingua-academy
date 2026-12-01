@@ -1,0 +1,544 @@
+{
+ "id": "en-b1-u7-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 7,
+ "unit_title": "Technology and communication",
+ "order": 2,
+ "title": "Media and stories: gerunds and infinitives",
+ "goal": "Talk about films, news and books, and use the right verb form after enjoy, want, decide and prepositions.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الإعلام والقصص، وتستخدم الفعل الصح بعد الأفعال: enjoy watching، want to watch، good at drawing. وكلمات الإعلام والأدب: announce (يعلن)، editor (محرر)، episode (حلقة)، documentary (وثائقي)، viewer (مشاهد)، press (صحافة)، campaign (حملة)، commercial (إعلان)، release (يطلق)، photographer (مصور)، photography (تصوير)، script (سيناريو)، narrative (سرد)، plot (حبكة)، poem (قصيدة)، poet (شاعر)، poetry (شعر)، literature (أدب)، journal (مجلة علمية)، quote (يقتبس).",
+ "vocab": [
+  {
+   "w": "announce",
+   "ipa": "/əˈnaʊns/",
+   "pron": "أَناونس",
+   "pos": "verb",
+   "ar": "يعلن",
+   "ex": "They announced the results on Monday.",
+   "ex_ar": "أعلنوا النتايج يوم الاثنين.",
+   "use": "announce = يعلن خبر رسمي. announcement الاسم.",
+   "ex2": "The company announced a new phone.",
+   "ex2_ar": "الشركة أعلنت عن تليفون جديد.",
+   "rel": "declare (يعلن) · report (يبلغ)",
+   "ant": "hide (يخبي)"
+  },
+  {
+   "w": "editor",
+   "ipa": "/ˈedɪtər/",
+   "pron": "إديتَر",
+   "pos": "noun",
+   "ar": "محرر",
+   "ex": "The editor read my article and changed the title.",
+   "ex_ar": "المحرر قرأ مقالي وغيّر العنوان.",
+   "use": "editor = محرر في جريدة أو موقع، أو محرر برنامج.",
+   "ex2": "She works as an editor for a small magazine.",
+   "ex2_ar": "هي بتشتغل محررة في مجلة صغيرة.",
+   "rel": "writer (كاتب) · publisher (ناشر)"
+  },
+  {
+   "w": "episode",
+   "ipa": "/ˈepɪsoʊd/",
+   "pron": "إبِسود",
+   "pos": "noun",
+   "ar": "حلقة",
+   "ex": "The last episode was the best one.",
+   "ex_ar": "آخر حلقة كانت الأحلى.",
+   "use": "episode = حلقة من مسلسل أو بودكاست.",
+   "ex2": "We watched two episodes in one evening.",
+   "ex2_ar": "اتفرجنا على حلقتين في ليلة واحدة.",
+   "rel": "part (جزء) · chapter (فصل)"
+  },
+  {
+   "w": "documentary",
+   "ipa": "/ˌdɑːkjuˈmentri/",
+   "pron": "دوكيومِنتري",
+   "pos": "noun",
+   "ar": "فيلم وثائقي",
+   "ex": "I watched a documentary about the Nile.",
+   "ex_ar": "اتفرجت على فيلم وثائقي عن النيل.",
+   "use": "documentary = فيلم حقيقي عن موضوع واقعي.",
+   "ex2": "They are making a documentary about the old port.",
+   "ex2_ar": "بيعملوا فيلم وثائقي عن المينا القديمة.",
+   "rel": "film (فيلم) · report (تقرير)"
+  },
+  {
+   "w": "viewer",
+   "ipa": "/ˈvjuːər/",
+   "pron": "ڤيوَر",
+   "pos": "noun",
+   "ar": "مشاهد",
+   "ex": "Millions of viewers watched the match.",
+   "ex_ar": "ملايين المشاهدين اتفرجوا على الماتش.",
+   "use": "viewer = مشاهد تلفزيون. listener = مستمع راديو.",
+   "ex2": "The show lost half of its viewers.",
+   "ex2_ar": "البرنامج خسر نص مشاهديه.",
+   "rel": "audience (جمهور) · watcher (مشاهد)"
+  },
+  {
+   "w": "press",
+   "ipa": "/pres/",
+   "pron": "بريس",
+   "pos": "noun / verb",
+   "ar": "صحافة / يضغط",
+   "ex": "The story was all over the press.",
+   "ex_ar": "القصة كانت في كل الصحافة.",
+   "use": "the press = الصحافة. press a button = يضغط زرار.",
+   "ex2": "Press the button twice to confirm.",
+   "ex2_ar": "اضغط الزرار مرتين للتأكيد.",
+   "rel": "media (إعلام) · push (يضغط)"
+  },
+  {
+   "w": "campaign",
+   "ipa": "/kæmˈpeɪn/",
+   "pron": "كامبين",
+   "pos": "noun",
+   "ar": "حملة",
+   "ex": "They started a campaign to save the old cinema.",
+   "ex_ar": "بدأوا حملة لإنقاذ السينما القديمة.",
+   "use": "campaign = حملة إعلانية أو اجتماعية أو انتخابية.",
+   "ex2": "The campaign reached thousands of people.",
+   "ex2_ar": "الحملة وصلت لآلاف الناس.",
+   "rel": "movement (حركة) · drive (حملة)"
+  },
+  {
+   "w": "commercial",
+   "ipa": "/kəˈmɜːrʃl/",
+   "pron": "كَمِرشَل",
+   "pos": "noun / adjective",
+   "ar": "إعلان تجاري / تجاري",
+   "ex": "There are too many commercials on this channel.",
+   "ex_ar": "في إعلانات كتير أوي على القناة دي.",
+   "use": "commercial = إعلان في التلفزيون أو الراديو. كصفة = تجاري.",
+   "ex2": "The film was interrupted by a commercial.",
+   "ex2_ar": "الفيلم اتقطع بإعلان.",
+   "rel": "advertisement (إعلان) · ad (إعلان)"
+  },
+  {
+   "w": "release",
+   "ipa": "/rɪˈliːs/",
+   "pron": "رِليس",
+   "pos": "verb / noun",
+   "ar": "يطلق / إصدار",
+   "ex": "They released the new album on Friday.",
+   "ex_ar": "أطلقوا الألبوم الجديد يوم الجمعة.",
+   "use": "release = يطرح فيلم أو ألبوم أو برنامج. release date = تاريخ الإصدار.",
+   "ex2": "The game was released last month.",
+   "ex2_ar": "اللعبة اتنزلت الشهر اللي فات.",
+   "rel": "publish (ينشر) · launch (يطلق)",
+   "ant": "withdraw (يسحب)"
+  },
+  {
+   "w": "photographer",
+   "ipa": "/fəˈtɑːɡrəfər/",
+   "pron": "فَتُجرَفَر",
+   "pos": "noun",
+   "ar": "مصور",
+   "ex": "A photographer took pictures at the wedding.",
+   "ex_ar": "مصور صوّر في الفرح.",
+   "use": "photographer = اللي بيصوّر. photography = فن التصوير.",
+   "ex2": "She is a photographer for a news website.",
+   "ex2_ar": "هي مصورة في موقع أخبار.",
+   "rel": "camera (كاميرا) · photography (تصوير)"
+  },
+  {
+   "w": "photography",
+   "ipa": "/fəˈtɑːɡrəfi/",
+   "pron": "فَتُجرَفي",
+   "pos": "noun",
+   "ar": "تصوير",
+   "ex": "Photography is his favourite hobby.",
+   "ex_ar": "التصوير هوايته المفضلة.",
+   "use": "photography غير معدودة. photograph = صورة.",
+   "ex2": "She studied photography in Cairo.",
+   "ex2_ar": "درست التصوير في القاهرة.",
+   "rel": "photo (صورة) · photographer (مصور)"
+  },
+  {
+   "w": "script",
+   "ipa": "/skrɪpt/",
+   "pron": "سكريبت",
+   "pos": "noun",
+   "ar": "نص / سيناريو",
+   "ex": "The script of the film was written in a week.",
+   "ex_ar": "سيناريو الفيلم اتكتب في أسبوع.",
+   "use": "script = نص فيلم أو مسرحية، أو نص مكتوب.",
+   "ex2": "The actors read the script twice.",
+   "ex2_ar": "الممثلين قرأوا السيناريو مرتين.",
+   "rel": "text (نص) · screenplay (سيناريو)"
+  },
+  {
+   "w": "narrative",
+   "ipa": "/ˈnærətɪv/",
+   "pron": "نارَتِڤ",
+   "pos": "noun",
+   "ar": "سرد / حكاية",
+   "ex": "The narrative of the documentary is very clear.",
+   "ex_ar": "سرد الفيلم الوثائقي واضح جدًا.",
+   "use": "narrative = طريقة سرد الحكاية. narrate = يحكي.",
+   "ex2": "Every photo tells a small narrative.",
+   "ex2_ar": "كل صورة بتحكي حكاية صغيرة.",
+   "rel": "story (قصة) · account (سرد)"
+  },
+  {
+   "w": "plot",
+   "ipa": "/plɑːt/",
+   "pron": "بلوت",
+   "pos": "noun",
+   "ar": "حبكة / أحداث القصة",
+   "ex": "The plot of the series is easy to follow.",
+   "ex_ar": "حبكة المسلسل سهلة المتابعة.",
+   "use": "plot = أحداث القصة الرئيسية. كفعل = يدبر مخطط.",
+   "ex2": "The film has a simple plot but good acting.",
+   "ex2_ar": "الفيلم حبكته بسيطة بس التمثيل حلو.",
+   "rel": "story (قصة) · narrative (سرد)"
+  },
+  {
+   "w": "poem",
+   "ipa": "/ˈpoʊəm/",
+   "pron": "بووِم",
+   "pos": "noun",
+   "ar": "قصيدة",
+   "ex": "He wrote a poem about the sea.",
+   "ex_ar": "كتب قصيدة عن البحر.",
+   "use": "poem = قصيدة واحدة. poetry = الشعر كفن.",
+   "ex2": "She read the poem aloud.",
+   "ex2_ar": "قرأت القصيدة بصوت عالي.",
+   "rel": "poetry (شعر) · song (أغنية)"
+  },
+  {
+   "w": "poet",
+   "ipa": "/ˈpoʊət/",
+   "pron": "بووِت",
+   "pos": "noun",
+   "ar": "شاعر",
+   "ex": "The poet lived in this house for years.",
+   "ex_ar": "الشاعر عاش في البيت ده سنين.",
+   "use": "poet = الشاعر. poetry = الشعر.",
+   "ex2": "Naguib Mahfouz was a writer, not a poet.",
+   "ex2_ar": "نجيب محفوظ كان كاتب، مش شاعر.",
+   "rel": "writer (كاتب) · poetry (شعر)"
+  },
+  {
+   "w": "poetry",
+   "ipa": "/ˈpoʊətri/",
+   "pron": "بووِتري",
+   "pos": "noun",
+   "ar": "شعر",
+   "ex": "Arabic poetry is famous around the world.",
+   "ex_ar": "الشعر العربي مشهور حول العالم.",
+   "use": "poetry غير معدودة. poem = القصيدة الواحدة.",
+   "ex2": "She reads poetry before she sleeps.",
+   "ex2_ar": "بتقرأ شعر قبل ما تنام.",
+   "rel": "poem (قصيدة) · literature (أدب)"
+  },
+  {
+   "w": "literature",
+   "ipa": "/ˈlɪtrətʃər/",
+   "pron": "ليترَتشَر",
+   "pos": "noun",
+   "ar": "أدب",
+   "ex": "He studies English literature at university.",
+   "ex_ar": "بيدرس الأدب الإنجليزي في الجامعة.",
+   "use": "literature = الأدب المكتوب. literature review = مراجعة أبحاث.",
+   "ex2": "This book is a classic of modern literature.",
+   "ex2_ar": "الكتاب ده كلاسيكي من الأدب الحديث.",
+   "rel": "writing (كتابة) · poetry (شعر)"
+  },
+  {
+   "w": "journal",
+   "ipa": "/ˈdʒɜːrnl/",
+   "pron": "جِرنَل",
+   "pos": "noun",
+   "ar": "مجلة علمية / يوميات",
+   "ex": "Her research appeared in a medical journal.",
+   "ex_ar": "بحثها اتنشر في مجلة طبية.",
+   "use": "journal = مجلة علمية أو دفتر يوميات. journalist = صحفي.",
+   "ex2": "He keeps a journal of his trips.",
+   "ex2_ar": "بيحتفظ بدفتر يوميات لرحلاته.",
+   "rel": "magazine (مجلة) · diary (يوميات)"
+  },
+  {
+   "w": "quote",
+   "ipa": "/kwoʊt/",
+   "pron": "كووت",
+   "pos": "verb / noun",
+   "ar": "يقتبس / اقتباس",
+   "ex": "She quoted a line from the poem.",
+   "ex_ar": "اقتبست سطر من القصيدة.",
+   "use": "quote = يقتبس كلام حد بالحرف. quotation = الاقتباس.",
+   "ex2": "The article quotes three teachers.",
+   "ex2_ar": "المقال بيقتبس كلام تلات مدرسين.",
+   "rel": "cite (ينقل) · repeat (يكرر)"
+  }
+ ],
+ "grammar": {
+  "title": "Gerunds and infinitives: enjoy doing, want to do",
+  "ar": "بعض الأفعال بيتبعها الفعل + ing (gerund): enjoy, finish, avoid, mind, suggest, keep. وبعضها بيتبعها to + مصدر: want, need, decide, hope, plan, try, learn. وفيه أفعال بتاخد الاتنين بمعنى مختلف: stop doing (يبطّل) / stop to do (يقف عشان يعمل)، remember doing (يفتكر إنه عمل) / remember to do (يفتكر إنه لازم يعمل). وبعد حروف الجر دايمًا ing: good at drawing.",
+  "examples": [
+   [
+    "I enjoy watching documentaries.",
+    "أنا بستمتع بمشاهدة الأفلام الوثائقية."
+   ],
+   [
+    "She wants to publish her first novel.",
+    "هي عايزة تنشر أول رواية ليها."
+   ],
+   [
+    "He finished writing the script at midnight.",
+    "خلص كتابة السيناريو نص الليل."
+   ],
+   [
+    "They decided to start a campaign.",
+    "قرروا يبدأوا حملة."
+   ],
+   [
+    "I am good at taking photos.",
+    "أنا شاطر في التصوير."
+   ],
+   [
+    "She stopped reading and turned off the radio.",
+    "بطّلت القراية وقفلت الراديو."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I enjoy to watch films.",
+    "I enjoy watching films.",
+    "enjoy + ing."
+   ],
+   [
+    "She wants publishing her book.",
+    "She wants to publish her book.",
+    "want + to + مصدر."
+   ],
+   [
+    "I am good at take photos.",
+    "I am good at taking photos.",
+    "بعد حرف الجر بنستخدم ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What are you watching these days?",
+   "ar": "بتتفرج على إيه الأيام دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "A documentary about photography. I enjoy learning from it.",
+   "ar": "فيلم وثائقي عن التصوير. بستمتع إني أتعلم منه."
+  },
+  {
+   "spk": "A",
+   "text": "Is the plot interesting?",
+   "ar": "الحبكة مثيرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is not a story, so there is no plot. The narrative follows one photographer.",
+   "ar": "مش قصة، فمافيش حبكة. السرد بيتبع مصور واحد."
+  },
+  {
+   "spk": "A",
+   "text": "Did you read about it in the press?",
+   "ar": "قريت عنه في الصحافة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, an editor wrote a long article and quoted the director.",
+   "ar": "أيوه، محرر كتب مقال طويل واقتبس كلام المخرج."
+  },
+  {
+   "spk": "A",
+   "text": "I prefer poetry, but I want to watch it too.",
+   "ar": "أنا بفضّل الشعر، بس عايز أتفرج عليه كمان."
+  },
+  {
+   "spk": "B",
+   "text": "Then let us watch the first episode tonight and keep the volume low after ten.",
+   "ar": "يبقى نتفرج على أول حلقة الليلة ونخلي الصوت واطي بعد العشرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I enjoy ___ documentaries.",
+   "options": [
+    "watching",
+    "to watch",
+    "watch",
+    "watched"
+   ],
+   "answer": 0,
+   "why": "enjoy + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "She wants ___ her first book.",
+   "options": [
+    "to publish",
+    "publishing",
+    "publish",
+    "published"
+   ],
+   "answer": 0,
+   "why": "want + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "He is good at ___ photos.",
+   "options": [
+    "taking",
+    "take",
+    "to take",
+    "took"
+   ],
+   "answer": 0,
+   "why": "بعد حرف الجر ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They decided ___ a campaign.",
+   "options": [
+    "to start",
+    "starting",
+    "start",
+    "started"
+   ],
+   "answer": 0,
+   "why": "decide + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"narrative\" mean?",
+   "options": [
+    "سرد / حكاية",
+    "إعلان تجاري / تجاري",
+    "يقتبس / اقتباس",
+    "حبكة / أحداث القصة"
+   ],
+   "answer": 0,
+   "why": "narrative = سرد / حكاية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"viewer\" mean?",
+   "options": [
+    "صحافة / يضغط",
+    "مصور",
+    "مشاهد",
+    "مجلة علمية / يوميات"
+   ],
+   "answer": 2,
+   "why": "viewer = مشاهد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"release\" mean?",
+   "options": [
+    "تصوير",
+    "حملة",
+    "يطلق / إصدار",
+    "نص / سيناريو"
+   ],
+   "answer": 2,
+   "why": "release = يطلق / إصدار"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ the results on Monday.",
+   "answers": [
+    "announced"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: announced"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ read my article and changed the title.",
+   "answers": [
+    "editor"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: editor"
+  },
+  {
+   "type": "fill",
+   "q": "The last ___ was the best one.",
+   "answers": [
+    "episode"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: episode"
+  },
+  {
+   "type": "fill",
+   "q": "I watched a ___ about the Nile.",
+   "answers": [
+    "documentary"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: documentary"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"the main events of a story\"?",
+   "options": [
+    "plot",
+    "editor",
+    "viewer",
+    "script"
+   ],
+   "answer": 0,
+   "why": "plot = حبكة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plot\" mean?",
+   "options": [
+    "أدب",
+    "حبكة / أحداث القصة",
+    "محرر",
+    "حملة"
+   ],
+   "answer": 1,
+   "why": "plot = حبكة / أحداث القصة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"documentary\" mean?",
+   "options": [
+    "تصوير",
+    "نص / سيناريو",
+    "حلقة",
+    "فيلم وثائقي"
+   ],
+   "answer": 3,
+   "why": "documentary = فيلم وثائقي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"campaign\" mean?",
+   "options": [
+    "فيلم وثائقي",
+    "يقتبس / اقتباس",
+    "يطلق / إصدار",
+    "حملة"
+   ],
+   "answer": 3,
+   "why": "campaign = حملة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"poet\" mean?",
+   "options": [
+    "تصوير",
+    "شاعر",
+    "قصيدة",
+    "حملة"
+   ],
+   "answer": 1,
+   "why": "poet = شاعر"
+  }
+ ]
+}

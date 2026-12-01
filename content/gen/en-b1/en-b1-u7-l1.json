@@ -1,0 +1,547 @@
+{
+ "id": "en-b1-u7-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 7,
+ "unit_title": "Technology and communication",
+ "order": 1,
+ "title": "Getting online: technology words and modals of obligation",
+ "goal": "Talk about devices and the internet, and say what is necessary, forbidden or a good idea.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن التكنولوجيا وتقول إيه اللازم وإيه الممنوع: must / have to / mustn't / don't have to / should. وكلمات التكنولوجيا: access (وصول)، attach (يرفق)، channel (قناة)، contact (تواصل)، content (محتوى)، file (ملف)، function (وظيفة)، scan (يمسح ضوئيًا)، software (برامج)، technical (تقني)، technique (أسلوب)، version (نسخة)، switch (يشغّل أو يغيّر)، communication (تواصل)، signal (إشارة)، studio (ستوديو)، tape (شريط لاصق)، tube (أنبوب)، log in (يسجل الدخول)، sign up (يسجل في خدمة)، back up (نسخة احتياطية).",
+ "vocab": [
+  {
+   "w": "back up",
+   "ipa": "/bæk ʌp/",
+   "pron": "باك أب",
+   "pos": "phrasal verb",
+   "ar": "يعمل نسخة احتياطية",
+   "ex": "Back up your photos every month.",
+   "ex_ar": "اعمل نسخة احتياطية لصورك كل شهر.",
+   "use": "back up data = يعمل نسخة احتياطية. backup الاسم.",
+   "ex2": "I backed up the files before the update.",
+   "ex2_ar": "عملت نسخة احتياطية للملفات قبل التحديث.",
+   "rel": "save (يحفظ) · copy (ينسخ)",
+   "ant": "delete (يمسح)"
+  },
+  {
+   "w": "sign up",
+   "ipa": "/saɪn ʌp/",
+   "pron": "ساين أب",
+   "pos": "phrasal verb",
+   "ar": "يسجل في خدمة",
+   "ex": "I signed up for an online English course.",
+   "ex_ar": "سجلت في كورس إنجليزي أونلاين.",
+   "use": "sign up for something = يسجل في خدمة أو كورس.",
+   "ex2": "Sign up with your email and start today.",
+   "ex2_ar": "سجل بإيميلك وابدأ النهاردة.",
+   "rel": "register (يسجل) · join (ينضم)",
+   "ant": "cancel (يلغي)"
+  },
+  {
+   "w": "access",
+   "ipa": "/ˈækses/",
+   "pron": "أكسِس",
+   "pos": "noun / verb",
+   "ar": "وصول / يدخل على",
+   "ex": "I lost access to my email for two days.",
+   "ex_ar": "فقدت الوصول لإيميلي يومين.",
+   "use": "have access to something = عنده وصول لحاجة. access the internet.",
+   "ex2": "You need a password to access the system.",
+   "ex2_ar": "محتاج باسورد تدخل بيه على النظام.",
+   "rel": "entry (دخول) · reach (يوصل)"
+  },
+  {
+   "w": "attach",
+   "ipa": "/əˈtætʃ/",
+   "pron": "أَتاتش",
+   "pos": "verb",
+   "ar": "يرفق / يثبّت",
+   "ex": "Please attach the file to your message.",
+   "ex_ar": "ارفق الملف برسالتك لو سمحت.",
+   "use": "attach a file to an email. attachment = المرفق نفسه.",
+   "ex2": "He attached two photos and sent them.",
+   "ex2_ar": "رفق صورتين وبعتهم.",
+   "rel": "join (يضيف) · add (يضيف)",
+   "ant": "remove (يشيل)"
+  },
+  {
+   "w": "channel",
+   "ipa": "/ˈtʃænl/",
+   "pron": "تشانِل",
+   "pos": "noun",
+   "ar": "قناة",
+   "ex": "The news channel showed the interview last night.",
+   "ex_ar": "قناة الأخبار عرضت المقابلة امبارح بالليل.",
+   "use": "channel = قناة تلفزيون أو وسيلة تواصل.",
+   "ex2": "We talk on a private channel.",
+   "ex2_ar": "بنكلم بعض على قناة خاصة.",
+   "rel": "station (محطة) · medium (وسيلة)"
+  },
+  {
+   "w": "contact",
+   "ipa": "/ˈkɑːntækt/",
+   "pron": "كونتاكـت",
+   "pos": "noun / verb",
+   "ar": "تواصل / يتواصل",
+   "ex": "I lost contact with my old teacher.",
+   "ex_ar": "فقدت التواصل مع مدرسي القديم.",
+   "use": "in contact with = على تواصل مع. contact somebody = يتواصل مع حد.",
+   "ex2": "Contact me on this number, please.",
+   "ex2_ar": "كلمني على الرقم ده لو سمحت.",
+   "rel": "communication (تواصل) · reach (يوصل لـ)",
+   "ant": "ignore (يتجاهل)"
+  },
+  {
+   "w": "content",
+   "ipa": "/ˈkɑːntent/",
+   "pron": "كونتِنت",
+   "pos": "noun",
+   "ar": "محتوى",
+   "ex": "The content of the course is very practical.",
+   "ex_ar": "محتوى الكورس عملي جدًا.",
+   "use": "content = المحتوى. contented = راضي (معنى تاني).",
+   "ex2": "They create content for social media.",
+   "ex2_ar": "بيعملوا محتوى للسوشيال ميديا.",
+   "rel": "material (مادة) · information (معلومات)"
+  },
+  {
+   "w": "file",
+   "ipa": "/faɪl/",
+   "pron": "فايل",
+   "pos": "noun / verb",
+   "ar": "ملف",
+   "ex": "Save the file before you close the program.",
+   "ex_ar": "احفظ الملف قبل ما تقفل البرنامج.",
+   "use": "file = ملف على الكمبيوتر أو مستند رسمي.",
+   "ex2": "I sent the file by email this morning.",
+   "ex2_ar": "بعتت الملف بالإيميل الصبح.",
+   "rel": "document (مستند) · folder (مجلد)"
+  },
+  {
+   "w": "function",
+   "ipa": "/ˈfʌŋkʃn/",
+   "pron": "فَنكشِن",
+   "pos": "noun / verb",
+   "ar": "وظيفة / يشتغل",
+   "ex": "This button has two functions.",
+   "ex_ar": "الزرار ده ليه وظيفتين.",
+   "use": "function = وظيفة أو الغرض. كفعل = يشتغل.",
+   "ex2": "The app does not function without the internet.",
+   "ex2_ar": "التطبيق مايشتغلش من غير إنترنت.",
+   "rel": "purpose (غرض) · work (يشتغل)"
+  },
+  {
+   "w": "scan",
+   "ipa": "/skæn/",
+   "pron": "سكان",
+   "pos": "verb / noun",
+   "ar": "يمسح ضوئيًا / يفحص",
+   "ex": "Can you scan the letter and send it to me?",
+   "ex_ar": "تقدر تمسح الجواب وتابعتهولي؟",
+   "use": "scan = يمسح ورقة بالماسح الضوئي أو يفحص بسرعة.",
+   "ex2": "I scanned the page into my phone.",
+   "ex2_ar": "مسحت الصفحة على تليفوني.",
+   "rel": "copy (ينسخ) · check (يفحص)"
+  },
+  {
+   "w": "software",
+   "ipa": "/ˈsɔːftwer/",
+   "pron": "سوفتوير",
+   "pos": "noun",
+   "ar": "برامج / سوفتوير",
+   "ex": "The software needs an update every month.",
+   "ex_ar": "السوفتوير محتاج تحديث كل شهر.",
+   "use": "software غير معدود: some software، مش softwares.",
+   "ex2": "They wrote the software in three months.",
+   "ex2_ar": "كتبوا السوفتوير في تلات شهور.",
+   "rel": "program (برنامج) · app (تطبيق)",
+   "ant": "hardware (هاردوير)"
+  },
+  {
+   "w": "technical",
+   "ipa": "/ˈteknɪkl/",
+   "pron": "تكنيكَل",
+   "pos": "adjective",
+   "ar": "تقني",
+   "ex": "We had a technical problem during the call.",
+   "ex_ar": "كان عندنا مشكلة تقنية في المكالمة.",
+   "use": "technical = متعلق بالتقنية أو التفاصيل الدقيقة.",
+   "ex2": "He explained the technical side in simple words.",
+   "ex2_ar": "شرح الجانب التقني بكلمات بسيطة.",
+   "rel": "practical (عملي) · detailed (مفصّل)"
+  },
+  {
+   "w": "technique",
+   "ipa": "/tekˈniːk/",
+   "pron": "تكنيك",
+   "pos": "noun",
+   "ar": "أسلوب / طريقة",
+   "ex": "This technique saves a lot of time.",
+   "ex_ar": "الأسلوب ده بيوفر وقت كتير.",
+   "use": "technique = طريقة محترفة لعمل حاجة. technology = التكنولوجيا.",
+   "ex2": "She learned a new technique for studying.",
+   "ex2_ar": "اتعلمت طريقة جديدة للمذاكرة.",
+   "rel": "method (طريقة) · way (وسيلة)"
+  },
+  {
+   "w": "version",
+   "ipa": "/ˈvɜːrʒn/",
+   "pron": "ڤيرجِن",
+   "pos": "noun",
+   "ar": "نسخة",
+   "ex": "The new version of the app is faster.",
+   "ex_ar": "النسخة الجديدة من التطبيق أسرع.",
+   "use": "version = نسخة من برنامج أو نص. the latest version = أحدث نسخة.",
+   "ex2": "Which version of the file did you send?",
+   "ex2_ar": "بعتت أنهي نسخة من الملف؟",
+   "rel": "copy (نسخة) · edition (إصدار)"
+  },
+  {
+   "w": "switch",
+   "ipa": "/swɪtʃ/",
+   "pron": "سويتش",
+   "pos": "verb / noun",
+   "ar": "يشغّل أو يغيّر / مفتاح",
+   "ex": "Switch off the computer before you leave.",
+   "ex_ar": "اقفل الكمبيوتر قبل ما تمشي.",
+   "use": "switch on/off = يشغّل أو يقفل. switch to = يتحول لـ.",
+   "ex2": "We switched to a cheaper internet package.",
+   "ex2_ar": "اتحولنا لباقة إنترنت أرخص.",
+   "rel": "change (يغيّر) · turn (يشغّل)"
+  },
+  {
+   "w": "communication",
+   "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+   "pron": "كَميونيكيشِن",
+   "pos": "noun",
+   "ar": "تواصل",
+   "ex": "Good communication saves hours of work.",
+   "ex_ar": "التواصل الحلو بيوفر ساعات شغل.",
+   "use": "communication = عملية التواصل. communications كمان = وسايل الاتصال.",
+   "ex2": "There was no communication between the teams.",
+   "ex2_ar": "ماكانش في تواصل بين الفرق.",
+   "rel": "contact (تواصل) · talk (كلام)"
+  },
+  {
+   "w": "signal",
+   "ipa": "/ˈsɪɡnəl/",
+   "pron": "سيجنَل",
+   "pos": "noun",
+   "ar": "إشارة / شبكة",
+   "ex": "There is no signal in the basement.",
+   "ex_ar": "مافيش شبكة في البدروم.",
+   "use": "signal = إشارة الموبايل أو إشارة بمعنى علامة.",
+   "ex2": "The signal was weak inside the building.",
+   "ex2_ar": "الشبكة كانت ضعيفة جوّه المبنى.",
+   "rel": "sign (علامة) · network (شبكة)"
+  },
+  {
+   "w": "studio",
+   "ipa": "/ˈstuːdioʊ/",
+   "pron": "ستوديو",
+   "pos": "noun",
+   "ar": "ستوديو",
+   "ex": "They recorded the song in a small studio.",
+   "ex_ar": "سجلوا الأغنية في ستوديو صغير.",
+   "use": "studio = مكان التسجيل أو التصوير أو شغل الفنان.",
+   "ex2": "The studio is on the third floor.",
+   "ex2_ar": "الستوديو في الدور التالت.",
+   "rel": "office (مكتب) · workshop (ورشة)"
+  },
+  {
+   "w": "tape",
+   "ipa": "/teɪp/",
+   "pron": "تيب",
+   "pos": "noun",
+   "ar": "شريط لاصق / شريط تسجيل",
+   "ex": "Use tape to fix the paper to the wall.",
+   "ex_ar": "استخدم شريط لاصق تثبت الورقة على الحيطة.",
+   "use": "tape = شريط لاصق أو شريط تسجيل قديم.",
+   "ex2": "The old interview is on tape.",
+   "ex2_ar": "المقابلة القديمة على شريط.",
+   "rel": "string (خيط) · recording (تسجيل)"
+  },
+  {
+   "w": "tube",
+   "ipa": "/tuːb/",
+   "pron": "تيوب",
+   "pos": "noun",
+   "ar": "أنبوب / تيوب",
+   "ex": "The internet cable runs inside a plastic tube.",
+   "ex_ar": "كابل الإنترنت ماشي جوّه أنبوب بلاستيك.",
+   "use": "tube = أنبوب أو ماسورة. في لندن the Tube = المترو.",
+   "ex2": "She bought a tube of toothpaste.",
+   "ex2_ar": "اشترت أنبوب معجون أسنان.",
+   "rel": "pipe (ماسورة) · cylinder (أسطوانة)"
+  }
+ ],
+ "grammar": {
+  "title": "Modals of obligation: must, have to, should",
+  "ar": "must وhave to بمعناهم الإلزام: You must log in / You have to log in. must أقوى وبيجي من المتكلم، وhave to من قاعدة أو نظام. النفي مختلف: mustn't = ممنوع، don't have to = مش لازم. should = نصيحة: You should back up your files. be allowed to = مسموح ليك.",
+  "examples": [
+   [
+    "You must back up your files every week.",
+    "لازم تعمل نسخة احتياطية لملفاتك كل أسبوع."
+   ],
+   [
+    "We have to change our password every month.",
+    "إحنا مضطرين نغير الباسورد كل شهر."
+   ],
+   [
+    "You mustn't share your password with anyone.",
+    "ممنوع تشارك الباسورد مع أي حد."
+   ],
+   [
+    "You don't have to come early.",
+    "مش لازم تيجي بدري."
+   ],
+   [
+    "You should log out when you finish.",
+    "الأحسن تسجل الخروج لما تخلص."
+   ],
+   [
+    "Students are not allowed to use phones in the exam.",
+    "الطلبة مش مسموح لهم يستخدموا الموبايل في الامتحان."
+   ]
+  ],
+  "mistakes": [
+   [
+    "You must to log in.",
+    "You must log in.",
+    "بعد must الفعل مصدر من غير to."
+   ],
+   [
+    "You don't must share it.",
+    "You mustn't share it.",
+    "النفي الصح: mustn't أو don't have to."
+   ],
+   [
+    "You should to back up the file.",
+    "You should back up the file.",
+    "بعد should الفعل مصدر من غير to."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Can you help me? I cannot log in to my account.",
+   "ar": "تقدر تساعدني؟ مش قادر أسجل الدخول لحسابي."
+  },
+  {
+   "spk": "B",
+   "text": "Did you change your password recently?",
+   "ar": "غيرت الباسورد قريب؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, last week. Now there is no signal either.",
+   "ar": "أيوه، الأسبوع اللي فات. ودلوقتي مافيش شبكة كمان."
+  },
+  {
+   "spk": "B",
+   "text": "You should switch the phone off and on again.",
+   "ar": "الأحسن تقفل التليفون وتشغله تاني."
+  },
+  {
+   "spk": "A",
+   "text": "I did. The screen stays black.",
+   "ar": "عملت كده. الشاشة بتفضل سودا."
+  },
+  {
+   "spk": "B",
+   "text": "Then it is a technical problem, not your password.",
+   "ar": "يبقى دي مشكلة تقنية، مش الباسورد."
+  },
+  {
+   "spk": "A",
+   "text": "Do I have to go to the shop?",
+   "ar": "لازم أروح المحل؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, you don't have to. Contact support and attach a photo of the screen.",
+   "ar": "لأ، مش لازم. كلم الدعم وارفق صورة للشاشة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "You ___ share your password with anyone.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "shouldn't to",
+    "not must"
+   ],
+   "answer": 0,
+   "why": "mustn't = ممنوع."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ come early; the lesson starts at nine.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "must not",
+    "shouldn't"
+   ],
+   "answer": 0,
+   "why": "مش لازم = don't have to."
+  },
+  {
+   "type": "mcq",
+   "q": "You ___ log out when you finish.",
+   "options": [
+    "should",
+    "should to",
+    "must to",
+    "ought"
+   ],
+   "answer": 0,
+   "why": "should + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to make a copy of your files for safety\"?",
+   "options": [
+    "back up",
+    "sign up",
+    "log in",
+    "switch off"
+   ],
+   "answer": 0,
+   "why": "back up = نسخة احتياطية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scan\" mean?",
+   "options": [
+    "تقني",
+    "يمسح ضوئيًا / يفحص",
+    "شريط لاصق / شريط تسجيل",
+    "يسجل في خدمة"
+   ],
+   "answer": 1,
+   "why": "scan = يمسح ضوئيًا / يفحص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"contact\" mean?",
+   "options": [
+    "تواصل / يتواصل",
+    "يشغّل أو يغيّر / مفتاح",
+    "وصول / يدخل على",
+    "إشارة / شبكة"
+   ],
+   "answer": 0,
+   "why": "contact = تواصل / يتواصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"access\" mean?",
+   "options": [
+    "شريط لاصق / شريط تسجيل",
+    "يسجل في خدمة",
+    "ملف",
+    "وصول / يدخل على"
+   ],
+   "answer": 3,
+   "why": "access = وصول / يدخل على"
+  },
+  {
+   "type": "fill",
+   "q": "___ up your photos every month.",
+   "answers": [
+    "Back"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Back"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ up for an online English course.",
+   "answers": [
+    "signed"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: signed"
+  },
+  {
+   "type": "fill",
+   "q": "I lost ___ to my email for two days.",
+   "answers": [
+    "access"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: access"
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ the file to your message.",
+   "answers": [
+    "attach"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: attach"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a copy of a program at a certain time\"?",
+   "options": [
+    "version",
+    "signal",
+    "channel",
+    "tube"
+   ],
+   "answer": 0,
+   "why": "version = نسخة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sign up\" mean?",
+   "options": [
+    "يسجل في خدمة",
+    "وصول / يدخل على",
+    "يعمل نسخة احتياطية",
+    "أنبوب / تيوب"
+   ],
+   "answer": 0,
+   "why": "sign up = يسجل في خدمة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tube\" mean?",
+   "options": [
+    "أسلوب / طريقة",
+    "تقني",
+    "يشغّل أو يغيّر / مفتاح",
+    "أنبوب / تيوب"
+   ],
+   "answer": 3,
+   "why": "tube = أنبوب / تيوب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"function\" mean?",
+   "options": [
+    "وظيفة / يشتغل",
+    "يسجل في خدمة",
+    "إشارة / شبكة",
+    "تواصل / يتواصل"
+   ],
+   "answer": 0,
+   "why": "function = وظيفة / يشتغل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"studio\" mean?",
+   "options": [
+    "يسجل في خدمة",
+    "يعمل نسخة احتياطية",
+    "يشغّل أو يغيّر / مفتاح",
+    "ستوديو"
+   ],
+   "answer": 3,
+   "why": "studio = ستوديو"
+  }
+ ]
+}
