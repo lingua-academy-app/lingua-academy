@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u11-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 11,
+ "unit_title": "Feelings and Opinions",
+ "order": 2,
+ "title": "-ed or -ing? bored or boring",
+ "goal": "Describe things and people with adjectives, and use the -ed / -ing difference.",
+ "explain_ar": "الدرس ده عن وصف الحاجات والأشخاص. interesting مثير للاهتمام، boring ممل، scary مخيف، great عظيم، terrible سيء جداً، amazing مذهل، awful وحش، glad مبسوط، upset متضايق، confident واثق، shy خجول، polite مؤدب، rude قليل الأدب، lucky محظوظ، serious جدي، strange غريب، wonderful رائع. الفرق المهم: الصفة اللي بتخلص بـ ing بتوصف الحاجة (The film is boring)، واللي بتخلص بـ ed بتوصف الشخص (I'm bored).",
+ "vocab": [
+  {
+   "w": "interesting",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "ar": "مثير للاهتمام",
+   "pron": "إنترستينج",
+   "pos": "adjective",
+   "ex": "This book is very interesting.",
+   "ex_ar": "الكتاب ده مثير للاهتمام جداً.",
+   "rel": "boring · interested",
+   "use": "interesting للحاجة، interested للشخص."
+  },
+  {
+   "w": "boring",
+   "ipa": "/ˈbɔːrɪŋ/",
+   "ar": "ممل",
+   "pron": "بورينج",
+   "pos": "adjective",
+   "ex": "The lesson was boring.",
+   "ex_ar": "الدرس كان ممل.",
+   "rel": "bored · interesting",
+   "use": "boring = ممل."
+  },
+  {
+   "w": "scary",
+   "ipa": "/ˈskeəri/",
+   "ar": "مخيف",
+   "pron": "سكيري",
+   "pos": "adjective",
+   "ex": "The film is scary.",
+   "ex_ar": "الفيلم مخيف.",
+   "rel": "afraid · funny",
+   "use": "scary للحاجة المخيفة."
+  },
+  {
+   "w": "great",
+   "ipa": "/ɡreɪt/",
+   "ar": "عظيم / حلو جداً",
+   "pron": "جريت",
+   "pos": "adjective",
+   "ex": "That's a great idea.",
+   "ex_ar": "دي فكرة عظيمة.",
+   "rel": "good · terrible",
+   "use": "great أقوى من good."
+  },
+  {
+   "w": "terrible",
+   "ipa": "/ˈterəbl/",
+   "ar": "سيء جداً",
+   "pron": "تيربل",
+   "pos": "adjective",
+   "ex": "The weather is terrible.",
+   "ex_ar": "الجو سيء جداً.",
+   "rel": "awful · great",
+   "use": "terrible = وحش جداً."
+  },
+  {
+   "w": "amazing",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "ar": "مذهل",
+   "pron": "أمايزينج",
+   "pos": "adjective",
+   "ex": "The view is amazing.",
+   "ex_ar": "المنظر مذهل.",
+   "rel": "surprising · great",
+   "use": "amazing = حلو جداً ومفاجئ."
+  },
+  {
+   "w": "awful",
+   "ipa": "/ˈɔːfl/",
+   "ar": "وحش جداً",
+   "pron": "أوفل",
+   "pos": "adjective",
+   "ex": "The food was awful.",
+   "ex_ar": "الأكل كان وحش جداً.",
+   "rel": "terrible · great",
+   "use": "awful ≈ terrible."
+  },
+  {
+   "w": "glad",
+   "ipa": "/ɡlæd/",
+   "ar": "مبسوط (بخبر)",
+   "pron": "جلاد",
+   "pos": "adjective",
+   "ex": "I'm glad to see you.",
+   "ex_ar": "أنا مبسوط إني شفتك.",
+   "rel": "happy · pleased",
+   "use": "glad about = مبسوط من."
+  },
+  {
+   "w": "upset",
+   "ipa": "/ʌpˈset/",
+   "ar": "زعلان / متضايق",
+   "pron": "أبسيت",
+   "pos": "adjective",
+   "ex": "She is upset about her mark.",
+   "ex_ar": "هي متضايقة من درجتها.",
+   "rel": "sad · angry",
+   "use": "upset about."
+  },
+  {
+   "w": "confident",
+   "ipa": "/ˈkɒnfɪdənt/",
+   "ar": "واثق",
+   "pron": "كونفيدنت",
+   "pos": "adjective",
+   "ex": "I'm confident about the exam.",
+   "ex_ar": "أنا واثق في الامتحان.",
+   "rel": "nervous · sure",
+   "use": "confident about."
+  },
+  {
+   "w": "shy",
+   "ipa": "/ʃaɪ/",
+   "ar": "خجول",
+   "pron": "شاي",
+   "pos": "adjective",
+   "ex": "He is shy with new people.",
+   "ex_ar": "هو خجول مع الناس الجديدة.",
+   "rel": "confident · quiet",
+   "use": "shy with people."
+  },
+  {
+   "w": "polite",
+   "ipa": "/pəˈlaɪt/",
+   "ar": "مؤدب",
+   "pron": "بولايت",
+   "pos": "adjective",
+   "ex": "She is very polite.",
+   "ex_ar": "هي مؤدبة جداً.",
+   "rel": "rude · kind",
+   "use": "polite عكس rude."
+  },
+  {
+   "w": "rude",
+   "ipa": "/ruːd/",
+   "ar": "قليل الأدب",
+   "pron": "رود",
+   "pos": "adjective",
+   "ex": "Don't be rude to the waiter.",
+   "ex_ar": "متكونش قليل الأدب مع الجرسون.",
+   "rel": "polite · angry",
+   "use": "rude to someone."
+  },
+  {
+   "w": "lucky",
+   "ipa": "/ˈlʌki/",
+   "ar": "محظوظ",
+   "pron": "لاكي",
+   "pos": "adjective",
+   "ex": "You are lucky — you passed!",
+   "ex_ar": "إنت محظوظ — نجحت!",
+   "rel": "unlucky · happy",
+   "use": "lucky = محظوظ."
+  },
+  {
+   "w": "serious",
+   "ipa": "/ˈsɪəriəs/",
+   "ar": "جدي",
+   "pron": "سيريَس",
+   "pos": "adjective",
+   "ex": "This is a serious problem.",
+   "ex_ar": "دي مشكلة جدية.",
+   "rel": "funny · important",
+   "use": "serious = جدي."
+  },
+  {
+   "w": "strange",
+   "ipa": "/streɪndʒ/",
+   "ar": "غريب",
+   "pron": "سترينج",
+   "pos": "adjective",
+   "ex": "That's a strange name.",
+   "ex_ar": "ده اسم غريب.",
+   "rel": "normal · unusual",
+   "use": "strange = غريب."
+  },
+  {
+   "w": "wonderful",
+   "ipa": "/ˈwʌndəfl/",
+   "ar": "رائع",
+   "pron": "وُندرفُل",
+   "pos": "adjective",
+   "ex": "We had a wonderful holiday.",
+   "ex_ar": "كانت أجازة رائعة.",
+   "rel": "great · awful",
+   "use": "wonderful = رائع."
+  }
+ ],
+ "grammar": {
+  "title": "-ing adjectives for things, -ed adjectives for people",
+  "ar": "الحاجة اللي بتعمل الإحساس بتاخد -ing: The lesson is boring. The film is interesting. The news is surprising. الشخص اللي حاسس بالإحساس بياخد -ed: I'm bored. She is interested in English. We were surprised. أهم غلطة: I'm boring (أنا ممل) بدل I'm bored (أنا زهقان)، و The film is bored غلط، الصح The film is boring. ونفس الحكاية: tired/tiring، excited/exciting، relaxed/relaxing.",
+  "examples": [
+   [
+    "The film is boring, so I'm bored.",
+    "الفيلم ممل، فأنا زهقان."
+   ],
+   [
+    "English is interesting and I'm interested in it.",
+    "الإنجليزي مثير للاهتمام وأنا مهتم بيه."
+   ],
+   [
+    "The news was surprising. We were surprised.",
+    "الخبر كان مفاجئ. إحنا اتفاجئنا."
+   ],
+   [
+    "She is polite and never rude.",
+    "هي مؤدبة وعمرها ما تكون قليلة الأدب."
+   ],
+   [
+    "You are lucky — that was a great idea.",
+    "إنت محظوظ — دي كانت فكرة عظيمة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I'm boring.",
+    "I'm bored.",
+    "bored = زهقان."
+   ],
+   [
+    "The film is bored.",
+    "The film is boring.",
+    "الحاجة تاخد -ing."
+   ],
+   [
+    "He is very polite with everyone, never rude.",
+    "(correct) He is very polite and never rude.",
+    "rude بتاخد to مع الشخص."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How was the film?",
+   "ar": "الفيلم كان عامل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "It was boring. I was bored after twenty minutes.",
+   "ar": "كان ممل. زهقت بعد عشرين دقيقة."
+  },
+  {
+   "spk": "A",
+   "text": "Really? I think the story is interesting.",
+   "ar": "بجد؟ أنا شايف القصة مثيرة للاهتمام."
+  },
+  {
+   "spk": "B",
+   "text": "Maybe. The actors are great, but the ending is strange.",
+   "ar": "يمكن. الممثلين عظماء، بس النهاية غريبة."
+  },
+  {
+   "spk": "A",
+   "text": "I'm surprised you didn't like it.",
+   "ar": "أنا متفاجئ إنك محبيتوش."
+  },
+  {
+   "spk": "B",
+   "text": "I'm confident about one thing: the music was wonderful.",
+   "ar": "أنا واثق من حاجة واحدة: الموسيقى كانت رائعة."
+  },
+  {
+   "spk": "A",
+   "text": "That's true. And the cinema was not rude to us.",
+   "ar": "ده صح. والسينما مكانتش قليلة الأدب معانا."
+  },
+  {
+   "spk": "B",
+   "text": "Next time we watch something funny.",
+   "ar": "المرة الجاية نتفرج على حاجة مضحكة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The lesson is ___.",
+   "options": [
+    "bored",
+    "boring",
+    "bore",
+    "boringly"
+   ],
+   "answer": 1,
+   "why": "الحاجة تاخد -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm ___ in English music.",
+   "options": [
+    "interesting",
+    "interested",
+    "interest",
+    "interests"
+   ],
+   "answer": 1,
+   "why": "الشخص ياخد -ed: interested."
+  },
+  {
+   "type": "mcq",
+   "q": "The food was ___ — I couldn't eat it.",
+   "options": [
+    "awful",
+    "amazing",
+    "great",
+    "wonderful"
+   ],
+   "answer": 0,
+   "why": "awful = وحش جداً."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I'm boring at home.",
+   "answer": false,
+   "why": "الصح I'm bored."
+  },
+  {
+   "type": "fill",
+   "q": "She is very ___. She always says please and thank you. (مؤدبة)",
+   "answers": [
+    "polite"
+   ],
+   "why": "polite = مؤدب."
+  },
+  {
+   "type": "fill",
+   "q": "That's a ___ idea! Let's do it. (عظيمة)",
+   "answers": [
+    "great",
+    "wonderful",
+    "amazing"
+   ],
+   "why": "great = عظيم."
+  },
+  {
+   "type": "order",
+   "words": [
+    "was",
+    "The",
+    "boring",
+    "film"
+   ],
+   "answer": "The film was boring",
+   "hint": "الفيلم كان ممل"
+  },
+  {
+   "type": "order",
+   "words": [
+    "surprised",
+    "I'm",
+    "the",
+    "about",
+    "news"
+   ],
+   "answer": "I'm surprised about the news",
+   "hint": "أنا متفاجئ من الخبر"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أنا زهقان لأن الدرس ممل",
+   "answers": [
+    "I'm bored because the lesson is boring",
+    "I am bored because the lesson is boring"
+   ],
+   "why": "bored للشخص، boring للحاجة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Don't be rude to the waiter.",
+   "answers": [
+    "متكونش قليل الأدب مع الجرسون",
+    "لا تكن وقحاً مع النادل",
+    "ماتبقاش قليل الأدب مع الويتر"
+   ],
+   "why": "rude to someone."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "The news is ___.",
+   "options": [
+    "surprised",
+    "surprising",
+    "surprise",
+    "surprises"
+   ],
+   "answer": 1,
+   "why": "الحاجة تاخد -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "He is ___ with new people.",
+   "options": [
+    "shy",
+    "shyly",
+    "shiness",
+    "shier"
+   ],
+   "answer": 0,
+   "why": "shy = خجول."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "holiday",
+    "We",
+    "wonderful",
+    "had"
+   ],
+   "answer": "We had a wonderful holiday",
+   "hint": "كانت أجازة رائعة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "about",
+    "confident",
+    "I'm",
+    "exam",
+    "the"
+   ],
+   "answer": "I'm confident about the exam",
+   "hint": "أنا واثق في الامتحان"
+  },
+  {
+   "type": "mcq",
+   "q": "You passed the exam — you are ___.",
+   "options": [
+    "lucky",
+    "rude",
+    "shy",
+    "serious"
+   ],
+   "answer": 0,
+   "why": "lucky = محظوظ."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

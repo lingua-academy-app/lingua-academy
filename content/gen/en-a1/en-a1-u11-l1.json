@@ -1,0 +1,456 @@
+{
+ "id": "en-a1-u11-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 11,
+ "unit_title": "Feelings and Opinions",
+ "order": 1,
+ "title": "How do you feel? Emotions",
+ "goal": "Say how you and other people feel.",
+ "explain_ar": "الدرس ده عن المشاعر. happy مبسوط، sad زعلان، angry غضبان، excited متحمس، bored زهقان، afraid خايف، nervous متوتر، proud فخور، surprised متفاجئ، cry يعيط، love يحب، hate يكره، lonely حاسس بالوحدة، relaxed مرتاح، stressed مضغوط، calm هادي، mood مزاج. الفرق المهم: bored (أنا زهقان) و boring (الحاجة مملة). وبنقول I'm happy / I feel happy / I'm happy about the news.",
+ "vocab": [
+  {
+   "w": "happy",
+   "ipa": "/ˈhæpi/",
+   "ar": "مبسوط",
+   "pron": "هابي",
+   "pos": "adjective",
+   "ex": "I'm happy today.",
+   "ex_ar": "أنا مبسوط النهاردة.",
+   "rel": "sad · smile",
+   "use": "happy about / happy with."
+  },
+  {
+   "w": "sad",
+   "ipa": "/sæd/",
+   "ar": "زعلان",
+   "pron": "ساد",
+   "pos": "adjective",
+   "ex": "She is sad because her friend is ill.",
+   "ex_ar": "هي زعلانة عشان صاحبتها مريضة.",
+   "rel": "happy · cry",
+   "use": "sad about = زعلان من."
+  },
+  {
+   "w": "angry",
+   "ipa": "/ˈæŋɡri/",
+   "ar": "غضبان",
+   "pron": "أنجري",
+   "pos": "adjective",
+   "ex": "My father is angry with me.",
+   "ex_ar": "أبويا غضبان مني.",
+   "rel": "calm · shout",
+   "use": "angry with a person / about a thing."
+  },
+  {
+   "w": "excited",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "ar": "متحمس",
+   "pron": "إكسايتد",
+   "pos": "adjective",
+   "ex": "I'm excited about the trip.",
+   "ex_ar": "أنا متحمس للرحلة.",
+   "rel": "bored · happy",
+   "use": "excited about."
+  },
+  {
+   "w": "bored",
+   "ipa": "/bɔːd/",
+   "ar": "زهقان",
+   "pron": "بورد",
+   "pos": "adjective",
+   "ex": "I'm bored. Let's go out.",
+   "ex_ar": "أنا زهقان. خلينا نخرج.",
+   "rel": "boring · excited",
+   "use": "bored = هو زهقان، boring = الحاجة مملة."
+  },
+  {
+   "w": "afraid",
+   "ipa": "/əˈfreɪd/",
+   "ar": "خايف",
+   "pron": "أفريد",
+   "pos": "adjective",
+   "ex": "I'm afraid of dogs.",
+   "ex_ar": "أنا خايف من الكلاب.",
+   "rel": "scary · brave",
+   "use": "afraid of = خايف من."
+  },
+  {
+   "w": "nervous",
+   "ipa": "/ˈnɜːvəs/",
+   "ar": "متوتر",
+   "pron": "نيرڤَس",
+   "pos": "adjective",
+   "ex": "I'm nervous before exams.",
+   "ex_ar": "بتوتر قبل الامتحانات.",
+   "rel": "calm · worried",
+   "use": "nervous about."
+  },
+  {
+   "w": "proud",
+   "ipa": "/praʊd/",
+   "ar": "فخور",
+   "pron": "براود",
+   "pos": "adjective",
+   "ex": "I'm proud of my sister.",
+   "ex_ar": "أنا فخور بأختي.",
+   "rel": "proud of · happy",
+   "use": "proud of = فخور بـ."
+  },
+  {
+   "w": "surprised",
+   "ipa": "/səˈpraɪzd/",
+   "ar": "متفاجئ",
+   "pron": "سَبرايزد",
+   "pos": "adjective",
+   "ex": "I was surprised by the news.",
+   "ex_ar": "اتفاجئت بالخبر.",
+   "rel": "surprising · shock",
+   "use": "surprised by / at."
+  },
+  {
+   "w": "cry",
+   "ipa": "/kraɪ/",
+   "ar": "يعيط",
+   "pron": "كراي",
+   "pos": "verb",
+   "ex": "The baby is crying.",
+   "ex_ar": "البيبي بيعيط.",
+   "rel": "laugh · sad",
+   "use": "cry about / for."
+  },
+  {
+   "w": "love",
+   "ipa": "/lʌv/",
+   "ar": "يحب جداً",
+   "pron": "لَڤ",
+   "pos": "verb",
+   "ex": "I love my family.",
+   "ex_ar": "بحب عيلتي جداً.",
+   "rel": "like · hate",
+   "use": "love أقوى من like."
+  },
+  {
+   "w": "hate",
+   "ipa": "/heɪt/",
+   "ar": "يكره",
+   "pron": "هيت",
+   "pos": "verb",
+   "ex": "I hate waiting.",
+   "ex_ar": "بكره الانتظار.",
+   "rel": "love · dislike",
+   "use": "hate + فعل+ing أو اسم."
+  },
+  {
+   "w": "lonely",
+   "ipa": "/ˈləʊnli/",
+   "ar": "وحيد / حاسس بالوحدة",
+   "pron": "لونلي",
+   "pos": "adjective",
+   "ex": "He feels lonely in a new city.",
+   "ex_ar": "بيحس بالوحدة في مدينة جديدة.",
+   "rel": "alone · sad",
+   "use": "lonely = إحساس، alone = لوحده."
+  },
+  {
+   "w": "relaxed",
+   "ipa": "/rɪˈlækst/",
+   "ar": "مرتاح / هادي",
+   "pron": "رِلاكست",
+   "pos": "adjective",
+   "ex": "I feel relaxed after a walk.",
+   "ex_ar": "بحس إني مرتاح بعد المشي.",
+   "rel": "calm · stressed",
+   "use": "relaxed عكسها stressed."
+  },
+  {
+   "w": "stressed",
+   "ipa": "/strest/",
+   "ar": "مضغوط",
+   "pron": "ستريست",
+   "pos": "adjective",
+   "ex": "She is stressed about work.",
+   "ex_ar": "هي مضغوطة من الشغل.",
+   "rel": "relaxed · nervous",
+   "use": "stressed about."
+  },
+  {
+   "w": "calm",
+   "ipa": "/kɑːm/",
+   "ar": "هادي",
+   "pron": "كام",
+   "pos": "adjective",
+   "ex": "Stay calm and breathe.",
+   "ex_ar": "خليك هادي واتنفس.",
+   "rel": "angry · relaxed",
+   "use": "calm = هادي."
+  },
+  {
+   "w": "mood",
+   "ipa": "/muːd/",
+   "ar": "مزاج",
+   "pron": "مود",
+   "pos": "noun",
+   "ex": "He is in a good mood today.",
+   "ex_ar": "هو مزاجه حلو النهاردة.",
+   "rel": "feeling · happy",
+   "use": "in a good/bad mood."
+  }
+ ],
+ "grammar": {
+  "title": "be / feel + adjective",
+  "ar": "المشاعر صفات، فبنجيبها بعد am/is/are أو بعد feel: I'm happy. She feels tired. They are excited. ومع حروف الجر: happy about, sad about, angry with (شخص) / angry about (حاجة), afraid of, proud of, nervous about, surprised by, stressed about. أهم غلطة: I have happy غلط (الصح I'm happy)، و I'm boring (معناها أنا ممل) بدل I'm bored (أنا زهقان).",
+  "examples": [
+   [
+    "I'm happy because my brother is coming.",
+    "أنا مبسوط عشان أخويا جاي."
+   ],
+   [
+    "She is sad about the news.",
+    "هي زعلانة من الخبر."
+   ],
+   [
+    "I feel nervous before an exam.",
+    "بحس بتوتر قبل الامتحان."
+   ],
+   [
+    "My parents are proud of me.",
+    "أهلي فخورين بيا."
+   ],
+   [
+    "He is in a bad mood today.",
+    "مزاجه وحش النهاردة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I have happy.",
+    "I'm happy.",
+    "المشاعر بعد be."
+   ],
+   [
+    "I'm boring at home.",
+    "I'm bored at home.",
+    "bored = زهقان، boring = ممل."
+   ],
+   [
+    "I'm afraid from dogs.",
+    "I'm afraid of dogs.",
+    "afraid of."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How do you feel today?",
+   "ar": "حاسس إيه النهاردة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I'm excited. My sister is coming from Dubai.",
+   "ar": "أنا متحمس. أختي جاية من دبي."
+  },
+  {
+   "spk": "A",
+   "text": "That's great. Are you nervous too?",
+   "ar": "ده حلو. متوتر كمان؟"
+  },
+  {
+   "spk": "B",
+   "text": "A little. The airport is far and she hates waiting.",
+   "ar": "شوية. المطار بعيد وهي بتكره الانتظار."
+  },
+  {
+   "spk": "A",
+   "text": "Don't worry. Stay calm.",
+   "ar": "متقلقش. خليك هادي."
+  },
+  {
+   "spk": "B",
+   "text": "You're right. I'm happy, not stressed.",
+   "ar": "معاك حق. أنا مبسوط، مش مضغوط."
+  },
+  {
+   "spk": "A",
+   "text": "Why were you sad yesterday?",
+   "ar": "كنت زعلان امبارح ليه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I felt lonely at home, but I'm fine now.",
+   "ar": "حسيت بالوحدة في البيت، بس أنا كويس دلوقتي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ happy today.",
+   "options": [
+    "am",
+    "have",
+    "is",
+    "do"
+   ],
+   "answer": 0,
+   "why": "happy صفة بعد am."
+  },
+  {
+   "type": "mcq",
+   "q": "The film was long and ___.",
+   "options": [
+    "bored",
+    "boring",
+    "bore",
+    "boringly"
+   ],
+   "answer": 1,
+   "why": "الحاجة مملة = boring."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm afraid ___ dogs.",
+   "options": [
+    "of",
+    "from",
+    "with",
+    "about"
+   ],
+   "answer": 0,
+   "why": "afraid of."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I have happy.",
+   "answer": false,
+   "why": "الصح I'm happy."
+  },
+  {
+   "type": "fill",
+   "q": "I'm ___ of my sister. She works hard. (فخور)",
+   "answers": [
+    "proud"
+   ],
+   "why": "proud of."
+  },
+  {
+   "type": "fill",
+   "q": "He is in a good ___ today. (مزاج)",
+   "answers": [
+    "mood"
+   ],
+   "why": "mood = مزاج."
+  },
+  {
+   "type": "order",
+   "words": [
+    "nervous",
+    "I",
+    "exams",
+    "before",
+    "am"
+   ],
+   "answer": "I am nervous before exams",
+   "hint": "بتوتر قبل الامتحانات"
+  },
+  {
+   "type": "order",
+   "words": [
+    "about",
+    "excited",
+    "the",
+    "I'm",
+    "trip"
+   ],
+   "answer": "I'm excited about the trip",
+   "hint": "أنا متحمس للرحلة"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أنا زهقان خلينا نخرج",
+   "answers": [
+    "I'm bored, let's go out",
+    "I am bored, let's go out"
+   ],
+   "why": "bored = زهقان."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Stay calm and don't cry.",
+   "answers": [
+    "خليك هادي ومتعيطش",
+    "ابق هادئاً ولا تبكِ",
+    "خليك هادي وماتعيطش"
+   ],
+   "why": "الأمر: stay calm / don't cry."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "She ___ sad about the news.",
+   "options": [
+    "is",
+    "has",
+    "have",
+    "do"
+   ],
+   "answer": 0,
+   "why": "sad صفة بعد is."
+  },
+  {
+   "type": "mcq",
+   "q": "I'm ___ of my brother. He passed the exam.",
+   "options": [
+    "proud",
+    "afraid",
+    "bored",
+    "angry"
+   ],
+   "answer": 0,
+   "why": "proud of = فخور."
+  },
+  {
+   "type": "order",
+   "words": [
+    "angry",
+    "with",
+    "I'm",
+    "you"
+   ],
+   "answer": "I'm angry with you",
+   "hint": "أنا غضبان منك"
+  },
+  {
+   "type": "order",
+   "words": [
+    "love",
+    "I",
+    "family",
+    "my"
+   ],
+   "answer": "I love my family",
+   "hint": "بحب عيلتي"
+  },
+  {
+   "type": "mcq",
+   "q": "He feels ___ in a new city.",
+   "options": [
+    "lonely",
+    "alone",
+    "loneliness",
+    "lone"
+   ],
+   "answer": 0,
+   "why": "lonely = إحساس بالوحدة."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

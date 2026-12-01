@@ -1,0 +1,454 @@
+{
+ "id": "en-a1-u11-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 11,
+ "unit_title": "Feelings and Opinions",
+ "order": 3,
+ "title": "Giving opinions: I think, I agree, in my opinion",
+ "goal": "Say what you think and agree or disagree politely.",
+ "explain_ar": "الدرس ده عن إبداء الرأي. opinion رأي، agree يوافق، disagree مش موافق، maybe يمكن، sure متأكد، hope يتمنى، prefer يفضّل، sorry آسف، congratulations مبروك، luck حظ، actually في الحقيقة، honestly بصراحة، guess يخمن، believe يعتقد، worry يقلق، joke نكتة، cheer up ابسط. وبنقول: I think... / In my opinion... / I agree with you / I disagree / Maybe / I'm not sure / I hope...",
+ "vocab": [
+  {
+   "w": "opinion",
+   "ipa": "/əˈpɪnjən/",
+   "ar": "رأي",
+   "pron": "أوبينيون",
+   "pos": "noun",
+   "ex": "In my opinion, English is easy.",
+   "ex_ar": "في رأيي، الإنجليزي سهل.",
+   "rel": "think · agree",
+   "use": "in my opinion."
+  },
+  {
+   "w": "agree",
+   "ipa": "/əˈɡriː/",
+   "ar": "يوافق",
+   "pron": "أجري",
+   "pos": "verb",
+   "ex": "I agree with you.",
+   "ex_ar": "أنا موافق معاك.",
+   "rel": "disagree · opinion",
+   "use": "agree with someone."
+  },
+  {
+   "w": "disagree",
+   "ipa": "/ˌdɪsəˈɡriː/",
+   "ar": "يختلف / مش موافق",
+   "pron": "دِسأجري",
+   "pos": "verb",
+   "ex": "I disagree with that idea.",
+   "ex_ar": "أنا مش موافق على الفكرة دي.",
+   "rel": "agree · opinion",
+   "use": "disagree with."
+  },
+  {
+   "w": "maybe",
+   "ipa": "/ˈmeɪbi/",
+   "ar": "يمكن",
+   "pron": "ميبي",
+   "pos": "adverb",
+   "ex": "Maybe he is right.",
+   "ex_ar": "يمكن هو صح.",
+   "rel": "perhaps · sure",
+   "use": "maybe = can be."
+  },
+  {
+   "w": "sure",
+   "ipa": "/ʃʊə(r)/",
+   "ar": "متأكد",
+   "pron": "شور",
+   "pos": "adjective",
+   "ex": "Are you sure?",
+   "ex_ar": "إنت متأكد؟",
+   "rel": "maybe · certain",
+   "use": "be sure = يكون متأكد."
+  },
+  {
+   "w": "hope",
+   "ipa": "/həʊp/",
+   "ar": "يتمنى",
+   "pron": "هوب",
+   "pos": "verb",
+   "ex": "I hope you feel better.",
+   "ex_ar": "أتمنى تكون أحسن.",
+   "rel": "wish · want",
+   "use": "hope + جملة."
+  },
+  {
+   "w": "prefer",
+   "ipa": "/prɪˈfɜː(r)/",
+   "ar": "يفضّل",
+   "pron": "بريفير",
+   "pos": "verb",
+   "ex": "I prefer tea to coffee.",
+   "ex_ar": "بفضّل الشاي على القهوة.",
+   "rel": "like · choose",
+   "use": "prefer A to B."
+  },
+  {
+   "w": "sorry",
+   "ipa": "/ˈsɒri/",
+   "ar": "آسف",
+   "pron": "سوري",
+   "pos": "adjective",
+   "ex": "I'm sorry about yesterday.",
+   "ex_ar": "أنا آسف على امبارح.",
+   "rel": "apologise · glad",
+   "use": "sorry about / for."
+  },
+  {
+   "w": "congratulations",
+   "ipa": "/kənˌɡrætʃuˈleɪʃnz/",
+   "ar": "مبروك",
+   "pron": "كونجراتشوليشنز",
+   "pos": "noun",
+   "ex": "Congratulations on your new job!",
+   "ex_ar": "مبروك على الشغل الجديد!",
+   "rel": "good luck · happy",
+   "use": "congratulations on."
+  },
+  {
+   "w": "luck",
+   "ipa": "/lʌk/",
+   "ar": "حظ",
+   "pron": "لاك",
+   "pos": "noun",
+   "ex": "Good luck with your exam!",
+   "ex_ar": "حظ سعيد في الامتحان!",
+   "rel": "lucky · hope",
+   "use": "good luck = حظ سعيد."
+  },
+  {
+   "w": "actually",
+   "ipa": "/ˈæktʃuəli/",
+   "ar": "في الحقيقة",
+   "pron": "أكتشوالي",
+   "pos": "adverb",
+   "ex": "Actually, I don't agree.",
+   "ex_ar": "في الحقيقة، أنا مش موافق.",
+   "rel": "really · in fact",
+   "use": "actually مش معناها (حالياً)."
+  },
+  {
+   "w": "honestly",
+   "ipa": "/ˈɒnɪstli/",
+   "ar": "بصراحة",
+   "pron": "أونستلي",
+   "pos": "adverb",
+   "ex": "Honestly, I don't like it.",
+   "ex_ar": "بصراحة، أنا مش بحبه.",
+   "rel": "truth · really",
+   "use": "honestly = بصراحة."
+  },
+  {
+   "w": "guess",
+   "ipa": "/ɡes/",
+   "ar": "يخمّن",
+   "pron": "جيس",
+   "pos": "verb",
+   "ex": "I guess you are tired.",
+   "ex_ar": "أعتقد إنك تعبان.",
+   "rel": "think · sure",
+   "use": "I guess = أعتقد."
+  },
+  {
+   "w": "believe",
+   "ipa": "/bɪˈliːv/",
+   "ar": "يعتقد / يصدّق",
+   "pron": "بِليڤ",
+   "pos": "verb",
+   "ex": "I believe he is right.",
+   "ex_ar": "أنا أعتقد إنه صح.",
+   "rel": "think · sure",
+   "use": "believe = يعتقد."
+  },
+  {
+   "w": "worry",
+   "ipa": "/ˈwʌri/",
+   "ar": "يقلق",
+   "pron": "وُري",
+   "pos": "verb",
+   "ex": "Don't worry about the exam.",
+   "ex_ar": "متقلقش من الامتحان.",
+   "rel": "worried · calm",
+   "use": "worry about."
+  },
+  {
+   "w": "joke",
+   "ipa": "/dʒəʊk/",
+   "ar": "نكتة / هزار",
+   "pron": "جوك",
+   "pos": "noun",
+   "ex": "He told a funny joke.",
+   "ex_ar": "قال نكتة مضحكة.",
+   "rel": "laugh · funny",
+   "use": "tell a joke."
+  },
+  {
+   "w": "cheer up",
+   "ipa": "/ˌtʃɪər ˈʌp/",
+   "ar": "اتشجع / ابسط",
+   "pron": "تشير أب",
+   "pos": "verb",
+   "ex": "Cheer up! It's not the end.",
+   "ex_ar": "ابسط! دي مش النهاية.",
+   "rel": "happy · sad",
+   "use": "cheer up = ابسط."
+  }
+ ],
+ "grammar": {
+  "title": "I think / In my opinion / I agree with",
+  "ar": "عشان تقول رأيك: I think (that) it's good. / In my opinion, English is easy. / I believe... وبنقول agree with someone أو agree with an idea، و disagree with. الرد المهذب: I'm not sure about that. / Maybe you're right. / I see your point, but... و in my opinion بتاخد فاصلة بعدها. أهم غلطة: I agree you غلط (الصح I agree with you)، و I am agree غلط (الصح I agree).",
+  "examples": [
+   [
+    "In my opinion, this book is interesting.",
+    "في رأيي، الكتاب ده مثير للاهتمام."
+   ],
+   [
+    "I agree with you about the film.",
+    "أنا موافق معاك في رأيك في الفيلم."
+   ],
+   [
+    "I disagree — the exam was easy.",
+    "أنا مش موافق — الامتحان كان سهل."
+   ],
+   [
+    "I hope you pass. Good luck!",
+    "أتمنى تنجح. حظ سعيد!"
+   ],
+   [
+    "Honestly, I prefer tea to coffee.",
+    "بصراحة، بفضّل الشاي على القهوة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am agree with you.",
+    "I agree with you.",
+    "agree فعل، مش صفة."
+   ],
+   [
+    "I agree you.",
+    "I agree with you.",
+    "agree with."
+   ],
+   [
+    "I prefer tea than coffee.",
+    "I prefer tea to coffee.",
+    "prefer A to B."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What do you think about the new course?",
+   "ar": "رأيك إيه في الكورس الجديد؟"
+  },
+  {
+   "spk": "B",
+   "text": "In my opinion, it's very useful.",
+   "ar": "في رأيي، هو مفيد جداً."
+  },
+  {
+   "spk": "A",
+   "text": "I agree with you, but it's expensive.",
+   "ar": "أنا موافق معاك، بس هو غالي."
+  },
+  {
+   "spk": "B",
+   "text": "Actually, I disagree. It's cheaper than the others.",
+   "ar": "في الحقيقة، أنا مش موافق. هو أرخص من التانيين."
+  },
+  {
+   "spk": "A",
+   "text": "Maybe you're right. I'm not sure.",
+   "ar": "يمكن تكون صح. أنا مش متأكد."
+  },
+  {
+   "spk": "B",
+   "text": "Don't worry. I hope you join us.",
+   "ar": "متقلقش. أتمنى تنضم لينا."
+  },
+  {
+   "spk": "A",
+   "text": "Thanks. Good luck with your studies.",
+   "ar": "شكراً. حظ سعيد في دراستك."
+  },
+  {
+   "spk": "B",
+   "text": "Congratulations on your new job, by the way!",
+   "ar": "مبروك على شغلك الجديد بالمناسبة!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ with you.",
+   "options": [
+    "agree",
+    "am agree",
+    "agreeing",
+    "agreement"
+   ],
+   "answer": 0,
+   "why": "agree فعل."
+  },
+  {
+   "type": "mcq",
+   "q": "I prefer tea ___ coffee.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "answer": 0,
+   "why": "prefer A to B."
+  },
+  {
+   "type": "mcq",
+   "q": "___ my opinion, it's a good idea.",
+   "options": [
+    "In",
+    "On",
+    "At",
+    "For"
+   ],
+   "answer": 0,
+   "why": "In my opinion."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I agree you.",
+   "answer": false,
+   "why": "الصح I agree with you."
+  },
+  {
+   "type": "fill",
+   "q": "Good ___ with your exam! (حظ)",
+   "answers": [
+    "luck"
+   ],
+   "why": "good luck."
+  },
+  {
+   "type": "fill",
+   "q": "___ up! Everything will be fine. (ابسط)",
+   "answers": [
+    "Cheer"
+   ],
+   "why": "Cheer up!"
+  },
+  {
+   "type": "order",
+   "words": [
+    "agree",
+    "I",
+    "with",
+    "you"
+   ],
+   "answer": "I agree with you",
+   "hint": "أنا موافق معاك"
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "hope",
+    "I",
+    "pass"
+   ],
+   "answer": "I hope you pass",
+   "hint": "أتمنى تنجح"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "في رأيي الإنجليزي مهم جداً",
+   "answers": [
+    "In my opinion, English is very important",
+    "In my opinion English is very important"
+   ],
+   "why": "In my opinion."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Don't worry, maybe you are right.",
+   "answers": [
+    "متقلقش، يمكن تكون صح",
+    "لا تقلق، ربما أنت على حق",
+    "متقلقش يمكن إنت صح"
+   ],
+   "why": "maybe = يمكن."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "I ___ the exam was easy.",
+   "options": [
+    "think",
+    "thinking",
+    "am think",
+    "thinks"
+   ],
+   "answer": 0,
+   "why": "I think."
+  },
+  {
+   "type": "mcq",
+   "q": "___ on your new job!",
+   "options": [
+    "Congratulations",
+    "Congratulation",
+    "Congrats on",
+    "Congratulate"
+   ],
+   "answer": 0,
+   "why": "Congratulations on."
+  },
+  {
+   "type": "order",
+   "words": [
+    "disagree",
+    "I",
+    "you",
+    "with"
+   ],
+   "answer": "I disagree with you",
+   "hint": "أنا مش موافق معاك"
+  },
+  {
+   "type": "order",
+   "words": [
+    "about",
+    "worry",
+    "Don't",
+    "it"
+   ],
+   "answer": "Don't worry about it",
+   "hint": "متقلقش منه"
+  },
+  {
+   "type": "mcq",
+   "q": "He told a funny ___.",
+   "options": [
+    "joke",
+    "luck",
+    "opinion",
+    "hope"
+   ],
+   "answer": 0,
+   "why": "joke = نكتة."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
