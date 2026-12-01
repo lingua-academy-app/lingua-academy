@@ -1,0 +1,520 @@
+{
+ "id": "en-b2-u20-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 20,
+ "unit_title": "Food and cooking",
+ "order": 1,
+ "title": "In the kitchen: the passive in processes",
+ "goal": "Describe cooking methods and recipes, and explain how a dish is made.",
+ "explain_ar": "الوحدة الجديدة عن الأكل والطبخ: simmer, grill, steam, dice, peel, grate, whisk, knead, marinate, garnish, sauce, dressing, broth, stew, casserole, pastry, dough, batter, crust, fillet, sausage, poultry, seafood, shellfish, vegan, utensil, spatula. وفي القواعد: الـ passive في وصف الخطوات (is/are + تصريف تالت، must be + تصريف تالت).",
+ "vocab": [
+  {
+   "w": "simmer",
+   "ipa": "/ˈsɪmə/",
+   "pron": "سيمَر",
+   "pos": "verb",
+   "ar": "يغلي على نار هادية",
+   "ex": "Simmer the soup for twenty minutes.",
+   "ex_ar": "سيّب الشوربة تغلي على نار هادية عشرين دقيقة.",
+   "use": "simmer = يطبخ على حرارة قريبة من الغليان من غير ما يفور.",
+   "ex2": "The sauce simmered slowly on the stove.",
+   "ex2_ar": "الصلصة غلت ببطء على البوتاجاز.",
+   "rel": "boil (يغلي) · stew (يطبخ ببطء)",
+   "ant": "freeze (يجمد)"
+  },
+  {
+   "w": "grill",
+   "ipa": "/ɡrɪl/",
+   "pron": "جريل",
+   "pos": "verb",
+   "ar": "يشوي على النار",
+   "ex": "We grilled fish on the beach.",
+   "ex_ar": "شوينا سمك على الشاطئ.",
+   "use": "grill = يطبخ على نار مباشرة. وكاسم: الشوّاية.",
+   "ex2": "Grill the chicken for ten minutes on each side.",
+   "ex2_ar": "اشوي الفراخ عشر دقايق على كل جنب.",
+   "rel": "barbecue (يشوي) · toast (يحمّص)"
+  },
+  {
+   "w": "steam",
+   "ipa": "/stiːm/",
+   "pron": "ستيم",
+   "pos": "verb",
+   "ar": "يطبخ بالبخار",
+   "ex": "Steam the vegetables for five minutes.",
+   "ex_ar": "اطبخ الخضار بالبخار خمس دقايق.",
+   "use": "steam = يطبخ بالبخار. وكاسم: بخار.",
+   "ex2": "Steamed rice is on the menu.",
+   "ex2_ar": "الأرز المطبوخ بالبخار على المنيو.",
+   "rel": "boil (يسلق) · poach (يسلق بهدوء)",
+   "ant": "fry (يقلي)"
+  },
+  {
+   "w": "dice",
+   "ipa": "/daɪs/",
+   "pron": "دايس",
+   "pos": "verb",
+   "ar": "يقطّع مكعبات صغيرة",
+   "ex": "Dice the onions finely.",
+   "ex_ar": "قطّع البصل مكعبات صغيرة.",
+   "use": "dice = يقطع الأكل لمكعبات صغيرة. وكاسم: زهر النرد.",
+   "ex2": "She diced the tomatoes for the salad.",
+   "ex2_ar": "قطّعت الطماطم مكعبات للسلطة.",
+   "rel": "chop (يقطع) · cube (يقطع مكعبات)"
+  },
+  {
+   "w": "peel",
+   "ipa": "/piːl/",
+   "pron": "بيل",
+   "pos": "verb",
+   "ar": "يقشّر",
+   "ex": "Peel the potatoes before boiling them.",
+   "ex_ar": "قشّر البطاطس قبل ما تسلقها.",
+   "use": "peel = ينزع القشرة. وكاسم: القشرة.",
+   "ex2": "He peeled an orange for the child.",
+   "ex2_ar": "قشّر برتقانة للطفل.",
+   "rel": "skin (يسلخ) · strip (يجرد)"
+  },
+  {
+   "w": "grate",
+   "ipa": "/ɡreɪt/",
+   "pron": "جريت",
+   "pos": "verb",
+   "ar": "يبشر",
+   "ex": "Grate the cheese over the pasta.",
+   "ex_ar": "بشّر الجبنة على المكرونة.",
+   "use": "grate = يفتت الأكل بمبشرة. وكمان: يزعج (grate on my nerves).",
+   "ex2": "Her voice grates on my nerves.",
+   "ex2_ar": "صوتها بيزعجني.",
+   "rel": "shred (يمزق) · scrape (يكشط)"
+  },
+  {
+   "w": "whisk",
+   "ipa": "/wɪsk/",
+   "pron": "ويسك",
+   "pos": "verb",
+   "ar": "يخفق",
+   "ex": "Whisk the eggs until they are fluffy.",
+   "ex_ar": "اخفق البيض لحد ما يبقى هش.",
+   "use": "whisk = يخلط بسرعة بالخفاقة. وكاسم: الخفاقة.",
+   "ex2": "She whisked the cream by hand.",
+   "ex2_ar": "خفقت الكريمة بإيدها.",
+   "rel": "beat (يضرب) · stir (يقلب)"
+  },
+  {
+   "w": "knead",
+   "ipa": "/niːd/",
+   "pron": "نيد",
+   "pos": "verb",
+   "ar": "يعجن",
+   "ex": "Knead the dough for ten minutes.",
+   "ex_ar": "اعجن العجينة عشر دقايق.",
+   "use": "knead = يعجن بالضغط والطي. الحرف k صامت.",
+   "ex2": "My grandmother kneads bread every morning.",
+   "ex2_ar": "جدتي بتعجن عيش كل صباح.",
+   "rel": "mix (يخلط) · work (يشتغل)"
+  },
+  {
+   "w": "marinate",
+   "ipa": "/ˈmærɪneɪt/",
+   "pron": "ماريناِيت",
+   "pos": "verb",
+   "ar": "يتبّل ويخلي ينقع",
+   "ex": "Marinate the meat overnight.",
+   "ex_ar": "تبّل اللحمة واتركها طول الليل.",
+   "use": "marinate = يسيب الأكل في صلصة قبل الطبخ.",
+   "ex2": "The chicken marinated in lemon and garlic.",
+   "ex2_ar": "الفراخ اتبّلت في ليمون وتوم.",
+   "rel": "soak (ينقع) · season (يتبل)"
+  },
+  {
+   "w": "garnish",
+   "ipa": "/ˈɡɑːnɪʃ/",
+   "pron": "جارنِش",
+   "pos": "verb",
+   "ar": "يزيّن الطبق",
+   "ex": "Garnish the dish with fresh herbs.",
+   "ex_ar": "زيّن الطبق بأعشاب طازة.",
+   "use": "garnish = يحط حاجة صغيرة على الأكل للشكل. وكاسم: تزيين.",
+   "ex2": "The soup is garnished with parsley.",
+   "ex2_ar": "الشوربة متزينة بالبقدونس.",
+   "rel": "decorate (يزين) · top (يغطي)"
+  },
+  {
+   "w": "sauce",
+   "ipa": "/sɔːs/",
+   "pron": "سوس",
+   "pos": "noun",
+   "ar": "صلصة",
+   "ex": "The pasta comes with a tomato sauce.",
+   "ex_ar": "المكرونة جاية بصلصة طماطم.",
+   "use": "sauce = سائل بيتحط على الأكل للنكهة.",
+   "ex2": "She made a creamy mushroom sauce.",
+   "ex2_ar": "عملت صلصة مشروم كريمية.",
+   "rel": "dressing (تتبيلة) · gravy (مرق)"
+  },
+  {
+   "w": "dressing",
+   "ipa": "/ˈdresɪŋ/",
+   "pron": "دريسينج",
+   "pos": "noun",
+   "ar": "تتبيلة السلطة",
+   "ex": "I like a lemon and olive oil dressing.",
+   "ex_ar": "بحب تتبيلة ليمون وزيت زيتون.",
+   "use": "dressing = صلصة السلطة. وكمان تضميد الجرح.",
+   "ex2": "Add the dressing just before serving.",
+   "ex2_ar": "ضيف التتبيلة قبل التقديم على طول.",
+   "rel": "sauce (صلصة) · vinaigrette (فينيجريت)"
+  },
+  {
+   "w": "broth",
+   "ipa": "/brɒθ/",
+   "pron": "بروث",
+   "pos": "noun",
+   "ar": "مرق",
+   "ex": "The broth was rich and hot.",
+   "ex_ar": "المرق كان غني وسخن.",
+   "use": "broth = سائل ناتج من سلق لحمة أو خضار.",
+   "ex2": "Chicken broth is good when you have a cold.",
+   "ex2_ar": "مرق الفراخ كويس لما تكون مزكوم.",
+   "rel": "stock (مرق) · soup (شوربة)"
+  },
+  {
+   "w": "stew",
+   "ipa": "/stjuː/",
+   "pron": "ستيو",
+   "pos": "noun",
+   "ar": "يخنة",
+   "ex": "My mother makes a lamb stew on Fridays.",
+   "ex_ar": "أمي بتعمل يخنة ضاني أيام الجمعة.",
+   "use": "stew = أكل بيتطبخ ببطء في سائل. وكفعل: stew.",
+   "ex2": "The beef stew cooked for three hours.",
+   "ex2_ar": "يخنة اللحمة اتطبخت تلات ساعات.",
+   "rel": "casserole (طاجن) · soup (شوربة)"
+  },
+  {
+   "w": "casserole",
+   "ipa": "/ˈkæsərəʊl/",
+   "pron": "كاسَرول",
+   "pos": "noun",
+   "ar": "طاجن",
+   "ex": "She baked a chicken casserole for dinner.",
+   "ex_ar": "خبزت طاجن فراخ للعشا.",
+   "use": "casserole = أكل بيتطبخ في الفرن في طاجن واحد.",
+   "ex2": "The casserole dish is still in the oven.",
+   "ex2_ar": "طبق الطاجن لسه في الفرن.",
+   "rel": "stew (يخنة) · bake (خبز)"
+  },
+  {
+   "w": "pastry",
+   "ipa": "/ˈpeɪstri/",
+   "pron": "پيستري",
+   "pos": "noun",
+   "ar": "معجنات",
+   "ex": "The bakery sells fresh pastries every morning.",
+   "ex_ar": "المخبز بيبيع معجنات طازة كل صباح.",
+   "use": "pastry = عجين محمّر بالزبدة. وبتتقال كمان للحلويات الصغيرة.",
+   "ex2": "This pastry is filled with cream.",
+   "ex2_ar": "المعجنات دي محشية كريمة.",
+   "rel": "cake (كيك) · tart (تارت)"
+  },
+  {
+   "w": "dough",
+   "ipa": "/dəʊ/",
+   "pron": "دو",
+   "pos": "noun",
+   "ar": "عجينة",
+   "ex": "Let the dough rise for an hour.",
+   "ex_ar": "سيب العجينة تخمّر ساعة.",
+   "use": "dough = خليط الدقيق والمية قبل الخبز.",
+   "ex2": "The pizza dough was soft and elastic.",
+   "ex2_ar": "عجينة البيتزا كانت طرية ومرنة.",
+   "rel": "batter (خليط سائل) · paste (معجون)"
+  },
+  {
+   "w": "batter",
+   "ipa": "/ˈbætə/",
+   "pron": "باتَر",
+   "pos": "noun",
+   "ar": "خليط سائل للكيك",
+   "ex": "Pour the batter into the pan.",
+   "ex_ar": "صب الخليط في الصينية.",
+   "use": "batter = خليط سائل من دقيق وبيض ولبن. وكمان: لاعب البيسبول.",
+   "ex2": "She dipped the fish in batter before frying.",
+   "ex2_ar": "غمّست السمك في الخليط قبل القلي.",
+   "rel": "dough (عجين) · mixture (خليط)"
+  },
+  {
+   "w": "crust",
+   "ipa": "/krʌst/",
+   "pron": "كراست",
+   "pos": "noun",
+   "ar": "قشرة",
+   "ex": "The bread has a crisp, golden crust.",
+   "ex_ar": "العيش له قشرة مقرمشة دهبية.",
+   "use": "crust = الطبقة الخارجية للعيش أو الفطيرة.",
+   "ex2": "I always cut the crust off my sandwich.",
+   "ex2_ar": "دايماً بقطع القشرة من الساندوتش.",
+   "rel": "shell (غلاف) · skin (جلد)",
+   "ant": "filling (حشو)"
+  },
+  {
+   "w": "fillet",
+   "ipa": "/ˈfɪlɪt/",
+   "pron": "فيليه",
+   "pos": "noun",
+   "ar": "فيليه",
+   "ex": "I'd like a fish fillet with rice.",
+   "ex_ar": "عايز فيليه سمك مع رز.",
+   "use": "fillet = شريحة لحمة أو سمك من غير عضم.",
+   "ex2": "The chicken fillet was tender and juicy.",
+   "ex2_ar": "فيليه الفراخ كان طري وعصيري.",
+   "rel": "slice (شريحة) · steak (ستيك)"
+  }
+ ],
+ "grammar": {
+  "title": "Passive voice in processes",
+  "ar": "الـ passive بنستخدمه لما نوصف خطوات أو عملية والفاعل مش مهم. present simple passive: am/is/are + تصريف تالت: The onions are chopped and fried. past passive: was/were + تصريف تالت: The dough was left overnight. وبعد modal: must / should / can be + تصريف تالت: The meat must be cooked well. وكمان present perfect passive: has/have been + تصريف تالت: The sauce has been prepared. ولو عايز تذكر الفاعل بنستخدم by.",
+  "examples": [
+   [
+    "The onions are chopped and fried until golden.",
+    "البصل بيتقطع وبيتقلي لحد ما يبقى دهبي."
+   ],
+   [
+    "The dough was left to rise overnight.",
+    "العجينة اتسابت تخمّر طول الليل."
+   ],
+   [
+    "The meat must be cooked thoroughly.",
+    "اللحمة لازم تتطبخ كويس."
+   ],
+   [
+    "The sauce has already been prepared by the chef.",
+    "الصلصة اتحضرت فعلاً من الشيف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How is this stew made?",
+   "ar": "الأكلة دي بتتعمل إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "First, the meat is marinated overnight.",
+   "ar": "أول حاجة، اللحمة بتتتبّل طول الليل."
+  },
+  {
+   "spk": "A",
+   "text": "And then?",
+   "ar": "وبعدين؟"
+  },
+  {
+   "spk": "B",
+   "text": "The onions are diced and fried, and the broth is added.",
+   "ar": "البصل بيتقطع مكعبات وبيتقلي، والمرق بيتضاف."
+  },
+  {
+   "spk": "A",
+   "text": "How long should it be simmered?",
+   "ar": "المفروض يغلي على نار هادية قد إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "It must be simmered for three hours.",
+   "ar": "لازم يغلي ثلات ساعات."
+  },
+  {
+   "spk": "A",
+   "text": "Is it garnished with anything?",
+   "ar": "بيتزين بحاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Fresh herbs are sprinkled on top before serving.",
+   "ar": "بيتحط عليه أعشاب طازة قبل التقديم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The vegetables ___ for five minutes.",
+   "options": [
+    "are steamed",
+    "steam",
+    "are steaming",
+    "have steam"
+   ],
+   "answer": 0,
+   "why": "present passive: are + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The dough ___ overnight.",
+   "options": [
+    "was left",
+    "left",
+    "is leaving",
+    "has leave"
+   ],
+   "answer": 0,
+   "why": "past passive: was + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "The chicken must ___ thoroughly.",
+   "options": [
+    "be cooked",
+    "cooked",
+    "be cooking",
+    "been cooked"
+   ],
+   "answer": 0,
+   "why": "modal + be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to cut food into very small cubes?",
+   "options": [
+    "dice",
+    "peel",
+    "whisk",
+    "grate"
+   ],
+   "answer": 0,
+   "why": "dice = يقطّع مكعبات."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to cook slowly just below boiling?",
+   "options": [
+    "simmer",
+    "grill",
+    "knead",
+    "garnish"
+   ],
+   "answer": 0,
+   "why": "simmer = يغلي على نار هادية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"steam\" mean?",
+   "options": [
+    "يبشر",
+    "يطبخ بالبخار",
+    "يقشّر",
+    "يقطّع مكعبات صغيرة"
+   ],
+   "answer": 1,
+   "why": "steam = يطبخ بالبخار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"garnish\" mean?",
+   "options": [
+    "صلصة",
+    "تتبيلة السلطة",
+    "مرق",
+    "يزيّن الطبق"
+   ],
+   "answer": 3,
+   "why": "garnish = يزيّن الطبق"
+  },
+  {
+   "type": "fill",
+   "q": "___ the soup for twenty minutes.",
+   "answers": [
+    "Simmer"
+   ],
+   "why": "الكلمة المناسبة هنا: simmer (يغلي على نار هادية)"
+  },
+  {
+   "type": "fill",
+   "q": "___ the potatoes before boiling them.",
+   "answers": [
+    "Peel"
+   ],
+   "why": "الكلمة المناسبة هنا: peel (يقشّر)"
+  },
+  {
+   "type": "fill",
+   "q": "___ the meat overnight.",
+   "answers": [
+    "Marinate"
+   ],
+   "why": "الكلمة المناسبة هنا: marinate (يتبّل ويخلي ينقع)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was rich and hot.",
+   "answers": [
+    "broth"
+   ],
+   "why": "الكلمة المناسبة هنا: broth (مرق)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"grill\" mean?",
+   "options": [
+    "مرق",
+    "يتبّل ويخلي ينقع",
+    "يقشّر",
+    "يشوي على النار"
+   ],
+   "answer": 3,
+   "why": "grill = يشوي على النار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"whisk\" mean?",
+   "options": [
+    "يخفق",
+    "يزيّن الطبق",
+    "يخنة",
+    "خليط سائل للكيك"
+   ],
+   "answer": 0,
+   "why": "whisk = يخفق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dressing\" mean?",
+   "options": [
+    "تتبيلة السلطة",
+    "يطبخ بالبخار",
+    "طاجن",
+    "قشرة"
+   ],
+   "answer": 0,
+   "why": "dressing = تتبيلة السلطة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pastry\" mean?",
+   "options": [
+    "يطبخ بالبخار",
+    "معجنات",
+    "يخفق",
+    "قشرة"
+   ],
+   "answer": 1,
+   "why": "pastry = معجنات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fillet\" mean?",
+   "options": [
+    "يطبخ بالبخار",
+    "فيليه",
+    "يخفق",
+    "صلصة"
+   ],
+   "answer": 1,
+   "why": "fillet = فيليه"
+  }
+ ]
+}

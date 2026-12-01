@@ -1,0 +1,521 @@
+{
+ "id": "en-b2-u20-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 20,
+ "unit_title": "Food and cooking",
+ "order": 3,
+ "title": "Eating out and shopping: preferences",
+ "goal": "Talk about restaurants, shops and kitchen equipment, and express preferences and advice.",
+ "explain_ar": "الدرس ده عن المطاعم والتسوق وأدوات المطبخ: buffet, banquet, catering, canteen, bakery, butcher, grocer, deli, aisle, barcode, waitress, cocktail, espresso, latte, herbal, appetiser, cutlery, skillet, blender, kettle, toaster. وفي القواعد: would rather وhad better وit's time وprefer.",
+ "vocab": [
+  {
+   "w": "buffet",
+   "ipa": "/ˈbʊfeɪ/",
+   "pron": "بوفيه",
+   "pos": "noun",
+   "ar": "بوفيه مفتوح",
+   "ex": "Breakfast is served as a buffet.",
+   "ex_ar": "الفطار بيتقدم بوفيه مفتوح.",
+   "use": "buffet = أكل متنوع بيخدم الواحد نفسه منه. النطق فرنسي.",
+   "ex2": "We ate at an all-you-can-eat buffet.",
+   "ex2_ar": "أكلنا في بوفيه مفتوح.",
+   "rel": "self-service (خدمة ذاتية) · spread (مائدة)",
+   "ant": "à la carte (أطباق منفردة)"
+  },
+  {
+   "w": "banquet",
+   "ipa": "/ˈbæŋkwɪt/",
+   "pron": "بانكويت",
+   "pos": "noun",
+   "ar": "مأدبة",
+   "ex": "The mayor hosted a banquet for the guests.",
+   "ex_ar": "العمدة عمل مأدبة للضيوف.",
+   "use": "banquet = وليمة رسمية كبيرة.",
+   "ex2": "A wedding banquet can last for hours.",
+   "ex2_ar": "مأدبة الفرح ممكن تستمر ساعات.",
+   "rel": "feast (وليمة) · dinner party (حفلة عشاء)"
+  },
+  {
+   "w": "catering",
+   "ipa": "/ˈkeɪtərɪŋ/",
+   "pron": "كَيترينج",
+   "pos": "noun",
+   "ar": "خدمة الطعام",
+   "ex": "We hired a catering company for the party.",
+   "ex_ar": "استأجرنا شركة تقديم طعام للحفلة.",
+   "use": "catering = توفير الأكل والمشروبات لمناسبة. والفعل: cater.",
+   "ex2": "The catering was excellent.",
+   "ex2_ar": "خدمة الطعام كانت ممتازة.",
+   "rel": "food service (خدمة طعام)"
+  },
+  {
+   "w": "canteen",
+   "ipa": "/kænˈtiːn/",
+   "pron": "كانتين",
+   "pos": "noun",
+   "ar": "كافتيريا العمل أو المدرسة",
+   "ex": "Lunch at the canteen is cheap.",
+   "ex_ar": "الغدا في الكانتين رخيص.",
+   "use": "canteen = مكان أكل في شغل أو مدرسة.",
+   "ex2": "The school canteen serves healthy meals.",
+   "ex2_ar": "كانتين المدرسة بيقدم وجبات صحية.",
+   "rel": "cafeteria (كافتيريا) · mess hall (قاعة طعام)"
+  },
+  {
+   "w": "bakery",
+   "ipa": "/ˈbeɪkəri/",
+   "pron": "بيكَري",
+   "pos": "noun",
+   "ar": "مخبز",
+   "ex": "The bakery opens at six in the morning.",
+   "ex_ar": "المخبز بيفتح الساعة ستة الصبح.",
+   "use": "bakery = مكان بيخبز ويبيع عيش وكيك.",
+   "ex2": "I bought fresh rolls from the bakery.",
+   "ex2_ar": "اشتريت عيش طازة من المخبز.",
+   "rel": "bread shop (محل عيش) · patisserie (حلواني)"
+  },
+  {
+   "w": "butcher",
+   "ipa": "/ˈbʊtʃə/",
+   "pron": "بوتشَر",
+   "pos": "noun",
+   "ar": "جزار",
+   "ex": "The butcher cut the meat for us.",
+   "ex_ar": "الجزار قطّعلنا اللحمة.",
+   "use": "butcher = اللي بيبيع اللحمة. وكفعل: يقتل بوحشية.",
+   "ex2": "We buy lamb from the local butcher.",
+   "ex2_ar": "بنشتري الضاني من الجزار المحلي.",
+   "rel": "meat seller (بائع لحوم)"
+  },
+  {
+   "w": "grocer",
+   "ipa": "/ˈɡrəʊsə/",
+   "pron": "جروسَر",
+   "pos": "noun",
+   "ar": "بقال",
+   "ex": "The grocer knows all his customers.",
+   "ex_ar": "البقال عارف كل زباينه.",
+   "use": "grocer = صاحب محل بقالة.",
+   "ex2": "She buys vegetables from the grocer on the corner.",
+   "ex2_ar": "بتشتري خضار من البقال اللي على الناصية.",
+   "rel": "shopkeeper (صاحب محل) · merchant (تاجر)"
+  },
+  {
+   "w": "deli",
+   "ipa": "/ˈdeli/",
+   "pron": "ديلي",
+   "pos": "noun",
+   "ar": "محل أطعمة جاهزة",
+   "ex": "We got cold meat and cheese from the deli.",
+   "ex_ar": "جبنا لحوم باردة وجبنة من محل الأطعمة.",
+   "use": "deli = اختصار delicatessen: محل بيبيع أكل جاهز ومنتجات ألبان.",
+   "ex2": "The deli makes great sandwiches.",
+   "ex2_ar": "المحل بيعمل ساندوتشات حلوة.",
+   "rel": "delicatessen (محل أطعمة فاخرة)"
+  },
+  {
+   "w": "aisle",
+   "ipa": "/aɪl/",
+   "pron": "آيل",
+   "pos": "noun",
+   "ar": "ممر بين الرفوف",
+   "ex": "The pasta is in aisle five.",
+   "ex_ar": "المكرونة في الممر الخامس.",
+   "use": "aisle = ممر بين الرفوف أو الكراسي. الحرف s صامت.",
+   "ex2": "Please don't block the aisle.",
+   "ex2_ar": "من فضلك ما تسدش الممر.",
+   "rel": "passage (ممر) · corridor (ممر)"
+  },
+  {
+   "w": "barcode",
+   "ipa": "/ˈbɑːkəʊd/",
+   "pron": "بار كود",
+   "pos": "noun",
+   "ar": "باركود",
+   "ex": "The cashier scanned the barcode.",
+   "ex_ar": "الكاشير مسح الباركود.",
+   "use": "barcode = خطوط بتتقرا بجهاز لتحديد المنتج.",
+   "ex2": "The barcode on the box was damaged.",
+   "ex2_ar": "الباركود على العلبة كان تالف.",
+   "rel": "tag (علامة) · label (ملصق)"
+  },
+  {
+   "w": "waitress",
+   "ipa": "/ˈweɪtrəs/",
+   "pron": "ويتريس",
+   "pos": "noun",
+   "ar": "نادلة",
+   "ex": "The waitress brought us the menu.",
+   "ex_ar": "النادلة جابتلنا المنيو.",
+   "use": "waitress = ست بتخدم الزباين في مطعم. الأحدث: waiter للجنسين.",
+   "ex2": "Our waitress recommended the fish.",
+   "ex2_ar": "النادلة رشحتلنا السمك.",
+   "rel": "server (خادم) · waiter (نادل)",
+   "ant": "customer (زبون)"
+  },
+  {
+   "w": "cocktail",
+   "ipa": "/ˈkɒkteɪl/",
+   "pron": "كوكتيل",
+   "pos": "noun",
+   "ar": "كوكتيل",
+   "ex": "We ordered a fruit cocktail.",
+   "ex_ar": "طلبنا كوكتيل فاكهة.",
+   "use": "cocktail = خليط مشروبات. وكمان: خليط من حاجات: a cocktail of drugs.",
+   "ex2": "A cocktail of chemicals was found in the water.",
+   "ex2_ar": "لقوا خليط مواد كيميائية في الميه.",
+   "rel": "mixture (خليط) · blend (مزيج)"
+  },
+  {
+   "w": "espresso",
+   "ipa": "/eˈspresəʊ/",
+   "pron": "إسبريسو",
+   "pos": "noun",
+   "ar": "إسبريسو",
+   "ex": "He drinks a double espresso every morning.",
+   "ex_ar": "بيشرب إسبريسو دبل كل صباح.",
+   "use": "espresso = قهوة قوية صغيرة بتتعمل بضغط.",
+   "ex2": "An espresso keeps me awake.",
+   "ex2_ar": "الإسبريسو بيصحيني.",
+   "rel": "coffee (قهوة) · latte (لاتيه)"
+  },
+  {
+   "w": "latte",
+   "ipa": "/ˈlɑːteɪ/",
+   "pron": "لاتيه",
+   "pos": "noun",
+   "ar": "لاتيه",
+   "ex": "I'll have a latte, please.",
+   "ex_ar": "هاخد لاتيه لو سمحت.",
+   "use": "latte = قهوة بلبن مبخر كتير.",
+   "ex2": "She orders a soy latte at the café.",
+   "ex2_ar": "بتطلب لاتيه بلبن الصويا في الكافيه.",
+   "rel": "cappuccino (كابتشينو) · coffee (قهوة)"
+  },
+  {
+   "w": "herbal",
+   "ipa": "/ˈhɜːbl/",
+   "pron": "هيربل",
+   "pos": "adjective",
+   "ar": "عشبي",
+   "ex": "She drinks herbal tea before bed.",
+   "ex_ar": "بتشرب شاي أعشاب قبل النوم.",
+   "use": "herbal = مصنوع من أعشاب. في الأمريكي الـ h صامتة.",
+   "ex2": "Herbal remedies are popular in many countries.",
+   "ex2_ar": "العلاجات العشبية مشهورة في بلاد كتير.",
+   "rel": "natural (طبيعي) · plant-based (نباتي)",
+   "ant": "chemical (كيماوي)"
+  },
+  {
+   "w": "appetiser",
+   "ipa": "/ˈæpɪtaɪzə/",
+   "pron": "أپِتايزَر",
+   "pos": "noun",
+   "ar": "مقبلات",
+   "ex": "We shared an appetiser of hummus and bread.",
+   "ex_ar": "قسمنا مقبلات حمص وعيش.",
+   "use": "appetiser = طبق صغير قبل الوجبة. في الأمريكي appetizer.",
+   "ex2": "The appetisers were served cold.",
+   "ex2_ar": "المقبلات اتقدمت باردة.",
+   "rel": "starter (مقبلات) · snack (سناك)",
+   "ant": "dessert (حلو)"
+  },
+  {
+   "w": "cutlery",
+   "ipa": "/ˈkʌtləri/",
+   "pron": "كاتلَري",
+   "pos": "noun",
+   "ar": "أدوات المائدة",
+   "ex": "Please put the cutlery on the table.",
+   "ex_ar": "من فضلك حط أدوات المائدة على الترابيزة.",
+   "use": "cutlery = شوك وسكاكين ومعالق. اسم غير معدود.",
+   "ex2": "We need extra cutlery for the guests.",
+   "ex2_ar": "محتاجين أدوات مائدة زيادة للضيوف.",
+   "rel": "silverware (أدوات فضة) · utensils (أدوات)"
+  },
+  {
+   "w": "skillet",
+   "ipa": "/ˈskɪlɪt/",
+   "pron": "سكيليت",
+   "pos": "noun",
+   "ar": "طاسة",
+   "ex": "Fry the eggs in a hot skillet.",
+   "ex_ar": "اقلي البيض في طاسة سخنة.",
+   "use": "skillet = طاسة تقلي (أمريكي). في البريطاني frying pan.",
+   "ex2": "He cooked the steak in a cast-iron skillet.",
+   "ex2_ar": "طبخ الستيك في طاسة حديد.",
+   "rel": "frying pan (طاسة قلي) · pan (طاسة)"
+  },
+  {
+   "w": "blender",
+   "ipa": "/ˈblendə/",
+   "pron": "بليندَر",
+   "pos": "noun",
+   "ar": "خلاط",
+   "ex": "Put the fruit in the blender.",
+   "ex_ar": "حط الفاكهة في الخلاط.",
+   "use": "blender = جهاز بيخلط ويطحن الأكل.",
+   "ex2": "The blender is too loud at breakfast.",
+   "ex2_ar": "الخلاط صوته عالي وقت الفطار.",
+   "rel": "mixer (خلاط) · processor (محضر طعام)"
+  },
+  {
+   "w": "kettle",
+   "ipa": "/ˈketl/",
+   "pron": "كيتل",
+   "pos": "noun",
+   "ar": "غلاية",
+   "ex": "Put the kettle on and make some tea.",
+   "ex_ar": "شغّل الغلاية واعمل شوية شاي.",
+   "use": "kettle = إناء بيغلّي الميه.",
+   "ex2": "The kettle boils in two minutes.",
+   "ex2_ar": "الغلاية بتغلي في دقيقتين.",
+   "rel": "pot (حلة) · boiler (غلاية)"
+  }
+ ],
+ "grammar": {
+  "title": "Preferences: would rather, had better, it's time",
+  "ar": "للتفضيل والنصيحة: would rather + مصدر (من غير to): I'd rather eat at home. ولو الفاعل مختلف بنستخدم would rather + فاعل + past simple: I'd rather you paid the bill. had better + مصدر = الأحسن إنك (تحذير أو نصيحة قوية): You'd better book a table. it's time + فاعل + past simple: It's time we left. وللتفضيل العام: prefer + ing to + ing: I prefer cooking to eating out. ولاحظ إن الماضي هنا بيتقال للحاضر أو المستقبل.",
+  "examples": [
+   [
+    "I'd rather eat at home tonight.",
+    "أفضّل آكل في البيت الليلة."
+   ],
+   [
+    "I'd rather you paid the bill.",
+    "أفضّل إنك إنت اللي تدفع الحساب."
+   ],
+   [
+    "You'd better book a table early.",
+    "الأحسن تحجز ترابيزة بدري."
+   ],
+   [
+    "It's time we ordered dessert.",
+    "حان وقت إننا نطلب الحلو."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "We'd better book a table. The restaurant is always busy.",
+   "ar": "الأحسن نحجز ترابيزة. المطعم دايماً زحمة."
+  },
+  {
+   "spk": "B",
+   "text": "I'd rather try the new buffet.",
+   "ar": "أفضّل نجرب البوفيه الجديد."
+  },
+  {
+   "spk": "A",
+   "text": "I'd rather you chose. You know the best places.",
+   "ar": "أفضّل إنك إنت تختار. إنت عارف أحسن الأماكن."
+  },
+  {
+   "spk": "B",
+   "text": "Fine. It's time we tried something different.",
+   "ar": "تمام. حان الوقت نجرب حاجة مختلفة."
+  },
+  {
+   "spk": "A",
+   "text": "The waitress said the appetisers are excellent.",
+   "ar": "النادلة قالت إن المقبلات ممتازة."
+  },
+  {
+   "spk": "B",
+   "text": "I prefer sharing starters to ordering my own.",
+   "ar": "أفضّل أشارك المقبلات على إني أطلب لوحدي."
+  },
+  {
+   "spk": "A",
+   "text": "And I'd rather have an espresso than a latte after dinner.",
+   "ar": "وأفضّل إسبريسو على لاتيه بعد العشا."
+  },
+  {
+   "spk": "B",
+   "text": "You'd better leave a tip, then!",
+   "ar": "يبقى الأحسن تسيب بقشيش!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I'd rather ___ at home tonight.",
+   "options": [
+    "eat",
+    "to eat",
+    "eating",
+    "ate"
+   ],
+   "answer": 0,
+   "why": "would rather + مصدر من غير to."
+  },
+  {
+   "type": "mcq",
+   "q": "I'd rather you ___ the bill.",
+   "options": [
+    "paid",
+    "pay",
+    "to pay",
+    "will pay"
+   ],
+   "answer": 0,
+   "why": "would rather + فاعل + past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "It's time we ___ home.",
+   "options": [
+    "went",
+    "go",
+    "to go",
+    "going"
+   ],
+   "answer": 0,
+   "why": "it's time + فاعل + past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who sells meat?",
+   "options": [
+    "butcher",
+    "grocer",
+    "waitress",
+    "baker"
+   ],
+   "answer": 0,
+   "why": "butcher = جزار."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a small dish before the main meal?",
+   "options": [
+    "appetiser",
+    "banquet",
+    "cocktail",
+    "cutlery"
+   ],
+   "answer": 0,
+   "why": "appetiser = مقبلات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"catering\" mean?",
+   "options": [
+    "جزار",
+    "خدمة الطعام",
+    "مخبز",
+    "كافتيريا العمل أو المدرسة"
+   ],
+   "answer": 1,
+   "why": "catering = خدمة الطعام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"barcode\" mean?",
+   "options": [
+    "نادلة",
+    "كوكتيل",
+    "إسبريسو",
+    "باركود"
+   ],
+   "answer": 3,
+   "why": "barcode = باركود"
+  },
+  {
+   "type": "fill",
+   "q": "Breakfast is served as a ___.",
+   "answers": [
+    "buffet"
+   ],
+   "why": "الكلمة المناسبة هنا: buffet (بوفيه مفتوح)"
+  },
+  {
+   "type": "fill",
+   "q": "The mayor hosted a ___ for the guests.",
+   "answers": [
+    "banquet"
+   ],
+   "why": "الكلمة المناسبة هنا: banquet (مأدبة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ cut the meat for us.",
+   "answers": [
+    "butcher"
+   ],
+   "why": "الكلمة المناسبة هنا: butcher (جزار)"
+  },
+  {
+   "type": "fill",
+   "q": "He drinks a double ___ every morning.",
+   "answers": [
+    "espresso"
+   ],
+   "why": "الكلمة المناسبة هنا: espresso (إسبريسو)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"banquet\" mean?",
+   "options": [
+    "إسبريسو",
+    "ممر بين الرفوف",
+    "مخبز",
+    "مأدبة"
+   ],
+   "answer": 3,
+   "why": "banquet = مأدبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grocer\" mean?",
+   "options": [
+    "بقال",
+    "باركود",
+    "لاتيه",
+    "طاسة"
+   ],
+   "answer": 0,
+   "why": "grocer = بقال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cocktail\" mean?",
+   "options": [
+    "كوكتيل",
+    "خدمة الطعام",
+    "عشبي",
+    "خلاط"
+   ],
+   "answer": 0,
+   "why": "cocktail = كوكتيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appetiser\" mean?",
+   "options": [
+    "خدمة الطعام",
+    "مقبلات",
+    "بقال",
+    "خلاط"
+   ],
+   "answer": 1,
+   "why": "appetiser = مقبلات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kettle\" mean?",
+   "options": [
+    "خدمة الطعام",
+    "غلاية",
+    "بقال",
+    "نادلة"
+   ],
+   "answer": 1,
+   "why": "kettle = غلاية"
+  }
+ ]
+}

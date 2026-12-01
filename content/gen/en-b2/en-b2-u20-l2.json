@@ -1,0 +1,526 @@
+{
+ "id": "en-b2-u20-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 20,
+ "unit_title": "Food and cooking",
+ "order": 2,
+ "title": "Nutrition and health: quantifiers",
+ "goal": "Talk about food and nutrition, allergies and eating habits, and say how much or how many with precision.",
+ "explain_ar": "الدرس ده عن التغذية والصحة: carbohydrate, vitamin, mineral, additive, preservative, processed, canned, balanced, appetite, craving, famished, sip, gulp, chew, swallow, digest, bloated, indigestion, intolerance, gluten, lactose, beverage, sausage, poultry, seafood, shellfish, vegan. وفي القواعد: quantifiers (a few / few / a little / little / a great deal of / the number of).",
+ "vocab": [
+  {
+   "w": "carbohydrate",
+   "ipa": "/ˌkɑːbəʊˈhaɪdreɪt/",
+   "pron": "كاربوهايدريت",
+   "pos": "noun",
+   "ar": "كربوهيدرات",
+   "ex": "Rice and bread are rich in carbohydrate.",
+   "ex_ar": "الرز والعيش غنيين بالكربوهيدرات.",
+   "use": "carbohydrate = مادة غذائية بتدي الجسم طاقة. بتتقال كمان carbs.",
+   "ex2": "Athletes eat extra carbohydrates before a race.",
+   "ex2_ar": "الرياضيين بياكلوا كربوهيدرات زيادة قبل السباق.",
+   "rel": "carbs (كارب) · starch (نشا)"
+  },
+  {
+   "w": "vitamin",
+   "ipa": "/ˈvɪtəmɪn/",
+   "pron": "ڤيتَمِن",
+   "pos": "noun",
+   "ar": "فيتامين",
+   "ex": "Oranges are full of vitamin C.",
+   "ex_ar": "البرتقان مليان فيتامين سي.",
+   "use": "vitamin = مادة ضرورية للجسم بكميات صغيرة.",
+   "ex2": "She takes a vitamin tablet every day.",
+   "ex2_ar": "بتاخد قرص فيتامين كل يوم.",
+   "rel": "nutrient (عنصر غذائي) · supplement (مكمل)"
+  },
+  {
+   "w": "mineral",
+   "ipa": "/ˈmɪnərəl/",
+   "pron": "مينَرَل",
+   "pos": "noun",
+   "ar": "معدن",
+   "ex": "Milk contains minerals such as calcium.",
+   "ex_ar": "اللبن فيه معادن زي الكالسيوم.",
+   "use": "mineral = عنصر طبيعي ضروري للجسم. وكمان: mineral water.",
+   "ex2": "We buy mineral water in big bottles.",
+   "ex2_ar": "بنشتري ميه معدنية في زجاجات كبيرة.",
+   "rel": "element (عنصر) · nutrient (عنصر غذائي)"
+  },
+  {
+   "w": "additive",
+   "ipa": "/ˈædətɪv/",
+   "pron": "أدِتيڤ",
+   "pos": "noun",
+   "ar": "مادة مضافة",
+   "ex": "This juice contains no artificial additives.",
+   "ex_ar": "العصير ده مفيهوش إضافات صناعية.",
+   "use": "additive = مادة بتتضاف للأكل للنكهة أو الحفظ.",
+   "ex2": "Some additives can cause allergies.",
+   "ex2_ar": "بعض الإضافات ممكن تسبب حساسية.",
+   "rel": "preservative (مادة حافظة) · ingredient (مكون)"
+  },
+  {
+   "w": "preservative",
+   "ipa": "/prɪˈzɜːvətɪv/",
+   "pron": "پريزيرڤَتيڤ",
+   "pos": "noun",
+   "ar": "مادة حافظة",
+   "ex": "Salt is a natural preservative.",
+   "ex_ar": "الملح مادة حافظة طبيعية.",
+   "use": "preservative = مادة بتحمي الأكل من الفساد.",
+   "ex2": "The bread contains no preservatives.",
+   "ex2_ar": "العيش مفيهوش مواد حافظة.",
+   "rel": "additive (إضافة) · conservator (حافظ)"
+  },
+  {
+   "w": "processed",
+   "ipa": "/ˈprəʊsest/",
+   "pron": "پروسِست",
+   "pos": "adjective",
+   "ar": "مصنّع",
+   "ex": "Try to avoid processed food.",
+   "ex_ar": "حاول تتجنب الأكل المصنّع.",
+   "use": "processed = اتعمله معالجة صناعية قبل البيع.",
+   "ex2": "Processed meat contains a lot of salt.",
+   "ex2_ar": "اللحوم المصنّعة فيها ملح كتير.",
+   "rel": "manufactured (مصنّع) · refined (مكرر)",
+   "ant": "fresh (طازة)"
+  },
+  {
+   "w": "canned",
+   "ipa": "/kænd/",
+   "pron": "كاند",
+   "pos": "adjective",
+   "ar": "معلّب",
+   "ex": "We kept some canned beans for emergencies.",
+   "ex_ar": "خزّنا فول معلّب للطوارئ.",
+   "use": "canned = محفوظ في علبة معدن. في البريطاني بيتقال tinned.",
+   "ex2": "Canned tomatoes are cheap and useful.",
+   "ex2_ar": "الطماطم المعلبة رخيصة ومفيدة.",
+   "rel": "tinned (معلب) · preserved (محفوظ)",
+   "ant": "fresh (طازة)"
+  },
+  {
+   "w": "balanced",
+   "ipa": "/ˈbælənst/",
+   "pron": "بالَنست",
+   "pos": "adjective",
+   "ar": "متوازن",
+   "ex": "A balanced diet includes fruit and vegetables.",
+   "ex_ar": "النظام المتوازن بيشمل فاكهة وخضار.",
+   "use": "balanced = فيه كل العناصر بنسب مناسبة.",
+   "ex2": "She gave a balanced view of the problem.",
+   "ex2_ar": "قدمت رأي متوازن عن المشكلة.",
+   "rel": "even (متساوي) · fair (عادل)",
+   "ant": "unbalanced (غير متوازن)"
+  },
+  {
+   "w": "appetite",
+   "ipa": "/ˈæpɪtaɪt/",
+   "pron": "أپِتايت",
+   "pos": "noun",
+   "ar": "شهية",
+   "ex": "The long walk gave us a good appetite.",
+   "ex_ar": "المشوار الطويل فتحلنا الشهية.",
+   "use": "appetite = الرغبة في الأكل. وكمان الرغبة في شيء: appetite for adventure.",
+   "ex2": "He lost his appetite when he got ill.",
+   "ex2_ar": "فقد شهيته لما مرض.",
+   "rel": "hunger (جوع) · desire (رغبة)"
+  },
+  {
+   "w": "craving",
+   "ipa": "/ˈkreɪvɪŋ/",
+   "pron": "كرَيڤينج",
+   "pos": "noun",
+   "ar": "رغبة شديدة في أكلة",
+   "ex": "I have a craving for chocolate.",
+   "ex_ar": "عندي رغبة شديدة في الشوكولاتة.",
+   "use": "craving = اشتهاء قوي لحاجة معينة. والفعل: crave.",
+   "ex2": "Pregnant women often have strange cravings.",
+   "ex2_ar": "الحوامل كتير بيكون عندهم اشتهاء غريب.",
+   "rel": "longing (شوق) · yearning (تلهف)"
+  },
+  {
+   "w": "famished",
+   "ipa": "/ˈfæmɪʃt/",
+   "pron": "فاميشت",
+   "pos": "adjective",
+   "ar": "جعان جداً",
+   "ex": "I'm famished. When is dinner?",
+   "ex_ar": "أنا جعان جداً. العشا امتى؟",
+   "use": "famished = جوعان لدرجة كبيرة، كلام عامي.",
+   "ex2": "We were famished after the hike.",
+   "ex2_ar": "كنا جعانين جداً بعد المشي.",
+   "rel": "starving (جعان جداً) · hungry (جعان)",
+   "ant": "full (شبعان)"
+  },
+  {
+   "w": "sip",
+   "ipa": "/sɪp/",
+   "pron": "سيب",
+   "pos": "verb",
+   "ar": "يرتشف",
+   "ex": "She sipped her tea slowly.",
+   "ex_ar": "ارتشفت شايها ببطء.",
+   "use": "sip = يشرب بكميات صغيرة. وكاسم: رشفة.",
+   "ex2": "Take a sip and tell me what you think.",
+   "ex2_ar": "خد رشفة وقولي رأيك.",
+   "rel": "taste (يتذوق) · drink (يشرب)",
+   "ant": "gulp (يبلع بسرعة)"
+  },
+  {
+   "w": "gulp",
+   "ipa": "/ɡʌlp/",
+   "pron": "جالب",
+   "pos": "verb",
+   "ar": "يبلع بسرعة",
+   "ex": "He gulped down a glass of water.",
+   "ex_ar": "شرب كوباية ميه في جرعة واحدة.",
+   "use": "gulp = يبلع بسرعة وبكميات كبيرة. وكاسم: جرعة.",
+   "ex2": "Don't gulp your food.",
+   "ex2_ar": "ما تبلعش أكلك بسرعة.",
+   "rel": "swallow (يبلع) · swig (يجرع)",
+   "ant": "sip (يرتشف)"
+  },
+  {
+   "w": "chew",
+   "ipa": "/tʃuː/",
+   "pron": "تشو",
+   "pos": "verb",
+   "ar": "يمضغ",
+   "ex": "Chew your food slowly.",
+   "ex_ar": "امضغ أكلك ببطء.",
+   "use": "chew = يطحن الأكل بالأسنان.",
+   "ex2": "The dog chewed the bone for hours.",
+   "ex2_ar": "الكلب مضغ العضمة ساعات.",
+   "rel": "munch (يقضم) · bite (يعض)"
+  },
+  {
+   "w": "swallow",
+   "ipa": "/ˈswɒləʊ/",
+   "pron": "سووُلو",
+   "pos": "verb",
+   "ar": "يبلع",
+   "ex": "It hurts when I swallow.",
+   "ex_ar": "بيوجعني لما ببلع.",
+   "use": "swallow = يمرر الأكل لحلقه. وكاسم: طائر السنونو.",
+   "ex2": "He swallowed the medicine with water.",
+   "ex2_ar": "بلع الدوا بالميه.",
+   "rel": "gulp (يبلع) · consume (يستهلك)",
+   "ant": "spit (يبصق)"
+  },
+  {
+   "w": "digest",
+   "ipa": "/daɪˈdʒest/",
+   "pron": "دايجِست",
+   "pos": "verb",
+   "ar": "يهضم",
+   "ex": "Some foods are hard to digest.",
+   "ex_ar": "بعض الأكلات صعب تتهضم.",
+   "use": "digest = يحلل الأكل في المعدة. وكمان: يستوعب معلومات.",
+   "ex2": "I need time to digest all this information.",
+   "ex2_ar": "محتاج وقت أستوعب كل المعلومات دي.",
+   "rel": "absorb (يمتص) · process (يعالج)"
+  },
+  {
+   "w": "bloated",
+   "ipa": "/ˈbləʊtɪd/",
+   "pron": "بلوتِد",
+   "pos": "adjective",
+   "ar": "منتفخ",
+   "ex": "I feel bloated after eating beans.",
+   "ex_ar": "حاسس بانتفاخ بعد الفول.",
+   "use": "bloated = بطنك منفوخة من الأكل أو الغازات.",
+   "ex2": "A bloated stomach is uncomfortable.",
+   "ex2_ar": "البطن المنتفخة مش مريحة.",
+   "rel": "swollen (منتفخ) · stuffed (محشو)",
+   "ant": "flat (مسطح)"
+  },
+  {
+   "w": "indigestion",
+   "ipa": "/ˌɪndɪˈdʒestʃən/",
+   "pron": "إنديجِستشِن",
+   "pos": "noun",
+   "ar": "عسر هضم",
+   "ex": "Spicy food gives him indigestion.",
+   "ex_ar": "الأكل الحار بيسبب له عسر هضم.",
+   "use": "indigestion = ألم في المعدة بعد الأكل.",
+   "ex2": "She took a tablet for her indigestion.",
+   "ex2_ar": "خدت قرص لعسر الهضم.",
+   "rel": "heartburn (حرقان) · upset stomach (معدة مضطربة)"
+  },
+  {
+   "w": "intolerance",
+   "ipa": "/ɪnˈtɒlərəns/",
+   "pron": "إنتولَرِنس",
+   "pos": "noun",
+   "ar": "عدم تحمل",
+   "ex": "He has a lactose intolerance.",
+   "ex_ar": "عنده عدم تحمل للاكتوز.",
+   "use": "intolerance = عدم قدرة الجسم على تقبل مادة. وكمان عدم تسامح مع الآخرين.",
+   "ex2": "Religious intolerance causes conflict.",
+   "ex2_ar": "التعصب الديني بيسبب صراعات.",
+   "rel": "allergy (حساسية) · prejudice (تحيز)",
+   "ant": "tolerance (تسامح)"
+  },
+  {
+   "w": "gluten",
+   "ipa": "/ˈɡluːtn/",
+   "pron": "جلوتِن",
+   "pos": "noun",
+   "ar": "الجلوتين",
+   "ex": "She can't eat anything containing gluten.",
+   "ex_ar": "هي مش بتقدر تاكل أي حاجة فيها جلوتين.",
+   "use": "gluten = بروتين موجود في القمح.",
+   "ex2": "The bakery sells gluten-free bread.",
+   "ex2_ar": "المخبز بيبيع عيش من غير جلوتين.",
+   "rel": "protein (بروتين) · wheat protein (بروتين القمح)"
+  }
+ ],
+ "grammar": {
+  "title": "Quantifiers",
+  "ar": "الـ quantifiers بتحدد الكمية. مع المعدود: a few (شوية، إيجابي) / few (قليل، سلبي) / a number of / several / many / a great many. ومع غير المعدود: a little (شوية، إيجابي) / little (قليل، سلبي) / a great deal of / much. ومع الاتنين: plenty of / a lot of / some / any / enough / most / all / no. وبنقول: Few people eat enough fibre (قليل أوي). A few people did (شوية). The number of ... بيجي بعده فعل مفرد، لكن A number of ... فعل جمع.",
+  "examples": [
+   [
+    "Few people eat enough fibre.",
+    "ناس قليلة أوي هي اللي بتاكل ألياف كفاية."
+   ],
+   [
+    "I have a little time, so let's have a coffee.",
+    "عندي شوية وقت، يلا نشرب قهوة."
+   ],
+   [
+    "A great deal of sugar is hidden in processed food.",
+    "كمية كبيرة من السكر مخفية في الأكل المصنّع."
+   ],
+   [
+    "The number of vegans is growing.",
+    "عدد النباتيين في زيادة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I'm famished. Is there any food left?",
+   "ar": "أنا جعان جداً. فيه أكل متبقي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only a little rice and a few beans.",
+   "ar": "شوية رز وشوية فول بس."
+  },
+  {
+   "spk": "A",
+   "text": "I'd like something balanced, with plenty of vitamins.",
+   "ar": "عايز حاجة متوازنة فيها فيتامينات كتير."
+  },
+  {
+   "spk": "B",
+   "text": "A great deal of processed food has too much salt.",
+   "ar": "كمية كبيرة من الأكل المصنّع فيها ملح كتير."
+  },
+  {
+   "spk": "A",
+   "text": "True. Few of my friends cook at home.",
+   "ar": "صح. قليل من أصحابي بيطبخوا في البيت."
+  },
+  {
+   "spk": "B",
+   "text": "The number of people with gluten intolerance is rising.",
+   "ar": "عدد الناس اللي عندهم عدم تحمل للجلوتين بيزيد."
+  },
+  {
+   "spk": "A",
+   "text": "Chew slowly and you will digest it better.",
+   "ar": "امضغ ببطء وهتهضمه أحسن."
+  },
+  {
+   "spk": "B",
+   "text": "Good advice. I have little appetite today anyway.",
+   "ar": "نصيحة حلوة. أنا شهيتي قليلة النهارده أصلاً."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "There is ___ milk left, so we can make tea.",
+   "options": [
+    "a little",
+    "a few",
+    "many",
+    "several"
+   ],
+   "answer": 0,
+   "why": "milk غير معدود: a little."
+  },
+  {
+   "type": "mcq",
+   "q": "___ people eat enough fibre. It's a real problem.",
+   "options": [
+    "Few",
+    "A little",
+    "Much",
+    "A great deal of"
+   ],
+   "answer": 0,
+   "why": "few + معدود = قليل أوي (سلبي)."
+  },
+  {
+   "type": "mcq",
+   "q": "The number of vegans ___ growing.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have been"
+   ],
+   "answer": 0,
+   "why": "The number of + فعل مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a very strong wish for a particular food?",
+   "options": [
+    "craving",
+    "appetite",
+    "additive",
+    "gluten"
+   ],
+   "answer": 0,
+   "why": "craving = اشتهاء شديد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to drink in small amounts?",
+   "options": [
+    "sip",
+    "gulp",
+    "chew",
+    "digest"
+   ],
+   "answer": 0,
+   "why": "sip = يرتشف."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mineral\" mean?",
+   "options": [
+    "مصنّع",
+    "معدن",
+    "مادة حافظة",
+    "مادة مضافة"
+   ],
+   "answer": 1,
+   "why": "mineral = معدن"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"craving\" mean?",
+   "options": [
+    "جعان جداً",
+    "يرتشف",
+    "يبلع بسرعة",
+    "رغبة شديدة في أكلة"
+   ],
+   "answer": 3,
+   "why": "craving = رغبة شديدة في أكلة"
+  },
+  {
+   "type": "fill",
+   "q": "Rice and bread are rich in ___.",
+   "answers": [
+    "carbohydrate"
+   ],
+   "why": "الكلمة المناسبة هنا: carbohydrate (كربوهيدرات)"
+  },
+  {
+   "type": "fill",
+   "q": "Oranges are full of ___ C.",
+   "answers": [
+    "vitamin"
+   ],
+   "why": "الكلمة المناسبة هنا: vitamin (فيتامين)"
+  },
+  {
+   "type": "fill",
+   "q": "The long walk gave us a good ___.",
+   "answers": [
+    "appetite"
+   ],
+   "why": "الكلمة المناسبة هنا: appetite (شهية)"
+  },
+  {
+   "type": "fill",
+   "q": "He ___ down a glass of water.",
+   "answers": [
+    "gulped"
+   ],
+   "why": "الكلمة المناسبة هنا: gulp (يبلع بسرعة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"vitamin\" mean?",
+   "options": [
+    "يبلع بسرعة",
+    "شهية",
+    "مادة حافظة",
+    "فيتامين"
+   ],
+   "answer": 3,
+   "why": "vitamin = فيتامين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"canned\" mean?",
+   "options": [
+    "معلّب",
+    "رغبة شديدة في أكلة",
+    "يمضغ",
+    "عسر هضم"
+   ],
+   "answer": 0,
+   "why": "canned = معلّب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sip\" mean?",
+   "options": [
+    "يرتشف",
+    "معدن",
+    "يبلع",
+    "عدم تحمل"
+   ],
+   "answer": 0,
+   "why": "sip = يرتشف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"digest\" mean?",
+   "options": [
+    "معدن",
+    "يهضم",
+    "معلّب",
+    "عدم تحمل"
+   ],
+   "answer": 1,
+   "why": "digest = يهضم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gluten\" mean?",
+   "options": [
+    "معدن",
+    "الجلوتين",
+    "معلّب",
+    "جعان جداً"
+   ],
+   "answer": 1,
+   "why": "gluten = الجلوتين"
+  }
+ ]
+}

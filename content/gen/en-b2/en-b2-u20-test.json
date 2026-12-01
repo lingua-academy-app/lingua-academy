@@ -1,0 +1,444 @@
+{
+ "id": "en-b2-u20-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 20,
+ "unit_title": "Food and cooking",
+ "order": 4,
+ "title": "Unit 20 review test: Food and cooking",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة العشرين: كلمات الطبخ والتغذية والمطاعم والتسوق، وقواعد الوحدة (الـ passive في وصف الخطوات، وquantifiers، وwould rather / had better / it's time). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "chew",
+   "ipa": "/tʃuː/",
+   "pron": "تشو",
+   "pos": "verb",
+   "ar": "يمضغ",
+   "ex": "Chew your food slowly.",
+   "ex_ar": "امضغ أكلك ببطء.",
+   "use": "chew = يطحن الأكل بالأسنان.",
+   "ex2": "The dog chewed the bone for hours.",
+   "ex2_ar": "الكلب مضغ العضمة ساعات.",
+   "rel": "munch (يقضم) · bite (يعض)"
+  },
+  {
+   "w": "simmer",
+   "ipa": "/ˈsɪmə/",
+   "pron": "سيمَر",
+   "pos": "verb",
+   "ar": "يغلي على نار هادية",
+   "ex": "Simmer the soup for twenty minutes.",
+   "ex_ar": "سيّب الشوربة تغلي على نار هادية عشرين دقيقة.",
+   "use": "simmer = يطبخ على حرارة قريبة من الغليان من غير ما يفور.",
+   "ex2": "The sauce simmered slowly on the stove.",
+   "ex2_ar": "الصلصة غلت ببطء على البوتاجاز.",
+   "rel": "boil (يغلي) · stew (يطبخ ببطء)",
+   "ant": "freeze (يجمد)"
+  },
+  {
+   "w": "waitress",
+   "ipa": "/ˈweɪtrəs/",
+   "pron": "ويتريس",
+   "pos": "noun",
+   "ar": "نادلة",
+   "ex": "The waitress brought us the menu.",
+   "ex_ar": "النادلة جابتلنا المنيو.",
+   "use": "waitress = ست بتخدم الزباين في مطعم. الأحدث: waiter للجنسين.",
+   "ex2": "Our waitress recommended the fish.",
+   "ex2_ar": "النادلة رشحتلنا السمك.",
+   "rel": "server (خادم) · waiter (نادل)",
+   "ant": "customer (زبون)"
+  },
+  {
+   "w": "intolerance",
+   "ipa": "/ɪnˈtɒlərəns/",
+   "pron": "إنتولَرِنس",
+   "pos": "noun",
+   "ar": "عدم تحمل",
+   "ex": "He has a lactose intolerance.",
+   "ex_ar": "عنده عدم تحمل للاكتوز.",
+   "use": "intolerance = عدم قدرة الجسم على تقبل مادة. وكمان عدم تسامح مع الآخرين.",
+   "ex2": "Religious intolerance causes conflict.",
+   "ex2_ar": "التعصب الديني بيسبب صراعات.",
+   "rel": "allergy (حساسية) · prejudice (تحيز)",
+   "ant": "tolerance (تسامح)"
+  },
+  {
+   "w": "stew",
+   "ipa": "/stjuː/",
+   "pron": "ستيو",
+   "pos": "noun",
+   "ar": "يخنة",
+   "ex": "My mother makes a lamb stew on Fridays.",
+   "ex_ar": "أمي بتعمل يخنة ضاني أيام الجمعة.",
+   "use": "stew = أكل بيتطبخ ببطء في سائل. وكفعل: stew.",
+   "ex2": "The beef stew cooked for three hours.",
+   "ex2_ar": "يخنة اللحمة اتطبخت تلات ساعات.",
+   "rel": "casserole (طاجن) · soup (شوربة)"
+  },
+  {
+   "w": "additive",
+   "ipa": "/ˈædətɪv/",
+   "pron": "أدِتيڤ",
+   "pos": "noun",
+   "ar": "مادة مضافة",
+   "ex": "This juice contains no artificial additives.",
+   "ex_ar": "العصير ده مفيهوش إضافات صناعية.",
+   "use": "additive = مادة بتتضاف للأكل للنكهة أو الحفظ.",
+   "ex2": "Some additives can cause allergies.",
+   "ex2_ar": "بعض الإضافات ممكن تسبب حساسية.",
+   "rel": "preservative (مادة حافظة) · ingredient (مكون)"
+  },
+  {
+   "w": "whisk",
+   "ipa": "/wɪsk/",
+   "pron": "ويسك",
+   "pos": "verb",
+   "ar": "يخفق",
+   "ex": "Whisk the eggs until they are fluffy.",
+   "ex_ar": "اخفق البيض لحد ما يبقى هش.",
+   "use": "whisk = يخلط بسرعة بالخفاقة. وكاسم: الخفاقة.",
+   "ex2": "She whisked the cream by hand.",
+   "ex2_ar": "خفقت الكريمة بإيدها.",
+   "rel": "beat (يضرب) · stir (يقلب)"
+  },
+  {
+   "w": "catering",
+   "ipa": "/ˈkeɪtərɪŋ/",
+   "pron": "كَيترينج",
+   "pos": "noun",
+   "ar": "خدمة الطعام",
+   "ex": "We hired a catering company for the party.",
+   "ex_ar": "استأجرنا شركة تقديم طعام للحفلة.",
+   "use": "catering = توفير الأكل والمشروبات لمناسبة. والفعل: cater.",
+   "ex2": "The catering was excellent.",
+   "ex2_ar": "خدمة الطعام كانت ممتازة.",
+   "rel": "food service (خدمة طعام)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 20 review",
+  "ar": "مراجعة قواعد الوحدة: الـ passive في وصف الخطوات، وquantifiers، وwould rather وhad better وit's time.",
+  "examples": [
+   [
+    "The onions are chopped and fried until golden.",
+    "البصل بيتقطع وبيتقلي لحد ما يبقى دهبي."
+   ],
+   [
+    "Few people eat enough fibre.",
+    "ناس قليلة أوي بتاكل ألياف كفاية."
+   ],
+   [
+    "You'd better book a table early.",
+    "الأحسن تحجز ترابيزة بدري."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How is this stew made?",
+   "ar": "الأكلة دي بتتعمل إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "The meat is marinated overnight, then simmered for hours.",
+   "ar": "اللحمة بتتتبّل طول الليل وبعدين بتغلي ساعات."
+  },
+  {
+   "spk": "A",
+   "text": "A great deal of salt is hidden in processed food.",
+   "ar": "كمية كبيرة من الملح مخفية في الأكل المصنّع."
+  },
+  {
+   "spk": "B",
+   "text": "I'd rather cook fresh food at home.",
+   "ar": "أفضّل أطبخ أكل طازة في البيت."
+  },
+  {
+   "spk": "A",
+   "text": "We'd better book a table at the new buffet.",
+   "ar": "الأحسن نحجز ترابيزة في البوفيه الجديد."
+  },
+  {
+   "spk": "B",
+   "text": "The number of vegans is growing, so there is a vegan menu.",
+   "ar": "عدد النباتيين بيزيد فبقى فيه منيو نباتي."
+  },
+  {
+   "spk": "A",
+   "text": "It's time we tried something different.",
+   "ar": "حان الوقت نجرب حاجة مختلفة."
+  },
+  {
+   "spk": "B",
+   "text": "Great. I'll have an espresso afterwards.",
+   "ar": "حلو. هاخد إسبريسو بعدها."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The vegetables ___ for five minutes.",
+   "options": [
+    "are steamed",
+    "steam",
+    "are steaming",
+    "have steam"
+   ],
+   "answer": 0,
+   "why": "present passive."
+  },
+  {
+   "type": "mcq",
+   "q": "The chicken must ___ thoroughly.",
+   "options": [
+    "be cooked",
+    "cooked",
+    "be cooking",
+    "been cooked"
+   ],
+   "answer": 0,
+   "why": "modal + be + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "There is ___ milk left, so we can make tea.",
+   "options": [
+    "a little",
+    "a few",
+    "many",
+    "several"
+   ],
+   "answer": 0,
+   "why": "milk غير معدود: a little."
+  },
+  {
+   "type": "mcq",
+   "q": "___ people eat enough fibre. It's a real problem.",
+   "options": [
+    "Few",
+    "A little",
+    "Much",
+    "A great deal of"
+   ],
+   "answer": 0,
+   "why": "few + معدود = قليل أوي."
+  },
+  {
+   "type": "mcq",
+   "q": "I'd rather ___ at home tonight.",
+   "options": [
+    "eat",
+    "to eat",
+    "eating",
+    "ate"
+   ],
+   "answer": 0,
+   "why": "would rather + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "It's time we ___ home.",
+   "options": [
+    "went",
+    "go",
+    "to go",
+    "going"
+   ],
+   "answer": 0,
+   "why": "it's time + فاعل + past simple."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to cut food into very small cubes?",
+   "options": [
+    "dice",
+    "peel",
+    "whisk",
+    "grate"
+   ],
+   "answer": 0,
+   "why": "dice = يقطّع مكعبات."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a small dish before the main meal?",
+   "options": [
+    "appetiser",
+    "banquet",
+    "cocktail",
+    "cutlery"
+   ],
+   "answer": 0,
+   "why": "appetiser = مقبلات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chew\" mean?",
+   "options": [
+    "يقطّع مكعبات صغيرة",
+    "يطبخ بالبخار",
+    "يشوي على النار",
+    "يمضغ"
+   ],
+   "answer": 3,
+   "why": "chew = يمضغ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"simmer\" mean?",
+   "options": [
+    "يغلي على نار هادية",
+    "يقشّر",
+    "يبشر",
+    "يعجن"
+   ],
+   "answer": 0,
+   "why": "simmer = يغلي على نار هادية"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ brought us the menu.",
+   "answers": [
+    "waitress"
+   ],
+   "why": "الكلمة المناسبة هنا: waitress (نادلة)"
+  },
+  {
+   "type": "fill",
+   "q": "He has a lactose ___.",
+   "answers": [
+    "intolerance"
+   ],
+   "why": "الكلمة المناسبة هنا: intolerance (عدم تحمل)"
+  },
+  {
+   "type": "fill",
+   "q": "My mother makes a lamb ___ on Fridays.",
+   "answers": [
+    "stew"
+   ],
+   "why": "الكلمة المناسبة هنا: stew (يخنة)"
+  },
+  {
+   "type": "fill",
+   "q": "This juice contains no artificial ___.",
+   "answers": [
+    "additives"
+   ],
+   "why": "الكلمة المناسبة هنا: additive (مادة مضافة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"whisk\" mean?",
+   "options": [
+    "يتبّل ويخلي ينقع",
+    "يخفق",
+    "صلصة",
+    "يزيّن الطبق"
+   ],
+   "answer": 1,
+   "why": "whisk = يخفق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"catering\" mean?",
+   "options": [
+    "مرق",
+    "طاجن",
+    "تتبيلة السلطة",
+    "خدمة الطعام"
+   ],
+   "answer": 3,
+   "why": "catering = خدمة الطعام"
+  },
+  {
+   "type": "fill",
+   "q": "___ your food slowly.",
+   "answers": [
+    "Chew"
+   ],
+   "why": "الكلمة المناسبة هنا: chew (يمضغ)"
+  },
+  {
+   "type": "fill",
+   "q": "___ the soup for twenty minutes.",
+   "answers": [
+    "Simmer"
+   ],
+   "why": "الكلمة المناسبة هنا: simmer (يغلي على نار هادية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ brought us the menu.",
+   "answers": [
+    "waitress"
+   ],
+   "why": "الكلمة المناسبة هنا: waitress (نادلة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"chew\" mean?",
+   "options": [
+    "يمضغ",
+    "مرق",
+    "تتبيلة السلطة",
+    "طاجن"
+   ],
+   "answer": 0,
+   "why": "chew = يمضغ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"simmer\" mean?",
+   "options": [
+    "خليط سائل للكيك",
+    "يغلي على نار هادية",
+    "عجينة",
+    "معجنات"
+   ],
+   "answer": 1,
+   "why": "simmer = يغلي على نار هادية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"waitress\" mean?",
+   "options": [
+    "كربوهيدرات",
+    "قشرة",
+    "نادلة",
+    "فيليه"
+   ],
+   "answer": 2,
+   "why": "waitress = نادلة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"intolerance\" mean?",
+   "options": [
+    "عدم تحمل",
+    "معدن",
+    "مادة حافظة",
+    "فيتامين"
+   ],
+   "answer": 0,
+   "why": "intolerance = عدم تحمل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stew\" mean?",
+   "options": [
+    "يخنة",
+    "معلّب",
+    "متوازن",
+    "مصنّع"
+   ],
+   "answer": 0,
+   "why": "stew = يخنة"
+  }
+ ]
+}
