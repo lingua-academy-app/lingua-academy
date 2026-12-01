@@ -1,0 +1,462 @@
+{
+ "id": "en-a2-u4-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 4,
+ "unit_title": "Money and Paying",
+ "order": 3,
+ "title": "Bills, fees and complaining politely",
+ "goal": "Pay in different ways, ask about fees and warranties, and complain politely when something is wrong.",
+ "explain_ar": "لما تشتري حاجة غالية أو تدفع فاتورة، بتحتاج تعرف الرسوم والضمان وإيه اللي يحصل لو الحاجة باظت. في الدرس ده: fee (رسوم)، warranty و guarantee (ضمان)، policy (سياسة المحل)، installment (تقسيط)، second-hand (مستعمل). وكمان طرق الدفع: pay in cash، pay by card، split the bill، save up، shop around، on sale، half price، for free. ولما تشتكي، الأدب مهم: Excuse me, I'm afraid there's a problem. / Could I speak to the manager, please? / I'd like a refund, please. مابنقولش Give me my money back بصوت عالي.",
+ "vocab": [
+  {
+   "w": "fee",
+   "ipa": "/fiː/",
+   "ar": "رسوم / عمولة",
+   "pron": "في",
+   "pos": "noun",
+   "ex": "There's a small fee for the transfer.",
+   "ex_ar": "في رسوم صغيرة على التحويل.",
+   "rel": "charge (مرادف) · free (عكس)",
+   "use": "a bank fee / an entrance fee."
+  },
+  {
+   "w": "warranty",
+   "ipa": "/ˈwɒrənti/",
+   "ar": "ضمان (على منتج)",
+   "pron": "وورَنتي",
+   "pos": "noun",
+   "ex": "The laptop comes with a two-year warranty.",
+   "ex_ar": "اللابتوب بييجي بضمان سنتين.",
+   "rel": "guarantee (مرادف) · no cover (عكس)",
+   "use": "under warranty = لسه في الضمان. الجمع warranties."
+  },
+  {
+   "w": "guarantee",
+   "ipa": "/ˌɡærənˈtiː/",
+   "ar": "ضمان / يضمن",
+   "pron": "جارَنتي",
+   "pos": "noun / verb",
+   "ex": "The shop guarantees the watch for one year.",
+   "ex_ar": "المحل بيضمن الساعة لمدة سنة.",
+   "rel": "warranty (مرادف) · refuse (عكس)",
+   "use": "a money-back guarantee = ضمان استرداد الفلوس."
+  },
+  {
+   "w": "policy",
+   "ipa": "/ˈpɒləsi/",
+   "ar": "سياسة / شروط",
+   "pron": "بولِسي",
+   "pos": "noun",
+   "ex": "The shop's policy is 14 days for returns.",
+   "ex_ar": "سياسة المحل 14 يوم للاسترجاع.",
+   "rel": "rules (مرادف) · exception (عكس)",
+   "use": "return policy / refund policy. الجمع policies."
+  },
+  {
+   "w": "second-hand",
+   "ipa": "/ˌsekənd ˈhænd/",
+   "ar": "مستعمل",
+   "pron": "سيكَند هاند",
+   "pos": "adjective",
+   "ex": "I bought a second-hand bike for half the price.",
+   "ex_ar": "اشتريت عجلة مستعملة بنص السعر.",
+   "rel": "used (مرادف) · brand new (عكس)",
+   "use": "second-hand shop = محل مستعمل."
+  },
+  {
+   "w": "installment",
+   "ipa": "/ɪnˈstɔːlmənt/",
+   "ar": "قسط",
+   "pron": "إنستولمَنت",
+   "pos": "noun",
+   "ex": "I paid for the phone in six installments.",
+   "ex_ar": "دفعت تمن الموبايل على ستة أقساط.",
+   "rel": "monthly payment (مرادف) · full price (عكس)",
+   "use": "pay in installments = يدفع بالتقسيط. البريطاني بيكتبها instalment."
+  },
+  {
+   "w": "pay by card",
+   "ipa": "/peɪ baɪ kɑːd/",
+   "ar": "يدفع بالكارت",
+   "pron": "بي باي كارد",
+   "pos": "phrase",
+   "ex": "Can I pay by card here?",
+   "ex_ar": "أقدر أدفع بالكارت هنا؟",
+   "rel": "pay in cash (عكس) · cash only (مختلف)",
+   "use": "pay by card / pay by card online."
+  },
+  {
+   "w": "pay in cash",
+   "ipa": "/peɪ ɪn kæʃ/",
+   "ar": "يدفع كاش",
+   "pron": "بي إن كاش",
+   "pos": "phrase",
+   "ex": "The taxi only takes cash, so I paid in cash.",
+   "ex_ar": "التاكسي بياخد كاش بس، فدفعت كاش.",
+   "rel": "pay by card (عكس) · card only (مختلف)",
+   "use": "pay in cash / cash only."
+  },
+  {
+   "w": "split the bill",
+   "ipa": "/splɪt ðə bɪl/",
+   "ar": "يقسّموا الحساب",
+   "pron": "سبليت ذا بِل",
+   "pos": "phrase",
+   "ex": "We split the bill between four people.",
+   "ex_ar": "قسّمنا الحساب على أربعة.",
+   "rel": "share the cost (مرادف) · pay alone (عكس)",
+   "use": "split the bill = كل واحد يدفع حصته. الماضي split."
+  },
+  {
+   "w": "in total",
+   "ipa": "/ɪn ˈtəʊtl/",
+   "ar": "الإجمالي",
+   "pron": "إن توتَل",
+   "pos": "phrase",
+   "ex": "In total, we paid 900 pounds.",
+   "ex_ar": "الإجمالي، دفعنا 900 جنيه.",
+   "rel": "altogether (مرادف) · each (عكس)",
+   "use": "in total في آخر الحساب. total = الإجمالي."
+  },
+  {
+   "w": "on sale",
+   "ipa": "/ɒn seɪl/",
+   "ar": "معروض بسعر مخفّض",
+   "pron": "أون سيل",
+   "pos": "phrase",
+   "ex": "These jackets are on sale this week.",
+   "ex_ar": "الچاكيتات دي معروضة بسعر مخفض الأسبوع ده.",
+   "rel": "discounted (مرادف) · full price (عكس)",
+   "use": "on sale = بسعر أقل. for sale = للبيع (مش شرط مخفض)."
+  },
+  {
+   "w": "for free",
+   "ipa": "/fə friː/",
+   "ar": "ببلاش",
+   "pron": "فَ فري",
+   "pos": "phrase",
+   "ex": "Delivery is for free over 500 pounds.",
+   "ex_ar": "التوصيل ببلاش فوق 500 جنيه.",
+   "rel": "free of charge (مرادف) · paid (عكس)",
+   "use": "for free / free of charge. مابنقولش for free of charge."
+  },
+  {
+   "w": "half price",
+   "ipa": "/hɑːf praɪs/",
+   "ar": "نص السعر",
+   "pron": "هاف برايس",
+   "pos": "phrase",
+   "ex": "I got the second one at half price.",
+   "ex_ar": "خدت التاني بنص السعر.",
+   "rel": "50% off (مرادف) · full price (عكس)",
+   "use": "at half price = بنص السعر."
+  },
+  {
+   "w": "save up",
+   "ipa": "/seɪv ʌp/",
+   "ar": "يوفّر لحد ما يجمع",
+   "pron": "سيف أب",
+   "pos": "phrasal verb",
+   "ex": "I'm saving up for a new laptop.",
+   "ex_ar": "بوفر عشان أجيب لابتوب جديد.",
+   "rel": "put money aside (مرادف) · spend (عكس)",
+   "use": "save up for something. الماضي saved up."
+  },
+  {
+   "w": "shop around",
+   "ipa": "/ʃɒp əˈraʊnd/",
+   "ar": "يقارن الأسعار",
+   "pron": "شوب أراوند",
+   "pos": "phrase",
+   "ex": "Shop around before you buy: prices are very different.",
+   "ex_ar": "قارن الأسعار قبل ما تشتري: الأسعار مختلفة جداً.",
+   "rel": "compare prices (مرادف) · buy quickly (عكس)",
+   "use": "shop around for something = يدور ويقارن."
+  },
+  {
+   "w": "ask for a refund",
+   "ipa": "/ɑːsk fə ə ˈriːfʌnd/",
+   "ar": "يطلب استرداد الفلوس",
+   "pron": "أسك فَ أ ريفَند",
+   "pos": "phrase",
+   "ex": "If the phone doesn't work, ask for a refund.",
+   "ex_ar": "لو الموبايل مش شغال، اطلب استرداد الفلوس.",
+   "rel": "return (مرادف قريب) · accept it (عكس)",
+   "use": "ask for a refund / a full refund."
+  },
+  {
+   "w": "faulty",
+   "ipa": "/ˈfɔːlti/",
+   "ar": "بايت / فيه عيب",
+   "pron": "فولتي",
+   "pos": "adjective",
+   "ex": "The headphones were faulty, so I took them back.",
+   "ex_ar": "السماعات كانت بايظة، فرجعتها.",
+   "rel": "broken (مرادف) · perfect (عكس)",
+   "use": "a faulty item / faulty goods."
+  }
+ ],
+ "grammar": {
+  "title": "Polite complaints and requests about money",
+  "ar": "لما تشتكي، ابدأ بهدوء: Excuse me, I'm afraid there's a problem. وبعدها اشرح: I bought this watch last week, but it stopped working. واطلب: Could I speak to the manager, please? / I'd like a refund, please. / Could you check the warranty? كلمات مؤدبة مهمة: I'm afraid... (للأسف)، Would you mind...? (هل تمانع)، Could you...? (تقدر...). ومابنقولش Give me my money أو You must. وكمان: Is it still under warranty? / What's your return policy?",
+  "examples": [
+   [
+    "Excuse me, I'm afraid there's a problem with this bag.",
+    "لو سمحت، للأسف في مشكلة في الشنطة دي."
+   ],
+   [
+    "I bought it last week, and the zip is broken.",
+    "اشتريتها الأسبوع اللي فات، والسحاب باظ."
+   ],
+   [
+    "Could I have a refund, please?",
+    "ممكن استرداد الفلوس لو سمحت؟"
+   ],
+   [
+    "Is it still under warranty?",
+    "لسه في الضمان؟"
+   ],
+   [
+    "I'd like to pay in installments, if that's possible.",
+    "عايز أدفع بالتقسيط لو ممكن."
+   ],
+   [
+    "We split the bill, so I only paid my part.",
+    "قسّمنا الحساب، فدفعت حصتي بس."
+   ]
+  ],
+  "mistakes": [
+   [
+    "Give me my money back now.",
+    "Could I have a refund, please?",
+    "الطلب المؤدب بـ Could I...?"
+   ],
+   [
+    "I want refund.",
+    "I want a refund.",
+    "refund اسم معدود: a refund."
+   ],
+   [
+    "It's on sale for free.",
+    "It's on sale, and delivery is free.",
+    "on sale = بسعر مخفض، مش معناها ببلاش."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Excuse me, I'm afraid there's a problem with these headphones.",
+   "ar": "لو سمحت، للأسف في مشكلة في السماعات دي."
+  },
+  {
+   "spk": "B",
+   "text": "I'm sorry to hear that. What's wrong with them?",
+   "ar": "آسف أسمع ده. المشكلة إيه؟"
+  },
+  {
+   "spk": "A",
+   "text": "I bought them last Friday, and now the left side doesn't work.",
+   "ar": "اشتريتهم الجمعة اللي فاتت، ودلوقتي الناحية الشمال مش شغالة."
+  },
+  {
+   "spk": "B",
+   "text": "Do you have the receipt? And are they still under warranty?",
+   "ar": "معاك الإيصال؟ ولسه في الضمان؟"
+  },
+  {
+   "spk": "A",
+   "text": "Yes, here it is. The warranty is one year.",
+   "ar": "أيوه، اهو. الضمان سنة."
+  },
+  {
+   "spk": "B",
+   "text": "Our policy is to replace faulty items, but we can also give you a refund.",
+   "ar": "سياستنا إننا نبدّل الحاجات البايظة، بس نقدر كمان نرجعلك الفلوس."
+  },
+  {
+   "spk": "A",
+   "text": "Could I have a refund, please? I'd rather buy a different pair.",
+   "ar": "ممكن استرداد الفلوس لو سمحت؟ أفضل أشتري نوع تاني."
+  },
+  {
+   "spk": "B",
+   "text": "Of course. There's no fee for that. Would you like it in cash or back on your card?",
+   "ar": "طبعاً. مفيش رسوم على كده. تحبها كاش ولا ترجع على الكارت؟"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Excuse me, I'm afraid there's a ___ with this watch.",
+   "options": [
+    "problem",
+    "fee",
+    "policy",
+    "installment"
+   ],
+   "answer": 0,
+   "why": "there's a problem = في مشكلة."
+  },
+  {
+   "type": "mcq",
+   "q": "Could I have a ___ , please? The phone doesn't work.",
+   "options": [
+    "refund",
+    "fee",
+    "warranty",
+    "guarantee"
+   ],
+   "answer": 0,
+   "why": "refund = استرداد الفلوس."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: It's still under warranty",
+   "options": [
+    "لسه في الضمان",
+    "لسه في المحل",
+    "لسه جديد",
+    "لسه مخفض"
+   ],
+   "answer": 0,
+   "why": "under warranty = لسه في الضمان."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ the bill between the four of us.",
+   "options": [
+    "split",
+    "splitted",
+    "splitting",
+    "splits"
+   ],
+   "answer": 0,
+   "why": "split شاذ: الماضي split."
+  },
+  {
+   "type": "tf",
+   "q": "\"On sale\" means free.",
+   "answer": false,
+   "why": "on sale = بسعر مخفض، و for free = ببلاش."
+  },
+  {
+   "type": "tf",
+   "q": "We say: Give me my money back now.",
+   "answer": false,
+   "why": "الطلب المؤدب: Could I have a refund, please?"
+  },
+  {
+   "type": "fill",
+   "q": "I'm ___ up for a new laptop.",
+   "answers": [
+    "saving"
+   ],
+   "why": "save up for = يوفر لحاجة."
+  },
+  {
+   "type": "fill",
+   "q": "The shop's ___ is 14 days for returns.",
+   "answers": [
+    "policy"
+   ],
+   "why": "policy = سياسة المحل."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "like",
+    "I'd",
+    "please",
+    "refund"
+   ],
+   "answer": "I'd like a refund please",
+   "why": "I'd like + اسم + please = طلب مؤدب."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "السماعات بايظة، وأنا عايز أطلب استرداد الفلوس.",
+   "answers": [
+    "The headphones are faulty, and I want to ask for a refund.",
+    "The headphones are faulty and I want to ask for a refund"
+   ],
+   "why": "faulty = بايظ، ask for a refund = يطلب استرداد."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "I'm saving up, so I shop around before I buy anything expensive.",
+   "answers": [
+    "بوفر فلوس، فبقارن الأسعار قبل ما أشتري أي حاجة غالية.",
+    "أنا بوفر، فبقارن الأسعار قبل ما أشتري أي حاجة غالية"
+   ],
+   "why": "saving up = يوفر، shop around = يقارن الأسعار."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "There's a small ___ for paying by card.",
+   "options": [
+    "fee",
+    "policy",
+    "warranty",
+    "faulty"
+   ],
+   "answer": 0,
+   "why": "fee = رسوم."
+  },
+  {
+   "type": "mcq",
+   "q": "I paid for the fridge in six ___ .",
+   "options": [
+    "installments",
+    "fees",
+    "policies",
+    "guarantees"
+   ],
+   "answer": 0,
+   "why": "installments = أقساط."
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence is polite?",
+   "options": [
+    "You must give my money.",
+    "Could you check the warranty, please?",
+    "I want refund now.",
+    "This shop is bad."
+   ],
+   "answer": 1,
+   "why": "Could you... please = مؤدب."
+  },
+  {
+   "type": "order",
+   "words": [
+    "paid",
+    "In",
+    "we",
+    "total",
+    "pounds",
+    "900"
+   ],
+   "answer": "In total we paid 900 pounds",
+   "why": "In total + فاعل + فعل + مبلغ."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: second-hand",
+   "options": [
+    "جديد تماماً",
+    "مستعمل",
+    "مخفض",
+    "ببلاش"
+   ],
+   "answer": 1,
+   "why": "second-hand = مستعمل."
+  }
+ ]
+}
