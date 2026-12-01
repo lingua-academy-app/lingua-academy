@@ -1,0 +1,601 @@
+{
+ "id": "en-b1-u14-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 14,
+ "unit_title": "Science, the body and materials",
+ "order": 3,
+ "title": "Materials and objects: make or do",
+ "goal": "Talk about materials, objects and repairs, and use make or do with the right words.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الخامات والأدوات والحاجات اليومية: cloth (قماش)، chain (سلسلة)، bubble (فقاعة)، bell (جرس)، shelf (رف)، shell (قشرة)، pot (حلة)، pin (دبوس)، label (ملصق)، iron (حديد)، coloured (ملون)، covered (مغطى)، fixed (ثابت)، layer (طبقة)، lay (يضع)، hang (يعلق)، fasten (يثبت)، frame (إطار)، curtain (ستارة)، ceiling (سقف)، cottage (بيت ريفي)، yard (حوش)، tube (أنبوب)، tyre (كاوتش) — وقاعدة make / do.",
+ "vocab": [
+  {
+   "w": "cloth",
+   "ipa": "/klɒθ/",
+   "pron": "كلوث",
+   "pos": "noun",
+   "ar": "قماش",
+   "ex": "She cleaned the table with a wet cloth.",
+   "ex_ar": "نضفت الترابيزة بقماشة مبلولة.",
+   "use": "cloth = قماش أو قماشة تنضيف.",
+   "ex2": "The curtains are made of heavy cloth.",
+   "ex2_ar": "الستاير معمولة من قماش تقيل.",
+   "rel": "fabric (قماش) · material (خامة)"
+  },
+  {
+   "w": "chain",
+   "ipa": "/tʃeɪn/",
+   "pron": "تشين",
+   "pos": "noun",
+   "ar": "سلسلة",
+   "ex": "The gate was closed with a chain.",
+   "ex_ar": "البوابة كانت مقفولة بسلسلة.",
+   "use": "chain = سلسلة معدنية أو سلسلة محلات.",
+   "ex2": "She wore a thin gold chain.",
+   "ex2_ar": "لبست سلسلة دهب رفيعة.",
+   "rel": "link (حلقة) · rope (حبل)"
+  },
+  {
+   "w": "bubble",
+   "ipa": "/ˈbʌbl/",
+   "pron": "بَبِل",
+   "pos": "noun",
+   "ar": "فقاعة",
+   "ex": "Soap bubbles floated in the air.",
+   "ex_ar": "فقاعات صابون طارت في الهوا.",
+   "use": "bubble = فقاعة هوا أو مية.",
+   "ex2": "The water was full of bubbles.",
+   "ex2_ar": "المية كانت مليانة فقاعات.",
+   "rel": "ball (كرة) · air (هوا)"
+  },
+  {
+   "w": "bell",
+   "ipa": "/bel/",
+   "pron": "بيل",
+   "pos": "noun",
+   "ar": "جرس",
+   "ex": "The bell rings at eight every morning.",
+   "ex_ar": "الجرس بيرن الساعة تمانية كل صبح.",
+   "use": "bell = الجرس. doorbell = جرس الباب.",
+   "ex2": "I heard the doorbell and opened the door.",
+   "ex2_ar": "سمعت جرس الباب وفتحت.",
+   "rel": "alarm (منبه) · ring (رنة)"
+  },
+  {
+   "w": "shelf",
+   "ipa": "/ʃelf/",
+   "pron": "شيلف",
+   "pos": "noun",
+   "ar": "رف",
+   "ex": "Put the bottles on the top shelf.",
+   "ex_ar": "حط الأزايز على الرف العلوي.",
+   "use": "shelf = الرف. الجمع shelves.",
+   "ex2": "The shelf broke under the weight.",
+   "ex2_ar": "الرف اتكسر من التقيل.",
+   "rel": "shelves (رفوف) · board (لوح)"
+  },
+  {
+   "w": "shell",
+   "ipa": "/ʃel/",
+   "pron": "شيل",
+   "pos": "noun",
+   "ar": "قشرة / صدفة",
+   "ex": "The eggs broke and the shells fell.",
+   "ex_ar": "البيض اتكسر والقشر وقع.",
+   "use": "shell = قشرة بيضة أو صدفة أو قوقعة.",
+   "ex2": "She collected shells on the beach.",
+   "ex2_ar": "جمعت صدف على الشط.",
+   "rel": "cover (غطاء) · skin (قشرة)"
+  },
+  {
+   "w": "pot",
+   "ipa": "/pɒt/",
+   "pron": "بوت",
+   "pos": "noun",
+   "ar": "حلة / أصيص",
+   "ex": "Cook the mixture in a small pot.",
+   "ex_ar": "اطبخ الخليط في حلة صغيرة.",
+   "use": "pot = حلة طبخ أو أصيص زرع.",
+   "ex2": "The plant needs a bigger pot.",
+   "ex2_ar": "النبتة محتاجة أصيص أكبر.",
+   "rel": "pan (حلة) · container (إناء)"
+  },
+  {
+   "w": "pin",
+   "ipa": "/pɪn/",
+   "pron": "پين",
+   "pos": "noun / verb",
+   "ar": "دبوس / يثبت",
+   "ex": "Fasten the cloth with a pin.",
+   "ex_ar": "ثبت القماش بدبوس.",
+   "use": "pin = دبوس أو يثبت حاجة بدبوس.",
+   "ex2": "She pinned the note to the board.",
+   "ex2_ar": "ثبتت الورقة على البورد.",
+   "rel": "needle (إبرة) · nail (مسمار)"
+  },
+  {
+   "w": "label",
+   "ipa": "/ˈleɪbl/",
+   "pron": "ليبِل",
+   "pos": "noun / verb",
+   "ar": "ملصق / يلصق عليه",
+   "ex": "Read the label before you use it.",
+   "ex_ar": "اقرا الملصق قبل ما تستخدمه.",
+   "use": "label = الملصق أو يكتب ملصق.",
+   "ex2": "They labelled every sample carefully.",
+   "ex2_ar": "كتبوا ملصق على كل عينة بعناية.",
+   "rel": "tag (بطاقة) · mark (علامة)"
+  },
+  {
+   "w": "iron",
+   "ipa": "/ˈaɪərn/",
+   "pron": "آيرن",
+   "pos": "noun / verb",
+   "ar": "حديد / يكوي",
+   "ex": "The base is made of iron.",
+   "ex_ar": "القاعدة معمولة من حديد.",
+   "use": "iron = الحديد أو مكواة أو يكوي.",
+   "ex2": "She ironed the shirt for the ceremony.",
+   "ex2_ar": "كوت القميص للحفل.",
+   "rel": "metal (معدن) · press (يكوي)"
+  },
+  {
+   "w": "coloured",
+   "ipa": "/ˈkʌləd/",
+   "pron": "كَلَرد",
+   "pos": "adjective",
+   "ar": "ملون",
+   "ex": "The diagram uses coloured lines.",
+   "ex_ar": "الرسم بيستخدم خطوط ملونة.",
+   "use": "coloured = ملون. colour = لون.",
+   "ex2": "They hung coloured lights in the yard.",
+   "ex2_ar": "علقوا نور ملون في الحوش.",
+   "rel": "painted (مدهون) · bright (زاهي)",
+   "ant": "plain (سادة)"
+  },
+  {
+   "w": "covered",
+   "ipa": "/ˈkʌvərd/",
+   "pron": "كَڤَرد",
+   "pos": "adjective",
+   "ar": "مغطى",
+   "ex": "The table was covered with cloth.",
+   "ex_ar": "الترابيزة كانت مغطاة بقماش.",
+   "use": "covered = مغطى. cover = يغطي.",
+   "ex2": "The floor is covered in dust.",
+   "ex2_ar": "الأرضية مغطاة تراب.",
+   "rel": "full (مليان) · protected (محمي)",
+   "ant": "bare (مكشوف)"
+  },
+  {
+   "w": "fixed",
+   "ipa": "/fɪkst/",
+   "pron": "فيكست",
+   "pos": "adjective",
+   "ar": "ثابت / مصلح",
+   "ex": "The shelf is fixed to the wall.",
+   "ex_ar": "الرف ثابت في الحيطة.",
+   "use": "fixed = ثابت أو اتصلح. fix = يصلح أو يثبت.",
+   "ex2": "The price is fixed for one month.",
+   "ex2_ar": "السعر ثابت لمدة شهر.",
+   "rel": "fastened (مثبت) · repaired (مصلح)",
+   "ant": "loose (سايب)"
+  },
+  {
+   "w": "layer",
+   "ipa": "/ˈleɪər/",
+   "pron": "ليبَر",
+   "pos": "noun",
+   "ar": "طبقة",
+   "ex": "Put a thin layer of powder on it.",
+   "ex_ar": "حط طبقة رقيقة بودرة عليه.",
+   "use": "layer = طبقة من حاجة.",
+   "ex2": "The wall has three layers of paint.",
+   "ex2_ar": "الحيطة فيها تلات طبقات دهان.",
+   "rel": "cover (غطاء) · level (مستوى)"
+  },
+  {
+   "w": "lay",
+   "ipa": "/leɪ/",
+   "pron": "لي",
+   "pos": "verb",
+   "ar": "يضع / يفرش",
+   "ex": "Lay the cloth on the table.",
+   "ex_ar": "افرش القماش على الترابيزة.",
+   "use": "lay = يضع بعناية (الماضي laid) أو يبيض (للطيور، الماضي laid).",
+   "ex2": "She laid the samples in a row.",
+   "ex2_ar": "حطت العينات في صف.",
+   "rel": "put (يحط) · place (يضع)",
+   "ant": "remove (يشيل)"
+  },
+  {
+   "w": "hang",
+   "ipa": "/hæŋ/",
+   "pron": "هانج",
+   "pos": "verb",
+   "ar": "يعلق",
+   "ex": "Hang the curtain before the guests come.",
+   "ex_ar": "علّق الستارة قبل ما الضيوف ييجوا.",
+   "use": "hang = يعلق حاجة (الماضي hung).",
+   "ex2": "They hung the painting in the hall.",
+   "ex2_ar": "علقوا اللوحة في القاعة.",
+   "rel": "put up (يعلق) · fix (يثبت)",
+   "ant": "take down (ينزل)"
+  },
+  {
+   "w": "fasten",
+   "ipa": "/ˈfɑːsn/",
+   "pron": "فاسِن",
+   "pos": "verb",
+   "ar": "يثبت / يربط",
+   "ex": "Fasten the lid tightly.",
+   "ex_ar": "ثبت الغطاء كويس.",
+   "use": "fasten = يثبت أو يربط (حزام، غطاء).",
+   "ex2": "Please fasten your seat belt.",
+   "ex2_ar": "لو سمحت اربط حزام الأمان.",
+   "rel": "fix (يثبت) · tie (يربط)",
+   "ant": "unfasten (يفك)"
+  },
+  {
+   "w": "frame",
+   "ipa": "/freɪm/",
+   "pron": "فريم",
+   "pos": "noun / verb",
+   "ar": "إطار",
+   "ex": "The photo is in a wooden frame.",
+   "ex_ar": "الصورة في إطار خشب.",
+   "use": "frame = الإطار أو يأطر.",
+   "ex2": "He framed the old map.",
+   "ex2_ar": "أطّر الخريطة القديمة.",
+   "rel": "border (إطار) · edge (حافة)"
+  },
+  {
+   "w": "curtain",
+   "ipa": "/ˈkɜːrtn/",
+   "pron": "كِرتِن",
+   "pos": "noun",
+   "ar": "ستارة",
+   "ex": "Close the curtains; the sun is strong.",
+   "ex_ar": "اقفل الستاير؛ الشمس قوية.",
+   "use": "curtain = الستارة.",
+   "ex2": "The curtains are made of cotton cloth.",
+   "ex2_ar": "الستاير معمولة من قماش قطن.",
+   "rel": "blind (ستارة) · cover (غطاء)"
+  },
+  {
+   "w": "ceiling",
+   "ipa": "/ˈsiːlɪŋ/",
+   "pron": "سيلينج",
+   "pos": "noun",
+   "ar": "سقف (من الداخل)",
+   "ex": "The ceiling of the hall is very high.",
+   "ex_ar": "سقف القاعة عالي جدًا.",
+   "use": "ceiling = السقف من جوّه. roof = سطح المبنى.",
+   "ex2": "There is a light on the ceiling.",
+   "ex2_ar": "فيه نور في السقف.",
+   "rel": "roof (سطح) · top (أعلى)",
+   "ant": "floor (أرضية)"
+  },
+  {
+   "w": "cottage",
+   "ipa": "/ˈkɒtɪdʒ/",
+   "pron": "كوتِج",
+   "pos": "noun",
+   "ar": "بيت صغير ريفي",
+   "ex": "They rented a cottage near the river.",
+   "ex_ar": "استأجروا بيت صغير جنب النهر.",
+   "use": "cottage = بيت صغير في الريف.",
+   "ex2": "The cottage has two rooms and a yard.",
+   "ex2_ar": "البيت فيه أوضتين وحوش.",
+   "rel": "house (بيت) · hut (كوخ)"
+  },
+  {
+   "w": "yard",
+   "ipa": "/jɑːrd/",
+   "pron": "يارد",
+   "pos": "noun",
+   "ar": "حوش / فناء",
+   "ex": "The children played in the yard.",
+   "ex_ar": "الأطفال لعبوا في الحوش.",
+   "use": "yard = الحوش أو وحدة قياس (0.91 متر).",
+   "ex2": "There is a small yard behind the house.",
+   "ex2_ar": "فيه حوش صغير ورا البيت.",
+   "rel": "garden (جنينة) · courtyard (فناء)"
+  },
+  {
+   "w": "tube",
+   "ipa": "/tjuːb/",
+   "pron": "تيوب",
+   "pos": "noun",
+   "ar": "أنبوب",
+   "ex": "The water flows through a plastic tube.",
+   "ex_ar": "المية بتتدفق في أنبوب بلاستيك.",
+   "use": "tube = أنبوب أو المترو في لندن.",
+   "ex2": "Squeeze the tube gently.",
+   "ex2_ar": "اضغط الأنبوب بالراحة.",
+   "rel": "pipe (ماسورة) · cylinder (أسطوانة)"
+  },
+  {
+   "w": "tyre",
+   "ipa": "/ˈtaɪər/",
+   "pron": "تايَر",
+   "pos": "noun",
+   "ar": "كاوتش",
+   "ex": "The front tyre is flat.",
+   "ex_ar": "الكاوتش الأمامي فاضي.",
+   "use": "tyre (بريطاني) / tire (أمريكي) = كاوتش العربية.",
+   "ex2": "He changed the tyre in ten minutes.",
+   "ex2_ar": "غير الكاوتش في عشر دقايق.",
+   "rel": "wheel (عجلة) · rubber (كاوتش)"
+  }
+ ],
+ "grammar": {
+  "title": "make or do? Common collocations",
+  "ar": "make بنستخدمها مع الحاجات اللي بنعملها وبنطلع نتيجة: make a mistake, make a decision, make a plan, make money, make a mess, make progress. do بنستخدمها مع الأنشطة والشغل العام: do homework, do the shopping, do a test, do your best, do damage, do research. فيه تعبيرات ثابتة مالهاش قاعدة: make the bed, do the dishes. الأفضل تحفظها كوحدة واحدة.",
+  "examples": [
+   [
+    "They made a plan before the experiment.",
+    "عملوا خطة قبل التجربة."
+   ],
+   [
+    "I made a mistake in the diagram.",
+    "عملت غلطة في الرسم."
+   ],
+   [
+    "She did the shopping and did the dishes.",
+    "عملت السوق وغسلت الأطباق."
+   ],
+   [
+    "We made progress after two weeks.",
+    "عملنا تقدم بعد أسبوعين."
+   ],
+   [
+    "Please do your best in the test.",
+    "اعمل اللي تقدر عليه في الاختبار."
+   ],
+   [
+    "The water did damage to the wall.",
+    "المية عملت تلف في الحيطة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I did a mistake.",
+    "I made a mistake.",
+    "make a mistake."
+   ],
+   [
+    "She made her homework.",
+    "She did her homework.",
+    "do homework."
+   ],
+   [
+    "He made the dishes.",
+    "He did the dishes.",
+    "do the dishes."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What are you doing with that cloth?",
+   "ar": "بتعمل إيه بالقماش دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "I am covering the shelf. The dust made a mess in the yard.",
+   "ar": "بغطي الرف. التراب عمل لخبطة في الحوش."
+  },
+  {
+   "spk": "A",
+   "text": "Is the shelf fixed well?",
+   "ar": "الرف مثبت كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, with nails and a chain. I hung the curtain too.",
+   "ar": "أيوه، بمسامير وسلسلة. علقت الستارة كمان."
+  },
+  {
+   "spk": "A",
+   "text": "What is in the pot?",
+   "ar": "إيه اللي في الحلة؟"
+  },
+  {
+   "spk": "B",
+   "text": "A mixture with a thin layer of powder on top.",
+   "ar": "خليط عليه طبقة رقيقة بودرة."
+  },
+  {
+   "spk": "A",
+   "text": "Did you label the samples?",
+   "ar": "عملت ملصق على العينات؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I did my best, and I made progress with the diagram.",
+   "ar": "أيوه. عملت اللي أقدر عليه، وعملت تقدم في الرسم."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ a mistake in the diagram.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "had"
+   ],
+   "answer": 0,
+   "why": "make a mistake."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ her homework before dinner.",
+   "options": [
+    "did",
+    "made",
+    "took",
+    "had"
+   ],
+   "answer": 0,
+   "why": "do homework."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ progress after two weeks.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "gave"
+   ],
+   "answer": 0,
+   "why": "make progress."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a flat shelf for books\"?",
+   "options": [
+    "shelf",
+    "pot",
+    "tube",
+    "frame"
+   ],
+   "answer": 0,
+   "why": "shelf = رف."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"curtain\" mean?",
+   "options": [
+    "ستارة",
+    "فقاعة",
+    "حلة / أصيص",
+    "ثابت / مصلح"
+   ],
+   "answer": 0,
+   "why": "curtain = ستارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"yard\" mean?",
+   "options": [
+    "جرس",
+    "حلة / أصيص",
+    "يضع / يفرش",
+    "حوش / فناء"
+   ],
+   "answer": 3,
+   "why": "yard = حوش / فناء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"label\" mean?",
+   "options": [
+    "سلسلة",
+    "جرس",
+    "رف",
+    "ملصق / يلصق عليه"
+   ],
+   "answer": 3,
+   "why": "label = ملصق / يلصق عليه"
+  },
+  {
+   "type": "fill",
+   "q": "She cleaned the table with a wet ___.",
+   "answers": [
+    "cloth"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: cloth"
+  },
+  {
+   "type": "fill",
+   "q": "The gate was closed with a ___.",
+   "answers": [
+    "chain"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: chain"
+  },
+  {
+   "type": "fill",
+   "q": "Soap ___ floated in the air.",
+   "answers": [
+    "bubbles"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: bubbles"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ rings at eight every morning.",
+   "answers": [
+    "bell"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: bell"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a small country house\"?",
+   "options": [
+    "cottage",
+    "yard",
+    "ceiling",
+    "curtain"
+   ],
+   "answer": 0,
+   "why": "cottage = بيت ريفي صغير."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"layer\" mean?",
+   "options": [
+    "قماش",
+    "يثبت / يربط",
+    "طبقة",
+    "ملصق / يلصق عليه"
+   ],
+   "answer": 2,
+   "why": "layer = طبقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cloth\" mean?",
+   "options": [
+    "طبقة",
+    "مغطى",
+    "قماش",
+    "أنبوب"
+   ],
+   "answer": 2,
+   "why": "cloth = قماش"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shell\" mean?",
+   "options": [
+    "إطار",
+    "يثبت / يربط",
+    "ملصق / يلصق عليه",
+    "قشرة / صدفة"
+   ],
+   "answer": 3,
+   "why": "shell = قشرة / صدفة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cottage\" mean?",
+   "options": [
+    "قشرة / صدفة",
+    "بيت صغير ريفي",
+    "ثابت / مصلح",
+    "يضع / يفرش"
+   ],
+   "answer": 1,
+   "why": "cottage = بيت صغير ريفي"
+  }
+ ]
+}

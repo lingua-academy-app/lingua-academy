@@ -1,0 +1,600 @@
+{
+ "id": "en-b1-u14-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 14,
+ "unit_title": "Science, the body and materials",
+ "order": 1,
+ "title": "How things work: cause and effect",
+ "goal": "Describe processes, materials and results, and link causes with their effects.",
+ "explain_ar": "الدرس ده بيعلمك تشرح إزاي الحاجات بتشتغل: element (عنصر)، scientific (علمي)، mixture (خليط)، solid (صلب)، sample (عينة)، statistic (إحصائية)، diagram (رسم توضيحي)، define (يعرّف)، definition (تعريف)، determine (يحدد)، indicate (يشير)، occur (يحدث)، consist (يتكون)، combine (يجمع)، divide (يقسم)، flow (يتدفق)، force (قوة)، function (وظيفة)، comparison (مقارنة)، contrast (تباين)، complex (معقد)، category (فئة)، basis (أساس)، base (قاعدة) — وقاعدة السبب والنتيجة: because / because of / due to / therefore / as a result.",
+ "vocab": [
+  {
+   "w": "element",
+   "ipa": "/ˈelɪmənt/",
+   "pron": "إلِيمِنت",
+   "pos": "noun",
+   "ar": "عنصر",
+   "ex": "Water is made of two elements.",
+   "ex_ar": "المية متكونة من عنصرين.",
+   "use": "element = عنصر كيميائي أو جزء أساسي من حاجة.",
+   "ex2": "Trust is an important element of friendship.",
+   "ex2_ar": "الثقة عنصر مهم في الصداقة.",
+   "rel": "part (جزء) · factor (عامل)"
+  },
+  {
+   "w": "scientific",
+   "ipa": "/ˌsaɪənˈtɪfɪk/",
+   "pron": "سايَنتيفِك",
+   "pos": "adjective",
+   "ar": "علمي",
+   "ex": "They need scientific proof for the claim.",
+   "ex_ar": "محتاجين دليل علمي للادعاء ده.",
+   "use": "scientific = علمي. science = علم.",
+   "ex2": "The museum has a scientific collection.",
+   "ex2_ar": "المتحف فيه مجموعة علمية.",
+   "rel": "technical (تقني) · exact (دقيق)"
+  },
+  {
+   "w": "mixture",
+   "ipa": "/ˈmɪkstʃər/",
+   "pron": "ميكستشَر",
+   "pos": "noun",
+   "ar": "خليط",
+   "ex": "The mixture was too hot to touch.",
+   "ex_ar": "الخليط كان سخن أوي مايتلمسش.",
+   "use": "mixture = خليط من حاجات. mix = يخلط.",
+   "ex2": "Add water to the mixture slowly.",
+   "ex2_ar": "ضيف مية للخليط بالراحة.",
+   "rel": "combination (مزيج) · blend (خليط)"
+  },
+  {
+   "w": "solid",
+   "ipa": "/ˈsɒlɪd/",
+   "pron": "سولِد",
+   "pos": "adjective / noun",
+   "ar": "صلب / متين",
+   "ex": "The mixture becomes solid after an hour.",
+   "ex_ar": "الخليط بيبقى صلب بعد ساعة.",
+   "use": "solid = صلب (مش سايل) أو متين وقوي.",
+   "ex2": "We need a solid table for the laboratory.",
+   "ex2_ar": "محتاجين ترابيزة متينة للمعمل.",
+   "rel": "hard (صلب) · strong (قوي)",
+   "ant": "liquid (سايل)"
+  },
+  {
+   "w": "sample",
+   "ipa": "/ˈsɑːmpl/",
+   "pron": "سامپِل",
+   "pos": "noun",
+   "ar": "عينة",
+   "ex": "The laboratory tested a sample of the water.",
+   "ex_ar": "المعمل اختبر عينة من المية.",
+   "use": "sample = عينة صغيرة للاختبار.",
+   "ex2": "They took samples from three rivers.",
+   "ex2_ar": "خدوا عينات من تلات أنهار.",
+   "rel": "example (مثال) · specimen (عينة)"
+  },
+  {
+   "w": "statistic",
+   "ipa": "/stəˈtɪstɪk/",
+   "pron": "ستَتيستيك",
+   "pos": "noun",
+   "ar": "إحصائية",
+   "ex": "One statistic shows that fewer people read journals.",
+   "ex_ar": "إحصائية بتوضح إن عدد أقل بيقرا الدوريات.",
+   "use": "statistic = رقم إحصائي. statistics = علم الإحصاء.",
+   "ex2": "The statistic surprised the team.",
+   "ex2_ar": "الإحصائية فاجأت الفريق.",
+   "rel": "number (رقم) · figure (رقم)"
+  },
+  {
+   "w": "diagram",
+   "ipa": "/ˈdaɪəɡræm/",
+   "pron": "دايَجرام",
+   "pos": "noun",
+   "ar": "رسم توضيحي",
+   "ex": "The diagram shows how the water flows.",
+   "ex_ar": "الرسم التوضيحي بيوضح إزاي المية بتتحرك.",
+   "use": "diagram = رسم بيوضح حاجة. plan = مخطط.",
+   "ex2": "Draw a simple diagram of the system.",
+   "ex2_ar": "ارسم رسم توضيحي بسيط للنظام.",
+   "rel": "drawing (رسم) · chart (مخطط)"
+  },
+  {
+   "w": "define",
+   "ipa": "/dɪˈfaɪn/",
+   "pron": "ديفاين",
+   "pos": "verb",
+   "ar": "يعرّف",
+   "ex": "The teacher defined the word clearly.",
+   "ex_ar": "المدرس عرّف الكلمة بوضوح.",
+   "use": "define = يعرّف معنى حاجة. definition = تعريف.",
+   "ex2": "It is hard to define happiness.",
+   "ex2_ar": "صعب تعرّف السعادة.",
+   "rel": "explain (يشرح) · describe (يوصف)"
+  },
+  {
+   "w": "definition",
+   "ipa": "/ˌdefɪˈnɪʃn/",
+   "pron": "ديفينيشِن",
+   "pos": "noun",
+   "ar": "تعريف",
+   "ex": "Write the definition in your notebook.",
+   "ex_ar": "اكتب التعريف في الكشكول.",
+   "use": "definition = التعريف نفسه.",
+   "ex2": "The dictionary gives three definitions.",
+   "ex2_ar": "القاموس بيدي تلات تعريفات.",
+   "rel": "meaning (معنى) · explanation (شرح)"
+  },
+  {
+   "w": "determine",
+   "ipa": "/dɪˈtɜːrmɪn/",
+   "pron": "ديتِرمِن",
+   "pos": "verb",
+   "ar": "يحدد",
+   "ex": "The test will determine the quality of the water.",
+   "ex_ar": "الاختبار هيحدد جودة المية.",
+   "use": "determine = يحدد أو يقرر بشكل نهائي.",
+   "ex2": "The result was determined by the sample size.",
+   "ex2_ar": "النتيجة اتحددت بحجم العينة.",
+   "rel": "decide (يقرر) · control (يتحكم)"
+  },
+  {
+   "w": "indicate",
+   "ipa": "/ˈɪndɪkeɪt/",
+   "pron": "إنديكيت",
+   "pos": "verb",
+   "ar": "يشير إلى",
+   "ex": "The diagram indicates where the heat comes from.",
+   "ex_ar": "الرسم بيشير لمصدر الحرارة.",
+   "use": "indicate = يشير إلى أو يوضح.",
+   "ex2": "The numbers indicate a small improvement.",
+   "ex2_ar": "الأرقام بتشير لتحسن صغير.",
+   "rel": "show (يوضح) · suggest (يوحي)"
+  },
+  {
+   "w": "occur",
+   "ipa": "/əˈkɜːr/",
+   "pron": "أوكير",
+   "pos": "verb",
+   "ar": "يحدث",
+   "ex": "The reaction occurs only at high heat.",
+   "ex_ar": "التفاعل بيحصل بس في حرارة عالية.",
+   "use": "occur = يحدث (رسمي). occurrence = حدوث.",
+   "ex2": "The problem occurred twice last month.",
+   "ex2_ar": "المشكلة حصلت مرتين الشهر اللي فات.",
+   "rel": "happen (يحصل) · take place (يحصل)"
+  },
+  {
+   "w": "consist",
+   "ipa": "/kənˈsɪst/",
+   "pron": "كِنسيست",
+   "pos": "verb",
+   "ar": "يتكون من",
+   "ex": "The mixture consists of water and salt.",
+   "ex_ar": "الخليط بيتكون من مية وملح.",
+   "use": "consist of = يتكون من. مابنقولش consist from.",
+   "ex2": "The course consists of ten lessons.",
+   "ex2_ar": "الكورس بيتكون من عشر دروس.",
+   "rel": "include (يشمل) · contain (يحتوي)"
+  },
+  {
+   "w": "combine",
+   "ipa": "/kəmˈbaɪn/",
+   "pron": "كَمباين",
+   "pos": "verb",
+   "ar": "يجمع / يدمج",
+   "ex": "Combine the two liquids slowly.",
+   "ex_ar": "اجمع السايلين بالراحة.",
+   "use": "combine = يجمع حاجتين مع بعض. combination = تركيبة.",
+   "ex2": "The course combines theory and practice.",
+   "ex2_ar": "الكورس بيجمع بين النظرية والتطبيق.",
+   "rel": "mix (يخلط) · join (يضم)",
+   "ant": "separate (يفصل)"
+  },
+  {
+   "w": "divide",
+   "ipa": "/dɪˈvaɪd/",
+   "pron": "ديفايد",
+   "pos": "verb",
+   "ar": "يقسم",
+   "ex": "Divide the class into four groups.",
+   "ex_ar": "اقسم الفصل لأربع مجموعات.",
+   "use": "divide = يقسم. division = قسمة أو قسم.",
+   "ex2": "The river divides the town in two.",
+   "ex2_ar": "النهر بيقسم المدينة نصين.",
+   "rel": "split (يقسم) · share (يقسم)",
+   "ant": "combine (يجمع)"
+  },
+  {
+   "w": "flow",
+   "ipa": "/fləʊ/",
+   "pron": "فلو",
+   "pos": "verb / noun",
+   "ar": "يتدفق / تدفق",
+   "ex": "The water flows slowly through the pipe.",
+   "ex_ar": "المية بتتدفق بالراحة في الماسورة.",
+   "use": "flow = يتدفق (سايل أو كلام).",
+   "ex2": "The flow of information is faster now.",
+   "ex2_ar": "تدفق المعلومات أسرع دلوقتي.",
+   "rel": "run (يجري) · move (يتحرك)",
+   "ant": "stop (يقف)"
+  },
+  {
+   "w": "force",
+   "ipa": "/fɔːrs/",
+   "pron": "فورس",
+   "pos": "noun / verb",
+   "ar": "قوة / يجبر",
+   "ex": "The force of the wind broke the fence.",
+   "ex_ar": "قوة الريح كسرت السور.",
+   "use": "force = قوة أو يجبر حد. forced = مضطر.",
+   "ex2": "They forced the door open.",
+   "ex2_ar": "فتحوا الباب بالقوة.",
+   "rel": "power (قوة) · pressure (ضغط)"
+  },
+  {
+   "w": "function",
+   "ipa": "/ˈfʌŋkʃn/",
+   "pron": "فَنكشِن",
+   "pos": "noun / verb",
+   "ar": "وظيفة / يعمل",
+   "ex": "The function of this part is to clean the water.",
+   "ex_ar": "وظيفة الجزء ده إنه ينضف المية.",
+   "use": "function = الوظيفة أو يعمل (للأجهزة).",
+   "ex2": "The machine is not functioning well.",
+   "ex2_ar": "الماكينة مش شغالة كويس.",
+   "rel": "role (دور) · work (يعمل)"
+  },
+  {
+   "w": "comparison",
+   "ipa": "/kəmˈpærɪsn/",
+   "pron": "كَمپارِسِن",
+   "pos": "noun",
+   "ar": "مقارنة",
+   "ex": "The comparison shows a clear difference.",
+   "ex_ar": "المقارنة بتوضح فرق واضح.",
+   "use": "comparison = مقارنة. in comparison with = مقارنة بـ.",
+   "ex2": "They made a comparison between the two samples.",
+   "ex2_ar": "عملوا مقارنة بين العينتين.",
+   "rel": "contrast (تباين) · difference (فرق)"
+  },
+  {
+   "w": "contrast",
+   "ipa": "/ˈkɒntrɑːst/",
+   "pron": "كونتراست",
+   "pos": "noun / verb",
+   "ar": "تباين / يقارن",
+   "ex": "There is a strong contrast between the two results.",
+   "ex_ar": "فيه تباين قوي بين النتيجتين.",
+   "use": "contrast = التباين أو يقارن لإظهار الفرق. in contrast = في المقابل.",
+   "ex2": "The report contrasts old and new methods.",
+   "ex2_ar": "التقرير بيقارن بين الطرق القديمة والجديدة.",
+   "rel": "difference (فرق) · comparison (مقارنة)",
+   "ant": "similarity (تشابه)"
+  },
+  {
+   "w": "complex",
+   "ipa": "/ˈkɒmpleks/",
+   "pron": "كومپليكس",
+   "pos": "adjective",
+   "ar": "معقد",
+   "ex": "The process is more complex than it looks.",
+   "ex_ar": "العملية أعقد مما بتبان.",
+   "use": "complex = معقد (مش بسيط). عكسها simple.",
+   "ex2": "They built a complex system for the laboratory.",
+   "ex2_ar": "بنوا نظام معقد للمعمل.",
+   "rel": "difficult (صعب) · complicated (معقد)",
+   "ant": "simple (بسيط)"
+  },
+  {
+   "w": "category",
+   "ipa": "/ˈkætəɡəri/",
+   "pron": "كاتَجوري",
+   "pos": "noun",
+   "ar": "فئة",
+   "ex": "Put the samples in the right category.",
+   "ex_ar": "حط العينات في الفئة الصح.",
+   "use": "category = فئة أو نوع في تصنيف.",
+   "ex2": "The shop has three categories of tools.",
+   "ex2_ar": "المحل فيه تلات فئات من العدة.",
+   "rel": "type (نوع) · group (مجموعة)"
+  },
+  {
+   "w": "basis",
+   "ipa": "/ˈbeɪsɪs/",
+   "pron": "بيسِس",
+   "pos": "noun",
+   "ar": "أساس",
+   "ex": "The theory is the basis of the whole course.",
+   "ex_ar": "النظرية هي أساس الكورس كله.",
+   "use": "basis = الأساس. on the basis of = على أساس.",
+   "ex2": "They chose the team on the basis of experience.",
+   "ex2_ar": "اختاروا الفريق على أساس الخبرة.",
+   "rel": "base (أساس) · foundation (أساس)"
+  },
+  {
+   "w": "base",
+   "ipa": "/beɪs/",
+   "pron": "بيس",
+   "pos": "noun / verb",
+   "ar": "قاعدة / يبني على",
+   "ex": "The base of the machine is made of iron.",
+   "ex_ar": "قاعدة الماكينة معمولة من حديد.",
+   "use": "base = القاعدة أو يبني حاجة على حاجة. based on = مبني على.",
+   "ex2": "The film is based on a true story.",
+   "ex2_ar": "الفيلم مبني على قصة حقيقية.",
+   "rel": "bottom (قاعدة) · foundation (أساس)"
+  }
+ ],
+ "grammar": {
+  "title": "Cause and effect: because of, due to, therefore, as a result",
+  "ar": "because + جملة: The water boiled because the heat was high. because of / due to + اسم أو ing: The test failed because of the heat. so / therefore / as a result + جملة للنتيجة: The heat was high, therefore the water boiled. due to أكثر رسمية. as a result بتبدأ جملة جديدة. مابنقولش because of + جملة كاملة.",
+  "examples": [
+   [
+    "The mixture became solid because the heat was high.",
+    "الخليط بقى صلب لأن الحرارة كانت عالية."
+   ],
+   [
+    "The experiment failed because of a small mistake.",
+    "التجربة فشلت بسبب غلطة صغيرة."
+   ],
+   [
+    "The results were late due to the sample size.",
+    "النتايج اتأخرت بسبب حجم العينة."
+   ],
+   [
+    "The water was dirty; therefore they tested a new sample.",
+    "المية كانت وسخة؛ فاختبروا عينة جديدة."
+   ],
+   [
+    "The diagram was unclear, and as a result nobody understood.",
+    "الرسم كان غير واضح، ونتيجة لكده محدش فهم."
+   ],
+   [
+    "The town grew fast because of the new port.",
+    "المدينة كبرت بسرعة بسبب الميناء الجديد."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It failed because of the heat was high.",
+    "It failed because the heat was high.",
+    "because + جملة، because of + اسم."
+   ],
+   [
+    "Therefore the result was bad because of that.",
+    "Therefore the result was bad.",
+    "therefore كافية لوحدها."
+   ],
+   [
+    "Due to it rained, we stopped.",
+    "Due to the rain, we stopped.",
+    "due to + اسم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What are you testing in the laboratory?",
+   "ar": "بتختبر إيه في المعمل؟"
+  },
+  {
+   "spk": "B",
+   "text": "A sample of water. It consists of three elements.",
+   "ar": "عينة مية. بتتكون من تلات عناصر."
+  },
+  {
+   "spk": "A",
+   "text": "Does the heat change the mixture?",
+   "ar": "الحرارة بتغير الخليط؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The mixture becomes solid because of the heat.",
+   "ar": "أيوه. الخليط بيبقى صلب بسبب الحرارة."
+  },
+  {
+   "spk": "A",
+   "text": "Can you define the process simply?",
+   "ar": "تقدر تعرّف العملية ببساطة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The diagram indicates the flow, but the process is complex.",
+   "ar": "الرسم بيشير للتدفق، لكن العملية معقدة."
+  },
+  {
+   "spk": "A",
+   "text": "What does the statistic show?",
+   "ar": "الإحصائية بتوضح إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "A clear improvement. Therefore we will test a bigger sample.",
+   "ar": "تحسن واضح. فبالتالي هنختبر عينة أكبر."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The experiment failed ___ a small mistake.",
+   "options": [
+    "because of",
+    "because",
+    "so",
+    "therefore"
+   ],
+   "answer": 0,
+   "why": "because of + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "The mixture became solid ___ the heat was high.",
+   "options": [
+    "because",
+    "because of",
+    "due to",
+    "therefore"
+   ],
+   "answer": 0,
+   "why": "because + جملة."
+  },
+  {
+   "type": "mcq",
+   "q": "The water was dirty; ___ they tested a new sample.",
+   "options": [
+    "therefore",
+    "because of",
+    "due to",
+    "because"
+   ],
+   "answer": 0,
+   "why": "therefore للنتيجة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a small amount used for testing\"?",
+   "options": [
+    "sample",
+    "statistic",
+    "diagram",
+    "element"
+   ],
+   "answer": 0,
+   "why": "sample = عينة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scientific\" mean?",
+   "options": [
+    "يحدث",
+    "خليط",
+    "قاعدة / يبني على",
+    "علمي"
+   ],
+   "answer": 3,
+   "why": "scientific = علمي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"consist\" mean?",
+   "options": [
+    "يحدث",
+    "علمي",
+    "معقد",
+    "يتكون من"
+   ],
+   "answer": 3,
+   "why": "consist = يتكون من"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"occur\" mean?",
+   "options": [
+    "يجمع / يدمج",
+    "مقارنة",
+    "يحدث",
+    "صلب / متين"
+   ],
+   "answer": 2,
+   "why": "occur = يحدث"
+  },
+  {
+   "type": "fill",
+   "q": "Water is made of two ___.",
+   "answers": [
+    "elements"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: elements"
+  },
+  {
+   "type": "fill",
+   "q": "They need ___ proof for the claim.",
+   "answers": [
+    "scientific"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: scientific"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was too hot to touch.",
+   "answers": [
+    "mixture"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: mixture"
+  },
+  {
+   "type": "fill",
+   "q": "The mixture becomes ___ after an hour.",
+   "answers": [
+    "solid"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: solid"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"to consist of\"?",
+   "options": [
+    "be made of",
+    "divide",
+    "combine",
+    "occur"
+   ],
+   "answer": 0,
+   "why": "consist of = يتكون من."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sample\" mean?",
+   "options": [
+    "صلب / متين",
+    "عينة",
+    "تعريف",
+    "أساس"
+   ],
+   "answer": 1,
+   "why": "sample = عينة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"definition\" mean?",
+   "options": [
+    "تعريف",
+    "رسم توضيحي",
+    "يتكون من",
+    "تباين / يقارن"
+   ],
+   "answer": 0,
+   "why": "definition = تعريف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"element\" mean?",
+   "options": [
+    "أساس",
+    "عينة",
+    "عنصر",
+    "يحدث"
+   ],
+   "answer": 2,
+   "why": "element = عنصر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"define\" mean?",
+   "options": [
+    "يجمع / يدمج",
+    "يتدفق / تدفق",
+    "معقد",
+    "يعرّف"
+   ],
+   "answer": 3,
+   "why": "define = يعرّف"
+  }
+ ]
+}

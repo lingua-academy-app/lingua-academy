@@ -1,0 +1,573 @@
+{
+ "id": "en-b1-u14-l2",
+ "lang": "en",
+ "level": "B1",
+ "unit": 14,
+ "unit_title": "Science, the body and materials",
+ "order": 2,
+ "title": "The body and health: make, let and allow",
+ "goal": "Talk about the body, injuries and treatment, and say who is allowed or forced to do things.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الجسم والصحة والإصابات: breath (نفس)، breathing (تنفس)، throat (زور)، tongue (لسان)، toe (صبع الرجل)، lip (شفّة)، chest (صدر)، nail (ظفر/مسمار)، injure (يصيب)، injured (مصاب)، painful (مؤلم)، pale (شاحب)، treatment (علاج)، treat (يعالج/يعامل)، drunk (سكران)، bite (يعض)، kick (يرفس)، kiss (يبوس)، dressed (لابس)، underwear (ملابس داخلية)، glove (جوانتي)، cap (كاب) — وقاعدة make / let / allow.",
+ "vocab": [
+  {
+   "w": "breath",
+   "ipa": "/breθ/",
+   "pron": "بريث",
+   "pos": "noun",
+   "ar": "نفس (تنفس)",
+   "ex": "Take a deep breath before you start.",
+   "ex_ar": "خد نفس عميق قبل ما تبدأ.",
+   "use": "breath = النفس. breathe = يتنفس. out of breath = مقطوع النفس.",
+   "ex2": "He was out of breath after the stairs.",
+   "ex2_ar": "كان مقطوع النفس بعد السلالم.",
+   "rel": "breathing (تنفس) · air (هوا)"
+  },
+  {
+   "w": "breathing",
+   "ipa": "/ˈbriːðɪŋ/",
+   "pron": "بريذينج",
+   "pos": "noun",
+   "ar": "تنفس",
+   "ex": "Her breathing was slow and regular.",
+   "ex_ar": "تنفسها كان بطيء ومنتظم.",
+   "use": "breathing = عملية التنفس. breathe = يتنفس.",
+   "ex2": "The doctor listened to his breathing.",
+   "ex2_ar": "الدكتور سمع تنفسه.",
+   "rel": "breath (نفس) · air (هوا)"
+  },
+  {
+   "w": "throat",
+   "ipa": "/θrəʊt/",
+   "pron": "ثروت",
+   "pos": "noun",
+   "ar": "زور",
+   "ex": "My throat hurts when I speak.",
+   "ex_ar": "زوري بيوجعني لما أتكلم.",
+   "use": "throat = الزور. sore throat = التهاب في الزور.",
+   "ex2": "He drank water for his dry throat.",
+   "ex2_ar": "شرب مية لزوره الناشف.",
+   "rel": "neck (رقبة) · voice (صوت)"
+  },
+  {
+   "w": "tongue",
+   "ipa": "/tʌŋ/",
+   "pron": "تَنك",
+   "pos": "noun",
+   "ar": "لسان",
+   "ex": "The soup burnt my tongue.",
+   "ex_ar": "الشوربة حرقت لساني.",
+   "use": "tongue = اللسان أو اللغة (mother tongue).",
+   "ex2": "Arabic is her mother tongue.",
+   "ex2_ar": "العربي لغتها الأم.",
+   "rel": "language (لغة) · mouth (فم)"
+  },
+  {
+   "w": "toe",
+   "ipa": "/təʊ/",
+   "pron": "تو",
+   "pos": "noun",
+   "ar": "صبع الرجل",
+   "ex": "I hurt my toe on the door.",
+   "ex_ar": "خبطت صبع رجلي في الباب.",
+   "use": "toe = صبع الرجل. finger = صبع اليد.",
+   "ex2": "The shoes are too tight for my toes.",
+   "ex2_ar": "الجزم ضيقة على صوابع رجليا.",
+   "rel": "finger (صبع) · foot (قدم)"
+  },
+  {
+   "w": "lip",
+   "ipa": "/lɪp/",
+   "pron": "ليپ",
+   "pos": "noun",
+   "ar": "شفّة",
+   "ex": "His lips were dry from the wind.",
+   "ex_ar": "شفايفه كانت ناشفة من الريح.",
+   "use": "lip = الشفة. lips الجمع.",
+   "ex2": "She bit her lip and said nothing.",
+   "ex2_ar": "عضّت شفتها ومقالتش حاجة.",
+   "rel": "mouth (فم) · face (وش)"
+  },
+  {
+   "w": "chest",
+   "ipa": "/tʃest/",
+   "pron": "تشيست",
+   "pos": "noun",
+   "ar": "صدر",
+   "ex": "He felt a pain in his chest.",
+   "ex_ar": "حس بوجع في صدره.",
+   "use": "chest = الصدر أو صندوق خشب.",
+   "ex2": "The doctor examined his chest.",
+   "ex2_ar": "الدكتور فحص صدره.",
+   "rel": "heart (قلب) · body (جسم)"
+  },
+  {
+   "w": "nail",
+   "ipa": "/neɪl/",
+   "pron": "نيل",
+   "pos": "noun",
+   "ar": "ظفر / مسمار",
+   "ex": "She cut her nails before the ceremony.",
+   "ex_ar": "قصت ضوافرها قبل الحفل.",
+   "use": "nail = الظفر أو المسمار. كفعل = يثبت بمسمار.",
+   "ex2": "He fixed the shelf with two nails.",
+   "ex2_ar": "ثبت الرف بمسمارين.",
+   "rel": "screw (مسمار) · finger (صبع)"
+  },
+  {
+   "w": "injure",
+   "ipa": "/ˈɪndʒər/",
+   "pron": "إنجَر",
+   "pos": "verb",
+   "ar": "يصيب (بجرح)",
+   "ex": "Two workers were injured in the accident.",
+   "ex_ar": "عاملين اتصابوا في الحادثة.",
+   "use": "injure = يصيب بجرح أو أذى. injury = إصابة.",
+   "ex2": "He injured his knee while running.",
+   "ex2_ar": "اتصاب في ركبته وهو بيجري.",
+   "rel": "hurt (يوجع) · wound (يجرح)",
+   "ant": "heal (يشفي)"
+  },
+  {
+   "w": "injured",
+   "ipa": "/ˈɪndʒərd/",
+   "pron": "إنجَرد",
+   "pos": "adjective",
+   "ar": "مصاب",
+   "ex": "The injured man was taken to hospital.",
+   "ex_ar": "الراجل المصاب اتاخد المستشفى.",
+   "use": "injured = مصاب. the injured = المصابين.",
+   "ex2": "Three injured players missed the match.",
+   "ex2_ar": "تلات لاعبين مصابين غابوا عن الماتش.",
+   "rel": "hurt (مصاب) · wounded (مصاب)",
+   "ant": "healthy (سليم)"
+  },
+  {
+   "w": "painful",
+   "ipa": "/ˈpeɪnfl/",
+   "pron": "پينفَل",
+   "pos": "adjective",
+   "ar": "مؤلم",
+   "ex": "The treatment was painful but short.",
+   "ex_ar": "العلاج كان مؤلم لكن قصير.",
+   "use": "painful = مؤلم. pain = ألم.",
+   "ex2": "It is painful to lose a friend.",
+   "ex2_ar": "مؤلم إنك تخسر صاحب.",
+   "rel": "sore (مؤلم) · hurting (موجع)",
+   "ant": "comfortable (مريح)"
+  },
+  {
+   "w": "pale",
+   "ipa": "/peɪl/",
+   "pron": "پيل",
+   "pos": "adjective",
+   "ar": "شاحب",
+   "ex": "You look pale. Are you well?",
+   "ex_ar": "شكلك شاحب. انت كويس؟",
+   "use": "pale = شاحب اللون. عكسها dark أو tanned.",
+   "ex2": "Her face went pale after the news.",
+   "ex2_ar": "وشها بقى شاحب بعد الخبر.",
+   "rel": "white (أبيض) · light (فاتح)",
+   "ant": "dark (غامق)"
+  },
+  {
+   "w": "treatment",
+   "ipa": "/ˈtriːtmənt/",
+   "pron": "تريتمِنت",
+   "pos": "noun",
+   "ar": "علاج / معاملة",
+   "ex": "The treatment lasted two weeks.",
+   "ex_ar": "العلاج استمر أسبوعين.",
+   "use": "treatment = العلاج أو طريقة المعاملة.",
+   "ex2": "He received good treatment at the hospital.",
+   "ex2_ar": "خد علاج كويس في المستشفى.",
+   "rel": "care (رعاية) · cure (شفاء)"
+  },
+  {
+   "w": "treat",
+   "ipa": "/triːt/",
+   "pron": "تريت",
+   "pos": "verb",
+   "ar": "يعالج / يعامل",
+   "ex": "The doctor treated the injury quickly.",
+   "ex_ar": "الدكتور عالج الإصابة بسرعة.",
+   "use": "treat = يعالج أو يعامل حد بطريقة معينة.",
+   "ex2": "She treated the children kindly.",
+   "ex2_ar": "عاملت الأطفال بلطف.",
+   "rel": "care for (يعتني) · handle (يتعامل)"
+  },
+  {
+   "w": "drunk",
+   "ipa": "/drʌŋk/",
+   "pron": "درَنك",
+   "pos": "adjective",
+   "ar": "سكران",
+   "ex": "He was too drunk to drive.",
+   "ex_ar": "كان سكران أوي يسوق.",
+   "use": "drunk = سكران. drink = يشرب.",
+   "ex2": "The guard refused to let the drunk man in.",
+   "ex2_ar": "الحارس رفض يدخل الراجل السكران.",
+   "rel": "sober (صاحي) · clear (واضح)"
+  },
+  {
+   "w": "bite",
+   "ipa": "/baɪt/",
+   "pron": "بايت",
+   "pos": "verb / noun",
+   "ar": "يعض / عضة",
+   "ex": "The dog bit his hand.",
+   "ex_ar": "الكلب عض إيده.",
+   "use": "bite = يعض. الماضي bit.",
+   "ex2": "The bite was small but painful.",
+   "ex2_ar": "العضة كانت صغيرة لكن مؤلمة.",
+   "rel": "chew (يمضغ) · sting (يلسع)"
+  },
+  {
+   "w": "kick",
+   "ipa": "/kɪk/",
+   "pron": "كيك",
+   "pos": "verb / noun",
+   "ar": "يرفس",
+   "ex": "He kicked the ball into the net.",
+   "ex_ar": "رفس الكورة في الشبكة.",
+   "use": "kick = يرفس بالرجل.",
+   "ex2": "She kicked the door open.",
+   "ex2_ar": "فتحت الباب برفسة.",
+   "rel": "hit (يضرب) · strike (يضرب)"
+  },
+  {
+   "w": "kiss",
+   "ipa": "/kɪs/",
+   "pron": "كيس",
+   "pos": "verb / noun",
+   "ar": "يبوس",
+   "ex": "She kissed her son before school.",
+   "ex_ar": "باست ابنها قبل المدرسة.",
+   "use": "kiss = يبوس. kiss goodbye = يبوس للوداع.",
+   "ex2": "They kissed goodbye at the station.",
+   "ex2_ar": "باسوا بعض للوداع في المحطة.",
+   "rel": "hug (يحضن) · touch (يلمس)"
+  },
+  {
+   "w": "dressed",
+   "ipa": "/drest/",
+   "pron": "دريست",
+   "pos": "adjective",
+   "ar": "لابس",
+   "ex": "He was dressed in a white shirt.",
+   "ex_ar": "كان لابس قميص أبيض.",
+   "use": "dressed = لابس. get dressed = يلبس.",
+   "ex2": "Get dressed quickly; we are late.",
+   "ex2_ar": "البس بسرعة؛ إحنا متأخرين.",
+   "rel": "wearing (لابس) · clothed (لابس)",
+   "ant": "undressed (منزوع)"
+  },
+  {
+   "w": "underwear",
+   "ipa": "/ˈʌndəweər/",
+   "pron": "أندَويَر",
+   "pos": "noun",
+   "ar": "ملابس داخلية",
+   "ex": "Pack socks and underwear for the trip.",
+   "ex_ar": "حط شرابات وملابس داخلية للرحلة.",
+   "use": "underwear = الملابس الداخلية. غير معدود.",
+   "ex2": "The shop sells cotton underwear.",
+   "ex2_ar": "المحل بيبيع ملابس داخلية قطن.",
+   "rel": "clothes (هدوم) · clothing (ملابس)"
+  },
+  {
+   "w": "glove",
+   "ipa": "/ɡlʌv/",
+   "pron": "جلاڤ",
+   "pos": "noun",
+   "ar": "جوانتي",
+   "ex": "Wear gloves in the laboratory.",
+   "ex_ar": "البس جوانتي في المعمل.",
+   "use": "glove = الجوانتي. a pair of gloves = جوز جوانتي.",
+   "ex2": "I lost one glove on the bus.",
+   "ex2_ar": "ضيعت جوانتي واحد في الباص.",
+   "rel": "hand (إيد) · cover (غطاء)"
+  },
+  {
+   "w": "cap",
+   "ipa": "/kæp/",
+   "pron": "كاپ",
+   "pos": "noun",
+   "ar": "كاب / غطاء",
+   "ex": "He wore a cap to protect his head.",
+   "ex_ar": "لبس كاب يحمي راسه.",
+   "use": "cap = كاب أو غطاء (زجاجة).",
+   "ex2": "Put the cap back on the bottle.",
+   "ex2_ar": "رجّع غطاء الزجاجة.",
+   "rel": "hat (قبعة) · lid (غطاء)"
+  }
+ ],
+ "grammar": {
+  "title": "make, let and allow: permission and force",
+  "ar": "make + مفعول + مصدر بدون to = يجبر: The noise made me leave. let + مفعول + مصدر = يسمح: Let me check the sample. allow + مفعول + to + مصدر = يسمح (رسمي): They allow visitors to take photos. be allowed to = مسموح ليه: We are not allowed to enter. be made to = مضطر: He was made to wait.",
+  "examples": [
+   [
+    "The noise made me leave the laboratory.",
+    "الدوشة خلتني أسيب المعمل."
+   ],
+   [
+    "Let me check the sample first.",
+    "خليني أراجع العينة الأول."
+   ],
+   [
+    "They allow visitors to take photos outdoors.",
+    "بيسمحوا للزوار ياخدوا صور برة."
+   ],
+   [
+    "We are not allowed to enter without gloves.",
+    "مش مسموح لنا ندخل من غير جوانتي."
+   ],
+   [
+    "He was made to wait two hours.",
+    "اتجبر يستنى ساعتين."
+   ],
+   [
+    "Her answer made everyone laugh.",
+    "إجابتها خلت الكل يضحك."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The noise made me to leave.",
+    "The noise made me leave.",
+    "make + مفعول + مصدر بدون to."
+   ],
+   [
+    "Let me to check the sample.",
+    "Let me check the sample.",
+    "let + مصدر بدون to."
+   ],
+   [
+    "They allow visitors take photos.",
+    "They allow visitors to take photos.",
+    "allow + to + مصدر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look pale. What happened?",
+   "ar": "شكلك شاحب. حصل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I injured my chest in the laboratory. It is painful when I take a breath.",
+   "ar": "اتصابت صدري في المعمل. بيوجعني لما آخد نفس."
+  },
+  {
+   "spk": "A",
+   "text": "Did the doctor treat it?",
+   "ar": "الدكتور عالجه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The treatment was quick, and he let me go home.",
+   "ar": "أيوه. العلاج كان سريع، وسمح لي أروح البيت."
+  },
+  {
+   "spk": "A",
+   "text": "Can you speak? Your throat looks red.",
+   "ar": "تقدر تتكلم؟ زورك شكله محمر."
+  },
+  {
+   "spk": "B",
+   "text": "A little. The gloves made my hands hot, but they are necessary.",
+   "ar": "شوية. الجوانتي خلا إيديا سخنة، لكنه ضروري."
+  },
+  {
+   "spk": "A",
+   "text": "Are you allowed to work tomorrow?",
+   "ar": "مسموح لك تشتغل بكرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "No. I was made to rest for three days.",
+   "ar": "لأ. اتجبرت أرتاح تلات أيام."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The noise made me ___ the laboratory.",
+   "options": [
+    "leave",
+    "to leave",
+    "leaving",
+    "left"
+   ],
+   "answer": 0,
+   "why": "make + مفعول + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Let me ___ the sample first.",
+   "options": [
+    "check",
+    "to check",
+    "checking",
+    "checked"
+   ],
+   "answer": 0,
+   "why": "let + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "They allow visitors ___ photos outdoors.",
+   "options": [
+    "to take",
+    "take",
+    "taking",
+    "took"
+   ],
+   "answer": 0,
+   "why": "allow + to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to hurt part of the body\"?",
+   "options": [
+    "injure",
+    "treat",
+    "bite",
+    "kick"
+   ],
+   "answer": 0,
+   "why": "injure = يصيب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nail\" mean?",
+   "options": [
+    "ظفر / مسمار",
+    "سكران",
+    "مصاب",
+    "شفّة"
+   ],
+   "answer": 0,
+   "why": "nail = ظفر / مسمار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tongue\" mean?",
+   "options": [
+    "يعالج / يعامل",
+    "لسان",
+    "صبع الرجل",
+    "ملابس داخلية"
+   ],
+   "answer": 1,
+   "why": "tongue = لسان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"drunk\" mean?",
+   "options": [
+    "سكران",
+    "يعض / عضة",
+    "صدر",
+    "مؤلم"
+   ],
+   "answer": 0,
+   "why": "drunk = سكران"
+  },
+  {
+   "type": "fill",
+   "q": "Take a deep ___ before you start.",
+   "answers": [
+    "breath"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: breath"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ was slow and regular.",
+   "answers": [
+    "breathing"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: breathing"
+  },
+  {
+   "type": "fill",
+   "q": "My ___ hurts when I speak.",
+   "answers": [
+    "throat"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: throat"
+  },
+  {
+   "type": "fill",
+   "q": "The soup burnt my ___.",
+   "answers": [
+    "tongue"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: tongue"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"a person who is hurt\"?",
+   "options": [
+    "injured",
+    "painful",
+    "pale",
+    "drunk"
+   ],
+   "answer": 0,
+   "why": "injured = مصاب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kiss\" mean?",
+   "options": [
+    "يبوس",
+    "يعالج / يعامل",
+    "شاحب",
+    "صدر"
+   ],
+   "answer": 0,
+   "why": "kiss = يبوس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"treatment\" mean?",
+   "options": [
+    "مصاب",
+    "علاج / معاملة",
+    "تنفس",
+    "ملابس داخلية"
+   ],
+   "answer": 1,
+   "why": "treatment = علاج / معاملة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"toe\" mean?",
+   "options": [
+    "صبع الرجل",
+    "مصاب",
+    "مؤلم",
+    "نفس (تنفس)"
+   ],
+   "answer": 0,
+   "why": "toe = صبع الرجل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chest\" mean?",
+   "options": [
+    "جوانتي",
+    "صدر",
+    "لابس",
+    "سكران"
+   ],
+   "answer": 1,
+   "why": "chest = صدر"
+  }
+ ]
+}
