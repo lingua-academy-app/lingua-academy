@@ -1,0 +1,525 @@
+{
+ "id": "en-b2-u26-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 26,
+ "unit_title": "Mind and thinking",
+ "order": 1,
+ "title": "Thinking verbs: participle clauses",
+ "goal": "Talk about thinking, remembering and understanding, and link ideas with participle clauses.",
+ "explain_ar": "الدرس ده عن أفعال التفكير والذاكرة والفهم: recall, memorise, distract, brainstorm, ponder, speculate, assume, presume, deduce, infer, hesitate, misunderstand, overlook, underestimate, overestimate, rethink, reconsider, realise, recognise, resemble. وفي القواعد: participle clauses.",
+ "vocab": [
+  {
+   "w": "recall",
+   "ipa": "/rɪˈkɔːl/",
+   "pron": "ريكول",
+   "pos": "verb",
+   "ar": "يتذكر",
+   "ex": "I can't recall his name.",
+   "ex_ar": "مش قادر أفتكر اسمه.",
+   "use": "recall = يستدعي من الذاكرة. أرسمي من remember.",
+   "ex2": "The company recalled the faulty phones.",
+   "ex2_ar": "الشركة سحبت الموبايلات المعيبة.",
+   "rel": "remember (يتذكر) · recollect (يستذكر)",
+   "ant": "forget (ينسى)"
+  },
+  {
+   "w": "memorise",
+   "ipa": "/ˈmeməraɪz/",
+   "pron": "ميموريز",
+   "pos": "verb",
+   "ar": "يحفظ عن ظهر قلب",
+   "ex": "She memorised the poem in one night.",
+   "ex_ar": "حفظت القصيدة في ليلة.",
+   "use": "memorise = يحفظ تماماً. أمريكي: memorize.",
+   "ex2": "I memorised all the new words.",
+   "ex2_ar": "حفظت كل الكلمات الجديدة.",
+   "rel": "learn by heart (يحفظ) · commit to memory",
+   "ant": "forget (ينسى)"
+  },
+  {
+   "w": "distract",
+   "ipa": "/dɪˈstrækt/",
+   "pron": "ديستراكت",
+   "pos": "verb",
+   "ar": "يشتت الانتباه",
+   "ex": "The noise distracted me from my work.",
+   "ex_ar": "الدوشة شتتتني عن شغلي.",
+   "use": "distract = يلهي. الصفة distracted، والاسم distraction.",
+   "ex2": "Don't distract the driver.",
+   "ex2_ar": "ماتشتتش السواق.",
+   "rel": "divert (يحوّل) · disturb (يزعج)",
+   "ant": "focus (يركز)"
+  },
+  {
+   "w": "brainstorm",
+   "ipa": "/ˈbreɪnstɔːm/",
+   "pron": "برين ستورم",
+   "pos": "verb",
+   "ar": "يعصف ذهنياً",
+   "ex": "We brainstormed ideas for the project.",
+   "ex_ar": "عملنا عصف ذهني لأفكار المشروع.",
+   "use": "brainstorm = يجمع أفكار بسرعة في مجموعة.",
+   "ex2": "Let's brainstorm solutions together.",
+   "ex2_ar": "يلا نعمل عصف ذهني للحلول سوا.",
+   "rel": "think up (يفكر) · devise (يبتكر)"
+  },
+  {
+   "w": "ponder",
+   "ipa": "/ˈpɒndə/",
+   "pron": "پوندر",
+   "pos": "verb",
+   "ar": "يتأمل",
+   "ex": "She pondered the question for a while.",
+   "ex_ar": "تأملت السؤال شوية.",
+   "use": "ponder = يفكر بعمق ووقت طويل.",
+   "ex2": "He pondered whether to accept the job.",
+   "ex2_ar": "فكر بعمق هل يقبل الوظيفة.",
+   "rel": "consider (يعتبر) · reflect (يتأمل)"
+  },
+  {
+   "w": "speculate",
+   "ipa": "/ˈspekjuleɪt/",
+   "pron": "سبيكيوليت",
+   "pos": "verb",
+   "ar": "يخمّن",
+   "ex": "Experts speculate that prices will rise.",
+   "ex_ar": "الخبراء بيخمنوا إن الأسعار هتزيد.",
+   "use": "speculate = يخمن من غير دليل. وكمان يضارب في البورصة.",
+   "ex2": "It's pointless to speculate.",
+   "ex2_ar": "مالوش لازمة التخمين.",
+   "rel": "guess (يخمن) · theorise (ينظّر)"
+  },
+  {
+   "w": "assume",
+   "ipa": "/əˈsjuːm/",
+   "pron": "أسيوم",
+   "pos": "verb",
+   "ar": "يفترض",
+   "ex": "I assumed you knew the answer.",
+   "ex_ar": "افترضت إنك عارف الإجابة.",
+   "use": "assume = يظن إن حاجة صحيحة من غير تأكد.",
+   "ex2": "Never assume anything.",
+   "ex2_ar": "ماتفترضش أي حاجة.",
+   "rel": "suppose (يفترض) · take for granted"
+  },
+  {
+   "w": "presume",
+   "ipa": "/prɪˈzjuːm/",
+   "pron": "بريزيوم",
+   "pos": "verb",
+   "ar": "يرجّح",
+   "ex": "I presume you've already eaten.",
+   "ex_ar": "أرجح إنك أكلت.",
+   "use": "presume = يظن إنه الأرجح. أقوى شوية من assume.",
+   "ex2": "Dr Smith, I presume?",
+   "ex2_ar": "دكتور سميث، على ما أظن؟",
+   "rel": "assume (يفترض) · suppose (يفترض)"
+  },
+  {
+   "w": "deduce",
+   "ipa": "/dɪˈdjuːs/",
+   "pron": "ديديوس",
+   "pos": "verb",
+   "ar": "يستنتج",
+   "ex": "Detectives deduce the truth from clues.",
+   "ex_ar": "المحققين بيستنتجوا الحقيقة من الأدلة.",
+   "use": "deduce = يوصل لنتيجة من حقائق.",
+   "ex2": "From his shoes I deduced he had walked far.",
+   "ex2_ar": "من جزمته استنتجت إنه مشي كتير.",
+   "rel": "conclude (يستنتج) · infer (يستنتج)"
+  },
+  {
+   "w": "infer",
+   "ipa": "/ɪnˈfɜː/",
+   "pron": "إنفير",
+   "pos": "verb",
+   "ar": "يستنتج ضمنياً",
+   "ex": "What can we infer from this chart?",
+   "ex_ar": "إيه اللي نقدر نستنتجه من الرسم ده؟",
+   "use": "infer = يفهم شيء غير مذكور صراحة. المتكلم imply.",
+   "ex2": "I inferred that she was unhappy.",
+   "ex2_ar": "استنتجت إنها مش مبسوطة.",
+   "rel": "deduce (يستنتج) · gather (يفهم)"
+  },
+  {
+   "w": "hesitate",
+   "ipa": "/ˈhezɪteɪt/",
+   "pron": "هيزيتيت",
+   "pos": "verb",
+   "ar": "يتردد",
+   "ex": "Don't hesitate to ask questions.",
+   "ex_ar": "ماتترددش تسأل.",
+   "use": "hesitate = يتوقف لحظة قبل ما يتصرف.",
+   "ex2": "She hesitated before answering.",
+   "ex2_ar": "ترددت قبل ما ترد.",
+   "rel": "pause (يتوقف) · waver (يتذبذب)"
+  },
+  {
+   "w": "misunderstand",
+   "ipa": "/ˌmɪsʌndəˈstænd/",
+   "pron": "ميسأندرستاند",
+   "pos": "verb",
+   "ar": "يسيء الفهم",
+   "ex": "I think you misunderstood my question.",
+   "ex_ar": "أظن إنك فهمت سؤالي غلط.",
+   "use": "misunderstand = يفهم غلط. الماضي misunderstood.",
+   "ex2": "Don't misunderstand me.",
+   "ex2_ar": "ماتفهمنيش غلط.",
+   "rel": "misread (يقرأ غلط) · mistake (يخطئ)",
+   "ant": "understand (يفهم)"
+  },
+  {
+   "w": "overlook",
+   "ipa": "/ˌəʊvəˈlʊk/",
+   "pron": "أوڤرلوك",
+   "pos": "verb",
+   "ar": "يتغاضى",
+   "ex": "We overlooked one important detail.",
+   "ex_ar": "غفلنا عن تفصيلة مهمة.",
+   "use": "overlook = ما يلاحظش، أو يتغاضى. وكمان يطل على.",
+   "ex2": "The room overlooks the sea.",
+   "ex2_ar": "الأوضة بتطل على البحر.",
+   "rel": "miss (يفوّت) · ignore (يتجاهل)",
+   "ant": "notice (يلاحظ)"
+  },
+  {
+   "w": "underestimate",
+   "ipa": "/ˌʌndərˈestɪmeɪt/",
+   "pron": "أندرإستيميت",
+   "pos": "verb",
+   "ar": "يقلل من تقدير",
+   "ex": "Never underestimate your opponent.",
+   "ex_ar": "ماتقللش من تقدير خصمك أبداً.",
+   "use": "underestimate = يقدر أقل من الحقيقة.",
+   "ex2": "I underestimated the difficulty.",
+   "ex2_ar": "قللت من صعوبتها.",
+   "rel": "undervalue (يقلل) · belittle (يستخف)",
+   "ant": "overestimate (يبالغ)"
+  },
+  {
+   "w": "overestimate",
+   "ipa": "/ˌəʊvərˈestɪmeɪt/",
+   "pron": "أوڤرإستيميت",
+   "pos": "verb",
+   "ar": "يبالغ في التقدير",
+   "ex": "He overestimated his own abilities.",
+   "ex_ar": "بالغ في تقدير قدراته.",
+   "use": "overestimate = يقدر أكتر من الحقيقة.",
+   "ex2": "We overestimated how long it would take.",
+   "ex2_ar": "بالغنا في تقدير الوقت اللي هياخده.",
+   "rel": "exaggerate (يبالغ) · overrate (يبالغ)",
+   "ant": "underestimate (يقلل)"
+  },
+  {
+   "w": "rethink",
+   "ipa": "/ˌriːˈθɪŋk/",
+   "pron": "ري ثينك",
+   "pos": "verb",
+   "ar": "يعيد التفكير",
+   "ex": "We need to rethink our plan.",
+   "ex_ar": "لازم نعيد التفكير في خطتنا.",
+   "use": "rethink = يفكر تاني. الماضي rethought.",
+   "ex2": "She rethought her decision.",
+   "ex2_ar": "أعادت التفكير في قرارها.",
+   "rel": "reconsider (يعيد النظر) · review (يراجع)"
+  },
+  {
+   "w": "reconsider",
+   "ipa": "/ˌriːkənˈsɪdə/",
+   "pron": "ريكونسيدر",
+   "pos": "verb",
+   "ar": "يعيد النظر",
+   "ex": "Please reconsider your offer.",
+   "ex_ar": "من فضلك أعد النظر في عرضك.",
+   "use": "reconsider = يفكر تاني في قرار.",
+   "ex2": "He reconsidered and stayed.",
+   "ex2_ar": "أعاد النظر وفضل.",
+   "rel": "rethink (يعيد التفكير) · review (يراجع)"
+  },
+  {
+   "w": "realise",
+   "ipa": "/ˈrɪəlaɪz/",
+   "pron": "ريالايز",
+   "pos": "verb",
+   "ar": "يدرك",
+   "ex": "I realised I had left my keys.",
+   "ex_ar": "أدركت إني نسيت مفاتيحي.",
+   "use": "realise = يفهم فجأة. أمريكي: realize.",
+   "ex2": "She didn't realise how late it was.",
+   "ex2_ar": "ماكانتش مدركة إنه اتأخر.",
+   "rel": "notice (يلاحظ) · grasp (يستوعب)"
+  },
+  {
+   "w": "recognise",
+   "ipa": "/ˈrekəɡnaɪz/",
+   "pron": "ريكوجنايز",
+   "pos": "verb",
+   "ar": "يتعرف على",
+   "ex": "I didn't recognise her at first.",
+   "ex_ar": "ماعرفتهاش في الأول.",
+   "use": "recognise = يعرف حد أو حاجة شفتها قبل كده.",
+   "ex2": "The government recognised the problem.",
+   "ex2_ar": "الحكومة اعترفت بالمشكلة.",
+   "rel": "identify (يحدد) · acknowledge (يعترف)"
+  },
+  {
+   "w": "resemble",
+   "ipa": "/rɪˈzembl/",
+   "pron": "ريزيمبل",
+   "pos": "verb",
+   "ar": "يشبه",
+   "ex": "She resembles her mother.",
+   "ex_ar": "هي بتشبه أمها.",
+   "use": "resemble = يشبه. من غير حرف جر.",
+   "ex2": "The two paintings resemble each other.",
+   "ex2_ar": "اللوحتين بيشبهوا بعض.",
+   "rel": "look like (يشبه) · mirror (يعكس)",
+   "ant": "differ (يختلف)"
+  }
+ ],
+ "grammar": {
+  "title": "Participle clauses",
+  "ar": "بنستخدم participle clauses عشان نختصر الجملة. -ing = فاعل بيعمل في نفس الوقت أو بسبب: Realising his mistake, he apologised. (= لما أدرك غلطته). -ed (مبني للمجهول): Misunderstood by everyone, he left. وللحاجة اللي حصلت قبل: Having memorised the poem, she recited it. ولازم الفاعل يكون نفسه في الجملتين.",
+  "examples": [
+   [
+    "Realising his mistake, he apologised.",
+    "لما أدرك غلطته، اعتذر."
+   ],
+   [
+    "Having memorised the poem, she recited it.",
+    "بعد ما حفظت القصيدة، ألقتها."
+   ],
+   [
+    "Distracted by the noise, I lost my place.",
+    "مشتت بالدوشة، ضيعت مكاني."
+   ],
+   [
+    "Not wanting to hesitate, he signed.",
+    "علشان مايترددش، وقّع."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Realising my mistake, I rethought the whole plan.",
+   "ar": "لما أدركت غلطتي، أعدت التفكير في الخطة كلها."
+  },
+  {
+   "spk": "B",
+   "text": "Having overlooked a detail, we had to reconsider.",
+   "ar": "بعد ما غفلنا عن تفصيلة، اضطرينا نعيد النظر."
+  },
+  {
+   "spk": "A",
+   "text": "Distracted by the noise, I couldn't recall his name.",
+   "ar": "مشتت بالدوشة، مقدرتش أفتكر اسمه."
+  },
+  {
+   "spk": "B",
+   "text": "Don't assume anything, speculating won't help.",
+   "ar": "ماتفترضش أي حاجة، التخمين مش هيفيد."
+  },
+  {
+   "spk": "A",
+   "text": "Having memorised the rules, he still hesitated.",
+   "ar": "بعد ما حفظ القواعد، لسه اتردد."
+  },
+  {
+   "spk": "B",
+   "text": "Misunderstood by everyone, she left quietly.",
+   "ar": "ماتفهمتش من حد، مشيت بهدوء."
+  },
+  {
+   "spk": "A",
+   "text": "Thinking it over, I deduced the answer.",
+   "ar": "وانا بفكر فيها، استنتجت الإجابة."
+  },
+  {
+   "spk": "B",
+   "text": "Underestimating the task was my mistake.",
+   "ar": "التقليل من تقدير المهمة كان غلطتي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ his mistake, he apologised.",
+   "options": [
+    "Realising",
+    "Realised",
+    "To realising",
+    "Realise"
+   ],
+   "answer": 0,
+   "why": "-ing لفاعل بيعمل."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the poem, she recited it.",
+   "options": [
+    "Having memorised",
+    "Memorising had",
+    "Memorised",
+    "Have memorised"
+   ],
+   "answer": 0,
+   "why": "Having + p.p. لحاجة حصلت قبل."
+  },
+  {
+   "type": "mcq",
+   "q": "___ by the noise, I lost my place.",
+   "options": [
+    "Distracted",
+    "Distracting",
+    "Distract",
+    "Having distract"
+   ],
+   "answer": 0,
+   "why": "-ed = مبني للمجهول."
+  },
+  {
+   "type": "mcq",
+   "q": "Walking down the street, ___.",
+   "options": [
+    "I saw an old friend",
+    "an old friend saw",
+    "it was an old friend",
+    "my friend was seen"
+   ],
+   "answer": 0,
+   "why": "نفس الفاعل في الجملتين."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means to think carefully for a long time?",
+   "options": [
+    "ponder",
+    "overlook",
+    "resemble",
+    "recall"
+   ],
+   "answer": 0,
+   "why": "ponder = يتأمل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"distract\" mean?",
+   "options": [
+    "يخمّن",
+    "يشتت الانتباه",
+    "يتأمل",
+    "يعصف ذهنياً"
+   ],
+   "answer": 1,
+   "why": "distract = يشتت الانتباه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"infer\" mean?",
+   "options": [
+    "يتردد",
+    "يسيء الفهم",
+    "يتغاضى",
+    "يستنتج ضمنياً"
+   ],
+   "answer": 3,
+   "why": "infer = يستنتج ضمنياً"
+  },
+  {
+   "type": "fill",
+   "q": "I can't ___ his name.",
+   "answers": [
+    "recall"
+   ],
+   "why": "الكلمة المناسبة هنا: recall (يتذكر)"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ ideas for the project.",
+   "answers": [
+    "brainstormed"
+   ],
+   "why": "الكلمة المناسبة هنا: brainstorm (يعصف ذهنياً)"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ the question for a while.",
+   "answers": [
+    "pondered"
+   ],
+   "why": "الكلمة المناسبة هنا: ponder (يتأمل)"
+  },
+  {
+   "type": "fill",
+   "q": "Never ___ your opponent.",
+   "answers": [
+    "underestimate"
+   ],
+   "why": "الكلمة المناسبة هنا: underestimate (يقلل من تقدير)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"memorise\" mean?",
+   "options": [
+    "يتغاضى",
+    "يستنتج",
+    "يتأمل",
+    "يحفظ عن ظهر قلب"
+   ],
+   "answer": 3,
+   "why": "memorise = يحفظ عن ظهر قلب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"assume\" mean?",
+   "options": [
+    "يفترض",
+    "يستنتج ضمنياً",
+    "يقلل من تقدير",
+    "يدرك"
+   ],
+   "answer": 0,
+   "why": "assume = يفترض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"misunderstand\" mean?",
+   "options": [
+    "يسيء الفهم",
+    "يشتت الانتباه",
+    "يبالغ في التقدير",
+    "يتعرف على"
+   ],
+   "answer": 0,
+   "why": "misunderstand = يسيء الفهم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rethink\" mean?",
+   "options": [
+    "يشتت الانتباه",
+    "يعيد التفكير",
+    "يفترض",
+    "يتعرف على"
+   ],
+   "answer": 1,
+   "why": "rethink = يعيد التفكير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"resemble\" mean?",
+   "options": [
+    "يشتت الانتباه",
+    "يشبه",
+    "يفترض",
+    "يتردد"
+   ],
+   "answer": 1,
+   "why": "resemble = يشبه"
+  }
+ ]
+}
