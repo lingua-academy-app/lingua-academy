@@ -1,0 +1,528 @@
+{
+ "id": "en-c1-u12-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 12,
+ "unit_title": "Work, business and economics",
+ "order": 3,
+ "title": "Economics and markets: apposition in formal writing",
+ "goal": "Discuss economic trends and markets, and compress information with apposition.",
+ "explain_ar": "الدرس ده عن الاقتصاد والأسواق: demand, scarcity, abundance, consumption, commodity, boom, slump, stagnation, volatility, liquidity, equity, speculation, rally, indicator, fiscal, monetary, stimulus, privatization, bailout, deflation. وفي القواعد: التوكيد والإضافة في الكتابة الرسمية.",
+ "vocab": [
+  {
+   "w": "demand",
+   "ipa": "/dɪˈmɑːnd/",
+   "pron": "دِماند",
+   "pos": "noun",
+   "ar": "طلب",
+   "ex": "Demand for oil is falling.",
+   "ex_ar": "الطلب على البترول بينزل.",
+   "use": "demand = رغبة المشترين وقدرتهم على الشراء عند سعر معين.",
+   "ex2": "High demand pushed prices up.",
+   "ex2_ar": "الطلب العالي رفع الأسعار.",
+   "rel": "need (احتياج) · want (رغبة)",
+   "ant": "supply (عرض)"
+  },
+  {
+   "w": "scarcity",
+   "ipa": "/ˈskeəsəti/",
+   "pron": "سكِرسِتي",
+   "pos": "noun",
+   "ar": "ندرة",
+   "ex": "Scarcity drove up the price.",
+   "ex_ar": "الندرة رفعت السعر.",
+   "use": "scarcity = ندرة مورد مقابل الطلب عليه، أساس علم الاقتصاد.",
+   "ex2": "Water scarcity threatens the region.",
+   "ex2_ar": "ندرة المية بتهدد المنطقة.",
+   "rel": "shortage (نقص) · rarity (ندرة)",
+   "ant": "abundance (وفرة)"
+  },
+  {
+   "w": "abundance",
+   "ipa": "/əˈbʌndəns/",
+   "pron": "أبَندَنس",
+   "pos": "noun",
+   "ar": "وفرة",
+   "ex": "The region has an abundance of gas.",
+   "ex_ar": "المنطقة عندها وفرة في الغاز.",
+   "use": "abundance = توفر بكمية كبيرة تفوق الحاجة.",
+   "ex2": "An abundance of cheap labor attracted factories.",
+   "ex2_ar": "وفرة العمالة الرخيصة جذبت المصانع.",
+   "rel": "plenty (وفرة) · surplus (فائض)",
+   "ant": "scarcity (ندرة)"
+  },
+  {
+   "w": "consumption",
+   "ipa": "/kənˈsʌmpʃn/",
+   "pron": "كونسَمبشِن",
+   "pos": "noun",
+   "ar": "استهلاك",
+   "ex": "Consumption rises with income.",
+   "ex_ar": "الاستهلاك بيزيد مع الدخل.",
+   "use": "consumption = إجمالي ما تستهلكه الأسر والمجتمع من سلع وخدمات.",
+   "ex2": "Energy consumption fell in winter.",
+   "ex2_ar": "استهلاك الطاقة نزل في الشتا.",
+   "rel": "use (استخدام) · spending (إنفاق)"
+  },
+  {
+   "w": "commodity",
+   "ipa": "/kəˈmɒdəti/",
+   "pron": "كومودِتي",
+   "pos": "noun",
+   "ar": "سلعة أساسية",
+   "ex": "Oil is a traded commodity.",
+   "ex_ar": "البترول سلعة متداولة.",
+   "use": "commodity = سلعة أساسية قابلة للتداول زي البترول والقمح والذهب.",
+   "ex2": "Commodity prices soared.",
+   "ex2_ar": "أسعار السلع طارت.",
+   "rel": "raw material (مادة خام) · goods (بضائع)"
+  },
+  {
+   "w": "boom",
+   "ipa": "/buːm/",
+   "pron": "بوم",
+   "pos": "noun",
+   "ar": "ازدهار اقتصادي",
+   "ex": "The housing boom enriched builders.",
+   "ex_ar": "ازدهار العقارات غنّى المقاولين.",
+   "use": "boom = فترة نمو اقتصادي سريع ونشاط قوي.",
+   "ex2": "The tech boom created millionaires.",
+   "ex2_ar": "طفرة التكنولوجيا صنعت مليونيرات.",
+   "rel": "expansion (توسع) · upswing (صعود)",
+   "ant": "slump (كساد)"
+  },
+  {
+   "w": "slump",
+   "ipa": "/slʌmp/",
+   "pron": "سلامپ",
+   "pos": "noun",
+   "ar": "كساد حاد",
+   "ex": "Sales fell in the slump.",
+   "ex_ar": "المبيعات نزلت في الكساد.",
+   "use": "slump = هبوط حاد ومفاجئ في النشاط الاقتصادي أو الأسعار.",
+   "ex2": "The property slump wiped out savings.",
+   "ex2_ar": "كساد العقارات مسح المدخرات.",
+   "rel": "downturn (تراجع) · recession (ركود)",
+   "ant": "boom (ازدهار)"
+  },
+  {
+   "w": "stagnation",
+   "ipa": "/stæɡˈneɪʃn/",
+   "pron": "ستاجنِشِن",
+   "pos": "noun",
+   "ar": "ركود وثبات",
+   "ex": "The economy drifted into stagnation.",
+   "ex_ar": "الاقتصاد انزلق للركود.",
+   "use": "stagnation = توقف النمو: لا ازدهار ولا انهيار، بس ثبات ميت.",
+   "ex2": "Wages froze during the stagnation.",
+   "ex2_ar": "المرتبات اتجمدت فترة الركود.",
+   "rel": "standstill (توقف) · inertia (جمود)",
+   "ant": "growth (نمو)"
+  },
+  {
+   "w": "volatility",
+   "ipa": "/ˌvɒləˈtɪləti/",
+   "pron": "ڤولاتِلِتي",
+   "pos": "noun",
+   "ar": "تقلب حاد",
+   "ex": "Volatility scared investors away.",
+   "ex_ar": "التقلب خوّف المستثمرين.",
+   "use": "volatility = تقلب الأسعار بسرعة وبحدة صعودًا وهبوطًا.",
+   "ex2": "Market volatility hit small traders.",
+   "ex2_ar": "تقلب السوق ضرب المضاربين الصغار.",
+   "rel": "instability (عدم استقرار) · fluctuation (تذبذب)",
+   "ant": "stability (استقرار)"
+  },
+  {
+   "w": "liquidity",
+   "ipa": "/lɪˈkwɪdəti/",
+   "pron": "ليكويدِتي",
+   "pos": "noun",
+   "ar": "سيولة",
+   "ex": "The bank ran out of liquidity.",
+   "ex_ar": "البنك خلصت سيولته.",
+   "use": "liquidity = توفر نقد أو أصول سهلة التحويل لنقد بسرعة.",
+   "ex2": "High liquidity let them buy fast.",
+   "ex2_ar": "السيولة العالية خلّتهم يشتروا بسرعة.",
+   "rel": "cash flow (تدفق نقدي) · cash (نقد)"
+  },
+  {
+   "w": "equity",
+   "ipa": "/ˈekwəti/",
+   "pron": "إيكوِتي",
+   "pos": "noun",
+   "ar": "حقوق ملكية وأسهم",
+   "ex": "They sold equity to raise cash.",
+   "ex_ar": "باعوا أسهم عشان يجمعوا نقد.",
+   "use": "equity = قيمة ملكية المساهمين في شركة، أو الأسهم كفئة استثمار.",
+   "ex2": "Private equity bought the chain.",
+   "ex2_ar": "الاستثمار المباشر اشترى السلسلة.",
+   "rel": "ownership stake (حصة ملكية) · shares (أسهم)"
+  },
+  {
+   "w": "speculation",
+   "ipa": "/ˌspekjəˈleɪʃn/",
+   "pron": "سبيكيولِشِن",
+   "pos": "noun",
+   "ar": "مضاربة",
+   "ex": "Speculation inflated the market.",
+   "ex_ar": "المضاربة نفخت السوق.",
+   "use": "speculation = شراء أصول أملًا في بيعها بربح سريع، بمخاطرة عالية.",
+   "ex2": "Currency speculation crashed the pound.",
+   "ex2_ar": "المضاربة على العملة أسقطت الجنيه.",
+   "rel": "gambling (مقامرة) · risk-taking (مخاطرة)"
+  },
+  {
+   "w": "rally",
+   "ipa": "/ˈræli/",
+   "pron": "رالي",
+   "pos": "noun",
+   "ar": "صعود قوي في السوق",
+   "ex": "Stocks staged a late rally.",
+   "ex_ar": "الأسهم حققت صعود قوي آخر الجلسة.",
+   "use": "rally = صعود سريع قوي في الأسعار بعد هبوط.",
+   "ex2": "The rally restored confidence.",
+   "ex2_ar": "الصعود رجّع الثقة.",
+   "rel": "surge (اندفاع) · rebound (ارتداد)",
+   "ant": "crash (انهيار)"
+  },
+  {
+   "w": "indicator",
+   "ipa": "/ˈɪndɪkeɪtə/",
+   "pron": "إندِكِتَر",
+   "pos": "noun",
+   "ar": "مؤشر",
+   "ex": "Inflation is a key indicator.",
+   "ex_ar": "التضخم مؤشر أساسي.",
+   "use": "indicator = رقم أو إحصائية بتقيس صحة الاقتصاد.",
+   "ex2": "Leading indicators predict a slowdown.",
+   "ex2_ar": "المؤشرات القيادية بتتنبأ بتباطؤ.",
+   "rel": "measure (مقياس) · gauge (مؤشر)"
+  },
+  {
+   "w": "fiscal",
+   "ipa": "/ˈfɪskl/",
+   "pron": "فِسكَل",
+   "pos": "adjective",
+   "ar": "مالي متعلق بالموازنة",
+   "ex": "The fiscal deficit widened.",
+   "ex_ar": "العجز المالي اتسع.",
+   "use": "fiscal = متعلق بموازنة الدولة: ضرايب وإنفاق حكومي.",
+   "ex2": "Fiscal policy aimed at growth.",
+   "ex2_ar": "السياسة المالية استهدفت النمو.",
+   "rel": "budgetary (موازناتي) · financial (مالي)"
+  },
+  {
+   "w": "monetary",
+   "ipa": "/ˈmʌnɪtri/",
+   "pron": "مَنِتَري",
+   "pos": "adjective",
+   "ar": "نقدي",
+   "ex": "The bank tightened monetary policy.",
+   "ex_ar": "البنك شدد السياسة النقدية.",
+   "use": "monetary = متعلق بالنقد والفوايد وعرض النقود، شغل البنوك المركزية.",
+   "ex2": "Monetary easing lowered rates.",
+   "ex2_ar": "التيسير النقدي نزّل الفوايد.",
+   "rel": "financial (مالي) · currency-related (متعلق بالعملة)"
+  },
+  {
+   "w": "stimulus",
+   "ipa": "/ˈstɪmjələs/",
+   "pron": "ستِميولَس",
+   "pos": "noun",
+   "ar": "حزمة تحفيز",
+   "ex": "The stimulus revived demand.",
+   "ex_ar": "حزمة التحفيز أنعشت الطلب.",
+   "use": "stimulus = إجراءات حكومية (إنفاق أو خفض فايدة) لإنعاش الاقتصاد.",
+   "ex2": "The stimulus package created jobs.",
+   "ex2_ar": "حزمة التحفيز خلقت وظايف.",
+   "rel": "boost (دفعة) · impetus (زخم)"
+  },
+  {
+   "w": "privatization",
+   "ipa": "/ˌpraɪvətaɪˈzeɪʃn/",
+   "pron": "پرايڤَتايزِشِن",
+   "pos": "noun",
+   "ar": "خصخصة",
+   "ex": "Privatization sold the railway.",
+   "ex_ar": "الخصخصة باعت السكة الحديد.",
+   "use": "privatization = بيع شركات الدولة لمستثمرين من القطاع الخاص.",
+   "ex2": "Privatization brought foreign investors.",
+   "ex2_ar": "الخصخصة جابت مستثمرين أجانب.",
+   "rel": "sell-off (تصفية ملكية) · denationalization (إلغاء التأميم)",
+   "ant": "nationalization (تأميم)"
+  },
+  {
+   "w": "bailout",
+   "ipa": "/ˈbeɪlaʊt/",
+   "pron": "بِيل أوت",
+   "pos": "noun",
+   "ar": "حزمة إنقاذ",
+   "ex": "The bailout saved the bank.",
+   "ex_ar": "حزمة الإنقاذ أنقذت البنك.",
+   "use": "bailout = فلوس إنقاذ من الحكومة أو جهة دولية لشركة أو بنك على وشك الانهيار.",
+   "ex2": "The bailout angered taxpayers.",
+   "ex2_ar": "حزمة الإنقاذ زعّلت دافعي الضرايب.",
+   "rel": "rescue package (حزمة إنقاذ) · lifeline (طوق نجاة)"
+  },
+  {
+   "w": "deflation",
+   "ipa": "/dɪˈfleɪʃn/",
+   "pron": "دِفلِشِن",
+   "pos": "noun",
+   "ar": "انكماش أسعار",
+   "ex": "Deflation froze spending.",
+   "ex_ar": "الانكماش جمّد الإنفاق.",
+   "use": "deflation = هبوط مستمر في الأسعار العامة، عكس التضخم.",
+   "ex2": "Deflation raised the real debt burden.",
+   "ex2_ar": "الانكماش رفع عبء الديون الحقيقي.",
+   "rel": "price decline (هبوط أسعار)",
+   "ant": "inflation (تضخم)"
+  }
+ ],
+ "grammar": {
+  "title": "Apposition in formal writing",
+  "ar": "التوكيد والإضافة (apposition) بنحط اسم أو جملة اسمية بعد اسم يشرحه أو يعرّفه بين فاصلتين: The central bank, a powerful institution, raised rates = البنك المركزي، وهو مؤسسة قوية، رفع الفايدة. ده بيختصر جملتين في جملة واحدة رسمية: بدل The bank is powerful. It raised rates. وبيجي بعده الفعل على حسب الاسم الأول مش جملة التوكيد.",
+  "examples": [
+   [
+    "The IMF, a global lender, approved the bailout.",
+    "صندوق النقد، وهو مقرض عالمي، وافق على حزمة الإنقاذ."
+   ],
+   [
+    "Mr Adel, the company's founder, rejected the offer.",
+    "أستاذ عادل، مؤسس الشركة، رفض العرض."
+   ],
+   [
+    "Cairo, a city of twenty million, faces congestion.",
+    "القاهرة، وهي مدينة عشرين مليون، بتواجه زحمة."
+   ],
+   [
+    "Equity, a risky asset class, attracted young investors.",
+    "الأسهم، وهي فئة أصول خطرة، جذبت المستثمرين الصغيرين."
+   ]
+  ],
+  "note": "الفعل بيتابع الاسم الأول: The bank, a powerful institution, RAISES مش raise. وفي الكلام بنستخدم which is أو and it is بدل التوكيد."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why did the market slump?",
+   "ar": "ليه السوق هبط؟"
+  },
+  {
+   "spk": "B",
+   "text": "Volatility, a sign of fear, scared buyers.",
+   "ar": "التقلب، وهو علامة خوف، خوّف المشترين."
+  },
+  {
+   "spk": "A",
+   "text": "Will the government act?",
+   "ar": "الحكومة هتتحرك؟"
+  },
+  {
+   "spk": "B",
+   "text": "A stimulus, a big spending package, is coming.",
+   "ar": "حزمة تحفيز، وهي حزمة إنفاق كبيرة، جاية."
+  },
+  {
+   "spk": "A",
+   "text": "And the central bank?",
+   "ar": "والبنك المركزي؟"
+  },
+  {
+   "spk": "B",
+   "text": "It may ease monetary policy.",
+   "ar": "ممكن يسهّل السياسة النقدية."
+  },
+  {
+   "spk": "A",
+   "text": "Some want a bailout.",
+   "ar": "فيه ناس عايزة حزمة إنقاذ."
+  },
+  {
+   "spk": "B",
+   "text": "A bailout, a costly rescue, would anger taxpayers.",
+   "ar": "الإنقاذ، وهو تكلفة غالية، هيزعّل دافعي الضرايب."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The central bank, a powerful institution, ___ rates.",
+   "options": [
+    "raises",
+    "raise",
+    "raising",
+    "are raising"
+   ],
+   "answer": 0,
+   "why": "الفعل بيتابع الاسم الأول (the bank) مش جملة التوكيد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a continuous fall in prices?",
+   "options": [
+    "deflation",
+    "stagnation",
+    "volatility",
+    "rally"
+   ],
+   "answer": 0,
+   "why": "deflation = انكماش الأسعار، عكس التضخم."
+  },
+  {
+   "type": "mcq",
+   "q": "Money a government injects to revive the economy is ___.",
+   "options": [
+    "stimulus",
+    "speculation",
+    "equity",
+    "liquidity"
+   ],
+   "answer": 0,
+   "why": "stimulus = حزمة تحفيز."
+  },
+  {
+   "type": "mcq",
+   "q": "Selling state-owned companies to private investors is ___.",
+   "options": [
+    "privatization",
+    "stimulus",
+    "equity",
+    "liquidity"
+   ],
+   "answer": 0,
+   "why": "privatization = خصخصة شركات الدولة."
+  },
+  {
+   "type": "mcq",
+   "q": "A tradable raw material like oil or wheat is a ___.",
+   "options": [
+    "commodity",
+    "equity",
+    "indicator",
+    "bond"
+   ],
+   "answer": 0,
+   "why": "commodity = سلعة أساسية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"abundance\" mean?",
+   "options": [
+    "ازدهار اقتصادي",
+    "وفرة",
+    "سلعة أساسية",
+    "استهلاك"
+   ],
+   "answer": 1,
+   "why": "abundance = وفرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"liquidity\" mean?",
+   "options": [
+    "حقوق ملكية وأسهم",
+    "مضاربة",
+    "صعود قوي في السوق",
+    "سيولة"
+   ],
+   "answer": 3,
+   "why": "liquidity = سيولة"
+  },
+  {
+   "type": "fill",
+   "q": "___ for oil is falling.",
+   "answers": [
+    "Demand"
+   ],
+   "why": "الكلمة المناسبة هنا: demand (طلب)"
+  },
+  {
+   "type": "fill",
+   "q": "Sales fell in the ___.",
+   "answers": [
+    "slump"
+   ],
+   "why": "الكلمة المناسبة هنا: slump (كساد حاد)"
+  },
+  {
+   "type": "fill",
+   "q": "___ inflated the market.",
+   "answers": [
+    "Speculation"
+   ],
+   "why": "الكلمة المناسبة هنا: speculation (مضاربة)"
+  },
+  {
+   "type": "fill",
+   "q": "___ froze spending.",
+   "answers": [
+    "Deflation"
+   ],
+   "why": "الكلمة المناسبة هنا: deflation (انكماش أسعار)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"abundance\" mean?",
+   "options": [
+    "مؤشر",
+    "ازدهار اقتصادي",
+    "وفرة",
+    "سيولة"
+   ],
+   "answer": 2,
+   "why": "abundance = وفرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"volatility\" mean?",
+   "options": [
+    "انكماش أسعار",
+    "تقلب حاد",
+    "مضاربة",
+    "نقدي"
+   ],
+   "answer": 1,
+   "why": "volatility = تقلب حاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"indicator\" mean?",
+   "options": [
+    "طلب",
+    "سلعة أساسية",
+    "مؤشر",
+    "حزمة تحفيز"
+   ],
+   "answer": 2,
+   "why": "indicator = مؤشر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"monetary\" mean?",
+   "options": [
+    "وفرة",
+    "نقدي",
+    "كساد حاد",
+    "حزمة إنقاذ"
+   ],
+   "answer": 1,
+   "why": "monetary = نقدي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"privatization\" mean?",
+   "options": [
+    "تقلب حاد",
+    "سلعة أساسية",
+    "خصخصة",
+    "طلب"
+   ],
+   "answer": 2,
+   "why": "privatization = خصخصة"
+  }
+ ]
+}

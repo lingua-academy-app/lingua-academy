@@ -1,0 +1,527 @@
+{
+ "id": "en-c1-u8-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 8,
+ "unit_title": "Power and society",
+ "order": 2,
+ "title": "Change and conflict: concessive as and no matter",
+ "goal": "Describe social change and conflict, and use concessive as/though and no matter how.",
+ "explain_ar": "الدرس ده عن التغيير والصراع الاجتماعي: industrialization, urbanization, modernization, secularism, fundamentalism, radicalism, extremism, activism, lobbying, propaganda, oppression, emancipation, liberation, rebellion, uprising, coup, regime, monarchy, republic, constitution. وفي القواعد: التنازل المقدَّم بـ as/though وno matter how.",
+ "vocab": [
+  {
+   "w": "industrialization",
+   "ipa": "/ɪnˌdʌstriəlaɪˈzeɪʃn/",
+   "pron": "إندَسترياليزيشن",
+   "pos": "noun",
+   "ar": "تصنيع",
+   "ex": "Industrialization transformed the country.",
+   "ex_ar": "التصنيع غيّر البلد.",
+   "use": "industrialization = تحول المجتمع من الزراعة للصناعة.",
+   "ex2": "Rapid industrialization created jobs.",
+   "ex2_ar": "التصنيع السريع خلق وظايف.",
+   "rel": "development (تطور) · modernization (تحديث)"
+  },
+  {
+   "w": "urbanization",
+   "ipa": "/ˌɜːbənaɪˈzeɪʃn/",
+   "pron": "أربانيزيشن",
+   "pos": "noun",
+   "ar": "تحضر",
+   "ex": "Urbanization emptied the villages.",
+   "ex_ar": "التحضر فرّغ القرى.",
+   "use": "urbanization = انتقال الناس من الريف للمدن ونمو المدن.",
+   "ex2": "Urbanization strains housing.",
+   "ex2_ar": "التحضر بيضغط على الإسكان.",
+   "rel": "migration (هجرة) · growth (نمو)"
+  },
+  {
+   "w": "modernization",
+   "ipa": "/ˌmɒdənaɪˈzeɪʃn/",
+   "pron": "مودَرنايزيشن",
+   "pos": "noun",
+   "ar": "تحديث",
+   "ex": "Modernization changed daily life.",
+   "ex_ar": "التحديث غيّر الحياة اليومية.",
+   "use": "modernization = تطوير المجتمع بالتكنولوجيا والمؤسسات الحديثة.",
+   "ex2": "The museum shows a century of modernization.",
+   "ex2_ar": "المتحف بيعرض قرن من التحديث.",
+   "rel": "progress (تقدم) · development (تطوير)"
+  },
+  {
+   "w": "secularism",
+   "ipa": "/ˈsekjələrɪzəm/",
+   "pron": "سيكيولَريزَم",
+   "pos": "noun",
+   "ar": "علمانية",
+   "ex": "The constitution protects secularism.",
+   "ex_ar": "الدستور بيحمي العلمانية.",
+   "use": "secularism = فصل الدين عن مؤسسات الدولة.",
+   "ex2": "Secularism shapes the education system.",
+   "ex2_ar": "العلمانية بتشكل نظام التعليم.",
+   "rel": "neutrality (حياد) · pluralism (تعددية)",
+   "ant": "theocracy (حكم ديني)"
+  },
+  {
+   "w": "fundamentalism",
+   "ipa": "/ˌfʌndəˈmentəlɪzəm/",
+   "pron": "فَندامِنتاليزَم",
+   "pos": "noun",
+   "ar": "أصولية",
+   "ex": "The report studies religious fundamentalism.",
+   "ex_ar": "التقرير بيدرس الأصولية الدينية.",
+   "use": "fundamentalism = تمسك حرفي صارم بالنصوص الدينية.",
+   "ex2": "Fundamentalism rejects reform.",
+   "ex2_ar": "الأصولية بترفض الإصلاح.",
+   "rel": "orthodoxy (تشدد) · extremism (تطرف)"
+  },
+  {
+   "w": "radicalism",
+   "ipa": "/ˈrædɪkəlɪzəm/",
+   "pron": "راديكاليزَم",
+   "pos": "noun",
+   "ar": "تطرف فكري",
+   "ex": "His radicalism alarmed moderates.",
+   "ex_ar": "تطرفه أقلق المعتدلين.",
+   "use": "radicalism = أفكار بتطالب بتغيير جذري كامل للنظام.",
+   "ex2": "Student radicalism shook the sixties.",
+   "ex2_ar": "تطرف الطلبة هز الستينات.",
+   "rel": "extremism (تطرف) · militancy (نضالية)",
+   "ant": "moderation (اعتدال)"
+  },
+  {
+   "w": "extremism",
+   "ipa": "/ɪkˈstriːmɪzəm/",
+   "pron": "إكستريميزَم",
+   "pos": "noun",
+   "ar": "تطرف",
+   "ex": "The program counters violent extremism.",
+   "ex_ar": "البرنامج بيحارب التطرف العنيف.",
+   "use": "extremism = آراء أو أفعال بعيدة جدًا عن الاعتدال.",
+   "ex2": "Poverty can feed extremism.",
+   "ex2_ar": "الفقر ممكن يغذي التطرف.",
+   "rel": "radicalism (تطرف) · fanaticism (تعصب)",
+   "ant": "moderation (اعتدال)"
+  },
+  {
+   "w": "activism",
+   "ipa": "/ˈæktɪvɪzəm/",
+   "pron": "أكتيڤيزَم",
+   "pos": "noun",
+   "ar": "نشاط سياسي",
+   "ex": "Her activism changed the law.",
+   "ex_ar": "نشاطها غيّر القانون.",
+   "use": "activism = عمل منظم عشان تغيير اجتماعي أو سياسي.",
+   "ex2": "Student activism grew fast.",
+   "ex2_ar": "نشاط الطلبة كبر بسرعة.",
+   "rel": "advocacy (مناصرة) · campaigning (حملات)"
+  },
+  {
+   "w": "lobbying",
+   "ipa": "/ˈlɒbiɪŋ/",
+   "pron": "لوبيينج",
+   "pos": "noun",
+   "ar": "ضغط سياسي",
+   "ex": "Lobbying influenced the vote.",
+   "ex_ar": "الضغط السياسي أثر في التصويت.",
+   "use": "lobbying = محاولات منظمة للتأثير في قرارات الحكومة لصالح مجموعة.",
+   "ex2": "The industry spends millions on lobbying.",
+   "ex2_ar": "الصناعة بتصرف ملايين على الضغط السياسي.",
+   "rel": "influence (نفوذ) · advocacy (مناصرة)"
+  },
+  {
+   "w": "propaganda",
+   "ipa": "/ˌprɒpəˈɡændə/",
+   "pron": "پروپاجاندا",
+   "pos": "noun",
+   "ar": "دعاية موجهة",
+   "ex": "The regime spread propaganda.",
+   "ex_ar": "النظام نشر دعاية موجهة.",
+   "use": "propaganda = معلومات متحيزة هدفها التأثير في الرأي العام.",
+   "ex2": "The poster was pure propaganda.",
+   "ex2_ar": "الملصق كان دعاية خالصة.",
+   "rel": "persuasion (إقناع) · misinformation (تضليل)"
+  },
+  {
+   "w": "oppression",
+   "ipa": "/əˈpreʃn/",
+   "pron": "أوبريشن",
+   "pos": "noun",
+   "ar": "قمع وظلم",
+   "ex": "They fled oppression at home.",
+   "ex_ar": "هربوا من القمع في بلدهم.",
+   "use": "oppression = ظلم وقهر مستمر من سلطة على شعب أو مجموعة.",
+   "ex2": "The novel depicts oppression.",
+   "ex2_ar": "الرواية بتصور القمع.",
+   "rel": "tyranny (طغيان) · persecution (اضطهاد)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "emancipation",
+   "ipa": "/ɪˌmænsɪˈpeɪʃn/",
+   "pron": "إيمانسيپيشن",
+   "pos": "noun",
+   "ar": "تحرر",
+   "ex": "The emancipation of the serfs changed Russia.",
+   "ex_ar": "تحرر الأقنان غيّر روسيا.",
+   "use": "emancipation = تحرير مجموعة من قيد أو عبودية أو ظلم.",
+   "ex2": "She fought for women's emancipation.",
+   "ex2_ar": "ناضلت من أجل تحرر المرأة.",
+   "rel": "liberation (تحرير) · freedom (حرية)",
+   "ant": "enslavement (استعباد)"
+  },
+  {
+   "w": "liberation",
+   "ipa": "/ˌlɪbəˈreɪʃn/",
+   "pron": "ليبَريشن",
+   "pos": "noun",
+   "ar": "تحرير",
+   "ex": "The city celebrated its liberation.",
+   "ex_ar": "المدينة احتفلت بتحريرها.",
+   "use": "liberation = تحرير بلد أو شعب من احتلال أو قيد.",
+   "ex2": "The war ended with liberation.",
+   "ex2_ar": "الحرب خلصت بالتحرير.",
+   "rel": "emancipation (تحرر) · release (إطلاق)",
+   "ant": "occupation (احتلال)"
+  },
+  {
+   "w": "rebellion",
+   "ipa": "/rɪˈbeljən/",
+   "pron": "ريبيليَن",
+   "pos": "noun",
+   "ar": "تمرد",
+   "ex": "The rebellion spread to the capital.",
+   "ex_ar": "التمرد انتشر للعاصمة.",
+   "use": "rebellion = مقاومة مسلحة أو جماعية ضد السلطة.",
+   "ex2": "He led a rebellion against the king.",
+   "ex2_ar": "قاد تمرد ضد الملك.",
+   "rel": "uprising (انتفاضة) · revolt (ثورة)",
+   "ant": "obedience (طاعة)"
+  },
+  {
+   "w": "uprising",
+   "ipa": "/ˈʌpraɪzɪŋ/",
+   "pron": "أبپرايزينج",
+   "pos": "noun",
+   "ar": "انتفاضة",
+   "ex": "The uprising began in the squares.",
+   "ex_ar": "الانتفاضة بدأت في الميادين.",
+   "use": "uprising = خروج شعبي جماعي ضد الحكم.",
+   "ex2": "The uprising changed history.",
+   "ex2_ar": "الانتفاضة غيّرت التاريخ.",
+   "rel": "rebellion (تمرد) · revolution (ثورة)"
+  },
+  {
+   "w": "coup",
+   "ipa": "/kuː/",
+   "pron": "كو",
+   "pos": "noun",
+   "ar": "انقلاب",
+   "ex": "The coup toppled the government.",
+   "ex_ar": "الانقلاب أسقط الحكومة.",
+   "use": "coup = استيلاء مفاجئ على السلطة بالقوة.",
+   "ex2": "The army staged a coup.",
+   "ex2_ar": "الجيش نفذ انقلاب.",
+   "rel": "takeover (استيلاء) · overthrow (إطاحة)"
+  },
+  {
+   "w": "regime",
+   "ipa": "/reˈʒiːm/",
+   "pron": "ريجيم",
+   "pos": "noun",
+   "ar": "نظام حكم",
+   "ex": "The old regime collapsed.",
+   "ex_ar": "النظام القديم انهار.",
+   "use": "regime = نظام حكم، وغالبًا بمعنى سلبي.",
+   "ex2": "The regime censored the press.",
+   "ex2_ar": "النظام راقب الصحافة.",
+   "rel": "government (حكومة) · rule (حكم)"
+  },
+  {
+   "w": "monarchy",
+   "ipa": "/ˈmɒnəki/",
+   "pron": "موناركي",
+   "pos": "noun",
+   "ar": "ملكية",
+   "ex": "The monarchy ended in 1918.",
+   "ex_ar": "الملكية خلصت سنة 1918.",
+   "use": "monarchy = نظام بيحكمه ملك أو ملكة.",
+   "ex2": "A constitutional monarchy limits the crown.",
+   "ex2_ar": "الملكية الدستورية بتحدد صلاحيات التاج.",
+   "rel": "kingdom (مملكة) · crown (تاج)",
+   "ant": "republic (جمهورية)"
+  },
+  {
+   "w": "republic",
+   "ipa": "/rɪˈpʌblɪk/",
+   "pron": "ريپابليك",
+   "pos": "noun",
+   "ar": "جمهورية",
+   "ex": "The republic was founded in 1952.",
+   "ex_ar": "الجمهورية اتأسست سنة 1952.",
+   "use": "republic = نظام الرئيس فيه منتخب مش ملك وراثي.",
+   "ex2": "The new republic wrote a constitution.",
+   "ex2_ar": "الجمهورية الجديدة كتبت دستور.",
+   "rel": "democracy (ديمقراطية) · state (دولة)",
+   "ant": "monarchy (ملكية)"
+  },
+  {
+   "w": "constitution",
+   "ipa": "/ˌkɒnstɪˈtjuːʃn/",
+   "pron": "كونستيتيوشن",
+   "pos": "noun",
+   "ar": "دستور",
+   "ex": "The constitution guarantees rights.",
+   "ex_ar": "الدستور بيضمن الحقوق.",
+   "use": "constitution = القانون الأعلى اللي بيحدد شكل الدولة وحقوق الناس.",
+   "ex2": "They drafted a new constitution.",
+   "ex2_ar": "كتبوا دستور جديد.",
+   "rel": "charter (ميثاق) · law (قانون)"
+  }
+ ],
+ "grammar": {
+  "title": "as/though concessives and no matter how",
+  "ar": "صيغة التنازل المقدَّم: بنقدّم الصفة أو الظرف قبل as/though للتأكيد: Tired as he was, he kept working = رغم إنه كان تعبان، فضل يشتغل. Difficult though it was, they succeeded. ومع no matter: No matter how hard it gets, don't give up = مهما كان صعب. وwhatever/whoever للتنازل: Whatever happens, stay calm.",
+  "examples": [
+   [
+    "Small as the country is, its influence is huge.",
+    "رغم إن البلد صغيرة، نفوذها كبير."
+   ],
+   [
+    "Hard though they fought, the rebellion failed.",
+    "رغم إنهم حاربوا بقوة، التمرد فشل."
+   ],
+   [
+    "No matter how strong the regime seems, it can fall.",
+    "مهما كان النظام باين قوي، ممكن يسقط."
+   ],
+   [
+    "Whatever the cost, liberation is worth it.",
+    "مهما كان الثمن، التحرير يستاهل."
+   ]
+  ],
+  "note": "متقولش Although tired he was كده؛ الصح: Tired as/though he was أو Although he was tired."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How did the rebellion start?",
+   "ar": "التمرد بدأ إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "After years of oppression and propaganda.",
+   "ar": "بعد سنين من القمع والدعاية."
+  },
+  {
+   "spk": "A",
+   "text": "Small as it was, it spread fast.",
+   "ar": "رغم إنه كان صغير، انتشر بسرعة."
+  },
+  {
+   "spk": "B",
+   "text": "No matter how hard the regime struck, people returned.",
+   "ar": "مهما ضرب النظام بقوة، الناس كانت بترجع."
+  },
+  {
+   "spk": "A",
+   "text": "Was it activism or extremism?",
+   "ar": "ده كان نشاط ولا تطرف؟"
+  },
+  {
+   "spk": "B",
+   "text": "Activism. Their goal was emancipation, not chaos.",
+   "ar": "نشاط. هدفهم كان التحرر، مش الفوضى."
+  },
+  {
+   "spk": "A",
+   "text": "The coup ended the old regime.",
+   "ar": "الانقلاب أنهى النظام القديم."
+  },
+  {
+   "spk": "B",
+   "text": "And the republic was born soon after.",
+   "ar": "والجمهورية اتولدت بعدها على طول."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ as he was, he kept marching.",
+   "options": [
+    "Tired",
+    "Tire",
+    "Tiring",
+    "Tiredness"
+   ],
+   "answer": 0,
+   "why": "نقدّم الصفة قبل as في صيغة التنازل."
+  },
+  {
+   "type": "mcq",
+   "q": "No matter ___ hard it gets, do not give up.",
+   "options": [
+    "how",
+    "what",
+    "who",
+    "when"
+   ],
+   "answer": 0,
+   "why": "no matter how + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "A sudden seizure of power by force is a ___.",
+   "options": [
+    "coup",
+    "census",
+    "treaty",
+    "ballot"
+   ],
+   "answer": 0,
+   "why": "coup = انقلاب."
+  },
+  {
+   "type": "mcq",
+   "q": "Biased information used to shape public opinion is ___.",
+   "options": [
+    "propaganda",
+    "activism",
+    "lobbying",
+    "welfare"
+   ],
+   "answer": 0,
+   "why": "propaganda = دعاية موجهة."
+  },
+  {
+   "type": "mcq",
+   "q": "Freeing a group from slavery or severe injustice is ___.",
+   "options": [
+    "emancipation",
+    "urbanization",
+    "secularism",
+    "oppression"
+   ],
+   "answer": 0,
+   "why": "emancipation = تحرر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"modernization\" mean?",
+   "options": [
+    "تطرف فكري",
+    "تحديث",
+    "أصولية",
+    "علمانية"
+   ],
+   "answer": 1,
+   "why": "modernization = تحديث"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"propaganda\" mean?",
+   "options": [
+    "قمع وظلم",
+    "تحرر",
+    "تحرير",
+    "دعاية موجهة"
+   ],
+   "answer": 3,
+   "why": "propaganda = دعاية موجهة"
+  },
+  {
+   "type": "fill",
+   "q": "___ transformed the country.",
+   "answers": [
+    "Industrialization"
+   ],
+   "why": "الكلمة المناسبة هنا: industrialization (تصنيع)"
+  },
+  {
+   "type": "fill",
+   "q": "The constitution protects ___.",
+   "answers": [
+    "secularism"
+   ],
+   "why": "الكلمة المناسبة هنا: secularism (علمانية)"
+  },
+  {
+   "type": "fill",
+   "q": "The report studies religious ___.",
+   "answers": [
+    "fundamentalism"
+   ],
+   "why": "الكلمة المناسبة هنا: fundamentalism (أصولية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ spread to the capital.",
+   "answers": [
+    "rebellion"
+   ],
+   "why": "الكلمة المناسبة هنا: rebellion (تمرد)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"urbanization\" mean?",
+   "options": [
+    "تحرير",
+    "ضغط سياسي",
+    "أصولية",
+    "تحضر"
+   ],
+   "answer": 3,
+   "why": "urbanization = تحضر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"extremism\" mean?",
+   "options": [
+    "تطرف",
+    "دعاية موجهة",
+    "تمرد",
+    "ملكية"
+   ],
+   "answer": 0,
+   "why": "extremism = تطرف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"emancipation\" mean?",
+   "options": [
+    "تحرر",
+    "تحديث",
+    "انتفاضة",
+    "جمهورية"
+   ],
+   "answer": 0,
+   "why": "emancipation = تحرر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"coup\" mean?",
+   "options": [
+    "تحديث",
+    "انقلاب",
+    "تطرف",
+    "جمهورية"
+   ],
+   "answer": 1,
+   "why": "coup = انقلاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"constitution\" mean?",
+   "options": [
+    "تحديث",
+    "دستور",
+    "تطرف",
+    "قمع وظلم"
+   ],
+   "answer": 1,
+   "why": "constitution = دستور"
+  }
+ ]
+}

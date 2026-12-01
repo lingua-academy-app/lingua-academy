@@ -1,0 +1,519 @@
+{
+ "id": "en-c1-u9-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 9,
+ "unit_title": "Arts and literature",
+ "order": 1,
+ "title": "Literature: forms and devices",
+ "goal": "Analyze literature and its devices, and use sentence adverbs to mark your stance.",
+ "explain_ar": "الدرس ده عن الأدب وأدواته: allegory, symbolism, ode, elegy, sonnet, pastiche, motif, allusion, imagery, personification, vignette, soliloquy, novelist, laureate, autobiography, chronicle, saga, parable, canon, subtlety. وفي القواعد: ظروف الجملة وعلامات الموقف.",
+ "vocab": [
+  {
+   "w": "allegory",
+   "ipa": "/ˈæləɡəri/",
+   "pron": "أليجوري",
+   "pos": "noun",
+   "ar": "رمزية أدبية",
+   "ex": "The novel is an allegory of oppression.",
+   "ex_ar": "الرواية رمزية عن القمع.",
+   "use": "allegory = قصة كل عنصر فيها بيرمز لفكرة أعمق.",
+   "ex2": "Animal Farm is a political allegory.",
+   "ex2_ar": "مزرعة الحيوان رمزية سياسية.",
+   "rel": "symbolism (رمزية) · parable (مثل)"
+  },
+  {
+   "w": "symbolism",
+   "ipa": "/ˈsɪmbəlɪzəm/",
+   "pron": "سيمبوليزَم",
+   "pos": "noun",
+   "ar": "رمزية",
+   "ex": "The poem's symbolism is rich.",
+   "ex_ar": "رمزية القصيدة غنية.",
+   "use": "symbolism = استخدام الرموز للتعبير عن أفكار مجردة.",
+   "ex2": "Colors carry symbolism in the film.",
+   "ex2_ar": "الألوان ليها رمزية في الفيلم.",
+   "rel": "metaphor (استعارة) · imagery (صور)"
+  },
+  {
+   "w": "ode",
+   "ipa": "/əʊd/",
+   "pron": "أود",
+   "pos": "noun",
+   "ar": "قصيدة مديح",
+   "ex": "He wrote an ode to the sea.",
+   "ex_ar": "كتب قصيدة مديح للبحر.",
+   "use": "ode = قصيدة طويلة بتمجد شخص أو حاجة.",
+   "ex2": "Ode to Joy is famous.",
+   "ex2_ar": "قصيدة الفرح مشهورة.",
+   "rel": "poem (قصيدة) · hymn (ترنيمة)"
+  },
+  {
+   "w": "elegy",
+   "ipa": "/ˈelədʒi/",
+   "pron": "إليجي",
+   "pos": "noun",
+   "ar": "قصيدة رثاء",
+   "ex": "She read an elegy for her father.",
+   "ex_ar": "قريت قصيدة رثاء لأبوها.",
+   "use": "elegy = قصيدة حزينة على حد مات.",
+   "ex2": "The elegy moved the audience.",
+   "ex2_ar": "الرثاء حرّك الجمهور.",
+   "rel": "lament (رثاء) · requiem (قداس)"
+  },
+  {
+   "w": "sonnet",
+   "ipa": "/ˈsɒnɪt/",
+   "pron": "سونِت",
+   "pos": "noun",
+   "ar": "سونيتة",
+   "ex": "Shakespeare wrote 154 sonnets.",
+   "ex_ar": "شكسبير كتب 154 سونيتة.",
+   "use": "sonnet = قصيدة من 14 سطر بنظام قافية معين.",
+   "ex2": "He recited a sonnet.",
+   "ex2_ar": "ألقى سونيتة.",
+   "rel": "poem (قصيدة) · verse (شعر)"
+  },
+  {
+   "w": "pastiche",
+   "ipa": "/pæˈstiːʃ/",
+   "pron": "پاستيش",
+   "pos": "noun",
+   "ar": "محاكاة أدبية",
+   "ex": "The film is a pastiche of noir classics.",
+   "ex_ar": "الفيلم محاكاة لكلاسيكيات النوار.",
+   "use": "pastiche = عمل بيقلد أسلوب فنان تاني احتفاءً بيه.",
+   "ex2": "Her novel is a Victorian pastiche.",
+   "ex2_ar": "روايتها محاكاة للأسلوب الڤيكتوري.",
+   "rel": "imitation (تقليد) · homage (تكريم)"
+  },
+  {
+   "w": "motif",
+   "ipa": "/məʊˈtiːf/",
+   "pron": "موتيف",
+   "pos": "noun",
+   "ar": "موتيف وفكرة متكررة",
+   "ex": "Water is a recurring motif in her poems.",
+   "ex_ar": "المية موتيف متكرر في قصايدها.",
+   "use": "motif = عنصر أو فكرة بتتكرر في العمل الفني.",
+   "ex2": "The motif ties the chapters together.",
+   "ex2_ar": "الموتيف بيربط الفصول.",
+   "rel": "theme (موضوع) · pattern (نمط)"
+  },
+  {
+   "w": "allusion",
+   "ipa": "/əˈluːʒn/",
+   "pron": "ألوجَن",
+   "pos": "noun",
+   "ar": "تلميح أدبي",
+   "ex": "The speech contained an allusion to the Quran.",
+   "ex_ar": "الخطاب فيه تلميح للقرآن.",
+   "use": "allusion = إشارة غير مباشرة لنص أو شخصية مشهورة.",
+   "ex2": "His allusion went unnoticed.",
+   "ex2_ar": "تلميحه ماخدش باله حد.",
+   "rel": "reference (إشارة) · hint (تلميح)"
+  },
+  {
+   "w": "imagery",
+   "ipa": "/ˈɪmɪdʒəri/",
+   "pron": "إميجري",
+   "pos": "noun",
+   "ar": "صور بلاغية",
+   "ex": "The poem's imagery is vivid.",
+   "ex_ar": "صور القصيدة البلاغية حية.",
+   "use": "imagery = وصف بيخلق صور في خيال القارئ.",
+   "ex2": "Her imagery paints the desert.",
+   "ex2_ar": "صورها بترسم الصحراء.",
+   "rel": "description (وصف) · symbolism (رمزية)"
+  },
+  {
+   "w": "personification",
+   "ipa": "/pəˌsɒnɪfɪˈkeɪʃn/",
+   "pron": "پيرسونيفيكيشن",
+   "pos": "noun",
+   "ar": "تشخيص بلاغي",
+   "ex": "The storm is given personification in the poem.",
+   "ex_ar": "العاصفة متشخصة في القصيدة.",
+   "use": "personification = إعطاء صفات بشرية لحاجة مش بشر.",
+   "ex2": "Justice is often shown with personification.",
+   "ex2_ar": "العدالة بتتصور غالبًا بالتشخيص.",
+   "rel": "metaphor (استعارة) · imagery (صور)"
+  },
+  {
+   "w": "vignette",
+   "ipa": "/vɪˈnjet/",
+   "pron": "ڤينييت",
+   "pos": "noun",
+   "ar": "مشهد قصير",
+   "ex": "The book opens with a village vignette.",
+   "ex_ar": "الكتاب بيفتتح بمشهد قصير من القرية.",
+   "use": "vignette = وصف قصير مركز لمشهد أو شخصية.",
+   "ex2": "Each vignette captures a moment.",
+   "ex2_ar": "كل مشهد بيلقط لحظة.",
+   "rel": "sketch (اسكتش) · scene (مشهد)"
+  },
+  {
+   "w": "soliloquy",
+   "ipa": "/səˈlɪləkwi/",
+   "pron": "سوليلوكوي",
+   "pos": "noun",
+   "ar": "مونولوج مسرحي",
+   "ex": "Hamlet's soliloquy is world famous.",
+   "ex_ar": "مونولوج هاملت مشهور عالميًا.",
+   "use": "soliloquy = كلام الشخصية لنفسها على المسرح لوحدها.",
+   "ex2": "The soliloquy reveals his doubt.",
+   "ex2_ar": "المونولوج بيكشف شكه.",
+   "rel": "monologue (مونولوج) · speech (خطاب)"
+  },
+  {
+   "w": "novelist",
+   "ipa": "/ˈnɒvəlɪst/",
+   "pron": "نوڤِليست",
+   "pos": "noun",
+   "ar": "روائي",
+   "ex": "The novelist won the prize.",
+   "ex_ar": "الروائي كسب الجايزة.",
+   "use": "novelist = كاتب روايات محترف.",
+   "ex2": "She is a celebrated novelist.",
+   "ex2_ar": "هي روائية مشهورة.",
+   "rel": "writer (كاتب) · author (مؤلف)"
+  },
+  {
+   "w": "laureate",
+   "ipa": "/ˈlɒriət/",
+   "pron": "لورييت",
+   "pos": "noun",
+   "ar": "حائز على جايزة",
+   "ex": "The poet laureate read his work.",
+   "ex_ar": "شاعر الدولة ألقى عمله.",
+   "use": "laureate = حد مكرّم بجايزة أو لقب شرفي زي Nobel laureate.",
+   "ex2": "A Nobel laureate visited the school.",
+   "ex2_ar": "حائز نوبل زار المدرسة.",
+   "rel": "winner (فائز) · honoree (مكرَّم)"
+  },
+  {
+   "w": "autobiography",
+   "ipa": "/ˌɔːtəbaɪˈɒɡrəfi/",
+   "pron": "أوتوبايوجرافي",
+   "pos": "noun",
+   "ar": "سيرة ذاتية",
+   "ex": "His autobiography sold millions.",
+   "ex_ar": "سيرته الذاتية باعت ملايين.",
+   "use": "autobiography = قصة حياتك بإيدك.",
+   "ex2": "She published her autobiography.",
+   "ex2_ar": "نشرت سيرتها الذاتية.",
+   "rel": "memoir (مذكرات) · biography (سيرة)"
+  },
+  {
+   "w": "chronicle",
+   "ipa": "/ˈkrɒnɪkl/",
+   "pron": "كرونيكل",
+   "pos": "noun",
+   "ar": "سجل تاريخي",
+   "ex": "The chronicle records the dynasty.",
+   "ex_ar": "السجل بيوثق السلالة.",
+   "use": "chronicle = سرد تاريخي مرتب زمنيًا للأحداث.",
+   "ex2": "A medieval chronicle survived.",
+   "ex2_ar": "سجل من القرون الوسطى فضل عايش.",
+   "rel": "record (سجل) · history (تاريخ)"
+  },
+  {
+   "w": "saga",
+   "ipa": "/ˈsɑːɡə/",
+   "pron": "ساجا",
+   "pos": "noun",
+   "ar": "ملحمة عائلية",
+   "ex": "The saga spans five generations.",
+   "ex_ar": "الملحمة بتمتد خمس أجيال.",
+   "use": "saga = قصة طويلة عن عيلة أو مغامرات بطولية.",
+   "ex2": "The film is a family saga.",
+   "ex2_ar": "الفيلم ملحمة عائلية.",
+   "rel": "epic (ملحمة) · tale (حكاية)"
+  },
+  {
+   "w": "parable",
+   "ipa": "/ˈpærəbl/",
+   "pron": "پارابل",
+   "pos": "noun",
+   "ar": "مثل أخلاقي",
+   "ex": "The teacher told a parable about greed.",
+   "ex_ar": "المدرس حكى مثل عن الطمع.",
+   "use": "parable = قصة قصيرة هدفها درس أخلاقي أو ديني.",
+   "ex2": "The parable teaches patience.",
+   "ex2_ar": "المثل بيعلم الصبر.",
+   "rel": "fable (خرافة) · allegory (رمزية)"
+  },
+  {
+   "w": "canon",
+   "ipa": "/ˈkænən/",
+   "pron": "كانون",
+   "pos": "noun",
+   "ar": "القانون الأدبي",
+   "ex": "The book entered the literary canon.",
+   "ex_ar": "الكتاب دخل القانون الأدبي.",
+   "use": "canon = مجموعة الأعمال الكلاسيكية المعترف بها.",
+   "ex2": "Students study the Western canon.",
+   "ex2_ar": "الطلبة بيدرسوا القانون الغربي.",
+   "rel": "classics (كلاسيكيات) · tradition (تراث)"
+  },
+  {
+   "w": "subtlety",
+   "ipa": "/ˈsʌtəlti/",
+   "pron": "سَتَلتي",
+   "pos": "noun",
+   "ar": "دقة ورهافة",
+   "ex": "The subtlety of her style is unique.",
+   "ex_ar": "دقة أسلوبها فريدة.",
+   "use": "subtlety = تفصيلة دقيقة رقيقة مش واضحة بسهولة.",
+   "ex2": "He missed the subtlety of the joke.",
+   "ex2_ar": "ماخدش باله من دقة النكتة.",
+   "rel": "nuance (دقة) · finesse (براعة)",
+   "ant": "obviousness (وضوح)"
+  }
+ ],
+ "grammar": {
+  "title": "Sentence adverbs and stance markers",
+  "ar": "ظروف الجملة بتيجي الأول وبتعبّر عن موقف المتكلم من الجملة كلها: Admittedly, the novel is long = بصراحة المُعترف بيها، الرواية طويلة. Arguably, she is the best = ممكن نجادل إنها الأفضل. منها: frankly, ironically, curiously, regrettably, undeniably, surprisingly. مكانها في الأول أو النص بين فاصلين.",
+  "examples": [
+   [
+    "Admittedly, the ode is difficult.",
+    "باعتراف الجميع، القصيدة صعبة."
+   ],
+   [
+    "Arguably, this is her finest novel.",
+    "يمكن الجدال إن دي أفضل رواياتها."
+   ],
+   [
+    "Ironically, the critique made the book famous.",
+    "بمفارقة غريبة، النقد خلّى الكتاب مشهور."
+   ],
+   [
+    "Undeniably, his imagery is powerful.",
+    "بلا شك، صوره البلاغية قوية."
+   ]
+  ],
+  "note": "متلخبطش بين frankly (بصراحة) كظرف جملة وبين frankly العادية: He spoke frankly = اتكلم بصراحة (ظرف عادي)."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What did you think of the new novel?",
+   "ar": "إيه رأيك في الرواية الجديدة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Admittedly, it is long, but the imagery is stunning.",
+   "ar": "بصراحة طويلة، بس الصور البلاغية مبهرة."
+  },
+  {
+   "spk": "A",
+   "text": "The water motif keeps returning.",
+   "ar": "موتيف المية بيرجع تاني وتاني."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the allegory of oppression is clear.",
+   "ar": "أيوه، ورمزية القمع واضحة."
+  },
+  {
+   "spk": "A",
+   "text": "Arguably, it is her best work.",
+   "ar": "ممكن نقول إنه أفضل أعمالها."
+  },
+  {
+   "spk": "B",
+   "text": "Undeniably. The soliloquy in chapter five is brilliant.",
+   "ar": "بلا شك. المونولوج في الفصل الخامس عبقري."
+  },
+  {
+   "spk": "A",
+   "text": "Did you catch the allusion to Shakespeare?",
+   "ar": "خدت بالك من التلميح لشكسبير؟"
+  },
+  {
+   "spk": "B",
+   "text": "Curiously, I missed it the first time.",
+   "ar": "بغرابة، فاتني أول مرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___, the novel is long, but worth reading.",
+   "options": [
+    "Admittedly",
+    "Admitting",
+    "Admit",
+    "Admission"
+   ],
+   "answer": 0,
+   "why": "Admittedly ظرف جملة = باعتراف."
+  },
+  {
+   "type": "mcq",
+   "q": "___, she is the greatest novelist alive.",
+   "options": [
+    "Arguably",
+    "Argued",
+    "Argument",
+    "Argue"
+   ],
+   "answer": 0,
+   "why": "Arguably = يمكن الجدال إن."
+  },
+  {
+   "type": "mcq",
+   "q": "A long poem praising something is an ___.",
+   "options": [
+    "ode",
+    "elegy",
+    "parable",
+    "saga"
+   ],
+   "answer": 0,
+   "why": "ode = قصيدة مديح."
+  },
+  {
+   "type": "mcq",
+   "q": "A sad poem for someone who died is an ___.",
+   "options": [
+    "elegy",
+    "sonnet",
+    "vignette",
+    "motif"
+   ],
+   "answer": 0,
+   "why": "elegy = قصيدة رثاء."
+  },
+  {
+   "type": "mcq",
+   "q": "A character speaking alone on stage delivers a ___.",
+   "options": [
+    "soliloquy",
+    "pastiche",
+    "chronicle",
+    "canon"
+   ],
+   "answer": 0,
+   "why": "soliloquy = مونولوج مسرحي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ode\" mean?",
+   "options": [
+    "محاكاة أدبية",
+    "قصيدة مديح",
+    "سونيتة",
+    "قصيدة رثاء"
+   ],
+   "answer": 1,
+   "why": "ode = قصيدة مديح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"personification\" mean?",
+   "options": [
+    "مشهد قصير",
+    "مونولوج مسرحي",
+    "روائي",
+    "تشخيص بلاغي"
+   ],
+   "answer": 3,
+   "why": "personification = تشخيص بلاغي"
+  },
+  {
+   "type": "fill",
+   "q": "The novel is an ___ of oppression.",
+   "answers": [
+    "allegory"
+   ],
+   "why": "الكلمة المناسبة هنا: allegory (رمزية أدبية)"
+  },
+  {
+   "type": "fill",
+   "q": "She read an ___ for her father.",
+   "answers": [
+    "elegy"
+   ],
+   "why": "الكلمة المناسبة هنا: elegy (قصيدة رثاء)"
+  },
+  {
+   "type": "fill",
+   "q": "Shakespeare wrote 154 ___.",
+   "answers": [
+    "sonnets"
+   ],
+   "why": "الكلمة المناسبة هنا: sonnet (سونيتة)"
+  },
+  {
+   "type": "fill",
+   "q": "The poet ___ read his work.",
+   "answers": [
+    "laureate"
+   ],
+   "why": "الكلمة المناسبة هنا: laureate (حائز على جايزة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"symbolism\" mean?",
+   "options": [
+    "روائي",
+    "صور بلاغية",
+    "سونيتة",
+    "رمزية"
+   ],
+   "answer": 3,
+   "why": "symbolism = رمزية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"motif\" mean?",
+   "options": [
+    "موتيف وفكرة متكررة",
+    "تشخيص بلاغي",
+    "حائز على جايزة",
+    "مثل أخلاقي"
+   ],
+   "answer": 0,
+   "why": "motif = موتيف وفكرة متكررة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soliloquy\" mean?",
+   "options": [
+    "مونولوج مسرحي",
+    "قصيدة مديح",
+    "سيرة ذاتية",
+    "القانون الأدبي"
+   ],
+   "answer": 0,
+   "why": "soliloquy = مونولوج مسرحي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chronicle\" mean?",
+   "options": [
+    "قصيدة مديح",
+    "سجل تاريخي",
+    "موتيف وفكرة متكررة",
+    "القانون الأدبي"
+   ],
+   "answer": 1,
+   "why": "chronicle = سجل تاريخي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"subtlety\" mean?",
+   "options": [
+    "قصيدة مديح",
+    "دقة ورهافة",
+    "موتيف وفكرة متكررة",
+    "مشهد قصير"
+   ],
+   "answer": 1,
+   "why": "subtlety = دقة ورهافة"
+  }
+ ]
+}

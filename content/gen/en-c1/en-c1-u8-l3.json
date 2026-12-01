@@ -1,0 +1,525 @@
+{
+ "id": "en-c1-u8-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 8,
+ "unit_title": "Power and society",
+ "order": 3,
+ "title": "Law, people and markets: supposing and given",
+ "goal": "Discuss law, population and markets, and use supposing, assuming and given that for advanced conditions.",
+ "explain_ar": "الدرس ده عن القانون والسكان والأسواق: amendment, jurisdiction, judiciary, franchise, treaty, alliance, sanctions, immigration, emigration, citizenship, nationality, ethnicity, demographic, census, welfare, disparity, deprivation, prosperity, monopoly, cartel. وفي القواعد: صيغ الشرط المتقدمة supposing وassuming وgiven that.",
+ "vocab": [
+  {
+   "w": "amendment",
+   "ipa": "/əˈmendmənt/",
+   "pron": "أميندمَنت",
+   "pos": "noun",
+   "ar": "تعديل دستوري",
+   "ex": "The amendment passed with two thirds.",
+   "ex_ar": "التعديل عدّى بأغلبية الثلثين.",
+   "use": "amendment = تغيير رسمي في نص قانون أو دستور.",
+   "ex2": "They proposed an amendment.",
+   "ex2_ar": "اقترحوا تعديل.",
+   "rel": "revision (مراجعة) · change (تغيير)"
+  },
+  {
+   "w": "jurisdiction",
+   "ipa": "/ˌdʒʊərɪsˈdɪkʃn/",
+   "pron": "جورِسديكشن",
+   "pos": "noun",
+   "ar": "اختصاص قضائي",
+   "ex": "The case falls outside our jurisdiction.",
+   "ex_ar": "القضية خارج اختصاصنا.",
+   "use": "jurisdiction = نطاق سلطة محكمة أو جهة رسمية.",
+   "ex2": "Local courts have limited jurisdiction.",
+   "ex2_ar": "المحاكم المحلية اختصاصها محدود.",
+   "rel": "authority (سلطة) · domain (نطاق)"
+  },
+  {
+   "w": "judiciary",
+   "ipa": "/dʒuːˈdɪʃəri/",
+   "pron": "جوديشَري",
+   "pos": "noun",
+   "ar": "السلطة القضائية",
+   "ex": "An independent judiciary protects rights.",
+   "ex_ar": "القضاء المستقل بيحمي الحقوق.",
+   "use": "judiciary = القضاء كسلطة في الدولة، جنب التشريعية والتنفيذية.",
+   "ex2": "Reforms strengthened the judiciary.",
+   "ex2_ar": "الإصلاحات قوّت القضاء.",
+   "rel": "courts (محاكم) · judges (قضاة)"
+  },
+  {
+   "w": "franchise",
+   "ipa": "/ˈfræntʃaɪz/",
+   "pron": "فرانتشايز",
+   "pos": "noun",
+   "ar": "حق التصويت",
+   "ex": "Women won the franchise after a long struggle.",
+   "ex_ar": "الستات كسبوا حق التصويت بعد نضال طويل.",
+   "use": "franchise = حق التصويت في الانتخابات (ومعنى تاني: امتياز تجاري).",
+   "ex2": "The franchise was extended to all adults.",
+   "ex2_ar": "حق التصويت اتوسع لكل البالغين.",
+   "rel": "suffrage (حق انتخاب) · vote (تصويت)"
+  },
+  {
+   "w": "treaty",
+   "ipa": "/ˈtriːti/",
+   "pron": "تريتي",
+   "pos": "noun",
+   "ar": "معاهدة",
+   "ex": "The treaty ended the war.",
+   "ex_ar": "المعاهدة أنهت الحرب.",
+   "use": "treaty = اتفاق رسمي ملزم بين دول.",
+   "ex2": "Both sides signed the treaty.",
+   "ex2_ar": "الطرفين وقّعوا المعاهدة.",
+   "rel": "agreement (اتفاق) · pact (ميثاق)"
+  },
+  {
+   "w": "alliance",
+   "ipa": "/əˈlaɪəns/",
+   "pron": "ألايانس",
+   "pos": "noun",
+   "ar": "تحالف",
+   "ex": "The alliance united three nations.",
+   "ex_ar": "التحالف وحّد تلات دول.",
+   "use": "alliance = اتفاق تعاون بين دول أو أحزاب أو مجموعات.",
+   "ex2": "They formed an alliance against the empire.",
+   "ex2_ar": "كوّنوا تحالف ضد الإمبراطورية.",
+   "rel": "coalition (ائتلاف) · union (اتحاد)",
+   "ant": "rivalry (عداوة)"
+  },
+  {
+   "w": "sanctions",
+   "ipa": "/ˈsæŋkʃnz/",
+   "pron": "سانكشَنز",
+   "pos": "noun",
+   "ar": "عقوبات دولية",
+   "ex": "Sanctions hurt the economy.",
+   "ex_ar": "العقوبات أذّت الاقتصاد.",
+   "use": "sanctions = إجراءات عقابية دولية زي حظر التجارة.",
+   "ex2": "The UN imposed sanctions.",
+   "ex2_ar": "الأمم المتحدة فرضت عقوبات.",
+   "rel": "penalties (غرامات) · embargo (حظر)"
+  },
+  {
+   "w": "immigration",
+   "ipa": "/ˌɪmɪˈɡreɪʃn/",
+   "pron": "إميجريشن",
+   "pos": "noun",
+   "ar": "هجرة وافدة",
+   "ex": "Immigration shaped the city's culture.",
+   "ex_ar": "الهجرة الوافدة شكّلت ثقافة المدينة.",
+   "use": "immigration = دخول الناس بلد جديدة للعيش فيها.",
+   "ex2": "Immigration laws changed last year.",
+   "ex2_ar": "قوانين الهجرة اتغيرت السنة اللي فاتت.",
+   "rel": "migration (هجرة) · settlement (استقرار)",
+   "ant": "emigration (هجرة خارجة)"
+  },
+  {
+   "w": "emigration",
+   "ipa": "/ˌemɪˈɡreɪʃn/",
+   "pron": "إميجريشن",
+   "pos": "noun",
+   "ar": "هجرة خارجة",
+   "ex": "Emigration drained the workforce.",
+   "ex_ar": "الهجرة الخارجة استنزفت الأيدي العاملة.",
+   "use": "emigration = مغادرة الناس بلدهم للعيش في بلد تانية.",
+   "ex2": "Rural emigration emptied villages.",
+   "ex2_ar": "هجرة الريف فرّغت القرى.",
+   "rel": "exodus (نزوح جماعي) · departure (رحيل)",
+   "ant": "immigration (هجرة وافدة)"
+  },
+  {
+   "w": "citizenship",
+   "ipa": "/ˈsɪtɪzənʃɪp/",
+   "pron": "سيتيزَنشيپ",
+   "pos": "noun",
+   "ar": "جنسية ومواطنة",
+   "ex": "She applied for citizenship.",
+   "ex_ar": "قدّمت على الجنسية.",
+   "use": "citizenship = العضوية القانونية الكاملة في دولة بحقوقها وواجباتها.",
+   "ex2": "Citizenship gave him voting rights.",
+   "ex2_ar": "المواطنة دته حق التصويت.",
+   "rel": "nationality (جنسية) · membership (عضوية)"
+  },
+  {
+   "w": "nationality",
+   "ipa": "/ˌnæʃəˈnæləti/",
+   "pron": "ناشوناليتي",
+   "pos": "noun",
+   "ar": "جنسية",
+   "ex": "What is your nationality?",
+   "ex_ar": "إيه جنسيتك؟",
+   "use": "nationality = انتماؤك القانوني لدولة معينة.",
+   "ex2": "He holds dual nationality.",
+   "ex2_ar": "معاه جنسية مزدوجة.",
+   "rel": "citizenship (مواطنة) · identity (هوية)"
+  },
+  {
+   "w": "ethnicity",
+   "ipa": "/eθˈnɪsəti/",
+   "pron": "إيثنيسيتي",
+   "pos": "noun",
+   "ar": "عرقية وانتماء إثني",
+   "ex": "The census records ethnicity.",
+   "ex_ar": "التعداد بيسجل العرقية.",
+   "use": "ethnicity = الانتماء لجماعة ثقافية أو عرقية مشتركة.",
+   "ex2": "The region mixes many ethnicities.",
+   "ex2_ar": "المنطقة فيها إثنيات كتير.",
+   "rel": "heritage (تراث) · ancestry (أصل)"
+  },
+  {
+   "w": "demographic",
+   "ipa": "/ˌdeməˈɡræfɪk/",
+   "pron": "ديموجرافيك",
+   "pos": "adjective",
+   "ar": "ديموجرافي سكاني",
+   "ex": "The demographic shift is striking.",
+   "ex_ar": "التحول الديموجرافي ملفت.",
+   "use": "demographic = متعلق بإحصاءات السكان: السن والدخل والتوزيع.",
+   "ex2": "A young demographic drives growth.",
+   "ex2_ar": "السكان الصغيرين في السن بيدفعوا النمو.",
+   "rel": "statistical (إحصائي) · population (سكان)"
+  },
+  {
+   "w": "census",
+   "ipa": "/ˈsensəs/",
+   "pron": "سينسَس",
+   "pos": "noun",
+   "ar": "تعداد سكاني",
+   "ex": "The census counted ten million people.",
+   "ex_ar": "التعداد عَدّ عشرة مليون نسمة.",
+   "use": "census = إحصاء رسمي شامل لسكان البلد.",
+   "ex2": "The next census is in 2027.",
+   "ex2_ar": "التعداد الجاي في 2027.",
+   "rel": "survey (مسح) · count (إحصاء)"
+  },
+  {
+   "w": "welfare",
+   "ipa": "/ˈwelfeə/",
+   "pron": "ويلفير",
+   "pos": "noun",
+   "ar": "رفاه وضمان اجتماعي",
+   "ex": "The state provides welfare for the poor.",
+   "ex_ar": "الدولة بتوفر ضمان اجتماعي للفقرا.",
+   "use": "welfare = رعاية الدولة لصحة ومعيشة مواطنيها، وكمان الرفاه العام.",
+   "ex2": "Welfare reduced extreme poverty.",
+   "ex2_ar": "الضمان قلل الفقر المدقع.",
+   "rel": "benefits (إعانات) · well-being (رفاه)"
+  },
+  {
+   "w": "disparity",
+   "ipa": "/dɪˈspærəti/",
+   "pron": "ديسپاريتي",
+   "pos": "noun",
+   "ar": "تفاوت",
+   "ex": "The disparity between rich and poor grew.",
+   "ex_ar": "التفاوت بين الغني والفقير كبر.",
+   "use": "disparity = فرق كبير وغير عادل بين مجموعتين.",
+   "ex2": "Wage disparity sparked protests.",
+   "ex2_ar": "تفاوت الأجور أشعل الاحتجاجات.",
+   "rel": "inequality (لا مساواة) · gap (فجوة)",
+   "ant": "equality (مساواة)"
+  },
+  {
+   "w": "deprivation",
+   "ipa": "/ˌdeprɪˈveɪʃn/",
+   "pron": "ديپريڤيشن",
+   "pos": "noun",
+   "ar": "حرمان",
+   "ex": "The report measures urban deprivation.",
+   "ex_ar": "التقرير بيقيس الحرمان في المدن.",
+   "use": "deprivation = نقص شديد في الحاجات الأساسية زي الأكل والسكن.",
+   "ex2": "Sleep deprivation harms memory.",
+   "ex2_ar": "حرمان النوم بيضر الذاكرة.",
+   "rel": "poverty (فقر) · lack (نقص)",
+   "ant": "affluence (ثراء)"
+  },
+  {
+   "w": "prosperity",
+   "ipa": "/prɒˈsperəti/",
+   "pron": "پروسپيريتي",
+   "pos": "noun",
+   "ar": "ازدهار",
+   "ex": "The port brought prosperity to the town.",
+   "ex_ar": "الميناء جاب ازدهار للمدينة.",
+   "use": "prosperity = حالة ثروة ونجاح اقتصادي.",
+   "ex2": "Peace led to prosperity.",
+   "ex2_ar": "السلام قاد للازدهار.",
+   "rel": "wealth (ثروة) · affluence (غنى)",
+   "ant": "poverty (فقر)"
+  },
+  {
+   "w": "monopoly",
+   "ipa": "/məˈnɒpəli/",
+   "pron": "مونوپولي",
+   "pos": "noun",
+   "ar": "احتكار",
+   "ex": "The firm held a monopoly on steel.",
+   "ex_ar": "الشركة كان عندها احتكار للحديد.",
+   "use": "monopoly = سيطرة جهة واحدة على سوق أو سلعة.",
+   "ex2": "The law broke the monopoly.",
+   "ex2_ar": "القانون كسر الاحتكار.",
+   "rel": "domination (سيطرة) · control (تحكم)",
+   "ant": "competition (منافسة)"
+  },
+  {
+   "w": "cartel",
+   "ipa": "/kɑːˈtel/",
+   "pron": "كارتيل",
+   "pos": "noun",
+   "ar": "احتكار جماعي",
+   "ex": "The cartel fixed prices.",
+   "ex_ar": "الكارتيل حدد الأسعار.",
+   "use": "cartel = اتفاق شركات على التحكم في السوق والأسعار بدل المنافسة.",
+   "ex2": "Authorities fined the cartel.",
+   "ex2_ar": "السلطات غرّمت الكارتيل.",
+   "rel": "monopoly (احتكار) · syndicate (اتحاد احتكاري)"
+  }
+ ],
+ "grammar": {
+  "title": "Advanced condition: supposing, assuming, given that",
+  "ar": "بدائل متقدمة لـ if في الكلام الرسمي والتحليلي: supposing = لو افترضنا: Supposing sanctions fail, what then? assuming = بافتراض إن: Assuming the treaty holds, peace will last. given (that) = بالنظر لإن / طالما إن: Given the disparity, reform is urgent. وممكن نضيف that بعدهم كلهم.",
+  "examples": [
+   [
+    "Supposing the census is wrong, what happens?",
+    "لو افترضنا إن التعداد غلط، إيه اللي هيحصل؟"
+   ],
+   [
+    "Assuming the alliance holds, the region stays calm.",
+    "بافتراض إن التحالف صامد، المنطقة هتفضل هادية."
+   ],
+   [
+    "Given the deprivation, welfare is essential.",
+    "بالنظر للحرمان، الضمان الاجتماعي ضروري."
+   ],
+   [
+    "Given that the cartel fixed prices, fines were fair.",
+    "طالما الكارتيل حدد الأسعار، الغرامات كانت عادلة."
+   ]
+  ],
+  "note": "given that مش نفسها given اللي معناها (مُعطى) في الرياضيات؛ هنا معناها (طالما / بالنظر إلى)."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What does the new census show?",
+   "ar": "التعداد الجديد بيظهر إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "A striking demographic shift toward the cities.",
+   "ar": "تحول ديموجرافي ملفت ناحية المدن."
+  },
+  {
+   "spk": "A",
+   "text": "Supposing the trend continues, what then?",
+   "ar": "لو افترضنا إن الاتجاه مستمر، إيه اللي هيحصل؟"
+  },
+  {
+   "spk": "B",
+   "text": "More deprivation unless welfare expands.",
+   "ar": "حرمان أكتر لو الضمان متوسعش."
+  },
+  {
+   "spk": "A",
+   "text": "The disparity between regions is huge.",
+   "ar": "التفاوت بين المناطق ضخم."
+  },
+  {
+   "spk": "B",
+   "text": "Given that, the amendment makes sense.",
+   "ar": "بالنظر لكده، التعديل منطقي."
+  },
+  {
+   "spk": "A",
+   "text": "Will the treaty reduce sanctions?",
+   "ar": "المعاهدة هتقلل العقوبات؟"
+  },
+  {
+   "spk": "B",
+   "text": "Assuming both sides honor it, yes.",
+   "ar": "بافتراض إن الطرفين هيلتزموا، أيوه."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ the alliance holds, peace will last.",
+   "options": [
+    "Assuming",
+    "Assume",
+    "Assumed",
+    "Assumption"
+   ],
+   "answer": 0,
+   "why": "assuming = بافتراض إن."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the disparity, reform is urgent.",
+   "options": [
+    "Given",
+    "Giving",
+    "Gave",
+    "Give"
+   ],
+   "answer": 0,
+   "why": "given + اسم = بالنظر إلى."
+  },
+  {
+   "type": "mcq",
+   "q": "An official count of a country's population is a ___.",
+   "options": [
+    "census",
+    "cartel",
+    "treaty",
+    "franchise"
+   ],
+   "answer": 0,
+   "why": "census = تعداد سكاني."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal change to a law or constitution is an ___.",
+   "options": [
+    "amendment",
+    "alliance",
+    "embargo",
+    "uprising"
+   ],
+   "answer": 0,
+   "why": "amendment = تعديل دستوري."
+  },
+  {
+   "type": "mcq",
+   "q": "Control of a whole market by one company is a ___.",
+   "options": [
+    "monopoly",
+    "census",
+    "welfare",
+    "coup"
+   ],
+   "answer": 0,
+   "why": "monopoly = احتكار."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"judiciary\" mean?",
+   "options": [
+    "تحالف",
+    "السلطة القضائية",
+    "معاهدة",
+    "حق التصويت"
+   ],
+   "answer": 1,
+   "why": "judiciary = السلطة القضائية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"citizenship\" mean?",
+   "options": [
+    "جنسية",
+    "عرقية وانتماء إثني",
+    "ديموجرافي سكاني",
+    "جنسية ومواطنة"
+   ],
+   "answer": 3,
+   "why": "citizenship = جنسية ومواطنة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ passed with two thirds.",
+   "answers": [
+    "amendment"
+   ],
+   "why": "الكلمة المناسبة هنا: amendment (تعديل دستوري)"
+  },
+  {
+   "type": "fill",
+   "q": "Women won the ___ after a long struggle.",
+   "answers": [
+    "franchise"
+   ],
+   "why": "الكلمة المناسبة هنا: franchise (حق التصويت)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ ended the war.",
+   "answers": [
+    "treaty"
+   ],
+   "why": "الكلمة المناسبة هنا: treaty (معاهدة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ counted ten million people.",
+   "answers": [
+    "census"
+   ],
+   "why": "الكلمة المناسبة هنا: census (تعداد سكاني)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"jurisdiction\" mean?",
+   "options": [
+    "ديموجرافي سكاني",
+    "هجرة خارجة",
+    "معاهدة",
+    "اختصاص قضائي"
+   ],
+   "answer": 3,
+   "why": "jurisdiction = اختصاص قضائي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sanctions\" mean?",
+   "options": [
+    "عقوبات دولية",
+    "جنسية ومواطنة",
+    "تعداد سكاني",
+    "ازدهار"
+   ],
+   "answer": 0,
+   "why": "sanctions = عقوبات دولية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ethnicity\" mean?",
+   "options": [
+    "عرقية وانتماء إثني",
+    "السلطة القضائية",
+    "رفاه وضمان اجتماعي",
+    "احتكار"
+   ],
+   "answer": 0,
+   "why": "ethnicity = عرقية وانتماء إثني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"disparity\" mean?",
+   "options": [
+    "السلطة القضائية",
+    "تفاوت",
+    "عقوبات دولية",
+    "احتكار"
+   ],
+   "answer": 1,
+   "why": "disparity = تفاوت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cartel\" mean?",
+   "options": [
+    "السلطة القضائية",
+    "احتكار جماعي",
+    "عقوبات دولية",
+    "جنسية"
+   ],
+   "answer": 1,
+   "why": "cartel = احتكار جماعي"
+  }
+ ]
+}

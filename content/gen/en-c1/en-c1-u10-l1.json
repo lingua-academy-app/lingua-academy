@@ -1,0 +1,525 @@
+{
+ "id": "en-c1-u10-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 10,
+ "unit_title": "Health and medicine",
+ "order": 1,
+ "title": "Diseases and conditions: result linkers",
+ "goal": "Describe diseases and medical conditions precisely, and link results with thus, hence, thereby and consequently.",
+ "explain_ar": "الدرس ده عن الأمراض والحالات: prognosis, syndrome, acute, benign, malignant, lesion, inflammation, pathology, etiology, endemic, anemia, hypertension, hypotension, malnutrition, deficiency, dementia, epilepsy, concussion, contusion, abrasion. وفي القواعد: روابط النتيجة thus وhence وthereby وconsequently.",
+ "vocab": [
+  {
+   "w": "prognosis",
+   "ipa": "/prɒɡˈnəʊsɪs/",
+   "pron": "پروجنوسِس",
+   "pos": "noun",
+   "ar": "تكهن طبي",
+   "ex": "The prognosis is hopeful.",
+   "ex_ar": "التكهن الطبي مبشر.",
+   "use": "prognosis = توقع الطبيب لمسار المرض ونتيجته.",
+   "ex2": "Early treatment improves the prognosis.",
+   "ex2_ar": "العلاج المبكر بيحسن التكهن.",
+   "rel": "forecast (توقع) · outlook (توقعات)"
+  },
+  {
+   "w": "syndrome",
+   "ipa": "/ˈsɪndrəʊm/",
+   "pron": "سيندروم",
+   "pos": "noun",
+   "ar": "متلازمة",
+   "ex": "The syndrome affects sleep.",
+   "ex_ar": "المتلازمة بتأثر في النوم.",
+   "use": "syndrome = مجموعة أعراض بتظهر مع بعض وبتدل على حالة.",
+   "ex2": "Doctors identified the syndrome.",
+   "ex2_ar": "الدكاترة حددوا المتلازمة.",
+   "rel": "disorder (اضطراب) · condition (حالة)"
+  },
+  {
+   "w": "acute",
+   "ipa": "/əˈkjuːt/",
+   "pron": "أكيوت",
+   "pos": "adjective",
+   "ar": "حاد",
+   "ex": "The patient has acute pain.",
+   "ex_ar": "المريض عنده ألم حاد.",
+   "use": "acute = شديد ومفاجئ، عكسه chronic المزمن.",
+   "ex2": "Acute cases need fast care.",
+   "ex2_ar": "الحالات الحادة محتاجة رعاية سريعة.",
+   "rel": "severe (شديد) · intense (حاد)",
+   "ant": "chronic (مزمن)"
+  },
+  {
+   "w": "benign",
+   "ipa": "/bɪˈnaɪn/",
+   "pron": "بيناين",
+   "pos": "adjective",
+   "ar": "حميد",
+   "ex": "The tumor turned out benign.",
+   "ex_ar": "الورم طلع حميد.",
+   "use": "benign = ورم مش خبيث ومش بيانتشر، وساعات معناها لطيف.",
+   "ex2": "A benign growth was removed.",
+   "ex2_ar": "نمو حميد اتشال.",
+   "rel": "harmless (غير ضار) · mild (خفيف)",
+   "ant": "malignant (خبيث)"
+  },
+  {
+   "w": "malignant",
+   "ipa": "/məˈlɪɡnənt/",
+   "pron": "ماليجنَنت",
+   "pos": "adjective",
+   "ar": "خبيث",
+   "ex": "The cells proved malignant.",
+   "ex_ar": "الخلايا طلعت خبيثة.",
+   "use": "malignant = ورم سرطاني خطير بيانتشر.",
+   "ex2": "Malignant tumors spread fast.",
+   "ex2_ar": "الأورام الخبيثة بتنتشر بسرعة.",
+   "rel": "cancerous (سرطاني) · dangerous (خطير)",
+   "ant": "benign (حميد)"
+  },
+  {
+   "w": "lesion",
+   "ipa": "/ˈliːʒn/",
+   "pron": "ليجَن",
+   "pos": "noun",
+   "ar": "آفة وجرح نسيجي",
+   "ex": "The scan showed a small lesion.",
+   "ex_ar": "الأشعة بينت آفة صغيرة.",
+   "use": "lesion = تلف أو جرح في نسيج الجسم.",
+   "ex2": "Skin lesions healed slowly.",
+   "ex2_ar": "آفات الجلد شُفيت ببطء.",
+   "rel": "wound (جرح) · injury (إصابة)"
+  },
+  {
+   "w": "inflammation",
+   "ipa": "/ˌɪnfləˈmeɪʃn/",
+   "pron": "إنفلاميشن",
+   "pos": "noun",
+   "ar": "التهاب",
+   "ex": "Inflammation caused the swelling.",
+   "ex_ar": "الالتهاب سبّب التورم.",
+   "use": "inflammation = رد فعل الجسم بالاحمرار والتورم والألم.",
+   "ex2": "The drug reduces inflammation.",
+   "ex2_ar": "الدوا بيقلل الالتهاب.",
+   "rel": "swelling (تورم) · irritation (تهيج)"
+  },
+  {
+   "w": "pathology",
+   "ipa": "/pəˈθɒlədʒi/",
+   "pron": "پاثولوجي",
+   "pos": "noun",
+   "ar": "علم الأمراض",
+   "ex": "The lab specializes in pathology.",
+   "ex_ar": "المعمل متخصص في علم الأمراض.",
+   "use": "pathology = دراسة الأمراض وأسبابها وتأثيرها.",
+   "ex2": "Pathology confirmed the result.",
+   "ex2_ar": "علم الأمراض أكد النتيجة.",
+   "rel": "disease (مرض) · study (دراسة)"
+  },
+  {
+   "w": "etiology",
+   "ipa": "/ˌiːtiˈɒlədʒi/",
+   "pron": "إتيولوجي",
+   "pos": "noun",
+   "ar": "سببيات المرض",
+   "ex": "The etiology of the disease is unclear.",
+   "ex_ar": "سببيات المرض مش واضحة.",
+   "use": "etiology = دراسة أسباب المرض.",
+   "ex2": "Researchers study its etiology.",
+   "ex2_ar": "الباحثين بيدرسوا سببياته.",
+   "rel": "cause (سبب) · origin (أصل)"
+  },
+  {
+   "w": "endemic",
+   "ipa": "/enˈdemɪk/",
+   "pron": "إنديميك",
+   "pos": "adjective",
+   "ar": "متوطن",
+   "ex": "Malaria is endemic in the region.",
+   "ex_ar": "الملاريا متوطنة في المنطقة.",
+   "use": "endemic = مرض موجود دايمًا في منطقة معينة.",
+   "ex2": "The disease is endemic there.",
+   "ex2_ar": "المرض متوطن هناك.",
+   "rel": "local (محلي) · native (أصلي)",
+   "ant": "epidemic (وبائي)"
+  },
+  {
+   "w": "anemia",
+   "ipa": "/əˈniːmiə/",
+   "pron": "أنيميا",
+   "pos": "noun",
+   "ar": "أنيميا وفقر دم",
+   "ex": "Anemia makes her tired.",
+   "ex_ar": "الأنيميا بتعيّيها.",
+   "use": "anemia = نقص كرات الدم الحمراء أو الهيموجلوبين.",
+   "ex2": "Iron treats anemia.",
+   "ex2_ar": "الحديد بيعالج الأنيميا.",
+   "rel": "deficiency (نقص) · weakness (ضعف)"
+  },
+  {
+   "w": "hypertension",
+   "ipa": "/ˌhaɪpəˈtenʃn/",
+   "pron": "هايپرتينشن",
+   "pos": "noun",
+   "ar": "ضغط دم مرتفع",
+   "ex": "Hypertension needs daily pills.",
+   "ex_ar": "ضغط الدم المرتفع محتاج حبوب يوميًا.",
+   "use": "hypertension = ارتفاع مزمن في ضغط الدم.",
+   "ex2": "Salt worsens hypertension.",
+   "ex2_ar": "الملح بيزوّد الضغط المرتفع.",
+   "rel": "high blood pressure (ضغط مرتفع)",
+   "ant": "hypotension (ضغط منخفض)"
+  },
+  {
+   "w": "hypotension",
+   "ipa": "/ˌhaɪpəˈtenʃn/",
+   "pron": "هايپوتينشن",
+   "pos": "noun",
+   "ar": "ضغط دم منخفض",
+   "ex": "Hypotension made him dizzy.",
+   "ex_ar": "ضغط الدم المنخفض خلّاه دايخ.",
+   "use": "hypotension = انخفاض ضغط الدم عن الطبيعي.",
+   "ex2": "Fluids help hypotension.",
+   "ex2_ar": "السوائل بتساعد الضغط المنخفض.",
+   "rel": "low blood pressure (ضغط منخفض)",
+   "ant": "hypertension (ضغط مرتفع)"
+  },
+  {
+   "w": "malnutrition",
+   "ipa": "/ˌmælnjuːˈtrɪʃn/",
+   "pron": "مالنيوترِشن",
+   "pos": "noun",
+   "ar": "سوء تغذية",
+   "ex": "Malnutrition weakens children.",
+   "ex_ar": "سوء التغذية بيضعف الأطفال.",
+   "use": "malnutrition = نقص أو خلل خطير في الغذاء.",
+   "ex2": "Aid fights malnutrition.",
+   "ex2_ar": "المساعدات بتحارب سوء التغذية.",
+   "rel": "starvation (مجاعة) · deficiency (نقص)"
+  },
+  {
+   "w": "deficiency",
+   "ipa": "/dɪˈfɪʃnsi/",
+   "pron": "ديفيشَنسي",
+   "pos": "noun",
+   "ar": "نقص غذائي",
+   "ex": "Vitamin D deficiency is common.",
+   "ex_ar": "نقص فيتامين د منتشر.",
+   "use": "deficiency = نقص حاجة أساسية الجسم محتاجها.",
+   "ex2": "The test showed iron deficiency.",
+   "ex2_ar": "التحليل بين نقص حديد.",
+   "rel": "lack (نقص) · shortage (عجز)",
+   "ant": "excess (زيادة)"
+  },
+  {
+   "w": "dementia",
+   "ipa": "/dɪˈmenʃə/",
+   "pron": "ديمينشا",
+   "pos": "noun",
+   "ar": "خرف",
+   "ex": "Dementia affects memory.",
+   "ex_ar": "الخرف بيأثر في الذاكرة.",
+   "use": "dementia = تدهور تدريجي في الذاكرة والتفكير مع الكبر.",
+   "ex2": "Care homes support dementia patients.",
+   "ex2_ar": "دور الرعاية بتدعم مرضى الخرف.",
+   "rel": "decline (تدهور) · Alzheimer (الزهايمر)"
+  },
+  {
+   "w": "epilepsy",
+   "ipa": "/ˈepɪlepsi/",
+   "pron": "إپيليبسي",
+   "pos": "noun",
+   "ar": "صرع",
+   "ex": "Epilepsy causes seizures.",
+   "ex_ar": "الصرع بيسبب نوبات.",
+   "use": "epilepsy = حالة عصبية بتسبب نوبات متكررة.",
+   "ex2": "Medication controls epilepsy.",
+   "ex2_ar": "الدوا بيسيطر على الصرع.",
+   "rel": "seizure disorder (نوبات)"
+  },
+  {
+   "w": "concussion",
+   "ipa": "/kənˈkʌʃn/",
+   "pron": "كونكَشن",
+   "pos": "noun",
+   "ar": "ارتجاج",
+   "ex": "The player suffered a concussion.",
+   "ex_ar": "اللاعب عنده ارتجاج.",
+   "use": "concussion = ارتجاج في المخ بعد ضربة على الرأس.",
+   "ex2": "Rest treats concussion.",
+   "ex2_ar": "الراحة بتعالج الارتجاج.",
+   "rel": "injury (إصابة) · trauma (صدمة)"
+  },
+  {
+   "w": "contusion",
+   "ipa": "/kənˈtjuːʒn/",
+   "pron": "كونتيوجَن",
+   "pos": "noun",
+   "ar": "كدمة",
+   "ex": "The fall left a contusion.",
+   "ex_ar": "الوقعة سابت كدمة.",
+   "use": "contusion = كدمة ورضوض تحت الجلد من غير جرح مفتوح.",
+   "ex2": "The contusion turned purple.",
+   "ex2_ar": "الكدمة بقت موڤ.",
+   "rel": "bruise (كدمة) · injury (إصابة)"
+  },
+  {
+   "w": "abrasion",
+   "ipa": "/əˈbreɪʒn/",
+   "pron": "أبريجَن",
+   "pos": "noun",
+   "ar": "سحجة",
+   "ex": "The abrasion stung badly.",
+   "ex_ar": "السحجة كانت بتلسع جامد.",
+   "use": "abrasion = كشط سطحي في الجلد.",
+   "ex2": "Clean the abrasion well.",
+   "ex2_ar": "نضّف السحجة كويس.",
+   "rel": "scrape (خدش) · graze (سحجة)"
+  }
+ ],
+ "grammar": {
+  "title": "Result linkers: thus, hence, thereby, consequently",
+  "ar": "روابط النتيجة الرسمية: thus وhence = وبالتالي: The cells multiplied, thus spreading the infection. thereby = وبذلك (نتيجة مباشرة للفعل): The drug blocks the protein, thereby stopping the virus. consequently = ونتيجة لذلك: Treatment failed; consequently, the prognosis worsened.",
+  "examples": [
+   [
+    "The artery narrowed, thus reducing blood flow.",
+    "الشريان ضاق، وبالتالي قل تدفق الدم."
+   ],
+   [
+    "The vaccine trains the immune system, thereby preventing disease.",
+    "التطعيم بيدرب المناعة، وبذلك بيمنع المرض."
+   ],
+   [
+    "He ignored the symptoms; consequently, the condition worsened.",
+    "تجاهل الأعراض؛ ونتيجة لذلك، الحالة ساءت."
+   ],
+   [
+    "Hence the need for early screening.",
+    "ومن هنا الحاجة للكشف المبكر."
+   ]
+  ],
+  "note": "hence مبتاخدش فاعل: نقول Hence the delay مش Hence there was a delay لو عايزين الأسلوب المختصر الرسمي."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What did the scan show?",
+   "ar": "الأشعة بينت إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "A small lesion, fortunately benign.",
+   "ar": "آفة صغيرة، لحسن الحظ حميدة."
+  },
+  {
+   "spk": "A",
+   "text": "And the prognosis?",
+   "ar": "والتكهن الطبي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Hopeful. The tumor is benign, thus avoiding surgery.",
+   "ar": "مبشر. الورم حميد، وبالتالي مش محتاج جراحة."
+  },
+  {
+   "spk": "A",
+   "text": "She also has hypertension.",
+   "ar": "كمان عندها ضغط مرتفع."
+  },
+  {
+   "spk": "B",
+   "text": "The pills lower pressure, thereby protecting the heart.",
+   "ar": "الحبوب بتخفض الضغط، وبذلك بتحمي القلب."
+  },
+  {
+   "spk": "A",
+   "text": "Her mother suffered from dementia.",
+   "ar": "والدتها كانت عندها خرف."
+  },
+  {
+   "spk": "B",
+   "text": "Hence her concern about memory tests.",
+   "ar": "ومن هنا قلقها من اختبارات الذاكرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The artery narrowed, ___ reducing blood flow.",
+   "options": [
+    "thus",
+    "although",
+    "unless",
+    "despite"
+   ],
+   "answer": 0,
+   "why": "thus = وبالتالي."
+  },
+  {
+   "type": "mcq",
+   "q": "The drug blocks the protein, ___ stopping the virus.",
+   "options": [
+    "thereby",
+    "whereas",
+    "albeit",
+    "unless"
+   ],
+   "answer": 0,
+   "why": "thereby = وبذلك."
+  },
+  {
+   "type": "mcq",
+   "q": "A non-cancerous tumor is ___.",
+   "options": [
+    "benign",
+    "malignant",
+    "acute",
+    "endemic"
+   ],
+   "answer": 0,
+   "why": "benign = حميد."
+  },
+  {
+   "type": "mcq",
+   "q": "A disease constantly present in a region is ___.",
+   "options": [
+    "endemic",
+    "acute",
+    "benign",
+    "congenital"
+   ],
+   "answer": 0,
+   "why": "endemic = متوطن."
+  },
+  {
+   "type": "mcq",
+   "q": "Low blood pressure is called ___.",
+   "options": [
+    "hypotension",
+    "hypertension",
+    "anemia",
+    "dementia"
+   ],
+   "answer": 0,
+   "why": "hypotension = ضغط منخفض."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"acute\" mean?",
+   "options": [
+    "آفة وجرح نسيجي",
+    "حاد",
+    "خبيث",
+    "حميد"
+   ],
+   "answer": 1,
+   "why": "acute = حاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"endemic\" mean?",
+   "options": [
+    "أنيميا وفقر دم",
+    "ضغط دم مرتفع",
+    "ضغط دم منخفض",
+    "متوطن"
+   ],
+   "answer": 3,
+   "why": "endemic = متوطن"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is hopeful.",
+   "answers": [
+    "prognosis"
+   ],
+   "why": "الكلمة المناسبة هنا: prognosis (تكهن طبي)"
+  },
+  {
+   "type": "fill",
+   "q": "The tumor turned out ___.",
+   "answers": [
+    "benign"
+   ],
+   "why": "الكلمة المناسبة هنا: benign (حميد)"
+  },
+  {
+   "type": "fill",
+   "q": "The cells proved ___.",
+   "answers": [
+    "malignant"
+   ],
+   "why": "الكلمة المناسبة هنا: malignant (خبيث)"
+  },
+  {
+   "type": "fill",
+   "q": "___ weakens children.",
+   "answers": [
+    "Malnutrition"
+   ],
+   "why": "الكلمة المناسبة هنا: malnutrition (سوء تغذية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"syndrome\" mean?",
+   "options": [
+    "ضغط دم منخفض",
+    "سببيات المرض",
+    "خبيث",
+    "متلازمة"
+   ],
+   "answer": 3,
+   "why": "syndrome = متلازمة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inflammation\" mean?",
+   "options": [
+    "التهاب",
+    "متوطن",
+    "سوء تغذية",
+    "ارتجاج"
+   ],
+   "answer": 0,
+   "why": "inflammation = التهاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hypertension\" mean?",
+   "options": [
+    "ضغط دم مرتفع",
+    "حاد",
+    "نقص غذائي",
+    "كدمة"
+   ],
+   "answer": 0,
+   "why": "hypertension = ضغط دم مرتفع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dementia\" mean?",
+   "options": [
+    "حاد",
+    "خرف",
+    "التهاب",
+    "كدمة"
+   ],
+   "answer": 1,
+   "why": "dementia = خرف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"abrasion\" mean?",
+   "options": [
+    "حاد",
+    "سحجة",
+    "التهاب",
+    "أنيميا وفقر دم"
+   ],
+   "answer": 1,
+   "why": "abrasion = سحجة"
+  }
+ ]
+}

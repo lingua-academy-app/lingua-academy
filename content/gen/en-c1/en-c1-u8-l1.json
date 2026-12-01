@@ -1,0 +1,528 @@
+{
+ "id": "en-c1-u8-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 8,
+ "unit_title": "Power and society",
+ "order": 1,
+ "title": "Systems of power: absolute clauses",
+ "goal": "Discuss political systems and power precisely, and use absolute clauses in formal narration.",
+ "explain_ar": "الدرس ده عن أنظمة الحكم والسلطة: autonomy, sovereignty, legitimacy, hegemony, oligarchy, plutocracy, meritocracy, anarchy, despotism, authoritarianism, totalitarianism, liberalism, conservatism, socialism, capitalism, nationalism, patriotism, imperialism, colonialism, globalization. وفي القواعد: الجمل المطلقة (absolute clauses).",
+ "vocab": [
+  {
+   "w": "autonomy",
+   "ipa": "/ɔːˈtɒnəmi/",
+   "pron": "أوتونومي",
+   "pos": "noun",
+   "ar": "حكم ذاتي واستقلالية",
+   "ex": "The region demands greater autonomy.",
+   "ex_ar": "الإقليم بيطالب بحكم ذاتي أكبر.",
+   "use": "autonomy = حق الإقليم أو الشخص إنه يحكم نفسه بنفسه.",
+   "ex2": "Universities value their autonomy.",
+   "ex2_ar": "الجامعات بتقدّر استقلاليتها.",
+   "rel": "independence (استقلال) · self-rule (حكم ذاتي)",
+   "ant": "dependence (تبعية)"
+  },
+  {
+   "w": "sovereignty",
+   "ipa": "/ˈsɒvrənti/",
+   "pron": "سوفرَنتي",
+   "pos": "noun",
+   "ar": "سيادة",
+   "ex": "The treaty respected national sovereignty.",
+   "ex_ar": "المعاهدة احترمت السيادة الوطنية.",
+   "use": "sovereignty = السلطة العليا للدولة على أرضها وقرارها.",
+   "ex2": "They defended the island's sovereignty.",
+   "ex2_ar": "دافعوا عن سيادة الجزيرة.",
+   "rel": "supremacy (سيادة) · authority (سلطة)"
+  },
+  {
+   "w": "legitimacy",
+   "ipa": "/lɪˈdʒɪtɪməsi/",
+   "pron": "ليجيتيمَسي",
+   "pos": "noun",
+   "ar": "شرعية",
+   "ex": "The election gave the government legitimacy.",
+   "ex_ar": "الانتخابات دت الحكومة شرعية.",
+   "use": "legitimacy = القبول الشعبي والقانوني للسلطة.",
+   "ex2": "The court questioned the decree's legitimacy.",
+   "ex2_ar": "المحكمة شكت في شرعية المرسوم.",
+   "rel": "legality (قانونية) · validity (صلاحية)",
+   "ant": "illegitimacy (لا شرعية)"
+  },
+  {
+   "w": "hegemony",
+   "ipa": "/hɪˈdʒeməni/",
+   "pron": "هيجيمَني",
+   "pos": "noun",
+   "ar": "هيمنة",
+   "ex": "The empire's hegemony lasted a century.",
+   "ex_ar": "هيمنة الإمبراطورية استمرت قرن.",
+   "use": "hegemony = سيطرة دولة أو مجموعة على غيرها بالقوة أو النفوذ.",
+   "ex2": "They resisted cultural hegemony.",
+   "ex2_ar": "قاوموا الهيمنة الثقافية.",
+   "rel": "dominance (سيطرة) · supremacy (تفوق)"
+  },
+  {
+   "w": "oligarchy",
+   "ipa": "/ˈɒlɪɡɑːki/",
+   "pron": "أوليجاركي",
+   "pos": "noun",
+   "ar": "حكم الأقلية",
+   "ex": "The country slid into oligarchy.",
+   "ex_ar": "البلد انزلقت لحكم الأقلية.",
+   "use": "oligarchy = حكم مجموعة صغيرة غنية أو قوية للبلاد.",
+   "ex2": "Wealth created a new oligarchy.",
+   "ex2_ar": "الثروة خلقت أوليجاركية جديدة.",
+   "rel": "plutocracy (حكم الأغنياء) · elite (نخبة)"
+  },
+  {
+   "w": "plutocracy",
+   "ipa": "/pluːˈtɒkrəsi/",
+   "pron": "پلوتوكراسي",
+   "pos": "noun",
+   "ar": "حكم الأغنياء",
+   "ex": "Critics called the system a plutocracy.",
+   "ex_ar": "المنتقدين سموا النظام حكم أغنياء.",
+   "use": "plutocracy = نظام بيحكمه الأغنياء بفلوسهم.",
+   "ex2": "Plutocracy widens inequality.",
+   "ex2_ar": "حكم الأغنياء بيزوّد اللا مساواة.",
+   "rel": "oligarchy (حكم الأقلية) · aristocracy (أرستقراطية)"
+  },
+  {
+   "w": "meritocracy",
+   "ipa": "/ˌmerɪˈtɒkrəsi/",
+   "pron": "ميريتوكراسي",
+   "pos": "noun",
+   "ar": "حكم الجدارة",
+   "ex": "The company claims to be a meritocracy.",
+   "ex_ar": "الشركة بتقول إنها بتحكم بالجدارة.",
+   "use": "meritocracy = نظام بيوصل فيه الأكفأ للمناصب مش الأقرب أو الأغنى.",
+   "ex2": "Exams were meant to build meritocracy.",
+   "ex2_ar": "الامتحانات كان هدفها بناء حكم الجدارة.",
+   "rel": "fairness (عدالة) · equality (مساواة)"
+  },
+  {
+   "w": "anarchy",
+   "ipa": "/ˈænəki/",
+   "pron": "أناركي",
+   "pos": "noun",
+   "ar": "فوضى ولادولة",
+   "ex": "The collapse led to anarchy.",
+   "ex_ar": "الانهيار قاد للفوضى.",
+   "use": "anarchy = غياب الدولة والقانون تمامًا، وساعات فلسفة سياسية.",
+   "ex2": "Streets descended into anarchy.",
+   "ex2_ar": "الشوارع غرقت في الفوضى.",
+   "rel": "chaos (فوضى) · disorder (اضطراب)",
+   "ant": "order (نظام)"
+  },
+  {
+   "w": "despotism",
+   "ipa": "/ˈdespətɪzəm/",
+   "pron": "ديسپوتيزَم",
+   "pos": "noun",
+   "ar": "استبداد",
+   "ex": "The people rose against despotism.",
+   "ex_ar": "الشعب قام ضد الاستبداد.",
+   "use": "despotism = حكم مطلق قاسي من حاكم واحد.",
+   "ex2": "Enlightenment thinkers attacked despotism.",
+   "ex2_ar": "مفكري التنوير هاجموا الاستبداد.",
+   "rel": "tyranny (طغيان) · dictatorship (ديكتاتورية)",
+   "ant": "democracy (ديمقراطية)"
+  },
+  {
+   "w": "authoritarianism",
+   "ipa": "/ɔːˌθɒrɪˈteəriənɪzəm/",
+   "pron": "أوثوريتيريانيزَم",
+   "pos": "noun",
+   "ar": "سلطوية",
+   "ex": "The book warns against authoritarianism.",
+   "ex_ar": "الكتاب بيحذر من السلطوية.",
+   "use": "authoritarianism = نظام بيركز السلطة ويكتم المعارضة.",
+   "ex2": "Authoritarianism limits free speech.",
+   "ex2_ar": "السلطوية بتحد من حرية الكلام.",
+   "rel": "autocracy (حكم مطلق) · dictatorship (ديكتاتورية)",
+   "ant": "liberalism (ليبرالية)"
+  },
+  {
+   "w": "totalitarianism",
+   "ipa": "/təʊˌtælɪˈteəriənɪzəm/",
+   "pron": "توتاليتيريانيزَم",
+   "pos": "noun",
+   "ar": "شمولية",
+   "ex": "The novel depicts totalitarianism.",
+   "ex_ar": "الرواية بتصور الشمولية.",
+   "use": "totalitarianism = نظام بيسيطر على كل جانب من حياة الناس.",
+   "ex2": "Totalitarianism crushes private life.",
+   "ex2_ar": "الشمولية بتسحق الحياة الخاصة.",
+   "rel": "authoritarianism (سلطوية) · fascism (فاشية)"
+  },
+  {
+   "w": "liberalism",
+   "ipa": "/ˈlɪbərəlɪzəm/",
+   "pron": "ليبراليزَم",
+   "pos": "noun",
+   "ar": "ليبرالية",
+   "ex": "Liberalism values individual freedom.",
+   "ex_ar": "الليبرالية بتقدّر الحرية الفردية.",
+   "use": "liberalism = فكر سياسي بيؤمن بالحرية وحقوق الفرد والسوق المفتوح.",
+   "ex2": "Classical liberalism shaped constitutions.",
+   "ex2_ar": "الليبرالية الكلاسيكية شكلت الدساتير.",
+   "rel": "freedom (حرية) · individualism (فردية)",
+   "ant": "authoritarianism (سلطوية)"
+  },
+  {
+   "w": "conservatism",
+   "ipa": "/kənˈsɜːvətɪzəm/",
+   "pron": "كونسيرڤاتيزَم",
+   "pos": "noun",
+   "ar": "محافظة سياسية",
+   "ex": "Conservatism defends tradition.",
+   "ex_ar": "المحافظة بتدافع عن التقاليد.",
+   "use": "conservatism = فكر بيفضل الاستقرار والتغيير البطيء عن الثورة.",
+   "ex2": "His conservatism shaped his policies.",
+   "ex2_ar": "محافظته شكلت سياساته.",
+   "rel": "tradition (تقاليد) · moderation (اعتدال)",
+   "ant": "radicalism (تطرف)"
+  },
+  {
+   "w": "socialism",
+   "ipa": "/ˈsəʊʃəlɪzəm/",
+   "pron": "سوشاليزَم",
+   "pos": "noun",
+   "ar": "اشتراكية",
+   "ex": "Socialism calls for public ownership.",
+   "ex_ar": "الاشتراكية بتنادي بالملكية العامة.",
+   "use": "socialism = فكر بيطالب بتوزيع أعدل للثروة ودور أكبر للدولة.",
+   "ex2": "Nordic socialism built strong welfare.",
+   "ex2_ar": "اشتراكية الشمال بنت رفاه قوي.",
+   "rel": "equality (مساواة) · welfare (رفاه)",
+   "ant": "capitalism (رأسمالية)"
+  },
+  {
+   "w": "capitalism",
+   "ipa": "/ˈkæpɪtəlɪzəm/",
+   "pron": "كاپيتاليزَم",
+   "pos": "noun",
+   "ar": "رأسمالية",
+   "ex": "Capitalism rewards private enterprise.",
+   "ex_ar": "الرأسمالية بتكافئ المشروع الخاص.",
+   "use": "capitalism = نظام اقتصادي قائم على الملكية الخاصة والسوق الحر.",
+   "ex2": "Critics blame capitalism for inequality.",
+   "ex2_ar": "المنتقدين بيلوموا الرأسمالية على اللا مساواة.",
+   "rel": "free market (سوق حر) · enterprise (مشروعات)",
+   "ant": "socialism (اشتراكية)"
+  },
+  {
+   "w": "nationalism",
+   "ipa": "/ˈnæʃnəlɪzəm/",
+   "pron": "ناشوناليزَم",
+   "pos": "noun",
+   "ar": "قومية",
+   "ex": "Nationalism reshaped the map of Europe.",
+   "ex_ar": "القومية رسمت خريطة أوروبا من جديد.",
+   "use": "nationalism = فخر وولاء شديد للأمة، ساعات على حساب غيرها.",
+   "ex2": "Extreme nationalism breeds conflict.",
+   "ex2_ar": "القومية المتطرفة بتولّد الصراع.",
+   "rel": "patriotism (وطنية) · identity (هوية)"
+  },
+  {
+   "w": "patriotism",
+   "ipa": "/ˈpætriətɪzəm/",
+   "pron": "پاتريوتيزَم",
+   "pos": "noun",
+   "ar": "وطنية",
+   "ex": "His patriotism was sincere and quiet.",
+   "ex_ar": "وطنيته كانت صادقة وهادية.",
+   "use": "patriotism = حب الوطن من غير كراهية للآخرين.",
+   "ex2": "Patriotism inspired volunteers.",
+   "ex2_ar": "الوطنية ألهمت المتطوعين.",
+   "rel": "loyalty (ولاء) · devotion (إخلاص)"
+  },
+  {
+   "w": "imperialism",
+   "ipa": "/ɪmˈpɪəriəlɪzəm/",
+   "pron": "إمپيرياليزَم",
+   "pos": "noun",
+   "ar": "إمبريالية",
+   "ex": "The book studies British imperialism.",
+   "ex_ar": "الكتاب بيدرس الإمبريالية البريطانية.",
+   "use": "imperialism = سياسة توسع دولة على حساب شعوب تانية.",
+   "ex2": "Anti-imperialism fueled revolutions.",
+   "ex2_ar": "مناهضة الإمبريالية غذّت الثورات.",
+   "rel": "colonialism (استعمار) · expansionism (توسعية)"
+  },
+  {
+   "w": "colonialism",
+   "ipa": "/kəˈləʊniəlɪzəm/",
+   "pron": "كولونياليزَم",
+   "pos": "noun",
+   "ar": "استعمار",
+   "ex": "Colonialism transformed the continent.",
+   "ex_ar": "الاستعمار غيّر القارة.",
+   "use": "colonialism = احتلال واستغلال بلد لبلد تانية وشعبها.",
+   "ex2": "Museums debate colonialism's legacy.",
+   "ex2_ar": "المتاحف بتتجادل عن إرث الاستعمار.",
+   "rel": "imperialism (إمبريالية) · occupation (احتلال)",
+   "ant": "independence (استقلال)"
+  },
+  {
+   "w": "globalization",
+   "ipa": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+   "pron": "جلوباليزيشن",
+   "pos": "noun",
+   "ar": "عولمة",
+   "ex": "Globalization linked distant markets.",
+   "ex_ar": "العولمة ربطت الأسواق البعيدة.",
+   "use": "globalization = تقارب الاقتصادات والثقافات عبر العالم.",
+   "ex2": "Globalization changed local industries.",
+   "ex2_ar": "العولمة غيّرت الصناعات المحلية.",
+   "rel": "integration (تكامل) · interconnection (ترابط)"
+  }
+ ],
+ "grammar": {
+  "title": "Absolute clauses",
+  "ar": "الجملة المطلقة جزء مستقل بيدي ظرف أو سبب من غير حرف ربط: The meeting over, we left = بعد ما الاجتماع خلص، مشينا. بتتكون من اسم + ظرف أو صفة أو تصريف ثالث: His voice trembling, he continued. / All things considered, it went well. شائعة في الكتابة الرسمية والسرد.",
+  "examples": [
+   [
+    "The war over, the republic rebuilt itself.",
+    "بعد ما الحرب خلصت، الجمهورية عمرت نفسها من جديد."
+   ],
+   [
+    "His hands shaking, he signed the treaty.",
+    "وإيديه بترتجف، وقّع المعاهدة."
+   ],
+   [
+    "All things considered, the reform succeeded.",
+    "بكل الاعتبارات، الإصلاح نجح."
+   ],
+   [
+    "The economy in crisis, the regime fell.",
+    "والاقتصاد في أزمة، النظام سقط."
+   ]
+  ],
+  "note": "متلخبطش بينها وبين الجمل العادية: الجملة المطلقة مفيهاش فعل كامل، عشان كده بتيجي بين قوسين زمنيين."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What shaped this country's politics most?",
+   "ar": "أكتر حاجة شكّلت سياسة البلد دي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Colonialism, without a doubt.",
+   "ar": "الاستعمار، من غير شك."
+  },
+  {
+   "spk": "A",
+   "text": "And after independence?",
+   "ar": "وبعد الاستقلال؟"
+  },
+  {
+   "spk": "B",
+   "text": "A struggle between liberalism and authoritarianism.",
+   "ar": "صراع بين الليبرالية والسلطوية."
+  },
+  {
+   "spk": "A",
+   "text": "Does the system have real legitimacy?",
+   "ar": "النظام عنده شرعية حقيقية؟"
+  },
+  {
+   "spk": "B",
+   "text": "It claims to be a meritocracy, but oligarchy fits better.",
+   "ar": "بيدّعي إنه حكم جدارة، بس حكم الأقلية أوصف."
+  },
+  {
+   "spk": "A",
+   "text": "Globalization changed everything here.",
+   "ar": "العولمة غيّرت كل حاجة هنا."
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The war over, the markets opened fast.",
+   "ar": "أيوه. بعد ما الحرب خلصت، الأسواق اتفتحت بسرعة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The meeting ___, we went home.",
+   "options": [
+    "over",
+    "finish",
+    "ended up",
+    "was end"
+   ],
+   "answer": 0,
+   "why": "اسم + ظرف في الجملة المطلقة."
+  },
+  {
+   "type": "mcq",
+   "q": "His hands ___, he signed the document.",
+   "options": [
+    "shaking",
+    "shake",
+    "shaked",
+    "to shake"
+   ],
+   "answer": 0,
+   "why": "اسم + فعل-ing في الجملة المطلقة."
+  },
+  {
+   "type": "mcq",
+   "q": "A system ruled by a small wealthy group is an ___.",
+   "options": [
+    "oligarchy",
+    "anarchy",
+    "meritocracy",
+    "autonomy"
+   ],
+   "answer": 0,
+   "why": "oligarchy = حكم الأقلية."
+  },
+  {
+   "type": "mcq",
+   "q": "The supreme authority of a state over its territory is ___.",
+   "options": [
+    "sovereignty",
+    "hegemony",
+    "legitimacy",
+    "despotism"
+   ],
+   "answer": 0,
+   "why": "sovereignty = سيادة."
+  },
+  {
+   "type": "mcq",
+   "q": "The policy of extending a country's power over others is ___.",
+   "options": [
+    "imperialism",
+    "socialism",
+    "liberalism",
+    "secularism"
+   ],
+   "answer": 0,
+   "why": "imperialism = إمبريالية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"legitimacy\" mean?",
+   "options": [
+    "حكم الأغنياء",
+    "شرعية",
+    "حكم الأقلية",
+    "هيمنة"
+   ],
+   "answer": 1,
+   "why": "legitimacy = شرعية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"authoritarianism\" mean?",
+   "options": [
+    "شمولية",
+    "ليبرالية",
+    "محافظة سياسية",
+    "سلطوية"
+   ],
+   "answer": 3,
+   "why": "authoritarianism = سلطوية"
+  },
+  {
+   "type": "fill",
+   "q": "The region demands greater ___.",
+   "answers": [
+    "autonomy"
+   ],
+   "why": "الكلمة المناسبة هنا: autonomy (حكم ذاتي واستقلالية)"
+  },
+  {
+   "type": "fill",
+   "q": "The empire's ___ lasted a century.",
+   "answers": [
+    "hegemony"
+   ],
+   "why": "الكلمة المناسبة هنا: hegemony (هيمنة)"
+  },
+  {
+   "type": "fill",
+   "q": "The country slid into ___.",
+   "answers": [
+    "oligarchy"
+   ],
+   "why": "الكلمة المناسبة هنا: oligarchy (حكم الأقلية)"
+  },
+  {
+   "type": "fill",
+   "q": "___ calls for public ownership.",
+   "answers": [
+    "Socialism"
+   ],
+   "why": "الكلمة المناسبة هنا: socialism (اشتراكية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"sovereignty\" mean?",
+   "options": [
+    "محافظة سياسية",
+    "استبداد",
+    "حكم الأقلية",
+    "سيادة"
+   ],
+   "answer": 3,
+   "why": "sovereignty = سيادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meritocracy\" mean?",
+   "options": [
+    "حكم الجدارة",
+    "سلطوية",
+    "اشتراكية",
+    "إمبريالية"
+   ],
+   "answer": 0,
+   "why": "meritocracy = حكم الجدارة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"liberalism\" mean?",
+   "options": [
+    "ليبرالية",
+    "شرعية",
+    "رأسمالية",
+    "استعمار"
+   ],
+   "answer": 0,
+   "why": "liberalism = ليبرالية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nationalism\" mean?",
+   "options": [
+    "شرعية",
+    "قومية",
+    "حكم الجدارة",
+    "استعمار"
+   ],
+   "answer": 1,
+   "why": "nationalism = قومية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"globalization\" mean?",
+   "options": [
+    "شرعية",
+    "عولمة",
+    "حكم الجدارة",
+    "شمولية"
+   ],
+   "answer": 1,
+   "why": "globalization = عولمة"
+  }
+ ]
+}

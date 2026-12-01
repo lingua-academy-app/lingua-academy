@@ -1,0 +1,443 @@
+{
+ "id": "en-c1-u10-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 10,
+ "unit_title": "Health and medicine",
+ "order": 4,
+ "title": "Unit 10 review test: Health and medicine",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 10: كلمات الصحة والطب، وقواعد الوحدة (روابط النتيجة، وأفعال السماح والمنع، والجموع العلمية الصعبة). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "inflammation",
+   "ipa": "/ˌɪnfləˈmeɪʃn/",
+   "pron": "إنفلاميشن",
+   "pos": "noun",
+   "ar": "التهاب",
+   "ex": "Inflammation caused the swelling.",
+   "ex_ar": "الالتهاب سبّب التورم.",
+   "use": "inflammation = رد فعل الجسم بالاحمرار والتورم والألم.",
+   "ex2": "The drug reduces inflammation.",
+   "ex2_ar": "الدوا بيقلل الالتهاب.",
+   "rel": "swelling (تورم) · irritation (تهيج)"
+  },
+  {
+   "w": "malnutrition",
+   "ipa": "/ˌmælnjuːˈtrɪʃn/",
+   "pron": "مالنيوترِشن",
+   "pos": "noun",
+   "ar": "سوء تغذية",
+   "ex": "Malnutrition weakens children.",
+   "ex_ar": "سوء التغذية بيضعف الأطفال.",
+   "use": "malnutrition = نقص أو خلل خطير في الغذاء.",
+   "ex2": "Aid fights malnutrition.",
+   "ex2_ar": "المساعدات بتحارب سوء التغذية.",
+   "rel": "starvation (مجاعة) · deficiency (نقص)"
+  },
+  {
+   "w": "anemia",
+   "ipa": "/əˈniːmiə/",
+   "pron": "أنيميا",
+   "pos": "noun",
+   "ar": "أنيميا وفقر دم",
+   "ex": "Anemia makes her tired.",
+   "ex_ar": "الأنيميا بتعيّيها.",
+   "use": "anemia = نقص كرات الدم الحمراء أو الهيموجلوبين.",
+   "ex2": "Iron treats anemia.",
+   "ex2_ar": "الحديد بيعالج الأنيميا.",
+   "rel": "deficiency (نقص) · weakness (ضعف)"
+  },
+  {
+   "w": "catheter",
+   "ipa": "/ˈkæθɪtə/",
+   "pron": "كاثيتَر",
+   "pos": "noun",
+   "ar": "قسطرة",
+   "ex": "The nurse inserted a catheter.",
+   "ex_ar": "التمريض ركّب قسطرة.",
+   "use": "catheter = أنبوب رفيع بيدخل الجسم لتصريف أو إدخال سوائل.",
+   "ex2": "The catheter was removed.",
+   "ex2_ar": "القسطرة اتشالت.",
+   "rel": "tube (أنبوب) · line (خط)"
+  },
+  {
+   "w": "endemic",
+   "ipa": "/enˈdemɪk/",
+   "pron": "إنديميك",
+   "pos": "adjective",
+   "ar": "متوطن",
+   "ex": "Malaria is endemic in the region.",
+   "ex_ar": "الملاريا متوطنة في المنطقة.",
+   "use": "endemic = مرض موجود دايمًا في منطقة معينة.",
+   "ex2": "The disease is endemic there.",
+   "ex2_ar": "المرض متوطن هناك.",
+   "rel": "local (محلي) · native (أصلي)",
+   "ant": "epidemic (وبائي)"
+  },
+  {
+   "w": "inoculation",
+   "ipa": "/ɪˌnɒkjəˈleɪʃn/",
+   "pron": "إينوكيوليشن",
+   "pos": "noun",
+   "ar": "تلقيح",
+   "ex": "Inoculation began centuries ago.",
+   "ex_ar": "التلقيح بدأ من قرون.",
+   "use": "inoculation = حقن مادة عشان تحمي من مرض، نفس فكرة التطعيم.",
+   "ex2": "The inoculation was painless.",
+   "ex2_ar": "التلقيح مكانش مؤلم.",
+   "rel": "vaccination (تطعيم) · injection (حقنة)"
+  },
+  {
+   "w": "stimulant",
+   "ipa": "/ˈstɪmjələnt/",
+   "pron": "ستيميولَنت",
+   "pos": "noun",
+   "ar": "منبه",
+   "ex": "Caffeine is a mild stimulant.",
+   "ex_ar": "الكافيين منبه خفيف.",
+   "use": "stimulant = مادة بتنشط الجسم والعقل.",
+   "ex2": "He avoids stimulants at night.",
+   "ex2_ar": "بيتجنب المنبهات بالليل.",
+   "rel": "energizer (منشط) · booster (معزز)",
+   "ant": "sedative (مهدئ)"
+  },
+  {
+   "w": "glucose",
+   "ipa": "/ˈɡluːkəʊs/",
+   "pron": "جلوكوز",
+   "pos": "noun",
+   "ar": "جلوكوز",
+   "ex": "Glucose fuels the brain.",
+   "ex_ar": "الجلوكوز بيغذي المخ.",
+   "use": "glucose = السكر الأساسي في الدم ومصدر الطاقة.",
+   "ex2": "Blood glucose was high.",
+   "ex2_ar": "جلوكوز الدم كان عالي.",
+   "rel": "sugar (سكر) · fuel (وقود)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 10 review",
+  "ar": "مراجعة: روابط النتيجة thus/thereby، وأفعال السماح والمنع، والجموع العلمية data/criteria/phenomena.",
+  "examples": [
+   [
+    "The artery narrowed, thus reducing blood flow.",
+    "الشريان ضاق، وبالتالي قل تدفق الدم."
+   ],
+   [
+    "The vaccine prevents the virus from spreading.",
+    "التطعيم بيمنع الفيروس من الانتشار."
+   ],
+   [
+    "The criteria are strict.",
+    "المعايير صارمة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What did the scan show?",
+   "ar": "الأشعة بينت إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "A small lesion, fortunately benign.",
+   "ar": "آفة صغيرة، لحسن الحظ حميدة."
+  },
+  {
+   "spk": "A",
+   "text": "The tumor is benign, thus avoiding surgery.",
+   "ar": "الورم حميد، وبالتالي مش محتاج جراحة."
+  },
+  {
+   "spk": "B",
+   "text": "The pills lower pressure, thereby protecting the heart.",
+   "ar": "الحبوب بتخفض الضغط، وبذلك بتحمي القلب."
+  },
+  {
+   "spk": "A",
+   "text": "What do the data show?",
+   "ar": "البيانات بتقول إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "The new variant spreads faster than the old strain.",
+   "ar": "المتحور الجديد بينتشر أسرع من السلالة القديمة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the condition hereditary?",
+   "ar": "الحالة وراثية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The genome carries the mutation.",
+   "ar": "أيوه. الجينوم بيشيل الطفرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The artery narrowed, ___ reducing blood flow.",
+   "options": [
+    "thus",
+    "although",
+    "unless",
+    "despite"
+   ],
+   "answer": 0,
+   "why": "thus = وبالتالي."
+  },
+  {
+   "type": "mcq",
+   "q": "The vaccine prevents the virus ___ spreading.",
+   "options": [
+    "from",
+    "to",
+    "for",
+    "of"
+   ],
+   "answer": 0,
+   "why": "prevent + from + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "The machine enables patients ___ breathe.",
+   "options": [
+    "to",
+    "for",
+    "from",
+    "at"
+   ],
+   "answer": 0,
+   "why": "enable + مفعول + to."
+  },
+  {
+   "type": "mcq",
+   "q": "The criteria ___ strict in this trial.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "answer": 0,
+   "why": "criteria جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "This bacterium ___ harmless.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "why": "bacterium مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a non-cancerous tumor?",
+   "options": [
+    "benign",
+    "malignant",
+    "acute",
+    "endemic"
+   ],
+   "answer": 0,
+   "why": "benign = حميد."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a fake medicine in trials?",
+   "options": [
+    "placebo",
+    "antidote",
+    "sedative",
+    "dosage"
+   ],
+   "answer": 0,
+   "why": "placebo = دواء وهمي."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the body's defense system?",
+   "options": [
+    "immunity",
+    "heredity",
+    "metabolism",
+    "lesion"
+   ],
+   "answer": 0,
+   "why": "immunity = مناعة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inflammation\" mean?",
+   "options": [
+    "حاد",
+    "متلازمة",
+    "تكهن طبي",
+    "التهاب"
+   ],
+   "answer": 3,
+   "why": "inflammation = التهاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"malnutrition\" mean?",
+   "options": [
+    "سوء تغذية",
+    "حميد",
+    "خبيث",
+    "آفة وجرح نسيجي"
+   ],
+   "answer": 0,
+   "why": "malnutrition = سوء تغذية"
+  },
+  {
+   "type": "fill",
+   "q": "___ makes her tired.",
+   "answers": [
+    "Anemia"
+   ],
+   "why": "الكلمة المناسبة هنا: anemia (أنيميا وفقر دم)"
+  },
+  {
+   "type": "fill",
+   "q": "The nurse inserted a ___.",
+   "answers": [
+    "catheter"
+   ],
+   "why": "الكلمة المناسبة هنا: catheter (قسطرة)"
+  },
+  {
+   "type": "fill",
+   "q": "Malaria is ___ in the region.",
+   "answers": [
+    "endemic"
+   ],
+   "why": "الكلمة المناسبة هنا: endemic (متوطن)"
+  },
+  {
+   "type": "fill",
+   "q": "___ began centuries ago.",
+   "answers": [
+    "Inoculation"
+   ],
+   "why": "الكلمة المناسبة هنا: inoculation (تلقيح)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stimulant\" mean?",
+   "options": [
+    "علم الأمراض",
+    "منبه",
+    "ضغط دم مرتفع",
+    "سببيات المرض"
+   ],
+   "answer": 1,
+   "why": "stimulant = منبه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"glucose\" mean?",
+   "options": [
+    "نقص غذائي",
+    "خرف",
+    "ضغط دم منخفض",
+    "جلوكوز"
+   ],
+   "answer": 3,
+   "why": "glucose = جلوكوز"
+  },
+  {
+   "type": "fill",
+   "q": "___ caused the swelling.",
+   "answers": [
+    "Inflammation"
+   ],
+   "why": "الكلمة المناسبة هنا: inflammation (التهاب)"
+  },
+  {
+   "type": "fill",
+   "q": "___ weakens children.",
+   "answers": [
+    "Malnutrition"
+   ],
+   "why": "الكلمة المناسبة هنا: malnutrition (سوء تغذية)"
+  },
+  {
+   "type": "fill",
+   "q": "___ makes her tired.",
+   "answers": [
+    "Anemia"
+   ],
+   "why": "الكلمة المناسبة هنا: anemia (أنيميا وفقر دم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"inflammation\" mean?",
+   "options": [
+    "التهاب",
+    "نقص غذائي",
+    "ضغط دم منخفض",
+    "خرف"
+   ],
+   "answer": 0,
+   "why": "inflammation = التهاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"malnutrition\" mean?",
+   "options": [
+    "كدمة",
+    "سوء تغذية",
+    "ارتجاج",
+    "صرع"
+   ],
+   "answer": 1,
+   "why": "malnutrition = سوء تغذية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"anemia\" mean?",
+   "options": [
+    "تلطيفي",
+    "سحجة",
+    "أنيميا وفقر دم",
+    "تأهيل"
+   ],
+   "answer": 2,
+   "why": "anemia = أنيميا وفقر دم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"catheter\" mean?",
+   "options": [
+    "قسطرة",
+    "خزعة",
+    "تشريح بعد الوفاة",
+    "هدوء المرض"
+   ],
+   "answer": 0,
+   "why": "catheter = قسطرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"endemic\" mean?",
+   "options": [
+    "متوطن",
+    "نقل دم",
+    "غسيل كلوي",
+    "تخدير"
+   ],
+   "answer": 0,
+   "why": "endemic = متوطن"
+  }
+ ]
+}

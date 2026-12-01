@@ -1,0 +1,530 @@
+{
+ "id": "en-c1-u7-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 7,
+ "unit_title": "Mind and emotions",
+ "order": 2,
+ "title": "Character and personality: ellipsis and substitution",
+ "goal": "Describe character and personality in depth, and avoid repetition with ellipsis and substitution.",
+ "explain_ar": "الدرس ده عن الشخصية والطباع: catharsis, delusion, illusion, conscience, consciousness, ego, psyche, temperament, demeanor, disposition, charisma, humility, arrogance, vanity, dignity, integrity, hypocrisy, sincerity, lethargy, vigor. وفي القواعد: الحذف والإحلال (ellipsis and substitution).",
+ "vocab": [
+  {
+   "w": "catharsis",
+   "ipa": "/kəˈθɑːsɪs/",
+   "pron": "كاثارسِس",
+   "pos": "noun",
+   "ar": "تنفيس عاطفي",
+   "ex": "Writing gave her a sense of catharsis.",
+   "ex_ar": "الكتابة دتها إحساس بالتنفيس.",
+   "use": "catharsis = تفريغ المشاعر المكبوتة فبتحس براحة بعدها.",
+   "ex2": "The long talk was a catharsis.",
+   "ex2_ar": "الكلام الطويل كان تنفيس.",
+   "rel": "release (تفريغ) · relief (راحة)"
+  },
+  {
+   "w": "delusion",
+   "ipa": "/dɪˈluːʒn/",
+   "pron": "ديلوجَن",
+   "pos": "noun",
+   "ar": "وهم وضلال",
+   "ex": "He suffered from delusions of grandeur.",
+   "ex_ar": "كان عنده أوهام العظمة.",
+   "use": "delusion = اعتقاد غلط ثابت حتى لو كل الأدلة ضده.",
+   "ex2": "The delusion finally faded.",
+   "ex2_ar": "الوهم اختفى أخيرًا.",
+   "rel": "illusion (خيال) · misconception (فهم غلط)",
+   "ant": "reality (واقع)"
+  },
+  {
+   "w": "illusion",
+   "ipa": "/ɪˈluːʒn/",
+   "pron": "إيلوجَن",
+   "pos": "noun",
+   "ar": "خداع ووهم",
+   "ex": "The mirror creates an illusion of space.",
+   "ex_ar": "المراية بتعمل خداع بصري للمساحة.",
+   "use": "illusion = إحساس أو صورة مش حقيقية، عكسها reality.",
+   "ex2": "He has no illusions about the job.",
+   "ex2_ar": "مش عنده أوهام عن الوظيفة.",
+   "rel": "mirage (سراب) · deception (خداع)",
+   "ant": "reality (واقع)"
+  },
+  {
+   "w": "conscience",
+   "ipa": "/ˈkɒnʃəns/",
+   "pron": "كونشَنس",
+   "pos": "noun",
+   "ar": "ضمير",
+   "ex": "His conscience would not let him lie.",
+   "ex_ar": "ضميره مش سايبه يكدب.",
+   "use": "conscience = الصوت الداخلي اللي بيميز الصح من الغلط.",
+   "ex2": "A guilty conscience kept her awake.",
+   "ex2_ar": "الضمير المذنب خلّاها صاحية.",
+   "rel": "morals (أخلاق) · scruples (وازع)"
+  },
+  {
+   "w": "consciousness",
+   "ipa": "/ˈkɒnʃəsnəs/",
+   "pron": "كونشَسنِس",
+   "pos": "noun",
+   "ar": "وعي وإدراك",
+   "ex": "He regained consciousness after surgery.",
+   "ex_ar": "رجاله الوعي بعد العملية.",
+   "use": "consciousness = حالة الوعي والإحساس باللي حواليك.",
+   "ex2": "The book explores human consciousness.",
+   "ex2_ar": "الكتاب بيستكشف الوعي البشري.",
+   "rel": "awareness (إدراك) · mind (عقل)",
+   "ant": "unconsciousness (فقدان الوعي)"
+  },
+  {
+   "w": "ego",
+   "ipa": "/ˈiːɡəʊ/",
+   "pron": "إيجو",
+   "pos": "noun",
+   "ar": "الأنا والذات",
+   "ex": "His ego made criticism hard to take.",
+   "ex_ar": "الأنا بتاعته مخلية النقد صعب عليه.",
+   "use": "ego = صورة الشخص عن نفسه وأهميته، وساعات غرور.",
+   "ex2": "She set her ego aside for the team.",
+   "ex2_ar": "حطت الأنا على جنب عشان الفريق.",
+   "rel": "self-esteem (تقدير الذات) · pride (كبرياء)",
+   "ant": "humility (تواضع)"
+  },
+  {
+   "w": "psyche",
+   "ipa": "/ˈsaɪki/",
+   "pron": "سايكي",
+   "pos": "noun",
+   "ar": "النفس البشرية",
+   "ex": "The experience shaped her psyche.",
+   "ex_ar": "التجربة شكّلت نفسها.",
+   "use": "psyche = العقل والنفس بكل ما فيهم من مشاعر وأفكار.",
+   "ex2": "Fear lives deep in the psyche.",
+   "ex2_ar": "الخوف عايش في أعماق النفس.",
+   "rel": "mind (عقل) · soul (روح)"
+  },
+  {
+   "w": "temperament",
+   "ipa": "/ˈtemprəmənt/",
+   "pron": "تمبرامَنت",
+   "pos": "noun",
+   "ar": "طبع ومزاج",
+   "ex": "He has a calm and steady temperament.",
+   "ex_ar": "طبعه هادي ومستقر.",
+   "use": "temperament = الطبع الفطري اللي بيتحكم في ردود أفعالك.",
+   "ex2": "The job needs a patient temperament.",
+   "ex2_ar": "الوظيفة محتاجة طبع صبور.",
+   "rel": "nature (طبع) · character (شخصية)"
+  },
+  {
+   "w": "demeanor",
+   "ipa": "/dɪˈmiːnə/",
+   "pron": "ديمينَر",
+   "pos": "noun",
+   "ar": "سلوك ظاهر",
+   "ex": "Her calm demeanor reassured the team.",
+   "ex_ar": "سلوكها الهادي طمّن الفريق.",
+   "use": "demeanor = طريقة الشخص الخارجية في الكلام والحركة.",
+   "ex2": "His cheerful demeanor is contagious.",
+   "ex2_ar": "هدوءه المرح بيعدّي.",
+   "rel": "behavior (سلوك) · manner (أسلوب)"
+  },
+  {
+   "w": "disposition",
+   "ipa": "/ˌdɪspəˈzɪʃn/",
+   "pron": "ديسبوزيشَن",
+   "pos": "noun",
+   "ar": "ميول وطبع",
+   "ex": "She has a naturally cheerful disposition.",
+   "ex_ar": "عندها ميول مرحة بطبيعتها.",
+   "use": "disposition = الصفات الثابتة في شخصية الإنسان.",
+   "ex2": "His kind disposition made him loved.",
+   "ex2_ar": "طبعه الطيب خلاه محبوب.",
+   "rel": "temperament (طبع) · nature (طبيعة)"
+  },
+  {
+   "w": "charisma",
+   "ipa": "/kəˈrɪzmə/",
+   "pron": "كاريزما",
+   "pos": "noun",
+   "ar": "كاريزما وجاذبية",
+   "ex": "The leader's charisma inspired loyalty.",
+   "ex_ar": "كاريزما القائد ألهمت الولاء.",
+   "use": "charisma = سحر شخصي بيخلي الناس تتبعك وتعجب بيك.",
+   "ex2": "She won the crowd with charisma.",
+   "ex2_ar": "كسبت الجمهور بكاريزماها.",
+   "rel": "charm (سحر) · appeal (جاذبية)"
+  },
+  {
+   "w": "humility",
+   "ipa": "/hjuːˈmɪləti/",
+   "pron": "هيوميليتي",
+   "pos": "noun",
+   "ar": "تواضع",
+   "ex": "Despite fame, he kept his humility.",
+   "ex_ar": "رغم الشهرة، حافظ على تواضعه.",
+   "use": "humility = إنك تشوف نفسك عادي مهما وصلت.",
+   "ex2": "True greatness includes humility.",
+   "ex2_ar": "العظمة الحقيقية فيها تواضع.",
+   "rel": "modesty (حياء) · meekness (وداعة)",
+   "ant": "arrogance (غرور)"
+  },
+  {
+   "w": "arrogance",
+   "ipa": "/ˈærəɡəns/",
+   "pron": "أروجانس",
+   "pos": "noun",
+   "ar": "غرور وتكبر",
+   "ex": "His arrogance alienated his colleagues.",
+   "ex_ar": "غروره نفّر زمايله.",
+   "use": "arrogance = اعتقاد إنك أحسن من الناس وده بيبعدهم عنك.",
+   "ex2": "Arrogance blinded him to advice.",
+   "ex2_ar": "الغرور عمّاه عن النصيحة.",
+   "rel": "pride (كبرياء) · vanity (غرور)",
+   "ant": "humility (تواضع)"
+  },
+  {
+   "w": "vanity",
+   "ipa": "/ˈvænəti/",
+   "pron": "ڤانيتي",
+   "pos": "noun",
+   "ar": "عجرفة وغرور",
+   "ex": "Her vanity made her fish for compliments.",
+   "ex_ar": "غرورها بيخليها تدور على المجاملات.",
+   "use": "vanity = فخر زيادة عن اللزوم بشكلك أو إنجازاتك.",
+   "ex2": "Vanity drove him to the mirror.",
+   "ex2_ar": "الغرور ودّاه للمراية.",
+   "rel": "conceit (غرور) · pride (فخر)",
+   "ant": "modesty (تواضع)"
+  },
+  {
+   "w": "dignity",
+   "ipa": "/ˈdɪɡnəti/",
+   "pron": "ديجنيتي",
+   "pos": "noun",
+   "ar": "كرامة",
+   "ex": "She faced defeat with dignity.",
+   "ex_ar": "واجهت الهزيمة بكرامة.",
+   "use": "dignity = احترام الذات والوقار حتى في الظروف الصعبة.",
+   "ex2": "He kept his dignity under pressure.",
+   "ex2_ar": "حافظ على كرامته تحت الضغط.",
+   "rel": "honor (شرف) · pride (عزة)"
+  },
+  {
+   "w": "integrity",
+   "ipa": "/ɪnˈteɡrəti/",
+   "pron": "إنتيجريتي",
+   "pos": "noun",
+   "ar": "نزاهة واستقامة",
+   "ex": "Her integrity was never in question.",
+   "ex_ar": "نزاهتها مكانتش موضع شك أبدًا.",
+   "use": "integrity = أمانة ومبادئ ثابتة مهما كانت الظروف.",
+   "ex2": "He refused to compromise his integrity.",
+   "ex2_ar": "رفض يساوم على نزاهته.",
+   "rel": "honesty (أمانة) · honor (شرف)",
+   "ant": "corruption (فساد)"
+  },
+  {
+   "w": "hypocrisy",
+   "ipa": "/hɪˈpɒkrəsi/",
+   "pron": "هيبوكريسي",
+   "pos": "noun",
+   "ar": "نفاق",
+   "ex": "Voters tired of political hypocrisy.",
+   "ex_ar": "الناخبين زهقوا من النفاق السياسي.",
+   "use": "hypocrisy = إنك تدّعي فضيلة مش فيك.",
+   "ex2": "The scandal exposed his hypocrisy.",
+   "ex2_ar": "الفضيحة كشفت نفاقه.",
+   "rel": "insincerity (عدم صدق) · pretense (تظاهر)",
+   "ant": "sincerity (إخلاص)"
+  },
+  {
+   "w": "sincerity",
+   "ipa": "/sɪnˈserəti/",
+   "pron": "سينسيريتي",
+   "pos": "noun",
+   "ar": "إخلاص وصدق",
+   "ex": "Her sincerity won everyone's trust.",
+   "ex_ar": "إخلاصها كسب ثقة الكل.",
+   "use": "sincerity = صدق حقيقي في الكلام والمشاعر.",
+   "ex2": "I appreciate your sincerity.",
+   "ex2_ar": "مقدّر إخلاصك.",
+   "rel": "honesty (صدق) · genuineness (أصالة)",
+   "ant": "hypocrisy (نفاق)"
+  },
+  {
+   "w": "lethargy",
+   "ipa": "/ˈleθədʒi/",
+   "pron": "ليثارجي",
+   "pos": "noun",
+   "ar": "خمول وكسل",
+   "ex": "The heat caused a general lethargy.",
+   "ex_ar": "الحر عمل خمول عام.",
+   "use": "lethargy = نقص طاقة وحماس، جسمك وعقلك تقلين.",
+   "ex2": "He shook off his lethargy.",
+   "ex2_ar": "اتخلص من خموله.",
+   "rel": "fatigue (إرهاق) · sluggishness (تبلد)",
+   "ant": "vigor (حيوية)"
+  },
+  {
+   "w": "vigor",
+   "ipa": "/ˈvɪɡə/",
+   "pron": "ڤيجَر",
+   "pos": "noun",
+   "ar": "حيوية ونشاط",
+   "ex": "She tackled the project with vigor.",
+   "ex_ar": "مسكت المشروع بحيوية.",
+   "use": "vigor = طاقة وقوة في الشغل والحياة.",
+   "ex2": "He approaches life with vigor.",
+   "ex2_ar": "بياخد الحياة بحيوية.",
+   "rel": "energy (طاقة) · vitality (حيوية)",
+   "ant": "lethargy (خمول)"
+  }
+ ],
+ "grammar": {
+  "title": "Ellipsis and substitution",
+  "ar": "الحذف والإحلال بيمنعوا التكرار. بنحذف اللي مفهوم: I wanted to apologize, but I couldn't (apologize). وبنحط one/ones مكان الاسم: I like the red one. وdo so مكان الفعل: She promised to call, and she did so. وso/not مكان جملة كاملة: Is he honest? I believe so. / I hope not.",
+  "examples": [
+   [
+    "He wanted to confess, but he couldn't.",
+    "كان عايز يعترف، بس مقدرش."
+   ],
+   [
+    "I prefer the old house to the new one.",
+    "بفضل البيت القديم عن الجديد."
+   ],
+   [
+    "She promised to write, and she did so.",
+    "وعدت تكتب، وكتبت فعلًا."
+   ],
+   [
+    "Will he forgive us? I hope so.",
+    "هيسامحنا؟ يا ريت."
+   ]
+  ],
+  "note": "في الإجابات القصيرة: So do I / Neither do I."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What do you value most in a friend?",
+   "ar": "أكتر حاجة بتقدّرها في الصاحب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Integrity. Someone who never compromises it.",
+   "ar": "النزاهة. حد ميساومش عليها أبدًا."
+  },
+  {
+   "spk": "A",
+   "text": "I value sincerity, and humility too.",
+   "ar": "أنا بقدّر الإخلاص، والتواضع كمان."
+  },
+  {
+   "spk": "B",
+   "text": "So do I. Hypocrisy I cannot stand.",
+   "ar": "وأنا كمان. النفاق مبستحملوش."
+  },
+  {
+   "spk": "A",
+   "text": "Our new manager has real charisma.",
+   "ar": "المدير الجديد عنده كاريزما حقيقية."
+  },
+  {
+   "spk": "B",
+   "text": "He does, and his demeanor calms everyone.",
+   "ar": "صحيح، وسلوكه بيهدي الكل."
+  },
+  {
+   "spk": "A",
+   "text": "Did his ego change after the promotion?",
+   "ar": "الأنا بتاعته اتغيرت بعد الترقية؟"
+  },
+  {
+   "spk": "B",
+   "text": "I hope not. He promised to stay humble.",
+   "ar": "أتمنى لأ. هو وعد إنه يفضل متواضع."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She promised to call, and she did ___.",
+   "options": [
+    "so",
+    "it",
+    "that",
+    "this"
+   ],
+   "answer": 0,
+   "why": "do so مكان الفعل المتكرر."
+  },
+  {
+   "type": "mcq",
+   "q": "I prefer the blue shirt to the green ___.",
+   "options": [
+    "one",
+    "it",
+    "so",
+    "that"
+   ],
+   "answer": 0,
+   "why": "one مكان الاسم المعدود."
+  },
+  {
+   "type": "mcq",
+   "q": "Will he apologize? I hope ___.",
+   "options": [
+    "so",
+    "yes",
+    "it",
+    "do"
+   ],
+   "answer": 0,
+   "why": "I hope so = أتمنى كده."
+  },
+  {
+   "type": "mcq",
+   "q": "Pretending to have virtues you lack is ___.",
+   "options": [
+    "hypocrisy",
+    "integrity",
+    "sincerity",
+    "humility"
+   ],
+   "answer": 0,
+   "why": "hypocrisy = نفاق."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of arrogance is ___.",
+   "options": [
+    "humility",
+    "vanity",
+    "ego",
+    "lethargy"
+   ],
+   "answer": 0,
+   "why": "humility = تواضع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"illusion\" mean?",
+   "options": [
+    "الأنا والذات",
+    "خداع ووهم",
+    "وعي وإدراك",
+    "ضمير"
+   ],
+   "answer": 1,
+   "why": "illusion = خداع ووهم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"disposition\" mean?",
+   "options": [
+    "كاريزما وجاذبية",
+    "تواضع",
+    "غرور وتكبر",
+    "ميول وطبع"
+   ],
+   "answer": 3,
+   "why": "disposition = ميول وطبع"
+  },
+  {
+   "type": "fill",
+   "q": "Writing gave her a sense of ___.",
+   "answers": [
+    "catharsis"
+   ],
+   "why": "الكلمة المناسبة هنا: catharsis (تنفيس عاطفي)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ would not let him lie.",
+   "answers": [
+    "conscience"
+   ],
+   "why": "الكلمة المناسبة هنا: conscience (ضمير)"
+  },
+  {
+   "type": "fill",
+   "q": "He regained ___ after surgery.",
+   "answers": [
+    "consciousness"
+   ],
+   "why": "الكلمة المناسبة هنا: consciousness (وعي وإدراك)"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ made her fish for compliments.",
+   "answers": [
+    "vanity"
+   ],
+   "why": "الكلمة المناسبة هنا: vanity (عجرفة وغرور)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"delusion\" mean?",
+   "options": [
+    "غرور وتكبر",
+    "سلوك ظاهر",
+    "وعي وإدراك",
+    "وهم وضلال"
+   ],
+   "answer": 3,
+   "why": "delusion = وهم وضلال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"psyche\" mean?",
+   "options": [
+    "النفس البشرية",
+    "ميول وطبع",
+    "عجرفة وغرور",
+    "إخلاص وصدق"
+   ],
+   "answer": 0,
+   "why": "psyche = النفس البشرية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"humility\" mean?",
+   "options": [
+    "تواضع",
+    "خداع ووهم",
+    "كرامة",
+    "خمول وكسل"
+   ],
+   "answer": 0,
+   "why": "humility = تواضع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"integrity\" mean?",
+   "options": [
+    "خداع ووهم",
+    "نزاهة واستقامة",
+    "النفس البشرية",
+    "خمول وكسل"
+   ],
+   "answer": 1,
+   "why": "integrity = نزاهة واستقامة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vigor\" mean?",
+   "options": [
+    "خداع ووهم",
+    "حيوية ونشاط",
+    "النفس البشرية",
+    "كاريزما وجاذبية"
+   ],
+   "answer": 1,
+   "why": "vigor = حيوية ونشاط"
+  }
+ ]
+}

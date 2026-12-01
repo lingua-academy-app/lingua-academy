@@ -1,0 +1,523 @@
+{
+ "id": "en-c1-u9-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 9,
+ "unit_title": "Arts and literature",
+ "order": 2,
+ "title": "Visual arts and movements: noun complement clauses",
+ "goal": "Discuss art movements and reputations, and use noun complement clauses with that.",
+ "explain_ar": "الدرس ده عن الفنون البصرية ومدارسها: aesthetic, opus, virtuoso, muse, patron, critique, acclaim, renown, revival, renaissance, avant-garde, baroque, gothic, realism, surrealism, impressionism, expressionism, cubism, abstraction, caricature. وفي القواعد: جمل that المتممة للأسماء.",
+ "vocab": [
+  {
+   "w": "aesthetic",
+   "ipa": "/iːsˈθetɪk/",
+   "pron": "إيسثيتيك",
+   "pos": "adjective",
+   "ar": "جمالي",
+   "ex": "The museum values aesthetic harmony.",
+   "ex_ar": "المتحف بيقدّر الانسجام الجمالي.",
+   "use": "aesthetic = متعلق بالجمال والذوق الفني.",
+   "ex2": "The design has aesthetic appeal.",
+   "ex2_ar": "التصميم ليه جاذبية جمالية.",
+   "rel": "artistic (فني) · visual (بصري)"
+  },
+  {
+   "w": "opus",
+   "ipa": "/ˈəʊpəs/",
+   "pron": "أوپَس",
+   "pos": "noun",
+   "ar": "عمل فني ضخم",
+   "ex": "His final opus took ten years.",
+   "ex_ar": "عمله الأخير خد عشر سنين.",
+   "use": "opus = عمل فني كبير لملحن أو كاتب، ورقمه magnum opus يعني أعظم عمل.",
+   "ex2": "The symphony is his opus.",
+   "ex2_ar": "السيمفونية دي عمله الفني.",
+   "rel": "work (عمل) · composition (تأليف)"
+  },
+  {
+   "w": "virtuoso",
+   "ipa": "/ˌvɜːtʃuˈəʊzəʊ/",
+   "pron": "ڤيرتووزو",
+   "pos": "noun",
+   "ar": "عازف بارع",
+   "ex": "The violinist is a true virtuoso.",
+   "ex_ar": "عازف الكمان ڤيرتووزو حقيقي.",
+   "use": "virtuoso = فنان مهارته استثنائية.",
+   "ex2": "A virtuoso performance stunned the hall.",
+   "ex2_ar": "أداء بارع أبهر القاعة.",
+   "rel": "master (ماستر) · prodigy (عبقري)"
+  },
+  {
+   "w": "muse",
+   "ipa": "/mjuːz/",
+   "pron": "ميوز",
+   "pos": "noun",
+   "ar": "ملهمة إلهام",
+   "ex": "His wife was his muse.",
+   "ex_ar": "مراته كانت ملهمته.",
+   "use": "muse = مصدر إلهام الفنان، وفي الأساطير إلهة الفنون.",
+   "ex2": "Nature became her muse.",
+   "ex2_ar": "الطبيعة بقت ملهمتها.",
+   "rel": "inspiration (إلهام) · spirit (روح)"
+  },
+  {
+   "w": "patron",
+   "ipa": "/ˈpeɪtrən/",
+   "pron": "پاترون",
+   "pos": "noun",
+   "ar": "راعي فني",
+   "ex": "The patron funded the gallery.",
+   "ex_ar": "الراعي موّل الجاليري.",
+   "use": "patron = شخص بيدعم الفن والفنانين بالفلوس.",
+   "ex2": "The Medici were great patrons.",
+   "ex2_ar": "عيلة ميديشي كانوا رعاة عظام.",
+   "rel": "sponsor (راعي) · supporter (داعم)"
+  },
+  {
+   "w": "critique",
+   "ipa": "/krɪˈtiːk/",
+   "pron": "كريتيك",
+   "pos": "noun",
+   "ar": "نقد تحليلي",
+   "ex": "Her critique of the play was fair.",
+   "ex_ar": "نقدها للمسرحية كان عادل.",
+   "use": "critique = تحليل نقدي مفصل لعمل أو فكرة.",
+   "ex2": "He wrote a sharp critique.",
+   "ex2_ar": "كتب نقد لاذع.",
+   "rel": "review (مراجعة) · analysis (تحليل)"
+  },
+  {
+   "w": "acclaim",
+   "ipa": "/əˈkleɪm/",
+   "pron": "أكليم",
+   "pos": "noun",
+   "ar": "إشادة واسعة",
+   "ex": "The exhibition won critical acclaim.",
+   "ex_ar": "المعرض كسب إشادة النقاد.",
+   "use": "acclaim = مدح وثناء عام واسع.",
+   "ex2": "The film earned international acclaim.",
+   "ex2_ar": "الفيلم كسب إشادة دولية.",
+   "rel": "praise (مدح) · applause (تصفيق)",
+   "ant": "criticism (نقد)"
+  },
+  {
+   "w": "renown",
+   "ipa": "/rɪˈnaʊn/",
+   "pron": "ريناون",
+   "pos": "noun",
+   "ar": "شهرة واسعة",
+   "ex": "The painter achieved world renown.",
+   "ex_ar": "الرسام حقق شهرة عالمية.",
+   "use": "renown = شهرة ومكانة محترمة.",
+   "ex2": "A chef of great renown visited.",
+   "ex2_ar": "شيف مشهور جدًا زارنا.",
+   "rel": "fame (شهرة) · prestige (مكانة)",
+   "ant": "obscurity (مغمورية)"
+  },
+  {
+   "w": "revival",
+   "ipa": "/rɪˈvaɪvl/",
+   "pron": "ريڤايڤَل",
+   "pos": "noun",
+   "ar": "إحياء ونهضة",
+   "ex": "The city saw a jazz revival.",
+   "ex_ar": "المدينة شافت إحياء للجاز.",
+   "use": "revival = رجوع اهتمام قوي بحاجة قديمة.",
+   "ex2": "A revival of the play opened.",
+   "ex2_ar": "إحياء المسرحية اتفتح.",
+   "rel": "renewal (تجديد) · renaissance (نهضة)",
+   "ant": "decline (انحدار)"
+  },
+  {
+   "w": "renaissance",
+   "ipa": "/rɪˈneɪsns/",
+   "pron": "رينيسانس",
+   "pos": "noun",
+   "ar": "نهضة",
+   "ex": "The Renaissance transformed art.",
+   "ex_ar": "عصر النهضة غيّر الفن.",
+   "use": "renaissance = فترة ازدهار فني وعلمي، وأشهرها النهضة الأوروبية.",
+   "ex2": "The district enjoyed a cultural renaissance.",
+   "ex2_ar": "الحي عاش نهضة ثقافية.",
+   "rel": "rebirth (ولادة جديدة) · revival (إحياء)"
+  },
+  {
+   "w": "avant-garde",
+   "ipa": "/ˌævɒ̃ˈɡɑːd/",
+   "pron": "أڤان-جارد",
+   "pos": "adjective",
+   "ar": "طليعي تجريبي",
+   "ex": "The gallery shows avant-garde works.",
+   "ex_ar": "الجاليري بيعرض أعمال طليعية.",
+   "use": "avant-garde = فن تجريبي بيكسر التقاليد.",
+   "ex2": "Her style is truly avant-garde.",
+   "ex2_ar": "أسلوبها طليعي فعلًا.",
+   "rel": "experimental (تجريبي) · radical (جذري)",
+   "ant": "traditional (تقليدي)"
+  },
+  {
+   "w": "baroque",
+   "ipa": "/bəˈrɒk/",
+   "pron": "باروك",
+   "pos": "adjective",
+   "ar": "باروكي",
+   "ex": "The church is baroque.",
+   "ex_ar": "الكنيسة باروكية.",
+   "use": "baroque = أسلوب فني أوروبي قديم مليان زخارف ودراما.",
+   "ex2": "Baroque music flourished.",
+   "ex2_ar": "الموسيقى الباروكية ازدهرت.",
+   "rel": "ornate (مزخرف) · elaborate (متقن)"
+  },
+  {
+   "w": "gothic",
+   "ipa": "/ˈɡɒθɪk/",
+   "pron": "جوثيك",
+   "pos": "adjective",
+   "ar": "قوطي",
+   "ex": "The cathedral is gothic.",
+   "ex_ar": "الكاتدرائية قوطية.",
+   "use": "gothic = طراز معماري بأبراج مدببة، وأدب رعب قديم.",
+   "ex2": "Gothic novels feature haunted castles.",
+   "ex2_ar": "الروايات القوطية فيها قلاع مسكونة.",
+   "rel": "medieval (وسيط) · dark (مظلم)"
+  },
+  {
+   "w": "realism",
+   "ipa": "/ˈrɪəlɪzəm/",
+   "pron": "رياليزَم",
+   "pos": "noun",
+   "ar": "واقعية",
+   "ex": "Realism depicts life as it is.",
+   "ex_ar": "الواقعية بتصور الحياة زي ما هي.",
+   "use": "realism = مذهب فني وأدبي بيصور الواقع من غير تجميل.",
+   "ex2": "The novel's realism shocked readers.",
+   "ex2_ar": "واقعية الرواية صدمت القراء.",
+   "rel": "naturalism (طبيعية) · truth (صدق)",
+   "ant": "idealism (مثالية)"
+  },
+  {
+   "w": "surrealism",
+   "ipa": "/səˈrɪəlɪzəm/",
+   "pron": "سورياليزَم",
+   "pos": "noun",
+   "ar": "سريالية",
+   "ex": "Surrealism mixes dreams and reality.",
+   "ex_ar": "السريالية بتمزج الحلم والواقع.",
+   "use": "surrealism = فن بيعرض عالم الأحلام واللاوعي.",
+   "ex2": "Dali defined surrealism.",
+   "ex2_ar": "دالي عرّف السريالية.",
+   "rel": "fantasy (خيال) · dream (حلم)"
+  },
+  {
+   "w": "impressionism",
+   "ipa": "/ɪmˈpreʃənɪzəm/",
+   "pron": "إمپريشَنيزَم",
+   "pos": "noun",
+   "ar": "انطباعية",
+   "ex": "Impressionism captures light.",
+   "ex_ar": "الانطباعية بتلقط الضوء.",
+   "use": "impressionism = مدرسة رسم بتركز على الضوء واللحظة.",
+   "ex2": "Monet led impressionism.",
+   "ex2_ar": "مونيه قاد الانطباعية.",
+   "rel": "movement (حركة) · style (أسلوب)"
+  },
+  {
+   "w": "expressionism",
+   "ipa": "/ɪkˈspreʃənɪzəm/",
+   "pron": "إكسپريشَنيزَم",
+   "pos": "noun",
+   "ar": "تعبيرية",
+   "ex": "Expressionism shows raw emotion.",
+   "ex_ar": "التعبيرية بتظهر المشاعر الخام.",
+   "use": "expressionism = فن بيشوّه الواقع عشان يعبّر عن المشاعر.",
+   "ex2": "The painting is pure expressionism.",
+   "ex2_ar": "اللوحة تعبيرية خالصة.",
+   "rel": "emotion (انفعال) · distortion (تشويه)"
+  },
+  {
+   "w": "cubism",
+   "ipa": "/ˈkjuːbɪzəm/",
+   "pron": "كيوبيزَم",
+   "pos": "noun",
+   "ar": "تكعيبية",
+   "ex": "Cubism breaks forms into shapes.",
+   "ex_ar": "التكعيبية بتكسر الأشكال لهيئات هندسية.",
+   "use": "cubism = مدرسة بيكاسو اللي بتحلل الشكل لهندسة.",
+   "ex2": "Cubism changed modern art.",
+   "ex2_ar": "التكعيبية غيّرت الفن الحديث.",
+   "rel": "abstraction (تجريد) · geometry (هندسة)"
+  },
+  {
+   "w": "abstraction",
+   "ipa": "/æbˈstrækʃn/",
+   "pron": "أبستراكشن",
+   "pos": "noun",
+   "ar": "تجريد",
+   "ex": "Abstraction avoids real objects.",
+   "ex_ar": "التجريد بيتجنب الأشياء الحقيقية.",
+   "use": "abstraction = فن أو فكر بعيد عن الواقع المحسوس.",
+   "ex2": "His later work turned to abstraction.",
+   "ex2_ar": "شغله الأخير اتحوّل للتجريد.",
+   "rel": "concept (مفهوم) · theory (نظرية)"
+  },
+  {
+   "w": "caricature",
+   "ipa": "/ˈkærɪkətʃə/",
+   "pron": "كاريكاتير",
+   "pos": "noun",
+   "ar": "كاريكاتير",
+   "ex": "The caricature mocked the minister.",
+   "ex_ar": "الكاريكاتير سخر من الوزير.",
+   "use": "caricature = رسم بيبالغ في ملامح حد للسخرية.",
+   "ex2": "His caricature went viral.",
+   "ex2_ar": "الكاريكاتير بتاعه انتشر.",
+   "rel": "parody (محاكاة ساخرة) · satire (سخرية)"
+  }
+ ],
+ "grammar": {
+  "title": "Noun complement clauses (the fact that)",
+  "ar": "أسماء كتير بتاخد جملة that بتكمل معناها: the fact that, the claim that, the belief that, the idea that, the news that. The fact that the museum survived amazed us = إن المتحف نجا دي حاجة أدهشتنا. هنا that مش رابط نسبي، دي جملة متممة للاسم.",
+  "examples": [
+   [
+    "The claim that the painting is fake spread fast.",
+    "ادعاء إن اللوحة مزيفة انتشر بسرعة."
+   ],
+   [
+    "The belief that art can change society drives her.",
+    "إيمانها إن الفن ممكن يغير المجتمع بيدفعها."
+   ],
+   [
+    "The news that the opera closed saddened the city.",
+    "خبر إن الأوبرا قفلت حزّن المدينة."
+   ],
+   [
+    "The idea that beauty needs rules is old.",
+    "فكرة إن الجمال محتاج قواعد فكرة قديمة."
+   ]
+  ],
+  "note": "متقولش the fact which؛ الصح the fact that. وthat هنا مش بتتشال زي الجمل النسبية العادية."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The exhibition won wide acclaim.",
+   "ar": "المعرض كسب إشادة واسعة."
+  },
+  {
+   "spk": "B",
+   "text": "The claim that it redefines realism is bold.",
+   "ar": "ادعاء إنه بيعيد تعريف الواقعية جريء."
+  },
+  {
+   "spk": "A",
+   "text": "Her brushwork is virtuoso level.",
+   "ar": "ضربات فرشتها مستوى عبقري."
+  },
+  {
+   "spk": "B",
+   "text": "The influence of surrealism is clear.",
+   "ar": "تأثير السريالية واضح."
+  },
+  {
+   "spk": "A",
+   "text": "Is it avant-garde or just strange?",
+   "ar": "ده فن طليعي ولا مجرد غريب؟"
+  },
+  {
+   "spk": "B",
+   "text": "The fact that it provokes debate proves its value.",
+   "ar": "إنه بيثير الجدل ده بيثبت قيمته."
+  },
+  {
+   "spk": "A",
+   "text": "A famous patron funded the whole show.",
+   "ar": "راعي مشهور موّل المعرض كله."
+  },
+  {
+   "spk": "B",
+   "text": "No wonder it achieved such renown.",
+   "ar": "مش غريب إنه حقق الشهرة دي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The fact ___ the museum survived amazed us.",
+   "options": [
+    "that",
+    "which",
+    "what",
+    "who"
+   ],
+   "answer": 0,
+   "why": "جملة متممة للاسم بتاخد that."
+  },
+  {
+   "type": "mcq",
+   "q": "The claim ___ the painting is fake spread fast.",
+   "options": [
+    "that",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 0,
+   "why": "the claim that = ادعاء إن."
+  },
+  {
+   "type": "mcq",
+   "q": "Widespread public praise is ___.",
+   "options": [
+    "acclaim",
+    "caricature",
+    "abstraction",
+    "opus"
+   ],
+   "answer": 0,
+   "why": "acclaim = إشادة واسعة."
+  },
+  {
+   "type": "mcq",
+   "q": "An exaggerated drawing mocking someone is a ___.",
+   "options": [
+    "caricature",
+    "fresco",
+    "mural",
+    "motif"
+   ],
+   "answer": 0,
+   "why": "caricature = كاريكاتير."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who funds artists is a ___.",
+   "options": [
+    "patron",
+    "muse",
+    "virtuoso",
+    "laureate"
+   ],
+   "answer": 0,
+   "why": "patron = راعي فني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"virtuoso\" mean?",
+   "options": [
+    "نقد تحليلي",
+    "عازف بارع",
+    "راعي فني",
+    "ملهمة إلهام"
+   ],
+   "answer": 1,
+   "why": "virtuoso = عازف بارع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"renaissance\" mean?",
+   "options": [
+    "طليعي تجريبي",
+    "باروكي",
+    "قوطي",
+    "نهضة"
+   ],
+   "answer": 3,
+   "why": "renaissance = نهضة"
+  },
+  {
+   "type": "fill",
+   "q": "The museum values ___ harmony.",
+   "answers": [
+    "aesthetic"
+   ],
+   "why": "الكلمة المناسبة هنا: aesthetic (جمالي)"
+  },
+  {
+   "type": "fill",
+   "q": "His wife was his ___.",
+   "answers": [
+    "muse"
+   ],
+   "why": "الكلمة المناسبة هنا: muse (ملهمة إلهام)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ funded the gallery.",
+   "answers": [
+    "patron"
+   ],
+   "why": "الكلمة المناسبة هنا: patron (راعي فني)"
+  },
+  {
+   "type": "fill",
+   "q": "___ depicts life as it is.",
+   "answers": [
+    "Realism"
+   ],
+   "why": "الكلمة المناسبة هنا: realism (واقعية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"opus\" mean?",
+   "options": [
+    "قوطي",
+    "إحياء ونهضة",
+    "راعي فني",
+    "عمل فني ضخم"
+   ],
+   "answer": 3,
+   "why": "opus = عمل فني ضخم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"acclaim\" mean?",
+   "options": [
+    "إشادة واسعة",
+    "نهضة",
+    "واقعية",
+    "تكعيبية"
+   ],
+   "answer": 0,
+   "why": "acclaim = إشادة واسعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"baroque\" mean?",
+   "options": [
+    "باروكي",
+    "عازف بارع",
+    "سريالية",
+    "تجريد"
+   ],
+   "answer": 0,
+   "why": "baroque = باروكي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"impressionism\" mean?",
+   "options": [
+    "عازف بارع",
+    "انطباعية",
+    "إشادة واسعة",
+    "تجريد"
+   ],
+   "answer": 1,
+   "why": "impressionism = انطباعية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"caricature\" mean?",
+   "options": [
+    "عازف بارع",
+    "كاريكاتير",
+    "إشادة واسعة",
+    "طليعي تجريبي"
+   ],
+   "answer": 1,
+   "why": "caricature = كاريكاتير"
+  }
+ ]
+}

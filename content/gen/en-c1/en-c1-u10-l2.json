@@ -1,0 +1,522 @@
+{
+ "id": "en-c1-u10-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 10,
+ "unit_title": "Health and medicine",
+ "order": 2,
+ "title": "Treatment and care: causative verbs",
+ "goal": "Discuss treatment and care, and use allow, enable, prevent, make and let correctly.",
+ "explain_ar": "الدرس ده عن العلاج والرعاية: rehabilitation, palliative, remission, biopsy, autopsy, anesthesia, transfusion, dialysis, catheter, dosage, placebo, antiviral, antiseptic, analgesic, antidepressant, sedative, stimulant, antidote, sterilization, overdose. وفي القواعد: أفعال السماح والتمكين والمنع.",
+ "vocab": [
+  {
+   "w": "rehabilitation",
+   "ipa": "/ˌriːəbɪlɪˈteɪʃn/",
+   "pron": "ريهابيليتيشن",
+   "pos": "noun",
+   "ar": "تأهيل",
+   "ex": "Rehabilitation followed the surgery.",
+   "ex_ar": "التأهيل جه بعد الجراحة.",
+   "use": "rehabilitation = استعادة القدرات بعد مرض أو إصابة أو إدمان.",
+   "ex2": "The center offers rehabilitation.",
+   "ex2_ar": "المركز بيقدم تأهيل.",
+   "rel": "recovery (تعافي) · therapy (علاج)"
+  },
+  {
+   "w": "palliative",
+   "ipa": "/ˈpæliətɪv/",
+   "pron": "پاليَتيڤ",
+   "pos": "adjective",
+   "ar": "تلطيفي",
+   "ex": "Palliative care eases pain.",
+   "ex_ar": "الرعاية التلطيفية بتخفف الألم.",
+   "use": "palliative = علاج بيهدف لتخفيف الأعراض مش الشفاء.",
+   "ex2": "She chose palliative treatment.",
+   "ex2_ar": "اختارت العلاج التلطيفي.",
+   "rel": "comforting (مريح) · soothing (مهدئ)",
+   "ant": "curative (شافي)"
+  },
+  {
+   "w": "remission",
+   "ipa": "/rɪˈmɪʃn/",
+   "pron": "ريمِشن",
+   "pos": "noun",
+   "ar": "هدوء المرض",
+   "ex": "The cancer is in remission.",
+   "ex_ar": "السرطان في هدوء.",
+   "use": "remission = فترة اختفاء أو ضعف أعراض المرض.",
+   "ex2": "Remission brought hope.",
+   "ex2_ar": "هدوء المرض جاب أمل.",
+   "rel": "recovery (تعافي) · respite (هدنة)",
+   "ant": "relapse (انتكاسة)"
+  },
+  {
+   "w": "biopsy",
+   "ipa": "/ˈbaɪɒpsi/",
+   "pron": "بايوبسي",
+   "pos": "noun",
+   "ar": "خزعة",
+   "ex": "The biopsy confirmed the diagnosis.",
+   "ex_ar": "الخزعة أكدت التشخيص.",
+   "use": "biopsy = أخذ عينة نسيج وفحصها.",
+   "ex2": "The doctor ordered a biopsy.",
+   "ex2_ar": "الدكتور طلب خزعة.",
+   "rel": "sample (عينة) · test (فحص)"
+  },
+  {
+   "w": "autopsy",
+   "ipa": "/ˈɔːtɒpsi/",
+   "pron": "أوتوپسي",
+   "pos": "noun",
+   "ar": "تشريح بعد الوفاة",
+   "ex": "The autopsy revealed the cause.",
+   "ex_ar": "التشريح كشف السبب.",
+   "use": "autopsy = فحص الجثة لمعرفة سبب الوفاة.",
+   "ex2": "An autopsy was performed.",
+   "ex2_ar": "اتعمل تشريح.",
+   "rel": "post-mortem (تشريح) · examination (فحص)"
+  },
+  {
+   "w": "anesthesia",
+   "ipa": "/ˌænəsˈθiːziə/",
+   "pron": "أنيسثيزيا",
+   "pos": "noun",
+   "ar": "تخدير",
+   "ex": "Anesthesia numbed the area.",
+   "ex_ar": "التخدير خدّر المنطقة.",
+   "use": "anesthesia = فقدان الإحساس قبل الجراحة، كلي أو موضعي.",
+   "ex2": "The anesthesia wore off.",
+   "ex2_ar": "مفعول التخدير راح.",
+   "rel": "numbing (تخدير) · sedation (تهدئة)"
+  },
+  {
+   "w": "transfusion",
+   "ipa": "/trænsˈfjuːʒn/",
+   "pron": "ترانسفيوجَن",
+   "pos": "noun",
+   "ar": "نقل دم",
+   "ex": "The patient needed a transfusion.",
+   "ex_ar": "المريض احتاج نقل دم.",
+   "use": "transfusion = نقل دم من متبرع لمريض.",
+   "ex2": "A blood transfusion saved him.",
+   "ex2_ar": "نقل الدم أنقذه.",
+   "rel": "transfer (نقل) · donation (تبرع)"
+  },
+  {
+   "w": "dialysis",
+   "ipa": "/daɪˈæləsɪs/",
+   "pron": "داياليسِس",
+   "pos": "noun",
+   "ar": "غسيل كلوي",
+   "ex": "He undergoes dialysis weekly.",
+   "ex_ar": "بيعمل غسيل كلوي أسبوعيًا.",
+   "use": "dialysis = تنقية الدم بآلة لما الكلى تفشل.",
+   "ex2": "Dialysis keeps her alive.",
+   "ex2_ar": "الغسيل الكلوي بيخليها عايشة.",
+   "rel": "treatment (علاج) · filtration (تنقية)"
+  },
+  {
+   "w": "catheter",
+   "ipa": "/ˈkæθɪtə/",
+   "pron": "كاثيتَر",
+   "pos": "noun",
+   "ar": "قسطرة",
+   "ex": "The nurse inserted a catheter.",
+   "ex_ar": "التمريض ركّب قسطرة.",
+   "use": "catheter = أنبوب رفيع بيدخل الجسم لتصريف أو إدخال سوائل.",
+   "ex2": "The catheter was removed.",
+   "ex2_ar": "القسطرة اتشالت.",
+   "rel": "tube (أنبوب) · line (خط)"
+  },
+  {
+   "w": "dosage",
+   "ipa": "/ˈdəʊsɪdʒ/",
+   "pron": "دوسِج",
+   "pos": "noun",
+   "ar": "جرعة دواء",
+   "ex": "The doctor adjusted the dosage.",
+   "ex_ar": "الدكتور ظبط الجرعة.",
+   "use": "dosage = مقدار الدوا ومواعيده.",
+   "ex2": "Never exceed the dosage.",
+   "ex2_ar": "متزودش الجرعة أبدًا.",
+   "rel": "dose (جرعة) · amount (كمية)"
+  },
+  {
+   "w": "placebo",
+   "ipa": "/pləˈsiːbəʊ/",
+   "pron": "پلاسيبو",
+   "pos": "noun",
+   "ar": "دواء وهمي",
+   "ex": "Half the patients got a placebo.",
+   "ex_ar": "نص المرضى خدوا دواء وهمي.",
+   "use": "placebo = حاجة شكلها دوا بس من غير مادة فعالة، للمقارنة في الأبحاث.",
+   "ex2": "The placebo effect is real.",
+   "ex2_ar": "تأثير الدواء الوهمي حقيقي.",
+   "rel": "dummy (وهمي) · control (ضابط)"
+  },
+  {
+   "w": "antiviral",
+   "ipa": "/ˌæntiˈvaɪrəl/",
+   "pron": "أنتيڤايرَل",
+   "pos": "adjective",
+   "ar": "مضاد للفيروسات",
+   "ex": "Antiviral drugs fight flu.",
+   "ex_ar": "الأدوية المضادة للفيروسات بتحارب الأنفلونزا.",
+   "use": "antiviral = دوا بيهاجم الفيروسات مش البكتيريا.",
+   "ex2": "She took an antiviral.",
+   "ex2_ar": "خدت مضاد فيروسي.",
+   "rel": "medicine (دواء) · drug (عقار)"
+  },
+  {
+   "w": "antiseptic",
+   "ipa": "/ˌæntiˈseptɪk/",
+   "pron": "أنتيسِپتيك",
+   "pos": "noun",
+   "ar": "مطهر",
+   "ex": "Clean the cut with antiseptic.",
+   "ex_ar": "نضّف الجرح بمطهر.",
+   "use": "antiseptic = مادة بتقتل الجراثيم على الجلد.",
+   "ex2": "Apply antiseptic twice daily.",
+   "ex2_ar": "حط المطهر مرتين يوميًا.",
+   "rel": "disinfectant (مطهر) · cleanser (منظف)"
+  },
+  {
+   "w": "analgesic",
+   "ipa": "/ˌænəlˈdʒiːzɪk/",
+   "pron": "أنالجيزيك",
+   "pos": "noun",
+   "ar": "مسكن ألم",
+   "ex": "The analgesic eased his back.",
+   "ex_ar": "المسكن هدّى ضهره.",
+   "use": "analgesic = دوا بيخفف الألم.",
+   "ex2": "She took an analgesic.",
+   "ex2_ar": "خدت مسكن.",
+   "rel": "painkiller (مسكن) · reliever (مهدئ)"
+  },
+  {
+   "w": "antidepressant",
+   "ipa": "/ˌæntidɪˈpresnt/",
+   "pron": "أنتيديپريسَنت",
+   "pos": "noun",
+   "ar": "مضاد اكتئاب",
+   "ex": "The doctor prescribed an antidepressant.",
+   "ex_ar": "الدكتور وصف مضاد اكتئاب.",
+   "use": "antidepressant = دوا بيعالج الاكتئاب والقلق.",
+   "ex2": "Antidepressants need weeks to work.",
+   "ex2_ar": "مضادات الاكتئاب محتاجة أسابيع عشان تشتغل.",
+   "rel": "medication (دواء) · treatment (علاج)"
+  },
+  {
+   "w": "sedative",
+   "ipa": "/ˈsedətɪv/",
+   "pron": "سيدَتيڤ",
+   "pos": "noun",
+   "ar": "مهدئ ومنوم",
+   "ex": "The sedative calmed him.",
+   "ex_ar": "المهدئ هدّاه.",
+   "use": "sedative = دوا بيهدي الأعصاب أو بيساعد على النوم.",
+   "ex2": "She was given a sedative.",
+   "ex2_ar": "ادوها مهدئ.",
+   "rel": "tranquilizer (مهدئ) · calmative (مسكن)",
+   "ant": "stimulant (منبه)"
+  },
+  {
+   "w": "stimulant",
+   "ipa": "/ˈstɪmjələnt/",
+   "pron": "ستيميولَنت",
+   "pos": "noun",
+   "ar": "منبه",
+   "ex": "Caffeine is a mild stimulant.",
+   "ex_ar": "الكافيين منبه خفيف.",
+   "use": "stimulant = مادة بتنشط الجسم والعقل.",
+   "ex2": "He avoids stimulants at night.",
+   "ex2_ar": "بيتجنب المنبهات بالليل.",
+   "rel": "energizer (منشط) · booster (معزز)",
+   "ant": "sedative (مهدئ)"
+  },
+  {
+   "w": "antidote",
+   "ipa": "/ˈæntidəʊt/",
+   "pron": "أنتيدوت",
+   "pos": "noun",
+   "ar": "ترياق",
+   "ex": "The antidote saved the patient.",
+   "ex_ar": "الترياق أنقذ المريض.",
+   "use": "antidote = مادة بتبطل مفعول السم.",
+   "ex2": "They administered the antidote.",
+   "ex2_ar": "ادو الترياق.",
+   "rel": "remedy (علاج) · cure (شفاء)"
+  },
+  {
+   "w": "sterilization",
+   "ipa": "/ˌsterəlaɪˈzeɪʃn/",
+   "pron": "ستيريلايزيشن",
+   "pos": "noun",
+   "ar": "تعقيم",
+   "ex": "Sterilization prevents infection.",
+   "ex_ar": "التعقيم بيمنع العدوى.",
+   "use": "sterilization = قتل كل الجراثيم على الأدوات أو الأسطح.",
+   "ex2": "Sterilization takes twenty minutes.",
+   "ex2_ar": "التعقيم بياخد 20 دقيقة.",
+   "rel": "disinfection (تطهير) · cleaning (تنظيف)"
+  },
+  {
+   "w": "overdose",
+   "ipa": "/ˈəʊvədəʊs/",
+   "pron": "أوڤَردوس",
+   "pos": "noun",
+   "ar": "جرعة زائدة",
+   "ex": "The overdose required emergency care.",
+   "ex_ar": "الجرعة الزائدة احتاجت طوارئ.",
+   "use": "overdose = أخد دوا أكتر من الحد الآمن.",
+   "ex2": "He survived the overdose.",
+   "ex2_ar": "نجا من الجرعة الزائدة.",
+   "rel": "excess (إفراط) · poisoning (تسمم)"
+  }
+ ],
+ "grammar": {
+  "title": "Causative and enabling verbs",
+  "ar": "أفعال بتعبّر عن السماح أو التمكين أو المنع: allow/enable/permit + مفعول + to: The device enables doctors to monitor the heart. prevent/stop + مفعول + from: The vaccine prevents the virus from spreading. make + مفعول + مصدر: The drug made him sleep. let + مفعول + مصدر: The nurse let him walk.",
+  "examples": [
+   [
+    "The machine enables patients to breathe.",
+    "الآلة بتمكّن المرضى من التنفس."
+   ],
+   [
+    "The vaccine prevents the virus from spreading.",
+    "التطعيم بيمنع الفيروس من الانتشار."
+   ],
+   [
+    "The sedative made him sleep.",
+    "المهدئ خلّاه ينام."
+   ],
+   [
+    "The therapist let her move at her own pace.",
+    "المعالج سابها تتحرك على مزاجها."
+   ]
+  ],
+  "note": "متقولش prevent to spread؛ الصح prevent from spreading. ومتقولش enable to breathe من غير مفعول بينهم."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How is the patient responding?",
+   "ar": "المريض بيرد على العلاج إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "He is in remission and starting rehabilitation.",
+   "ar": "هو في هدوء مرض وبدأ تأهيل."
+  },
+  {
+   "spk": "A",
+   "text": "Does the dosage need adjusting?",
+   "ar": "الجرعة محتاجة تتظبط؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. Higher dosage enables faster recovery.",
+   "ar": "أيوه. الجرعة الأعلى بتمكّن التعافي الأسرع."
+  },
+  {
+   "spk": "A",
+   "text": "Should we stop the sedative?",
+   "ar": "نوقف المهدئ؟"
+  },
+  {
+   "spk": "B",
+   "text": "Gradually, to prevent withdrawal from hitting hard.",
+   "ar": "بالتدريج، عشان نمنع أعراض الانسحاب تضرب بقوة."
+  },
+  {
+   "spk": "A",
+   "text": "The biopsy results arrived.",
+   "ar": "نتيجة الخزعة وصلت."
+  },
+  {
+   "spk": "B",
+   "text": "Benign. That lets us avoid surgery.",
+   "ar": "حميد. ده بيخلينا نتجنب الجراحة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The vaccine prevents the virus ___ spreading.",
+   "options": [
+    "from",
+    "to",
+    "for",
+    "of"
+   ],
+   "answer": 0,
+   "why": "prevent + from + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "The machine enables patients ___ breathe.",
+   "options": [
+    "to",
+    "for",
+    "from",
+    "at"
+   ],
+   "answer": 0,
+   "why": "enable + مفعول + to."
+  },
+  {
+   "type": "mcq",
+   "q": "A fake medicine used in trials is a ___.",
+   "options": [
+    "placebo",
+    "antidote",
+    "sedative",
+    "catheter"
+   ],
+   "answer": 0,
+   "why": "placebo = دواء وهمي."
+  },
+  {
+   "type": "mcq",
+   "q": "A period when disease symptoms fade is ___.",
+   "options": [
+    "remission",
+    "overdose",
+    "dosage",
+    "autopsy"
+   ],
+   "answer": 0,
+   "why": "remission = هدوء المرض."
+  },
+  {
+   "type": "mcq",
+   "q": "A substance that counteracts poison is an ___.",
+   "options": [
+    "antidote",
+    "analgesic",
+    "antiseptic",
+    "stimulant"
+   ],
+   "answer": 0,
+   "why": "antidote = ترياق."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"remission\" mean?",
+   "options": [
+    "تخدير",
+    "هدوء المرض",
+    "تشريح بعد الوفاة",
+    "خزعة"
+   ],
+   "answer": 1,
+   "why": "remission = هدوء المرض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dosage\" mean?",
+   "options": [
+    "دواء وهمي",
+    "مضاد للفيروسات",
+    "مطهر",
+    "جرعة دواء"
+   ],
+   "answer": 3,
+   "why": "dosage = جرعة دواء"
+  },
+  {
+   "type": "fill",
+   "q": "___ followed the surgery.",
+   "answers": [
+    "Rehabilitation"
+   ],
+   "why": "الكلمة المناسبة هنا: rehabilitation (تأهيل)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ confirmed the diagnosis.",
+   "answers": [
+    "biopsy"
+   ],
+   "why": "الكلمة المناسبة هنا: biopsy (خزعة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ revealed the cause.",
+   "answers": [
+    "autopsy"
+   ],
+   "why": "الكلمة المناسبة هنا: autopsy (تشريح بعد الوفاة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ eased his back.",
+   "answers": [
+    "analgesic"
+   ],
+   "why": "الكلمة المناسبة هنا: analgesic (مسكن ألم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"palliative\" mean?",
+   "options": [
+    "مطهر",
+    "قسطرة",
+    "تشريح بعد الوفاة",
+    "تلطيفي"
+   ],
+   "answer": 3,
+   "why": "palliative = تلطيفي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"transfusion\" mean?",
+   "options": [
+    "نقل دم",
+    "جرعة دواء",
+    "مسكن ألم",
+    "ترياق"
+   ],
+   "answer": 0,
+   "why": "transfusion = نقل دم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"antiviral\" mean?",
+   "options": [
+    "مضاد للفيروسات",
+    "هدوء المرض",
+    "مضاد اكتئاب",
+    "تعقيم"
+   ],
+   "answer": 0,
+   "why": "antiviral = مضاد للفيروسات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sedative\" mean?",
+   "options": [
+    "هدوء المرض",
+    "مهدئ ومنوم",
+    "نقل دم",
+    "تعقيم"
+   ],
+   "answer": 1,
+   "why": "sedative = مهدئ ومنوم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"overdose\" mean?",
+   "options": [
+    "هدوء المرض",
+    "جرعة زائدة",
+    "نقل دم",
+    "دواء وهمي"
+   ],
+   "answer": 1,
+   "why": "overdose = جرعة زائدة"
+  }
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "id": "en-c1-u7-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 7,
+ "unit_title": "Mind and emotions",
+ "order": 1,
+ "title": "Emotions and moods: fronting for emphasis",
+ "goal": "Talk about deep emotions precisely, and use fronting to emphasize and contrast ideas.",
+ "explain_ar": "الدرس ده عن المشاعر العميقة: euphoria, melancholy, nostalgia, apathy, compassion, contempt, remorse, awe, dread, elation, despair, anguish, agony, bliss, serenity, hysteria, paranoia, obsession, compulsion, trauma. وفي القواعد: التقديم للتأكيد (fronting).",
+ "vocab": [
+  {
+   "w": "euphoria",
+   "ipa": "/juːˈfɔːriə/",
+   "pron": "يوفوريا",
+   "pos": "noun",
+   "ar": "نشوة عارمة",
+   "ex": "The win brought a wave of euphoria.",
+   "ex_ar": "المكسب جاب موجة نشوة عارمة.",
+   "use": "euphoria = سعادة شديدة جدًا ومفاجئة، بتيجي بعد خبر حلو أو نجاح كبير.",
+   "ex2": "Fans celebrated in pure euphoria.",
+   "ex2_ar": "الجمهور احتفل في نشوة خالصة.",
+   "rel": "elation (ابتهاج) · joy (فرح)",
+   "ant": "despair (يأس)"
+  },
+  {
+   "w": "melancholy",
+   "ipa": "/ˈmelənkəli/",
+   "pron": "ميلانكَلي",
+   "pos": "noun",
+   "ar": "كآبة هادية",
+   "ex": "A soft melancholy filled the room.",
+   "ex_ar": "كآبة هادية مليت الأوضة.",
+   "use": "melancholy = حزن هادي ومستمر، ساعات بيكون ليه طعم حلو.",
+   "ex2": "Rainy days bring me melancholy.",
+   "ex2_ar": "الأيام الممطرة بتجيبلي كآبة.",
+   "rel": "sadness (حزن) · gloom (غم)",
+   "ant": "joy (فرح)"
+  },
+  {
+   "w": "nostalgia",
+   "ipa": "/nɒˈstældʒə/",
+   "pron": "نوستالجيا",
+   "pos": "noun",
+   "ar": "حنين للماضي",
+   "ex": "The old song filled her with nostalgia.",
+   "ex_ar": "الأغنية القديمة مليتها حنين.",
+   "use": "nostalgia = اشتياق دافي لزمن فات وذكرياته.",
+   "ex2": "He feels nostalgia for his childhood.",
+   "ex2_ar": "بيحس بحنين لطفولته.",
+   "rel": "longing (اشتياق) · homesickness (حنين للوطن)"
+  },
+  {
+   "w": "apathy",
+   "ipa": "/ˈæpəθi/",
+   "pron": "آبَثي",
+   "pos": "noun",
+   "ar": "لا مبالاة",
+   "ex": "Public apathy worries the reformers.",
+   "ex_ar": "لا مبالاة الناس بتقلق المصلحين.",
+   "use": "apathy = عدم اهتمام خالص، لا حماس ولا رد فعل.",
+   "ex2": "His apathy cost him his job.",
+   "ex2_ar": "لا مبالاته كلّفته شغله.",
+   "rel": "indifference (عدم اكتراث) · boredom (ملل)",
+   "ant": "enthusiasm (حماس)"
+  },
+  {
+   "w": "compassion",
+   "ipa": "/kəmˈpæʃn/",
+   "pron": "كَمپاشَن",
+   "pos": "noun",
+   "ar": "رحمة وتعاطف",
+   "ex": "She cared for the sick with compassion.",
+   "ex_ar": "اهتمت بالمرضى برحمة وتعاطف.",
+   "use": "compassion = حزن لألم غيرك مع رغبة حقيقية في المساعدة.",
+   "ex2": "Compassion drove her to volunteer.",
+   "ex2_ar": "التعاطف خلّاها تتطوع.",
+   "rel": "sympathy (تعاطف) · mercy (رحمة)",
+   "ant": "cruelty (قسوة)"
+  },
+  {
+   "w": "contempt",
+   "ipa": "/kənˈtempt/",
+   "pron": "كَنتِمبت",
+   "pos": "noun",
+   "ar": "احتقار",
+   "ex": "He looked at the liar with contempt.",
+   "ex_ar": "بص للكداب باحتقار.",
+   "use": "contempt = إحساس إن حد أو حاجة مش مستاهلة أي احترام.",
+   "ex2": "She showed contempt for the rules.",
+   "ex2_ar": "أظهرت احتقارها للقواعد.",
+   "rel": "scorn (ازدراء) · disdain (استعلاء)",
+   "ant": "respect (احترام)"
+  },
+  {
+   "w": "remorse",
+   "ipa": "/rɪˈmɔːs/",
+   "pron": "ريمورس",
+   "pos": "noun",
+   "ar": "ندم شديد",
+   "ex": "The thief showed real remorse.",
+   "ex_ar": "الحرامي أظهر ندم حقيقي.",
+   "use": "remorse = ندم عميق على حاجة غلط عملتها.",
+   "ex2": "He felt remorse for lying.",
+   "ex2_ar": "حاسس بندم عشان كدب.",
+   "rel": "regret (ندم) · guilt (شعور بالذنب)"
+  },
+  {
+   "w": "awe",
+   "ipa": "/ɔː/",
+   "pron": "أوو",
+   "pos": "noun",
+   "ar": "رهبة وانبهار",
+   "ex": "The pyramids fill visitors with awe.",
+   "ex_ar": "الأهرامات بتملى الزوار رهبة.",
+   "use": "awe = دهشة قوية مخلوطة باحترام أو خوف خفيف.",
+   "ex2": "They watched the storm in awe.",
+   "ex2_ar": "اتفرجوا على العاصفة في رهبة.",
+   "rel": "wonder (دهشة) · amazement (انبهار)"
+  },
+  {
+   "w": "dread",
+   "ipa": "/dred/",
+   "pron": "دريد",
+   "pos": "noun",
+   "ar": "فزع من القادم",
+   "ex": "She woke with a sense of dread.",
+   "ex_ar": "صحيت بإحساس فزع.",
+   "use": "dread = خوف من حاجة وحشة جاية، قبل ما تحصل.",
+   "ex2": "He felt dread before the results.",
+   "ex2_ar": "حاسس بفزع قبل النتايج.",
+   "rel": "fear (خوف) · apprehension (قلق)",
+   "ant": "anticipation (ترقب)"
+  },
+  {
+   "w": "elation",
+   "ipa": "/ɪˈleɪʃn/",
+   "pron": "إيليشَن",
+   "pos": "noun",
+   "ar": "ابتهاج شديد",
+   "ex": "Her elation was clear to everyone.",
+   "ex_ar": "ابتهاجها كان واضح للكل.",
+   "use": "elation = فرح وفخر شديدين بعد نجاح.",
+   "ex2": "The team's elation lasted for days.",
+   "ex2_ar": "ابتهاج الفريق فضل أيام.",
+   "rel": "euphoria (نشوة) · joy (فرح)",
+   "ant": "dejection (إحباط)"
+  },
+  {
+   "w": "despair",
+   "ipa": "/dɪˈspeə/",
+   "pron": "ديسبير",
+   "pos": "noun",
+   "ar": "يأس كامل",
+   "ex": "He refused to sink into despair.",
+   "ex_ar": "رفض يغرق في اليأس.",
+   "use": "despair = فقدان الأمل خالص.",
+   "ex2": "Her letters were full of despair.",
+   "ex2_ar": "جواباتها كانت مليانة يأس.",
+   "rel": "hopelessness (انعدام الأمل) · misery (بؤس)",
+   "ant": "hope (أمل)"
+  },
+  {
+   "w": "anguish",
+   "ipa": "/ˈæŋɡwɪʃ/",
+   "pron": "أنجويش",
+   "pos": "noun",
+   "ar": "عذاب نفسي",
+   "ex": "The news caused her deep anguish.",
+   "ex_ar": "الخبر سبّبلها عذاب نفسي عميق.",
+   "use": "anguish = ألم نفسي أو جسدي شديد جدًا.",
+   "ex2": "His anguish was clear in his voice.",
+   "ex2_ar": "عذابه كان باين في صوته.",
+   "rel": "agony (ألم شديد) · torment (عذاب)"
+  },
+  {
+   "w": "agony",
+   "ipa": "/ˈæɡəni/",
+   "pron": "أجَني",
+   "pos": "noun",
+   "ar": "ألم شديد",
+   "ex": "He waited in agony for the result.",
+   "ex_ar": "استنى النتيجة في ألم شديد.",
+   "use": "agony = معاناة شديدة جدًا، جسدية أو نفسية.",
+   "ex2": "The wait was agony for her.",
+   "ex2_ar": "الاستنى كان عذاب ليها.",
+   "rel": "anguish (عذاب) · suffering (معاناة)",
+   "ant": "bliss (نعيم)"
+  },
+  {
+   "w": "bliss",
+   "ipa": "/blɪs/",
+   "pron": "بليس",
+   "pos": "noun",
+   "ar": "نعيم",
+   "ex": "A week at the beach was pure bliss.",
+   "ex_ar": "أسبوع على البحر كان نعيم خالص.",
+   "use": "bliss = سعادة مثالية كاملة من غير أي هم.",
+   "ex2": "She smiled in bliss.",
+   "ex2_ar": "ابتسمت في نعيم.",
+   "rel": "joy (فرح) · ecstasy (وجد)",
+   "ant": "misery (بؤس)"
+  },
+  {
+   "w": "serenity",
+   "ipa": "/səˈrenəti/",
+   "pron": "سيرينيتي",
+   "pos": "noun",
+   "ar": "سكينة وهدوء",
+   "ex": "The garden offered complete serenity.",
+   "ex_ar": "الجنينة وفّرت سكينة كاملة.",
+   "use": "serenity = هدوء وسلام داخلي عميق.",
+   "ex2": "He found serenity in prayer.",
+   "ex2_ar": "لقى السكينة في الصلاة.",
+   "rel": "calm (هدوء) · peace (سلام)",
+   "ant": "agitation (اضطراب)"
+  },
+  {
+   "w": "hysteria",
+   "ipa": "/hɪˈstɪəriə/",
+   "pron": "هيستيريا",
+   "pos": "noun",
+   "ar": "هستيريا",
+   "ex": "The crowd broke into hysteria.",
+   "ex_ar": "الجمهور انفجر في هستيريا.",
+   "use": "hysteria = انفعال جماعي أو فردي خارج عن السيطرة.",
+   "ex2": "Rumors fed the public hysteria.",
+   "ex2_ar": "الشائعات غذّت الهستيريا العامة.",
+   "rel": "panic (ذعر) · frenzy (هياج)",
+   "ant": "calm (هدوء)"
+  },
+  {
+   "w": "paranoia",
+   "ipa": "/ˌpærəˈnɔɪə/",
+   "pron": "پارانويا",
+   "pos": "noun",
+   "ar": "جنون الارتياب",
+   "ex": "His paranoia made him suspect everyone.",
+   "ex_ar": "جنون الارتياب خلاه يشك في الكل.",
+   "use": "paranoia = خوف وشك من غير سبب حقيقي إن الناس ضدك.",
+   "ex2": "Fear grew into paranoia.",
+   "ex2_ar": "الخوف تحوّل لبارانويا.",
+   "rel": "distrust (عدم ثقة) · suspicion (شك)"
+  },
+  {
+   "w": "obsession",
+   "ipa": "/əbˈseʃn/",
+   "pron": "أوبسيشن",
+   "pos": "noun",
+   "ar": "هوس",
+   "ex": "Her obsession with order slowed the work.",
+   "ex_ar": "هوسها بالنظام بطّأ الشغل.",
+   "use": "obsession = فكرة مسيطرة عليك ومش عارف تبطّل تفكر فيها.",
+   "ex2": "Fitness became his obsession.",
+   "ex2_ar": "اللياقة بقت هوسه.",
+   "rel": "fixation (تعلق مرضي) · compulsion (إلحاح)"
+  },
+  {
+   "w": "compulsion",
+   "ipa": "/kəmˈpʌlʃn/",
+   "pron": "كَمپَلشَن",
+   "pos": "noun",
+   "ar": "إلحاح قهري",
+   "ex": "He felt a compulsion to check the door again.",
+   "ex_ar": "حاسس بإلحاح يتطمن على الباب تاني.",
+   "use": "compulsion = رغبة قوية صعب تقاومها إنك تعمل حاجة.",
+   "ex2": "The compulsion to win drove him.",
+   "ex2_ar": "إلحاح الكسب كان بيدفعه.",
+   "rel": "urge (دافع) · obsession (هوس)"
+  },
+  {
+   "w": "trauma",
+   "ipa": "/ˈtrɔːmə/",
+   "pron": "تراوما",
+   "pos": "noun",
+   "ar": "صدمة نفسية",
+   "ex": "The accident left lasting trauma.",
+   "ex_ar": "الحادثة سابت صدمة نفسية دائمة.",
+   "use": "trauma = أثر نفسي عميق بعد تجربة مؤلمة.",
+   "ex2": "Therapy helped her face the trauma.",
+   "ex2_ar": "العلاج ساعدها تواجه الصدمة.",
+   "rel": "shock (صدمة) · wound (جرح)"
+  }
+ ],
+ "grammar": {
+  "title": "Fronting for emphasis",
+  "ar": "التقديم يعني نجيب جزء من الجملة الأول عشان نأكد عليه أو نقابله بجزء تاني: His humility I like = تواضعه ده اللي عاجبني. ومع such: Such was his rage that... = كان غضبه لدرجة إن... ومع ظروف المكان والحركة ممكن الفعل ييجي قبل الفاعل: Into the room walked a stranger. لكن مع الضمائر منعكسش: Into the room he walked.",
+  "examples": [
+   [
+    "His dignity he never lost, even in defeat.",
+    "كرامته مفقدهاش أبدًا حتى في الهزيمة."
+   ],
+   [
+    "Such was his fury that no one dared speak.",
+    "كان غضبه لدرجة إن محدش جرؤ يتكلم."
+   ],
+   [
+    "Her sincerity I never doubted; her judgment I often questioned.",
+    "إخلاصها مشككتش فيه أبدًا؛ أما حكمها فشككت فيه كتير."
+   ],
+   [
+    "Into the room walked a man of striking charisma.",
+    "دخل الأوضة راجل كاريزماه لافتة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How did you feel when you heard the news?",
+   "ar": "حسيت بإيه لما سمعت الخبر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Pure euphoria. Such joy I had never felt before.",
+   "ar": "نشوة خالصة. فرح زي ده محسيتوش قبل كده."
+  },
+  {
+   "spk": "A",
+   "text": "And your brother? He seemed calm.",
+   "ar": "وأخوك؟ شكله كان هادي."
+  },
+  {
+   "spk": "B",
+   "text": "His calmness hides a deep nostalgia for the past.",
+   "ar": "هدوءه بيخبي حنين عميق للماضي."
+  },
+  {
+   "spk": "A",
+   "text": "I felt dread before the announcement.",
+   "ar": "أنا حاسيت بفزع قبل الإعلان."
+  },
+  {
+   "spk": "B",
+   "text": "Dread I understand; despair I cannot accept.",
+   "ar": "الفزع فاهمه؛ أما اليأس فمش قادر أتقبله."
+  },
+  {
+   "spk": "A",
+   "text": "Her compassion for everyone amazes me.",
+   "ar": "تعاطفها مع الكل بيدهشني."
+  },
+  {
+   "spk": "B",
+   "text": "Into our dark year came unexpected bliss.",
+   "ar": "جالنا نعيم غير متوقع في سنتنا الصعبة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ was his rage that the room fell silent.",
+   "options": [
+    "Such",
+    "So",
+    "Very",
+    "Too"
+   ],
+   "answer": 0,
+   "why": "Such was + اسم + that للتأكيد."
+  },
+  {
+   "type": "mcq",
+   "q": "Into the room ___ a stranger.",
+   "options": [
+    "walked",
+    "walking",
+    "walks",
+    "walk"
+   ],
+   "answer": 0,
+   "why": "بعد ظرف المكان المقدَّم الفعل قبل الفاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "A feeling of intense happiness after a victory is ___.",
+   "options": [
+    "euphoria",
+    "apathy",
+    "dread",
+    "remorse"
+   ],
+   "answer": 0,
+   "why": "euphoria = نشوة عارمة."
+  },
+  {
+   "type": "mcq",
+   "q": "A longing for the past is called ___.",
+   "options": [
+    "nostalgia",
+    "hysteria",
+    "trauma",
+    "contempt"
+   ],
+   "answer": 0,
+   "why": "nostalgia = حنين للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "Deep regret for something wrong you did is ___.",
+   "options": [
+    "remorse",
+    "awe",
+    "bliss",
+    "elation"
+   ],
+   "answer": 0,
+   "why": "remorse = ندم شديد."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nostalgia\" mean?",
+   "options": [
+    "احتقار",
+    "حنين للماضي",
+    "رحمة وتعاطف",
+    "لا مبالاة"
+   ],
+   "answer": 1,
+   "why": "nostalgia = حنين للماضي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"elation\" mean?",
+   "options": [
+    "يأس كامل",
+    "عذاب نفسي",
+    "ألم شديد",
+    "ابتهاج شديد"
+   ],
+   "answer": 3,
+   "why": "elation = ابتهاج شديد"
+  },
+  {
+   "type": "fill",
+   "q": "The win brought a wave of ___.",
+   "answers": [
+    "euphoria"
+   ],
+   "why": "الكلمة المناسبة هنا: euphoria (نشوة عارمة)"
+  },
+  {
+   "type": "fill",
+   "q": "Public ___ worries the reformers.",
+   "answers": [
+    "apathy"
+   ],
+   "why": "الكلمة المناسبة هنا: apathy (لا مبالاة)"
+  },
+  {
+   "type": "fill",
+   "q": "She cared for the sick with ___.",
+   "answers": [
+    "compassion"
+   ],
+   "why": "الكلمة المناسبة هنا: compassion (رحمة وتعاطف)"
+  },
+  {
+   "type": "fill",
+   "q": "A week at the beach was pure ___.",
+   "answers": [
+    "bliss"
+   ],
+   "why": "الكلمة المناسبة هنا: bliss (نعيم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"melancholy\" mean?",
+   "options": [
+    "ألم شديد",
+    "فزع من القادم",
+    "رحمة وتعاطف",
+    "كآبة هادية"
+   ],
+   "answer": 3,
+   "why": "melancholy = كآبة هادية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"remorse\" mean?",
+   "options": [
+    "ندم شديد",
+    "ابتهاج شديد",
+    "نعيم",
+    "هوس"
+   ],
+   "answer": 0,
+   "why": "remorse = ندم شديد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"anguish\" mean?",
+   "options": [
+    "عذاب نفسي",
+    "حنين للماضي",
+    "سكينة وهدوء",
+    "إلحاح قهري"
+   ],
+   "answer": 0,
+   "why": "anguish = عذاب نفسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hysteria\" mean?",
+   "options": [
+    "حنين للماضي",
+    "هستيريا",
+    "ندم شديد",
+    "إلحاح قهري"
+   ],
+   "answer": 1,
+   "why": "hysteria = هستيريا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trauma\" mean?",
+   "options": [
+    "حنين للماضي",
+    "صدمة نفسية",
+    "ندم شديد",
+    "يأس كامل"
+   ],
+   "answer": 1,
+   "why": "trauma = صدمة نفسية"
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "id": "en-c1-u11-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "unit_title": "Nature and the environment",
+ "order": 3,
+ "title": "Animal life: quantifier plus of which",
+ "goal": "Classify animals and describe habitats, and link clauses with many of which and all of whom.",
+ "explain_ar": "الدرس ده عن حياة الحيوان: herbivore, carnivore, omnivore, scavenger, arachnid, crustacean, mollusk, plankton, larva, pupa, chrysalis, hibernation, camouflage, nocturnal, diurnal, venomous, vulnerable, invasive, indigenous, captivity. وفي القواعد: الكمية + of + which/whom.",
+ "vocab": [
+  {
+   "w": "herbivore",
+   "ipa": "/ˈhɜːbɪvɔː/",
+   "pron": "هيربيڤور",
+   "pos": "noun",
+   "ar": "عاشب",
+   "ex": "The giraffe is a herbivore.",
+   "ex_ar": "الزرافة عاشب.",
+   "use": "herbivore = حيوان بياكل نباتات بس.",
+   "ex2": "Herbivores graze at dawn.",
+   "ex2_ar": "العواشب بترعى الفجر.",
+   "rel": "grazer (راعي) · plant-eater (آكل نبات)",
+   "ant": "carnivore (لاحم)"
+  },
+  {
+   "w": "carnivore",
+   "ipa": "/ˈkɑːnɪvɔː/",
+   "pron": "كارنيڤور",
+   "pos": "noun",
+   "ar": "لاحم",
+   "ex": "The lion is a carnivore.",
+   "ex_ar": "الأسد لاحم.",
+   "use": "carnivore = حيوان بياكل لحوم.",
+   "ex2": "Carnivores hunt at night.",
+   "ex2_ar": "اللواحم بتصطاد بالليل.",
+   "rel": "predator (مفترس) · hunter (صياد)",
+   "ant": "herbivore (عاشب)"
+  },
+  {
+   "w": "omnivore",
+   "ipa": "/ˈɒmnɪvɔː/",
+   "pron": "أومنيڤور",
+   "pos": "noun",
+   "ar": "قارت",
+   "ex": "The bear is an omnivore.",
+   "ex_ar": "الدب قارت.",
+   "use": "omnivore = حيوان بياكل نبات ولحم.",
+   "ex2": "Humans are omnivores.",
+   "ex2_ar": "البشر قارتون.",
+   "rel": "generalist (عامي الغذاء)"
+  },
+  {
+   "w": "scavenger",
+   "ipa": "/ˈskævɪndʒə/",
+   "pron": "سكاڤينجَر",
+   "pos": "noun",
+   "ar": "آكل جيف",
+   "ex": "The vulture is a scavenger.",
+   "ex_ar": "النسر آكل جيف.",
+   "use": "scavenger = حيوان بياكل بقايا الحيوانات الميتة.",
+   "ex2": "Scavengers clean the savanna.",
+   "ex2_ar": "آكلات الجيف بتنضف الساڤانا.",
+   "rel": "vulture (نسر) · feeder (آكل)"
+  },
+  {
+   "w": "arachnid",
+   "ipa": "/əˈræknɪd/",
+   "pron": "أراكنيد",
+   "pos": "noun",
+   "ar": "عنكبوتي",
+   "ex": "A spider is an arachnid.",
+   "ex_ar": "العنكبوت عنكبوتي.",
+   "use": "arachnid = مفصليات تمان أرجل زي العناكب والعقارب.",
+   "ex2": "The scorpion is an arachnid.",
+   "ex2_ar": "العقرب عنكبوتي.",
+   "rel": "spider (عنكبوت) · arthropod (مفصلي)"
+  },
+  {
+   "w": "crustacean",
+   "ipa": "/krʌˈsteɪʃn/",
+   "pron": "كرَستيشَن",
+   "pos": "noun",
+   "ar": "قشري",
+   "ex": "The crab is a crustacean.",
+   "ex_ar": "السلطعون قشري.",
+   "use": "crustacean = حيوان مائي بقشرة صلبة زي الجمبري والسلطعون.",
+   "ex2": "Crustaceans live near the reef.",
+   "ex2_ar": "القشريات عايشة جنب الشعاب.",
+   "rel": "shellfish (محار) · arthropod (مفصلي)"
+  },
+  {
+   "w": "mollusk",
+   "ipa": "/ˈmɒləsk/",
+   "pron": "مولَسك",
+   "pos": "noun",
+   "ar": "رخوي",
+   "ex": "The snail is a mollusk.",
+   "ex_ar": "الحلزون رخوي.",
+   "use": "mollusk = حيوان رخو غالبًا بصدفة زي الحلزون والمحار.",
+   "ex2": "Pearls form inside mollusks.",
+   "ex2_ar": "اللؤلؤ بيتكوّن جوا الرخويات.",
+   "rel": "snail (حلزون) · shellfish (محار)"
+  },
+  {
+   "w": "plankton",
+   "ipa": "/ˈplæŋktən/",
+   "pron": "پلانكتون",
+   "pos": "noun",
+   "ar": "عوالق",
+   "ex": "Whales filter plankton.",
+   "ex_ar": "الحيتان بتفلتر العوالق.",
+   "use": "plankton = كائنات دقيقة عايمة في المية وأساس السلسلة الغذائية.",
+   "ex2": "Plankton feeds the ocean.",
+   "ex2_ar": "العوالق بتاكل المحيط.",
+   "rel": "organism (كائن) · microorganism (دقيقة)"
+  },
+  {
+   "w": "larva",
+   "ipa": "/ˈlɑːvə/",
+   "pron": "لارڤا",
+   "pos": "noun",
+   "ar": "يرقة",
+   "ex": "The larva eats constantly.",
+   "ex_ar": "اليرقة بتاكل طول الوقت.",
+   "use": "larva = طور صغير الحشرة قبل التحول.",
+   "ex2": "The larva becomes a pupa.",
+   "ex2_ar": "اليرقة بتتحول لخادرة.",
+   "rel": "caterpillar (دودة) · grub (يرقة)"
+  },
+  {
+   "w": "pupa",
+   "ipa": "/ˈpjuːpə/",
+   "pron": "پيوپا",
+   "pos": "noun",
+   "ar": "خادرة",
+   "ex": "The pupa hangs from the branch.",
+   "ex_ar": "الخادرة معلقة على الغصن.",
+   "use": "pupa = طور السكون بين اليرقة والحشرة الكاملة.",
+   "ex2": "Inside the pupa, wings form.",
+   "ex2_ar": "جوا الخادرة، الأجنحة بتتكوّن.",
+   "rel": "chrysalis (شرنقة) · cocoon (شرنقة)"
+  },
+  {
+   "w": "chrysalis",
+   "ipa": "/ˈkrɪsəlɪs/",
+   "pron": "كريسالِس",
+   "pos": "noun",
+   "ar": "شرنقة الفراشة",
+   "ex": "The chrysalis is turning transparent.",
+   "ex_ar": "الشرنقة بتتحول لشفافة.",
+   "use": "chrysalis = الغلاف الصلب اللي بيحمي الفراشة وهي بتتحول.",
+   "ex2": "A butterfly left the chrysalis.",
+   "ex2_ar": "فراشة طلعت من الشرنقة.",
+   "rel": "pupa (خادرة) · cocoon (شرنقة)"
+  },
+  {
+   "w": "hibernation",
+   "ipa": "/ˌhaɪbəˈneɪʃn/",
+   "pron": "هايبيرنيشن",
+   "pos": "noun",
+   "ar": "سبات شتوي",
+   "ex": "Bears enter hibernation.",
+   "ex_ar": "الدببة بتدخل سبات شتوي.",
+   "use": "hibernation = نوم عميق طويل في الشتا لتوفير الطاقة.",
+   "ex2": "Hibernation lasts months.",
+   "ex2_ar": "السبات بيستمر شهور.",
+   "rel": "sleep (نوم) · dormancy (خمول)"
+  },
+  {
+   "w": "camouflage",
+   "ipa": "/ˈkæməflɑːʒ/",
+   "pron": "كاموفلاج",
+   "pos": "noun",
+   "ar": "تمويه",
+   "ex": "The chameleon's camouflage is perfect.",
+   "ex_ar": "تمويه الحرباء مثالي.",
+   "use": "camouflage = تخفي بالألوان والأشكال عشان تندمج مع البيئة.",
+   "ex2": "Soldiers use camouflage.",
+   "ex2_ar": "الجنود بتستخدم التمويه.",
+   "rel": "disguise (تنكر) · concealment (إخفاء)"
+  },
+  {
+   "w": "nocturnal",
+   "ipa": "/nɒkˈtɜːnl/",
+   "pron": "نوكتيرنَل",
+   "pos": "adjective",
+   "ar": "ليلي",
+   "ex": "Owls are nocturnal.",
+   "ex_ar": "البوم ليلي.",
+   "use": "nocturnal = نشط بالليل ونايم النهار.",
+   "ex2": "Nocturnal animals avoid the heat.",
+   "ex2_ar": "الحيوانات الليلية بتتجنب الحر.",
+   "rel": "night-active (ليلي)",
+   "ant": "diurnal (نهاري)"
+  },
+  {
+   "w": "diurnal",
+   "ipa": "/daɪˈɜːnl/",
+   "pron": "داييرنَل",
+   "pos": "adjective",
+   "ar": "نهاري",
+   "ex": "Most lizards are diurnal.",
+   "ex_ar": "معظم السحالي نهارية.",
+   "use": "diurnal = نشط في النهار، عكس nocturnal.",
+   "ex2": "Diurnal birds sing at dawn.",
+   "ex2_ar": "الطيور النهارية بتغني الفجر.",
+   "rel": "day-active (نهاري)",
+   "ant": "nocturnal (ليلي)"
+  },
+  {
+   "w": "venomous",
+   "ipa": "/ˈvenəməs/",
+   "pron": "ڤينومَس",
+   "pos": "adjective",
+   "ar": "سام",
+   "ex": "The snake is venomous.",
+   "ex_ar": "الثعبان سام.",
+   "use": "venomous = بيحقن سم بالعض أو اللسع، ومش معناها poisonous اللي بتتاكل.",
+   "ex2": "A venomous bite needs an antidote.",
+   "ex2_ar": "لدغة سامة محتاجة ترياق.",
+   "rel": "poisonous (سام) · toxic (سام)"
+  },
+  {
+   "w": "vulnerable",
+   "ipa": "/ˈvʌlnərəbl/",
+   "pron": "ڤَлнَرابل",
+   "pos": "adjective",
+   "ar": "مهدد وضعيف",
+   "ex": "The species is vulnerable.",
+   "ex_ar": "النوع مهدد.",
+   "use": "vulnerable = معرض للخطر أو الأذى بسهولة.",
+   "ex2": "Vulnerable habitats need protection.",
+   "ex2_ar": "المواطن المهددة محتاجة حماية.",
+   "rel": "at risk (مهدد) · exposed (معرض)",
+   "ant": "protected (محمي)"
+  },
+  {
+   "w": "invasive",
+   "ipa": "/ɪnˈveɪsɪv/",
+   "pron": "إنڤيسيڤ",
+   "pos": "adjective",
+   "ar": "غازي بيئي",
+   "ex": "The plant is invasive.",
+   "ex_ar": "النبات غازي.",
+   "use": "invasive = نوع دخيل بينتشر بسرعة ويضر البيئة المحلية.",
+   "ex2": "Invasive algae clogged the lagoon.",
+   "ex2_ar": "الطحالب الغازية سدّت البحيرة.",
+   "rel": "aggressive (عدواني) · spreading (منتشر)",
+   "ant": "native (محلي)"
+  },
+  {
+   "w": "indigenous",
+   "ipa": "/ɪnˈdɪdʒənəs/",
+   "pron": "إنديجينَس",
+   "pos": "adjective",
+   "ar": "محلي أصيل",
+   "ex": "The cedar is indigenous to Lebanon.",
+   "ex_ar": "الأرز محلي أصيل في لبنان.",
+   "use": "indigenous = أصلي في المكان مش مستورد.",
+   "ex2": "Indigenous species need care.",
+   "ex2_ar": "الأنواع المحلية محتاجة رعاية.",
+   "rel": "native (محلي) · original (أصلي)",
+   "ant": "invasive (غازي)"
+  },
+  {
+   "w": "captivity",
+   "ipa": "/kæpˈtɪvəti/",
+   "pron": "كاپتيڤيتي",
+   "pos": "noun",
+   "ar": "أسر",
+   "ex": "The eagle was born in captivity.",
+   "ex_ar": "النسر اتولد في الأسر.",
+   "use": "captivity = حبس الحيوان في حديقة أو قفص بدل البرية.",
+   "ex2": "Breeding in captivity saved the species.",
+   "ex2_ar": "التكاثر في الأسر أنقذ النوع.",
+   "rel": "confinement (حبس) · cage (قفص)",
+   "ant": "freedom (حرية)"
+  }
+ ],
+ "grammar": {
+  "title": "Quantifier + of + which/whom",
+  "ar": "في الكتابة الرسمية بنربط جملتين بكمية + of + which/whom: The park hosts fifty species, many of which are endangered = الحديقة فيها خمسين نوع، كتير منهم مهدد. The researchers, some of whom are locals, agree. The snakes, none of which are venomous, are harmless.",
+  "examples": [
+   [
+    "The forest has rare birds, several of which are nocturnal.",
+    "الغابة فيها طيور نادرة، كتير منها ليلي."
+   ],
+   [
+    "The lakes, most of which are shallow, freeze in winter.",
+    "البحيرات، معظمها ضحل، بتتجمد في الشتا."
+   ],
+   [
+    "The guides, all of whom are locals, know the trails.",
+    "المرشدين، كلهم محليين، عارفين الممرات."
+   ],
+   [
+    "The insects, few of which survive winter, return in spring.",
+    "الحشرات، القليل منها بيعيش للربيع، بترجع تاني."
+   ]
+  ],
+  "note": "متقولش many of them في نفس الجملة مع which؛ يا many of which يا جملة منفصلة بـ many of them."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What lives in this reserve?",
+   "ar": "إيه اللي عايش في المحمية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Fifty species, many of which are vulnerable.",
+   "ar": "خمسين نوع، كتير منهم مهدد."
+  },
+  {
+   "spk": "A",
+   "text": "Are the snakes venomous?",
+   "ar": "الثعابين سامة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The snakes, none of which are venomous, are harmless.",
+   "ar": "الثعابين، ولا واحد فيها سام، مش خطرة."
+  },
+  {
+   "spk": "A",
+   "text": "Why do the owls hunt at night?",
+   "ar": "ليه البوم بيصطاد بالليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "They are nocturnal, unlike the diurnal hawks.",
+   "ar": "لأنهم ليليين، عكس الصقور النهارية."
+  },
+  {
+   "spk": "A",
+   "text": "The invasive algae worries me.",
+   "ar": "الطحالب الغازية مقلقاني."
+  },
+  {
+   "spk": "B",
+   "text": "It threatens the indigenous mollusks.",
+   "ar": "بتهدد الرخويات المحلية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The park has fifty species, many ___ which are vulnerable.",
+   "options": [
+    "of",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "why": "many of which = كتير منها."
+  },
+  {
+   "type": "mcq",
+   "q": "The guides, all of ___ are locals, know the trails.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "them"
+   ],
+   "answer": 0,
+   "why": "all of whom للعاقل."
+  },
+  {
+   "type": "mcq",
+   "q": "An animal that eats only plants is a ___.",
+   "options": [
+    "herbivore",
+    "carnivore",
+    "omnivore",
+    "scavenger"
+   ],
+   "answer": 0,
+   "why": "herbivore = عاشب."
+  },
+  {
+   "type": "mcq",
+   "q": "Active at night means ___.",
+   "options": [
+    "nocturnal",
+    "diurnal",
+    "venomous",
+    "indigenous"
+   ],
+   "answer": 0,
+   "why": "nocturnal = ليلي."
+  },
+  {
+   "type": "mcq",
+   "q": "A non-native species that spreads and harms is ___.",
+   "options": [
+    "invasive",
+    "vulnerable",
+    "indigenous",
+    "nocturnal"
+   ],
+   "answer": 0,
+   "why": "invasive = غازي بيئي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"omnivore\" mean?",
+   "options": [
+    "قشري",
+    "قارت",
+    "عنكبوتي",
+    "آكل جيف"
+   ],
+   "answer": 1,
+   "why": "omnivore = قارت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pupa\" mean?",
+   "options": [
+    "شرنقة الفراشة",
+    "سبات شتوي",
+    "تمويه",
+    "خادرة"
+   ],
+   "answer": 3,
+   "why": "pupa = خادرة"
+  },
+  {
+   "type": "fill",
+   "q": "The giraffe is a ___.",
+   "answers": [
+    "herbivore"
+   ],
+   "why": "الكلمة المناسبة هنا: herbivore (عاشب)"
+  },
+  {
+   "type": "fill",
+   "q": "The vulture is a ___.",
+   "answers": [
+    "scavenger"
+   ],
+   "why": "الكلمة المناسبة هنا: scavenger (آكل جيف)"
+  },
+  {
+   "type": "fill",
+   "q": "A spider is an ___.",
+   "answers": [
+    "arachnid"
+   ],
+   "why": "الكلمة المناسبة هنا: arachnid (عنكبوتي)"
+  },
+  {
+   "type": "fill",
+   "q": "Owls are ___.",
+   "answers": [
+    "nocturnal"
+   ],
+   "why": "الكلمة المناسبة هنا: nocturnal (ليلي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"carnivore\" mean?",
+   "options": [
+    "تمويه",
+    "يرقة",
+    "عنكبوتي",
+    "لاحم"
+   ],
+   "answer": 3,
+   "why": "carnivore = لاحم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mollusk\" mean?",
+   "options": [
+    "رخوي",
+    "خادرة",
+    "ليلي",
+    "غازي بيئي"
+   ],
+   "answer": 0,
+   "why": "mollusk = رخوي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hibernation\" mean?",
+   "options": [
+    "سبات شتوي",
+    "قارت",
+    "نهاري",
+    "محلي أصيل"
+   ],
+   "answer": 0,
+   "why": "hibernation = سبات شتوي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"venomous\" mean?",
+   "options": [
+    "قارت",
+    "سام",
+    "رخوي",
+    "محلي أصيل"
+   ],
+   "answer": 1,
+   "why": "venomous = سام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"captivity\" mean?",
+   "options": [
+    "قارت",
+    "أسر",
+    "رخوي",
+    "شرنقة الفراشة"
+   ],
+   "answer": 1,
+   "why": "captivity = أسر"
+  }
+ ]
+}

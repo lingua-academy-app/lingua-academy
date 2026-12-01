@@ -1,0 +1,520 @@
+{
+ "id": "en-c1-u10-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 10,
+ "unit_title": "Health and medicine",
+ "order": 3,
+ "title": "Genes and immunity: tricky plurals",
+ "goal": "Discuss genetics and immunity, and handle tricky scientific plurals like data, criteria and phenomena.",
+ "explain_ar": "الدرس ده عن الوراثة والمناعة: immunity, antibody, antigen, immunization, inoculation, prophylaxis, outbreak, mutation, variant, strain, genome, chromosome, heredity, congenital, hereditary, metabolism, hormone, insulin, glucose, neural. وفي القواعد: الجموع العلمية الصعبة زي data وcriteria وphenomena.",
+ "vocab": [
+  {
+   "w": "immunity",
+   "ipa": "/ɪˈmjuːnəti/",
+   "pron": "إيميونيتي",
+   "pos": "noun",
+   "ar": "مناعة",
+   "ex": "Vaccination builds immunity.",
+   "ex_ar": "التطعيم بيبني مناعة.",
+   "use": "immunity = قدرة الجسم على مقاومة مرض معين.",
+   "ex2": "Herd immunity protects everyone.",
+   "ex2_ar": "مناعة القطيع بتحمي الكل.",
+   "rel": "resistance (مقاومة) · protection (حماية)",
+   "ant": "susceptibility (قابلية)"
+  },
+  {
+   "w": "antibody",
+   "ipa": "/ˈæntibɒdi/",
+   "pron": "أنتيبودي",
+   "pos": "noun",
+   "ar": "جسم مضاد",
+   "ex": "The test detected antibodies.",
+   "ex_ar": "التحليل كشف أجسام مضادة.",
+   "use": "antibody = بروتين الجسم بيصنعه لمهاجمة ميكروب معين.",
+   "ex2": "Antibodies fought the virus.",
+   "ex2_ar": "الأجسام المضادة حاربت الفيروس.",
+   "rel": "protein (بروتين) · defense (دفاع)"
+  },
+  {
+   "w": "antigen",
+   "ipa": "/ˈæntɪdʒən/",
+   "pron": "أنتيجَن",
+   "pos": "noun",
+   "ar": "مستضد",
+   "ex": "The antigen triggered a response.",
+   "ex_ar": "المستضد استفز استجابة.",
+   "use": "antigen = مادة غريبة بتخلي المناعة تهاجم.",
+   "ex2": "The vaccine contains a weakened antigen.",
+   "ex2_ar": "التطعيم فيه مستضد مُضعَّف.",
+   "rel": "pathogen (ممرض) · trigger (محفز)"
+  },
+  {
+   "w": "immunization",
+   "ipa": "/ˌɪmjənaɪˈzeɪʃn/",
+   "pron": "إيميونايزيشن",
+   "pos": "noun",
+   "ar": "تحصين",
+   "ex": "Immunization eradicated smallpox.",
+   "ex_ar": "التحصين قضى على الجدري.",
+   "use": "immunization = عملية جعل الشخص محصن ضد مرض.",
+   "ex2": "Free immunization saves lives.",
+   "ex2_ar": "التحصين المجاني بينقذ أرواح.",
+   "rel": "vaccination (تطعيم) · protection (حماية)"
+  },
+  {
+   "w": "inoculation",
+   "ipa": "/ɪˌnɒkjəˈleɪʃn/",
+   "pron": "إينوكيوليشن",
+   "pos": "noun",
+   "ar": "تلقيح",
+   "ex": "Inoculation began centuries ago.",
+   "ex_ar": "التلقيح بدأ من قرون.",
+   "use": "inoculation = حقن مادة عشان تحمي من مرض، نفس فكرة التطعيم.",
+   "ex2": "The inoculation was painless.",
+   "ex2_ar": "التلقيح مكانش مؤلم.",
+   "rel": "vaccination (تطعيم) · injection (حقنة)"
+  },
+  {
+   "w": "prophylaxis",
+   "ipa": "/ˌprɒfɪˈlæksɪs/",
+   "pron": "پروفيلاكسِس",
+   "pos": "noun",
+   "ar": "وقاية طبية",
+   "ex": "Prophylaxis prevents infection.",
+   "ex_ar": "الوقاية بتمنع العدوى.",
+   "use": "prophylaxis = إجراءات وقائية قبل المرض.",
+   "ex2": "Travelers take malaria prophylaxis.",
+   "ex2_ar": "المسافرين بياخدوا وقاية الملاريا.",
+   "rel": "prevention (وقاية) · precaution (احتياط)"
+  },
+  {
+   "w": "outbreak",
+   "ipa": "/ˈaʊtbreɪk/",
+   "pron": "أوتبريك",
+   "pos": "noun",
+   "ar": "تفشي",
+   "ex": "The outbreak started in a market.",
+   "ex_ar": "التفشي بدأ في سوق.",
+   "use": "outbreak = ظهور مفاجئ لحالات مرض في مكان.",
+   "ex2": "The outbreak was contained.",
+   "ex2_ar": "التفشي اتاحتوى.",
+   "rel": "epidemic (وباء) · surge (موجة)"
+  },
+  {
+   "w": "mutation",
+   "ipa": "/mjuːˈteɪʃn/",
+   "pron": "ميوتيشن",
+   "pos": "noun",
+   "ar": "طفرة",
+   "ex": "A mutation changed the virus.",
+   "ex_ar": "طفرة غيّرت الفيروس.",
+   "use": "mutation = تغيير في المادة الوراثية.",
+   "ex2": "Some mutations are harmless.",
+   "ex2_ar": "بعض الطفرات مش ضارة.",
+   "rel": "change (تغيير) · alteration (تعديل)"
+  },
+  {
+   "w": "variant",
+   "ipa": "/ˈveəriənt/",
+   "pron": "ڤاريَنت",
+   "pos": "noun",
+   "ar": "متحور",
+   "ex": "The new variant spreads faster.",
+   "ex_ar": "المتحور الجديد بينتشر أسرع.",
+   "use": "variant = نسخة مختلفة شوية من فيروس أو حاجة.",
+   "ex2": "A variant appeared in winter.",
+   "ex2_ar": "متحور ظهر في الشتا.",
+   "rel": "version (نسخة) · strain (سلالة)"
+  },
+  {
+   "w": "strain",
+   "ipa": "/streɪn/",
+   "pron": "سترين",
+   "pos": "noun",
+   "ar": "سلالة",
+   "ex": "This strain resists antibiotics.",
+   "ex_ar": "السلالة دي بتقاوم المضادات.",
+   "use": "strain = نوع فرعي من ميكروب أو فيروس.",
+   "ex2": "A mild strain circulated.",
+   "ex2_ar": "سلالة خفيفة انتشرت.",
+   "rel": "variant (متحور) · type (نوع)"
+  },
+  {
+   "w": "genome",
+   "ipa": "/ˈdʒiːnəʊm/",
+   "pron": "جينوم",
+   "pos": "noun",
+   "ar": "جينوم",
+   "ex": "Scientists mapped the genome.",
+   "ex_ar": "العلماء رسموا خريطة الجينوم.",
+   "use": "genome = كل المادة الوراثية لكائن.",
+   "ex2": "The human genome is vast.",
+   "ex2_ar": "الجينوم البشري ضخم.",
+   "rel": "DNA (حمض نووي) · genes (جينات)"
+  },
+  {
+   "w": "chromosome",
+   "ipa": "/ˈkrəʊməsəʊm/",
+   "pron": "كروموسوم",
+   "pos": "noun",
+   "ar": "كروموسوم",
+   "ex": "Humans have 46 chromosomes.",
+   "ex_ar": "البشر عندهم 46 كروموسوم.",
+   "use": "chromosome = حزمة DNA بتحمل الجينات.",
+   "ex2": "The chromosome carries the gene.",
+   "ex2_ar": "الكروموسوم بيشيل الجين.",
+   "rel": "DNA (حمض نووي) · genome (جينوم)"
+  },
+  {
+   "w": "heredity",
+   "ipa": "/həˈredəti/",
+   "pron": "هيريديتي",
+   "pos": "noun",
+   "ar": "وراثة",
+   "ex": "Heredity shapes eye color.",
+   "ex_ar": "الوراثة بتحدد لون العين.",
+   "use": "heredity = انتقال الصفات من الأهل للأولاد.",
+   "ex2": "Disease can pass by heredity.",
+   "ex2_ar": "المرض ممكن ينتقل بالوراثة.",
+   "rel": "inheritance (ميراث) · genetics (وراثيات)"
+  },
+  {
+   "w": "congenital",
+   "ipa": "/kənˈdʒenɪtl/",
+   "pron": "كونجينيتَل",
+   "pos": "adjective",
+   "ar": "خلقي",
+   "ex": "The defect is congenital.",
+   "ex_ar": "العيب خلقي.",
+   "use": "congenital = موجود من الولادة مش مكتسب.",
+   "ex2": "A congenital heart condition was found.",
+   "ex2_ar": "اتاكتشف حالة قلب خلقية.",
+   "rel": "inborn (فطري) · innate (غريزي)",
+   "ant": "acquired (مكتسب)"
+  },
+  {
+   "w": "hereditary",
+   "ipa": "/həˈredɪtri/",
+   "pron": "هيريديتري",
+   "pos": "adjective",
+   "ar": "وراثي",
+   "ex": "The disease is hereditary.",
+   "ex_ar": "المرض وراثي.",
+   "use": "hereditary = بينتقل بالجينات من جيل لجيل.",
+   "ex2": "Diabetes can be hereditary.",
+   "ex2_ar": "السكر ممكن يكون وراثي.",
+   "rel": "inherited (موروث) · genetic (جيني)"
+  },
+  {
+   "w": "metabolism",
+   "ipa": "/məˈtæbəlɪzəm/",
+   "pron": "ميتابوليزَم",
+   "pos": "noun",
+   "ar": "أيض",
+   "ex": "Exercise speeds up metabolism.",
+   "ex_ar": "الرياضة بتسرّع الأيض.",
+   "use": "metabolism = تحويل الجسم للأكل لطاقة.",
+   "ex2": "Metabolism slows with age.",
+   "ex2_ar": "الأيض بيبطأ مع السن.",
+   "rel": "digestion (هضم) · processing (معالجة)"
+  },
+  {
+   "w": "hormone",
+   "ipa": "/ˈhɔːməʊn/",
+   "pron": "هورمون",
+   "pos": "noun",
+   "ar": "هرمون",
+   "ex": "The gland releases a hormone.",
+   "ex_ar": "الغدة بتفرز هرمون.",
+   "use": "hormone = مادة كيميائية بتنظم وظايف الجسم.",
+   "ex2": "Hormones control growth.",
+   "ex2_ar": "الهرمونات بتتحكم في النمو.",
+   "rel": "chemical (مادة) · regulator (منظم)"
+  },
+  {
+   "w": "insulin",
+   "ipa": "/ˈɪnsjəlɪn/",
+   "pron": "إنسيولين",
+   "pos": "noun",
+   "ar": "أنسولين",
+   "ex": "Diabetics need insulin.",
+   "ex_ar": "مرضى السكر محتاجين أنسولين.",
+   "use": "insulin = هرمون بينظم سكر الدم.",
+   "ex2": "She injects insulin daily.",
+   "ex2_ar": "بتحقن أنسولين يوميًا.",
+   "rel": "hormone (هرمون) · medication (دواء)"
+  },
+  {
+   "w": "glucose",
+   "ipa": "/ˈɡluːkəʊs/",
+   "pron": "جلوكوز",
+   "pos": "noun",
+   "ar": "جلوكوز",
+   "ex": "Glucose fuels the brain.",
+   "ex_ar": "الجلوكوز بيغذي المخ.",
+   "use": "glucose = السكر الأساسي في الدم ومصدر الطاقة.",
+   "ex2": "Blood glucose was high.",
+   "ex2_ar": "جلوكوز الدم كان عالي.",
+   "rel": "sugar (سكر) · fuel (وقود)"
+  },
+  {
+   "w": "neural",
+   "ipa": "/ˈnjʊərəl/",
+   "pron": "نيورال",
+   "pos": "adjective",
+   "ar": "عصبي",
+   "ex": "The neural pathway was damaged.",
+   "ex_ar": "المسار العصبي اتضرر.",
+   "use": "neural = متعلق بالأعصاب والجهاز العصبي.",
+   "ex2": "Neural signals control movement.",
+   "ex2_ar": "الإشارات العصبية بتتحكم في الحركة.",
+   "rel": "nervous (عصبي) · cerebral (دماغي)"
+  }
+ ],
+ "grammar": {
+  "title": "Tricky plurals and uncountables: data, criteria, phenomena",
+  "ar": "كلمات علمية جمعها أصلها لاتيني أو يوناني: datum/data (الشائع data كمفرد عام), criterion/criteria, phenomenon/phenomena, analysis/analyses, diagnosis/diagnoses, bacterium/bacteria, stimulus/stimuli, formula/formulae أو formulas. لازم يتطابقوا مع الفعل: The criteria are strict. This bacterium is harmless.",
+  "examples": [
+   [
+    "The data show a clear pattern.",
+    "البيانات بتظهر نمط واضح."
+   ],
+   [
+    "One criterion is age; other criteria include weight.",
+    "معيار هو السن؛ ومعايير تانية زي الوزن."
+   ],
+   [
+    "Such phenomena are rare.",
+    "الظواهر دي نادرة."
+   ],
+   [
+    "Three diagnoses were considered.",
+    "تلات تشخيصات اتناقشت."
+   ]
+  ],
+  "note": "متقولش a data أو criterias؛ الجمع الصح criteria والمفرد criterion."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What do the data show?",
+   "ar": "البيانات بتقول إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "The new variant spreads faster than the old strain.",
+   "ar": "المتحور الجديد بينتشر أسرع من السلالة القديمة."
+  },
+  {
+   "spk": "A",
+   "text": "Does immunity from infection last?",
+   "ar": "المناعة من العدوى بتستمر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Antibodies fade, so booster immunization helps.",
+   "ar": "الأجسام المضادة بتقل، فالتحصين المعزز بيساعد."
+  },
+  {
+   "spk": "A",
+   "text": "Are the phenomena linked to climate?",
+   "ar": "الظواهر دي مرتبطة بالمناخ؟"
+  },
+  {
+   "spk": "B",
+   "text": "Some analyses suggest so.",
+   "ar": "بعض التحليلات بتلمح لكده."
+  },
+  {
+   "spk": "A",
+   "text": "Is the condition hereditary or congenital?",
+   "ar": "الحالة وراثية ولا خلقية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Hereditary. The genome carries the mutation.",
+   "ar": "وراثية. الجينوم بيشيل الطفرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The criteria ___ strict in this trial.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "answer": 0,
+   "why": "criteria جمع، والمفرد criterion."
+  },
+  {
+   "type": "mcq",
+   "q": "This bacterium ___ harmless.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "why": "bacterium مفرد، والجمع bacteria."
+  },
+  {
+   "type": "mcq",
+   "q": "The body's defense system against disease is ___.",
+   "options": [
+    "immunity",
+    "heredity",
+    "metabolism",
+    "prophylaxis"
+   ],
+   "answer": 0,
+   "why": "immunity = مناعة."
+  },
+  {
+   "type": "mcq",
+   "q": "A slightly different version of a virus is a ___.",
+   "options": [
+    "variant",
+    "genome",
+    "antigen",
+    "hormone"
+   ],
+   "answer": 0,
+   "why": "variant = متحور."
+  },
+  {
+   "type": "mcq",
+   "q": "A condition present from birth is ___.",
+   "options": [
+    "congenital",
+    "hereditary",
+    "neural",
+    "endemic"
+   ],
+   "answer": 0,
+   "why": "congenital = خلقي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"antigen\" mean?",
+   "options": [
+    "وقاية طبية",
+    "مستضد",
+    "تلقيح",
+    "تحصين"
+   ],
+   "answer": 1,
+   "why": "antigen = مستضد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"strain\" mean?",
+   "options": [
+    "جينوم",
+    "كروموسوم",
+    "وراثة",
+    "سلالة"
+   ],
+   "answer": 3,
+   "why": "strain = سلالة"
+  },
+  {
+   "type": "fill",
+   "q": "Vaccination builds ___.",
+   "answers": [
+    "immunity"
+   ],
+   "why": "الكلمة المناسبة هنا: immunity (مناعة)"
+  },
+  {
+   "type": "fill",
+   "q": "___ eradicated smallpox.",
+   "answers": [
+    "Immunization"
+   ],
+   "why": "الكلمة المناسبة هنا: immunization (تحصين)"
+  },
+  {
+   "type": "fill",
+   "q": "___ began centuries ago.",
+   "answers": [
+    "Inoculation"
+   ],
+   "why": "الكلمة المناسبة هنا: inoculation (تلقيح)"
+  },
+  {
+   "type": "fill",
+   "q": "The defect is ___.",
+   "answers": [
+    "congenital"
+   ],
+   "why": "الكلمة المناسبة هنا: congenital (خلقي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"antibody\" mean?",
+   "options": [
+    "وراثة",
+    "متحور",
+    "تلقيح",
+    "جسم مضاد"
+   ],
+   "answer": 3,
+   "why": "antibody = جسم مضاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"outbreak\" mean?",
+   "options": [
+    "تفشي",
+    "سلالة",
+    "خلقي",
+    "أنسولين"
+   ],
+   "answer": 0,
+   "why": "outbreak = تفشي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chromosome\" mean?",
+   "options": [
+    "كروموسوم",
+    "مستضد",
+    "وراثي",
+    "جلوكوز"
+   ],
+   "answer": 0,
+   "why": "chromosome = كروموسوم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"metabolism\" mean?",
+   "options": [
+    "مستضد",
+    "أيض",
+    "تفشي",
+    "جلوكوز"
+   ],
+   "answer": 1,
+   "why": "metabolism = أيض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"neural\" mean?",
+   "options": [
+    "مستضد",
+    "عصبي",
+    "تفشي",
+    "جينوم"
+   ],
+   "answer": 1,
+   "why": "neural = عصبي"
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u11-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 11,
+ "unit_title": "Nature and the environment",
+ "order": 1,
+ "title": "Landscapes and vegetation: formal there-constructions",
+ "goal": "Describe landscapes and vegetation, and use formal there-constructions.",
+ "explain_ar": "الدرس ده عن التضاريس والنباتات: topography, terrain, ravine, estuary, tributary, lagoon, taiga, steppe, prairie, marsh, bog, grove, thicket, undergrowth, canopy, foliage, twig, cedar, birch, maple. وفي القواعد: صيغ there الرسمية.",
+ "vocab": [
+  {
+   "w": "topography",
+   "ipa": "/təˈpɒɡrəfi/",
+   "pron": "توپوجرافي",
+   "pos": "noun",
+   "ar": "تضاريس",
+   "ex": "The topography is rugged.",
+   "ex_ar": "التضاريس وعرة.",
+   "use": "topography = شكل سطح الأرض من جبال وهضاب ووديان.",
+   "ex2": "Maps show the topography.",
+   "ex2_ar": "الخرايط بتظهر التضاريس.",
+   "rel": "terrain (تضاريس) · landscape (منظر)"
+  },
+  {
+   "w": "terrain",
+   "ipa": "/təˈreɪn/",
+   "pron": "تيرين",
+   "pos": "noun",
+   "ar": "تضاريس أرض",
+   "ex": "The terrain slowed the trucks.",
+   "ex_ar": "التضاريس بطّأت العربيات.",
+   "use": "terrain = نوع الأرض وطبيعتها في منطقة.",
+   "ex2": "Rough terrain blocked the path.",
+   "ex2_ar": "الأرض الوعرة سدّت الطريق.",
+   "rel": "ground (أرض) · topography (تضاريس)"
+  },
+  {
+   "w": "ravine",
+   "ipa": "/rəˈviːn/",
+   "pron": "راڤين",
+   "pos": "noun",
+   "ar": "واد ضيق عميق",
+   "ex": "The car fell into a ravine.",
+   "ex_ar": "العربية وقعت في واد ضيق.",
+   "use": "ravine = واد صغير عميق حاد الجوانب.",
+   "ex2": "A stream cut the ravine.",
+   "ex2_ar": "جدول حفر الوادي.",
+   "rel": "gorge (خانق) · canyon (واد)"
+  },
+  {
+   "w": "estuary",
+   "ipa": "/ˈestʃuəri/",
+   "pron": "إستشواري",
+   "pos": "noun",
+   "ar": "مصب نهر",
+   "ex": "The estuary teems with birds.",
+   "ex_ar": "المصب مليان طيور.",
+   "use": "estuary = مكان دخول النهر البحر حيث يختلط العذب بالمالح.",
+   "ex2": "The city grew around the estuary.",
+   "ex2_ar": "المدينة كبرت حوالين المصب.",
+   "rel": "delta (دلتا) · mouth (مصب)"
+  },
+  {
+   "w": "tributary",
+   "ipa": "/ˈtrɪbjətri/",
+   "pron": "تريبيوتاري",
+   "pos": "noun",
+   "ar": "رافد",
+   "ex": "The tributary joins the Nile.",
+   "ex_ar": "الرافد بيصب في النيل.",
+   "use": "tributary = نهر صغير بيصب في نهر أكبر.",
+   "ex2": "Each tributary adds water.",
+   "ex2_ar": "كل رافد بيزود المية.",
+   "rel": "branch (فرع) · stream (جدول)"
+  },
+  {
+   "w": "lagoon",
+   "ipa": "/ləˈɡuːn/",
+   "pron": "لاجون",
+   "pos": "noun",
+   "ar": "بحيرة ساحلية",
+   "ex": "The lagoon is calm and shallow.",
+   "ex_ar": "البحيرة الساحلية هادية وضحلة.",
+   "use": "lagoon = بحيرة مالحة منفصلة عن البحر بشريط رملي.",
+   "ex2": "They swam in the lagoon.",
+   "ex2_ar": "عاموا في البحيرة الساحلية.",
+   "rel": "bay (خليج) · lake (بحيرة)"
+  },
+  {
+   "w": "taiga",
+   "ipa": "/ˈtaɪɡə/",
+   "pron": "تايجا",
+   "pos": "noun",
+   "ar": "غابات الصنوبر الشمالية",
+   "ex": "The taiga stretches across Siberia.",
+   "ex_ar": "التايجا ممتدة عبر سيبيريا.",
+   "use": "taiga = غابات شتوية باردة في أقصى الشمال.",
+   "ex2": "Wolves roam the taiga.",
+   "ex2_ar": "الذئاب بتجوب التايجا.",
+   "rel": "forest (غابة) · wilderness (برية)"
+  },
+  {
+   "w": "steppe",
+   "ipa": "/step/",
+   "pron": "ستيپ",
+   "pos": "noun",
+   "ar": "سهوب",
+   "ex": "The steppe is flat and dry.",
+   "ex_ar": "السهوب مسطحة وجافة.",
+   "use": "steppe = سهول عشبية واسعة جافة بلا أشجار.",
+   "ex2": "Nomads crossed the steppe.",
+   "ex2_ar": "البدو عبروا السهوب.",
+   "rel": "plain (سهل) · grassland (مراعي)"
+  },
+  {
+   "w": "prairie",
+   "ipa": "/ˈpreəri/",
+   "pron": "پريري",
+   "pos": "noun",
+   "ar": "براري",
+   "ex": "The prairie glows at sunset.",
+   "ex_ar": "البراري بتتلألأ وقت الغروب.",
+   "use": "prairie = سهول عشبية واسعة في أمريكا الشمالية.",
+   "ex2": "Bison once filled the prairie.",
+   "ex2_ar": "البيسون كان مالي البراري.",
+   "rel": "grassland (مراعي) · plain (سهل)"
+  },
+  {
+   "w": "marsh",
+   "ipa": "/mɑːʃ/",
+   "pron": "مارش",
+   "pos": "noun",
+   "ar": "مستنقع ضحل",
+   "ex": "Frogs live in the marsh.",
+   "ex_ar": "الضفادع عايشة في المستنقع.",
+   "use": "marsh = أرض رطبة ضحلة مليانة نباتات.",
+   "ex2": "The marsh filters the water.",
+   "ex2_ar": "المستنقع بيفلتر المية.",
+   "rel": "wetland (أرض رطبة) · swamp (مستنقع)"
+  },
+  {
+   "w": "bog",
+   "ipa": "/bɒɡ/",
+   "pron": "بوج",
+   "pos": "noun",
+   "ar": "مستنقع طحلبي",
+   "ex": "The bog swallowed his boots.",
+   "ex_ar": "المستنقع بلع جزمته.",
+   "use": "bog = أرض رطبة حمضية بطحالب وطين.",
+   "ex2": "The bog is dangerous to cross.",
+   "ex2_ar": "المستنقع خطير في العبور.",
+   "rel": "marsh (مستنقع) · mire (وحل)"
+  },
+  {
+   "w": "grove",
+   "ipa": "/ɡrəʊv/",
+   "pron": "جروڤ",
+   "pos": "noun",
+   "ar": "بستان صغير",
+   "ex": "They rested in an olive grove.",
+   "ex_ar": "استريحوا في بستان زيتون.",
+   "use": "grove = مجموعة أشجار صغيرة مزروعة أو طبيعية.",
+   "ex2": "A grove shaded the house.",
+   "ex2_ar": "بستان ظلّل البيت.",
+   "rel": "orchard (بستان) · wood (غابة صغيرة)"
+  },
+  {
+   "w": "thicket",
+   "ipa": "/ˈθɪkɪt/",
+   "pron": "ثيكِت",
+   "pos": "noun",
+   "ar": "أجمة كثيفة",
+   "ex": "The fox hid in the thicket.",
+   "ex_ar": "الثعلب اختبأ في الأجمة.",
+   "use": "thicket = شجيرات كثيفة متشابكة صعب الدخول فيها.",
+   "ex2": "Birds nest in the thicket.",
+   "ex2_ar": "الطيور بتعشش في الأجمة.",
+   "rel": "bush (شجيرة) · undergrowth (شجر كثيف)"
+  },
+  {
+   "w": "undergrowth",
+   "ipa": "/ˈʌndəɡrəʊθ/",
+   "pron": "أندَرجروث",
+   "pos": "noun",
+   "ar": "شجر كثيف سفلي",
+   "ex": "The path vanished into undergrowth.",
+   "ex_ar": "الطريق اختفى في الشجر الكثيف.",
+   "use": "undergrowth = النباتات الكثيفة تحت أشجار الغابة.",
+   "ex2": "Undergrowth covered the ruins.",
+   "ex2_ar": "الشجر الكثيف غطى الأطلال.",
+   "rel": "brush (شجيرات) · thicket (أجمة)"
+  },
+  {
+   "w": "canopy",
+   "ipa": "/ˈkænəpi/",
+   "pron": "كانوپي",
+   "pos": "noun",
+   "ar": "غطاء شجري",
+   "ex": "The canopy blocks the sun.",
+   "ex_ar": "الغطاء الشجري بيحجب الشمس.",
+   "use": "canopy = الطبقة العليا المتشابكة من أغصان الغابة.",
+   "ex2": "Monkeys leap through the canopy.",
+   "ex2_ar": "القردة بتنط في الغطاء الشجري.",
+   "rel": "cover (غطاء) · roof (سقف)"
+  },
+  {
+   "w": "foliage",
+   "ipa": "/ˈfəʊliɪdʒ/",
+   "pron": "فوليِج",
+   "pos": "noun",
+   "ar": "أوراق الشجر",
+   "ex": "Autumn foliage turns gold.",
+   "ex_ar": "أوراق الخريف بتتحول للدهبي.",
+   "use": "foliage = أوراق النبات والشجر ككل.",
+   "ex2": "Dense foliage hid the nest.",
+   "ex2_ar": "الأوراق الكثيفة خبّت العش.",
+   "rel": "leaves (أوراق) · greenery (خضرة)"
+  },
+  {
+   "w": "twig",
+   "ipa": "/twɪɡ/",
+   "pron": "تويج",
+   "pos": "noun",
+   "ar": "غصن صغير",
+   "ex": "The bird carried a twig.",
+   "ex_ar": "الطائر شال غصن صغير.",
+   "use": "twig = غصن رفيع صغير من شجرة.",
+   "ex2": "The fire needs dry twigs.",
+   "ex2_ar": "النار محتاجة غصنين ناشفة.",
+   "rel": "branch (غصن) · stick (عود)"
+  },
+  {
+   "w": "cedar",
+   "ipa": "/ˈsiːdə/",
+   "pron": "سيدَر",
+   "pos": "noun",
+   "ar": "أرز",
+   "ex": "The cedar is a national symbol.",
+   "ex_ar": "الأرز رمز وطني.",
+   "use": "cedar = شجرة صنوبرية كبيرة معمرة.",
+   "ex2": "Ancient temples used cedar.",
+   "ex2_ar": "المعابد القديمة استخدمت الأرز.",
+   "rel": "pine (صنوبر) · tree (شجرة)"
+  },
+  {
+   "w": "birch",
+   "ipa": "/bɜːtʃ/",
+   "pron": "بيرتش",
+   "pos": "noun",
+   "ar": "بتولا",
+   "ex": "The birch has white bark.",
+   "ex_ar": "البتولا قشرتها بيضا.",
+   "use": "birch = شجرة رفيعة بقشرة فاتحة مميزة.",
+   "ex2": "A birch grew by the lake.",
+   "ex2_ar": "بتولا كبيرة جنب البحيرة.",
+   "rel": "tree (شجرة) · willow (صفصاف)"
+  },
+  {
+   "w": "maple",
+   "ipa": "/ˈmeɪpl/",
+   "pron": "ميپَل",
+   "pos": "noun",
+   "ar": "قيقب",
+   "ex": "The maple turns red in fall.",
+   "ex_ar": "القيقب بيحمر في الخريف.",
+   "use": "maple = شجرة أوراقها مميزة ومنها شراب القيقب.",
+   "ex2": "Maple syrup is sweet.",
+   "ex2_ar": "شراب القيقب حلو.",
+   "rel": "tree (شجرة) · oak (بلوط)"
+  }
+ ],
+ "grammar": {
+  "title": "Formal there-constructions",
+  "ar": "في الكتابة الرسمية بنوسّع there + be: there exists = يوجد: There exists a rare species. there remains = لا يزال هناك: There remains much to discover. there seems/appears = يبدو أن هناك: There seems to be no water. وthere is no + ing بمعنى (مستحيل): There is no crossing the ravine = مفيش طريقة لعبور الوادي.",
+  "examples": [
+   [
+    "There exists a fragile balance in the lagoon.",
+    "يوجد توازن هش في البحيرة الساحلية."
+   ],
+   [
+    "There remains one unexplored valley.",
+    "فضل وادٍ واحد غير مستكشف."
+   ],
+   [
+    "There appears to be a path through the thicket.",
+    "يبدو إن فيه طريق في الأجمة."
+   ],
+   [
+    "There is no crossing the ravine in winter.",
+    "مفيش طريقة لعبور الوادي في الشتا."
+   ]
+  ],
+  "note": "there exists فعلها مفرد حتى لو الاسم بعده جمع أحيانًا بتلاقيها جمع في الكتابة الحديثة، لكن الأسلم الرسمي المفرد."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How was the expedition?",
+   "ar": "الرحلة الاستكشافية كانت عاملة إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Tough. The terrain was rugged.",
+   "ar": "صعبة. التضاريس كانت وعرة."
+  },
+  {
+   "spk": "A",
+   "text": "Did you cross the ravine?",
+   "ar": "عبروا الوادي الضيق؟"
+  },
+  {
+   "spk": "B",
+   "text": "There was no crossing it; we went around.",
+   "ar": "مفيش طريقة لعبوره؛ لفينا حواليه."
+  },
+  {
+   "spk": "A",
+   "text": "The estuary must be full of birds.",
+   "ar": "المصب أكيد مليان طيور."
+  },
+  {
+   "spk": "B",
+   "text": "There exists a fragile balance there.",
+   "ar": "يوجد توازن هش هناك."
+  },
+  {
+   "spk": "A",
+   "text": "And the cedar grove?",
+   "ar": "وبستان الأرز؟"
+  },
+  {
+   "spk": "B",
+   "text": "There remains nothing like it in the region.",
+   "ar": "مفيش زيه في المنطقة كلها."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "There ___ a rare species in the lagoon.",
+   "options": [
+    "exists",
+    "exist",
+    "existing",
+    "existed"
+   ],
+   "answer": 0,
+   "why": "there exists + فعل مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "There is no ___ the ravine in winter.",
+   "options": [
+    "crossing",
+    "cross",
+    "crossed",
+    "to cross"
+   ],
+   "answer": 0,
+   "why": "there is no + ing = مستحيل."
+  },
+  {
+   "type": "mcq",
+   "q": "A narrow deep valley is a ___.",
+   "options": [
+    "ravine",
+    "lagoon",
+    "prairie",
+    "marsh"
+   ],
+   "answer": 0,
+   "why": "ravine = واد ضيق عميق."
+  },
+  {
+   "type": "mcq",
+   "q": "A smaller river flowing into a bigger one is a ___.",
+   "options": [
+    "tributary",
+    "estuary",
+    "delta",
+    "lagoon"
+   ],
+   "answer": 0,
+   "why": "tributary = رافد."
+  },
+  {
+   "type": "mcq",
+   "q": "The upper layer of branches in a forest is the ___.",
+   "options": [
+    "canopy",
+    "thicket",
+    "bog",
+    "grove"
+   ],
+   "answer": 0,
+   "why": "canopy = غطاء شجري."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ravine\" mean?",
+   "options": [
+    "بحيرة ساحلية",
+    "واد ضيق عميق",
+    "رافد",
+    "مصب نهر"
+   ],
+   "answer": 1,
+   "why": "ravine = واد ضيق عميق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"marsh\" mean?",
+   "options": [
+    "مستنقع طحلبي",
+    "بستان صغير",
+    "أجمة كثيفة",
+    "مستنقع ضحل"
+   ],
+   "answer": 3,
+   "why": "marsh = مستنقع ضحل"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ is rugged.",
+   "answers": [
+    "topography"
+   ],
+   "why": "الكلمة المناسبة هنا: topography (تضاريس)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ teems with birds.",
+   "answers": [
+    "estuary"
+   ],
+   "why": "الكلمة المناسبة هنا: estuary (مصب نهر)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ joins the Nile.",
+   "answers": [
+    "tributary"
+   ],
+   "why": "الكلمة المناسبة هنا: tributary (رافد)"
+  },
+  {
+   "type": "fill",
+   "q": "The path vanished into ___.",
+   "answers": [
+    "undergrowth"
+   ],
+   "why": "الكلمة المناسبة هنا: undergrowth (شجر كثيف سفلي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"terrain\" mean?",
+   "options": [
+    "أجمة كثيفة",
+    "براري",
+    "رافد",
+    "تضاريس أرض"
+   ],
+   "answer": 3,
+   "why": "terrain = تضاريس أرض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"taiga\" mean?",
+   "options": [
+    "غابات الصنوبر الشمالية",
+    "مستنقع ضحل",
+    "شجر كثيف سفلي",
+    "أرز"
+   ],
+   "answer": 0,
+   "why": "taiga = غابات الصنوبر الشمالية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grove\" mean?",
+   "options": [
+    "بستان صغير",
+    "واد ضيق عميق",
+    "غطاء شجري",
+    "بتولا"
+   ],
+   "answer": 0,
+   "why": "grove = بستان صغير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"foliage\" mean?",
+   "options": [
+    "واد ضيق عميق",
+    "أوراق الشجر",
+    "غابات الصنوبر الشمالية",
+    "بتولا"
+   ],
+   "answer": 1,
+   "why": "foliage = أوراق الشجر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"maple\" mean?",
+   "options": [
+    "واد ضيق عميق",
+    "قيقب",
+    "غابات الصنوبر الشمالية",
+    "مستنقع طحلبي"
+   ],
+   "answer": 1,
+   "why": "maple = قيقب"
+  }
+ ]
+}

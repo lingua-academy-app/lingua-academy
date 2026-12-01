@@ -1,0 +1,521 @@
+{
+ "id": "en-c1-u12-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 12,
+ "unit_title": "Work, business and economics",
+ "order": 2,
+ "title": "Deals and disputes: formal additive connectors",
+ "goal": "Discuss deals, contracts and disputes, and link ideas with moreover, furthermore and nevertheless.",
+ "explain_ar": "الدرس ده عن الصفقات والنزاعات: negotiation, counteroffer, concession, escrow, arbitration, litigation, settlement, breach, buyout, liquidation, solvency, insolvency, bankruptcy, underwriter, overdraft, consignment, ledger, auditor, bid, auction. وفي القواعد: moreover وfurthermore وnevertheless للربط الرسمي.",
+ "vocab": [
+  {
+   "w": "negotiation",
+   "ipa": "/nɪˌɡəʊʃiˈeɪʃn/",
+   "pron": "نِجأوشيِشِن",
+   "pos": "noun",
+   "ar": "تفاوض",
+   "ex": "The negotiation lasted weeks.",
+   "ex_ar": "التفاوض استمر أسابيع.",
+   "use": "negotiation = مفاوضات بين طرفين للوصول لاتفاق.",
+   "ex2": "Negotiation skills closed the deal.",
+   "ex2_ar": "مهارات التفاوض قفلت الصفقة.",
+   "rel": "bargaining (مساومة) · talks (محادثات)"
+  },
+  {
+   "w": "counteroffer",
+   "ipa": "/ˈkaʊntərɒfə/",
+   "pron": "كاونتَرأوفَر",
+   "pos": "noun",
+   "ar": "عرض مضاد",
+   "ex": "They rejected our counteroffer.",
+   "ex_ar": "رفضوا العرض المضاد بتاعنا.",
+   "use": "counteroffer = رد على عرض بعرض تاني بشروط مختلفة.",
+   "ex2": "Her counteroffer asked for more equity.",
+   "ex2_ar": "عرضها المضاد طلب حصة أكبر.",
+   "rel": "counterproposal (اقتراح مضاد)"
+  },
+  {
+   "w": "concession",
+   "ipa": "/kənˈseʃn/",
+   "pron": "كونسِشِن",
+   "pos": "noun",
+   "ar": "تنازل",
+   "ex": "Both sides made concessions.",
+   "ex_ar": "الطرفين قدموا تنازلات.",
+   "use": "concession = تنازل عن مطلب عشان يتم الاتفاق.",
+   "ex2": "The union won a key concession.",
+   "ex2_ar": "النقابة كسبت تنازل مهم.",
+   "rel": "compromise (حل وسط) · give-and-take (أخد ورد)"
+  },
+  {
+   "w": "escrow",
+   "ipa": "/ˈeskrəʊ/",
+   "pron": "إسكرو",
+   "pos": "noun",
+   "ar": "حساب ضمان",
+   "ex": "The money sits in escrow.",
+   "ex_ar": "الفلوس موجودة في حساب ضمان.",
+   "use": "escrow = حساب وسيط محايد بيمسك الفلوس لحد ما الشروط تتنفذ.",
+   "ex2": "They released the escrow after delivery.",
+   "ex2_ar": "حّرروا حساب الضمان بعد التسليم.",
+   "rel": "trust account (حساب أمانة)"
+  },
+  {
+   "w": "arbitration",
+   "ipa": "/ˌɑːbɪˈtreɪʃn/",
+   "pron": "أربِتريشِن",
+   "pos": "noun",
+   "ar": "تحكيم",
+   "ex": "The dispute went to arbitration.",
+   "ex_ar": "النزاع راح للتحكيم.",
+   "use": "arbitration = فض النزاع بواسطة محكّم محايد بدل المحكمة.",
+   "ex2": "Arbitration saved them years in court.",
+   "ex2_ar": "التحكيم وفّر عليهم سنين قضاء.",
+   "rel": "mediation (وساطة) · adjudication (فصل في نزاع)"
+  },
+  {
+   "w": "litigation",
+   "ipa": "/ˌlɪtɪˈɡeɪʃn/",
+   "pron": "لِتِجِشِن",
+   "pos": "noun",
+   "ar": "تقاضي ودعاوى",
+   "ex": "Litigation drained their funds.",
+   "ex_ar": "التقاضي استنزف فلوسهم.",
+   "use": "litigation = خوض قضايا في المحاكم.",
+   "ex2": "They settled to avoid litigation.",
+   "ex2_ar": "سالموا عشان يتجنبوا التقاضي.",
+   "rel": "lawsuit (دعوى قضائية) · legal action (إجراء قانوني)"
+  },
+  {
+   "w": "settlement",
+   "ipa": "/ˈsetlmənt/",
+   "pron": "سِتِلمِنت",
+   "pos": "noun",
+   "ar": "تسوية",
+   "ex": "They reached a settlement.",
+   "ex_ar": "وصلوا لتسوية.",
+   "use": "settlement = اتفاق ينهي نزاع بدون حكم قضائي.",
+   "ex2": "The settlement included compensation.",
+   "ex2_ar": "التسوية شملت تعويض.",
+   "rel": "agreement (اتفاق) · resolution (حل)"
+  },
+  {
+   "w": "breach",
+   "ipa": "/briːtʃ/",
+   "pron": "بريتش",
+   "pos": "noun",
+   "ar": "خرق للعقد",
+   "ex": "The delay was a breach of contract.",
+   "ex_ar": "التأخير كان خرق للعقد.",
+   "use": "breach = خرق أو مخالفة شرط من شروط العقد.",
+   "ex2": "They sued for breach of agreement.",
+   "ex2_ar": "رفعوا قضية خرق اتفاق.",
+   "rel": "violation (انتهاك) · infringement (مخالفة)",
+   "ant": "compliance (التزام)"
+  },
+  {
+   "w": "buyout",
+   "ipa": "/ˈbaɪaʊt/",
+   "pron": "بَي أوت",
+   "pos": "noun",
+   "ar": "شراء حصة كاملة",
+   "ex": "The buyout cost two billion.",
+   "ex_ar": "صفقة الشراء الكامل كلفت مليارين.",
+   "use": "buyout = شراء كل حصص الشركة أو حصة شريك.",
+   "ex2": "The founders accepted the buyout.",
+   "ex2_ar": "المؤسسين قبلوا صفقة الشراء.",
+   "rel": "purchase (شراء) · acquisition (استحواذ)"
+  },
+  {
+   "w": "liquidation",
+   "ipa": "/ˌlɪkwɪˈdeɪʃn/",
+   "pron": "ليكويدِشِن",
+   "pos": "noun",
+   "ar": "تصفية",
+   "ex": "The firm went into liquidation.",
+   "ex_ar": "الشركة دخلت في التصفية.",
+   "use": "liquidation = تصفية الشركة وبيع أصولها لسداد الديون.",
+   "ex2": "Liquidation left creditors unpaid.",
+   "ex2_ar": "التصفية سابت الدائنين من غير فلوس.",
+   "rel": "winding up (تصفية) · dissolution (حل)"
+  },
+  {
+   "w": "solvency",
+   "ipa": "/ˈsɒlvənsi/",
+   "pron": "سولڤَنسي",
+   "pos": "noun",
+   "ar": "الملاءة المالية",
+   "ex": "The bank checked their solvency.",
+   "ex_ar": "البنك راجع الملاءة المالية بتاعتهم.",
+   "use": "solvency = قدرة الشركة على سداد ديونها.",
+   "ex2": "Strong solvency reassured investors.",
+   "ex2_ar": "الملاءة القوية طمنت المستثمرين.",
+   "rel": "financial soundness (سلامة مالية)",
+   "ant": "insolvency (إعسار)"
+  },
+  {
+   "w": "insolvency",
+   "ipa": "/ɪnˈsɒlvənsi/",
+   "pron": "إنسولڤَنسي",
+   "pos": "noun",
+   "ar": "إعسار",
+   "ex": "Insolvency forced the sale.",
+   "ex_ar": "الإعسار اضطرهم للبيع.",
+   "use": "insolvency = عجز الشركة عن سداد ديونها.",
+   "ex2": "The court declared insolvency.",
+   "ex2_ar": "المحكمة أعلنت الإعسار.",
+   "rel": "bankruptcy (إفلاس) · default (تعثر)",
+   "ant": "solvency (ملاءة)"
+  },
+  {
+   "w": "bankruptcy",
+   "ipa": "/ˈbæŋkrʌptsi/",
+   "pron": "بانكرَبتسي",
+   "pos": "noun",
+   "ar": "إفلاس",
+   "ex": "The chain filed for bankruptcy.",
+   "ex_ar": "السلسلة أشهرت إفلاسها.",
+   "use": "bankruptcy = إشهار الإفلاس رسميًا أمام القانون.",
+   "ex2": "Bankruptcy wiped out the shareholders.",
+   "ex2_ar": "الإفلاس مسح فلوس المساهمين.",
+   "rel": "insolvency (إعسار) · failure (انهيار)"
+  },
+  {
+   "w": "underwriter",
+   "ipa": "/ˈʌndəraɪtə/",
+   "pron": "أندَررايتَر",
+   "pos": "noun",
+   "ar": "جهة الاكتتاب",
+   "ex": "The underwriter backed the share issue.",
+   "ex_ar": "جهة الاكتتاب دعمت طرح الأسهم.",
+   "use": "underwriter = جهة بتضمن بيع الأسهم أو بتقبل مخاطر التأمين.",
+   "ex2": "An insurance underwriter assessed the risk.",
+   "ex2_ar": "مكتتب التأمين قيّم المخاطر.",
+   "rel": "guarantor (ضامن) · insurer (مؤمّن)"
+  },
+  {
+   "w": "overdraft",
+   "ipa": "/ˈəʊvədrɑːft/",
+   "pron": "أوڤَردرافت",
+   "pos": "noun",
+   "ar": "سحب على المكشوف",
+   "ex": "He lived on an overdraft.",
+   "ex_ar": "كان عايش على السحب على المكشوف.",
+   "use": "overdraft = سحب فلوس أكتر من رصيدك في البنك بحد متفق عليه.",
+   "ex2": "The overdraft carried high interest.",
+   "ex2_ar": "السحب على المكشوف كان بفايدة عالية.",
+   "rel": "credit line (خط ائتمان)"
+  },
+  {
+   "w": "consignment",
+   "ipa": "/kənˈsaɪnmənt/",
+   "pron": "كونساينمِنت",
+   "pos": "noun",
+   "ar": "شحنة بضاعة",
+   "ex": "The consignment arrived late.",
+   "ex_ar": "الشحنة وصلت متأخر.",
+   "use": "consignment = شحنة بضاعة مرسلة لتاجر أو مشتري.",
+   "ex2": "They sold the goods on consignment.",
+   "ex2_ar": "باعوا البضاعة بنظام الأمانة.",
+   "rel": "shipment (شحنة) · delivery (تسليم)"
+  },
+  {
+   "w": "ledger",
+   "ipa": "/ˈledʒə/",
+   "pron": "لِدجَر",
+   "pos": "noun",
+   "ar": "دفتر الأستاذ",
+   "ex": "The ledger balanced perfectly.",
+   "ex_ar": "دفتر الأستاذ اتوازن تمام.",
+   "use": "ledger = دفتر الحسابات الرئيسي في المحاسبة.",
+   "ex2": "Every sale entered the ledger.",
+   "ex2_ar": "كل عملية بيع اتسجلت في الدفتر.",
+   "rel": "account book (دفتر حسابات) · register (سجل)"
+  },
+  {
+   "w": "auditor",
+   "ipa": "/ˈɔːdɪtə/",
+   "pron": "أودِتَر",
+   "pos": "noun",
+   "ar": "مراقب حسابات",
+   "ex": "The auditor found irregularities.",
+   "ex_ar": "مراقب الحسابات لقى مخالفات.",
+   "use": "auditor = محاسب مستقل بيراجع حسابات الشركة.",
+   "ex2": "External auditors signed the report.",
+   "ex2_ar": "المراجعين الخارجيين وقّعوا التقرير.",
+   "rel": "accountant (محاسب) · inspector (مفتش)"
+  },
+  {
+   "w": "bid",
+   "ipa": "/bɪd/",
+   "pron": "بِد",
+   "pos": "noun",
+   "ar": "عرض في مزاد",
+   "ex": "Their bid won the contract.",
+   "ex_ar": "عرضهم كسب العقد.",
+   "use": "bid = عرض سعر في مزاد أو مناقصة.",
+   "ex2": "She raised her bid at the auction.",
+   "ex2_ar": "رفعت عرضها في المزاد.",
+   "rel": "offer (عرض) · proposal (مقترح)"
+  },
+  {
+   "w": "auction",
+   "ipa": "/ˈɔːkʃn/",
+   "pron": "أوكشِن",
+   "pos": "noun",
+   "ar": "مزاد",
+   "ex": "The painting sold at auction.",
+   "ex_ar": "اللوحة اتباعت في مزاد.",
+   "use": "auction = بيع علني لأعلى سعر.",
+   "ex2": "The auction drew fierce bidding.",
+   "ex2_ar": "المزاد جذب مزايدة شرسة.",
+   "rel": "public sale (بيع علني)"
+  }
+ ],
+ "grammar": {
+  "title": "Formal additive connectors: moreover, furthermore, nevertheless",
+  "ar": "في الكتابة الرسمية والتقارير بنربط الأفكار بروابط قوية: moreover = وفوق كده/زيادة على ذلك (إضافة قوية): The price is high; moreover, the terms are unfair. furthermore = وعلاوة على ذلك (رسمي أكتر): The bid is late; furthermore, it lacks detail. nevertheless = ومع ذلك/رغم كده (تعارض): The risks are clear; nevertheless, they signed. وبيجوا بعد فاصلة منقوطة أو نقطة.",
+  "examples": [
+   [
+    "The offer is generous; moreover, it includes equity.",
+    "العرض كريم؛ وفوق كده فيه حصة أسهم."
+   ],
+   [
+    "The bid was late; furthermore, it ignored the terms.",
+    "العرض اتأخر؛ وعلاوة على كده تجاهل الشروط."
+   ],
+   [
+    "The risks were clear; nevertheless, they signed.",
+    "المخاطر كانت واضحة؛ ومع ذلك وقّعوا."
+   ],
+   [
+    "The deal failed; nevertheless, negotiations continue.",
+    "الصفقة فشلت؛ ومع ذلك المفاوضات مستمرة."
+   ]
+  ],
+  "note": "in addition أخف وأقل رسمية من moreover. nevertheless زي however بس أقوى وأكثر رسمية."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did the negotiation go well?",
+   "ar": "التفاوض مشي كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "They made a counteroffer; moreover, it was fair.",
+   "ar": "عملوا عرض مضاد؛ وفوق كده كان عادل."
+  },
+  {
+   "spk": "A",
+   "text": "Any concessions?",
+   "ar": "في تنازلات؟"
+  },
+  {
+   "spk": "B",
+   "text": "We conceded on price; nevertheless, we kept the warranty.",
+   "ar": "تنازلنا في السعر؛ ومع ذلك حافظنا على الضمان."
+  },
+  {
+   "spk": "A",
+   "text": "What if there is a breach?",
+   "ar": "لو حصل خرق للعقد؟"
+  },
+  {
+   "spk": "B",
+   "text": "The money stays in escrow.",
+   "ar": "الفلوس هتفضل في حساب الضمان."
+  },
+  {
+   "spk": "A",
+   "text": "And if the dispute grows?",
+   "ar": "ولو النزاع كبر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Arbitration, not litigation.",
+   "ar": "تحكيم، مش تقاضي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The price is high; ___, the terms are unfair.",
+   "options": [
+    "moreover",
+    "because",
+    "unless",
+    "despite"
+   ],
+   "answer": 0,
+   "why": "moreover = وفوق كده، إضافة قوية."
+  },
+  {
+   "type": "mcq",
+   "q": "The risks were clear; ___, they signed.",
+   "options": [
+    "nevertheless",
+    "furthermore",
+    "therefore",
+    "besides"
+   ],
+   "answer": 0,
+   "why": "nevertheless = ومع ذلك، تعارض."
+  },
+  {
+   "type": "mcq",
+   "q": "A neutral account that holds money until conditions are met is ___.",
+   "options": [
+    "escrow",
+    "overdraft",
+    "ledger",
+    "consignment"
+   ],
+   "answer": 0,
+   "why": "escrow = حساب ضمان وسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "Resolving a dispute outside court via a neutral referee is ___.",
+   "options": [
+    "arbitration",
+    "litigation",
+    "liquidation",
+    "auction"
+   ],
+   "answer": 0,
+   "why": "arbitration = تحكيم."
+  },
+  {
+   "type": "mcq",
+   "q": "A company unable to pay its debts suffers ___.",
+   "options": [
+    "insolvency",
+    "solvency",
+    "turnover",
+    "buyout"
+   ],
+   "answer": 0,
+   "why": "insolvency = إعسار."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"concession\" mean?",
+   "options": [
+    "تقاضي ودعاوى",
+    "تنازل",
+    "تحكيم",
+    "حساب ضمان"
+   ],
+   "answer": 1,
+   "why": "concession = تنازل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"liquidation\" mean?",
+   "options": [
+    "الملاءة المالية",
+    "إعسار",
+    "إفلاس",
+    "تصفية"
+   ],
+   "answer": 3,
+   "why": "liquidation = تصفية"
+  },
+  {
+   "type": "fill",
+   "q": "They rejected our ___.",
+   "answers": [
+    "counteroffer"
+   ],
+   "why": "الكلمة المناسبة هنا: counteroffer (عرض مضاد)"
+  },
+  {
+   "type": "fill",
+   "q": "The money sits in ___.",
+   "answers": [
+    "escrow"
+   ],
+   "why": "الكلمة المناسبة هنا: escrow (حساب ضمان)"
+  },
+  {
+   "type": "fill",
+   "q": "___ drained their funds.",
+   "answers": [
+    "Litigation"
+   ],
+   "why": "الكلمة المناسبة هنا: litigation (تقاضي ودعاوى)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ balanced perfectly.",
+   "answers": [
+    "ledger"
+   ],
+   "why": "الكلمة المناسبة هنا: ledger (دفتر الأستاذ)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"negotiation\" mean?",
+   "options": [
+    "تفاوض",
+    "حساب ضمان",
+    "إعسار",
+    "خرق للعقد"
+   ],
+   "answer": 0,
+   "why": "negotiation = تفاوض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"breach\" mean?",
+   "options": [
+    "خرق للعقد",
+    "سحب على المكشوف",
+    "الملاءة المالية",
+    "عرض في مزاد"
+   ],
+   "answer": 0,
+   "why": "breach = خرق للعقد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"solvency\" mean?",
+   "options": [
+    "عرض مضاد",
+    "مراقب حسابات",
+    "الملاءة المالية",
+    "جهة الاكتتاب"
+   ],
+   "answer": 2,
+   "why": "solvency = الملاءة المالية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"underwriter\" mean?",
+   "options": [
+    "تفاوض",
+    "تحكيم",
+    "جهة الاكتتاب",
+    "دفتر الأستاذ"
+   ],
+   "answer": 2,
+   "why": "underwriter = جهة الاكتتاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bid\" mean?",
+   "options": [
+    "عرض مضاد",
+    "تصفية",
+    "عرض في مزاد",
+    "تقاضي ودعاوى"
+   ],
+   "answer": 2,
+   "why": "bid = عرض في مزاد"
+  }
+ ]
+}
