@@ -1,0 +1,525 @@
+{
+ "id": "en-b2-u16-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 16,
+ "unit_title": "Politics and citizenship",
+ "order": 1,
+ "title": "Elections and government: modals of deduction",
+ "goal": "Discuss elections, government and public money, and deduce what probably happened.",
+ "explain_ar": "الوحدة الجديدة عن السياسة والمواطنة: election, vote, ballot, candidate, poll, turnout, majority, coalition, parliament, policy, legislation, reform, opposition, seat, term, mandate, referendum, corruption, transparency, accountability, lobby, bureaucracy, subsidy, taxation, deficit, austerity, welfare, immigration, citizenship, constitution, debate, constituency, incumbent, backbencher, manifesto, scrutiny, constituent. وفي القواعد: modals of deduction في الماضي (must have / might have / can't have + تصريف تالت).",
+ "vocab": [
+  {
+   "w": "ballot",
+   "ipa": "/ˈbælət/",
+   "pron": "بالَت",
+   "pos": "noun",
+   "ar": "ورقة الاقتراع",
+   "ex": "The ballot was counted twice.",
+   "ex_ar": "ورقة الاقتراع اتحسبت مرتين.",
+   "use": "ballot = ورقة التصويت أو عملية التصويت نفسها.",
+   "ex2": "They printed a million ballots.",
+   "ex2_ar": "طبعوا مليون ورقة اقتراع.",
+   "rel": "poll (اقتراع) · vote (تصويت)"
+  },
+  {
+   "w": "poll",
+   "ipa": "/pəʊl/",
+   "pron": "پول",
+   "pos": "noun",
+   "ar": "استطلاع رأي",
+   "ex": "The poll put her ten points ahead.",
+   "ex_ar": "الاستطلاع حطها متقدمة بعشر نقاط.",
+   "use": "poll = استطلاع لقياس رأي الناخبين.",
+   "ex2": "Polls closed at nine.",
+   "ex2_ar": "اللجان قفلت الساعة تسعة.",
+   "rel": "survey (استبيان) · ballot (اقتراع)"
+  },
+  {
+   "w": "turnout",
+   "ipa": "/ˈtɜːnaʊt/",
+   "pron": "تِرن آوت",
+   "pos": "noun",
+   "ar": "نسبة المشاركة",
+   "ex": "Turnout was higher than expected.",
+   "ex_ar": "نسبة المشاركة كانت أعلى من المتوقع.",
+   "use": "turnout = نسبة اللي شاركوا في التصويت.",
+   "ex2": "Low turnout weakened the result.",
+   "ex2_ar": "المشاركة الضعيفة ضعفت النتيجة.",
+   "rel": "participation (مشاركة) · attendance (حضور)"
+  },
+  {
+   "w": "majority",
+   "ipa": "/məˈdʒɒrəti/",
+   "pron": "ماجورِتي",
+   "pos": "noun",
+   "ar": "أغلبية",
+   "ex": "The party has a small majority.",
+   "ex_ar": "الحزب عنده أغلبية صغيرة.",
+   "use": "majority = أكتر من النص.",
+   "ex2": "A majority of members agreed.",
+   "ex2_ar": "أغلبية الأعضاء وافقوا.",
+   "rel": "most (الأغلب) · plurality (أكبر عدد)",
+   "ant": "minority (أقلية)"
+  },
+  {
+   "w": "coalition",
+   "ipa": "/ˌkəʊəˈlɪʃn/",
+   "pron": "كوَليشِن",
+   "pos": "noun",
+   "ar": "تحالف حزبي",
+   "ex": "The two parties formed a coalition.",
+   "ex_ar": "الحزبين عملوا تحالف.",
+   "use": "coalition = تحالف أحزاب لتشكيل حكومة.",
+   "ex2": "The coalition fell apart in a year.",
+   "ex2_ar": "التحالف اتفك في سنة.",
+   "rel": "alliance (تحالف) · bloc (كتلة)"
+  },
+  {
+   "w": "parliament",
+   "ipa": "/ˈpɑːləmənt/",
+   "pron": "پارلَمِنت",
+   "pos": "noun",
+   "ar": "البرلمان",
+   "ex": "Parliament voted on the budget.",
+   "ex_ar": "البرلمان صوّت على الميزانية.",
+   "use": "parliament = مجلس النواب اللي بيسن القوانين.",
+   "ex2": "She was elected to parliament in 2020.",
+   "ex2_ar": "اتنخبت في البرلمان سنة 2020.",
+   "rel": "assembly (مجلس) · legislature (سلطة تشريعية)"
+  },
+  {
+   "w": "legislation",
+   "ipa": "/ˌledʒɪsˈleɪʃn/",
+   "pron": "لِجِسليشِن",
+   "pos": "noun",
+   "ar": "تشريع",
+   "ex": "The legislation passed after a long debate.",
+   "ex_ar": "التشريع عدى بعد نقاش طويل.",
+   "use": "legislation = القوانين اللي بتتصدر.",
+   "ex2": "New legislation protects renters.",
+   "ex2_ar": "تشريع جديد بيحمي المستأجرين.",
+   "rel": "law (قانون) · statute (قانون مكتوب)"
+  },
+  {
+   "w": "opposition",
+   "ipa": "/ˌɒpəˈzɪʃn/",
+   "pron": "أوپِزيشِن",
+   "pos": "noun",
+   "ar": "المعارضة",
+   "ex": "The opposition demanded a vote.",
+   "ex_ar": "المعارضة طلبت تصويت.",
+   "use": "opposition = الأحزاب اللي ضد الحكومة.",
+   "ex2": "He leads the opposition in parliament.",
+   "ex2_ar": "هو بيقود المعارضة في البرلمان.",
+   "rel": "rivals (منافسون) · critics (منتقدون)",
+   "ant": "government (الحكومة)"
+  },
+  {
+   "w": "seat",
+   "ipa": "/siːt/",
+   "pron": "سيت",
+   "pos": "noun",
+   "ar": "مقعد برلماني",
+   "ex": "The party lost three seats.",
+   "ex_ar": "الحزب خسر تلات مقاعد.",
+   "use": "seat = مقعد في البرلمان أو المجلس.",
+   "ex2": "She holds a safe seat in the north.",
+   "ex2_ar": "هي ماسكة مقعد مضمون في الشمال.",
+   "rel": "place (مكان) · position (منصب)"
+  },
+  {
+   "w": "term",
+   "ipa": "/tɜːm/",
+   "pron": "تِرم",
+   "pos": "noun",
+   "ar": "مدة ولاية",
+   "ex": "The president serves a five-year term.",
+   "ex_ar": "الرئيس بيخدم مدة خمس سنين.",
+   "use": "term = الفترة اللي بيخدمها المسؤول.",
+   "ex2": "He was re-elected for a second term.",
+   "ex2_ar": "اتنخب لمدة تانية.",
+   "rel": "period (فترة) · tenure (مدة الخدمة)"
+  },
+  {
+   "w": "mandate",
+   "ipa": "/ˈmændeɪt/",
+   "pron": "مانديت",
+   "pos": "noun",
+   "ar": "تفويض شعبي",
+   "ex": "The result gave them a clear mandate.",
+   "ex_ar": "النتيجة إدتهم تفويض واضح.",
+   "use": "mandate = إذن من الناخبين لتنفيذ برنامج.",
+   "ex2": "They claim a mandate for change.",
+   "ex2_ar": "بيقولوا إن عندهم تفويض للتغيير.",
+   "rel": "authority (صلاحية) · approval (موافقة)"
+  },
+  {
+   "w": "referendum",
+   "ipa": "/ˌrefəˈrendəm/",
+   "pron": "رِفِرِندَم",
+   "pos": "noun",
+   "ar": "استفتاء",
+   "ex": "The referendum decided the question.",
+   "ex_ar": "الاستفتاء حسم المسألة.",
+   "use": "referendum = تصويت شعبي مباشر على قرار.",
+   "ex2": "They promised a referendum on the treaty.",
+   "ex2_ar": "وعدوا باستفتاء على المعاهدة.",
+   "rel": "plebiscite (استفتاء شعبي) · vote (تصويت)"
+  },
+  {
+   "w": "corruption",
+   "ipa": "/kəˈrʌpʃn/",
+   "pron": "كورَپشِن",
+   "pos": "noun",
+   "ar": "فساد",
+   "ex": "The report exposed corruption in the ministry.",
+   "ex_ar": "التقرير كشف فساد في الوزارة.",
+   "use": "corruption = استغلال المنصب لتحقيق مكسب.",
+   "ex2": "Corruption costs the economy billions.",
+   "ex2_ar": "الفساد بيكلف الاقتصاد مليارات.",
+   "rel": "bribery (رشوة) · fraud (نصب)",
+   "ant": "integrity (نزاهة)"
+  },
+  {
+   "w": "transparency",
+   "ipa": "/trænsˈpærənsi/",
+   "pron": "ترانسپارِنسي",
+   "pos": "noun",
+   "ar": "شفافية",
+   "ex": "Voters asked for more transparency.",
+   "ex_ar": "الناخبين طلبوا شفافية أكتر.",
+   "use": "transparency = إن القرارات والمعلومات تكون مفتوحة.",
+   "ex2": "Transparency builds trust in institutions.",
+   "ex2_ar": "الشفافية بتبني ثقة في المؤسسات.",
+   "rel": "openness (انفتاح)",
+   "ant": "secrecy (سرية)"
+  },
+  {
+   "w": "accountability",
+   "ipa": "/əˌkaʊntəˈbɪləti/",
+   "pron": "أكاونتَبِلِتي",
+   "pos": "noun",
+   "ar": "مساءلة",
+   "ex": "Accountability means ministers answer for their decisions.",
+   "ex_ar": "المساءلة يعني الوزراء يتحاسبوا على قراراتهم.",
+   "use": "accountability = إن المسؤول يتحاسب على أفعاله.",
+   "ex2": "There is little accountability for spending.",
+   "ex2_ar": "فيه مساءلة ضعيفة على الإنفاق.",
+   "rel": "responsibility (مسؤولية) · answerability (خضوع للمحاسبة)",
+   "ant": "impunity (إفلات من العقاب)"
+  },
+  {
+   "w": "lobby",
+   "ipa": "/ˈlɒbi/",
+   "pron": "لوبي",
+   "pos": "verb",
+   "ar": "يمارس ضغطًا",
+   "ex": "Companies lobby ministers for lower taxes.",
+   "ex_ar": "الشركات بتمارس ضغط على الوزراء لتقليل الضرايب.",
+   "use": "lobby = يحاول التأثير على القرارات.",
+   "ex2": "Farmers lobbied against the import rules.",
+   "ex2_ar": "الفلاحين ضغطوا ضد قواعد الاستيراد.",
+   "rel": "campaign (يحمل) · push (يدفع)"
+  },
+  {
+   "w": "bureaucracy",
+   "ipa": "/bjʊəˈrɒkrəsi/",
+   "pron": "بيوروكرَسي",
+   "pos": "noun",
+   "ar": "بيروقراطية",
+   "ex": "Bureaucracy slows every application.",
+   "ex_ar": "البيروقراطية بتبطأ كل طلب.",
+   "use": "bureaucracy = تعقيد إداري في المؤسسات.",
+   "ex2": "They promised to cut bureaucracy.",
+   "ex2_ar": "وعدوا بتقليل البيروقراطية.",
+   "rel": "red tape (روتين) · administration (إدارة)",
+   "ant": "efficiency (كفاءة)"
+  },
+  {
+   "w": "taxation",
+   "ipa": "/tækˈseɪʃn/",
+   "pron": "تاكسيشِن",
+   "pos": "noun",
+   "ar": "نظام الضرائب",
+   "ex": "Taxation is the main source of revenue.",
+   "ex_ar": "الضرايب هي المصدر الأساسي للإيرادات.",
+   "use": "taxation = نظام جمع الضرايب.",
+   "ex2": "They argue for fairer taxation.",
+   "ex2_ar": "بيطالبوا بضرايب أعدل.",
+   "rel": "tax (ضريبة) · levy (رسم)"
+  },
+  {
+   "w": "deficit",
+   "ipa": "/ˈdefɪsɪt/",
+   "pron": "دِفِسِت",
+   "pos": "noun",
+   "ar": "عجز",
+   "ex": "The budget deficit grew last year.",
+   "ex_ar": "عجز الميزانية كبر السنة اللي فاتت.",
+   "use": "deficit = الفرق لما المصروف أكتر من الإيراد.",
+   "ex2": "They cut spending to reduce the deficit.",
+   "ex2_ar": "قللوا الإنفاق لتقليل العجز.",
+   "rel": "shortfall (نقص) · gap (فجوة)",
+   "ant": "surplus (فائض)"
+  },
+  {
+   "w": "austerity",
+   "ipa": "/ɒˈsterəti/",
+   "pron": "أوستِرِتي",
+   "pos": "noun",
+   "ar": "تقشف",
+   "ex": "Austerity hit public services hard.",
+   "ex_ar": "التقشف ضرب الخدمات العامة بقوة.",
+   "use": "austerity = تقليل الإنفاق الحكومي بشدة.",
+   "ex2": "Years of austerity followed the crisis.",
+   "ex2_ar": "سنين تقشف جت بعد الأزمة.",
+   "rel": "belt-tightening (شد الحزام)",
+   "ant": "spending (إنفاق)"
+  }
+ ],
+ "grammar": {
+  "title": "Modals of deduction about the past",
+  "ar": "لما نتكلم عن استنتاج في الماضي بنستخدم: must have + تصريف تالت (أكيد حصل)، might/may/could have + تصريف تالت (ممكن حصل)، can't have / couldn't have + تصريف تالت (مستحيل يحصل). ولما نتكلم عن استنتاج في الحاضر: must be / might be / can't be + اسم أو صفة. الفرق بين must have وshould have إن should have بيعني إن الحاجة كانت المفروض تحصل وما حصلتش، ومش استنتاج.",
+  "examples": [
+   [
+    "Turnout was low, so people must have been tired of politics.",
+    "المشاركة كانت ضعيفة، يبقى أكيد الناس زهقوا من السياسة."
+   ],
+   [
+    "The coalition might have lost the rural vote.",
+    "ممكن يكون التحالف خسر صوت الريف."
+   ],
+   [
+    "He can't have won without the union's support.",
+    "مستحيل يكون كسب من غير دعم النقابة."
+   ],
+   [
+    "They should have published the results sooner.",
+    "كان المفروض ينشروا النتائج بدري."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Turnout was only forty percent yesterday.",
+   "ar": "المشاركة كانت 40% بس امبارح."
+  },
+  {
+   "spk": "B",
+   "text": "People must have been tired of the whole campaign.",
+   "ar": "أكيد الناس زهقوا من الحملة كلها."
+  },
+  {
+   "spk": "A",
+   "text": "Or the weather might have kept the older voters at home.",
+   "ar": "أو ممكن الجو خلى الناخبين الكبار في البيت."
+  },
+  {
+   "spk": "B",
+   "text": "The incumbent can't have expected a majority with that turnout.",
+   "ar": "شاغل المنصب مستحيل يكون توقع أغلبية بالمشاركة دي."
+  },
+  {
+   "spk": "A",
+   "text": "Now the two parties will try a coalition.",
+   "ar": "دلوقتي الحزبين هيحاولوا تحالف."
+  },
+  {
+   "spk": "B",
+   "text": "They should have agreed on the manifesto before the election.",
+   "ar": "كان المفروض يتفقوا على البرنامج قبل الانتخابات."
+  },
+  {
+   "spk": "A",
+   "text": "The opposition says the result gives no clear mandate.",
+   "ar": "المعارضة بتقول النتيجة ماعطتش تفويض واضح."
+  },
+  {
+   "spk": "B",
+   "text": "Either way, parliament votes on the budget next week.",
+   "ar": "في الحالتين، البرلمان هيصوّت على الميزانية الأسبوع الجاي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The polls were wrong, so the result ___ a surprise.",
+   "options": [
+    "must have been",
+    "must be being",
+    "should have been",
+    "can't have been"
+   ],
+   "answer": 0,
+   "why": "استنتاج مؤكد في الماضي: must have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ won without those three seats.",
+   "options": [
+    "can't have",
+    "mustn't have",
+    "shouldn't have",
+    "needn't have"
+   ],
+   "answer": 0,
+   "why": "مستحيل حصل: can't have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ published the results earlier.",
+   "options": [
+    "should have",
+    "must have",
+    "can have",
+    "would have"
+   ],
+   "answer": 0,
+   "why": "should have = كان المفروض."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the share of voters who actually voted?",
+   "options": [
+    "turnout",
+    "mandate",
+    "seat",
+    "term"
+   ],
+   "answer": 0,
+   "why": "turnout = نسبة المشاركة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means money the government adds to keep a price low?",
+   "options": [
+    "subsidy",
+    "deficit",
+    "taxation",
+    "austerity"
+   ],
+   "answer": 0,
+   "why": "subsidy = دعم مالي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"turnout\" mean?",
+   "options": [
+    "البرلمان",
+    "نسبة المشاركة",
+    "تحالف حزبي",
+    "أغلبية"
+   ],
+   "answer": 1,
+   "why": "turnout = نسبة المشاركة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"term\" mean?",
+   "options": [
+    "تفويض شعبي",
+    "استفتاء",
+    "فساد",
+    "مدة ولاية"
+   ],
+   "answer": 3,
+   "why": "term = مدة ولاية"
+  },
+  {
+   "type": "fill",
+   "q": "___ voted on the budget.",
+   "answers": [
+    "Parliament"
+   ],
+   "why": "الكلمة المناسبة هنا: parliament (البرلمان)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ decided the question.",
+   "answers": [
+    "referendum"
+   ],
+   "why": "الكلمة المناسبة هنا: referendum (استفتاء)"
+  },
+  {
+   "type": "fill",
+   "q": "___ is the main source of revenue.",
+   "answers": [
+    "Taxation"
+   ],
+   "why": "الكلمة المناسبة هنا: taxation (نظام الضرائب)"
+  },
+  {
+   "type": "fill",
+   "q": "___ hit public services hard.",
+   "answers": [
+    "Austerity"
+   ],
+   "why": "الكلمة المناسبة هنا: austerity (تقشف)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"poll\" mean?",
+   "options": [
+    "فساد",
+    "مقعد برلماني",
+    "تحالف حزبي",
+    "استطلاع رأي"
+   ],
+   "answer": 3,
+   "why": "poll = استطلاع رأي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"legislation\" mean?",
+   "options": [
+    "تشريع",
+    "مدة ولاية",
+    "شفافية",
+    "نظام الضرائب"
+   ],
+   "answer": 0,
+   "why": "legislation = تشريع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"referendum\" mean?",
+   "options": [
+    "استفتاء",
+    "نسبة المشاركة",
+    "مساءلة",
+    "عجز"
+   ],
+   "answer": 0,
+   "why": "referendum = استفتاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lobby\" mean?",
+   "options": [
+    "نسبة المشاركة",
+    "يمارس ضغطًا",
+    "تشريع",
+    "عجز"
+   ],
+   "answer": 1,
+   "why": "lobby = يمارس ضغطًا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"austerity\" mean?",
+   "options": [
+    "نسبة المشاركة",
+    "تقشف",
+    "تشريع",
+    "تفويض شعبي"
+   ],
+   "answer": 1,
+   "why": "austerity = تقشف"
+  }
+ ]
+}

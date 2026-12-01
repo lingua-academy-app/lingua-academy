@@ -1,0 +1,518 @@
+{
+ "id": "en-b2-u16-l3",
+ "lang": "en",
+ "level": "B2",
+ "unit": 16,
+ "unit_title": "Politics and citizenship",
+ "order": 3,
+ "title": "Local government and public services: impersonal passive",
+ "goal": "Discuss councils, services and repairs, and report opinions impersonally.",
+ "explain_ar": "الدرس ده عن الحكومة المحلية والخدمات: council, mayor, municipality, refuse, recycling, sewage, water supply, grid, pothole, pavement, streetlight, zoning, permit, inspector, contractor, tender, procurement, levy, tariff, meter, outage, backlog, hotline, suburb, amenity, infrastructure, municipal, public transport, residents, service charge, regulation, audit, accountable, complaint, demolition, green space. وفي القواعد: المبني للمجهول غير الشخصي (It is said that / is believed to).",
+ "vocab": [
+  {
+   "w": "mayor",
+   "ipa": "/meə/",
+   "pron": "ميَر",
+   "pos": "noun",
+   "ar": "عمدة",
+   "ex": "The mayor opened the new library.",
+   "ex_ar": "العمدة افتتح المكتبة الجديدة.",
+   "use": "mayor = رئيس البلدية المنتخب أو المعين.",
+   "ex2": "The mayor promised cleaner streets.",
+   "ex2_ar": "العمدة وعد بشوارع أنظف.",
+   "rel": "head of the city (رئيس المدينة) · governor (محافظ)"
+  },
+  {
+   "w": "municipality",
+   "ipa": "/mjuːˌnɪsɪˈpæləti/",
+   "pron": "ميونِسِپالِتي",
+   "pos": "noun",
+   "ar": "البلدية",
+   "ex": "The municipality is responsible for waste collection.",
+   "ex_ar": "البلدية مسؤولة عن جمع القمامة.",
+   "use": "municipality = الجهة اللي بتدير خدمات المدينة.",
+   "ex2": "The municipality hired fifty cleaners.",
+   "ex2_ar": "البلدية وظفت خمسين عامل نظافة.",
+   "rel": "local authority (سلطة محلية) · city hall (مبنى البلدية)"
+  },
+  {
+   "w": "refuse",
+   "ipa": "/ˈrefjuːs/",
+   "pron": "رِفيوس",
+   "pos": "noun",
+   "ar": "قمامة",
+   "ex": "Refuse is collected twice a week.",
+   "ex_ar": "القمامة بتتجمع مرتين في الأسبوع.",
+   "use": "refuse (اسم) = القمامة، وبالنطق التاني فعل معناه يرفض.",
+   "ex2": "The refuse truck broke down.",
+   "ex2_ar": "عربية القمامة عطلت.",
+   "rel": "waste (مخلفات) · rubbish (زبالة)"
+  },
+  {
+   "w": "water supply",
+   "ipa": "/ˈwɔːtə səˈplaɪ/",
+   "pron": "ووتَر سَپلاي",
+   "pos": "noun",
+   "ar": "إمداد المياه",
+   "ex": "The water supply was cut for six hours.",
+   "ex_ar": "إمداد المياه اتقطع ست ساعات.",
+   "use": "water supply = شبكة توفير المياه.",
+   "ex2": "The water supply serves 200,000 homes.",
+   "ex2_ar": "شبكة المياه بتخدم 200 ألف بيت.",
+   "rel": "network (شبكة) · mains (شبكة رئيسية)"
+  },
+  {
+   "w": "grid",
+   "ipa": "/ɡrɪd/",
+   "pron": "جرِد",
+   "pos": "noun",
+   "ar": "شبكة كهرباء",
+   "ex": "The grid cannot handle the summer demand.",
+   "ex_ar": "الشبكة ماتقدرش تستحمل طلب الصيف.",
+   "use": "grid = شبكة توزيع الكهرباء.",
+   "ex2": "Solar farms feed the grid.",
+   "ex2_ar": "محطات الشمس بتغذي الشبكة.",
+   "rel": "network (شبكة) · system (منظومة)"
+  },
+  {
+   "w": "pothole",
+   "ipa": "/ˈpɒthəʊl/",
+   "pron": "پوت هول",
+   "pos": "noun",
+   "ar": "حفرة في الطريق",
+   "ex": "A pothole damaged two cars this morning.",
+   "ex_ar": "حفرة في الطريق بوظت عربيتين الصبح.",
+   "use": "pothole = حفرة صغيرة في الأسفلت.",
+   "ex2": "They filled the potholes on our street.",
+   "ex2_ar": "ردموا الحفر في شارعنا.",
+   "rel": "hole (حفرة) · crater (حفرة كبيرة)"
+  },
+  {
+   "w": "streetlight",
+   "ipa": "/ˈstriːtlaɪt/",
+   "pron": "ستريت لايت",
+   "pos": "noun",
+   "ar": "عمود إنارة",
+   "ex": "Two streetlights have been broken for weeks.",
+   "ex_ar": "عمودين إنارة مكسورين من أسابيع.",
+   "use": "streetlight = عمود النور في الشارع.",
+   "ex2": "They installed LED streetlights.",
+   "ex2_ar": "ركبوا أعمدة إنارة LED.",
+   "rel": "lamp post (عمود نور) · lighting (إنارة)"
+  },
+  {
+   "w": "zoning",
+   "ipa": "/ˈzəʊnɪŋ/",
+   "pron": "زونينج",
+   "pos": "noun",
+   "ar": "تقسيم المناطق",
+   "ex": "Zoning rules stop factories being built near homes.",
+   "ex_ar": "قواعد تقسيم المناطق بتمنع بناء مصانع جنب البيوت.",
+   "use": "zoning = تنظيم استخدام الأراضي في المدينة.",
+   "ex2": "They changed the zoning to allow shops.",
+   "ex2_ar": "غيروا التقسيم عشان يسمح بالمحلات.",
+   "rel": "planning (تخطيط) · land use (استخدام الأرض)"
+  },
+  {
+   "w": "permit",
+   "ipa": "/ˈpɜːmɪt/",
+   "pron": "پِرمِت",
+   "pos": "noun",
+   "ar": "تصريح",
+   "ex": "You need a permit to build an extension.",
+   "ex_ar": "محتاج تصريح عشان تبني توسعة.",
+   "use": "permit = وثيقة رسمية بتسمح بعمل حاجة.",
+   "ex2": "The permit took four months to arrive.",
+   "ex2_ar": "التصريح خد أربع شهور يوصل.",
+   "rel": "licence (رخصة) · authorisation (إذن)",
+   "ant": "ban (حظر)"
+  },
+  {
+   "w": "contractor",
+   "ipa": "/kənˈtræktə/",
+   "pron": "كونتراكتَر",
+   "pos": "noun",
+   "ar": "مقاول",
+   "ex": "The contractor finished the road late.",
+   "ex_ar": "المقاول خلص الطريق متأخر.",
+   "use": "contractor = شركة أو شخص بياخد مشروع تنفيذ.",
+   "ex2": "They hired a local contractor.",
+   "ex2_ar": "وظفوا مقاول محلي.",
+   "rel": "builder (بنّاء) · supplier (مورد)"
+  },
+  {
+   "w": "tender",
+   "ipa": "/ˈtendə/",
+   "pron": "تِندَر",
+   "pos": "noun",
+   "ar": "مناقصة",
+   "ex": "Three companies submitted a tender.",
+   "ex_ar": "تلات شركات قدمت مناقصة.",
+   "use": "tender = عرض رسمي لمشروع بمنافسة.",
+   "ex2": "The tender closed without a winner.",
+   "ex2_ar": "المناقصة اتقفلت من غير فايز.",
+   "rel": "bid (عرض) · offer (عرض)"
+  },
+  {
+   "w": "procurement",
+   "ipa": "/prəˈkjʊəmənt/",
+   "pron": "پرُوكيومِنت",
+   "pos": "noun",
+   "ar": "المشتريات والتوريد",
+   "ex": "Procurement rules require three quotes.",
+   "ex_ar": "قواعد التوريد بتطلب تلات عروض أسعار.",
+   "use": "procurement = عملية شراء الخدمات والمعدات.",
+   "ex2": "The procurement process was slow.",
+   "ex2_ar": "عملية التوريد كانت بطيئة.",
+   "rel": "purchasing (شراء) · sourcing (توفير)"
+  },
+  {
+   "w": "levy",
+   "ipa": "/ˈlevi/",
+   "pron": "لِڤي",
+   "pos": "noun",
+   "ar": "رسم إضافي",
+   "ex": "A small levy funds street cleaning.",
+   "ex_ar": "رسم صغير بيمول تنظيف الشوارع.",
+   "use": "levy = مبلغ بتفرضه جهة رسمية.",
+   "ex2": "They added a levy to the water bill.",
+   "ex2_ar": "ضافوا رسم على فاتورة المياه.",
+   "rel": "charge (رسم) · tax (ضريبة)"
+  },
+  {
+   "w": "meter",
+   "ipa": "/ˈmiːtə/",
+   "pron": "ميتَر",
+   "pos": "noun",
+   "ar": "عداد",
+   "ex": "The meter was read remotely.",
+   "ex_ar": "العداد اتقرا عن بعد.",
+   "use": "meter = جهاز بيقيس الاستهلاك.",
+   "ex2": "Our meter shows a leak.",
+   "ex2_ar": "عدادنا بيبين تسريب.",
+   "rel": "gauge (مقياس) · counter (عداد)"
+  },
+  {
+   "w": "outage",
+   "ipa": "/ˈaʊtɪdʒ/",
+   "pron": "آوتِج",
+   "pos": "noun",
+   "ar": "انقطاع الخدمة",
+   "ex": "The power outage lasted three hours.",
+   "ex_ar": "انقطاع الكهربا استمر تلات ساعات.",
+   "use": "outage = توقف مؤقت في خدمة.",
+   "ex2": "Outages increase in summer.",
+   "ex2_ar": "الانقطاعات بتزيد في الصيف.",
+   "rel": "blackout (ظلام تام) · interruption (توقف)"
+  },
+  {
+   "w": "backlog",
+   "ipa": "/ˈbæklɒɡ/",
+   "pron": "باك لوج",
+   "pos": "noun",
+   "ar": "أعمال متراكمة",
+   "ex": "There is a backlog of six hundred repair requests.",
+   "ex_ar": "فيه تراكم ستماية طلب إصلاح.",
+   "use": "backlog = شغل متأخر متراكم.",
+   "ex2": "The backlog grew during the strike.",
+   "ex2_ar": "التراكم كبر وقت الإضراب.",
+   "rel": "pile-up (تراكم) · queue (طابور)"
+  },
+  {
+   "w": "hotline",
+   "ipa": "/ˈhɒtlaɪn/",
+   "pron": "هوت لاين",
+   "pos": "noun",
+   "ar": "خط ساخن",
+   "ex": "The council opened a hotline for complaints.",
+   "ex_ar": "المجلس فتح خط ساخن للشكاوى.",
+   "use": "hotline = رقم مخصص للاتصال السريع.",
+   "ex2": "The hotline answers in two minutes.",
+   "ex2_ar": "الخط الساخن بيرد في دقيقتين.",
+   "rel": "helpline (خط مساعدة) · contact line (خط تواصل)"
+  },
+  {
+   "w": "municipal",
+   "ipa": "/mjuːˈnɪsɪpl/",
+   "pron": "ميونِسِپَل",
+   "pos": "adjective",
+   "ar": "بلدي",
+   "ex": "Municipal workers cleaned the market.",
+   "ex_ar": "عمال البلدية نظفوا السوق.",
+   "use": "municipal = تابع للبلدية.",
+   "ex2": "The municipal budget was cut.",
+   "ex2_ar": "ميزانية البلدية اتقللت.",
+   "rel": "local (محلي) · civic (مدني)"
+  },
+  {
+   "w": "public transport",
+   "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+   "pron": "پَبْلِك ترانسپورت",
+   "pos": "noun",
+   "ar": "المواصلات العامة",
+   "ex": "Public transport is cheaper than driving.",
+   "ex_ar": "المواصلات العامة أرخص من السواقة.",
+   "use": "public transport = الأتوبيسات والقطرات والمترو.",
+   "ex2": "They invested in public transport.",
+   "ex2_ar": "استثمروا في المواصلات العامة.",
+   "rel": "transit (نقل عام) · buses and trains (أتوبيسات وقطرات)"
+  },
+  {
+   "w": "service charge",
+   "ipa": "/ˈsɜːvɪs tʃɑːdʒ/",
+   "pron": "سِرڤِس تشارج",
+   "pos": "noun",
+   "ar": "رسوم خدمة",
+   "ex": "The service charge covers cleaning and lifts.",
+   "ex_ar": "رسوم الخدمة بتغطي النظافة والأسانسير.",
+   "use": "service charge = مبلغ شهري مقابل خدمات المبنى.",
+   "ex2": "They raised the service charge by ten percent.",
+   "ex2_ar": "رفعوا رسوم الخدمة 10%.",
+   "rel": "fee (رسم) · maintenance charge (رسوم صيانة)"
+  }
+ ],
+ "grammar": {
+  "title": "Impersonal passive: it is said that / is believed to",
+  "ar": "لما ننقل رأيًا عامًا من غير ما نحدد مين قاله، بنستخدم المبني للمجهول غير الشخصي: It is said that the service is slow، أو The service is said to be slow. نفس الفكرة مع believed, thought, reported, expected, known, understood. لو الكلام عن الماضي بنقول It is believed that he left، أو He is believed to have left (لاحظ to have + تصريف تالت). الأسلوب ده شايع في الأخبار والتقارير الرسمية لأنه بيبعد المتكلم عن المسؤولية.",
+  "examples": [
+   [
+    "It is said that the buses are always late.",
+    "بيقال إن الأتوبيسات دايمًا متأخرة."
+   ],
+   [
+    "The council is believed to be reviewing the plan.",
+    "بيعتفد إن المجلس بيراجع الخطة."
+   ],
+   [
+    "Repair requests are reported to have doubled.",
+    "بيتبلغ إن طلبات الإصلاح اتضاعفت."
+   ],
+   [
+    "The mayor is expected to announce the budget today.",
+    "متوقع إن العمدة يعلن الميزانية النهاردة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "It is said that half the streetlights don't work.",
+   "ar": "بيقال إن نص أعمدة الإنارة مش شغالة."
+  },
+  {
+   "spk": "B",
+   "text": "The council is believed to be replacing them in stages.",
+   "ar": "بيعتفد إن المجلس بيغيرها على مراحل."
+  },
+  {
+   "spk": "A",
+   "text": "Repair requests are reported to have doubled this year.",
+   "ar": "بيتبلغ إن طلبات الإصلاح اتضاعفت السنة دي."
+  },
+  {
+   "spk": "B",
+   "text": "There's a backlog of six hundred jobs, apparently.",
+   "ar": "فيه تراكم ستماية طلب، على ما يبدو."
+  },
+  {
+   "spk": "A",
+   "text": "Residents are expected to raise it at the next meeting.",
+   "ar": "متوقع إن السكان يطرحوها في الاجتماع الجاي."
+  },
+  {
+   "spk": "B",
+   "text": "The service charge went up, so people want answers.",
+   "ar": "رسوم الخدمة زادت، فالناس عايزة إجابات."
+  },
+  {
+   "spk": "A",
+   "text": "It is understood that the contractor was fined.",
+   "ar": "مفهوم إن المقاول اتغرم."
+  },
+  {
+   "spk": "B",
+   "text": "Good. The department should be accountable for the delay.",
+   "ar": "كويس. الإدارة لازم تكون مسؤولة عن التأخير."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It ___ that the water supply is unsafe.",
+   "options": [
+    "is said",
+    "says",
+    "is saying",
+    "said it"
+   ],
+   "answer": 0,
+   "why": "المبني للمجهول غير الشخصي: It is said that."
+  },
+  {
+   "type": "mcq",
+   "q": "The road ___ to be repaired next month.",
+   "options": [
+    "is expected",
+    "expects",
+    "is expecting",
+    "expected"
+   ],
+   "answer": 0,
+   "why": "is expected to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "He is believed ___ the city ten years ago.",
+   "options": [
+    "to have left",
+    "to leave",
+    "leaving",
+    "left"
+   ],
+   "answer": 0,
+   "why": "للماضي: to have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means waste water carried away in pipes?",
+   "options": [
+    "sewage",
+    "refuse",
+    "tariff",
+    "levy"
+   ],
+   "answer": 0,
+   "why": "sewage = مياه الصرف."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a formal offer to do a project for a price?",
+   "options": [
+    "tender",
+    "permit",
+    "audit",
+    "backlog"
+   ],
+   "answer": 0,
+   "why": "tender = مناقصة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"refuse\" mean?",
+   "options": [
+    "حفرة في الطريق",
+    "قمامة",
+    "شبكة كهرباء",
+    "إمداد المياه"
+   ],
+   "answer": 1,
+   "why": "refuse = قمامة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"contractor\" mean?",
+   "options": [
+    "مناقصة",
+    "المشتريات والتوريد",
+    "رسم إضافي",
+    "مقاول"
+   ],
+   "answer": 3,
+   "why": "contractor = مقاول"
+  },
+  {
+   "type": "fill",
+   "q": "Two ___ have been broken for weeks.",
+   "answers": [
+    "streetlights"
+   ],
+   "why": "الكلمة المناسبة هنا: streetlight (عمود إنارة)"
+  },
+  {
+   "type": "fill",
+   "q": "A small ___ funds street cleaning.",
+   "answers": [
+    "levy"
+   ],
+   "why": "الكلمة المناسبة هنا: levy (رسم إضافي)"
+  },
+  {
+   "type": "fill",
+   "q": "___ is cheaper than driving.",
+   "answers": [
+    "Public transport"
+   ],
+   "why": "الكلمة المناسبة هنا: public transport (المواصلات العامة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ covers cleaning and lifts.",
+   "answers": [
+    "service charge"
+   ],
+   "why": "الكلمة المناسبة هنا: service charge (رسوم خدمة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"water supply\" mean?",
+   "options": [
+    "إمداد المياه",
+    "مناقصة",
+    "انقطاع الخدمة",
+    "عمود إنارة"
+   ],
+   "answer": 0,
+   "why": "water supply = إمداد المياه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"permit\" mean?",
+   "options": [
+    "رسوم خدمة",
+    "تصريح",
+    "المشتريات والتوريد",
+    "أعمال متراكمة"
+   ],
+   "answer": 1,
+   "why": "permit = تصريح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meter\" mean?",
+   "options": [
+    "عمدة",
+    "شبكة كهرباء",
+    "عداد",
+    "خط ساخن"
+   ],
+   "answer": 2,
+   "why": "meter = عداد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"municipal\" mean?",
+   "options": [
+    "تصريح",
+    "شبكة كهرباء",
+    "بلدي",
+    "عمدة"
+   ],
+   "answer": 2,
+   "why": "municipal = بلدي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"service charge\" mean?",
+   "options": [
+    "قمامة",
+    "رسوم خدمة",
+    "عمود إنارة",
+    "مناقصة"
+   ],
+   "answer": 1,
+   "why": "service charge = رسوم خدمة"
+  }
+ ]
+}
