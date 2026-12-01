@@ -1,0 +1,553 @@
+{
+ "id": "en-b2-u12-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 12,
+ "unit_title": "Environment and climate",
+ "order": 1,
+ "title": "Climate change: so, such, too, enough",
+ "goal": "Discuss climate change and its effects, and use so/such/too/enough accurately.",
+ "explain_ar": "الوحدة الجديدة عن البيئة والمناخ: climate, global warming, emission, carbon footprint, fossil fuel, renewable, solar, drought, flood, heatwave, glacier, sea level, deforestation, ecosystem, biodiversity, extinction, habitat, endangered, sustainable, conserve, depletion, ozone layer, rainfall, atmosphere, temperature, crisis, impact. وفي القواعد: so وsuch وtoo وenough، والفرق بينهم في التوكيد وفي التعبير عن النتيجة أو عدم الكفاية.",
+ "vocab": [
+  {
+   "w": "climate",
+   "ipa": "/ˈklaɪmət/",
+   "pron": "كلايمَت",
+   "pos": "noun",
+   "ar": "مناخ",
+   "ex": "The climate here is hotter than it was.",
+   "ex_ar": "المناخ هنا أسخن من زمان.",
+   "use": "climate = مناخ على المدى الطويل. weather = الجو النهاردة.",
+   "ex2": "The climate affects farming directly.",
+   "ex2_ar": "المناخ بيأثر على الزراعة مباشرة.",
+   "rel": "conditions (أحوال) · weather (جو)"
+  },
+  {
+   "w": "global warming",
+   "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+   "pron": "جلوبَل وورمِنغ",
+   "pos": "noun",
+   "ar": "الاحتباس الحراري",
+   "ex": "Global warming melts the glaciers faster.",
+   "ex_ar": "الاحتباس الحراري بيذوّب المثلجات أسرع.",
+   "use": "global warming = ارتفاع حرارة الأرض.",
+   "ex2": "Scientists link floods to global warming.",
+   "ex2_ar": "العلماء بيربطوا الفيضانات بالاحتباس الحراري.",
+   "rel": "heating (سخونة) · climate change (تغير المناخ)",
+   "ant": "cooling (تبريد)"
+  },
+  {
+   "w": "fossil fuel",
+   "ipa": "/ˈfɒsl fjuːəl/",
+   "pron": "فُوسِل فيُوَل",
+   "pos": "noun",
+   "ar": "وقود أحفوري",
+   "ex": "Fossil fuels still power most factories.",
+   "ex_ar": "الوقود الأحفوري لسه بيشغل معظم المصانع.",
+   "use": "fossil fuel = فحم وغاز وبترول.",
+   "ex2": "Burning fossil fuels raises temperatures.",
+   "ex2_ar": "حرق الوقود الأحفوري بيرفع الحرارة.",
+   "rel": "coal (فحم) · oil (بترول)",
+   "ant": "renewable energy (طاقة متجددة)"
+  },
+  {
+   "w": "renewable",
+   "ipa": "/rɪˈnjuːəbl/",
+   "pron": "رِنيُوَبَل",
+   "pos": "adjective",
+   "ar": "متجدد",
+   "ex": "Renewable energy is cheaper than before.",
+   "ex_ar": "الطاقة المتجددة أرخص من قبل.",
+   "use": "renewable = متجدد (شمس، رياح، ميه).",
+   "ex2": "The country invests in renewable power.",
+   "ex2_ar": "البلد بيستثمر في الطاقة المتجددة.",
+   "rel": "sustainable (مستدام) · clean (نظيف)",
+   "ant": "finite (محدود)"
+  },
+  {
+   "w": "solar",
+   "ipa": "/ˈsəʊlə/",
+   "pron": "سُولَر",
+   "pos": "adjective",
+   "ar": "شمسي",
+   "ex": "They installed solar panels on the roof.",
+   "ex_ar": "هما ركبوا ألواح شمسية على السطح.",
+   "use": "solar = متعلق بالشمس. solar panel = لوح شمسي.",
+   "ex2": "Solar power works well in the desert.",
+   "ex2_ar": "الطاقة الشمسية بتشتغل كويس في الصحرا.",
+   "rel": "sun-powered (بالشمس) · photovoltaic (كهروضوئي)"
+  },
+  {
+   "w": "drought",
+   "ipa": "/draʊt/",
+   "pron": "دراوت",
+   "pos": "noun",
+   "ar": "جفاف",
+   "ex": "The drought lasted eighteen months.",
+   "ex_ar": "الجفاف استمر تمنتاشر شهر.",
+   "use": "drought = فترة بدون مطر.",
+   "ex2": "Farmers lost their crops in the drought.",
+   "ex2_ar": "الفلاحين خسروا محاصيلهم في الجفاف.",
+   "rel": "dry spell (جفاف) · water shortage (نقص ميه)",
+   "ant": "flood (فيضان)"
+  },
+  {
+   "w": "flood",
+   "ipa": "/flʌd/",
+   "pron": "فلَد",
+   "pos": "noun / verb",
+   "ar": "فيضان / يغرق",
+   "ex": "The flood destroyed three villages.",
+   "ex_ar": "الفيضان دمر تلات قرى.",
+   "use": "flood = فيضان، والفعل يغرق.",
+   "ex2": "Heavy rain flooded the streets.",
+   "ex2_ar": "المطر الغزير غرّق الشوارع.",
+   "rel": "deluge (طوفان) · overflow (طفح)",
+   "ant": "drought (جفاف)"
+  },
+  {
+   "w": "heatwave",
+   "ipa": "/ˈhiːtweɪv/",
+   "pron": "هِيت ويف",
+   "pos": "noun",
+   "ar": "موجة حر",
+   "ex": "A heatwave hit the city last week.",
+   "ex_ar": "موجة حر ضربت المدينة الأسبوع اللي فات.",
+   "use": "heatwave = فترة حر شديد.",
+   "ex2": "The heatwave closed the schools early.",
+   "ex2_ar": "موجة الحر قفلت المدارس بدري.",
+   "rel": "hot spell (موجة حر) · warmth (دفء)",
+   "ant": "cold snap (موجة برد)"
+  },
+  {
+   "w": "glacier",
+   "ipa": "/ˈɡlæsiə/",
+   "pron": "جلاسيَر",
+   "pos": "noun",
+   "ar": "نهر جليدي",
+   "ex": "The glacier has shrunk by a third.",
+   "ex_ar": "النهر الجليدي قل بمقدار التلت.",
+   "use": "glacier = كتلة جليد متحركة.",
+   "ex2": "Glaciers feed many rivers in summer.",
+   "ex2_ar": "الأنهار الجليدية بتغذي أنهار كتير في الصيف.",
+   "rel": "ice sheet (غطاء جليدي) · ice (جليد)"
+  },
+  {
+   "w": "sea level",
+   "ipa": "/ˈsiː levl/",
+   "pron": "سي لِفِل",
+   "pos": "noun",
+   "ar": "منسوب البحر",
+   "ex": "Sea level is rising every year.",
+   "ex_ar": "منسوب البحر بيرتفع كل سنة.",
+   "use": "sea level = مستوى سطح البحر.",
+   "ex2": "Coastal towns fear a rise in sea level.",
+   "ex2_ar": "المدن الساحلية خايفة من ارتفاع منسوب البحر.",
+   "rel": "waterline (خط الميه) · height (ارتفاع)"
+  },
+  {
+   "w": "ecosystem",
+   "ipa": "/ˈiːkəʊsɪstəm/",
+   "pron": "إيكُوسِستَم",
+   "pos": "noun",
+   "ar": "نظام بيئي",
+   "ex": "Every lake is a small ecosystem.",
+   "ex_ar": "كل بحيرة نظام بيئي صغير.",
+   "use": "ecosystem = النظام البيئي المتكامل.",
+   "ex2": "Pollution damaged the coastal ecosystem.",
+   "ex2_ar": "التلوث أذى النظام البيئي الساحلي.",
+   "rel": "environment (بيئة) · habitat (موطن)"
+  },
+  {
+   "w": "extinction",
+   "ipa": "/ɪkˈstɪŋkʃn/",
+   "pron": "إكستِنكشَن",
+   "pos": "noun",
+   "ar": "انقراض",
+   "ex": "Many birds face extinction within decades.",
+   "ex_ar": "طيور كتير مهددة بالانقراض في عقود.",
+   "use": "extinction = انقراض. extinct = منقرض.",
+   "ex2": "Hunting pushed the species to extinction.",
+   "ex2_ar": "الصيد دفع النوع للانقراض.",
+   "rel": "disappearance (اختفاء) · loss (فقدان)",
+   "ant": "survival (بقاء)"
+  },
+  {
+   "w": "habitat",
+   "ipa": "/ˈhæbɪtæt/",
+   "pron": "هابِتات",
+   "pos": "noun",
+   "ar": "موطن طبيعي",
+   "ex": "The bird's habitat is under threat.",
+   "ex_ar": "الموطن الطبيعي للطير في خطر.",
+   "use": "habitat = المكان الطبيعي اللي بيعيش فيه الكائن.",
+   "ex2": "New roads destroy habitats quickly.",
+   "ex2_ar": "الطرق الجديدة بتدمر المواطن بسرعة.",
+   "rel": "home (موطن) · environment (بيئة)"
+  },
+  {
+   "w": "endangered",
+   "ipa": "/ɪnˈdeɪndʒəd/",
+   "pron": "إندينجَرِد",
+   "pos": "adjective",
+   "ar": "مهدد بالانقراض",
+   "ex": "The turtle is an endangered species.",
+   "ex_ar": "السلحفاة نوع مهدد بالانقراض.",
+   "use": "endangered = مهدد بالانقراض.",
+   "ex2": "Laws protect endangered animals.",
+   "ex2_ar": "القوانين بتحمي الحيوانات المهددة.",
+   "rel": "at risk (في خطر) · threatened (مهدد)",
+   "ant": "common (شائع)"
+  },
+  {
+   "w": "conserve",
+   "ipa": "/kənˈsɜːv/",
+   "pron": "كُنسيرف",
+   "pos": "verb",
+   "ar": "يحافظ على",
+   "ex": "We must conserve water in summer.",
+   "ex_ar": "لازم نحافظ على الميه في الصيف.",
+   "use": "conserve = يحافظ على مورد طبيعي. conservation = محافظة.",
+   "ex2": "The park conserves rare plants.",
+   "ex2_ar": "المحمية بتحافظ على نباتات نادرة.",
+   "rel": "preserve (يحفظ) · save (يوفر)",
+   "ant": "waste (يهدر)"
+  },
+  {
+   "w": "depletion",
+   "ipa": "/dɪˈpliːʃn/",
+   "pron": "دِبلِيشَن",
+   "pos": "noun",
+   "ar": "نضوب / استنزاف",
+   "ex": "Depletion of fish stocks worries fishermen.",
+   "ex_ar": "نضوب مخزون الأسماك بيقلق الصيادين.",
+   "use": "depletion = استنزاف مورد لحد ما يخلص. deplete = يستنزف.",
+   "ex2": "Water depletion is a serious problem.",
+   "ex2_ar": "استنزاف الميه مشكلة خطيرة.",
+   "rel": "exhaustion (إنهاك) · draining (تصفية)",
+   "ant": "replenishment (تعبئة)"
+  },
+  {
+   "w": "ozone layer",
+   "ipa": "/ˈəʊzəʊn ˈleɪə/",
+   "pron": "أُوزُون ليَر",
+   "pos": "noun",
+   "ar": "طبقة الأوزون",
+   "ex": "The ozone layer protects us from the sun.",
+   "ex_ar": "طبقة الأوزون بتحمينا من الشمس.",
+   "use": "ozone layer = طبقة الأوزون.",
+   "ex2": "Chemicals damaged the ozone layer badly.",
+   "ex2_ar": "كيماويات أذت طبقة الأوزون بشدة.",
+   "rel": "atmosphere (غلاف جوي) · shield (درع)"
+  },
+  {
+   "w": "rainfall",
+   "ipa": "/ˈreɪnfɔːl/",
+   "pron": "رينفُول",
+   "pos": "noun",
+   "ar": "كمية المطر",
+   "ex": "Rainfall has dropped by twenty percent.",
+   "ex_ar": "كمية المطر قلت بعشرين في المية.",
+   "use": "rainfall = كمية المطر في منطقة أو فترة.",
+   "ex2": "Farmers depend on steady rainfall.",
+   "ex2_ar": "الفلاحين بيعتمدوا على مطر منتظم.",
+   "rel": "precipitation (تساقط) · rain (مطر)",
+   "ant": "drought (جفاف)"
+  },
+  {
+   "w": "sea",
+   "ipa": "/siː/",
+   "pron": "سي",
+   "pos": "noun",
+   "ar": "بحر",
+   "ex": "The sea covers most of the planet.",
+   "ex_ar": "البحر بيغطي معظم الكوكب.",
+   "use": "sea = بحر. at sea = في البحر.",
+   "ex2": "Plastic waste reaches the sea every day.",
+   "ex2_ar": "مخلفات البلاستيك بتوصل البحر كل يوم.",
+   "rel": "ocean (محيط) · waters (مياه)"
+  },
+  {
+   "w": "atmosphere",
+   "ipa": "/ˈætməsfɪə/",
+   "pron": "آتمُوسفير",
+   "pos": "noun",
+   "ar": "الغلاف الجوي / جو عام",
+   "ex": "The atmosphere traps heat from the sun.",
+   "ex_ar": "الغلاف الجوي بيحبس حرارة الشمس.",
+   "use": "atmosphere = الغلاف الجوي، أو الجو النفسي.",
+   "ex2": "The restaurant has a calm atmosphere.",
+   "ex2_ar": "المطعم فيه جو هادي.",
+   "rel": "air (هوا) · mood (مزاج)"
+  }
+ ],
+ "grammar": {
+  "title": "so and such, too and enough",
+  "ar": "so + صفة: It was so hot that we stayed inside. such + اسم: It was such a hot day that we stayed inside. too + صفة = أكتر من اللازم بشكل يمنع حاجة: It is too hot to work. صفة + enough = كفاية: The river is warm enough to swim in. ولاحظ الفرق: too بتعني مشكلة، enough بتعني كفاية، وso/such لوحدهم بيأكدوا وبيربطوا بـ that.",
+  "examples": [
+   [
+    "It was so hot that the roads melted.",
+    "الحر كان قوي لدرجة إن الشوارع ساحت."
+   ],
+   [
+    "It was such a dry summer that the lake shrank.",
+    "كان صيف جاف لدرجة إن البحيرة قلت."
+   ],
+   [
+    "The water is too polluted to drink.",
+    "الميه متلوثة أكتر من اللازم للشرب."
+   ],
+   [
+    "The village is not warm enough in winter.",
+    "القرية مش دافية كفاية في الشتا."
+   ],
+   [
+    "There is so much plastic in the sea.",
+    "فيه بلاستيك كتير جدًا في البحر."
+   ],
+   [
+    "They had such heavy rain that the river flooded.",
+    "كان عندهم مطر غزير لدرجة إن النهر فاض."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It was so a hot day.",
+    "It was such a hot day.",
+    "such + اسم، so + صفة."
+   ],
+   [
+    "The air is too polluted that we stay home.",
+    "The air is so polluted that we stay home.",
+    "so ... that للنتيجة."
+   ],
+   [
+    "It is enough warm.",
+    "It is warm enough.",
+    "enough بعد الصفة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you read the report on climate change?",
+   "ar": "قريت التقرير عن تغير المناخ؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The carbon footprint of cities is such a problem now.",
+   "ar": "أيوه. البصمة الكربونية للمدن بقت مشكلة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Emissions are still rising, and the heatwave was so strong.",
+   "ar": "الانبعاثات لسه بتزيد، وموجة الحر كانت قوية جدًا."
+  },
+  {
+   "spk": "B",
+   "text": "The drought was too long for the farmers to survive.",
+   "ar": "الجفاف كان أطول من اللازم عشان الفلاحين يستحملوا."
+  },
+  {
+   "spk": "A",
+   "text": "Are renewable sources enough for the whole country?",
+   "ar": "الطاقة المتجددة كفاية للبلد كلها؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not yet, but solar power is growing fast.",
+   "ar": "لسه لأ، بس الطاقة الشمسية بتزيد بسرعة."
+  },
+  {
+   "spk": "A",
+   "text": "Sea level rise is the impact I worry about most.",
+   "ar": "ارتفاع منسوب البحر هو الأثر اللي بقلقني أكتر."
+  },
+  {
+   "spk": "B",
+   "text": "We need a sustainable plan before the next crisis.",
+   "ar": "محتاجين خطة مستدامة قبل الأزمة الجاية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It was ___ hot that the roads melted.",
+   "options": [
+    "so",
+    "such",
+    "too",
+    "enough"
+   ],
+   "answer": 0,
+   "why": "so + صفة + that."
+  },
+  {
+   "type": "mcq",
+   "q": "It was ___ a dry summer that the lake shrank.",
+   "options": [
+    "such",
+    "so",
+    "too",
+    "very"
+   ],
+   "answer": 0,
+   "why": "such + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "The water is ___ polluted to drink.",
+   "options": [
+    "too",
+    "so",
+    "enough",
+    "such"
+   ],
+   "answer": 0,
+   "why": "too + صفة = أكتر من اللازم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a long period with no rain\"?",
+   "options": [
+    "drought",
+    "flood",
+    "heatwave",
+    "glacier"
+   ],
+   "answer": 0,
+   "why": "drought = جفاف."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the variety of living things in a place\"?",
+   "options": [
+    "biodiversity",
+    "ecosystem",
+    "emission",
+    "atmosphere"
+   ],
+   "answer": 0,
+   "why": "biodiversity = تنوع بيولوجي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fossil fuel\" mean?",
+   "options": [
+    "جفاف",
+    "وقود أحفوري",
+    "شمسي",
+    "متجدد"
+   ],
+   "answer": 1,
+   "why": "fossil fuel = وقود أحفوري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sea level\" mean?",
+   "options": [
+    "نظام بيئي",
+    "انقراض",
+    "موطن طبيعي",
+    "منسوب البحر"
+   ],
+   "answer": 3,
+   "why": "sea level = منسوب البحر"
+  },
+  {
+   "type": "fill",
+   "q": "___ energy is cheaper than before.",
+   "answers": [
+    "Renewable"
+   ],
+   "why": "الكلمة المناسبة هنا: renewable (متجدد)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ has shrunk by a third.",
+   "answers": [
+    "glacier"
+   ],
+   "why": "الكلمة المناسبة هنا: glacier (نهر جليدي)"
+  },
+  {
+   "type": "fill",
+   "q": "___ of fish stocks worries fishermen.",
+   "answers": [
+    "Depletion"
+   ],
+   "why": "الكلمة المناسبة هنا: depletion (نضوب / استنزاف)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ covers most of the planet.",
+   "answers": [
+    "sea"
+   ],
+   "why": "الكلمة المناسبة هنا: sea (بحر)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"climate\" mean?",
+   "options": [
+    "مناخ",
+    "متجدد",
+    "انقراض",
+    "موجة حر"
+   ],
+   "answer": 0,
+   "why": "climate = مناخ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"solar\" mean?",
+   "options": [
+    "شمسي",
+    "موجة حر",
+    "انقراض",
+    "نضوب / استنزاف"
+   ],
+   "answer": 0,
+   "why": "solar = شمسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"glacier\" mean?",
+   "options": [
+    "الغلاف الجوي / جو عام",
+    "نهر جليدي",
+    "انقراض",
+    "نضوب / استنزاف"
+   ],
+   "answer": 1,
+   "why": "glacier = نهر جليدي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"habitat\" mean?",
+   "options": [
+    "موطن طبيعي",
+    "الغلاف الجوي / جو عام",
+    "نضوب / استنزاف",
+    "متجدد"
+   ],
+   "answer": 0,
+   "why": "habitat = موطن طبيعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ozone layer\" mean?",
+   "options": [
+    "طبقة الأوزون",
+    "متجدد",
+    "موجة حر",
+    "الغلاف الجوي / جو عام"
+   ],
+   "answer": 0,
+   "why": "ozone layer = طبقة الأوزون"
+  }
+ ]
+}

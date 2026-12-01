@@ -1,0 +1,446 @@
+{
+ "id": "en-b2-u12-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 12,
+ "unit_title": "Environment and climate",
+ "order": 4,
+ "title": "Unit 12 review test: Environment and climate",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة الثانية عشر: كلمات المناخ والتلوث والحياة البرية، وقواعد الوحدة (so/such/too/enough، passive reporting، وأدوات التناقض although/despite/whereas). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "toxic",
+   "ipa": "/ˈtɒksɪk/",
+   "pron": "تُوكسِك",
+   "pos": "adjective",
+   "ar": "سام",
+   "ex": "The factory dumped toxic waste nearby.",
+   "ex_ar": "المصنع رمى مخلفات سامة جنبه.",
+   "use": "toxic = سام. toxin = سم.",
+   "ex2": "Toxic smoke reached the school.",
+   "ex2_ar": "دخان سام وصل المدرسة.",
+   "rel": "poisonous (سام) · harmful (ضار)",
+   "ant": "safe (آمن)"
+  },
+  {
+   "w": "species",
+   "ipa": "/ˈspiːʃiːz/",
+   "pron": "سبِيشِيز",
+   "pos": "noun",
+   "ar": "نوع / فصيلة",
+   "ex": "Three species of birds nest here.",
+   "ex_ar": "تلات أنواع من الطيور بتعشش هنا.",
+   "use": "species = نوع (مفرد وجمع زي ما هو).",
+   "ex2": "This species is found only in Egypt.",
+   "ex2_ar": "النوع ده موجود في مصر بس.",
+   "rel": "kind (نوع) · type (صنف)"
+  },
+  {
+   "w": "thrive",
+   "ipa": "/θraɪv/",
+   "pron": "ثرايف",
+   "pos": "verb",
+   "ar": "ينمو بقوة / يزدهر",
+   "ex": "The birds thrive in the new reserve.",
+   "ex_ar": "الطيور بتنمو بقوة في المحمية الجديدة.",
+   "use": "thrive = ينمو وي prosper. thriving = مزدهر.",
+   "ex2": "Businesses thrive near the park.",
+   "ex2_ar": "الأعمال بتزدهر جنب المحمية.",
+   "rel": "flourish (يزدهر) · prosper (ينجح)",
+   "ant": "decline (يتراجع)"
+  },
+  {
+   "w": "leak",
+   "ipa": "/liːk/",
+   "pron": "لِيك",
+   "pos": "noun / verb",
+   "ar": "تسريب / يسرب",
+   "ex": "A leak in the tank polluted the stream.",
+   "ex_ar": "تسريب في الخزان لوّث الجدول.",
+   "use": "leak = تسريب، والفعل يسرب.",
+   "ex2": "Gas was leaking for two hours.",
+   "ex2_ar": "الغاز كان بيسرب لمدة ساعتين.",
+   "rel": "spill (انسكاب) · escape (تسرب)"
+  },
+  {
+   "w": "atmosphere",
+   "ipa": "/ˈætməsfɪə/",
+   "pron": "آتمُوسفير",
+   "pos": "noun",
+   "ar": "الغلاف الجوي / جو عام",
+   "ex": "The atmosphere traps heat from the sun.",
+   "ex_ar": "الغلاف الجوي بيحبس حرارة الشمس.",
+   "use": "atmosphere = الغلاف الجوي، أو الجو النفسي.",
+   "ex2": "The restaurant has a calm atmosphere.",
+   "ex2_ar": "المطعم فيه جو هادي.",
+   "rel": "air (هوا) · mood (مزاج)"
+  },
+  {
+   "w": "depletion",
+   "ipa": "/dɪˈpliːʃn/",
+   "pron": "دِبلِيشَن",
+   "pos": "noun",
+   "ar": "نضوب / استنزاف",
+   "ex": "Depletion of fish stocks worries fishermen.",
+   "ex_ar": "نضوب مخزون الأسماك بيقلق الصيادين.",
+   "use": "depletion = استنزاف مورد لحد ما يخلص. deplete = يستنزف.",
+   "ex2": "Water depletion is a serious problem.",
+   "ex2_ar": "استنزاف الميه مشكلة خطيرة.",
+   "rel": "exhaustion (إنهاك) · draining (تصفية)",
+   "ant": "replenishment (تعبئة)"
+  },
+  {
+   "w": "recycle",
+   "ipa": "/ˌriːˈsaɪkl/",
+   "pron": "رِيسايكل",
+   "pos": "verb",
+   "ar": "يعيد التدوير",
+   "ex": "They recycle glass and paper at school.",
+   "ex_ar": "هما بيعيدوا تدوير الزجاج والورق في المدرسة.",
+   "use": "recycle = يعيد التدوير. recycling = إعادة تدوير.",
+   "ex2": "Only a third of plastic is recycled.",
+   "ex2_ar": "ثلث البلاستيك بس بيتعاد تدويره.",
+   "rel": "reuse (يعيد الاستخدام) · recover (يستعيد)",
+   "ant": "discard (يتخلص)"
+  },
+  {
+   "w": "heatwave",
+   "ipa": "/ˈhiːtweɪv/",
+   "pron": "هِيت ويف",
+   "pos": "noun",
+   "ar": "موجة حر",
+   "ex": "A heatwave hit the city last week.",
+   "ex_ar": "موجة حر ضربت المدينة الأسبوع اللي فات.",
+   "use": "heatwave = فترة حر شديد.",
+   "ex2": "The heatwave closed the schools early.",
+   "ex2_ar": "موجة الحر قفلت المدارس بدري.",
+   "rel": "hot spell (موجة حر) · warmth (دفء)",
+   "ant": "cold snap (موجة برد)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 12 review",
+  "ar": "مراجعة قواعد الوحدة: so وsuch وtoo وenough، passive reporting (It is said that / is believed to have)، وأدوات التناقض (although، despite، whereas، however).",
+  "examples": [
+   [
+    "It was so hot that the roads melted.",
+    "الحر كان قوي لدرجة إن الشوارع ساحت."
+   ],
+   [
+    "The river is said to be polluted.",
+    "بيتقال إن النهر متلوث."
+   ],
+   [
+    "Although the reserve is protected, poaching continues.",
+    "مع إن المحمية محمية، الصيد غير القانوني مستمر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The drought was so long that the wetland dried.",
+   "ar": "الجفاف كان طويل لدرجة إن الأرض الرطبة نشفت."
+  },
+  {
+   "spk": "B",
+   "text": "It is reported that the rainfall was the lowest in years.",
+   "ar": "اتقال في التقارير إن كمية المطر كانت الأقل من سنين."
+  },
+  {
+   "spk": "A",
+   "text": "Despite the heat, the rangers kept tracking the species.",
+   "ar": "رغم الحر، الحراس كمّلوا تتبع الأنواع."
+  },
+  {
+   "spk": "B",
+   "text": "The reserve is small, whereas the habitat it protects is huge.",
+   "ar": "المحمية صغيرة، بينما الموطن اللي بتحميه ضخم."
+  },
+  {
+   "spk": "A",
+   "text": "Is the air polluted enough to affect the birds?",
+   "ar": "الهوا متلوث لدرجة يأثر على الطيور؟"
+  },
+  {
+   "spk": "B",
+   "text": "The smog is said to have reached the nest area.",
+   "ar": "بيتقال إن الضباب الدخاني وصل منطقة الأعشاش."
+  },
+  {
+   "spk": "A",
+   "text": "Then the recycling plan is too slow for them.",
+   "ar": "يبقى خطة إعادة التدوير بطيئة أوي بالنسبة لهم."
+  },
+  {
+   "spk": "B",
+   "text": "We need such a strong plan that emissions fall this year.",
+   "ar": "محتاجين خطة قوية لدرجة إن الانبعاثات تقل السنة دي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It was ___ hot that the roads melted.",
+   "options": [
+    "so",
+    "such",
+    "too",
+    "enough"
+   ],
+   "answer": 0,
+   "why": "so + صفة + that."
+  },
+  {
+   "type": "mcq",
+   "q": "The water is ___ polluted to drink.",
+   "options": [
+    "too",
+    "so",
+    "such",
+    "enough"
+   ],
+   "answer": 0,
+   "why": "too + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "It ___ that the factory polluted the river.",
+   "options": [
+    "is said",
+    "says",
+    "said",
+    "is saying"
+   ],
+   "answer": 0,
+   "why": "It is said that."
+  },
+  {
+   "type": "mcq",
+   "q": "The leak is thought ___ started on Monday.",
+   "options": [
+    "to have",
+    "to",
+    "have",
+    "having"
+   ],
+   "answer": 0,
+   "why": "to have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the reserve is protected, poaching still happens.",
+   "options": [
+    "Although",
+    "Despite",
+    "In spite of",
+    "However"
+   ],
+   "answer": 0,
+   "why": "although + جملة."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the heavy rain, the rangers kept patrolling.",
+   "options": [
+    "Despite",
+    "Although",
+    "Even though",
+    "Whereas"
+   ],
+   "answer": 0,
+   "why": "despite + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to break down naturally\"?",
+   "options": [
+    "decompose",
+    "dispose",
+    "dump",
+    "purify"
+   ],
+   "answer": 0,
+   "why": "decompose = يتحلل."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"illegal hunting\"?",
+   "options": [
+    "poaching",
+    "breeding",
+    "nesting",
+    "migration"
+   ],
+   "answer": 0,
+   "why": "poaching = صيد غير قانوني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"toxic\" mean?",
+   "options": [
+    "وقود أحفوري",
+    "الاحتباس الحراري",
+    "مناخ",
+    "سام"
+   ],
+   "answer": 3,
+   "why": "toxic = سام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"species\" mean?",
+   "options": [
+    "نوع / فصيلة",
+    "متجدد",
+    "شمسي",
+    "جفاف"
+   ],
+   "answer": 0,
+   "why": "species = نوع / فصيلة"
+  },
+  {
+   "type": "fill",
+   "q": "The birds ___ in the new reserve.",
+   "answers": [
+    "thrive"
+   ],
+   "why": "الكلمة المناسبة هنا: thrive (ينمو بقوة / يزدهر)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ in the tank polluted the stream.",
+   "answers": [
+    "leak"
+   ],
+   "why": "الكلمة المناسبة هنا: leak (تسريب / يسرب)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ traps heat from the sun.",
+   "answers": [
+    "atmosphere"
+   ],
+   "why": "الكلمة المناسبة هنا: atmosphere (الغلاف الجوي / جو عام)"
+  },
+  {
+   "type": "fill",
+   "q": "___ of fish stocks worries fishermen.",
+   "answers": [
+    "Depletion"
+   ],
+   "why": "الكلمة المناسبة هنا: depletion (نضوب / استنزاف)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"recycle\" mean?",
+   "options": [
+    "فيضان / يغرق",
+    "يعيد التدوير",
+    "منسوب البحر",
+    "نهر جليدي"
+   ],
+   "answer": 1,
+   "why": "recycle = يعيد التدوير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"heatwave\" mean?",
+   "options": [
+    "انقراض",
+    "موطن طبيعي",
+    "نظام بيئي",
+    "موجة حر"
+   ],
+   "answer": 3,
+   "why": "heatwave = موجة حر"
+  },
+  {
+   "type": "fill",
+   "q": "The factory dumped ___ waste nearby.",
+   "answers": [
+    "toxic"
+   ],
+   "why": "الكلمة المناسبة هنا: toxic (سام)"
+  },
+  {
+   "type": "fill",
+   "q": "Three ___ of birds nest here.",
+   "answers": [
+    "species"
+   ],
+   "why": "الكلمة المناسبة هنا: species (نوع / فصيلة)"
+  },
+  {
+   "type": "fill",
+   "q": "The birds ___ in the new reserve.",
+   "answers": [
+    "thrive"
+   ],
+   "why": "الكلمة المناسبة هنا: thrive (ينمو بقوة / يزدهر)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"toxic\" mean?",
+   "options": [
+    "سام",
+    "انقراض",
+    "نظام بيئي",
+    "موطن طبيعي"
+   ],
+   "answer": 0,
+   "why": "toxic = سام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"species\" mean?",
+   "options": [
+    "طبقة الأوزون",
+    "نوع / فصيلة",
+    "يحافظ على",
+    "مهدد بالانقراض"
+   ],
+   "answer": 1,
+   "why": "species = نوع / فصيلة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"thrive\" mean?",
+   "options": [
+    "ملوث",
+    "كمية المطر",
+    "ينمو بقوة / يزدهر",
+    "بحر"
+   ],
+   "answer": 2,
+   "why": "thrive = ينمو بقوة / يزدهر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"leak\" mean?",
+   "options": [
+    "تسريب / يسرب",
+    "ضباب دخاني",
+    "مياه صرف صحي",
+    "عادم العربيات"
+   ],
+   "answer": 0,
+   "why": "leak = تسريب / يسرب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"atmosphere\" mean?",
+   "options": [
+    "الغلاف الجوي / جو عام",
+    "مقلب قمامة / دفن",
+    "قابل لإعادة الاستخدام",
+    "مخلفات / يهدر"
+   ],
+   "answer": 0,
+   "why": "atmosphere = الغلاف الجوي / جو عام"
+  }
+ ]
+}
