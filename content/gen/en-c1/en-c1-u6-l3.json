@@ -1,0 +1,529 @@
+{
+ "id": "en-c1-u6-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 6,
+ "unit_title": "Language, knowledge and thought",
+ "order": 3,
+ "title": "Society and civilization: abstract nouns with prepositions",
+ "goal": "Discuss society, values and civilization, and use the right preposition after abstract nouns.",
+ "explain_ar": "الدرس ده عن المجتمع والحضارة: civilization, culture, superstition, mythology, theology, philosophy, ethics, morality, virtue, vice, injustice, liberty, tyranny, revolution, modernity, antiquity, legacy, barbarism, democracy, diplomacy. وفي القواعد: حروف الجر بعد الأسماء المجردة.",
+ "vocab": [
+  {
+   "w": "civilization",
+   "ipa": "/ˌsɪvɪlaɪˈzeɪʃn/",
+   "pron": "سيفِلايزيشن",
+   "pos": "noun",
+   "ar": "حضارة",
+   "ex": "The Egyptian civilization is ancient.",
+   "ex_ar": "الحضارة المصرية قديمة.",
+   "use": "civilization = مجتمع متقدم بثقافة وتنظيم، وبتتكتب civilisation بالبريطاني.",
+   "ex2": "Rivers helped early civilization grow.",
+   "ex2_ar": "الأنهار ساعدت الحضارة المبكرة تكبر.",
+   "rel": "culture (ثقافة) · society (مجتمع)",
+   "ant": "barbarism (همجية)"
+  },
+  {
+   "w": "culture",
+   "ipa": "/ˈkʌltʃə/",
+   "pron": "كالتشَر",
+   "pos": "noun",
+   "ar": "ثقافة",
+   "ex": "Egyptian culture is rich and diverse.",
+   "ex_ar": "الثقافة المصرية غنية ومتنوعة.",
+   "use": "culture = عادات وفنون وأفكار شعب، وكمان مزرعة بكتيريا في المعمل.",
+   "ex2": "The lab grew a bacteria culture.",
+   "ex2_ar": "المعمل ربّى مزرعة بكتيريا.",
+   "rel": "civilization (حضارة) · heritage (تراث)"
+  },
+  {
+   "w": "superstition",
+   "ipa": "/ˌsuːpəˈstɪʃn/",
+   "pron": "سوبرستيشن",
+   "pos": "noun",
+   "ar": "خرافة واعتقاد خرافي",
+   "ex": "Breaking a mirror is a common superstition.",
+   "ex_ar": "كسر المراية خرافة منتشرة.",
+   "use": "superstition = اعتقاد من غير أساس علمي في الحظ والنحس.",
+   "ex2": "He dismissed it as mere superstition.",
+   "ex2_ar": "رفضها باعتبارها خرافة.",
+   "rel": "myth (أسطورة) · belief (اعتقاد)",
+   "ant": "science (علم)"
+  },
+  {
+   "w": "mythology",
+   "ipa": "/mɪˈθɒlədʒi/",
+   "pron": "ميثولوجي",
+   "pos": "noun",
+   "ar": "علم الأساطير",
+   "ex": "Greek mythology is full of gods.",
+   "ex_ar": "الأساطير اليونانية مليانة آلهة.",
+   "use": "mythology = مجموعة أساطير شعب أو دراستها.",
+   "ex2": "She teaches mythology at university.",
+   "ex2_ar": "بتدرس الأساطير في الجامعة.",
+   "rel": "legend (أسطورة) · folklore (تراث شعبي)"
+  },
+  {
+   "w": "theology",
+   "ipa": "/θiˈɒlədʒi/",
+   "pron": "ثيولوجي",
+   "pos": "noun",
+   "ar": "علم اللاهوت",
+   "ex": "He studied theology for ten years.",
+   "ex_ar": "درس اللاهوت عشر سنين.",
+   "use": "theology = الدراسة المنظمة للدين والإله.",
+   "ex2": "Theology and philosophy meet here.",
+   "ex2_ar": "اللاهوت والفلسفة بيتقابلوا هنا.",
+   "rel": "divinity (لاهوت) · religion (دين)"
+  },
+  {
+   "w": "philosophy",
+   "ipa": "/fɪˈlɒsəfi/",
+   "pron": "فيلوسوفي",
+   "pos": "noun",
+   "ar": "فلسفة",
+   "ex": "Philosophy asks the big questions.",
+   "ex_ar": "الفلسفة بتسأل الأسئلة الكبيرة.",
+   "use": "philosophy = التفكير العميق في الوجود والمعرفة والأخلاق، وكمان فلسفة حياة شخصية.",
+   "ex2": "My philosophy is simple: be kind.",
+   "ex2_ar": "فلسفتي بسيطة: كن طيب.",
+   "rel": "thought (فكر) · wisdom (حكمة)"
+  },
+  {
+   "w": "ethics",
+   "ipa": "/ˈeθɪks/",
+   "pron": "إثِكس",
+   "pos": "noun",
+   "ar": "أخلاقيات",
+   "ex": "Medical ethics guide every doctor.",
+   "ex_ar": "أخلاقيات الطب بتوجه كل دكتور.",
+   "use": "ethics = مبادئ الصح والغلط في سلوك مهنة أو مجتمع.",
+   "ex2": "The committee discussed research ethics.",
+   "ex2_ar": "اللجنة ناقشت أخلاقيات البحث.",
+   "rel": "morality (أخلاق) · principles (مبادئ)"
+  },
+  {
+   "w": "morality",
+   "ipa": "/məˈræləti/",
+   "pron": "مورالِتي",
+   "pos": "noun",
+   "ar": "أخلاق",
+   "ex": "Stories often teach morality.",
+   "ex_ar": "القصص غالباً بتعلم الأخلاق.",
+   "use": "morality = منظومة القيم اللي بتحكم سلوك الشخص.",
+   "ex2": "He questioned the morality of war.",
+   "ex2_ar": "شكك في أخلاقية الحرب.",
+   "rel": "ethics (أخلاقيات) · values (قيم)",
+   "ant": "immorality (فجور)"
+  },
+  {
+   "w": "virtue",
+   "ipa": "/ˈvɜːtʃuː/",
+   "pron": "ڤيرتشو",
+   "pos": "noun",
+   "ar": "فضيلة",
+   "ex": "Patience is a virtue.",
+   "ex_ar": "الصبر فضيلة.",
+   "use": "virtue = صفة أخلاقية حميدة، وby virtue of = بفضل.",
+   "ex2": "She succeeded by virtue of hard work.",
+   "ex2_ar": "نجحت بفضل الشغل الجاد.",
+   "rel": "goodness (صلاح) · merit (ميزة)",
+   "ant": "vice (رذيلة)"
+  },
+  {
+   "w": "vice",
+   "ipa": "/vaɪs/",
+   "pron": "ڤايس",
+   "pos": "noun",
+   "ar": "رذيلة",
+   "ex": "Greed is a dangerous vice.",
+   "ex_ar": "الطمع رذيلة خطيرة.",
+   "use": "vice = صفة أخلاقية سيئة أو عادة ضارة، وكمان ملزمة الحداد.",
+   "ex2": "The carpenter held the wood in a vice.",
+   "ex2_ar": "النجار ثبت الخشب في الملزمة.",
+   "rel": "sin (خطيئة) · flaw (عيب)",
+   "ant": "virtue (فضيلة)"
+  },
+  {
+   "w": "injustice",
+   "ipa": "/ɪnˈdʒʌstɪs/",
+   "pron": "إنجَستِس",
+   "pos": "noun",
+   "ar": "ظلم",
+   "ex": "They fought against injustice.",
+   "ex_ar": "حاربوا ضد الظلم.",
+   "use": "injustice = غياب العدل في معاملة أو نظام.",
+   "ex2": "She spoke out against injustice.",
+   "ex2_ar": "اتكلمت ضد الظلم.",
+   "rel": "unfairness (ظلم) · oppression (قهر)",
+   "ant": "justice (عدل)"
+  },
+  {
+   "w": "liberty",
+   "ipa": "/ˈlɪbəti/",
+   "pron": "ليبَرتي",
+   "pos": "noun",
+   "ar": "حرية",
+   "ex": "Liberty is worth defending.",
+   "ex_ar": "الحرية تستاهل الدفاع.",
+   "use": "liberty = الحرية السياسية والشخصية، أرقى شوية من freedom، وat liberty = حر الطليق.",
+   "ex2": "You are at liberty to leave.",
+   "ex2_ar": "أنت حر إنك تسيب.",
+   "rel": "freedom (حرية) · independence (استقلال)",
+   "ant": "captivity (أسر)"
+  },
+  {
+   "w": "tyranny",
+   "ipa": "/ˈtɪrəni/",
+   "pron": "تيرَني",
+   "pos": "noun",
+   "ar": "طغيان",
+   "ex": "The nation rose against tyranny.",
+   "ex_ar": "الأمة قامت ضد الطغيان.",
+   "use": "tyranny = حكم مستبد قاسي.",
+   "ex2": "The book describes the tyranny of fear.",
+   "ex2_ar": "الكتاب بيوصف طغيان الخوف.",
+   "rel": "oppression (قمع) · dictatorship (دكتاتورية)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "revolution",
+   "ipa": "/ˌrevəˈluːʃn/",
+   "pron": "ريڤولوشن",
+   "pos": "noun",
+   "ar": "ثورة",
+   "ex": "The revolution changed the country forever.",
+   "ex_ar": "الثورة غيرت البلد للأبد.",
+   "use": "revolution = تغيير جذري مفاجئ، سياسي أو علمي، وكمان دورة كاملة حوالين محور.",
+   "ex2": "The Earth completes one revolution a year.",
+   "ex2_ar": "الأرض بتكمل دورة واحدة في السنة.",
+   "rel": "uprising (انتفاضة) · overthrow (إطاحة)"
+  },
+  {
+   "w": "modernity",
+   "ipa": "/məˈdɜːnəti/",
+   "pron": "موديرنِتي",
+   "pos": "noun",
+   "ar": "حداثة",
+   "ex": "Modernity changed how families live.",
+   "ex_ar": "الحداثة غيرت إزاي العيلات بتعيش.",
+   "use": "modernity = حالة العصر الحديث وقيمه مقابل التقليد.",
+   "ex2": "The novel contrasts tradition and modernity.",
+   "ex2_ar": "الرواية بتقابل بين التقليد والحداثة.",
+   "rel": "modernism (حداثة) · progress (تقدم)",
+   "ant": "tradition (تقليد)"
+  },
+  {
+   "w": "antiquity",
+   "ipa": "/ænˈtɪkwəti/",
+   "pron": "أنتيكوِتي",
+   "pos": "noun",
+   "ar": "العصور القديمة",
+   "ex": "The statue dates back to antiquity.",
+   "ex_ar": "التمثال بيرجع للعصور القديمة.",
+   "use": "antiquity = الزمن القديم جداً خصوصاً اليونان وروما ومصر الفرعونية.",
+   "ex2": "Objects of great antiquity fill the museum.",
+   "ex2_ar": "المتحف مليان قطع قديمة جداً.",
+   "rel": "ancient times (عصور قديمة) · the past (الماضي)",
+   "ant": "modernity (حداثة)"
+  },
+  {
+   "w": "legacy",
+   "ipa": "/ˈleɡəsi/",
+   "pron": "ليجَسي",
+   "pos": "noun",
+   "ar": "إرث",
+   "ex": "His legacy lives on in his books.",
+   "ex_ar": "إرثه عايش في كتبه.",
+   "use": "legacy = اللي حد يسيبه بعده: أفكار أو فلوس أو أثر.",
+   "ex2": "The war left a painful legacy.",
+   "ex2_ar": "الحرب سابت إرث مؤلم.",
+   "rel": "heritage (تراث) · inheritance (ميراث)"
+  },
+  {
+   "w": "barbarism",
+   "ipa": "/ˈbɑːbərɪzəm/",
+   "pron": "باربَرِزَم",
+   "pos": "noun",
+   "ar": "همجية",
+   "ex": "The war descended into barbarism.",
+   "ex_ar": "الحرب نزلت لدرجة الهمجية.",
+   "use": "barbarism = وحشية وغياب الحضارة، عكسها civilization.",
+   "ex2": "He described the invasion as barbarism.",
+   "ex2_ar": "وصف الغزو بأنه همجية.",
+   "rel": "savagery (وحشية) · brutality (قسوة)",
+   "ant": "civilization (حضارة)"
+  },
+  {
+   "w": "democracy",
+   "ipa": "/dɪˈmɒkrəsi/",
+   "pron": "ديموكرَسي",
+   "pos": "noun",
+   "ar": "ديمقراطية",
+   "ex": "Democracy depends on free elections.",
+   "ex_ar": "الديمقراطية بتعتمد على انتخابات حرة.",
+   "use": "democracy = حكم الشعب بنفسه عبر التصويت.",
+   "ex2": "The country moved towards democracy.",
+   "ex2_ar": "البلد تحركت ناحية الديمقراطية.",
+   "rel": "republic (جمهورية) · freedom (حرية)",
+   "ant": "autocracy (استبداد)"
+  },
+  {
+   "w": "diplomacy",
+   "ipa": "/dɪˈpləʊməsi/",
+   "pron": "ديپلومَسي",
+   "pos": "noun",
+   "ar": "دبلوماسية",
+   "ex": "Diplomacy prevented a war.",
+   "ex_ar": "الدبلوماسية منعت حرب.",
+   "use": "diplomacy = فن التفاوض بين الدول، وكمان لباقة في التعامل.",
+   "ex2": "She handled the crisis with diplomacy.",
+   "ex2_ar": "عالجت الأزمة بلباقة.",
+   "rel": "negotiation (تفاوض) · tact (لباقة)"
+  }
+ ],
+ "grammar": {
+  "title": "Prepositions after abstract nouns: key to, threat to, reason for",
+  "ar": "أسماء مجردة بتلزم حروف جر معينة: the key to success، the answer to a question، a threat to peace، damage to property، the reason for the delay، a rise in prices، interest in art، respect for others. ممنوع key of أو reason about.",
+  "examples": [
+   [
+    "Freedom of speech is the key to progress.",
+    "حرية التعبير هي مفتاح التقدم."
+   ],
+   [
+    "War is a threat to civilization.",
+    "الحرب تهديد للحضارة."
+   ],
+   [
+    "What is the reason for this injustice?",
+    "إيه سبب الظلم ده؟"
+   ],
+   [
+    "Her interest in philosophy grew slowly.",
+    "اهتمامها بالفلسفة كبر بالراحة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Do you believe in superstitions?",
+   "ar": "بتؤمن بالخرافات؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, I trust science and ethics.",
+   "ar": "لا، أنا بثق في العلم والأخلاق."
+  },
+  {
+   "spk": "A",
+   "text": "Greek mythology fascinates me.",
+   "ar": "الأساطير اليونانية بتسحرني."
+  },
+  {
+   "spk": "B",
+   "text": "It is the key to understanding old culture.",
+   "ar": "دي مفتاح فهم الثقافة القديمة."
+  },
+  {
+   "spk": "A",
+   "text": "Is liberty a reason for revolution?",
+   "ar": "الحرية سبب للثورة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Often. Tyranny is a threat to every society.",
+   "ar": "غالباً. الطغيان تهديد لأي مجتمع."
+  },
+  {
+   "spk": "A",
+   "text": "What legacy will our generation leave?",
+   "ar": "إيه الإرث اللي جيلنا هيسيبه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I hope respect for science and virtue.",
+   "ar": "أتمنى احترام العلم والفضيلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Education is the key ___ success.",
+   "options": [
+    "to",
+    "of",
+    "for",
+    "in"
+   ],
+   "answer": 0,
+   "why": "the key to = مفتاح."
+  },
+  {
+   "type": "mcq",
+   "q": "What is the reason ___ the delay?",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "about"
+   ],
+   "answer": 0,
+   "why": "the reason for = سبب."
+  },
+  {
+   "type": "mcq",
+   "q": "A set of beliefs accepted without question is a ___.",
+   "options": [
+    "superstition",
+    "virtue",
+    "diplomacy",
+    "revolution"
+   ],
+   "answer": 0,
+   "why": "superstition = خرافة."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of virtue is ___.",
+   "options": [
+    "vice",
+    "liberty",
+    "legacy",
+    "culture"
+   ],
+   "answer": 0,
+   "why": "vice = رذيلة."
+  },
+  {
+   "type": "mcq",
+   "q": "The art of negotiation between countries is ___.",
+   "options": [
+    "diplomacy",
+    "tyranny",
+    "barbarism",
+    "antiquity"
+   ],
+   "answer": 0,
+   "why": "diplomacy = دبلوماسية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"superstition\" mean?",
+   "options": [
+    "فلسفة",
+    "خرافة واعتقاد خرافي",
+    "علم اللاهوت",
+    "علم الأساطير"
+   ],
+   "answer": 1,
+   "why": "superstition = خرافة واعتقاد خرافي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vice\" mean?",
+   "options": [
+    "ظلم",
+    "حرية",
+    "طغيان",
+    "رذيلة"
+   ],
+   "answer": 3,
+   "why": "vice = رذيلة"
+  },
+  {
+   "type": "fill",
+   "q": "The Egyptian ___ is ancient.",
+   "answers": [
+    "civilization"
+   ],
+   "why": "الكلمة المناسبة هنا: civilization (حضارة)"
+  },
+  {
+   "type": "fill",
+   "q": "Greek ___ is full of gods.",
+   "answers": [
+    "mythology"
+   ],
+   "why": "الكلمة المناسبة هنا: mythology (علم الأساطير)"
+  },
+  {
+   "type": "fill",
+   "q": "He studied ___ for ten years.",
+   "answers": [
+    "theology"
+   ],
+   "why": "الكلمة المناسبة هنا: theology (علم اللاهوت)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ changed the country forever.",
+   "answers": [
+    "revolution"
+   ],
+   "why": "الكلمة المناسبة هنا: revolution (ثورة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"culture\" mean?",
+   "options": [
+    "طغيان",
+    "فضيلة",
+    "علم اللاهوت",
+    "ثقافة"
+   ],
+   "answer": 3,
+   "why": "culture = ثقافة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ethics\" mean?",
+   "options": [
+    "أخلاقيات",
+    "رذيلة",
+    "ثورة",
+    "همجية"
+   ],
+   "answer": 0,
+   "why": "ethics = أخلاقيات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"liberty\" mean?",
+   "options": [
+    "حرية",
+    "خرافة واعتقاد خرافي",
+    "حداثة",
+    "ديمقراطية"
+   ],
+   "answer": 0,
+   "why": "liberty = حرية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"antiquity\" mean?",
+   "options": [
+    "خرافة واعتقاد خرافي",
+    "العصور القديمة",
+    "أخلاقيات",
+    "ديمقراطية"
+   ],
+   "answer": 1,
+   "why": "antiquity = العصور القديمة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"diplomacy\" mean?",
+   "options": [
+    "خرافة واعتقاد خرافي",
+    "دبلوماسية",
+    "أخلاقيات",
+    "ظلم"
+   ],
+   "answer": 1,
+   "why": "diplomacy = دبلوماسية"
+  }
+ ]
+}

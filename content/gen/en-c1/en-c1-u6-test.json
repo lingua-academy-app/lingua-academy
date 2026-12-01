@@ -1,0 +1,444 @@
+{
+ "id": "en-c1-u6-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 6,
+ "unit_title": "Language, knowledge and thought",
+ "order": 4,
+ "title": "Unit 6 review test: Language, knowledge and thought",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 6: كلمات اللغة والمعرفة والمجتمع، وقواعد الوحدة (الجمل الاسمية بـ what، والتنازل بـ much as، وحروف الجر بعد الأسماء المجردة). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "tyranny",
+   "ipa": "/ˈtɪrəni/",
+   "pron": "تيرَني",
+   "pos": "noun",
+   "ar": "طغيان",
+   "ex": "The nation rose against tyranny.",
+   "ex_ar": "الأمة قامت ضد الطغيان.",
+   "use": "tyranny = حكم مستبد قاسي.",
+   "ex2": "The book describes the tyranny of fear.",
+   "ex2_ar": "الكتاب بيوصف طغيان الخوف.",
+   "rel": "oppression (قمع) · dictatorship (دكتاتورية)",
+   "ant": "freedom (حرية)"
+  },
+  {
+   "w": "induction",
+   "ipa": "/ɪnˈdʌkʃn/",
+   "pron": "إنداكشن",
+   "pos": "noun",
+   "ar": "استقراء",
+   "ex": "Induction moves from examples to a rule.",
+   "ex_ar": "الاستقراء بينتقل من الأمثلة للقاعدة.",
+   "use": "induction = استنتاج قاعدة عامة من حالات كتير، عكسه deduction.",
+   "ex2": "Science often uses induction.",
+   "ex2_ar": "العلم غالباً بيستخدم الاستقراء.",
+   "rel": "inference (استنتاج) · generalisation (تعميم)",
+   "ant": "deduction (استنباط)"
+  },
+  {
+   "w": "discourse",
+   "ipa": "/ˈdɪskɔːs/",
+   "pron": "ديسكورس",
+   "pos": "noun",
+   "ar": "خطاب ونقاش فكري",
+   "ex": "Public discourse has changed a lot.",
+   "ex_ar": "الخطاب العام اتغير كتير.",
+   "use": "discourse = حديث أو كتابة جادة عن موضوع، وكمان الخطاب العام في المجتمع.",
+   "ex2": "Political discourse fills the media.",
+   "ex2_ar": "الخطاب السياسي مالي الإعلام.",
+   "rel": "discussion (نقاش) · dialogue (حوار)"
+  },
+  {
+   "w": "semantics",
+   "ipa": "/sɪˈmæntɪks/",
+   "pron": "سيمانتِكس",
+   "pos": "noun",
+   "ar": "علم الدلالة",
+   "ex": "Semantics studies the meaning of words.",
+   "ex_ar": "علم الدلالة بيدرس معنى الكلمات.",
+   "use": "semantics = فرع اللغويات اللي بيهتم بالمعنى.",
+   "ex2": "They argued about semantics, not facts.",
+   "ex2_ar": "اتجادلوا عن الدلالات مش الحقايق.",
+   "rel": "meaning (معنى) · linguistics (لسانيات)"
+  },
+  {
+   "w": "euphemism",
+   "ipa": "/ˈjuːfəmɪzəm/",
+   "pron": "يوفَميزَم",
+   "pos": "noun",
+   "ar": "تعبير ملطف",
+   "ex": "Passed away is a euphemism for died.",
+   "ex_ar": "توفى تعبير ملطف عن مات.",
+   "use": "euphemism = كلمة ألطف بنستخدمها بدل كلمة جارحة.",
+   "ex2": "Let go is a euphemism for fired.",
+   "ex2_ar": "\"اتساب\" تعبير ملطف عن اتفصل.",
+   "rel": "polite term (تعبير مهذب) · understatement (تقليل)"
+  },
+  {
+   "w": "democracy",
+   "ipa": "/dɪˈmɒkrəsi/",
+   "pron": "ديموكرَسي",
+   "pos": "noun",
+   "ar": "ديمقراطية",
+   "ex": "Democracy depends on free elections.",
+   "ex_ar": "الديمقراطية بتعتمد على انتخابات حرة.",
+   "use": "democracy = حكم الشعب بنفسه عبر التصويت.",
+   "ex2": "The country moved towards democracy.",
+   "ex2_ar": "البلد تحركت ناحية الديمقراطية.",
+   "rel": "republic (جمهورية) · freedom (حرية)",
+   "ant": "autocracy (استبداد)"
+  },
+  {
+   "w": "corollary",
+   "ipa": "/kəˈrɒləri/",
+   "pron": "كورولَري",
+   "pos": "noun",
+   "ar": "نتيجة مترتبة",
+   "ex": "The corollary of his theory surprised everyone.",
+   "ex_ar": "النتيجة المترتبة على نظريته فاجأت الكل.",
+   "use": "corollary = نتيجة بتتبع منطقياً من حاجة ثابتة.",
+   "ex2": "Poverty is a corollary of inequality.",
+   "ex2_ar": "الفقر نتيجة مترتبة على عدم المساواة.",
+   "rel": "consequence (نتيجة) · result (حصيلة)"
+  },
+  {
+   "w": "synthesis",
+   "ipa": "/ˈsɪnθəsɪs/",
+   "pron": "سينثِسِس",
+   "pos": "noun",
+   "ar": "تركيب ودمج",
+   "ex": "The book is a synthesis of old and new ideas.",
+   "ex_ar": "الكتاب دمج بين أفكار قديمة وجديدة.",
+   "use": "synthesis = دمج عناصر في كل واحد، والجمع syntheses.",
+   "ex2": "Their plan is a synthesis of both proposals.",
+   "ex2_ar": "خطتهم تركيب من الاقتراحين.",
+   "rel": "combination (مزيج) · fusion (اندماج)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 6 review",
+  "ar": "مراجعة: what/whoever/whatever، و much as / even so / albeit، و key to / threat to / reason for.",
+  "examples": [
+   [
+    "What she said surprised everyone.",
+    "اللي قالته فاجأ الكل."
+   ],
+   [
+    "Much as I like the idea, it will not work.",
+    "رغم إن الفكرة عجبتني، مش هتنفع."
+   ],
+   [
+    "Freedom is the key to progress.",
+    "الحرية هي مفتاح التقدم."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What interests you most in linguistics?",
+   "ar": "أكتر حاجة بتهمك في اللسانيات؟"
+  },
+  {
+   "spk": "B",
+   "text": "Semantics. What words mean fascinates me.",
+   "ar": "علم الدلالة. معنى الكلمات بيسحرني."
+  },
+  {
+   "spk": "A",
+   "text": "Much as I like the idea, it will not work.",
+   "ar": "رغم إن الفكرة عجبتني، مش هتنفع."
+  },
+  {
+   "spk": "B",
+   "text": "The plan is good, albeit expensive.",
+   "ar": "الخطة كويسة، وإن كانت غالية."
+  },
+  {
+   "spk": "A",
+   "text": "Education is the key to success.",
+   "ar": "التعليم مفتاح النجاح."
+  },
+  {
+   "spk": "B",
+   "text": "Tyranny is a threat to every society.",
+   "ar": "الطغيان تهديد لأي مجتمع."
+  },
+  {
+   "spk": "A",
+   "text": "Greek mythology fascinates me.",
+   "ar": "الأساطير اليونانية بتسحرني."
+  },
+  {
+   "spk": "B",
+   "text": "Her fluency impressed everyone.",
+   "ar": "طلاقتها أثارت إعجاب الكل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ I need is more time.",
+   "options": [
+    "What",
+    "Who",
+    "Which",
+    "Whom"
+   ],
+   "answer": 0,
+   "why": "What = الشيء اللي."
+  },
+  {
+   "type": "mcq",
+   "q": "___ arrives first wins the prize.",
+   "options": [
+    "Whoever",
+    "Whatever",
+    "Whichever",
+    "Whenever"
+   ],
+   "answer": 0,
+   "why": "Whoever = أي حد."
+  },
+  {
+   "type": "mcq",
+   "q": "___ as I respect him, I disagree with his thesis.",
+   "options": [
+    "Much",
+    "Very",
+    "So",
+    "Too"
+   ],
+   "answer": 0,
+   "why": "Much as = رغم إن."
+  },
+  {
+   "type": "mcq",
+   "q": "The plan is good, ___ expensive.",
+   "options": [
+    "albeit",
+    "because",
+    "despite",
+    "unless"
+   ],
+   "answer": 0,
+   "why": "albeit = وإن كان."
+  },
+  {
+   "type": "mcq",
+   "q": "Education is the key ___ success.",
+   "options": [
+    "to",
+    "of",
+    "for",
+    "in"
+   ],
+   "answer": 0,
+   "why": "the key to = مفتاح."
+  },
+  {
+   "type": "mcq",
+   "q": "What is the reason ___ the delay?",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "about"
+   ],
+   "answer": 0,
+   "why": "the reason for = سبب."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a milder expression used instead of a harsh one?",
+   "options": [
+    "euphemism",
+    "hyperbole",
+    "paradox",
+    "axiom"
+   ],
+   "answer": 0,
+   "why": "euphemism = تعبير ملطف."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the opposite of civilization?",
+   "options": [
+    "barbarism",
+    "modernity",
+    "legacy",
+    "diplomacy"
+   ],
+   "answer": 0,
+   "why": "barbarism = همجية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tyranny\" mean?",
+   "options": [
+    "اللهجة المحلية",
+    "عامي متداول",
+    "فن البلاغة والخطابة",
+    "طغيان"
+   ],
+   "answer": 3,
+   "why": "tyranny = طغيان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"induction\" mean?",
+   "options": [
+    "استقراء",
+    "طلاقة لغوية",
+    "نحو وترتيب الجملة",
+    "علم الصرف"
+   ],
+   "answer": 0,
+   "why": "induction = استقراء"
+  },
+  {
+   "type": "fill",
+   "q": "Public ___ has changed a lot.",
+   "answers": [
+    "discourse"
+   ],
+   "why": "الكلمة المناسبة هنا: discourse (خطاب ونقاش فكري)"
+  },
+  {
+   "type": "fill",
+   "q": "___ studies the meaning of words.",
+   "answers": [
+    "Semantics"
+   ],
+   "why": "الكلمة المناسبة هنا: semantics (علم الدلالة)"
+  },
+  {
+   "type": "fill",
+   "q": "Passed away is a ___ for died.",
+   "answers": [
+    "euphemism"
+   ],
+   "why": "الكلمة المناسبة هنا: euphemism (تعبير ملطف)"
+  },
+  {
+   "type": "fill",
+   "q": "___ depends on free elections.",
+   "answers": [
+    "Democracy"
+   ],
+   "why": "الكلمة المناسبة هنا: democracy (ديمقراطية)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"corollary\" mean?",
+   "options": [
+    "علم الأصوات",
+    "نتيجة مترتبة",
+    "متحدث لغات كثيرة",
+    "علم النظام الصوتي"
+   ],
+   "answer": 1,
+   "why": "corollary = نتيجة مترتبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"synthesis\" mean?",
+   "options": [
+    "فصاحة وبلاغة",
+    "دلالة اصطلاحية",
+    "تفسير وترجمة فورية",
+    "تركيب ودمج"
+   ],
+   "answer": 3,
+   "why": "synthesis = تركيب ودمج"
+  },
+  {
+   "type": "fill",
+   "q": "The nation rose against ___.",
+   "answers": [
+    "tyranny"
+   ],
+   "why": "الكلمة المناسبة هنا: tyranny (طغيان)"
+  },
+  {
+   "type": "fill",
+   "q": "___ moves from examples to a rule.",
+   "answers": [
+    "Induction"
+   ],
+   "why": "الكلمة المناسبة هنا: induction (استقراء)"
+  },
+  {
+   "type": "fill",
+   "q": "Public ___ has changed a lot.",
+   "answers": [
+    "discourse"
+   ],
+   "why": "الكلمة المناسبة هنا: discourse (خطاب ونقاش فكري)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"tyranny\" mean?",
+   "options": [
+    "طغيان",
+    "فصاحة وبلاغة",
+    "تفسير وترجمة فورية",
+    "دلالة اصطلاحية"
+   ],
+   "answer": 0,
+   "why": "tyranny = طغيان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"induction\" mean?",
+   "options": [
+    "مبالغة أدبية",
+    "استقراء",
+    "استنتاج",
+    "دلالة حرفية"
+   ],
+   "answer": 1,
+   "why": "induction = استقراء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"discourse\" mean?",
+   "options": [
+    "مفهوم",
+    "اختيار الألفاظ",
+    "خطاب ونقاش فكري",
+    "فن الإلقاء"
+   ],
+   "answer": 2,
+   "why": "discourse = خطاب ونقاش فكري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"semantics\" mean?",
+   "options": [
+    "علم الدلالة",
+    "تسلسل هرمي",
+    "أطروحة",
+    "معيار"
+   ],
+   "answer": 0,
+   "why": "semantics = علم الدلالة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"euphemism\" mean?",
+   "options": [
+    "تعبير ملطف",
+    "قياس وتشبيه منطقي",
+    "شذوذ عن القاعدة",
+    "النقيض"
+   ],
+   "answer": 0,
+   "why": "euphemism = تعبير ملطف"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "id": "en-c1-u6-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 6,
+ "unit_title": "Language, knowledge and thought",
+ "order": 1,
+ "title": "Language and linguistics: nominal relative clauses",
+ "goal": "Discuss language and linguistics precisely, and use what, whoever and whatever clauses.",
+ "explain_ar": "الدرس ده عن اللغة واللسانيات: discourse, rhetoric, colloquial, vernacular, fluency, semantics, syntax, morphology, phonetics, phonology, polyglot, interpretation, eloquence, connotation, denotation, inference, euphemism, hyperbole, diction, elocution. وفي القواعد: الجمل الاسمية بـ what وwhoever وwhatever.",
+ "vocab": [
+  {
+   "w": "discourse",
+   "ipa": "/ˈdɪskɔːs/",
+   "pron": "ديسكورس",
+   "pos": "noun",
+   "ar": "خطاب ونقاش فكري",
+   "ex": "Public discourse has changed a lot.",
+   "ex_ar": "الخطاب العام اتغير كتير.",
+   "use": "discourse = حديث أو كتابة جادة عن موضوع، وكمان الخطاب العام في المجتمع.",
+   "ex2": "Political discourse fills the media.",
+   "ex2_ar": "الخطاب السياسي مالي الإعلام.",
+   "rel": "discussion (نقاش) · dialogue (حوار)"
+  },
+  {
+   "w": "rhetoric",
+   "ipa": "/ˈretərɪk/",
+   "pron": "ريتَرِك",
+   "pos": "noun",
+   "ar": "فن البلاغة والخطابة",
+   "ex": "His speech was full of empty rhetoric.",
+   "ex_ar": "خطابه كان مليان بلاغة فاضية.",
+   "use": "rhetoric = فن الإقناع بالكلام، وساعات بمعنى سلبي: كلام معسول بلا فعل.",
+   "ex2": "Campaign rhetoric promises everything.",
+   "ex2_ar": "بلاغة الحملات بتعد بكل حاجة.",
+   "rel": "oratory (خطابة) · eloquence (فصاحة)"
+  },
+  {
+   "w": "colloquial",
+   "ipa": "/kəˈləʊkwiəl/",
+   "pron": "كولوكويال",
+   "pos": "adjective",
+   "ar": "عامي متداول",
+   "ex": "The word gonna is colloquial.",
+   "ex_ar": "كلمة gonna عامية.",
+   "use": "colloquial = مستخدم في الكلام اليومي مش في الكتابة الرسمية.",
+   "ex2": "He writes in a colloquial style.",
+   "ex2_ar": "بيكتب بأسلوب عامي.",
+   "rel": "informal (غير رسمي) · conversational (حواري)",
+   "ant": "formal (رسمي)"
+  },
+  {
+   "w": "vernacular",
+   "ipa": "/vəˈnækjələ/",
+   "pron": "ڤيرناكيولَر",
+   "pos": "noun",
+   "ar": "اللهجة المحلية",
+   "ex": "She writes poems in the vernacular.",
+   "ex_ar": "بتكتب شعر باللهجة المحلية.",
+   "use": "vernacular = لغة الناس العادية في منطقة، مش اللغة الفصحى.",
+   "ex2": "The vernacular of Cairo is famous.",
+   "ex2_ar": "عامية القاهرة مشهورة.",
+   "rel": "dialect (لهجة) · slang (عامية)",
+   "ant": "standard language (لغة فصحى)"
+  },
+  {
+   "w": "fluency",
+   "ipa": "/ˈfluːənsi/",
+   "pron": "فلوينسي",
+   "pos": "noun",
+   "ar": "طلاقة لغوية",
+   "ex": "Her fluency in English impressed everyone.",
+   "ex_ar": "طلاقتها في الإنجليزي أثارت إعجاب الكل.",
+   "use": "fluency = القدرة على الكلام بسلاسة من غير توقف.",
+   "ex2": "Fluency comes with practice.",
+   "ex2_ar": "الطلاقة بتيجي مع الممارسة.",
+   "rel": "proficiency (كفاءة) · eloquence (فصاحة)"
+  },
+  {
+   "w": "semantics",
+   "ipa": "/sɪˈmæntɪks/",
+   "pron": "سيمانتِكس",
+   "pos": "noun",
+   "ar": "علم الدلالة",
+   "ex": "Semantics studies the meaning of words.",
+   "ex_ar": "علم الدلالة بيدرس معنى الكلمات.",
+   "use": "semantics = فرع اللغويات اللي بيهتم بالمعنى.",
+   "ex2": "They argued about semantics, not facts.",
+   "ex2_ar": "اتجادلوا عن الدلالات مش الحقايق.",
+   "rel": "meaning (معنى) · linguistics (لسانيات)"
+  },
+  {
+   "w": "syntax",
+   "ipa": "/ˈsɪntæks/",
+   "pron": "سينتاكس",
+   "pos": "noun",
+   "ar": "نحو وترتيب الجملة",
+   "ex": "English syntax differs from Arabic syntax.",
+   "ex_ar": "نحو الإنجليزي مختلف عن العربي.",
+   "use": "syntax = قواعد ترتيب الكلمات في الجملة.",
+   "ex2": "The syntax of this sentence is wrong.",
+   "ex2_ar": "تركيب الجملة دي غلط.",
+   "rel": "grammar (قواعد) · structure (تركيب)"
+  },
+  {
+   "w": "morphology",
+   "ipa": "/mɔːˈfɒlədʒi/",
+   "pron": "مورفولوجي",
+   "pos": "noun",
+   "ar": "علم الصرف",
+   "ex": "Morphology explains how words are built.",
+   "ex_ar": "علم الصرف بيشرح الكلمات بتتبني إزاي.",
+   "use": "morphology = دراسة تركيب الكلمة وجذورها.",
+   "ex2": "Arabic morphology is very rich.",
+   "ex2_ar": "الصرف العربي غني جداً.",
+   "rel": "word formation (تكوين الكلمة) · structure (بنية)"
+  },
+  {
+   "w": "phonetics",
+   "ipa": "/fəˈnetɪks/",
+   "pron": "فونِتِكس",
+   "pos": "noun",
+   "ar": "علم الأصوات",
+   "ex": "Phonetics teaches you to pronounce correctly.",
+   "ex_ar": "علم الأصوات بيعلمك النطق الصح.",
+   "use": "phonetics = دراسة أصوات الكلام وإنتاجها.",
+   "ex2": "The IPA is a tool of phonetics.",
+   "ex2_ar": "الأبجدية الصوتية أداة من أدوات علم الأصوات.",
+   "rel": "pronunciation (نطق) · sounds (أصوات)"
+  },
+  {
+   "w": "phonology",
+   "ipa": "/fəˈnɒlədʒi/",
+   "pron": "فونولوجي",
+   "pos": "noun",
+   "ar": "علم النظام الصوتي",
+   "ex": "Phonology studies the sound system of a language.",
+   "ex_ar": "علم النظام الصوتي بيدرس نظام أصوات اللغة.",
+   "use": "phonology = إزاي الأصوات بتنظم نفسها في لغة معينة.",
+   "ex2": "English phonology is hard for learners.",
+   "ex2_ar": "النظام الصوتي الإنجليزي صعب على المتعلمين.",
+   "rel": "phonetics (علم الأصوات) · sound system (نظام صوتي)"
+  },
+  {
+   "w": "polyglot",
+   "ipa": "/ˈpɒliɡlɒt/",
+   "pron": "پوليجلوت",
+   "pos": "noun",
+   "ar": "متحدث لغات كثيرة",
+   "ex": "She is a polyglot who speaks six languages.",
+   "ex_ar": "هي بتتكلم ست لغات.",
+   "use": "polyglot = شخص بيتقن لغات كتير.",
+   "ex2": "A polyglot learns grammar quickly.",
+   "ex2_ar": "متعدد اللغات بيتعلم القواعد بسرعة.",
+   "rel": "linguist (لغوي) · bilingual (ثنائي اللغة)"
+  },
+  {
+   "w": "interpretation",
+   "ipa": "/ɪnˌtɜːprɪˈteɪʃn/",
+   "pron": "إنتيرپريتيشن",
+   "pos": "noun",
+   "ar": "تفسير وترجمة فورية",
+   "ex": "His interpretation of the poem was deep.",
+   "ex_ar": "تفسيره للقصيدة كان عميق.",
+   "use": "interpretation = تفسير معنى، وكمان الترجمة الفورية للكلام.",
+   "ex2": "The law is open to interpretation.",
+   "ex2_ar": "القانون قابل للتفسير.",
+   "rel": "explanation (تفسير) · reading (قراءة)"
+  },
+  {
+   "w": "eloquence",
+   "ipa": "/ˈeləkwəns/",
+   "pron": "إلَكوَنس",
+   "pos": "noun",
+   "ar": "فصاحة وبلاغة",
+   "ex": "The eloquence of the speaker moved the crowd.",
+   "ex_ar": "فصاحة المتحدث حركت الجمهور.",
+   "use": "eloquence = قدرة على الكلام الجميل المؤثر.",
+   "ex2": "Her eloquence won the debate.",
+   "ex2_ar": "فصاحتها كسبت المناظرة.",
+   "rel": "fluency (طلاقة) · rhetoric (بلاغة)"
+  },
+  {
+   "w": "connotation",
+   "ipa": "/ˌkɒnəˈteɪʃn/",
+   "pron": "كونوتيشن",
+   "pos": "noun",
+   "ar": "دلالة اصطلاحية",
+   "ex": "The word home has warm connotations.",
+   "ex_ar": "كلمة home ليها دلالات دافية.",
+   "use": "connotation = المعنى الشعوري المرتبط بالكلمة مش المعنى الحرفي.",
+   "ex2": "Cheap has a negative connotation.",
+   "ex2_ar": "كلمة cheap ليها دلالة سلبية.",
+   "rel": "association (ارتباط) · implication (مضمون)"
+  },
+  {
+   "w": "denotation",
+   "ipa": "/ˌdiːnəʊˈteɪʃn/",
+   "pron": "دينوتيشن",
+   "pos": "noun",
+   "ar": "دلالة حرفية",
+   "ex": "The denotation of home is a building.",
+   "ex_ar": "الدلالة الحرفية لكلمة home هي مبنى.",
+   "use": "denotation = المعنى الحرفي المباشر للكلمة، عكسها connotation.",
+   "ex2": "Dictionaries give the denotation.",
+   "ex2_ar": "القواميس بتديك الدلالة الحرفية.",
+   "rel": "literal meaning (معنى حرفي) · definition (تعريف)"
+  },
+  {
+   "w": "inference",
+   "ipa": "/ˈɪnfərəns/",
+   "pron": "إنفَرَنس",
+   "pos": "noun",
+   "ar": "استنتاج",
+   "ex": "By inference, he was not at home.",
+   "ex_ar": "بالاستنتاج، هو مكانش في البيت.",
+   "use": "inference = نتيجة بتطلعها من دلائل مش من كلام مباشر.",
+   "ex2": "Her inference turned out to be right.",
+   "ex2_ar": "استنتاجها طلع صح.",
+   "rel": "conclusion (خلاصة) · deduction (استنباط)"
+  },
+  {
+   "w": "euphemism",
+   "ipa": "/ˈjuːfəmɪzəm/",
+   "pron": "يوفَميزَم",
+   "pos": "noun",
+   "ar": "تعبير ملطف",
+   "ex": "Passed away is a euphemism for died.",
+   "ex_ar": "توفى تعبير ملطف عن مات.",
+   "use": "euphemism = كلمة ألطف بنستخدمها بدل كلمة جارحة.",
+   "ex2": "Let go is a euphemism for fired.",
+   "ex2_ar": "\"اتساب\" تعبير ملطف عن اتفصل.",
+   "rel": "polite term (تعبير مهذب) · understatement (تقليل)"
+  },
+  {
+   "w": "hyperbole",
+   "ipa": "/haɪˈpɜːbəli/",
+   "pron": "هايپيربَلي",
+   "pos": "noun",
+   "ar": "مبالغة أدبية",
+   "ex": "I have told you a million times is hyperbole.",
+   "ex_ar": "قولتلك مليون مرة دي مبالغة.",
+   "use": "hyperbole = مبالغة مقصودة للتأثير مش للكذب.",
+   "ex2": "His description was pure hyperbole.",
+   "ex2_ar": "وصفه كان مبالغة محضة.",
+   "rel": "exaggeration (مبالغة) · overstatement (تهويل)",
+   "ant": "understatement (تهوين)"
+  },
+  {
+   "w": "diction",
+   "ipa": "/ˈdɪkʃn/",
+   "pron": "ديكشن",
+   "pos": "noun",
+   "ar": "اختيار الألفاظ",
+   "ex": "The poet's diction is simple and clear.",
+   "ex_ar": "ألفاظ الشاعر بسيطة وواضحة.",
+   "use": "diction = أسلوب اختيار الكلمات في الكلام أو الكتابة، وكمان وضوح النطق.",
+   "ex2": "Actors train their diction.",
+   "ex2_ar": "الممثلين بيتدربوا على وضوح النطق.",
+   "rel": "wording (صياغة) · phrasing (أسلوب)"
+  },
+  {
+   "w": "elocution",
+   "ipa": "/ˌeləˈkjuːʃn/",
+   "pron": "إلَكيوشن",
+   "pos": "noun",
+   "ar": "فن الإلقاء",
+   "ex": "She took elocution lessons for the play.",
+   "ex_ar": "خدت دروس إلقاء عشان المسرحية.",
+   "use": "elocution = فن النطق الواضح والإلقاء الجيد أمام الناس.",
+   "ex2": "His elocution impressed the judges.",
+   "ex2_ar": "إلقاؤه أثار إعجاب المحكمين.",
+   "rel": "diction (نطق واضح) · delivery (إلقاء)"
+  }
+ ],
+ "grammar": {
+  "title": "Nominal relative clauses: what, whatever, whoever",
+  "ar": "what بتعمل جملة اسمية معناها (الشيء اللي): What I need is time = اللي محتاجه هو وقت. whoever = أي حد: Whoever arrives first wins. whatever = أي حاجة: Take whatever you want. whichever = أي واحد من مجموعة: Choose whichever you like.",
+  "examples": [
+   [
+    "What she said surprised everyone.",
+    "اللي قالته فاجأ الكل."
+   ],
+   [
+    "Whoever finishes first gets a prize.",
+    "أي حد يخلص الأول هياخد جايزة."
+   ],
+   [
+    "You can take whatever you need.",
+    "ممكن تاخد أي حاجة محتاجها."
+   ],
+   [
+    "What matters most is honesty.",
+    "أهم حاجة هي الأمانة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What interests you most in linguistics?",
+   "ar": "أكتر حاجة بتهمك في اللسانيات؟"
+  },
+  {
+   "spk": "B",
+   "text": "Semantics. What words really mean fascinates me.",
+   "ar": "علم الدلالة. معنى الكلمات الحقيقي بيسحرني."
+  },
+  {
+   "spk": "A",
+   "text": "I prefer phonetics and clear diction.",
+   "ar": "أنا بفضل علم الأصوات والنطق الواضح."
+  },
+  {
+   "spk": "B",
+   "text": "Whatever you choose, practice is the key.",
+   "ar": "أي حاجة تختارها، الممارسة هي المفتاح."
+  },
+  {
+   "spk": "A",
+   "text": "Is Egyptian Arabic a vernacular?",
+   "ar": "العامية المصرية تعتبر لهجة محلية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and its syntax differs from standard Arabic.",
+   "ar": "أيوه، ونحوها مختلف عن الفصحى."
+  },
+  {
+   "spk": "A",
+   "text": "His speech was full of hyperbole.",
+   "ar": "خطابه كان مليان مبالغة."
+  },
+  {
+   "spk": "B",
+   "text": "Politicians love rhetoric more than facts.",
+   "ar": "السياسيين بيحبوا البلاغة أكتر من الحقايق."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ I need is more time.",
+   "options": [
+    "What",
+    "Who",
+    "Which",
+    "Whom"
+   ],
+   "answer": 0,
+   "why": "What = الشيء اللي."
+  },
+  {
+   "type": "mcq",
+   "q": "___ arrives first wins the prize.",
+   "options": [
+    "Whoever",
+    "Whatever",
+    "Whichever",
+    "Whenever"
+   ],
+   "answer": 0,
+   "why": "Whoever = أي حد."
+  },
+  {
+   "type": "mcq",
+   "q": "Words used in everyday speech rather than formal writing are ___.",
+   "options": [
+    "colloquial",
+    "eloquent",
+    "literal",
+    "ancient"
+   ],
+   "answer": 0,
+   "why": "colloquial = عامي متداول."
+  },
+  {
+   "type": "mcq",
+   "q": "A milder expression used instead of a harsh one is a ___.",
+   "options": [
+    "euphemism",
+    "hyperbole",
+    "inference",
+    "paradox"
+   ],
+   "answer": 0,
+   "why": "euphemism = تعبير ملطف."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who speaks many languages is a ___.",
+   "options": [
+    "polyglot",
+    "linguist",
+    "philosopher",
+    "poet"
+   ],
+   "answer": 0,
+   "why": "polyglot = متحدث لغات كثيرة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"colloquial\" mean?",
+   "options": [
+    "علم الدلالة",
+    "عامي متداول",
+    "طلاقة لغوية",
+    "اللهجة المحلية"
+   ],
+   "answer": 1,
+   "why": "colloquial = عامي متداول"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"phonology\" mean?",
+   "options": [
+    "متحدث لغات كثيرة",
+    "تفسير وترجمة فورية",
+    "فصاحة وبلاغة",
+    "علم النظام الصوتي"
+   ],
+   "answer": 3,
+   "why": "phonology = علم النظام الصوتي"
+  },
+  {
+   "type": "fill",
+   "q": "Public ___ has changed a lot.",
+   "answers": [
+    "discourse"
+   ],
+   "why": "الكلمة المناسبة هنا: discourse (خطاب ونقاش فكري)"
+  },
+  {
+   "type": "fill",
+   "q": "She writes poems in the ___.",
+   "answers": [
+    "vernacular"
+   ],
+   "why": "الكلمة المناسبة هنا: vernacular (اللهجة المحلية)"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ in English impressed everyone.",
+   "answers": [
+    "fluency"
+   ],
+   "why": "الكلمة المناسبة هنا: fluency (طلاقة لغوية)"
+  },
+  {
+   "type": "fill",
+   "q": "The word home has warm ___.",
+   "answers": [
+    "connotations"
+   ],
+   "why": "الكلمة المناسبة هنا: connotation (دلالة اصطلاحية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"rhetoric\" mean?",
+   "options": [
+    "فصاحة وبلاغة",
+    "علم الأصوات",
+    "طلاقة لغوية",
+    "فن البلاغة والخطابة"
+   ],
+   "answer": 3,
+   "why": "rhetoric = فن البلاغة والخطابة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"syntax\" mean?",
+   "options": [
+    "نحو وترتيب الجملة",
+    "علم النظام الصوتي",
+    "دلالة اصطلاحية",
+    "مبالغة أدبية"
+   ],
+   "answer": 0,
+   "why": "syntax = نحو وترتيب الجملة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"interpretation\" mean?",
+   "options": [
+    "تفسير وترجمة فورية",
+    "عامي متداول",
+    "دلالة حرفية",
+    "اختيار الألفاظ"
+   ],
+   "answer": 0,
+   "why": "interpretation = تفسير وترجمة فورية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inference\" mean?",
+   "options": [
+    "عامي متداول",
+    "استنتاج",
+    "نحو وترتيب الجملة",
+    "اختيار الألفاظ"
+   ],
+   "answer": 1,
+   "why": "inference = استنتاج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"elocution\" mean?",
+   "options": [
+    "عامي متداول",
+    "فن الإلقاء",
+    "نحو وترتيب الجملة",
+    "متحدث لغات كثيرة"
+   ],
+   "answer": 1,
+   "why": "elocution = فن الإلقاء"
+  }
+ ]
+}
