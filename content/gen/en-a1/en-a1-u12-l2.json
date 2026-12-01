@@ -1,0 +1,458 @@
+{
+ "id": "en-a1-u12-l2",
+ "lang": "en",
+ "level": "A1",
+ "unit": 12,
+ "unit_title": "Technology and Weather",
+ "order": 2,
+ "title": "Weather and seasons: What's the weather like?",
+ "goal": "Talk about the weather and the seasons.",
+ "explain_ar": "الدرس ده عن الجو. rain مطر، snow تلج، wind ريح، cloudy مغيّم، hot حار، warm دافي، cool بارد شوية، wet مبلول، dry ناشف، storm عاصفة، season فصل، summer صيف، winter شتا، spring ربيع، autumn خريف، umbrella شمسية، degree درجة. السؤال: What's the weather like? = الجو عامل إيه؟ والرد: It's hot / It's raining / It's 30 degrees. خد بالك: بنقول It's rain غلط، الصح It's raining أو It's rainy.",
+ "vocab": [
+  {
+   "w": "rain",
+   "ipa": "/reɪn/",
+   "ar": "مطر / تمطر",
+   "pron": "رين",
+   "pos": "noun",
+   "ex": "It's going to rain today.",
+   "ex_ar": "هتمطر النهاردة.",
+   "rel": "wet · umbrella",
+   "use": "It rains / It's raining."
+  },
+  {
+   "w": "snow",
+   "ipa": "/snəʊ/",
+   "ar": "تلج",
+   "pron": "سنو",
+   "pos": "noun",
+   "ex": "It never snows in Cairo.",
+   "ex_ar": "عمرها ما بتتلج في القاهرة.",
+   "rel": "cold · winter",
+   "use": "It snows."
+  },
+  {
+   "w": "wind",
+   "ipa": "/wɪnd/",
+   "ar": "ريح",
+   "pron": "ويند",
+   "pos": "noun",
+   "ex": "The wind is very strong.",
+   "ex_ar": "الريح قوية جداً.",
+   "rel": "storm · cool",
+   "use": "strong wind."
+  },
+  {
+   "w": "cloudy",
+   "ipa": "/ˈklaʊdi/",
+   "ar": "مغيّم",
+   "pron": "كلاودي",
+   "pos": "adjective",
+   "ex": "It's cloudy but warm.",
+   "ex_ar": "الجو مغيّم بس دافي.",
+   "rel": "sunny · rain",
+   "use": "cloudy day."
+  },
+  {
+   "w": "hot",
+   "ipa": "/hɒt/",
+   "ar": "حار",
+   "pron": "هوت",
+   "pos": "adjective",
+   "ex": "It's very hot in July.",
+   "ex_ar": "الجو حر جداً في يوليو.",
+   "rel": "cold · warm",
+   "use": "hot weather."
+  },
+  {
+   "w": "warm",
+   "ipa": "/wɔːm/",
+   "ar": "دافي",
+   "pron": "وورم",
+   "pos": "adjective",
+   "ex": "The water is warm.",
+   "ex_ar": "الماية دافية.",
+   "rel": "hot · cool",
+   "use": "warm weather."
+  },
+  {
+   "w": "cool",
+   "ipa": "/kuːl/",
+   "ar": "بارد شوية / منعش",
+   "pron": "كول",
+   "pos": "adjective",
+   "ex": "It's cool in the evening.",
+   "ex_ar": "الجو بارد شوية بالليل.",
+   "rel": "warm · cold",
+   "use": "cool weather."
+  },
+  {
+   "w": "wet",
+   "ipa": "/wet/",
+   "ar": "مبلول",
+   "pron": "ويت",
+   "pos": "adjective",
+   "ex": "My shoes are wet.",
+   "ex_ar": "جزمتي مبلولة.",
+   "rel": "dry · rain",
+   "use": "wet clothes."
+  },
+  {
+   "w": "dry",
+   "ipa": "/draɪ/",
+   "ar": "ناشف",
+   "pron": "دراي",
+   "pos": "adjective",
+   "ex": "The weather is dry.",
+   "ex_ar": "الجو ناشف.",
+   "rel": "wet · rain",
+   "use": "dry weather."
+  },
+  {
+   "w": "storm",
+   "ipa": "/stɔːm/",
+   "ar": "عاصفة",
+   "pron": "ستورم",
+   "pos": "noun",
+   "ex": "There is a storm tonight.",
+   "ex_ar": "في عاصفة الليلة.",
+   "rel": "wind · rain",
+   "use": "a big storm."
+  },
+  {
+   "w": "season",
+   "ipa": "/ˈsiːzn/",
+   "ar": "فصل (من السنة)",
+   "pron": "سيزِن",
+   "pos": "noun",
+   "ex": "Summer is my favourite season.",
+   "ex_ar": "الصيف فصلي المفضل.",
+   "rel": "summer · winter",
+   "use": "the four seasons."
+  },
+  {
+   "w": "summer",
+   "ipa": "/ˈsʌmə(r)/",
+   "ar": "الصيف",
+   "pron": "سَمَر",
+   "pos": "noun",
+   "ex": "We swim in summer.",
+   "ex_ar": "بنعوم في الصيف.",
+   "rel": "winter · hot",
+   "use": "in summer."
+  },
+  {
+   "w": "winter",
+   "ipa": "/ˈwɪntə(r)/",
+   "ar": "الشتا",
+   "pron": "وينتَر",
+   "pos": "noun",
+   "ex": "It's cold in winter.",
+   "ex_ar": "الجو بارد في الشتا.",
+   "rel": "summer · cold",
+   "use": "in winter."
+  },
+  {
+   "w": "spring",
+   "ipa": "/sprɪŋ/",
+   "ar": "الربيع",
+   "pron": "سبرينج",
+   "pos": "noun",
+   "ex": "The weather is nice in spring.",
+   "ex_ar": "الجو حلو في الربيع.",
+   "rel": "autumn · warm",
+   "use": "in spring."
+  },
+  {
+   "w": "autumn",
+   "ipa": "/ˈɔːtəm/",
+   "ar": "الخريف",
+   "pron": "أوتَم",
+   "pos": "noun",
+   "ex": "Leaves fall in autumn.",
+   "ex_ar": "الورق بيقع في الخريف.",
+   "rel": "spring · cool",
+   "use": "in autumn (fall في الأمريكي)."
+  },
+  {
+   "w": "umbrella",
+   "ipa": "/ʌmˈbrelə/",
+   "ar": "شمسية",
+   "pron": "أمبريلا",
+   "pos": "noun",
+   "ex": "Take an umbrella, it's going to rain.",
+   "ex_ar": "خد شمسية، هتمطر.",
+   "rel": "rain · wet",
+   "use": "an umbrella (an قبل متحرك)."
+  },
+  {
+   "w": "degree",
+   "ipa": "/dɪˈɡriː/",
+   "ar": "درجة (حرارة)",
+   "pron": "دِجري",
+   "pos": "noun",
+   "ex": "It's 30 degrees today.",
+   "ex_ar": "الجو 30 درجة النهاردة.",
+   "rel": "temperature · hot",
+   "use": "30 degrees."
+  }
+ ],
+ "grammar": {
+  "title": "It's + adjective / It's raining",
+  "ar": "لما نتكلم عن الجو بنستخدم It's: It's hot. It's cold. It's cloudy. It's windy. ولما يكون فيه مطر أو تلج دلوقتي: It's raining / It's snowing (فعل + ing). والدرجات: It's 30 degrees today. والفصول: in summer / in winter / in spring / in autumn. أهم غلطة: It's rain غلط (الصح It's raining أو It's rainy)، و The weather is hot today صح لكن It's hot today أكتر طبيعية.",
+  "examples": [
+   [
+    "What's the weather like today? — It's hot and sunny.",
+    "الجو عامل إيه النهاردة؟ — حر ومشمس."
+   ],
+   [
+    "It's raining, so take an umbrella.",
+    "بتمطر، فخد شمسية."
+   ],
+   [
+    "It's 15 degrees in winter.",
+    "الجو 15 درجة في الشتا."
+   ],
+   [
+    "It's cloudy and the wind is strong.",
+    "الجو مغيّم والريح قوية."
+   ],
+   [
+    "In spring the weather is warm and nice.",
+    "في الربيع الجو دافي وحلو."
+   ]
+  ],
+  "mistakes": [
+   [
+    "It's rain now.",
+    "It's raining now.",
+    "بنقول raining."
+   ],
+   [
+    "It's 30 degree.",
+    "It's 30 degrees.",
+    "الجمع degrees."
+   ],
+   [
+    "The weather is rain.",
+    "The weather is rainy. / It's raining.",
+    "rainy صفة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What's the weather like in Cairo today?",
+   "ar": "الجو في القاهرة عامل إيه النهاردة؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's very hot. It's 38 degrees.",
+   "ar": "حر جداً. الجو 38 درجة."
+  },
+  {
+   "spk": "A",
+   "text": "And in winter?",
+   "ar": "وفي الشتا؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's cool and sometimes it rains.",
+   "ar": "بارد شوية وساعات بتمطر."
+  },
+  {
+   "spk": "A",
+   "text": "Is there a storm?",
+   "ar": "في عاصفة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not today, but the wind is strong.",
+   "ar": "مش النهاردة، بس الريح قوية."
+  },
+  {
+   "spk": "A",
+   "text": "What's your favourite season?",
+   "ar": "فصلك المفضل إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Spring. It's warm and the sky is blue.",
+   "ar": "الربيع. الجو دافي والسماء زرقا."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It's ___ now, so take an umbrella.",
+   "options": [
+    "rain",
+    "raining",
+    "rains",
+    "rainy day"
+   ],
+   "answer": 1,
+   "why": "It's raining."
+  },
+  {
+   "type": "mcq",
+   "q": "It's 30 ___ today.",
+   "options": [
+    "degree",
+    "degrees",
+    "degreed",
+    "degree's"
+   ],
+   "answer": 1,
+   "why": "الجمع degrees."
+  },
+  {
+   "type": "mcq",
+   "q": "In ___, it's very cold.",
+   "options": [
+    "winter",
+    "summer",
+    "spring",
+    "hot"
+   ],
+   "answer": 0,
+   "why": "الشتا = winter."
+  },
+  {
+   "type": "tf",
+   "q": "We say: It's rain now.",
+   "answer": false,
+   "why": "الصح It's raining now."
+  },
+  {
+   "type": "fill",
+   "q": "Take an ___ , it's going to rain. (شمسية)",
+   "answers": [
+    "umbrella"
+   ],
+   "why": "umbrella = شمسية."
+  },
+  {
+   "type": "fill",
+   "q": "The four ___ are spring, summer, autumn and winter. (فصول)",
+   "answers": [
+    "seasons"
+   ],
+   "why": "seasons = فصول."
+  },
+  {
+   "type": "order",
+   "words": [
+    "weather",
+    "What's",
+    "like",
+    "the",
+    "today"
+   ],
+   "answer": "What's the weather like today",
+   "hint": "الجو عامل إيه النهاردة؟"
+  },
+  {
+   "type": "order",
+   "words": [
+    "very",
+    "It's",
+    "and",
+    "hot",
+    "sunny"
+   ],
+   "answer": "It's very hot and sunny",
+   "hint": "حر جداً ومشمس"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الجو حر النهاردة وفي ريح قوية",
+   "answers": [
+    "It's hot today and the wind is strong",
+    "It is hot today and the wind is strong"
+   ],
+   "why": "It's + صفة."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "It's cloudy and cool in autumn.",
+   "answers": [
+    "الجو مغيّم وبارد شوية في الخريف",
+    "الجو غائم وبارد في الخريف",
+    "الجو مغيم وبارد شوية في الخريف"
+   ],
+   "why": "cloudy + cool."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "It's ___ and cold, so wear a coat.",
+   "options": [
+    "snow",
+    "snowing",
+    "snows",
+    "snowy day"
+   ],
+   "answer": 1,
+   "why": "It's snowing."
+  },
+  {
+   "type": "mcq",
+   "q": "My shoes are ___ after the rain.",
+   "options": [
+    "wet",
+    "dry",
+    "hot",
+    "warm"
+   ],
+   "answer": 0,
+   "why": "wet = مبلول."
+  },
+  {
+   "type": "order",
+   "words": [
+    "season",
+    "favourite",
+    "My",
+    "is",
+    "spring"
+   ],
+   "answer": "My favourite season is spring",
+   "hint": "فصلي المفضل الربيع"
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "There",
+    "storm",
+    "is",
+    "tonight"
+   ],
+   "answer": "There is a storm tonight",
+   "hint": "في عاصفة الليلة"
+  },
+  {
+   "type": "mcq",
+   "q": "In ___, the weather is warm and flowers open.",
+   "options": [
+    "spring",
+    "winter",
+    "autumn",
+    "storm"
+   ],
+   "answer": 0,
+   "why": "الربيع = spring."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

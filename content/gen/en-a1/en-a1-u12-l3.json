@@ -1,0 +1,457 @@
+{
+ "id": "en-a1-u12-l3",
+ "lang": "en",
+ "level": "A1",
+ "unit": 12,
+ "unit_title": "Technology and Weather",
+ "order": 3,
+ "title": "Talking about yesterday: the past simple",
+ "goal": "Talk about the past with was / were and common past verbs.",
+ "explain_ar": "الدرس ده بيدخّلك على الماضي. was / were (كان)، و went (راح)، saw (شاف)، bought (اشترى)، had (كان عنده/أكل)، came (جه)، did (عمل). وكلمات الوقت: yesterday امبارح، ago من ... فات، last night امبارح بالليل، last week الأسبوع اللي فات. وعبارات يومية: by the way بالمناسبة، no problem ولا يهمك، of course طبعاً، take care خلي بالك من نفسك، see you soon أشوفك قريب.",
+ "vocab": [
+  {
+   "w": "yesterday",
+   "ipa": "/ˈjestədeɪ/",
+   "ar": "امبارح",
+   "pron": "يستَرداي",
+   "pos": "adverb",
+   "ex": "I saw him yesterday.",
+   "ex_ar": "شُفته امبارح.",
+   "rel": "today · tomorrow",
+   "use": "yesterday morning / evening."
+  },
+  {
+   "w": "ago",
+   "ipa": "/əˈɡəʊ/",
+   "ar": "من ... فات",
+   "pron": "أجو",
+   "pos": "adverb",
+   "ex": "I arrived two days ago.",
+   "ex_ar": "وصلت من يومين.",
+   "rel": "last · past",
+   "use": "ago بعد المدة."
+  },
+  {
+   "w": "last night",
+   "ipa": "/ˌlɑːst ˈnaɪt/",
+   "ar": "امبارح بالليل",
+   "pron": "لاست نايت",
+   "pos": "phrase",
+   "ex": "I studied last night.",
+   "ex_ar": "درست امبارح بالليل.",
+   "rel": "yesterday · tonight",
+   "use": "last night."
+  },
+  {
+   "w": "last week",
+   "ipa": "/ˌlɑːst ˈwiːk/",
+   "ar": "الأسبوع اللي فات",
+   "pron": "لاست ويك",
+   "pos": "phrase",
+   "ex": "We travelled last week.",
+   "ex_ar": "سافرنا الأسبوع اللي فات.",
+   "rel": "this week · ago",
+   "use": "last week."
+  },
+  {
+   "w": "was",
+   "ipa": "/wɒz/",
+   "ar": "كان (مفرد)",
+   "pron": "واز",
+   "pos": "verb",
+   "ex": "I was at home.",
+   "ex_ar": "كنت في البيت.",
+   "rel": "were · is",
+   "use": "was مع I/he/she/it."
+  },
+  {
+   "w": "were",
+   "ipa": "/wɜː(r)/",
+   "ar": "كانوا / كنت (جمع)",
+   "pron": "وير",
+   "pos": "verb",
+   "ex": "They were tired.",
+   "ex_ar": "كانوا تعبانين.",
+   "rel": "was · are",
+   "use": "were مع you/we/they."
+  },
+  {
+   "w": "went",
+   "ipa": "/went/",
+   "ar": "راح (ماضي go)",
+   "pron": "وينت",
+   "pos": "verb",
+   "ex": "I went to the market.",
+   "ex_ar": "رُحت السوق.",
+   "rel": "go · came",
+   "use": "go → went."
+  },
+  {
+   "w": "saw",
+   "ipa": "/sɔː/",
+   "ar": "شاف (ماضي see)",
+   "pron": "سو",
+   "pos": "verb",
+   "ex": "I saw my friend yesterday.",
+   "ex_ar": "شُفت صاحبي امبارح.",
+   "rel": "see · met",
+   "use": "see → saw."
+  },
+  {
+   "w": "bought",
+   "ipa": "/bɔːt/",
+   "ar": "اشترى (ماضي buy)",
+   "pron": "بوت",
+   "pos": "verb",
+   "ex": "She bought a new phone.",
+   "ex_ar": "هي اشترت موبايل جديد.",
+   "rel": "buy · paid",
+   "use": "buy → bought."
+  },
+  {
+   "w": "had",
+   "ipa": "/hæd/",
+   "ar": "كان عنده / أكل (ماضي have)",
+   "pron": "هاد",
+   "pos": "verb",
+   "ex": "We had lunch at two.",
+   "ex_ar": "أتغدينا الساعة اتنين.",
+   "rel": "have · ate",
+   "use": "have → had."
+  },
+  {
+   "w": "came",
+   "ipa": "/keɪm/",
+   "ar": "جه (ماضي come)",
+   "pron": "كيم",
+   "pos": "verb",
+   "ex": "He came late.",
+   "ex_ar": "هو جه متأخر.",
+   "rel": "come · arrived",
+   "use": "come → came."
+  },
+  {
+   "w": "did",
+   "ipa": "/dɪd/",
+   "ar": "عمل (ماضي do)",
+   "pron": "ديد",
+   "pos": "verb",
+   "ex": "What did you do yesterday?",
+   "ex_ar": "عملت إيه امبارح؟",
+   "rel": "do · made",
+   "use": "did كمان للسؤال في الماضي."
+  },
+  {
+   "w": "by the way",
+   "ipa": "/ˌbaɪ ðə ˈweɪ/",
+   "ar": "بالمناسبة",
+   "pron": "باي ذا وي",
+   "pos": "phrase",
+   "ex": "By the way, I saw your brother.",
+   "ex_ar": "بالمناسبة، شُفت أخوك.",
+   "rel": "anyway · speaking",
+   "use": "by the way = بالمناسبة."
+  },
+  {
+   "w": "no problem",
+   "ipa": "/ˌnəʊ ˈprɒbləm/",
+   "ar": "ولا يهمك",
+   "pron": "نو بروبلَم",
+   "pos": "phrase",
+   "ex": "No problem, I can help.",
+   "ex_ar": "ولا يهمك، أقدر أساعد.",
+   "rel": "of course · sorry",
+   "use": "no problem = مفيش مشكلة."
+  },
+  {
+   "w": "of course",
+   "ipa": "/əv ˈkɔːs/",
+   "ar": "طبعاً",
+   "pron": "أوف كورس",
+   "pos": "phrase",
+   "ex": "Of course you can come.",
+   "ex_ar": "طبعاً تقدر تيجي.",
+   "rel": "sure · no problem",
+   "use": "of course = طبعاً."
+  },
+  {
+   "w": "take care",
+   "ipa": "/ˌteɪk ˈkeə(r)/",
+   "ar": "خلي بالك من نفسك",
+   "pron": "تيك كير",
+   "pos": "phrase",
+   "ex": "Take care! See you soon.",
+   "ex_ar": "خلي بالك من نفسك! أشوفك قريب.",
+   "rel": "goodbye · see you",
+   "use": "take care في الوداع."
+  },
+  {
+   "w": "see you soon",
+   "ipa": "/ˌsiː juː ˈsuːn/",
+   "ar": "أشوفك قريب",
+   "pron": "سي يو سون",
+   "pos": "phrase",
+   "ex": "See you soon!",
+   "ex_ar": "أشوفك قريب!",
+   "rel": "goodbye · take care",
+   "use": "see you soon = أشوفك قريب."
+  }
+ ],
+ "grammar": {
+  "title": "Past simple: was / were and irregular verbs",
+  "ar": "الماضي البسيط لحاجة خلصت: yesterday, last week, two days ago. فعل be: I/he/she/it was، و you/we/they were. النفي: wasn't / weren't. الأفعال العادية بنزود ed: work → worked، play → played. والأفعال الشاذة بتتغير: go → went، see → saw، buy → bought، have → had، come → came، do → did، eat → ate. السؤال في الماضي: Did you go? (والفعل بيرجع أساسي بعد did). أهم غلطة: I did went غلط (الصح I went)، و I was go غلط.",
+  "examples": [
+   [
+    "I was at home yesterday.",
+    "كنت في البيت امبارح."
+   ],
+   [
+    "They were very tired last night.",
+    "كانوا تعبانين جداً امبارح بالليل."
+   ],
+   [
+    "I went to the market and bought fruit.",
+    "رُحت السوق واشتريت فاكهة."
+   ],
+   [
+    "We had lunch at two and then we saw a film.",
+    "أتغدينا الساعة اتنين وبعدها شفنا فيلم."
+   ],
+   [
+    "Did you study last week? — Yes, I did.",
+    "درست الأسبوع اللي فات؟ — أيوه."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I did went to the shop.",
+    "I went to the shop.",
+    "did + الفعل الأساسي، أو الماضي لوحده."
+   ],
+   [
+    "I was go to school.",
+    "I went to school.",
+    "was + فعل ماضي غلط."
+   ],
+   [
+    "Yesterday I go to work.",
+    "Yesterday I went to work.",
+    "مع yesterday بنستخدم الماضي."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Where were you yesterday?",
+   "ar": "كنت فين امبارح؟"
+  },
+  {
+   "spk": "B",
+   "text": "I was at home. I had a lot of work.",
+   "ar": "كنت في البيت. كان عندي شغل كتير."
+  },
+  {
+   "spk": "A",
+   "text": "Did you go out in the evening?",
+   "ar": "خرجت بالليل؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I went to the market and bought some fruit.",
+   "ar": "أيوه، رُحت السوق واشتريت فاكهة."
+  },
+  {
+   "spk": "A",
+   "text": "Did you see Ahmed?",
+   "ar": "شُفت أحمد؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, but I saw his brother. By the way, he came last week.",
+   "ar": "لأ، بس شُفت أخوه. بالمناسبة، هو جه الأسبوع اللي فات."
+  },
+  {
+   "spk": "A",
+   "text": "Great. Say hello to him.",
+   "ar": "حلو. سلّم عليه."
+  },
+  {
+   "spk": "B",
+   "text": "Of course. Take care! See you soon.",
+   "ar": "طبعاً. خلي بالك من نفسك! أشوفك قريب."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ at home yesterday.",
+   "options": [
+    "was",
+    "were",
+    "am",
+    "is"
+   ],
+   "answer": 0,
+   "why": "I + was."
+  },
+  {
+   "type": "mcq",
+   "q": "They ___ very tired last night.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "why": "they + were."
+  },
+  {
+   "type": "mcq",
+   "q": "I ___ to the market yesterday.",
+   "options": [
+    "go",
+    "went",
+    "goed",
+    "gone"
+   ],
+   "answer": 1,
+   "why": "go → went."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I did went to the shop.",
+   "answer": false,
+   "why": "الصح I went to the shop."
+  },
+  {
+   "type": "fill",
+   "q": "She ___ a new phone last week. (اشترت)",
+   "answers": [
+    "bought"
+   ],
+   "why": "buy → bought."
+  },
+  {
+   "type": "fill",
+   "q": "We ___ lunch at two. (أتغدينا)",
+   "answers": [
+    "had"
+   ],
+   "why": "have → had."
+  },
+  {
+   "type": "order",
+   "words": [
+    "went",
+    "I",
+    "the",
+    "to",
+    "market"
+   ],
+   "answer": "I went to the market",
+   "hint": "رُحت السوق"
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "Did",
+    "yesterday",
+    "work"
+   ],
+   "answer": "Did you work yesterday",
+   "hint": "اشتغلت امبارح؟"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "شُفت صاحبي امبارح في السوق",
+   "answers": [
+    "I saw my friend yesterday at the market",
+    "I saw my friend at the market yesterday"
+   ],
+   "why": "see → saw."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "By the way, he came last week.",
+   "answers": [
+    "بالمناسبة، هو جه الأسبوع اللي فات",
+    "بالمناسبة جاء الأسبوع الماضي",
+    "بالمناسبة هو جه الأسبوع اللي فات"
+   ],
+   "why": "came = جه."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "We ___ a film last night.",
+   "options": [
+    "see",
+    "saw",
+    "seen",
+    "sees"
+   ],
+   "answer": 1,
+   "why": "see → saw."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you study last week?",
+   "options": [
+    "Did",
+    "Do",
+    "Was",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "السؤال في الماضي بـ Did."
+  },
+  {
+   "type": "order",
+   "words": [
+    "two",
+    "arrived",
+    "I",
+    "days",
+    "ago"
+   ],
+   "answer": "I arrived two days ago",
+   "hint": "وصلت من يومين"
+  },
+  {
+   "type": "order",
+   "words": [
+    "care",
+    "Take",
+    "soon",
+    "you",
+    "see"
+   ],
+   "answer": "Take care see you soon",
+   "hint": "خلي بالك من نفسك أشوفك قريب"
+  },
+  {
+   "type": "mcq",
+   "q": "___ were at the airport yesterday.",
+   "options": [
+    "They",
+    "He",
+    "She",
+    "It"
+   ],
+   "answer": 0,
+   "why": "were مع they."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}

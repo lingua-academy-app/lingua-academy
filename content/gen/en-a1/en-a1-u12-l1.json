@@ -1,0 +1,459 @@
+{
+ "id": "en-a1-u12-l1",
+ "lang": "en",
+ "level": "A1",
+ "unit": 12,
+ "unit_title": "Technology and Weather",
+ "order": 1,
+ "title": "Phones and computers: I use an app",
+ "goal": "Talk about phones, computers and the internet.",
+ "explain_ar": "الدرس ده عن التكنولوجيا. computer كمبيوتر، laptop لابتوب، internet إنترنت، website موقع، app تطبيق، message رسالة، wifi واي فاي، password كلمة السر، screen شاشة، battery بطارية، charge يشحن، download ينزّل، click يدوس، type يكتب، delete يمسح، search يبحث، online أونلاين. الأفعال اليومية: I use an app / I send a message / I download a file / I charge my phone.",
+ "vocab": [
+  {
+   "w": "computer",
+   "ipa": "/kəmˈpjuːtə(r)/",
+   "ar": "كمبيوتر",
+   "pron": "كومبيوتَر",
+   "pos": "noun",
+   "ex": "My computer is very old.",
+   "ex_ar": "الكمبيوتر بتاعي قديم جداً.",
+   "rel": "laptop · screen",
+   "use": "on the computer."
+  },
+  {
+   "w": "laptop",
+   "ipa": "/ˈlæptɒp/",
+   "ar": "لابتوب",
+   "pron": "لاب توب",
+   "pos": "noun",
+   "ex": "I work on my laptop.",
+   "ex_ar": "بشتغل على اللابتوب.",
+   "rel": "computer · work",
+   "use": "a laptop = كمبيوتر محمول."
+  },
+  {
+   "w": "internet",
+   "ipa": "/ˈɪntənet/",
+   "ar": "إنترنت",
+   "pron": "إنترنيت",
+   "pos": "noun",
+   "ex": "The internet is slow today.",
+   "ex_ar": "الإنترنت بطيء النهاردة.",
+   "rel": "online · wifi",
+   "use": "on the internet."
+  },
+  {
+   "w": "website",
+   "ipa": "/ˈwebsaɪt/",
+   "ar": "موقع إنترنت",
+   "pron": "ويبسايت",
+   "pos": "noun",
+   "ex": "This website is very useful.",
+   "ex_ar": "الموقع ده مفيد جداً.",
+   "rel": "internet · page",
+   "use": "visit a website."
+  },
+  {
+   "w": "app",
+   "ipa": "/æp/",
+   "ar": "تطبيق",
+   "pron": "أب",
+   "pos": "noun",
+   "ex": "I use this app every day.",
+   "ex_ar": "بستخدم التطبيق ده كل يوم.",
+   "rel": "phone · download",
+   "use": "an app = application."
+  },
+  {
+   "w": "message",
+   "ipa": "/ˈmesɪdʒ/",
+   "ar": "رسالة",
+   "pron": "ميسِج",
+   "pos": "noun",
+   "ex": "I sent you a message.",
+   "ex_ar": "بعتّلك رسالة.",
+   "rel": "email · send",
+   "use": "send a message."
+  },
+  {
+   "w": "wifi",
+   "ipa": "/ˈwaɪfaɪ/",
+   "ar": "واي فاي",
+   "pron": "واي فاي",
+   "pos": "noun",
+   "ex": "Is there wifi here?",
+   "ex_ar": "في واي فاي هنا؟",
+   "rel": "internet · password",
+   "use": "the wifi password."
+  },
+  {
+   "w": "password",
+   "ipa": "/ˈpɑːswɜːd/",
+   "ar": "كلمة السر",
+   "pron": "باسوورد",
+   "pos": "noun",
+   "ex": "I forgot my password.",
+   "ex_ar": "نسيت كلمة السر.",
+   "rel": "login · account",
+   "use": "forget a password."
+  },
+  {
+   "w": "screen",
+   "ipa": "/skriːn/",
+   "ar": "شاشة",
+   "pron": "سكرين",
+   "pos": "noun",
+   "ex": "The screen is too small.",
+   "ex_ar": "الشاشة صغيرة أوي.",
+   "rel": "phone · laptop",
+   "use": "on the screen."
+  },
+  {
+   "w": "battery",
+   "ipa": "/ˈbætri/",
+   "ar": "بطارية",
+   "pron": "باتري",
+   "pos": "noun",
+   "ex": "My battery is low.",
+   "ex_ar": "البطارية خلصت.",
+   "rel": "charge · phone",
+   "use": "the battery is low."
+  },
+  {
+   "w": "charge",
+   "ipa": "/tʃɑːdʒ/",
+   "ar": "يشحن",
+   "pron": "تشارج",
+   "pos": "verb",
+   "ex": "I need to charge my phone.",
+   "ex_ar": "محتاج أشحن الموبايل.",
+   "rel": "battery · plug",
+   "use": "charge the phone."
+  },
+  {
+   "w": "download",
+   "ipa": "/ˌdaʊnˈləʊd/",
+   "ar": "ينزّل (من النت)",
+   "pron": "داونلود",
+   "pos": "verb",
+   "ex": "I download the lesson every morning.",
+   "ex_ar": "بنزّل الدرس كل صباح.",
+   "rel": "upload · app",
+   "use": "download a file."
+  },
+  {
+   "w": "click",
+   "ipa": "/klɪk/",
+   "ar": "يدوس / يكليك",
+   "pron": "كليك",
+   "pos": "verb",
+   "ex": "Click here to continue.",
+   "ex_ar": "دوس هنا عشان تكمل.",
+   "rel": "screen · button",
+   "use": "click on a link."
+  },
+  {
+   "w": "type",
+   "ipa": "/taɪp/",
+   "ar": "يكتب على الكيبورد",
+   "pron": "تايب",
+   "pos": "verb",
+   "ex": "Type your name here.",
+   "ex_ar": "اكتب اسمك هنا.",
+   "rel": "write · keyboard",
+   "use": "type a message."
+  },
+  {
+   "w": "delete",
+   "ipa": "/dɪˈliːt/",
+   "ar": "يمسح",
+   "pron": "دِليت",
+   "pos": "verb",
+   "ex": "Don't delete this message.",
+   "ex_ar": "متمسحش الرسالة دي.",
+   "rel": "save · file",
+   "use": "delete a file."
+  },
+  {
+   "w": "search",
+   "ipa": "/sɜːtʃ/",
+   "ar": "يبحث",
+   "pron": "سيرتش",
+   "pos": "verb",
+   "ex": "Search for the word online.",
+   "ex_ar": "ابحث عن الكلمة على النت.",
+   "rel": "find · internet",
+   "use": "search for."
+  },
+  {
+   "w": "online",
+   "ipa": "/ˌɒnˈlaɪn/",
+   "ar": "أونلاين",
+   "pron": "أونلاين",
+   "pos": "adjective",
+   "ex": "I study online.",
+   "ex_ar": "بدرس أونلاين.",
+   "rel": "internet · offline",
+   "use": "online / offline."
+  }
+ ],
+ "grammar": {
+  "title": "a / an with tech words + everyday tech verbs",
+  "ar": "بنقول an app / an email (an قبل الصوت المتحرك)، و a computer / a laptop / a message / a password. الأفعال اللي بتتكرر: use an app, send a message, download a file, click on a link, type your name, search for a word, charge the phone. أهم غلطة: a app غلط (الصح an app)، و I search the word غلط (الصح search for the word).",
+  "examples": [
+   [
+    "I use an app to learn English.",
+    "بستخدم تطبيق عشان أتعلم إنجليزي."
+   ],
+   [
+    "Can I have the wifi password?",
+    "ممكن كلمة سر الواي فاي؟"
+   ],
+   [
+    "My battery is low, so I need to charge my phone.",
+    "البطارية خلصت، فمحتاج أشحن الموبايل."
+   ],
+   [
+    "Click on the link and download the file.",
+    "دوس على اللينك ونزّل الملف."
+   ],
+   [
+    "I study online every evening.",
+    "بدرس أونلاين كل ليلة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I use a app.",
+    "I use an app.",
+    "app بصوت متحرك → an."
+   ],
+   [
+    "I search the word.",
+    "I search for the word.",
+    "search for."
+   ],
+   [
+    "I download the app in my phone.",
+    "I download the app on my phone.",
+    "on my phone."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is there wifi in this café?",
+   "ar": "في واي فاي في الكافيه ده؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. The password is on the screen.",
+   "ar": "أيوه. كلمة السر على الشاشة."
+  },
+  {
+   "spk": "A",
+   "text": "Thanks. My battery is very low.",
+   "ar": "شكراً. بطاريتي خلصت خالص."
+  },
+  {
+   "spk": "B",
+   "text": "You can charge your phone here.",
+   "ar": "تقدر تشحن موبايلك هنا."
+  },
+  {
+   "spk": "A",
+   "text": "Great. Do you use an app to study English?",
+   "ar": "حلو. بتستخدم تطبيق عشان تدرس إنجليزي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I download a lesson every day and I send messages to my teacher.",
+   "ar": "أيوه، بنزّل درس كل يوم وببعت رسايل لمدرسي."
+  },
+  {
+   "spk": "A",
+   "text": "Can I search for the app online?",
+   "ar": "أقدر أبحث عن التطبيق على النت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it's on the website. Just click on the link.",
+   "ar": "أيوه، موجود على الموقع. دوس على اللينك بس."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I use ___ app to learn English.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "—"
+   ],
+   "answer": 1,
+   "why": "an app."
+  },
+  {
+   "type": "mcq",
+   "q": "My ___ is low, I need to charge my phone.",
+   "options": [
+    "battery",
+    "screen",
+    "password",
+    "website"
+   ],
+   "answer": 0,
+   "why": "battery = بطارية."
+  },
+  {
+   "type": "mcq",
+   "q": "___ on the link to open the page.",
+   "options": [
+    "Click",
+    "Type",
+    "Delete",
+    "Search"
+   ],
+   "answer": 0,
+   "why": "click on a link."
+  },
+  {
+   "type": "tf",
+   "q": "We say: I use a app.",
+   "answer": false,
+   "why": "الصح an app."
+  },
+  {
+   "type": "fill",
+   "q": "I forgot my ___. (كلمة السر)",
+   "answers": [
+    "password"
+   ],
+   "why": "password = كلمة السر."
+  },
+  {
+   "type": "fill",
+   "q": "I ___ the file and open it. (بنزّل)",
+   "answers": [
+    "download"
+   ],
+   "why": "download = ينزّل."
+  },
+  {
+   "type": "order",
+   "words": [
+    "an",
+    "I",
+    "to",
+    "use",
+    "app",
+    "study"
+   ],
+   "answer": "I use an app to study",
+   "hint": "بستخدم تطبيق عشان أدرس"
+  },
+  {
+   "type": "order",
+   "words": [
+    "my",
+    "charge",
+    "I",
+    "phone",
+    "need",
+    "to"
+   ],
+   "answer": "I need to charge my phone",
+   "hint": "محتاج أشحن موبايلى"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ببعت رسالة لكل صاحبي كل يوم",
+   "answers": [
+    "I send a message to my friend every day",
+    "I send my friend a message every day"
+   ],
+   "why": "send a message to."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Can I have the wifi password?",
+   "answers": [
+    "ممكن كلمة سر الواي فاي؟",
+    "هل يمكن أن أحصل على كلمة سر الواي فاي؟",
+    "ممكن باسورد الواي فاي؟"
+   ],
+   "why": "Can I have...?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "This ___ is very useful. I visit it every day.",
+   "options": [
+    "website",
+    "battery",
+    "password",
+    "screen"
+   ],
+   "answer": 0,
+   "why": "website = موقع."
+  },
+  {
+   "type": "mcq",
+   "q": "I study ___ every evening.",
+   "options": [
+    "online",
+    "internet",
+    "wifi",
+    "app"
+   ],
+   "answer": 0,
+   "why": "online = أونلاين."
+  },
+  {
+   "type": "order",
+   "words": [
+    "a",
+    "sent",
+    "I",
+    "message",
+    "you"
+   ],
+   "answer": "I sent you a message",
+   "hint": "بعتّلك رسالة"
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "for",
+    "Search",
+    "word"
+   ],
+   "answer": "Search for the word",
+   "hint": "ابحث عن الكلمة"
+  },
+  {
+   "type": "mcq",
+   "q": "Don't ___ this file — I need it.",
+   "options": [
+    "delete",
+    "click",
+    "type",
+    "charge"
+   ],
+   "answer": 0,
+   "why": "delete = يمسح."
+  }
+ ],
+ "reviewed": {
+  "by": "authored-in-session",
+  "changes": [],
+  "at": "2026-12-01",
+  "humanReviewed": false
+ }
+}
