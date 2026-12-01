@@ -1,0 +1,524 @@
+{
+ "id": "en-b2-u19-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 19,
+ "unit_title": "Family and relationships",
+ "order": 1,
+ "title": "Family ties: reporting verbs",
+ "goal": "Talk about family, upbringing and relationships, and report what people said with the right verb pattern.",
+ "explain_ar": "الوحدة الجديدة عن العيلة والعلاقات: sibling, in-law, spouse, fiance, toddler, teenager, upbringing, descendant, heir, inheritance, bond, affection, jealousy, resentment, grudge, quarrel, misunderstanding, reconcile, empathy, supportive, affectionate, considerate, sociable, introvert, extrovert, humble, arrogant. وفي القواعد: reporting verbs وأنماطها (admit + ing / advise + to / suggest + ing).",
+ "vocab": [
+  {
+   "w": "sibling",
+   "ipa": "/ˈsɪblɪŋ/",
+   "pron": "سيبلينج",
+   "pos": "noun",
+   "ar": "أخ أو أخت",
+   "ex": "I have two siblings, a brother and a sister.",
+   "ex_ar": "عندي أخ وأخت.",
+   "use": "sibling = أخ أو أخت من غير تحديد النوع.",
+   "ex2": "Siblings often argue over small things.",
+   "ex2_ar": "الإخوات كتير بيتخانقوا على حاجات صغيرة.",
+   "rel": "brother (أخ) · sister (أخت)"
+  },
+  {
+   "w": "in-law",
+   "ipa": "/ˈɪn lɔː/",
+   "pron": "إن لو",
+   "pos": "noun",
+   "ar": "نسيب أو قريب بالمصاهرة",
+   "ex": "My in-laws are visiting this weekend.",
+   "ex_ar": "أنسابي جايين الويك إند ده.",
+   "use": "in-law = قريب عن طريق الجواز: mother-in-law, brother-in-law.",
+   "ex2": "She gets on well with her in-laws.",
+   "ex2_ar": "هي بتتفاهم كويس مع أهل جوزها.",
+   "rel": "relative (قريب) · family (عيلة)"
+  },
+  {
+   "w": "spouse",
+   "ipa": "/spaʊs/",
+   "pron": "سباوس",
+   "pos": "noun",
+   "ar": "زوج أو زوجة",
+   "ex": "Please bring your spouse to the party.",
+   "ex_ar": "من فضلك هات زوجك أو زوجتك للحفلة.",
+   "use": "spouse = الزوج أو الزوجة، كلمة رسمية.",
+   "ex2": "Each spouse signed the contract.",
+   "ex2_ar": "كل زوج وقّع على العقد.",
+   "rel": "partner (شريك) · husband / wife (زوج / زوجة)"
+  },
+  {
+   "w": "fiance",
+   "ipa": "/fiˈɒnseɪ/",
+   "pron": "فيونسيه",
+   "pos": "noun",
+   "ar": "خطيب",
+   "ex": "Her fiance proposed on a beach.",
+   "ex_ar": "خطيبها طلب إيدها على الشاطئ.",
+   "use": "fiance = الخطيب. للمؤنث: fiancee.",
+   "ex2": "He introduced his fiance to the family.",
+   "ex2_ar": "قدّم خطيبته للعيلة.",
+   "rel": "partner (شريك) · betrothed (مخطوب)"
+  },
+  {
+   "w": "toddler",
+   "ipa": "/ˈtɒdlə/",
+   "pron": "توردلَر",
+   "pos": "noun",
+   "ar": "طفل بيبدأ المشي",
+   "ex": "The toddler took her first steps today.",
+   "ex_ar": "الطفلة خطت أولى خطواتها النهارده.",
+   "use": "toddler = طفل صغير من سنة لتلات سنين.",
+   "ex2": "Toddlers are curious about everything.",
+   "ex2_ar": "الأطفال الصغيرين فضوليين تجاه كل حاجة.",
+   "rel": "infant (رضيع) · child (طفل)"
+  },
+  {
+   "w": "teenager",
+   "ipa": "/ˈtiːneɪdʒə/",
+   "pron": "تينيجَر",
+   "pos": "noun",
+   "ar": "مراهق",
+   "ex": "Her teenager spends hours on the phone.",
+   "ex_ar": "ابنها المراهق بيقضي ساعات على الموبايل.",
+   "use": "teenager = شخص عمره من 13 لـ 19.",
+   "ex2": "Being a teenager isn't always easy.",
+   "ex2_ar": "إنك تبقى مراهق مش سهل دايماً.",
+   "rel": "adolescent (مراهق) · youth (شاب)"
+  },
+  {
+   "w": "upbringing",
+   "ipa": "/ˈʌpbrɪŋɪŋ/",
+   "pron": "أپبرينجينج",
+   "pos": "noun",
+   "ar": "التنشئة",
+   "ex": "He had a strict upbringing.",
+   "ex_ar": "كانت تنشئته صارمة.",
+   "use": "upbringing = الطريقة اللي اتربيت بيها.",
+   "ex2": "Her upbringing shaped her values.",
+   "ex2_ar": "تنشئتها شكّلت قيمها.",
+   "rel": "childhood (طفولة) · education (تربية)"
+  },
+  {
+   "w": "descendant",
+   "ipa": "/dɪˈsendənt/",
+   "pron": "ديسيندِنت",
+   "pos": "noun",
+   "ar": "حفيد أو سليل",
+   "ex": "She is a descendant of a famous poet.",
+   "ex_ar": "هي من نسل شاعر مشهور.",
+   "use": "descendant = شخص من نسل شخص قديم.",
+   "ex2": "Their descendants still live in the village.",
+   "ex2_ar": "أحفادهم لسه عايشين في القرية.",
+   "rel": "offspring (ذرية) · heir (وريث)",
+   "ant": "ancestor (جد قديم)"
+  },
+  {
+   "w": "heir",
+   "ipa": "/eə/",
+   "pron": "إير",
+   "pos": "noun",
+   "ar": "وريث",
+   "ex": "He is the heir to a large fortune.",
+   "ex_ar": "هو وريث ثروة كبيرة.",
+   "use": "heir = اللي هيورث ملك أو فلوس. حرف h ما بيتنطقش.",
+   "ex2": "The heir to the throne is only ten.",
+   "ex2_ar": "وريث العرش عمره عشر سنين بس.",
+   "rel": "successor (خليفة) · inheritor (وارث)"
+  },
+  {
+   "w": "inheritance",
+   "ipa": "/ɪnˈherɪtəns/",
+   "pron": "إنهيرِتِنس",
+   "pos": "noun",
+   "ar": "ميراث",
+   "ex": "She used her inheritance to buy a house.",
+   "ex_ar": "استخدمت ميراثها تشتري بيت.",
+   "use": "inheritance = اللي بتاخده من حد مات.",
+   "ex2": "The inheritance was divided equally.",
+   "ex2_ar": "الميراث اتقسم بالتساوي.",
+   "rel": "legacy (إرث) · estate (تركة)"
+  },
+  {
+   "w": "bond",
+   "ipa": "/bɒnd/",
+   "pron": "بوند",
+   "pos": "noun",
+   "ar": "رابطة",
+   "ex": "There is a strong bond between the twins.",
+   "ex_ar": "فيه رابطة قوية بين التوأم.",
+   "use": "bond = علاقة قوية. وكفعل: bond = يتقرب. وكمان: سند مالي.",
+   "ex2": "Shared stories strengthen family bonds.",
+   "ex2_ar": "الحكايات المشتركة بتقوي الروابط العائلية.",
+   "rel": "link (رابط) · tie (صلة)"
+  },
+  {
+   "w": "affection",
+   "ipa": "/əˈfekʃn/",
+   "pron": "أفيكشِن",
+   "pos": "noun",
+   "ar": "عطف وحنان",
+   "ex": "She showed her affection with small gifts.",
+   "ex_ar": "عبّرت عن حنانها بهدايا صغيرة.",
+   "use": "affection = شعور بالحب والحنان.",
+   "ex2": "He has great affection for his grandmother.",
+   "ex2_ar": "عنده حنان كبير لجدته.",
+   "rel": "fondness (ود) · love (حب)",
+   "ant": "hatred (كره)"
+  },
+  {
+   "w": "jealousy",
+   "ipa": "/ˈdʒeləsi/",
+   "pron": "جيلَسي",
+   "pos": "noun",
+   "ar": "غيرة",
+   "ex": "Jealousy ruined their friendship.",
+   "ex_ar": "الغيرة بوّظت صداقتهم.",
+   "use": "jealousy = غيرة من حد عنده حاجة انت عايزها.",
+   "ex2": "His jealousy made him unkind.",
+   "ex2_ar": "غيرته خلته غير لطيف.",
+   "rel": "envy (حسد) · suspicion (شك)"
+  },
+  {
+   "w": "resentment",
+   "ipa": "/rɪˈzentmənt/",
+   "pron": "رِزِنتمِنت",
+   "pos": "noun",
+   "ar": "استياء",
+   "ex": "He felt resentment at being ignored.",
+   "ex_ar": "حس بالاستياء من إنه اتتجاهل.",
+   "use": "resentment = غضب مكتوم من معاملة ظالمة.",
+   "ex2": "Years of resentment came out in the argument.",
+   "ex2_ar": "سنين من الاستياء خرجت في الخناقة.",
+   "rel": "bitterness (مرارة) · anger (غضب)"
+  },
+  {
+   "w": "grudge",
+   "ipa": "/ɡrʌdʒ/",
+   "pron": "جراج",
+   "pos": "noun",
+   "ar": "ضغينة",
+   "ex": "She still holds a grudge against her cousin.",
+   "ex_ar": "لسه شايلة ضغينة تجاه ابن عمها.",
+   "use": "grudge = مشاعر سلبية مستمرة بسبب موقف قديم.",
+   "ex2": "Don't bear a grudge after an argument.",
+   "ex2_ar": "ما تشيلش ضغينة بعد خناقة.",
+   "rel": "resentment (استياء) · hostility (عداء)"
+  },
+  {
+   "w": "quarrel",
+   "ipa": "/ˈkwɒrəl/",
+   "pron": "كوُورِل",
+   "pos": "noun",
+   "ar": "شجار",
+   "ex": "They had a quarrel over money.",
+   "ex_ar": "حصلت بينهم خناقة على الفلوس.",
+   "use": "quarrel = خناقة أو جدال حاد. وكفعل: quarrel.",
+   "ex2": "A silly quarrel separated the brothers.",
+   "ex2_ar": "شجار تافه فرّق بين الأخوين.",
+   "rel": "argument (جدال) · fight (خناقة)",
+   "ant": "agreement (اتفاق)"
+  },
+  {
+   "w": "misunderstanding",
+   "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+   "pron": "مِسأندَرستاندينج",
+   "pos": "noun",
+   "ar": "سوء فهم",
+   "ex": "It was just a misunderstanding.",
+   "ex_ar": "كان مجرد سوء فهم.",
+   "use": "misunderstanding = فهم غلط لكلام أو موقف.",
+   "ex2": "A small misunderstanding caused a big problem.",
+   "ex2_ar": "سوء فهم صغير سبب مشكلة كبيرة.",
+   "rel": "mix-up (لخبطة) · confusion (ارتباك)",
+   "ant": "agreement (اتفاق)"
+  },
+  {
+   "w": "reconcile",
+   "ipa": "/ˈrekənsaɪl/",
+   "pron": "ريكَنسايل",
+   "pos": "verb",
+   "ar": "يتصالح",
+   "ex": "The two sisters finally reconciled.",
+   "ex_ar": "الأختين اتصالحوا أخيراً.",
+   "use": "reconcile = يرجّع علاقة بعد خناقة. وكمان: يوفّق بين فكرتين.",
+   "ex2": "It's hard to reconcile work and family life.",
+   "ex2_ar": "صعب توفّق بين الشغل والحياة العائلية.",
+   "rel": "make up (يتصالح) · settle (يحل)",
+   "ant": "fall out (يتخاصم)"
+  },
+  {
+   "w": "empathy",
+   "ipa": "/ˈempəθi/",
+   "pron": "إمپَثي",
+   "pos": "noun",
+   "ar": "تعاطف وتفهم",
+   "ex": "A good listener shows empathy.",
+   "ex_ar": "المستمع الجيد بيظهر تفهم.",
+   "use": "empathy = إنك تحس بإحساس حد تاني.",
+   "ex2": "She has great empathy for children.",
+   "ex2_ar": "عندها تعاطف كبير مع الأطفال.",
+   "rel": "understanding (تفهم) · compassion (رحمة)",
+   "ant": "indifference (لامبالاة)"
+  },
+  {
+   "w": "supportive",
+   "ipa": "/səˈpɔːtɪv/",
+   "pron": "سَپورتيڤ",
+   "pos": "adjective",
+   "ar": "داعم",
+   "ex": "My parents were very supportive.",
+   "ex_ar": "أهلي كانوا داعمين جداً.",
+   "use": "supportive = بيساعد ويشجع.",
+   "ex2": "A supportive family makes a big difference.",
+   "ex2_ar": "العيلة الداعمة بتفرق كتير.",
+   "rel": "encouraging (مشجع) · helpful (مفيد)",
+   "ant": "critical (ناقد)"
+  }
+ ],
+ "grammar": {
+  "title": "Reporting verbs with patterns",
+  "ar": "أفعال النقل ليها أنماط مختلفة بعدها. verb + that: She admitted that she was jealous. verb + object + to: He advised me to apologise. verb + gerund: She suggested talking to him. admit / deny / suggest / recommend + ing. verb + to: He promised to call, she refused to forgive. وبنقول accuse someone of + ing, blame someone for + ing, apologise for + ing. ولاحظ إن suggest ما بيتبعوش بـ to + مصدر مباشرة.",
+  "examples": [
+   [
+    "She admitted that she was jealous.",
+    "اعترفت إنها كانت غيرانة."
+   ],
+   [
+    "He advised me to apologise.",
+    "نصحني إني أعتذر."
+   ],
+   [
+    "She suggested talking to him.",
+    "اقترحت إنها تتكلم معاه."
+   ],
+   [
+    "He denied breaking the vase.",
+    "أنكر إنه كسر الفازة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "My brother-in-law admitted he had made a mistake.",
+   "ar": "جوز أختي اعترف إنه غلط."
+  },
+  {
+   "spk": "B",
+   "text": "Did he apologise to your sister?",
+   "ar": "اعتذر لأختك؟"
+  },
+  {
+   "spk": "A",
+   "text": "He promised to call her tonight.",
+   "ar": "وعد إنه هيتصل بيها الليلة."
+  },
+  {
+   "spk": "B",
+   "text": "I suggested seeing a counsellor together.",
+   "ar": "أنا اقترحت إنهم يروحوا لمستشار سوا."
+  },
+  {
+   "spk": "A",
+   "text": "She refused to go at first, but then she agreed.",
+   "ar": "رفضت في الأول، بس بعدين وافقت."
+  },
+  {
+   "spk": "B",
+   "text": "Their bond is strong, so they will reconcile.",
+   "ar": "رابطتهم قوية، فهيتصالحوا."
+  },
+  {
+   "spk": "A",
+   "text": "I advised her not to hold a grudge.",
+   "ar": "نصحتها ما تشيلش ضغينة."
+  },
+  {
+   "spk": "B",
+   "text": "Good advice. A quarrel shouldn't end a marriage.",
+   "ar": "نصيحة حلوة. الخناقة ما تنهيش جواز."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "She admitted ___ the vase.",
+   "options": [
+    "breaking",
+    "to break",
+    "break",
+    "that break"
+   ],
+   "answer": 0,
+   "why": "admit + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "He advised me ___ the offer.",
+   "options": [
+    "to accept",
+    "accepting",
+    "accept",
+    "that accept"
+   ],
+   "answer": 0,
+   "why": "advise + مفعول + to."
+  },
+  {
+   "type": "mcq",
+   "q": "She suggested ___ a taxi.",
+   "options": [
+    "taking",
+    "to take",
+    "take",
+    "us to take"
+   ],
+   "answer": 0,
+   "why": "suggest + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a strong, lasting feeling of connection?",
+   "options": [
+    "bond",
+    "quarrel",
+    "grudge",
+    "heir"
+   ],
+   "answer": 0,
+   "why": "bond = رابطة."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means someone who feels full of energy around people?",
+   "options": [
+    "extrovert",
+    "introvert",
+    "toddler",
+    "spouse"
+   ],
+   "answer": 0,
+   "why": "extrovert = منبسط."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"spouse\" mean?",
+   "options": [
+    "مراهق",
+    "زوج أو زوجة",
+    "طفل بيبدأ المشي",
+    "خطيب"
+   ],
+   "answer": 1,
+   "why": "spouse = زوج أو زوجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inheritance\" mean?",
+   "options": [
+    "رابطة",
+    "عطف وحنان",
+    "غيرة",
+    "ميراث"
+   ],
+   "answer": 3,
+   "why": "inheritance = ميراث"
+  },
+  {
+   "type": "fill",
+   "q": "I have two ___, a brother and a sister.",
+   "answers": [
+    "siblings"
+   ],
+   "why": "الكلمة المناسبة هنا: sibling (أخ أو أخت)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ took her first steps today.",
+   "answers": [
+    "toddler"
+   ],
+   "why": "الكلمة المناسبة هنا: toddler (طفل بيبدأ المشي)"
+  },
+  {
+   "type": "fill",
+   "q": "He is the ___ to a large fortune.",
+   "answers": [
+    "heir"
+   ],
+   "why": "الكلمة المناسبة هنا: heir (وريث)"
+  },
+  {
+   "type": "fill",
+   "q": "He felt ___ at being ignored.",
+   "answers": [
+    "resentment"
+   ],
+   "why": "الكلمة المناسبة هنا: resentment (استياء)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"in-law\" mean?",
+   "options": [
+    "غيرة",
+    "وريث",
+    "طفل بيبدأ المشي",
+    "نسيب أو قريب بالمصاهرة"
+   ],
+   "answer": 3,
+   "why": "in-law = نسيب أو قريب بالمصاهرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"upbringing\" mean?",
+   "options": [
+    "التنشئة",
+    "ميراث",
+    "استياء",
+    "يتصالح"
+   ],
+   "answer": 0,
+   "why": "upbringing = التنشئة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"affection\" mean?",
+   "options": [
+    "عطف وحنان",
+    "زوج أو زوجة",
+    "ضغينة",
+    "تعاطف وتفهم"
+   ],
+   "answer": 0,
+   "why": "affection = عطف وحنان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quarrel\" mean?",
+   "options": [
+    "زوج أو زوجة",
+    "شجار",
+    "التنشئة",
+    "تعاطف وتفهم"
+   ],
+   "answer": 1,
+   "why": "quarrel = شجار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"supportive\" mean?",
+   "options": [
+    "زوج أو زوجة",
+    "داعم",
+    "التنشئة",
+    "رابطة"
+   ],
+   "answer": 1,
+   "why": "supportive = داعم"
+  }
+ ]
+}
