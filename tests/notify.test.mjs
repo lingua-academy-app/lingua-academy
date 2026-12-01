@@ -16,4 +16,9 @@ T('comeback after 3 inactive days', () => assert.equal(decide({ ...base, daysIna
 T('comeback not every day (only odd inactive days)', () => assert.equal(decide({ ...base, daysInactive: 4 }), null));
 T('timezone respected (same instant, different local time)', () => { const now = at(19, 5); assert.equal(decide({ ...base, tz: 'America/New_York', now }), null); /* 12:05 local, before 19:00 */ });
 T('message language follows UI language, all pools filled', () => { for (const l of ['ar', 'en', 'de']) { const d = decide({ ...base, uiLang: l }); assert.ok(POOLS.practice[l].map(x => x.replace(/\{L\}/g, LNAME[l].en)).includes(d.body)); } for (const k of Object.keys(POOLS)) for (const l of ['ar', 'en', 'de']) assert.ok(POOLS[k][l].length >= 2, k + l); });
+T('reminderTimes win over legacy reminderTime (first anchor)', () => { const d = decide({ ...base, reminderTime: '19:00', reminderTimes: ['09:00'], now: at(9, 30) }); assert.equal(d.kind, 'practice'); });
+T('reminderTimes: nothing before the first anchor', () => assert.equal(decide({ ...base, reminderTimes: ['09:00'], now: at(8, 0) }), null));
+T('reminderTimes: second anchor carries the streak nudge', () => { const d = decide({ ...base, reminderTimes: ['09:00', '14:00', '20:00'], streak: 7, sentToday: ['practice'], now: at(14, 30) }); assert.equal(d.kind, 'streak'); assert.match(d.body, /7/); });
+T('reminderTimes: third anchor carries the due-words nudge', () => { const d = decide({ ...base, reminderTimes: ['09:00', '14:00', '20:00'], dueWords: 8, sentToday: ['practice'], now: at(20, 30) }); assert.equal(d.kind, 'due'); assert.match(d.body, /8/); });
+T('empty reminderTimes falls back to reminderTime', () => assert.equal(decide({ ...base, reminderTimes: [], now: at(18, 0) }), null));
 console.log(`${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

@@ -37,13 +37,16 @@ export function decide(s) {
   const { day, hour, minute } = localParts(s.now, s.tz); const mins = hour * 60 + minute;
   if (mins < 8 * 60 || mins > 22 * 60 + 30) return null;
   if (s.sentToday.length >= 2) return null;
-  const [rh, rm] = (s.reminderTime || '19:00').split(':').map(Number); const seed0 = Number(day.replace(/-/g, '')); const rmin = Math.min(21 * 60, Math.max(8 * 60, rh * 60 + rm + jitter(seed0))); const lang = POOLS.practice[s.uiLang] ? s.uiLang : 'ar';
+  const seed0 = Number(day.replace(/-/g, '')); const jt = jitter(seed0);
+  // Up to three reminder times per day; each one anchors a different reminder kind.
+  const times = (Array.isArray(s.reminderTimes) && s.reminderTimes.length ? s.reminderTimes : [s.reminderTime || '19:00']).map(x => { const [h, m] = String(x).split(':').map(Number); return Math.min(21 * 60, Math.max(8 * 60, (h || 0) * 60 + (m || 0) + jt)); }).sort((a, b) => a - b);
+  const rmin = times[0], streakAt = times[1] ?? Math.max(rmin + 60, 20 * 60), dueAt = times[2] ?? rmin; const lang = POOLS.practice[s.uiLang] ? s.uiLang : 'ar';
   const seed = Number(day.replace(/-/g, '')); const has = k => s.sentToday.includes(k);
   const msg = (kind, n) => ({ kind, title: 'Lingua Academy', body: fill(pick(POOLS[kind][lang], seed + n), n, (LNAME[lang] || LNAME.ar)[s.learning || 'en']) });
   if (s.practicedToday) return null; // never nag someone who already practiced today
   if (s.daysInactive >= 3 && mins >= rmin && !has('comeback') && s.daysInactive % 2 === 1) return msg('comeback', s.daysInactive);
   if (s.daysInactive < 3 && mins >= rmin && !has('practice') && !has('comeback')) return msg('practice', 0);
-  if (s.streak > 0 && mins >= Math.max(rmin + 60, 20 * 60) && !has('streak')) return msg('streak', s.streak);
-  if (s.dueWords >= 5 && mins >= rmin && !has('due') && has('practice')) return msg('due', s.dueWords);
+  if (s.streak > 0 && mins >= streakAt && !has('streak')) return msg('streak', s.streak);
+  if (s.dueWords >= 5 && mins >= dueAt && !has('due') && has('practice')) return msg('due', s.dueWords);
   return null;
 }

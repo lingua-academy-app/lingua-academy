@@ -66,6 +66,8 @@ CREATE INDEX IF NOT EXISTS idx_login_log ON login_log(user_id, at);
 CREATE TABLE IF NOT EXISTS activity(user_id INTEGER NOT NULL, lang TEXT NOT NULL, day TEXT NOT NULL, seconds INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id, lang, day));
 CREATE INDEX IF NOT EXISTS idx_vocab_due ON vocab(user_id, lang, due);
 CREATE INDEX IF NOT EXISTS idx_xp ON xp_log(user_id, day);
+CREATE TABLE IF NOT EXISTS idem(key TEXT PRIMARY KEY, user_id INTEGER NOT NULL DEFAULT 0, status INTEGER NOT NULL, res TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_idem_at ON idem(at);
 `);
 try { db.exec('ALTER TABLE xp_log ADD COLUMN lang TEXT'); } catch { }
 try { db.exec('ALTER TABLE vocab ADD COLUMN miss INTEGER NOT NULL DEFAULT 0'); } catch { } // lesson mistakes still to be mastered (0 = none)
@@ -198,6 +200,9 @@ function sm2(card, q) { // q: 0 again, 1 hard, 2 good, 3 easy
 // ---- http plumbing ----
 class HttpErr extends Error { constructor(s, m) { super(m); this.status = s; } }
 const json = (res, s, o) => { const b = JSON.stringify(o); res.writeHead(s, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(b); };
+// Idempotent replay support: offline clients queue writes with an x-idem uuid, so a retry after a lost response
+// never counts twice (lesson XP, study time). The first response is stored and replayed for the same key.
+function capture(res) { const wh = res.writeHead.bind(res), en = res.end.bind(res); let status = 200; const chunks = []; res.writeHead = (c, ...a) => { status = c; return wh(c, ...a); }; res.end = (b, ...a) => { if (b) chunks.push(Buffer.isBuffer(b) ? b : Buffer.from(String(b))); return en(b, ...a); }; return () => ({ status, body: Buffer.concat(chunks).toString() }); }
 async function body(req) { const c = []; let n = 0; for await (const d of req) { n += d.length; if (n > 2e6) throw new HttpErr(413, 'too large'); c.push(d); } if (!c.length) return {}; try { return JSON.parse(Buffer.concat(c)); } catch { throw new HttpErr(400, 'bad json'); } }
 function authUser(req) { const t = (req.headers.authorization || '').replace(/^Bearer /, ''); const p = verify(t); if (!p) throw new HttpErr(401, 'Not signed in'); const u = db.prepare('SELECT * FROM users WHERE id=?').get(p.uid); if (!u) throw new HttpErr(401, 'Not signed in'); if (u.status && u.status !== 'active') throw new HttpErr(403, 'This account is not active. Contact the academy.'); return u; }
 const pub = u => ({ id: u.id, email: u.email, name: u.name, role: u.role, guest: u.role === 'guest', plan: u.plan, settings: JSON.parse(u.settings) });
@@ -291,6 +296,7 @@ R('PUT', '/api/me', async (req, res) => {
   const allow = { uiLang: ['ar', 'en', 'de'], theme: ['auto', 'light', 'dark'], teacher: ['female', 'male'], speed: ['slow', 'normal', 'fast'], learning: LANGS };
   for (const [k, vals] of Object.entries(allow)) if (b.settings?.[k] !== undefined) { if (!vals.includes(b.settings[k])) throw new HttpErr(400, 'Bad ' + k); s[k] = b.settings[k]; }
   for (const k of ['notifications', 'onboarded']) if (typeof b.settings?.[k] === 'boolean') s[k] = b.settings[k];
+  if (Array.isArray(b.settings?.reminderTimes)) { const ts = b.settings.reminderTimes.filter(x => /^([01]\d|2[0-3]):[0-5]\d$/.test(String(x))).slice(0, 4); if (!ts.length) throw new HttpErr(400, 'Bad reminderTimes'); s.reminderTimes = [...new Set(ts)].sort(); s.reminderTime = s.reminderTimes[0]; }
   if (Number.isInteger(b.settings?.dailyGoalMin)) s.dailyGoalMin = Math.min(240, Math.max(5, b.settings.dailyGoalMin));
   if (s.goal !== undefined || b.settings?.goal) s.goal = String(b.settings.goal || s.goal).slice(0, 40);
   db.prepare('UPDATE users SET settings=?, name=COALESCE(?,name) WHERE id=?').run(JSON.stringify(s), b.name ? String(b.name).slice(0, 60) : null, u.id);
@@ -794,7 +800,8 @@ R('POST', '/api/push/subscribe', async (req, res) => {
   json(res, 200, { ok: true });
 });
 R('POST', '/api/push/unsubscribe', async (req, res) => { const u = authUser(req); const b = await body(req); db.prepare('DELETE FROM push_subs WHERE user_id=? AND endpoint=?').run(u.id, String(b.endpoint || '')); json(res, 200, { ok: true }); });
-R('PUT', '/api/push/settings', async (req, res) => { const u = authUser(req); const b = await body(req); const s = JSON.parse(u.settings); if (typeof b.enabled === 'boolean') s.notifications = b.enabled; if (/^([01]\d|2[0-3]):[0-5]\d$/.test(b.time || '')) s.reminderTime = b.time; db.prepare('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(s), u.id); json(res, 200, { enabled: s.notifications, time: s.reminderTime || '19:00' }); });
+R('PUT', '/api/push/settings', async (req, res) => { const u = authUser(req); const b = await body(req); const s = JSON.parse(u.settings); if (typeof b.enabled === 'boolean') s.notifications = b.enabled; if (/^([01]\d|2[0-3]):[0-5]\d$/.test(b.time || '')) { s.reminderTime = b.time; s.reminderTimes = [b.time]; }
+  if (Array.isArray(b.times)) { const ts = b.times.filter(x => /^([01]\d|2[0-3]):[0-5]\d$/.test(String(x))).slice(0, 4); if (ts.length) { s.reminderTimes = [...new Set(ts)].sort(); s.reminderTime = s.reminderTimes[0]; } } db.prepare('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(s), u.id); json(res, 200, { enabled: s.notifications, time: s.reminderTime || '19:00' }); });
 // ---- Learner problem reports (البلاغات): stored, and shown to the owner as a notification (kind "report") in the owner app.
 db.exec('CREATE TABLE IF NOT EXISTS user_reports(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, kind TEXT NOT NULL, message TEXT NOT NULL, at INTEGER NOT NULL)');
 R('POST', '/api/reports', async (req, res) => {
@@ -815,7 +822,7 @@ export async function runNotifier(now = Date.now(), send = (sub, payload) => web
     const xpToday = db.prepare('SELECT COUNT(*) c FROM xp_log WHERE user_id=? AND day=?').get(u.id, dayStr(now, tz)).c;
     const daysInactive = last ? Math.floor((now - last) / 864e5) : 0;
     const sentToday = db.prepare('SELECT kind FROM notif_log WHERE user_id=? AND day=?').all(u.id, day).map(r => r.kind);
-    const d = decide({ enabled: st.notifications !== false, reminderTime: st.reminderTime, tz, uiLang: st.uiLang, learning: lang, practicedToday: xpToday > 0, streak: s.streak, dueWords: s.dueWords, daysInactive, sentToday, now });
+    const d = decide({ enabled: st.notifications !== false, reminderTime: st.reminderTime, reminderTimes: st.reminderTimes, tz, uiLang: st.uiLang, learning: lang, practicedToday: xpToday > 0, streak: s.streak, dueWords: s.dueWords, daysInactive, sentToday, now });
     if (!d) continue;
     db.prepare('INSERT INTO notif_log(user_id,kind,day,at) VALUES(?,?,?,?)').run(u.id, d.kind, day, now); // log first so a crash can never double-send
     for (const sub of subs) { try { await send(JSON.parse(sub.sub), JSON.stringify({ title: d.title, body: d.body, url: '/#/learn' })); sent.push({ user: u.id, kind: d.kind }); } catch (e) { if (e.statusCode === 404 || e.statusCode === 410) db.prepare('DELETE FROM push_subs WHERE id=?').run(sub.id); else console.error('push failed', e.statusCode || e.message); } }
@@ -899,6 +906,7 @@ R('POST', '/api/admin/signup-report-run', async (req, res) => { admin(req); cons
 R('GET', '/api/admin/signup-report', async (req, res) => { admin(req); json(res, 200, { configured: !!env.OWNER_REPORT_EMAIL && smtpConfigured(env), recipientSet: !!env.OWNER_REPORT_EMAIL, smtp: smtpConfigured(env), lastDay: metaGet('digest_day') || null, hour: +env.SIGNUP_REPORT_HOUR || 9 }); });
 if (env.NOTIFIER !== 'off') setInterval(() => runSignupDigest().catch(e => console.error('signup digest', e.message)), 10 * 60e3).unref();
 setTimeout(() => { try { cleanupGuests(); } catch (e) { console.error('guest cleanup', e.message); } }, 30e3).unref(); setInterval(() => { try { cleanupGuests(); } catch (e) { console.error('guest cleanup', e.message); } }, 24 * 3600e3).unref();
+setInterval(() => { try { db.prepare('DELETE FROM idem WHERE at < ?').run(Date.now() - 30 * 86400e3); } catch (e) { console.error('idem cleanup', e.message); } }, 24 * 3600e3).unref();
 R('POST', '/api/admin/cleanup-guests', async (req, res) => { admin(req); const b = await body(req); json(res, 200, { removed: cleanupGuests(+b.now || Date.now()) }); });
 if (env.NOTIFIER !== 'off') setInterval(() => runNotifier().catch(e => console.error('notifier', e.message)), 60e3).unref();
 R('POST', '/api/admin/notify-run', async (req, res) => { admin(req); const b = await body(req); json(res, 200, { sent: await runNotifier(b.now || Date.now()) }); });
@@ -912,7 +920,18 @@ const server = http.createServer(async (req, res) => {
       // native Android apps (Capacitor) call this API from https://localhost; token auth, no cookies
       const og = req.headers.origin; if (og && /^(https?|capacitor):\/\/localhost(:\d+)?$/.test(og)) { res.setHeader('access-control-allow-origin', og); res.setHeader('vary', 'Origin'); res.setHeader('access-control-expose-headers', 'x-tts-provider'); }
       if (req.method === 'OPTIONS') { res.writeHead(204, { 'access-control-allow-methods': 'GET,POST,PUT,PATCH,DELETE,OPTIONS', 'access-control-allow-headers': 'authorization,content-type', 'access-control-max-age': '86400' }); return res.end(); }
-      for (const r of routes) { if (r.m !== req.method) continue; const m = r.re.exec(url.pathname); if (m) return await r.h(req, res, url.searchParams, m.groups || {}); }
+      const idemKey = req.method !== 'GET' && req.headers['x-idem'] ? String(req.headers['x-idem']).slice(0, 80) : '';
+      let idemUid = 0;
+      if (idemKey) {
+        const pl = verify((req.headers.authorization || '').replace(/^Bearer /, '')); idemUid = pl?.uid || 0;
+        const row = db.prepare('SELECT user_id,status,res FROM idem WHERE key=?').get(idemKey);
+        if (row) { if (row.user_id !== idemUid) throw new HttpErr(409, 'Idempotency key belongs to another account'); return json(res, row.status, JSON.parse(row.res)); }
+      }
+      for (const r of routes) { if (r.m !== req.method) continue; const m = r.re.exec(url.pathname); if (m) {
+        if (!idemKey) return await r.h(req, res, url.searchParams, m.groups || {});
+        const done = capture(res); try { await r.h(req, res, url.searchParams, m.groups || {}); } finally { const c = done(); if (c.status < 500) { try { db.prepare('INSERT OR IGNORE INTO idem(key,user_id,status,res,at) VALUES(?,?,?,?,?)').run(idemKey, idemUid, c.status, c.body.slice(0, 20000), Date.now()); } catch (e) { console.error('idem store', e.message); } } }
+        return;
+      } }
       throw new HttpErr(404, 'No such endpoint');
     }
     const isOwner = url.pathname === '/owner' || url.pathname === '/owner/';

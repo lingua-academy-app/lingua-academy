@@ -8,7 +8,7 @@ const I18N = {
 };
 const ICON = { home: 'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z', learn: 'M12 3L1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z', chat: 'M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', words: 'M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM20 7v13H8', me: 'M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 6v2h18v-2c0-3.5-4-6-9-6z', admin: 'M22.7 19l-9.1-9.1a6 6 0 0 0-7.5-7.5l3.5 3.5-2.8 2.8L3.3 5.2a6 6 0 0 0 7.5 7.5l9.1 9.1z', sound: 'M3 9v6h4l5 4V5L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z', slow: 'M4 14c0-4 3-7 7-7s7 3 7 7zM2 17h20M19 9l2-2', plus: 'M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z', fire: 'M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z', star: 'M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z', book: 'M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2zM8 8h6', mic: 'M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z', bell: 'M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6V11a6 6 0 0 0-5-5.9V4a1 1 0 0 0-2 0v1.1A6 6 0 0 0 6 11v5l-2 2v1h16v-1z', female: 'M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm-1 11v3H8v2h3v4h2v-4h3v-2h-3v-3z', male: 'M14 2v2h4.6l-5.1 5.1a6 6 0 1 0 1.4 1.4L20 5.4V10h2V2zM9 20a4 4 0 1 1 0-8 4 4 0 0 1 0 8z' };
 const ic = (n, sz = 20) => n === 'slow' ? `<span class="slowt">${t('slow')}</span>` : `<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="currentColor" stroke="none" aria-hidden="true" style="vertical-align:middle"><path d="${ICON[n]}"/></svg>`;
-const S = { token: localStorage.getItem('tok'), user: null, stats: null, ui: localStorage.getItem('ui') || 'ar' };
+const S = { token: localStorage.getItem('tok'), user: null, stats: null, ui: localStorage.getItem('ui') || 'ar', offline: false, flushing: false };
 const t = k => (I18N[S.ui] || I18N.en)[k] ?? I18N.en[k] ?? k;
 function applyUi() { document.documentElement.lang = S.ui; document.documentElement.dir = S.ui === 'ar' ? 'rtl' : 'ltr'; const th = localStorage.getItem('theme') || S.user?.settings.theme || 'auto'; document.documentElement.dataset.theme = th === 'auto' ? (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light') : th; renderTop(); const tc = document.querySelector('meta[name=theme-color]'); if (tc) tc.content = document.documentElement.dataset.theme === 'dark' ? '#12132a' : '#4f46e5'; }
 
@@ -64,18 +64,59 @@ const OOPS = { ar: ['ولا يهمك، نتعلم من الغلطة 💪', 'قر
 const pick = a => a[Math.floor(Math.random() * a.length)];
 function toast(m) { const e = $('#toast'); e.textContent = m; e.className = 'show'; clearTimeout(toast.t); toast.t = setTimeout(() => e.className = '', 2800); }
 const inflight = new Map();
+// ---- offline support: cached profile, queued writes, idempotent replay ----
+// Writes that are safe to replay later go through the queue with a uuid (x-idem). The server stores the first
+// response per uuid, so a retry after a lost response never counts twice (lesson XP, study minutes).
+const QUEUEABLE = /^\/(lessons\/[^/]+\/complete|time|vocab\/add|vocab\/mistake|vocab\/\d+\/review|vocab\/\d+\/favorite|review\/cumulative\/answer|push\/settings)$/;
+function cachedMe() { try { const raw = localStorage.getItem('me:last'); return raw ? JSON.parse(raw) : null; } catch { return null; } }
+function saveMe(r) { try { const o = { user: r.user, stats: r.stats, at: Date.now() }; localStorage.setItem('me:' + r.user.id, JSON.stringify(o)); localStorage.setItem('me:last', JSON.stringify(o)); } catch { } }
+function qKey() { return 'q:' + ((S.user && S.user.id) || 'anon'); }
+function qRead() { try { return JSON.parse(localStorage.getItem(qKey()) || '[]'); } catch { return []; } }
+function qWrite(a) { try { localStorage.setItem(qKey(), JSON.stringify(a)); } catch { } mirrorQueue(a); }
+function mirrorQueue(items) {
+  try { const BR = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.BackgroundRunner;
+    if (!BR || !S.token || !S.user) return;
+    BR.dispatchEvent({ label: 'lingualearn', event: 'queue', details: { uid: S.user.id, tok: S.token, items: items || qRead() } }).catch(() => { });
+  } catch { }
+}
+function enqueue(method, path, body, idem) { const a = qRead(); a.push({ id: idem, m: method, p: path, b: body || null, at: Date.now() }); qWrite(a); return a.length; }
+async function flushQueue() {
+  if (S.flushing || !S.token) return; const a = qRead(); if (!a.length) { mirrorQueue(a); return; }
+  S.flushing = true; let changed = false;
+  try {
+    while (a.length) {
+      const it = a[0]; let r;
+      try { r = await fetch('/api' + it.p, { method: it.m, headers: { 'content-type': 'application/json', authorization: 'Bearer ' + S.token, 'x-idem': it.id }, body: it.b ? JSON.stringify(it.b) : undefined }); }
+      catch { break; }
+      if (r.status === 401) { break; }
+      if (r.status >= 500) break;
+      a.shift(); changed = true; qWrite(a);
+    }
+  } finally { S.flushing = false; }
+  if (changed) { try { const r = await fetch('/api/me', { headers: { authorization: 'Bearer ' + S.token } }); if (r.ok) { const j = await r.json(); S.user = j.user; S.stats = j.stats; saveMe(j); S.offline = false; } } catch { } }
+}
+addEventListener('online', () => { S.offline = false; flushQueue(); });
+addEventListener('offline', () => { S.offline = true; });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) flushQueue(); });
+
 async function api(path, opts = {}) {
   const key = (opts.method || 'GET') + path; // block duplicate in-flight identical requests (double taps)
   if (opts.method && opts.method !== 'GET' && inflight.has(key)) return inflight.get(key);
+  const mut = !!opts.method && opts.method !== 'GET';
+  const idem = mut ? (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2)) : '';
   const p = (async () => {
-    let r; try { r = await fetch('/api' + path, { method: opts.method || 'GET', headers: { 'content-type': 'application/json', ...(S.token ? { authorization: 'Bearer ' + S.token } : {}) }, body: opts.body ? JSON.stringify(opts.body) : undefined }); }
-    catch { throw new Error(t('offline')); }
+    let r; try { r = await fetch('/api' + path, { method: opts.method || 'GET', headers: { 'content-type': 'application/json', ...(S.token ? { authorization: 'Bearer ' + S.token } : {}), ...(idem ? { 'x-idem': idem } : {}) }, body: opts.body ? JSON.stringify(opts.body) : undefined }); }
+    catch (e) {
+      const er = new Error(t('offline')); er.offline = true;
+      if (mut && QUEUEABLE.test(path) && S.token) { enqueue(opts.method, path, opts.body, idem); er.queued = true; er.message = TX({ ar: 'اتحفظ على الجهاز وهيتزامن لما النت يرجع', en: 'Saved on this device - it will sync when you are online', de: 'Auf dem Geraet gespeichert - wird synchronisiert, sobald du online bist' }); }
+      throw er;
+    }
     const j = await r.json().catch(() => ({}));
-    if (r.status === 401 && S.token) { S.token = null; localStorage.removeItem('tok'); location.hash = '#/auth'; }
+    if (r.status === 401 && S.token) { S.token = null; localStorage.removeItem('tok'); S.user = null; S.offline = false; try { localStorage.removeItem('me:last'); } catch { } location.hash = '#/auth'; }
     if (!r.ok) throw new Error(j.error || 'Error ' + r.status);
     return j;
   })().finally(() => inflight.delete(key));
-  if (opts.method && opts.method !== 'GET') inflight.set(key, p); return p;
+  if (mut) inflight.set(key, p); return p;
 }
 // ---------- audio ----------
 let curAudio = null; const audioCache = new Map();
@@ -149,7 +190,31 @@ function pReset(tok) {
   app.innerHTML = `<div class="card" style="margin-top:10vh"><h2>${t('newpw')}</h2><form id="f"><input name="password" type="password" minlength="8" required class="ltr"><button style="margin-top:10px">${t('continue')}</button></form><p id="m" class="err"></p></div>`;
   $('#f').onsubmit = async e => { e.preventDefault(); try { await api('/auth/reset', { method: 'POST', body: { token: tok, password: e.target.password.value } }); toast('OK'); location.hash = '#/auth'; } catch (er) { $('#m').textContent = er.message; } };
 }
-async function loadMe() { const r = await api('/me'); S.user = r.user; S.stats = r.stats; S.ui = r.user.settings.uiLang; localStorage.setItem('ui', S.ui); applyUi(); }
+async function loadMe() {
+  try { const r = await api('/me'); S.user = r.user; S.stats = r.stats; S.ui = r.user.settings.uiLang; localStorage.setItem('ui', S.ui); applyUi(); S.offline = false; saveMe(r); flushQueue(); prefetchOffline(); }
+  catch (e) {
+    const c = e.offline ? cachedMe() : null; // only a network failure may fall back; 401/403 must sign out
+    if (!c || !c.user) throw e;
+    S.user = c.user; S.stats = c.stats || null; S.ui = S.user.settings.uiLang || S.ui; localStorage.setItem('ui', S.ui); applyUi(); S.offline = true;
+  }
+}
+// Keep the lessons of the current language on the device so the app opens and teaches offline.
+function prefetchOffline() {
+  try {
+    if (!S.user || !navigator.onLine) return;
+    const lang = S.user.settings.learning, day = new Date().toISOString().slice(0, 10), k = 'prefetch:' + lang + ':' + day;
+    if (localStorage.getItem(k)) return; localStorage.setItem(k, '1');
+    const h = { authorization: 'Bearer ' + S.token };
+    (async () => {
+      try {
+        const cur = await (await fetch('/api/curriculum', { headers: h })).json();
+        const ids = []; const walk = o => { if (!o) return; if (Array.isArray(o)) return o.forEach(walk); if (typeof o === 'object') { if (o.id && o.lang === lang) ids.push(o.id); Object.values(o).forEach(walk); } };
+        walk(cur);
+        for (const id of [...new Set(ids)].slice(0, 60)) { try { await fetch('/api/lessons/' + id, { headers: h }); } catch { break; } }
+      } catch { }
+    })();
+  } catch { }
+}
 
 const fmtT = s => { const m = Math.round(s / 60); return m >= 60 ? `${Math.floor(m / 60)} ${t('hr')} ${m % 60} ${t('min')}` : `${m} ${t('min')}`; };
 const ST = { completed: ['cmp', '#2f8a5b'], in_progress: ['inp', '#e39a1c'], not_started: ['nst', '#9a9cb8'], needs_review: ['rev', '#d97a2b'], failed: ['fld', '#c0504d'] };
@@ -282,6 +347,7 @@ async function pLesson(id) {
     $('#spnx').onclick = () => { i++; render(); window.scrollTo(0, 0); };
     mic.onclick = async () => {
       if (rec && rec.state === 'recording') { clearTimeout(timer); return rec.stop(); }
+      if (!navigator.onLine) { st.textContent = TX({ ar: 'التحدث محتاج نت. تقدر تكمل الدرس وتضغط تخطي.', en: 'Speaking needs internet. You can continue and tap Skip.', de: 'Sprechen braucht Internet. Du kannst weiter und ueberspringen.' }); return; }
       if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { st.textContent = S.ui === 'ar' ? 'الجهاز ده مش بيسجل صوت. اضغط تخطي.' : 'This device cannot record audio. Tap Skip.'; return; }
       try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { st.textContent = S.ui === 'ar' ? 'الميكروفون مقفول. فعّله من إعدادات الإذن أو اضغط تخطي.' : 'Microphone blocked. Allow it in settings or tap Skip.'; return; }
       const mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'].find(m => MediaRecorder.isTypeSupported?.(m)) || ''; chunks = [];
@@ -352,7 +418,10 @@ async function pLesson(id) {
       if (missed.size) { try { await api('/vocab/mistake', { method: 'POST', body: { lang, words: [...missed.values()].map(v => ({ word: v.w, ar: v.ar, pron: v.pron, pos: v.pos, ex: v.ex, ex_ar: v.ex_ar })) } }); } catch { } }
       if (r.passed) { confetti(); if (r.xp) xpPop(r.xp); }
       $('#res').innerHTML = mascot(r.passed ? 'celebrate' : 'sad', r.passed ? pick(CHEER[S.ui === 'ar' ? 'ar' : 'en']) : pick(OOPS[S.ui === 'ar' ? 'ar' : 'en'])) + `<h2>${t('score')}: ${sc}%</h2><div class="bar"><i style="width:${sc}%"></i></div><p>${r.passed ? '🎉 ' + t('passed') : '😕 ' + t('failed')}</p>${r.xp ? `<p>⭐ +${r.xp} ${t('xp')}</p>` : ''}<div class="row"><a class="btn" href="#/learn">${t('continue')}</a>${r.passed ? '' : `<button class="ghost" onclick="location.reload()">${t('retry')}</button>`}</div>`;
-    } catch (e) { $('#res').innerHTML = `<p class="err">${esc(e.message)}</p><button onclick="location.reload()">${t('retry')}</button>`; }
+    } catch (e) {
+      if (e.queued) { $('#res').innerHTML = mascot('happy', TX({ ar: 'تمام! اتحفظ على الجهاز', en: 'Saved on this device', de: 'Auf dem Geraet gespeichert' })) + `<h2>${t('score')}: ${sc}%</h2><div class="bar"><i style="width:${sc}%"></i></div><p>${TX({ ar: 'هيتزامن مع حسابك وأستاذك أول ما النت يرجع.', en: 'It will sync to your account and your teacher as soon as you are online.', de: 'Es wird mit deinem Konto synchronisiert, sobald du online bist.' })}</p><div class="row"><a class="btn" href="#/learn">${t('continue')}</a></div>`; return; }
+      $('#res').innerHTML = `<p class="err">${esc(e.message)}</p><button onclick="location.reload()">${t('retry')}</button>`;
+    }
   }
   render();
 }
@@ -385,16 +454,19 @@ async function pMe() {
   <div class="card"><label>${t('theme')}</label>${seg('theme', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']])}<label>${t('uiLang')}</label>${seg('uiLang', [['ar', 'العربية'], ['en', 'English'], ['de', 'Deutsch']])}<label>${t('learning')}</label>${seg('learning', [['en', 'English'], ['de', 'Deutsch']])}</div>
   <div class="card"><label>${LinguaFX.label(S.ui).title}</label><label style="display:flex;gap:10px;align-items:center;margin:8px 0"><input type="checkbox" id="fxs" ${LinguaFX.isOn('fx_sound') ? 'checked' : ''}> ${LinguaFX.label(S.ui).snd}</label><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="fxv" ${LinguaFX.isOn('fx_vib') ? 'checked' : ''}> ${LinguaFX.label(S.ui).vib}</label></div>
   <div class="card"><label>بلاغ / Report a problem</label><textarea id="rpm" rows="3" maxlength="1000" placeholder="اكتب المشكلة / Describe the problem" style="width:100%"></textarea><div class="row" style="margin-top:8px"><select id="rpk"><option value="bug">Bug / مشكلة</option><option value="content">Content / محتوى</option><option value="other">Other / أخرى</option></select><button id="rps">Send / إرسال</button></div></div>
-  <div class="card"><label>${t('notif')}</label><div class="row"><button id="np">${ic('bell')} ${t('enableNotif')}</button><input id="nt" type="time" value="${s.reminderTime || '19:00'}" style="width:auto" aria-label="${t('notifTime')}"><button class="ghost" id="nf">Off</button></div></div><button class="bad" id="lo">${t('logout')}</button>`, 'me');
-  $('#np').onclick = async () => { try { await enablePush(); await api('/push/settings', { method: 'PUT', body: { enabled: true, time: $('#nt').value } }); toast(t('notifOn')); } catch (e) { toast(e.message); } };
-  $('#nt').onchange = () => api('/push/settings', { method: 'PUT', body: { time: $('#nt').value } }).then(() => toast(t('saved'))).catch(e => toast(e.message));
+  <div class="card"><label>${t('notif')}</label><div class="row"><button id="np">${ic('bell')} ${t('enableNotif')}</button><button class="ghost" id="nf">Off</button></div><div id="nts" style="margin-top:8px">${((s.reminderTimes && s.reminderTimes.length) ? s.reminderTimes : (s.reminderTime ? [s.reminderTime] : ['09:00', '13:30', '17:00', '20:30'])).map((x, i) => `<div class="row" style="margin-top:6px"><input class="ntime" data-i="${i}" type="time" value="${x}" style="width:auto" aria-label="${t('notifTime')}"><span class="mut">${TX({ ar: ['التذكير الأول', 'التذكير التاني', 'التذكير التالت', 'التذكير الرابع'][i] || '', en: ['First reminder', 'Second reminder', 'Third reminder', 'Fourth reminder'][i] || '', de: ['Erste Erinnerung', 'Zweite Erinnerung', 'Dritte Erinnerung', 'Vierte Erinnerung'][i] || '' })}</span></div>`).join('')}</div><div class="row" style="margin-top:8px"><button class="sm ghost" id="ntadd">+ ${TX({ ar: 'وقت تاني', en: 'Another time', de: 'Weitere Zeit' })}</button></div><p class="mut">${TX({ ar: 'الإشعارات شغالة تلقائي على مواعيد متنوعة طول اليوم، وتقدر تغيرها لحد ٤ مواعيد.', en: 'Reminders are on by default at varied times across the day; you can change them, up to 4 a day.', de: 'Erinnerungen sind standardmaessig zu wechselnden Zeiten an; bis zu 4 Zeiten pro Tag.' })}</p></div><button class="bad" id="lo">${t('logout')}</button>`, 'me');
+  const notifTimes = () => [...app.querySelectorAll('.ntime')].map(x => x.value).filter(Boolean);
+  const saveTimes = () => api('/push/settings', { method: 'PUT', body: { enabled: true, times: notifTimes() } }).then(() => toast(t('saved'))).catch(e => toast(e.message));
+  app.querySelectorAll('.ntime').forEach(x => x.onchange = saveTimes);
+  $('#ntadd') && ($('#ntadd').onclick = () => { const v = notifTimes(); if (v.length >= 4) return; const add = ['13:30', '17:00', '20:30'][v.length - 1] || '21:00'; const nts = $('#nts'); const i = v.length; const row = document.createElement('div'); row.className = 'row'; row.style.marginTop = '6px'; row.innerHTML = `<input class="ntime" data-i="${i}" type="time" value="${add}" style="width:auto" aria-label="${t('notifTime')}"><span class="mut"></span>`; nts.appendChild(row); row.querySelector('.ntime').onchange = saveTimes; saveTimes(); });
+  $('#np').onclick = async () => { try { await enablePush(); await api('/push/settings', { method: 'PUT', body: { enabled: true, times: notifTimes() } }); toast(t('notifOn')); } catch (e) { toast(e.message); } };
   $('#fxs').onchange = e => { LinguaFX.set('fx_sound', e.target.checked); if (e.target.checked) LinguaFX.sound('ok'); };
   $('#fxv').onchange = e => { LinguaFX.set('fx_vib', e.target.checked); if (e.target.checked) LinguaFX.haptic('ok'); };
   $('#rps').onclick = async () => { const b = $('#rps'); b.disabled = true; try { await api('/reports', { method: 'POST', body: { message: $('#rpm').value, kind: $('#rpk').value } }); $('#rpm').value = ''; toast('تم الإرسال ✓ Sent'); } catch (e) { toast(e.message); } b.disabled = false; };
   $('#nf').onclick = async () => { await api('/push/settings', { method: 'PUT', body: { enabled: false } }); toast('OK'); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = async () => { await api('/me', { method: 'PUT', body: { settings: { [b.dataset.k]: b.dataset.v } } }); if (b.dataset.k === 'theme') { b.dataset.v === 'auto' ? localStorage.removeItem('theme') : localStorage.setItem('theme', b.dataset.v); } await loadMe(); pMe(); });
   $('#tst').onclick = () => speak('Hello! I am your English teacher. Let us start.', 'en'); $('#tsd').onclick = () => speak('Hallo! Ich bin dein Deutschlehrer. Wir fangen an.', 'de'); $('#tsj') && ($('#tsj').onclick = () => speak('こんにちは。わたしは あなたの にほんごの せんせい です。', 'ja'));
-  $('#lo').onclick = () => { if (S.user.guest && !confirm(g('guestLogout'))) return; caches.keys().then(k => k.filter(x => x.startsWith('lingua-data')).forEach(x => caches.delete(x))); localStorage.removeItem('tok'); S.token = null; S.user = null; location.hash = '#/auth'; };
+  $('#lo').onclick = () => { if (S.user.guest && !confirm(g('guestLogout'))) return; const uid = S.user.id; caches.keys().then(k => k.filter(x => x.startsWith('lingua-data')).forEach(x => caches.delete(x))); try { localStorage.removeItem('q:' + uid); localStorage.removeItem('me:' + uid); localStorage.removeItem('me:last'); } catch { } mirrorQueue([]); localStorage.removeItem('tok'); S.token = null; S.user = null; location.hash = '#/auth'; };
 }
 async function pAdmin(id) {
   if (S.user?.role !== 'admin') { location.hash = '#/'; return; }
@@ -556,6 +628,7 @@ async function pPlay() {
   draw('friends'); bind('friends');
 }
 async function pChat() {
+  if (!navigator.onLine) { shell(`<div class="card"><h2>${t('chat')}</h2><p class="mut">${TX({ ar: 'المدرس الذكي محتاج نت. الدروس والكلمات شغالة من غير نت.', en: 'The AI teacher needs internet. Lessons and words work offline.', de: 'Der KI-Lehrer braucht Internet. Lektionen und Woerter gehen offline.' })}</p><a class="btn" href="#/learn">${t('learn')}</a></div>`, 'chat'); return; }
   loading(); await loadMe(); const lang = S.user.settings.learning; const [st, h] = await Promise.all([api('/ai/status'), api('/ai/history?lang=' + lang)]); let scenario = 'free'; let busy = false;
   const bubble = m => m.role === 'user' ? `<div class="bubble b ltr">${esc(m.text)}</div>` : `<div class="bubble"><div class="row"><button class="play sm" data-say="${esc(m.text)}" data-lang="${lang}">${ic('sound')}</button><div class="ltr sp">${wordsSpan(m.text, lang)}</div></div>${m.meta?.reply_ar ? `<div class="mut">${esc(m.meta.reply_ar)}</div>` : ''}${(m.meta?.corrections || []).map(c => `<div class="fb bad"><b>${t('corr')}:</b> <span class="ltr">${esc(c.original)} → <b>${esc(c.corrected)}</b></span><div>${esc(c.explanation_ar)}</div></div>`).join('')}${m.meta?.natural_alternative ? `<div class="fb ok"><b>${t('better')}:</b> <span class="ltr">${esc(m.meta.natural_alternative)}</span></div>` : ''}${m.meta?.note_ar ? `<div class="mut">${t('notes')}: ${esc(m.meta.note_ar)}</div>` : ''}</div>`;
   shell(`<div class="row" style="padding-top:12px"><h2 class="sp">${t('chat')}</h2><div class="seg" style="min-width:170px">${['female', 'male'].map(v => `<button data-v="${v}" class="${S.user.settings.teacher === v ? 'on' : ''}">${ic(v, 16)}</button>`).join('')}</div></div>
@@ -620,7 +693,18 @@ async function enablePush() {
 // A key that changed (new deployment) leaves the old subscription unusable, and the browser would stay silent.
 async function ensurePush() {
   try {
-    if (window.__NATIVE_APP__ || !('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
+    if (window.__NATIVE_APP__) {
+      // Native app: reminders are on by default. The first open asks Android for the notification permission once.
+      try {
+        if (!S.user || (S.user.settings && S.user.settings.notifications === false)) return;
+        if (localStorage.getItem('notifAuto') === '1') return;
+        localStorage.setItem('notifAuto', '1');
+        if (window.__lnEnable) await window.__lnEnable();
+        await api('/push/settings', { method: 'PUT', body: { enabled: true } });
+      } catch { }
+      return;
+    }
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
     if (Notification.permission !== 'granted') return;
     const st = S.user && S.user.settings; if (!st || st.notifications === false) return;
     const reg = await navigator.serviceWorker.ready; const existing = await reg.pushManager.getSubscription();
