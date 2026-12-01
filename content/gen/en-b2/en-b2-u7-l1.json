@@ -1,0 +1,550 @@
+{
+ "id": "en-b2-u7-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 7,
+ "unit_title": "Money and the economy",
+ "order": 1,
+ "title": "Prices, loans and budgets: modal perfects",
+ "goal": "Talk about money, prices and debt, and make deductions about the past with must have, should have and could have.",
+ "explain_ar": "الوحدة الجديدة عن الفلوس والاقتصاد: inflation, budget, debt, loan, mortgage, savings, investment, profit, revenue, expenditure, subsidy, tariff, consumer, retail, wholesale, transaction, affordable, poverty, income, pension, insurance, bankrupt, currency, recession. وهنتعلم الـ modal perfects: must have (أكيد كان)، should have (كان المفروض)، could have (كان ممكن)، might have (يمكن كان). Examples: Prices must have risen during the strike. / We should have checked the exchange rate first. القاعدة دي أساسية عشان تتكلم عن قرارات مالية فاتت وتقول رأيك فيها، وهتلاقي محادثة عن محل أخد قرض وإزاي كان ممكن يتصرف أحسن.",
+ "vocab": [
+  {
+   "w": "inflation",
+   "ipa": "/ɪnˈfleɪʃn/",
+   "pron": "إنفليشَن",
+   "pos": "noun",
+   "ar": "تضخم",
+   "ex": "Inflation makes everyday food more expensive.",
+   "ex_ar": "التضخم بيخلي الأكل اليومي أغلى.",
+   "use": "inflation = ارتفاع الأسعار. inflate = ينفخ أو يرفع السعر.",
+   "ex2": "The bank raised rates to slow inflation.",
+   "ex2_ar": "البنك رفع الفايدة عشان يبطّأ التضخم.",
+   "rel": "price rise (غلاء) · cost of living (غلاء المعيشة)",
+   "ant": "deflation (انخفاض الأسعار)"
+  },
+  {
+   "w": "recession",
+   "ipa": "/rɪˈseʃn/",
+   "pron": "رِيسيشَن",
+   "pos": "noun",
+   "ar": "كساد اقتصادي",
+   "ex": "Many shops closed during the recession.",
+   "ex_ar": "محلات كتير قفلت وقت الكساد.",
+   "use": "recession = فترة الاقتصاد بيضعف فيها. recession ≠ depression (أخطر).",
+   "ex2": "The country entered a short recession last year.",
+   "ex2_ar": "البلد دخل كساد قصير السنة اللي فاتت.",
+   "rel": "downturn (هبوط) · slump (هبوط حاد)",
+   "ant": "growth (نمو)"
+  },
+  {
+   "w": "budget",
+   "ipa": "/ˈbʌdʒɪt/",
+   "pron": "بَدجِت",
+   "pos": "noun / verb",
+   "ar": "ميزانية / يخطط للمصروف",
+   "ex": "The family budget allows one trip a year.",
+   "ex_ar": "ميزانية العيلة بتسمح برحلة واحدة في السنة.",
+   "use": "budget = ميزانية. الفعل budget = يخطط للمصاريف.",
+   "ex2": "We budgeted carefully for the wedding.",
+   "ex2_ar": "خططنا لمصاريف الفرح بحرص.",
+   "rel": "plan (خطة) · allowance (مبلغ مخصص)"
+  },
+  {
+   "w": "debt",
+   "ipa": "/det/",
+   "pron": "دِت",
+   "pos": "noun",
+   "ar": "دَين",
+   "ex": "He paid off his debt in two years.",
+   "ex_ar": "هو سدّد دينه في سنتين.",
+   "use": "debt = دين. in debt = مديون. النطق b صامتة.",
+   "ex2": "The company is deep in debt.",
+   "ex2_ar": "الشركة غرقانة في الديون.",
+   "rel": "loan (قرض) · arrears (متأخرات)",
+   "ant": "credit (رصيد دائن)"
+  },
+  {
+   "w": "loan",
+   "ipa": "/ləʊn/",
+   "pron": "لوُن",
+   "pos": "noun",
+   "ar": "قرض",
+   "ex": "She took a small loan to buy a car.",
+   "ex_ar": "هي أخدت قرض صغير تشتري عربية.",
+   "use": "loan = قرض. take out a loan = ياخد قرض.",
+   "ex2": "The bank offers student loans at low interest.",
+   "ex2_ar": "البنك بيقدم قروض طلبة بفايدة قليلة.",
+   "rel": "credit (تسهيل) · advance (سلفة)"
+  },
+  {
+   "w": "savings",
+   "ipa": "/ˈseɪvɪŋz/",
+   "pron": "سيفينجز",
+   "pos": "noun",
+   "ar": "مدخرات",
+   "ex": "She used her savings to start a small shop.",
+   "ex_ar": "هي استخدمت مدخراتها تفتح محل صغير.",
+   "use": "savings = فلوس متجمعة (دايمًا جمع). save up = يجمع فلوس.",
+   "ex2": "He keeps his savings in the bank.",
+   "ex2_ar": "هو بيحفظ مدخراته في البنك.",
+   "rel": "reserve (احتياطي) · funds (أموال)"
+  },
+  {
+   "w": "revenue",
+   "ipa": "/ˈrevənjuː/",
+   "pron": "رِفِنيو",
+   "pos": "noun",
+   "ar": "إيرادات",
+   "ex": "Ticket sales are the club's main revenue.",
+   "ex_ar": "بيع التذاكر هو الإيراد الأساسي للنادي.",
+   "use": "revenue = إيرادات قبل خصم المصاريف (أكبر من profit).",
+   "ex2": "The city collects revenue from parking fees.",
+   "ex2_ar": "المدينة بتحصل إيرادات من رسوم الركن.",
+   "rel": "income (دخل) · turnover (حجم المبيعات)"
+  },
+  {
+   "w": "expenditure",
+   "ipa": "/ɪkˈspendɪtʃə/",
+   "pron": "إكسبِندِتشَر",
+   "pos": "noun",
+   "ar": "مصروفات / إنفاق",
+   "ex": "Public expenditure on health rose last year.",
+   "ex_ar": "الإنفاق الحكومي على الصحة زاد السنة اللي فاتت.",
+   "use": "expenditure = مصروفات (رسمي، أكتر من spending).",
+   "ex2": "We must cut expenditure before winter.",
+   "ex2_ar": "لازم نقلل المصروفات قبل الشتا.",
+   "rel": "spending (إنفاق) · costs (تكاليف)",
+   "ant": "income (دخل)"
+  },
+  {
+   "w": "subsidy",
+   "ipa": "/ˈsʌbsədi/",
+   "pron": "سَبسِدي",
+   "pos": "noun",
+   "ar": "دعم مالي",
+   "ex": "The government gives a subsidy for bread.",
+   "ex_ar": "الحكومة بتدي دعم على العيش.",
+   "use": "subsidy = دعم مالي من الحكومة. subsidise = يدعم.",
+   "ex2": "Farmers lost the fuel subsidy this year.",
+   "ex2_ar": "المزارعين خسروا دعم الوقود السنة دي.",
+   "rel": "grant (منحة) · support (دعم)"
+  },
+  {
+   "w": "tariff",
+   "ipa": "/ˈtærɪf/",
+   "pron": "تَرِف",
+   "pos": "noun",
+   "ar": "رسوم جمركية / تعريفة",
+   "ex": "A new tariff raised the price of imported cars.",
+   "ex_ar": "تعريفة جديدة رفعت سعر العربيات المستوردة.",
+   "use": "tariff = رسوم على الواردات، أو تعريفة أسعار (موبايل/كهربا).",
+   "ex2": "Check the tariff before you travel.",
+   "ex2_ar": "شوف تعريفة الأسعار قبل ما تسافر.",
+   "rel": "duty (رسم) · tax (ضريبة)"
+  },
+  {
+   "w": "wholesale",
+   "ipa": "/ˈhəʊlseɪl/",
+   "pron": "هُولسيل",
+   "pos": "noun / adjective",
+   "ar": "بيع بالجملة",
+   "ex": "He buys rice wholesale and sells it in small bags.",
+   "ex_ar": "هو بيشتري الرز بالجملة ويبيعه في أكياس صغيرة.",
+   "use": "wholesale = بالجملة. wholesaler = تاجر جملة.",
+   "ex2": "Wholesale prices are lower than retail prices.",
+   "ex2_ar": "أسعار الجملة أقل من أسعار التجزئة.",
+   "rel": "bulk (كميات كبيرة) · trade (تجارة)",
+   "ant": "retail (تجزئة)"
+  },
+  {
+   "w": "transaction",
+   "ipa": "/trænˈzækʃn/",
+   "pron": "ترانزاكشَن",
+   "pos": "noun",
+   "ar": "معاملة مالية",
+   "ex": "Every transaction appears on your statement.",
+   "ex_ar": "كل معاملة بتظهر في كشف حسابك.",
+   "use": "transaction = معاملة (دفع أو تحويل).",
+   "ex2": "The transaction failed because of the network.",
+   "ex2_ar": "المعاملة فشلت بسبب الشبكة.",
+   "rel": "payment (دفعة) · deal (صفقة)"
+  },
+  {
+   "w": "affordable",
+   "ipa": "/əˈfɔːdəbl/",
+   "pron": "أفُوردَبَل",
+   "pos": "adjective",
+   "ar": "في المتناول / رخيص نسبيًا",
+   "ex": "The city needs more affordable housing.",
+   "ex_ar": "المدينة محتاجة سكن في متناول الناس.",
+   "use": "affordable = تقدر تدفع تمنه. afford = يقدر ماديًا.",
+   "ex2": "Is this plan affordable for a small family?",
+   "ex2_ar": "الخطة دي في متناول عيلة صغيرة؟",
+   "rel": "reasonable (معقول) · cheap (رخيص)",
+   "ant": "expensive (غالي)"
+  },
+  {
+   "w": "income",
+   "ipa": "/ˈɪnkʌm/",
+   "pron": "إنكَم",
+   "pos": "noun",
+   "ar": "دخل",
+   "ex": "Her income covers rent and food, nothing more.",
+   "ex_ar": "دخلها بيغطي الإيجار والأكل وبس.",
+   "use": "income = دخل (فلوس داخلة). outcome = نتيجة، مش عكسها.",
+   "ex2": "Low-income families pay less tax.",
+   "ex2_ar": "العائلات ذات الدخل القليل بتدفع ضريبة أقل.",
+   "rel": "earnings (أرباح) · salary (مرتب)",
+   "ant": "expenditure (مصروفات)"
+  },
+  {
+   "w": "pension",
+   "ipa": "/ˈpenʃn/",
+   "pron": "بِنتشَن",
+   "pos": "noun",
+   "ar": "معاش / تقاعد",
+   "ex": "He lives on a small pension.",
+   "ex_ar": "هو عايش على معاش صغير.",
+   "use": "pension = معاش. retire = يتقاعد.",
+   "ex2": "The company pays a pension after thirty years.",
+   "ex2_ar": "الشركة بتدفع معاش بعد تلاتين سنة.",
+   "rel": "allowance (مخصص) · retirement pay (معاش)"
+  },
+  {
+   "w": "insurance",
+   "ipa": "/ɪnˈʃʊərəns/",
+   "pron": "إنشُورَنس",
+   "pos": "noun",
+   "ar": "تأمين",
+   "ex": "Car insurance is required by law here.",
+   "ex_ar": "تأمين العربية إجباري بالقانون هنا.",
+   "use": "insurance = تأمين. insure = يؤمّن على.",
+   "ex2": "The insurance covered the whole repair.",
+   "ex2_ar": "التأمين غطّى التصليح كله.",
+   "rel": "cover (تغطية) · protection (حماية)"
+  },
+  {
+   "w": "bankrupt",
+   "ipa": "/ˈbæŋkrʌpt/",
+   "pron": "بانكربت",
+   "pos": "adjective / verb",
+   "ar": "مفلس / يفلس",
+   "ex": "The company went bankrupt after two bad years.",
+   "ex_ar": "الشركة أفْلست بعد سنتين وحشين.",
+   "use": "bankrupt = مفلس. go bankrupt = يفلس.",
+   "ex2": "He was declared bankrupt by the court.",
+   "ex2_ar": "المحكمة أعلنت إفلاسه.",
+   "rel": "insolvent (معسر) · failed (فاشل)",
+   "ant": "solvent (قادر على السداد)"
+  },
+  {
+   "w": "owe",
+   "ipa": "/əʊ/",
+   "pron": "أوُ",
+   "pos": "verb",
+   "ar": "يكون مديون لـ / يرجع له فضل",
+   "ex": "I owe the bank three thousand pounds.",
+   "ex_ar": "أنا مديون للبنك بتلات تلاف جنيه.",
+   "use": "owe = عليك فلوس لحد. النطق w صامتة.",
+   "ex2": "We owe our success to the whole team.",
+   "ex2_ar": "إحنا مدينين بنجاحنا للفريق كله.",
+   "rel": "be in debt (مديون) · be due (مستحق)"
+  },
+  {
+   "w": "wage",
+   "ipa": "/weɪdʒ/",
+   "pron": "ويج",
+   "pos": "noun",
+   "ar": "أجر يومي / أسبوعي",
+   "ex": "The workers asked for a higher daily wage.",
+   "ex_ar": "العمال طلبوا أجر يومي أعلى.",
+   "use": "wage = أجر بيتحسب بالساعة أو اليوم (salary = مرتب شهري).",
+   "ex2": "Wages rose with inflation this year.",
+   "ex2_ar": "الأجور زادت مع التضخم السنة دي.",
+   "rel": "pay (أجر) · salary (مرتب)"
+  },
+  {
+   "w": "fee",
+   "ipa": "/fiː/",
+   "pron": "في",
+   "pos": "noun",
+   "ar": "رسم / أتعاب",
+   "ex": "There is a small fee for the transfer.",
+   "ex_ar": "في رسم صغير على التحويل.",
+   "use": "fee = رسم بتدفعه لخدمة أو أتعاب محترف.",
+   "ex2": "The lawyer's fee was higher than expected.",
+   "ex2_ar": "أتعاب المحامي كانت أعلى من المتوقع.",
+   "rel": "charge (رسم) · cost (تكلفة)"
+  }
+ ],
+ "grammar": {
+  "title": "Modal perfects: must have, should have, could have",
+  "ar": "لما نتكلم عن الماضي بافتراضات، بنستخدم modal + have + تصريف تالت. must have = أكيد كان (He must have forgotten). should have = كان المفروض (We should have saved more). could have = كان ممكن (They could have avoided the loan). might have = يمكن كان. ومهم جدًا: should have بتحمل ندم أو لوم، عكس must have اللي استنتاج قوي.",
+  "examples": [
+   [
+    "Prices must have risen during the strike.",
+    "الأسعار أكيد زادت وقت الإضراب."
+   ],
+   [
+    "We should have checked the exchange rate first.",
+    "كان المفروض نتأكد من سعر الصرف الأول."
+   ],
+   [
+    "The shop could have survived with a smaller loan.",
+    "المحل كان ممكن يفضل شغال بقرض أصغر."
+   ],
+   [
+    "She must have paid the mortgage early.",
+    "أكيد هي دفعت قرض البيت بدري."
+   ],
+   [
+    "They might have misunderstood the tariff.",
+    "يمكن هما فهموا التعريفة غلط."
+   ],
+   [
+    "We should not have bought at retail price.",
+    "ماكانش المفروض نشتري بسعر التجزئة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "We should checked the rate.",
+    "We should have checked the rate.",
+    "should + have + تصريف تالت."
+   ],
+   [
+    "He must has paid.",
+    "He must have paid.",
+    "بعد must بنقول have دايمًا."
+   ],
+   [
+    "They could avoided it.",
+    "They could have avoided it.",
+    "مش ممكن نسيب have."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you seen the new budget? Food prices must have gone up again.",
+   "ar": "شفت الميزانية الجديدة؟ أسعار الأكل أكيد زادت تاني."
+  },
+  {
+   "spk": "B",
+   "text": "Inflation is the reason. We should have bought more before winter.",
+   "ar": "التضخم هو السبب. كان المفروض نشتري أكتر قبل الشتا."
+  },
+  {
+   "spk": "A",
+   "text": "The shop owner took a loan, and now he owes the bank a lot.",
+   "ar": "صاحب المحل أخد قرض، ودلوقتي مديون للبنك بمبلغ كبير."
+  },
+  {
+   "spk": "B",
+   "text": "He could have bought wholesale and sold at retail.",
+   "ar": "كان ممكن يشتري بالجملة ويبيع بالتجزئة."
+  },
+  {
+   "spk": "A",
+   "text": "His profit was small, and the recession finished the rest.",
+   "ar": "ربحه كان صغير، والكساد كمّل الباقي."
+  },
+  {
+   "spk": "B",
+   "text": "At least his savings and insurance covered the family.",
+   "ar": "على الأقل مدخراته والتأمين غطّوا العيلة."
+  },
+  {
+   "spk": "A",
+   "text": "True. An affordable plan would have helped him a year ago.",
+   "ar": "صح. خطة في المتناول كانت هتساعده من سنة."
+  },
+  {
+   "spk": "B",
+   "text": "Now he pays a higher tariff on everything he imports.",
+   "ar": "دلوقتي بيدفع تعريفة أعلى على كل حاجة بيستوردها."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Prices ___ have risen during the strike.",
+   "options": [
+    "must",
+    "must to",
+    "musted",
+    "musting"
+   ],
+   "answer": 0,
+   "why": "must have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ have saved more last year.",
+   "options": [
+    "should",
+    "shall",
+    "should to",
+    "shoulding"
+   ],
+   "answer": 0,
+   "why": "should have = كان المفروض."
+  },
+  {
+   "type": "mcq",
+   "q": "The shop ___ have survived with a smaller loan.",
+   "options": [
+    "could",
+    "could to",
+    "can",
+    "coulding"
+   ],
+   "answer": 0,
+   "why": "could have = كان ممكن."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"the general rise in prices\"?",
+   "options": [
+    "inflation",
+    "recession",
+    "tariff",
+    "budget"
+   ],
+   "answer": 0,
+   "why": "inflation = تضخم."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money you must pay back\"?",
+   "options": [
+    "debt",
+    "profit",
+    "income",
+    "savings"
+   ],
+   "answer": 0,
+   "why": "debt = دين."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"budget\" mean?",
+   "options": [
+    "مدخرات",
+    "ميزانية / يخطط للمصروف",
+    "قرض",
+    "دَين"
+   ],
+   "answer": 1,
+   "why": "budget = ميزانية / يخطط للمصروف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"revenue\" mean?",
+   "options": [
+    "مصروفات / إنفاق",
+    "دعم مالي",
+    "رسوم جمركية / تعريفة",
+    "إيرادات"
+   ],
+   "answer": 3,
+   "why": "revenue = إيرادات"
+  },
+  {
+   "type": "fill",
+   "q": "Many shops closed during the ___.",
+   "answers": [
+    "recession"
+   ],
+   "why": "الكلمة المناسبة هنا: recession (كساد اقتصادي)"
+  },
+  {
+   "type": "fill",
+   "q": "He buys rice ___ and sells it in small bags.",
+   "answers": [
+    "wholesale"
+   ],
+   "why": "الكلمة المناسبة هنا: wholesale (بيع بالجملة)"
+  },
+  {
+   "type": "fill",
+   "q": "Every ___ appears on your statement.",
+   "answers": [
+    "transaction"
+   ],
+   "why": "الكلمة المناسبة هنا: transaction (معاملة مالية)"
+  },
+  {
+   "type": "fill",
+   "q": "The city needs more ___ housing.",
+   "answers": [
+    "affordable"
+   ],
+   "why": "الكلمة المناسبة هنا: affordable (في المتناول / رخيص نسبيًا)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"inflation\" mean?",
+   "options": [
+    "تضخم",
+    "دَين",
+    "معاملة مالية",
+    "مصروفات / إنفاق"
+   ],
+   "answer": 0,
+   "why": "inflation = تضخم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loan\" mean?",
+   "options": [
+    "قرض",
+    "مصروفات / إنفاق",
+    "معاملة مالية",
+    "تأمين"
+   ],
+   "answer": 0,
+   "why": "loan = قرض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"subsidy\" mean?",
+   "options": [
+    "رسم / أتعاب",
+    "دعم مالي",
+    "معاملة مالية",
+    "تأمين"
+   ],
+   "answer": 1,
+   "why": "subsidy = دعم مالي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"affordable\" mean?",
+   "options": [
+    "في المتناول / رخيص نسبيًا",
+    "رسم / أتعاب",
+    "تأمين",
+    "دَين"
+   ],
+   "answer": 0,
+   "why": "affordable = في المتناول / رخيص نسبيًا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bankrupt\" mean?",
+   "options": [
+    "مفلس / يفلس",
+    "دَين",
+    "مصروفات / إنفاق",
+    "رسم / أتعاب"
+   ],
+   "answer": 0,
+   "why": "bankrupt = مفلس / يفلس"
+  }
+ ]
+}

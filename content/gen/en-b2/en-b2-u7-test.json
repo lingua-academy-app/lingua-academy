@@ -1,0 +1,421 @@
+{
+ "id": "en-b2-u7-test",
+ "lang": "en",
+ "level": "B2",
+ "unit": 7,
+ "unit_title": "Money and the economy",
+ "order": 4,
+ "title": "Unit 7 review test: Money and the economy",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة السابعة: كلمات الفلوس والبنك والشغل، وقواعد الوحدة (must/should/could have، wish و if only، والصيغة المزدوجة the more… the more…). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "deduction",
+   "ipa": "/dɪˈdʌkʃn/",
+   "pron": "دِيدَكشَن",
+   "pos": "noun",
+   "ar": "خصم من المرتب",
+   "ex": "The payslip shows every deduction clearly.",
+   "ex_ar": "قسيمة الراتب بتوضح كل خصم بوضوح.",
+   "use": "deduction = مبلغ بيتخصم من المرتب. deduct = يخصم.",
+   "ex2": "Tax is the biggest deduction.",
+   "ex2_ar": "الضريبة أكبر خصم.",
+   "rel": "cut (خصم) · charge (رسم)",
+   "ant": "addition (إضافة)"
+  },
+  {
+   "w": "instalment",
+   "ipa": "/ɪnˈstɔːlmənt/",
+   "pron": "إنستُولمَنت",
+   "pos": "noun",
+   "ar": "قسط",
+   "ex": "They pay for the phone in six instalments.",
+   "ex_ar": "هما بيدفعوا تمن الموبايل على ستة أقساط.",
+   "use": "instalment = قسط من مبلغ أكبر.",
+   "ex2": "The last instalment is due in March.",
+   "ex2_ar": "آخر قسط مستحق في مارس.",
+   "rel": "part payment (دفعة جزئية) · payment (دفعة)"
+  },
+  {
+   "w": "deposit",
+   "ipa": "/dɪˈpɒzɪt/",
+   "pron": "دِيـبُوزِت",
+   "pos": "noun / verb",
+   "ar": "إيداع / عربون",
+   "ex": "She made a deposit of five hundred pounds.",
+   "ex_ar": "هي عملت إيداع بخمسميت جنيه.",
+   "use": "deposit = إيداع في البنك، أو عربون.",
+   "ex2": "We paid a deposit for the flat.",
+   "ex2_ar": "دفعنا عربون للشقة.",
+   "rel": "payment (دفعة) · instalment (قسط)",
+   "ant": "withdrawal (سحب)"
+  },
+  {
+   "w": "resign",
+   "ipa": "/rɪˈzaɪn/",
+   "pron": "رِيزاين",
+   "pos": "verb",
+   "ar": "يستقيل",
+   "ex": "She resigned because of the long hours.",
+   "ex_ar": "هي استقالت بسبب ساعات العمل الطويلة.",
+   "use": "resign = يستقيل. resignation = استقالة.",
+   "ex2": "He resigned from his post last month.",
+   "ex2_ar": "هو استقال من منصبه الشهر اللي فات.",
+   "rel": "quit (يترك) · step down (يتنحى)"
+  },
+  {
+   "w": "recruit",
+   "ipa": "/rɪˈkruːt/",
+   "pron": "رِكروت",
+   "pos": "verb",
+   "ar": "يوظّف / يجذب",
+   "ex": "They recruit new staff every summer.",
+   "ex_ar": "هما بيوظفوا موظفين جداد كل صيف.",
+   "use": "recruit = يجذب ويوظف ناس. recruitment = توظيف.",
+   "ex2": "The company recruited two engineers.",
+   "ex2_ar": "الشركة وظّفت مهندسين.",
+   "rel": "hire (يوظف) · employ (يشغّل)",
+   "ant": "dismiss (يفصل)"
+  },
+  {
+   "w": "credit",
+   "ipa": "/ˈkredɪt/",
+   "pron": "كرِدِت",
+   "pos": "noun",
+   "ar": "رصيد دائن / تسهيل دفع",
+   "ex": "The shop gave him credit for thirty days.",
+   "ex_ar": "المحل إداله تسهيل دفع لتلاتين يوم.",
+   "use": "credit = فلوس داخلة الحساب، أو شراء آجل. debit = فلوس خارجة.",
+   "ex2": "The refund appears as credit on your statement.",
+   "ex2_ar": "المبلغ المسترد بيظهر كرصيد دائن في كشفك.",
+   "rel": "allowance (تسهيل) · balance (رصيد)",
+   "ant": "debit (خصم)"
+  },
+  {
+   "w": "fee",
+   "ipa": "/fiː/",
+   "pron": "في",
+   "pos": "noun",
+   "ar": "رسم / أتعاب",
+   "ex": "There is a small fee for the transfer.",
+   "ex_ar": "في رسم صغير على التحويل.",
+   "use": "fee = رسم بتدفعه لخدمة أو أتعاب محترف.",
+   "ex2": "The lawyer's fee was higher than expected.",
+   "ex2_ar": "أتعاب المحامي كانت أعلى من المتوقع.",
+   "rel": "charge (رسم) · cost (تكلفة)"
+  },
+  {
+   "w": "invoice",
+   "ipa": "/ˈɪnvɔɪs/",
+   "pron": "إنفويس",
+   "pos": "noun",
+   "ar": "فاتورة",
+   "ex": "The invoice shows the full price with tax.",
+   "ex_ar": "الفاتورة بتوضح السعر الكامل مع الضريبة.",
+   "use": "invoice = فاتورة رسمية بتتبعت للعميل.",
+   "ex2": "Please send the invoice by email.",
+   "ex2_ar": "لو سمحت ابعته الفاتورة على الإيميل.",
+   "rel": "bill (فاتورة) · statement (كشف)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 7 review",
+  "ar": "مراجعة قواعد الوحدة: modal perfects، wish/if only + past perfect، والصيغة المزدوجة the more… the more…",
+  "examples": [
+   [
+    "We should have budgeted for the fines.",
+    "كان المفروض نحسب الغرامات في الميزانية."
+   ],
+   [
+    "If only the transfer had arrived on time.",
+    "يا ريت التحويل كان وصل في الموعد."
+   ],
+   [
+    "The more overtime you work, the higher your payslip.",
+    "كل ما تشتغل ساعات إضافية أكتر، كل ما قسيمة راتبك تبقى أعلى."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The invoice is overdue, and the interest is growing.",
+   "ar": "الفاتورة متأخرة، والفايدة بتزيد."
+  },
+  {
+   "spk": "B",
+   "text": "We should have paid it before the deadline.",
+   "ar": "كان المفروض دفعناها قبل الموعد النهائي."
+  },
+  {
+   "spk": "A",
+   "text": "I wish I had checked the balance on Sunday.",
+   "ar": "يا ريتني كنت اتأكدت من الرصيد يوم الأحد."
+  },
+  {
+   "spk": "B",
+   "text": "Do a transfer today and keep the receipt.",
+   "ar": "اعمل تحويل النهاردة واحتفظ بالإيصال."
+  },
+  {
+   "spk": "A",
+   "text": "The bank charge must have been added twice.",
+   "ar": "رسم البنك أكيد اتضاف مرتين."
+  },
+  {
+   "spk": "B",
+   "text": "Ask them for a refund, and send the payslip as proof.",
+   "ar": "اطلب منهم استرداد، وابعت قسيمة الراتب كإثبات."
+  },
+  {
+   "spk": "A",
+   "text": "My employer will pay the instalment by cheque.",
+   "ar": "صاحب العمل هيدفع القسط بشيك."
+  },
+  {
+   "spk": "B",
+   "text": "The earlier he pays, the smaller the fine.",
+   "ar": "كل ما يدفع بدري، كل ما الغرامة تقل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Prices ___ have risen during the strike.",
+   "options": [
+    "must",
+    "must to",
+    "musted",
+    "musting"
+   ],
+   "answer": 0,
+   "why": "must have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "We ___ have checked the exchange rate.",
+   "options": [
+    "should",
+    "shall",
+    "should to",
+    "shoulding"
+   ],
+   "answer": 0,
+   "why": "should have = كان المفروض."
+  },
+  {
+   "type": "mcq",
+   "q": "I wish I ___ read the invoice first.",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": 0,
+   "why": "wish + had + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "If only the balance ___ been higher.",
+   "options": [
+    "had",
+    "have",
+    "will",
+    "would"
+   ],
+   "answer": 0,
+   "why": "if only + had للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "The more you save, ___ safer you are.",
+   "options": [
+    "the",
+    "a",
+    "more",
+    "than"
+   ],
+   "answer": 0,
+   "why": "the + مقارنة في الجزئين."
+  },
+  {
+   "type": "mcq",
+   "q": "The earlier you apply, the ___ your chances.",
+   "options": [
+    "better",
+    "more better",
+    "best",
+    "good"
+   ],
+   "answer": 0,
+   "why": "better مش more better."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"deduction\" mean?",
+   "options": [
+    "ميزانية / يخطط للمصروف",
+    "كساد اقتصادي",
+    "تضخم",
+    "خصم من المرتب"
+   ],
+   "answer": 3,
+   "why": "deduction = خصم من المرتب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"instalment\" mean?",
+   "options": [
+    "قسط",
+    "دَين",
+    "قرض",
+    "مدخرات"
+   ],
+   "answer": 0,
+   "why": "instalment = قسط"
+  },
+  {
+   "type": "fill",
+   "q": "She made a ___ of five hundred pounds.",
+   "answers": [
+    "deposit"
+   ],
+   "why": "الكلمة المناسبة هنا: deposit (إيداع / عربون)"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ because of the long hours.",
+   "answers": [
+    "resigned"
+   ],
+   "why": "الكلمة المناسبة هنا: resign (يستقيل)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ new staff every summer.",
+   "answers": [
+    "recruit"
+   ],
+   "why": "الكلمة المناسبة هنا: recruit (يوظّف / يجذب)"
+  },
+  {
+   "type": "fill",
+   "q": "The shop gave him ___ for thirty days.",
+   "answers": [
+    "credit"
+   ],
+   "why": "الكلمة المناسبة هنا: credit (رصيد دائن / تسهيل دفع)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fee\" mean?",
+   "options": [
+    "إيرادات",
+    "رسم / أتعاب",
+    "دعم مالي",
+    "مصروفات / إنفاق"
+   ],
+   "answer": 1,
+   "why": "fee = رسم / أتعاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"invoice\" mean?",
+   "options": [
+    "بيع بالجملة",
+    "معاملة مالية",
+    "رسوم جمركية / تعريفة",
+    "فاتورة"
+   ],
+   "answer": 3,
+   "why": "invoice = فاتورة"
+  },
+  {
+   "type": "fill",
+   "q": "The payslip shows every ___ clearly.",
+   "answers": [
+    "deduction"
+   ],
+   "why": "الكلمة المناسبة هنا: deduction (خصم من المرتب)"
+  },
+  {
+   "type": "fill",
+   "q": "They pay for the phone in six ___.",
+   "answers": [
+    "instalments"
+   ],
+   "why": "الكلمة المناسبة هنا: instalment (قسط)"
+  },
+  {
+   "type": "fill",
+   "q": "She made a ___ of five hundred pounds.",
+   "answers": [
+    "deposit"
+   ],
+   "why": "الكلمة المناسبة هنا: deposit (إيداع / عربون)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"deduction\" mean?",
+   "options": [
+    "خصم من المرتب",
+    "بيع بالجملة",
+    "رسوم جمركية / تعريفة",
+    "معاملة مالية"
+   ],
+   "answer": 0,
+   "why": "deduction = خصم من المرتب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"instalment\" mean?",
+   "options": [
+    "معاش / تقاعد",
+    "قسط",
+    "دخل",
+    "في المتناول / رخيص نسبيًا"
+   ],
+   "answer": 1,
+   "why": "instalment = قسط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"deposit\" mean?",
+   "options": [
+    "يكون مديون لـ / يرجع له فضل",
+    "تأمين",
+    "إيداع / عربون",
+    "مفلس / يفلس"
+   ],
+   "answer": 2,
+   "why": "deposit = إيداع / عربون"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"resign\" mean?",
+   "options": [
+    "يستقيل",
+    "حساب بنكي",
+    "تحويل",
+    "أجر يومي / أسبوعي"
+   ],
+   "answer": 0,
+   "why": "resign = يستقيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"recruit\" mean?",
+   "options": [
+    "يوظّف / يجذب",
+    "إيصال",
+    "شيك",
+    "يسحب فلوس"
+   ],
+   "answer": 0,
+   "why": "recruit = يوظّف / يجذب"
+  }
+ ]
+}

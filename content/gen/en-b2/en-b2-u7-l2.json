@@ -1,0 +1,550 @@
+{
+ "id": "en-b2-u7-l2",
+ "lang": "en",
+ "level": "B2",
+ "unit": 7,
+ "unit_title": "Money and the economy",
+ "order": 2,
+ "title": "Banks and payments: wish and if only",
+ "goal": "Handle bank accounts, payments and invoices, and express regret about money decisions with wish and if only.",
+ "explain_ar": "الدرس ده عن البنك والدفع: account, balance, transfer, withdraw, deposit, payment, invoice, receipt, cheque, interest, rate, wallet, salary, tax, fine, charge, earnings, lend, repay, credit, debit, overdue, instalment. وفي القواعد هنتعلم الندم: wish / if only + had + تصريف تالت. Examples: I wish I had read the invoice before paying. / If only the balance had been higher. القاعدة دي بتستخدمها كل يوم في الكلام عن قرارات مالية فاتت، والمحادثة عن خصم اتعمل مرتين وإزاي يتصل بالبنك.",
+ "vocab": [
+  {
+   "w": "account",
+   "ipa": "/əˈkaʊnt/",
+   "pron": "أكَونت",
+   "pos": "noun",
+   "ar": "حساب بنكي",
+   "ex": "I opened a bank account last week.",
+   "ex_ar": "أنا فتحت حساب بنكي الأسبوع اللي فات.",
+   "use": "account = حساب في بنك. accountant = محاسب.",
+   "ex2": "The money left his account on Monday.",
+   "ex2_ar": "الفلوس خرجت من حسابه يوم الاتنين.",
+   "rel": "bank balance (رصيد) · record (سجل)"
+  },
+  {
+   "w": "transfer",
+   "ipa": "/ˈtrænsfɜː/",
+   "pron": "ترانسفِر",
+   "pos": "noun / verb",
+   "ar": "تحويل",
+   "ex": "The transfer arrived the same day.",
+   "ex_ar": "التحويل وصل في نفس اليوم.",
+   "use": "transfer = تحويل فلوس من حساب لحساب.",
+   "ex2": "She transferred the rent to the owner.",
+   "ex2_ar": "هي حوّلت الإيجار للمالك.",
+   "rel": "payment (دفعة) · move (نقل)"
+  },
+  {
+   "w": "withdraw",
+   "ipa": "/wɪðˈdrɔː/",
+   "pron": "وِذدرو",
+   "pos": "verb",
+   "ar": "يسحب فلوس",
+   "ex": "He withdrew two hundred pounds from the cash machine.",
+   "ex_ar": "هو سحب ميتين جنيه من الماكينة.",
+   "use": "withdraw = تسحب فلوس من الحساب. withdrawal = سحب.",
+   "ex2": "You can withdraw only at the branch.",
+   "ex2_ar": "تقدر تسحب من الفرع بس.",
+   "rel": "take out (يسحب) · remove (يزيل)",
+   "ant": "deposit (إيداع)"
+  },
+  {
+   "w": "deposit",
+   "ipa": "/dɪˈpɒzɪt/",
+   "pron": "دِيـبُوزِت",
+   "pos": "noun / verb",
+   "ar": "إيداع / عربون",
+   "ex": "She made a deposit of five hundred pounds.",
+   "ex_ar": "هي عملت إيداع بخمسميت جنيه.",
+   "use": "deposit = إيداع في البنك، أو عربون.",
+   "ex2": "We paid a deposit for the flat.",
+   "ex2_ar": "دفعنا عربون للشقة.",
+   "rel": "payment (دفعة) · instalment (قسط)",
+   "ant": "withdrawal (سحب)"
+  },
+  {
+   "w": "invoice",
+   "ipa": "/ˈɪnvɔɪs/",
+   "pron": "إنفويس",
+   "pos": "noun",
+   "ar": "فاتورة",
+   "ex": "The invoice shows the full price with tax.",
+   "ex_ar": "الفاتورة بتوضح السعر الكامل مع الضريبة.",
+   "use": "invoice = فاتورة رسمية بتتبعت للعميل.",
+   "ex2": "Please send the invoice by email.",
+   "ex2_ar": "لو سمحت ابعته الفاتورة على الإيميل.",
+   "rel": "bill (فاتورة) · statement (كشف)"
+  },
+  {
+   "w": "receipt",
+   "ipa": "/rɪˈsiːt/",
+   "pron": "رِيسيت",
+   "pos": "noun",
+   "ar": "إيصال",
+   "ex": "Keep the receipt in case you return it.",
+   "ex_ar": "احتفظ بالإيصال لو رجّعت الحاجة.",
+   "use": "receipt = إيصال بعد الدفع. النطق p صامتة.",
+   "ex2": "The receipt proves you paid.",
+   "ex2_ar": "الإيصال بيثبت إنك دفعت.",
+   "rel": "proof of payment (إثبات دفع) · slip (قصاصة)"
+  },
+  {
+   "w": "cheque",
+   "ipa": "/tʃek/",
+   "pron": "تشيك",
+   "pos": "noun",
+   "ar": "شيك",
+   "ex": "He paid the school by cheque.",
+   "ex_ar": "هو دفع للمدرسة بشيك.",
+   "use": "cheque = شيك ورقي. النطق زي check.",
+   "ex2": "The cheque was not accepted at the shop.",
+   "ex2_ar": "الشيك ماتقبلش في المحل.",
+   "rel": "bank draft (حوالة) · payment (دفعة)"
+  },
+  {
+   "w": "interest",
+   "ipa": "/ˈɪntrəst/",
+   "pron": "إنترِست",
+   "pos": "noun",
+   "ar": "فايدة / فوائد",
+   "ex": "The loan carries ten percent interest.",
+   "ex_ar": "القرض عليه فايدة عشرة في المية.",
+   "use": "interest = فايدة البنك. وممكن تعني اهتمام.",
+   "ex2": "Interest rates rose twice this year.",
+   "ex2_ar": "أسعار الفايدة زادت مرتين السنة دي.",
+   "rel": "rate (نسبة) · charge (رسم)"
+  },
+  {
+   "w": "rate",
+   "ipa": "/reɪt/",
+   "pron": "ريت",
+   "pos": "noun",
+   "ar": "سعر / نسبة",
+   "ex": "The exchange rate changes every day.",
+   "ex_ar": "سعر الصرف بيتغير كل يوم.",
+   "use": "rate = سعر أو نسبة (صرف، فايدة، أجر بالساعة).",
+   "ex2": "He is paid at an hourly rate.",
+   "ex2_ar": "هو بيتقاضى بالساعة.",
+   "rel": "price (سعر) · level (مستوى)"
+  },
+  {
+   "w": "wallet",
+   "ipa": "/ˈwɒlɪt/",
+   "pron": "وُولِت",
+   "pos": "noun",
+   "ar": "محفظة",
+   "ex": "My wallet was empty by the end of the week.",
+   "ex_ar": "محفظتي كانت فاضية بنهاية الأسبوع.",
+   "use": "wallet = محفظة فلوس. digital wallet = محفظة إلكترونية.",
+   "ex2": "He lost his wallet in the market.",
+   "ex2_ar": "هو ضيّع محفظته في السوق.",
+   "rel": "purse (كيس نقود) · card holder (حافظة كروت)"
+  },
+  {
+   "w": "tax",
+   "ipa": "/tæks/",
+   "pron": "تاكس",
+   "pos": "noun",
+   "ar": "ضريبة",
+   "ex": "The price includes tax.",
+   "ex_ar": "السعر شامل الضريبة.",
+   "use": "tax = ضريبة. taxation = فرض الضرائب.",
+   "ex2": "Everyone pays tax on income.",
+   "ex2_ar": "كل واحد بيدفع ضريبة على الدخل.",
+   "rel": "duty (رسم) · levy (رسم إجباري)"
+  },
+  {
+   "w": "fine",
+   "ipa": "/faɪn/",
+   "pron": "فاين",
+   "pos": "noun",
+   "ar": "غرامة",
+   "ex": "There is a fine for paying late.",
+   "ex_ar": "في غرامة على الدفع المتأخر.",
+   "use": "fine = غرامة. وممكن تعني كويس جدًا كصفة.",
+   "ex2": "He paid a fine for parking there.",
+   "ex2_ar": "هو دفع غرامة عشان ركن هناك.",
+   "rel": "penalty (عقوبة) · charge (رسم)"
+  },
+  {
+   "w": "charge",
+   "ipa": "/tʃɑːdʒ/",
+   "pron": "تشارج",
+   "pos": "noun / verb",
+   "ar": "رسم / يحسب مبلغ",
+   "ex": "The bank made a small charge for the transfer.",
+   "ex_ar": "البنك حسب رسم صغير على التحويل.",
+   "use": "charge = رسم أو مبلغ بيتحسب. free of charge = ببلاش.",
+   "ex2": "They charged us for the extra bag.",
+   "ex2_ar": "حسبوا علينا الشنطة الزيادة.",
+   "rel": "fee (رسم) · cost (تكلفة)"
+  },
+  {
+   "w": "earnings",
+   "ipa": "/ˈɜːnɪŋz/",
+   "pron": "إرنِنجز",
+   "pos": "noun",
+   "ar": "أرباح / دخل من الشغل",
+   "ex": "His earnings doubled after the new job.",
+   "ex_ar": "دخله اتضاعف بعد الوظيفة الجديدة.",
+   "use": "earnings = فلوس بتكسبها من شغلك (دايمًا جمع).",
+   "ex2": "The company reported strong earnings.",
+   "ex2_ar": "الشركة أعلنت أرباح قوية.",
+   "rel": "income (دخل) · profit (ربح)",
+   "ant": "loss (خسارة)"
+  },
+  {
+   "w": "lend",
+   "ipa": "/lend/",
+   "pron": "لِند",
+   "pos": "verb",
+   "ar": "يُسلّف",
+   "ex": "Could you lend me twenty pounds?",
+   "ex_ar": "ممكن تسلّفني عشرين جنيه؟",
+   "use": "lend = تسلّف حد. borrow = تستلف منه.",
+   "ex2": "The bank lends money at a fixed rate.",
+   "ex2_ar": "البنك بيسلّف فلوس بنسبة ثابتة.",
+   "rel": "loan (قرض) · advance (سلفة)",
+   "ant": "borrow (يستلف)"
+  },
+  {
+   "w": "repay",
+   "ipa": "/rɪˈpeɪ/",
+   "pron": "رِيبَي",
+   "pos": "verb",
+   "ar": "يسدّد",
+   "ex": "He repaid the loan in twelve months.",
+   "ex_ar": "هو سدّد القرض في اتناشر شهر.",
+   "use": "repay = تسدّد فلوس أخدتها. repayment = سداد.",
+   "ex2": "She repaid her friend the same week.",
+   "ex2_ar": "هي سدّدت لصاحبتها في نفس الأسبوع.",
+   "rel": "pay back (يرد) · settle (يسدد)",
+   "ant": "owe (مديون)"
+  },
+  {
+   "w": "credit",
+   "ipa": "/ˈkredɪt/",
+   "pron": "كرِدِت",
+   "pos": "noun",
+   "ar": "رصيد دائن / تسهيل دفع",
+   "ex": "The shop gave him credit for thirty days.",
+   "ex_ar": "المحل إداله تسهيل دفع لتلاتين يوم.",
+   "use": "credit = فلوس داخلة الحساب، أو شراء آجل. debit = فلوس خارجة.",
+   "ex2": "The refund appears as credit on your statement.",
+   "ex2_ar": "المبلغ المسترد بيظهر كرصيد دائن في كشفك.",
+   "rel": "allowance (تسهيل) · balance (رصيد)",
+   "ant": "debit (خصم)"
+  },
+  {
+   "w": "debit",
+   "ipa": "/ˈdebɪt/",
+   "pron": "دِيبِت",
+   "pos": "noun",
+   "ar": "خصم من الحساب",
+   "ex": "Each card payment is a debit on the account.",
+   "ex_ar": "كل دفعة بالكارت خصم على الحساب.",
+   "use": "debit = مبلغ خارج من الحساب. debit card = كارت خصم مباشر.",
+   "ex2": "The debit was made on Friday.",
+   "ex2_ar": "الخصم اتعمل يوم الجمعة.",
+   "rel": "withdrawal (سحب) · charge (رسم)",
+   "ant": "credit (رصيد دائن)"
+  },
+  {
+   "w": "overdue",
+   "ipa": "/ˌəʊvəˈdjuː/",
+   "pron": "أوفَرديو",
+   "pos": "adjective",
+   "ar": "متأخر عن موعده",
+   "ex": "The electricity bill is two weeks overdue.",
+   "ex_ar": "فاتورة الكهربا متأخرة أسبوعين.",
+   "use": "overdue = فاتت موعدها. due = مستحق.",
+   "ex2": "Overdue payments carry a fine.",
+   "ex2_ar": "الدفعات المتأخرة عليها غرامة.",
+   "rel": "late (متأخر) · unpaid (غير مدفوع)",
+   "ant": "on time (في الموعد)"
+  },
+  {
+   "w": "instalment",
+   "ipa": "/ɪnˈstɔːlmənt/",
+   "pron": "إنستُولمَنت",
+   "pos": "noun",
+   "ar": "قسط",
+   "ex": "They pay for the phone in six instalments.",
+   "ex_ar": "هما بيدفعوا تمن الموبايل على ستة أقساط.",
+   "use": "instalment = قسط من مبلغ أكبر.",
+   "ex2": "The last instalment is due in March.",
+   "ex2_ar": "آخر قسط مستحق في مارس.",
+   "rel": "part payment (دفعة جزئية) · payment (دفعة)"
+  }
+ ],
+ "grammar": {
+  "title": "wish / if only + past perfect (regrets about money)",
+  "ar": "لما تندم على حاجة فاتت، بتستخدم wish + had + تصريف تالت: I wish I had saved more. وif only أقوى شوية في الندم: If only we had checked the interest rate. ومهم: wish + past simple بيعبّر عن حاجة نفسك فيها دلوقتي (I wish I had more time)، لكن wish + had بيعبّر عن ندم على الماضي. ولو بتتكلم عن حاجة مش هتتغير: I wish the bank would answer.",
+  "examples": [
+   [
+    "I wish I had read the invoice before paying.",
+    "يا ريتني قريت الفاتورة قبل ما أدفع."
+   ],
+   [
+    "If only we had kept the receipt.",
+    "يا ريتنا كنا حفظنا الإيصال."
+   ],
+   [
+    "She wishes she had not taken that loan.",
+    "هي بتتمنى إنها ماكانتش أخدت القرض ده."
+   ],
+   [
+    "I wish the transfer had arrived on time.",
+    "يا ريت التحويل كان وصل في الموعد."
+   ],
+   [
+    "If only the balance had been higher.",
+    "يا ريت الرصيد كان أعلى."
+   ],
+   [
+    "We wish we had budgeted for the fines.",
+    "إحنا بنتمنى إحنا كنا حسبنا الغرامات في الميزانية."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I wish I saved more last year.",
+    "I wish I had saved more last year.",
+    "للندم على الماضي: had + تصريف تالت."
+   ],
+   [
+    "If only I have checked it.",
+    "If only I had checked it.",
+    "if only + had للماضي."
+   ],
+   [
+    "I wish I didn't take the loan.",
+    "I wish I hadn't taken the loan.",
+    "النفي: hadn't + تصريف تالت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "I wish I had checked my balance before the payment.",
+   "ar": "يا ريتني كنت اتأكدت من رصيدي قبل الدفعة."
+  },
+  {
+   "spk": "B",
+   "text": "If only the app had warned you about the charge.",
+   "ar": "يا ريته التطبيق كان نبّهك على الرسم."
+  },
+  {
+   "spk": "A",
+   "text": "The debit was made twice, and the second one was overdue.",
+   "ar": "الخصم اتعمل مرتين، والتاني كان متأخر."
+  },
+  {
+   "spk": "B",
+   "text": "You should call the bank and ask for a transfer back.",
+   "ar": "لازم تكلم البنك وتطلب تحويل عكسي."
+  },
+  {
+   "spk": "A",
+   "text": "They asked for the receipt and the invoice number.",
+   "ar": "هما طلبوا الإيصال ورقم الفاتورة."
+  },
+  {
+   "spk": "B",
+   "text": "Do you want to repay the instalment or pay it by cheque?",
+   "ar": "عايز تسدّد القسط ولا تدفعه بشيك؟"
+  },
+  {
+   "spk": "A",
+   "text": "By cheque. My salary arrives on Sunday anyway.",
+   "ar": "بشيك. مرتبي بيوصل يوم الأحد على أي حال."
+  },
+  {
+   "spk": "B",
+   "text": "Good. Keep the deposit in your wallet for the tax.",
+   "ar": "كويس. سيب العربون في محفظتك للضريبة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I wish I ___ saved more last year.",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": 0,
+   "why": "wish + had + تصريف تالت للندم."
+  },
+  {
+   "type": "mcq",
+   "q": "If only we ___ kept the receipt.",
+   "options": [
+    "had",
+    "have",
+    "will",
+    "would have"
+   ],
+   "answer": 0,
+   "why": "if only + had للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "She wishes she ___ taken that loan.",
+   "options": [
+    "had not",
+    "did not",
+    "has not",
+    "not had"
+   ],
+   "answer": 0,
+   "why": "النفي had not + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"money taken out of an account\"?",
+   "options": [
+    "debit",
+    "credit",
+    "deposit",
+    "balance"
+   ],
+   "answer": 0,
+   "why": "debit = خصم من الحساب."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"a payment that is late\"?",
+   "options": [
+    "overdue",
+    "instalment",
+    "receipt",
+    "rate"
+   ],
+   "answer": 0,
+   "why": "overdue = متأخر عن موعده."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"withdraw\" mean?",
+   "options": [
+    "إيصال",
+    "يسحب فلوس",
+    "فاتورة",
+    "إيداع / عربون"
+   ],
+   "answer": 1,
+   "why": "withdraw = يسحب فلوس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rate\" mean?",
+   "options": [
+    "محفظة",
+    "ضريبة",
+    "غرامة",
+    "سعر / نسبة"
+   ],
+   "answer": 3,
+   "why": "rate = سعر / نسبة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ arrived the same day.",
+   "answers": [
+    "transfer"
+   ],
+   "why": "الكلمة المناسبة هنا: transfer (تحويل)"
+  },
+  {
+   "type": "fill",
+   "q": "He paid the school by ___.",
+   "answers": [
+    "cheque"
+   ],
+   "why": "الكلمة المناسبة هنا: cheque (شيك)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ doubled after the new job.",
+   "answers": [
+    "earnings"
+   ],
+   "why": "الكلمة المناسبة هنا: earnings (أرباح / دخل من الشغل)"
+  },
+  {
+   "type": "fill",
+   "q": "Each card payment is a ___ on the account.",
+   "answers": [
+    "debit"
+   ],
+   "why": "الكلمة المناسبة هنا: debit (خصم من الحساب)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"account\" mean?",
+   "options": [
+    "حساب بنكي",
+    "إيداع / عربون",
+    "غرامة",
+    "فايدة / فوائد"
+   ],
+   "answer": 0,
+   "why": "account = حساب بنكي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"invoice\" mean?",
+   "options": [
+    "فاتورة",
+    "فايدة / فوائد",
+    "غرامة",
+    "يسدّد"
+   ],
+   "answer": 0,
+   "why": "invoice = فاتورة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rate\" mean?",
+   "options": [
+    "قسط",
+    "سعر / نسبة",
+    "غرامة",
+    "يسدّد"
+   ],
+   "answer": 1,
+   "why": "rate = سعر / نسبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"charge\" mean?",
+   "options": [
+    "رسم / يحسب مبلغ",
+    "قسط",
+    "يسدّد",
+    "إيداع / عربون"
+   ],
+   "answer": 0,
+   "why": "charge = رسم / يحسب مبلغ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"credit\" mean?",
+   "options": [
+    "رصيد دائن / تسهيل دفع",
+    "إيداع / عربون",
+    "فايدة / فوائد",
+    "قسط"
+   ],
+   "answer": 0,
+   "why": "credit = رصيد دائن / تسهيل دفع"
+  }
+ ]
+}
