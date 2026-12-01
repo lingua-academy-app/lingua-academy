@@ -21,6 +21,16 @@ U('one word only is wrong', 'coffee', { pass: false, band: 'wrong' });
 U('unrelated sentence is wrong', 'The weather is really nice today and I want to go for a walk in the park.', { pass: false, band: 'wrong' });
 U('empty transcript is zero', '', { score: 0, pass: false, band: 'wrong' });
 U('extra filler words still pass', 'Um, I would like a cup of coffee with milk, please, thank you.', { pass: true });
+T('short substituted letters are a different word (ship/shop, milk/silk, live/love, can/cant)', () => {
+  for (const [a, b] of [['ship', 'shop'], ['milk', 'silk'], ['live', 'love'], ['can', 'cant'], ['water', 'wader']]) {
+    assert.equal(speechMatch(a, b, 'en').pass, false, a + ' vs ' + b);
+  }
+});
+T('a missing or doubled letter still matches (coffe/coffee, weathr/weather)', () => {
+  assert.equal(speechMatch('coffe', 'coffee', 'en').pass, true);
+  assert.equal(speechMatch('weathr', 'weather', 'en').pass, true);
+});
+T('silk instead of milk fails and names milk', () => { const m = speechMatch('I would like a cup of silk with milk, please.', TARGET, 'en'); assert.equal(m.pass, false); });
 T('german umlaut written as ae still matches', () => assert.equal(speechMatch('Ich moechte ein Glas Wasser bitte', 'Ich möchte ein Glas Wasser bitte.', 'de').pass, true));
 T('german wrong noun fails', () => { const m = speechMatch('Ich möchte ein Glas Wein bitte', 'Ich möchte ein Glas Wasser bitte.', 'de'); assert.equal(m.pass, false); assert.ok(m.missingContent.includes('wasser')); });
 

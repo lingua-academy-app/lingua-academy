@@ -31,11 +31,15 @@ const lev = (a, b) => {
 // slip or a doubled letter still matches. A different word (coffee vs tea) never matches.
 const sameWord = (a, b) => {
   if (a === b) return true;
-  if (a.length < 4 || b.length < 4) return false;
-  const d = lev(a, b), len = Math.max(a.length, b.length);
-  if (len >= 9) return d <= 2;
-  if (len >= 6) return d <= 1;
-  return d <= 1 && Math.abs(a.length - b.length) <= 1;
+  const min = Math.min(a.length, b.length), len = Math.max(a.length, b.length);
+  if (min < 4) return false;               // short words must match exactly: can/can't, tea/sea
+  const d = lev(a, b);
+  if (d === 0) return true;
+  if (len >= 9) return d <= 2;             // long words: a couple of letters may slip
+  if (len >= 7) return d <= 1;             // weather / weathr
+  // 4-6 letters: only a missing or doubled letter counts (coffe / coffee). A substituted letter
+  // makes a different word (ship / shop, milk / silk, live / love) and must not match.
+  return d === 1 && Math.abs(a.length - b.length) === 1;
 };
 
 const STOPWORDS = lang => (lang === 'de' ? DE_STOP : STOP);
