@@ -1,0 +1,524 @@
+{
+ "id": "en-b2-u18-l1",
+ "lang": "en",
+ "level": "B2",
+ "unit": 18,
+ "unit_title": "Sport and leisure",
+ "order": 1,
+ "title": "Competitive sport: mixed conditionals",
+ "goal": "Talk about matches, teams and results, and imagine different pasts and presents.",
+ "explain_ar": "الوحدة الجديدة عن الرياضة والترفيه: athlete, referee, coach, tournament, championship, league, trophy, medal, opponent, defender, goalkeeper, striker, penalty, foul, offside, sprint, marathon, relay, endurance, squad, fixture, spectator, rivalry, underdog, favourite, victory, defeat. وفي القواعد: mixed conditionals (if + past perfect, would + مصدر وبالعكس).",
+ "vocab": [
+  {
+   "w": "athlete",
+   "ipa": "/ˈæθliːt/",
+   "pron": "أثليت",
+   "pos": "noun",
+   "ar": "رياضي",
+   "ex": "The athlete trained six hours a day.",
+   "ex_ar": "الرياضي كان بيتمرن ست ساعات في اليوم.",
+   "use": "athlete = شخص بيتنافس في رياضة أو لياقته عالية.",
+   "ex2": "Young athletes need enough sleep.",
+   "ex2_ar": "الرياضيين الصغار محتاجين نوم كفاية.",
+   "rel": "sportsman (رياضي) · competitor (منافس)"
+  },
+  {
+   "w": "referee",
+   "ipa": "/ˌrefəˈriː/",
+   "pron": "ريفَري",
+   "pos": "noun",
+   "ar": "حَكَم",
+   "ex": "The referee blew the whistle at half time.",
+   "ex_ar": "الحكم صفّر نهاية الشوط الأول.",
+   "use": "referee = الشخص اللي بيطبق القوانين في المباراة.",
+   "ex2": "Nobody agreed with the referee's decision.",
+   "ex2_ar": "محدش وافق على قرار الحكم.",
+   "rel": "umpire (حكم) · judge (قاضي)"
+  },
+  {
+   "w": "coach",
+   "ipa": "/kəʊtʃ/",
+   "pron": "كوتش",
+   "pos": "noun",
+   "ar": "مدرب",
+   "ex": "The coach changed the team's tactics.",
+   "ex_ar": "المدرب غيّر تكتيك الفريق.",
+   "use": "coach = اللي بيدرب لاعبين أو فريق. وكمان: اتوبيس سفر طويل.",
+   "ex2": "She hired a personal coach before the race.",
+   "ex2_ar": "وظفت مدرب شخصي قبل السباق.",
+   "rel": "trainer (مدرب) · manager (مدير فني)"
+  },
+  {
+   "w": "tournament",
+   "ipa": "/ˈtʊənəmənt/",
+   "pron": "تُورنَمِنت",
+   "pos": "noun",
+   "ar": "بطولة",
+   "ex": "Sixteen teams entered the tournament.",
+   "ex_ar": "ستاشر فريق دخلوا البطولة.",
+   "use": "tournament = مسابقة فيها مباريات كتير بين فرق.",
+   "ex2": "The tournament lasts two weeks.",
+   "ex2_ar": "البطولة بتستمر أسبوعين.",
+   "rel": "competition (مسابقة) · cup (كأس)"
+  },
+  {
+   "w": "championship",
+   "ipa": "/ˈtʃæmpiənʃɪp/",
+   "pron": "تشامبيَنشِپ",
+   "pos": "noun",
+   "ar": "بطولة",
+   "ex": "They won the national championship twice.",
+   "ex_ar": "كسبوا بطولة الدولة مرتين.",
+   "use": "championship = المسابقة اللي بتحدد البطل.",
+   "ex2": "The world championship starts in June.",
+   "ex2_ar": "بطولة العالم بتبدأ في يونيو.",
+   "rel": "title (لقب) · tournament (بطولة)"
+  },
+  {
+   "w": "league",
+   "ipa": "/liːɡ/",
+   "pron": "ليج",
+   "pos": "noun",
+   "ar": "دوري",
+   "ex": "The team finished first in the league.",
+   "ex_ar": "الفريق خلص الأول في الدوري.",
+   "use": "league = مجموعة فرق بتلعب ضد بعض طول الموسم.",
+   "ex2": "He plays in a local league on Fridays.",
+   "ex2_ar": "بيلعب في دوري محلي أيام الجمعة.",
+   "rel": "division (درجة) · competition (مسابقة)"
+  },
+  {
+   "w": "trophy",
+   "ipa": "/ˈtrəʊfi/",
+   "pron": "تروفي",
+   "pos": "noun",
+   "ar": "كأس",
+   "ex": "The captain lifted the trophy above his head.",
+   "ex_ar": "الكابتن رفع الكأس فوق راسه.",
+   "use": "trophy = جايزة بتتاخد بعد الفوز.",
+   "ex2": "The trophy stands in the school hall.",
+   "ex2_ar": "الكأس واقف في قاعة المدرسة.",
+   "rel": "cup (كأس) · prize (جايزة)"
+  },
+  {
+   "w": "medal",
+   "ipa": "/ˈmedl/",
+   "pron": "ميدل",
+   "pos": "noun",
+   "ar": "ميدالية",
+   "ex": "She won a gold medal in swimming.",
+   "ex_ar": "كسبت ميدالية ذهبية في السباحة.",
+   "use": "medal = قطعة معدن بتتدي للفايزين.",
+   "ex2": "He keeps his medals in a box.",
+   "ex2_ar": "بيحتفظ بميدالياته في صندوق.",
+   "rel": "award (جايزة) · prize (جايزة)"
+  },
+  {
+   "w": "opponent",
+   "ipa": "/əˈpəʊnənt/",
+   "pron": "أبونِنت",
+   "pos": "noun",
+   "ar": "منافس",
+   "ex": "Their opponent was much stronger.",
+   "ex_ar": "منافسهم كان أقوى بكتير.",
+   "use": "opponent = الشخص أو الفريق اللي بتلعب ضده.",
+   "ex2": "He respected his opponent.",
+   "ex2_ar": "كان بيحترم منافسه.",
+   "rel": "rival (غريم) · competitor (منافس)",
+   "ant": "teammate (زميل فريق)"
+  },
+  {
+   "w": "defender",
+   "ipa": "/dɪˈfendə/",
+   "pron": "ديفيندَر",
+   "pos": "noun",
+   "ar": "مدافع",
+   "ex": "The defender cleared the ball off the line.",
+   "ex_ar": "المدافع أبعد الكورة من على الخط.",
+   "use": "defender = لاعب دوره يمنع الأهداف.",
+   "ex2": "Their defender was injured early.",
+   "ex2_ar": "مدافعهم اتصاب بدري.",
+   "rel": "back (ظهير) · guard (حارس)",
+   "ant": "striker (مهاجم)"
+  },
+  {
+   "w": "goalkeeper",
+   "ipa": "/ˈɡəʊlkiːpə/",
+   "pron": "جولكيپَر",
+   "pos": "noun",
+   "ar": "حارس مرمى",
+   "ex": "The goalkeeper saved two penalties.",
+   "ex_ar": "حارس المرمى صد ضربتين جزاء.",
+   "use": "goalkeeper = اللاعب اللي بيحمي المرمى.",
+   "ex2": "A good goalkeeper stays calm.",
+   "ex2_ar": "حارس المرمى الجيد بيفضل هادي.",
+   "rel": "keeper (حارس) · goalie (حارس)"
+  },
+  {
+   "w": "striker",
+   "ipa": "/ˈstraɪkə/",
+   "pron": "ستْرايكَر",
+   "pos": "noun",
+   "ar": "مهاجم",
+   "ex": "The striker scored twice before half time.",
+   "ex_ar": "المهاجم سجل هدفين قبل نهاية الشوط.",
+   "use": "striker = لاعب مهمته تسجيل أهداف. وكمان: مضرب عن العمل.",
+   "ex2": "Every club wants a young striker.",
+   "ex2_ar": "كل نادي عايز مهاجم شاب.",
+   "rel": "forward (مهاجم) · attacker (مهاجم)",
+   "ant": "defender (مدافع)"
+  },
+  {
+   "w": "penalty",
+   "ipa": "/ˈpenəlti/",
+   "pron": "پينَلتي",
+   "pos": "noun",
+   "ar": "ضربة جزاء",
+   "ex": "The match was decided by a penalty.",
+   "ex_ar": "المباراة اتحسمت بضربة جزاء.",
+   "use": "penalty = عقوبة في الرياضة أو القانون.",
+   "ex2": "There is a heavy penalty for late payment.",
+   "ex2_ar": "فيه غرامة كبيرة على التأخر في الدفع.",
+   "rel": "punishment (عقوبة) · fine (غرامة)",
+   "ant": "reward (مكافأة)"
+  },
+  {
+   "w": "foul",
+   "ipa": "/faʊl/",
+   "pron": "فاول",
+   "pos": "noun",
+   "ar": "مخالفة",
+   "ex": "The referee gave a foul for the late tackle.",
+   "ex_ar": "الحكم احتسب مخالفة على التدخل المتأخر.",
+   "use": "foul = مخالفة لقوانين اللعبة. وكصفة: foul smell = ريحة وحشة.",
+   "ex2": "He was sent off for a bad foul.",
+   "ex2_ar": "اتطرد بسبب مخالفة سيئة.",
+   "rel": "violation (انتهاك) · infringement (مخالفة)"
+  },
+  {
+   "w": "offside",
+   "ipa": "/ˌɒfˈsaɪd/",
+   "pron": "أوفسايد",
+   "pos": "adjective",
+   "ar": "تسلل",
+   "ex": "The goal was cancelled because he was offside.",
+   "ex_ar": "الهدف اتلغى لأنه كان في وضع تسلل.",
+   "use": "offside = وضع غير قانوني للاعب في الكورة.",
+   "ex2": "The linesman raised his flag for offside.",
+   "ex2_ar": "مساعد الحكم رفع الراية للتسلل.",
+   "rel": "illegal (غير قانوني) · ahead (متقدم)",
+   "ant": "onside (غير متسلل)"
+  },
+  {
+   "w": "sprint",
+   "ipa": "/sprɪnt/",
+   "pron": "سبرينت",
+   "pos": "verb",
+   "ar": "يعدو بأقصى سرعة",
+   "ex": "He sprinted down the wing.",
+   "ex_ar": "عدا بأقصى سرعة على الجناح.",
+   "use": "sprint = يجري بأقصى سرعة لمسافة قصيرة. وكاسم: سباق سرعة.",
+   "ex2": "She sprinted to catch the bus.",
+   "ex2_ar": "جريت بسرعة تلحق الأتوبيس.",
+   "rel": "dash (يندفع) · race (يتسابق)",
+   "ant": "stroll (يتمشى)"
+  },
+  {
+   "w": "marathon",
+   "ipa": "/ˈmærəθn/",
+   "pron": "ماراثون",
+   "pos": "noun",
+   "ar": "ماراثون",
+   "ex": "He ran a marathon in under four hours.",
+   "ex_ar": "جرى ماراثون في أقل من أربع ساعات.",
+   "use": "marathon = سباق جري 42 كيلومتر. وكمان أي حاجة طويلة ومرهقة.",
+   "ex2": "The meeting was a real marathon.",
+   "ex2_ar": "الاجتماع كان ماراثون حقيقي.",
+   "rel": "long race (سباق طويل) · ordeal (محنة)"
+  },
+  {
+   "w": "relay",
+   "ipa": "/ˈriːleɪ/",
+   "pron": "ريلاي",
+   "pos": "noun",
+   "ar": "سباق تتابع",
+   "ex": "Our team won the relay by a second.",
+   "ex_ar": "فريقنا كسب التتابع بثانية.",
+   "use": "relay = سباق بيجري فيه كل لاعب جزء. وكفعل: relay = ينقل رسالة.",
+   "ex2": "The final runner took the baton in the relay.",
+   "ex2_ar": "آخر عدّاء استلم العصا في التتابع.",
+   "rel": "pass on (ينقل) · transmit (يبث)"
+  },
+  {
+   "w": "endurance",
+   "ipa": "/ɪnˈdjʊərəns/",
+   "pron": "إندْيُورِنس",
+   "pos": "noun",
+   "ar": "التحمل",
+   "ex": "Marathon running needs great endurance.",
+   "ex_ar": "جري الماراثون محتاج تحمل كبير.",
+   "use": "endurance = قدرة الجسم على الاستمرار مدة طويلة.",
+   "ex2": "Her endurance improved after months of training.",
+   "ex2_ar": "تحملها اتحسن بعد شهور تمرين.",
+   "rel": "stamina (قدرة تحمل) · strength (قوة)",
+   "ant": "weakness (ضعف)"
+  },
+  {
+   "w": "squad",
+   "ipa": "/skwɒd/",
+   "pron": "سكواد",
+   "pos": "noun",
+   "ar": "تشكيلة الفريق",
+   "ex": "He was left out of the squad for the final.",
+   "ex_ar": "اتستبعد من تشكيلة الفريق للنهائي.",
+   "use": "squad = مجموعة لاعبين مختارين لمباراة أو بطولة.",
+   "ex2": "The squad flew to Madrid on Monday.",
+   "ex2_ar": "التشكيلة سافرت مدريد يوم الإثنين.",
+   "rel": "team (فريق) · group (مجموعة)"
+  }
+ ],
+ "grammar": {
+  "title": "Mixed conditionals",
+  "ar": "mixed conditional بيخلط بين زمنين. النوع الأول: if + past perfect, would + مصدر: لو حاجة حصلت في الماضي، نتيجتها في الحاضر: If he had trained harder, he would be champion now. النوع التاني: if + past simple, would have + تصريف تالت: لو حالة دايمة في الحاضر، نتيجتها في الماضي: If she were more confident, she would have taken the penalty. ركز على الزمن الحقيقي لكل جزء.",
+  "examples": [
+   [
+    "If he had trained harder, he would be champion now.",
+    "لو كان اتمرن أكتر، كان هيبقى البطل دلوقتي."
+   ],
+   [
+    "If she were more confident, she would have taken the penalty.",
+    "لو كانت أكتر ثقة، كانت أخدت ضربة الجزاء."
+   ],
+   [
+    "If we hadn't lost that match, we would be top of the league.",
+    "لو ما كناش خسرنا المباراة دي، كنا هنبقى في صدارة الدوري."
+   ],
+   [
+    "If I weren't so slow, I would have joined the relay.",
+    "لو ما كنتش بطيء كده، كنت اشتركت في التتابع."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "We lost the league by one point.",
+   "ar": "خسرنا الدوري بنقطة واحدة."
+  },
+  {
+   "spk": "B",
+   "text": "If our striker had scored that penalty, we would be champions now.",
+   "ar": "لو مهاجمنا سجّل الجزاء، كنا هنبقى أبطال دلوقتي."
+  },
+  {
+   "spk": "A",
+   "text": "If the referee were more careful, he wouldn't have missed the foul.",
+   "ar": "لو الحكم أكتر انتباه، ما كانش فاتته المخالفة."
+  },
+  {
+   "spk": "B",
+   "text": "Don't blame him. We were the underdogs anyway.",
+   "ar": "ما تلومهوش. إحنا كنا الأضعف أصلاً."
+  },
+  {
+   "spk": "A",
+   "text": "True, but if our defender hadn't been injured, we would have a stronger squad.",
+   "ar": "صح، بس لو مدافعنا ما اتصابش، كان عندنا تشكيلة أقوى."
+  },
+  {
+   "spk": "B",
+   "text": "Next season's first fixture is against our biggest rival.",
+   "ar": "أول مباراة الموسم الجاي ضد أكبر غريم."
+  },
+  {
+   "spk": "A",
+   "text": "If we have enough endurance, victory is possible.",
+   "ar": "لو عندنا تحمل كفاية، الانتصار ممكن."
+  },
+  {
+   "spk": "B",
+   "text": "Then let's start training tomorrow.",
+   "ar": "يبقى نبدأ التمرين بكرة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "If he ___ harder, he would be champion now.",
+   "options": [
+    "had trained",
+    "trained",
+    "would train",
+    "has trained"
+   ],
+   "answer": 0,
+   "why": "الجزء الأول ماضي: past perfect، والنتيجة في الحاضر: would + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "If she were more confident, she ___ the penalty.",
+   "options": [
+    "would have taken",
+    "would take",
+    "had taken",
+    "will take"
+   ],
+   "answer": 0,
+   "why": "حالة دايمة حاضرة، ونتيجة ماضية: would have + تصريف تالت."
+  },
+  {
+   "type": "mcq",
+   "q": "If we hadn't lost, we ___ top of the league now.",
+   "options": [
+    "would be",
+    "would have been",
+    "will be",
+    "were"
+   ],
+   "answer": 0,
+   "why": "نتيجة في الحاضر: would + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the team nobody expects to win?",
+   "options": [
+    "underdog",
+    "favourite",
+    "referee",
+    "squad"
+   ],
+   "answer": 0,
+   "why": "underdog = الفريق الأضعف المتوقع."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a person who watches a match?",
+   "options": [
+    "spectator",
+    "opponent",
+    "striker",
+    "coach"
+   ],
+   "answer": 0,
+   "why": "spectator = متفرج."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"coach\" mean?",
+   "options": [
+    "دوري",
+    "مدرب",
+    "بطولة",
+    "بطولة"
+   ],
+   "answer": 1,
+   "why": "coach = مدرب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"defender\" mean?",
+   "options": [
+    "حارس مرمى",
+    "مهاجم",
+    "ضربة جزاء",
+    "مدافع"
+   ],
+   "answer": 3,
+   "why": "defender = مدافع"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ trained six hours a day.",
+   "answers": [
+    "athlete"
+   ],
+   "why": "الكلمة المناسبة هنا: athlete (رياضي)"
+  },
+  {
+   "type": "fill",
+   "q": "Sixteen teams entered the ___.",
+   "answers": [
+    "tournament"
+   ],
+   "why": "الكلمة المناسبة هنا: tournament (بطولة)"
+  },
+  {
+   "type": "fill",
+   "q": "She won a gold ___ in swimming.",
+   "answers": [
+    "medal"
+   ],
+   "why": "الكلمة المناسبة هنا: medal (ميدالية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ scored twice before half time.",
+   "answers": [
+    "striker"
+   ],
+   "why": "الكلمة المناسبة هنا: striker (مهاجم)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"referee\" mean?",
+   "options": [
+    "ضربة جزاء",
+    "منافس",
+    "بطولة",
+    "حَكَم"
+   ],
+   "answer": 3,
+   "why": "referee = حَكَم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trophy\" mean?",
+   "options": [
+    "كأس",
+    "مدافع",
+    "مخالفة",
+    "سباق تتابع"
+   ],
+   "answer": 0,
+   "why": "trophy = كأس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"striker\" mean?",
+   "options": [
+    "مهاجم",
+    "مدرب",
+    "تسلل",
+    "التحمل"
+   ],
+   "answer": 0,
+   "why": "striker = مهاجم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sprint\" mean?",
+   "options": [
+    "مدرب",
+    "يعدو بأقصى سرعة",
+    "كأس",
+    "التحمل"
+   ],
+   "answer": 1,
+   "why": "sprint = يعدو بأقصى سرعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"squad\" mean?",
+   "options": [
+    "مدرب",
+    "تشكيلة الفريق",
+    "كأس",
+    "حارس مرمى"
+   ],
+   "answer": 1,
+   "why": "squad = تشكيلة الفريق"
+  }
+ ]
+}
