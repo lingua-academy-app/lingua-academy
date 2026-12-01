@@ -1,0 +1,552 @@
+{
+ "id": "en-b1-u10-l1",
+ "lang": "en",
+ "level": "B1",
+ "unit": 10,
+ "unit_title": "Work and money",
+ "order": 1,
+ "title": "Jobs and pay: relative clauses",
+ "goal": "Talk about work, pay and business, and describe people and things with who, which, that and whose.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الشغل والفلوس والبيزنس، وتوصف الناس والحاجات بـ who / which / that / whose: employment (توظيف)، unemployment (بطالة)، hire (يوظف)، profession (مهنة)، management (إدارة)، marketing (تسويق)، agent (وكيل)، agreement (اتفاق)، payment (دفعة)، spending (إنفاق)، currency (عملة)، economy (اقتصاد)، economic (اقتصادي)، financial (مالي)، profit (ربح)، invest (يستثمر)، poverty (فقر)، valuable (قيّم)، set up (ينشئ)، pay back (يسدد).",
+ "vocab": [
+  {
+   "w": "pay back",
+   "ipa": "/peɪ bæk/",
+   "pron": "پاي باك",
+   "pos": "phrasal verb",
+   "ar": "يسدد",
+   "ex": "I will pay back the loan next month.",
+   "ex_ar": "هسدد القرض الشهر الجاي.",
+   "use": "pay back = يسدد فلوس استلفها.",
+   "ex2": "She paid back every pound she borrowed.",
+   "ex2_ar": "سددت كل جنيه استلفته.",
+   "rel": "repay (يسدد) · return (يرجع)",
+   "ant": "borrow (يستلف)"
+  },
+  {
+   "w": "employment",
+   "ipa": "/ɪmˈplɔɪmənt/",
+   "pron": "إمپلოيمِنت",
+   "pos": "noun",
+   "ar": "التوظيف / العمل",
+   "ex": "The factory provides employment for two hundred people.",
+   "ex_ar": "المصنع بيوفر شغل لميتين شخص.",
+   "use": "employment = الشغل بشكل عام. employment contract = عقد عمل.",
+   "ex2": "She is looking for employment in marketing.",
+   "ex2_ar": "هي بتدور على شغل في التسويق.",
+   "rel": "work (شغل) · job (وظيفة)",
+   "ant": "unemployment (بطالة)"
+  },
+  {
+   "w": "unemployment",
+   "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+   "pron": "أنإمپلოيمِنت",
+   "pos": "noun",
+   "ar": "بطالة",
+   "ex": "Unemployment is high among young people.",
+   "ex_ar": "البطالة عالية بين الشباب.",
+   "use": "unemployment = البطالة. unemployed = عاطل.",
+   "ex2": "The government wants to reduce unemployment.",
+   "ex2_ar": "الحكومة عايزة تقلل البطالة.",
+   "rel": "joblessness (بطالة) · poverty (فقر)",
+   "ant": "employment (توظيف)"
+  },
+  {
+   "w": "hire",
+   "ipa": "/ˈhaɪər/",
+   "pron": "هايَر",
+   "pos": "verb",
+   "ar": "يوظف / يستأجر",
+   "ex": "The company hired three new engineers.",
+   "ex_ar": "الشركة وظفت تلات مهندسين جداد.",
+   "use": "hire = يوظف حد أو يستأجر حاجة بفلوس.",
+   "ex2": "We hired a car for the weekend.",
+   "ex2_ar": "استأجرنا عربية للويكند.",
+   "rel": "employ (يوظف) · rent (يستأجر)",
+   "ant": "fire (يفصل)"
+  },
+  {
+   "w": "profession",
+   "ipa": "/prəˈfeʃn/",
+   "pron": "پروفيشِن",
+   "pos": "noun",
+   "ar": "مهنة",
+   "ex": "Teaching is a profession that needs patience.",
+   "ex_ar": "التدريس مهنة محتاجة صبر.",
+   "use": "profession = مهنة محتاجة تعليم وتدريب. professional = محترف.",
+   "ex2": "What profession would you like to follow?",
+   "ex2_ar": "عايز تمارس إيه مهنة؟",
+   "rel": "career (مسار مهني) · job (وظيفة)"
+  },
+  {
+   "w": "management",
+   "ipa": "/ˈmænɪdʒmənt/",
+   "pron": "مانِجمِنت",
+   "pos": "noun",
+   "ar": "إدارة",
+   "ex": "The management agreed to raise the pay.",
+   "ex_ar": "الإدارة وافقت ترفع المرتب.",
+   "use": "management = الإدارة أو إدارة الحاجة. manage = يدير.",
+   "ex2": "Good management saves time and money.",
+   "ex2_ar": "الإدارة الكويسة بتوفر وقت وفلوس.",
+   "rel": "administration (إدارة) · control (تحكم)"
+  },
+  {
+   "w": "marketing",
+   "ipa": "/ˈmɑːrkɪtɪŋ/",
+   "pron": "ماركِتينج",
+   "pos": "noun",
+   "ar": "تسويق",
+   "ex": "She works in marketing for a small company.",
+   "ex_ar": "هي بتشتغل في التسويق لشركة صغيرة.",
+   "use": "marketing = التسويق. market = سوق.",
+   "ex2": "The marketing campaign cost a lot.",
+   "ex2_ar": "حملة التسويق كلفت كتير.",
+   "rel": "advertising (إعلان) · sales (مبيعات)"
+  },
+  {
+   "w": "agent",
+   "ipa": "/ˈeɪdʒənt/",
+   "pron": "إيجِنت",
+   "pos": "noun",
+   "ar": "وكيل / مندوب",
+   "ex": "Our agent in Cairo will contact you.",
+   "ex_ar": "وكيلنا في القاهرة هيتواصل معاك.",
+   "use": "agent = وكيل أو مندوب بيمثل شركة.",
+   "ex2": "He is a travel agent.",
+   "ex2_ar": "هو وكيل سفر.",
+   "rel": "representative (مندوب) · dealer (تاجر)"
+  },
+  {
+   "w": "agreement",
+   "ipa": "/əˈɡriːmənt/",
+   "pron": "أجريمِنت",
+   "pos": "noun",
+   "ar": "اتفاق / اتفاقية",
+   "ex": "The two companies signed an agreement.",
+   "ex_ar": "الشركتين وقعوا اتفاق.",
+   "use": "agreement = اتفاق. reach an agreement = يوصلوا لاتفاق.",
+   "ex2": "There is an agreement about the price.",
+   "ex2_ar": "فيه اتفاق على السعر.",
+   "rel": "deal (اتفاق) · contract (عقد)",
+   "ant": "disagreement (خلاف)"
+  },
+  {
+   "w": "payment",
+   "ipa": "/ˈpeɪmənt/",
+   "pron": "پيمِنت",
+   "pos": "noun",
+   "ar": "دفعة / دفع",
+   "ex": "The payment arrives at the end of the month.",
+   "ex_ar": "الدفعة بتوصل آخر الشهر.",
+   "use": "payment = الدفع أو المبلغ المدفوع. pay = يدفع.",
+   "ex2": "We accept payment by card.",
+   "ex2_ar": "إحنا بنقبل الدفع بالكارت.",
+   "rel": "fee (رسم) · instalment (قسط)"
+  },
+  {
+   "w": "spending",
+   "ipa": "/ˈspendɪŋ/",
+   "pron": "سبيندينج",
+   "pos": "noun",
+   "ar": "إنفاق",
+   "ex": "Family spending is higher in winter.",
+   "ex_ar": "إنفاق الأسرة أعلى في الشتا.",
+   "use": "spending = الإنفاق. spend = يصرف.",
+   "ex2": "The government cut its spending on roads.",
+   "ex2_ar": "الحكومة قللت إنفاقها على الطرق.",
+   "rel": "expenses (مصاريف) · cost (تكلفة)",
+   "ant": "saving (توفير)"
+  },
+  {
+   "w": "currency",
+   "ipa": "/ˈkʌrənsi/",
+   "pron": "كَرِنسي",
+   "pos": "noun",
+   "ar": "عملة",
+   "ex": "The Egyptian pound is the local currency.",
+   "ex_ar": "الجنيه المصري هو العملة المحلية.",
+   "use": "currency = العملة الرسمية لبلد.",
+   "ex2": "The currency changed value last year.",
+   "ex2_ar": "العملة اتغيرت قيمتها السنة اللي فاتت.",
+   "rel": "money (فلوس) · cash (كاش)"
+  },
+  {
+   "w": "economy",
+   "ipa": "/ɪˈkɒnəmi/",
+   "pron": "إكونَمي",
+   "pos": "noun",
+   "ar": "اقتصاد",
+   "ex": "Tourism is important for the economy.",
+   "ex_ar": "السياحة مهمة للاقتصاد.",
+   "use": "economy = الاقتصاد. economic = اقتصادي (صفة).",
+   "ex2": "The economy is growing slowly.",
+   "ex2_ar": "الاقتصاد بينمو بالراحة.",
+   "rel": "finance (مالية) · market (سوق)"
+  },
+  {
+   "w": "economic",
+   "ipa": "/ˌiːkəˈnɒmɪk/",
+   "pron": "إيكَنومِك",
+   "pos": "adjective",
+   "ar": "اقتصادي",
+   "ex": "The country has economic problems.",
+   "ex_ar": "البلد عندها مشاكل اقتصادية.",
+   "use": "economic = اقتصادي مرتبط بالاقتصاد. economical = موفر.",
+   "ex2": "They wrote a report on economic growth.",
+   "ex2_ar": "كتبوا تقرير عن النمو الاقتصادي.",
+   "rel": "financial (مالي) · commercial (تجاري)"
+  },
+  {
+   "w": "financial",
+   "ipa": "/faɪˈnænʃl/",
+   "pron": "فاينانشَل",
+   "pos": "adjective",
+   "ar": "مالي",
+   "ex": "He needs financial help to finish his studies.",
+   "ex_ar": "محتاج مساعدة مالية يخلص دراسته.",
+   "use": "financial = مالي مرتبط بالفلوس.",
+   "ex2": "The company published its financial results.",
+   "ex2_ar": "الشركة نشرت نتايجها المالية.",
+   "rel": "economic (اقتصادي) · money (فلوس)"
+  },
+  {
+   "w": "profit",
+   "ipa": "/ˈprɒfɪt/",
+   "pron": "پروفِت",
+   "pos": "noun",
+   "ar": "ربح",
+   "ex": "The shop made a small profit this year.",
+   "ex_ar": "المحل عمل ربح صغير السنة دي.",
+   "use": "profit = الربح بعد المصاريف. profitable = مربح.",
+   "ex2": "They share the profit with their workers.",
+   "ex2_ar": "بيشاركوا الربح مع العمال.",
+   "rel": "income (دخل) · gain (مكسب)",
+   "ant": "loss (خسارة)"
+  },
+  {
+   "w": "invest",
+   "ipa": "/ɪnˈvest/",
+   "pron": "إنفيست",
+   "pos": "verb",
+   "ar": "يستثمر",
+   "ex": "They invested in a new factory.",
+   "ex_ar": "استثمروا في مصنع جديد.",
+   "use": "invest = يستثمر فلوس في حاجة عشان تكسب. investment = استثمار.",
+   "ex2": "He invested his savings in the business.",
+   "ex2_ar": "استثمر مدخراته في الشغل.",
+   "rel": "put money in (يحط فلوس) · fund (يمول)"
+  },
+  {
+   "w": "poverty",
+   "ipa": "/ˈpɒvəti/",
+   "pron": "پوڤَرتي",
+   "pos": "noun",
+   "ar": "فقر",
+   "ex": "Education is the best way out of poverty.",
+   "ex_ar": "التعليم أحسن طريق للخروج من الفقر.",
+   "use": "poverty = الفقر. poor = فقير.",
+   "ex2": "Many families live in poverty.",
+   "ex2_ar": "عائلات كتيرة بتعيش في فقر.",
+   "rel": "need (احتياج) · hardship (شدة)",
+   "ant": "wealth (ثروة)"
+  },
+  {
+   "w": "valuable",
+   "ipa": "/ˈvæljuəbl/",
+   "pron": "ڤاليوبِل",
+   "pos": "adjective",
+   "ar": "قيّم / غالي",
+   "ex": "Your advice was very valuable to me.",
+   "ex_ar": "نصيحتك كانت قيّمة جدًا ليّا.",
+   "use": "valuable = غالي السعر أو مهم جدًا. value = قيمة.",
+   "ex2": "She keeps her valuable papers in a safe.",
+   "ex2_ar": "بتحفظ أوراقها الغالية في خزنة.",
+   "rel": "expensive (غالي) · useful (مفيد)",
+   "ant": "worthless (بلا قيمة)"
+  },
+  {
+   "w": "set up",
+   "ipa": "/set ʌp/",
+   "pron": "سيت أب",
+   "pos": "phrasal verb",
+   "ar": "ينشئ / يبدأ عمل",
+   "ex": "He set up a small company last year.",
+   "ex_ar": "أنشأ شركة صغيرة السنة اللي فاتت.",
+   "use": "set up = ينشئ شركة أو يجهز حاجة.",
+   "ex2": "We set up the office in one week.",
+   "ex2_ar": "جهزنا المكتب في أسبوع.",
+   "rel": "start (يبدأ) · establish (ينشئ)",
+   "ant": "close down (يقفل)"
+  }
+ ],
+ "grammar": {
+  "title": "Relative clauses: who, which, that, whose",
+  "ar": "who للناس: the man who hired me. which للأشياء: the company which I work for. that للاتنين في الكلام العادي: the job that I want. whose للملكية: the manager whose office is upstairs. لو المعلومة مش ضرورية بنحطها بين فاصلتين: My brother, who lives in Cairo, works in marketing. لو ضرورية مافيش فاصل: The man who hired me was very kind.",
+  "examples": [
+   [
+    "The company which hired me is in Cairo.",
+    "الشركة اللي وظفتني في القاهرة."
+   ],
+   [
+    "She is the manager who signed the agreement.",
+    "هي المديرة اللي وقعت الاتفاق."
+   ],
+   [
+    "This is the job that I wanted.",
+    "دي الوظيفة اللي كنت عايزها."
+   ],
+   [
+    "The man whose shop closed is looking for work.",
+    "الراجل اللي محله قفل بيدور على شغل."
+   ],
+   [
+    "My uncle, who works in marketing, earns a good salary.",
+    "عمي، اللي بيشتغل في التسويق، بيقبض مرتب كويس."
+   ],
+   [
+    "The payment which arrived today was late.",
+    "الدفعة اللي وصلت النهاردة كانت متأخرة."
+   ]
+  ],
+  "mistakes": [
+   [
+    "The man which hired me was kind.",
+    "The man who hired me was kind.",
+    "who للناس."
+   ],
+   [
+    "The job who I want is hard.",
+    "The job which I want is hard.",
+    "which للأشياء."
+   ],
+   [
+    "The manager who office is upstairs.",
+    "The manager whose office is upstairs.",
+    "الملكية بـ whose."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you find work after university?",
+   "ar": "لقيت شغل بعد الجامعة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. A company which does marketing hired me.",
+   "ar": "أيوه. شركة بتعمل تسويق وظفتني."
+  },
+  {
+   "spk": "A",
+   "text": "What is the payment like?",
+   "ar": "الدفع عامل إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not high, but the management pays back our travel costs.",
+   "ar": "مش عالي، لكن الإدارة بتسدد مصاريف السفر."
+  },
+  {
+   "spk": "A",
+   "text": "Do you get a share of the profit?",
+   "ar": "بتاخد نسبة من الربح؟"
+  },
+  {
+   "spk": "B",
+   "text": "After a year, yes. The agreement says so.",
+   "ar": "بعد سنة، أيوه. الاتفاق بيقول كده."
+  },
+  {
+   "spk": "A",
+   "text": "That is valuable experience.",
+   "ar": "دي خبرة قيّمة."
+  },
+  {
+   "spk": "B",
+   "text": "It is. My cousin, who has no degree, set up his own business instead.",
+   "ar": "أيوه. ابن عمي، اللي معندوش شهادة، أنشأ شغله بنفسه بدل كده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The company ___ hired me is in Cairo.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "what"
+   ],
+   "answer": 0,
+   "why": "which للأشياء."
+  },
+  {
+   "type": "mcq",
+   "q": "She is the manager ___ signed the agreement.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "what"
+   ],
+   "answer": 0,
+   "why": "who للناس."
+  },
+  {
+   "type": "mcq",
+   "q": "The man ___ shop closed is looking for work.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "that"
+   ],
+   "answer": 0,
+   "why": "الملكية بـ whose."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means \"to give someone a job\"?",
+   "options": [
+    "hire",
+    "fire",
+    "invest",
+    "pay back"
+   ],
+   "answer": 0,
+   "why": "hire = يوظف."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"economy\" mean?",
+   "options": [
+    "فقر",
+    "دفعة / دفع",
+    "اقتصاد",
+    "مهنة"
+   ],
+   "answer": 2,
+   "why": "economy = اقتصاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"set up\" mean?",
+   "options": [
+    "إدارة",
+    "يوظف / يستأجر",
+    "ينشئ / يبدأ عمل",
+    "دفعة / دفع"
+   ],
+   "answer": 2,
+   "why": "set up = ينشئ / يبدأ عمل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"profit\" mean?",
+   "options": [
+    "إنفاق",
+    "يسدد",
+    "دفعة / دفع",
+    "ربح"
+   ],
+   "answer": 3,
+   "why": "profit = ربح"
+  },
+  {
+   "type": "fill",
+   "q": "I will ___ back the loan next month.",
+   "answers": [
+    "pay"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: pay"
+  },
+  {
+   "type": "fill",
+   "q": "The factory provides ___ for two hundred people.",
+   "answers": [
+    "employment"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: employment"
+  },
+  {
+   "type": "fill",
+   "q": "___ is high among young people.",
+   "answers": [
+    "Unemployment"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: Unemployment"
+  },
+  {
+   "type": "fill",
+   "q": "The company ___ three new engineers.",
+   "answers": [
+    "hired"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: hired"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"money you make after costs\"?",
+   "options": [
+    "profit",
+    "payment",
+    "currency",
+    "spending"
+   ],
+   "answer": 0,
+   "why": "profit = ربح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"profession\" mean?",
+   "options": [
+    "ربح",
+    "مهنة",
+    "ينشئ / يبدأ عمل",
+    "قيّم / غالي"
+   ],
+   "answer": 1,
+   "why": "profession = مهنة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"agreement\" mean?",
+   "options": [
+    "ينشئ / يبدأ عمل",
+    "اتفاق / اتفاقية",
+    "اقتصاد",
+    "إدارة"
+   ],
+   "answer": 1,
+   "why": "agreement = اتفاق / اتفاقية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pay back\" mean?",
+   "options": [
+    "مالي",
+    "اقتصادي",
+    "مهنة",
+    "يسدد"
+   ],
+   "answer": 3,
+   "why": "pay back = يسدد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hire\" mean?",
+   "options": [
+    "وكيل / مندوب",
+    "فقر",
+    "يوظف / يستأجر",
+    "إنفاق"
+   ],
+   "answer": 2,
+   "why": "hire = يوظف / يستأجر"
+  }
+ ]
+}

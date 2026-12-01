@@ -1,0 +1,551 @@
+{
+ "id": "en-b1-u10-l3",
+ "lang": "en",
+ "level": "B1",
+ "unit": 10,
+ "unit_title": "Work and money",
+ "order": 3,
+ "title": "Working life: present perfect continuous",
+ "goal": "Talk about duties, pressure and performance, and describe actions that started in the past and continue now.",
+ "explain_ar": "الدرس ده بيعلمك تتكلم عن الحياة الوظيفية: duty (واجب)، pressure (ضغط)، performance (أداء)، planning (تخطيط)، organized (منظم)، organizer (منظم - شخص)، assist (يساعد)، supporter (مؤيد)، require (يتطلب)، involved (منخرط)، tend (يميل)، private (خاص)، official (رسمي)، personally (شخصيًا)، highly (بدرجة عالية)، particularly (بشكل خاص)، take on (يوظف/يتحمل)، carry out (ينفذ)، get on with (يتوافق مع/يكمل)، sort out (يحل) — وقاعدة المضارع التام المستمر: have been doing.",
+ "vocab": [
+  {
+   "w": "take on",
+   "ipa": "/teɪk ɒn/",
+   "pron": "تيك أون",
+   "pos": "phrasal verb",
+   "ar": "يوظف / يتحمل",
+   "ex": "The company is taking on new workers.",
+   "ex_ar": "الشركة بتوظف عمال جداد.",
+   "use": "take on = يوظف حد أو يتحمل شغل زيادة.",
+   "ex2": "She took on too much work this month.",
+   "ex2_ar": "خدت شغل أكتر من طاقتها الشهر ده.",
+   "rel": "hire (يوظف) · accept (يقبل)",
+   "ant": "refuse (يرفض)"
+  },
+  {
+   "w": "carry out",
+   "ipa": "/ˈkæri aʊt/",
+   "pron": "كاري أوت",
+   "pos": "phrasal verb",
+   "ar": "ينفذ",
+   "ex": "We carry out a check every Friday.",
+   "ex_ar": "بننفذ مراجعة كل جمعة.",
+   "use": "carry out = ينفذ خطة أو مهمة.",
+   "ex2": "They carried out the plan successfully.",
+   "ex2_ar": "نفذوا الخطة بنجاح.",
+   "rel": "do (يعمل) · perform (ينفذ)"
+  },
+  {
+   "w": "get on with",
+   "ipa": "/ɡet ɒn wɪð/",
+   "pron": "جيت أون وِذ",
+   "pos": "phrasal verb",
+   "ar": "يتوافق مع / يكمل",
+   "ex": "I get on with my manager very well.",
+   "ex_ar": "أنا متوافق مع مديري جدًا.",
+   "use": "get on with somebody = يتوافق مع حد. get on with something = يكمل شغل.",
+   "ex2": "Stop talking and get on with the report.",
+   "ex2_ar": "بطل كلام وكمّل التقرير.",
+   "rel": "agree (يتفق) · continue (يكمل)",
+   "ant": "argue (يتخانق)"
+  },
+  {
+   "w": "sort out",
+   "ipa": "/sɔːrt aʊt/",
+   "pron": "سورت أوت",
+   "pos": "phrasal verb",
+   "ar": "يحل / يرتب",
+   "ex": "We must sort out the payment problem today.",
+   "ex_ar": "لازم نحل مشكلة الدفع النهاردة.",
+   "use": "sort out = يحل مشكلة أو يرتب حاجة.",
+   "ex2": "She sorted out the files before the meeting.",
+   "ex2_ar": "رتّبت الملفات قبل الاجتماع.",
+   "rel": "solve (يحل) · organize (ينظم)",
+   "ant": "mess up (يلخبط)"
+  },
+  {
+   "w": "duty",
+   "ipa": "/ˈdjuːti/",
+   "pron": "ديوتي",
+   "pos": "noun",
+   "ar": "واجب / مهمة",
+   "ex": "It is my duty to check the numbers every day.",
+   "ex_ar": "من واجبي أراجع الأرقام كل يوم.",
+   "use": "duty = واجب أو مهمة في الشغل. on duty = في الخدمة.",
+   "ex2": "The night duty starts at ten.",
+   "ex2_ar": "مهمة الليل بتبدأ الساعة عشرة.",
+   "rel": "task (مهمة) · responsibility (مسؤولية)"
+  },
+  {
+   "w": "pressure",
+   "ipa": "/ˈpreʃər/",
+   "pron": "پريشَر",
+   "pos": "noun",
+   "ar": "ضغط",
+   "ex": "He works under a lot of pressure.",
+   "ex_ar": "هو بيشتغل تحت ضغط كبير.",
+   "use": "pressure = ضغط نفسي أو جسدي. under pressure = تحت ضغط.",
+   "ex2": "The team finished the report under pressure.",
+   "ex2_ar": "الفريق خلص التقرير تحت ضغط.",
+   "rel": "stress (توتر) · force (قوة)",
+   "ant": "relief (راحة)"
+  },
+  {
+   "w": "performance",
+   "ipa": "/pəˈfɔːməns/",
+   "pron": "پَفورمَنس",
+   "pos": "noun",
+   "ar": "أداء",
+   "ex": "Her performance at work improved this year.",
+   "ex_ar": "أداءها في الشغل اتحسن السنة دي.",
+   "use": "performance = الأداء في شغل أو رياضة أو فن. perform = يؤدي.",
+   "ex2": "The manager checks our performance every month.",
+   "ex2_ar": "المدير بيراجع أداءنا كل شهر.",
+   "rel": "work (شغل) · results (نتايج)"
+  },
+  {
+   "w": "planning",
+   "ipa": "/ˈplænɪŋ/",
+   "pron": "پلانينج",
+   "pos": "noun",
+   "ar": "تخطيط",
+   "ex": "Good planning saves the company money.",
+   "ex_ar": "التخطيط الكويس بيوفر فلوس للشركة.",
+   "use": "planning = التخطيط. plan = خطة.",
+   "ex2": "Careful planning made the project easy.",
+   "ex2_ar": "التخطيط الدقيق خلى المشروع سهل.",
+   "rel": "organization (تنظيم) · preparation (تحضير)"
+  },
+  {
+   "w": "organized",
+   "ipa": "/ˈɔːɡənaɪzd/",
+   "pron": "أورجَنايزد",
+   "pos": "adjective",
+   "ar": "منظم",
+   "ex": "She is very organized and never late.",
+   "ex_ar": "هي منظمة جدًا ومابتتأخرش.",
+   "use": "organized = منظم. well organized = منظم كويس.",
+   "ex2": "The office is organized and clean.",
+   "ex2_ar": "المكتب منظم ونضيف.",
+   "rel": "tidy (منظم) · planned (مخطط)",
+   "ant": "messy (مبعثر)"
+  },
+  {
+   "w": "organizer",
+   "ipa": "/ˈɔːɡənaɪzər/",
+   "pron": "أورجَنايزَر",
+   "pos": "noun",
+   "ar": "منظّم",
+   "ex": "The organizer of the meeting called me.",
+   "ex_ar": "منظم الاجتماع كلمني.",
+   "use": "organizer = الشخص اللي بينظم. organize = ينظم.",
+   "ex2": "She is the organizer of the course.",
+   "ex2_ar": "هي منظمة الكورس.",
+   "rel": "planner (مخطط) · leader (قائد)"
+  },
+  {
+   "w": "assist",
+   "ipa": "/əˈsɪst/",
+   "pron": "أسِست",
+   "pos": "verb",
+   "ar": "يساعد",
+   "ex": "Two workers assist the manager with the payments.",
+   "ex_ar": "اتنين من العمال بيساعدوا المدير في الدفعات.",
+   "use": "assist = يساعد (رسمي). assistance = مساعدة.",
+   "ex2": "The app assists students with pronunciation.",
+   "ex2_ar": "التطبيق بيساعد الطلبة في النطق.",
+   "rel": "help (يساعد) · support (يدعم)"
+  },
+  {
+   "w": "supporter",
+   "ipa": "/səˈpɔːrtər/",
+   "pron": "سَپورتَر",
+   "pos": "noun",
+   "ar": "مؤيد / مشجع",
+   "ex": "He is a strong supporter of the new plan.",
+   "ex_ar": "هو مؤيد قوي للخطة الجديدة.",
+   "use": "supporter = مؤيد لفكرة أو مشجع لفريق.",
+   "ex2": "The project has many supporters.",
+   "ex2_ar": "المشروع عنده مؤيدين كتير.",
+   "rel": "fan (مشجع) · backer (داعم)",
+   "ant": "opponent (معارض)"
+  },
+  {
+   "w": "require",
+   "ipa": "/rɪˈkwaɪər/",
+   "pron": "ريكوايَر",
+   "pos": "verb",
+   "ar": "يتطلب",
+   "ex": "The job requires good English.",
+   "ex_ar": "الشغل بيتطلب إنجليزي كويس.",
+   "use": "require = يتطلب. requirement = متطلب.",
+   "ex2": "This form requires a signature.",
+   "ex2_ar": "الفورم ده بيتطلب توقيع.",
+   "rel": "need (يحتاج) · demand (يطلب)"
+  },
+  {
+   "w": "involved",
+   "ipa": "/ɪnˈvɒlvd/",
+   "pron": "إنڤولڤد",
+   "pos": "adjective",
+   "ar": "منخرط / متورط",
+   "ex": "She is involved in three projects.",
+   "ex_ar": "هي منخرطة في تلات مشاريع.",
+   "use": "involved in = منخرط في. get involved = يشارك.",
+   "ex2": "Everyone was involved in the planning.",
+   "ex2_ar": "الكل كان متورط في التخطيط.",
+   "rel": "part of (جزء من) · busy (مشغول)"
+  },
+  {
+   "w": "tend",
+   "ipa": "/tend/",
+   "pron": "تيند",
+   "pos": "verb",
+   "ar": "يميل إلى",
+   "ex": "People tend to spend more in winter.",
+   "ex_ar": "الناس بتميل تصرف أكتر في الشتا.",
+   "use": "tend to do = غالبًا بيعمل. tendency = ميل.",
+   "ex2": "He tends to arrive late on Mondays.",
+   "ex2_ar": "غالبًا بيوصل متأخر يوم الاتنين.",
+   "rel": "usually (عادة) · lean (يميل)"
+  },
+  {
+   "w": "private",
+   "ipa": "/ˈpraɪvət/",
+   "pron": "پرايفِت",
+   "pos": "adjective",
+   "ar": "خاص",
+   "ex": "It is a private company, not a government one.",
+   "ex_ar": "دي شركة خاصة، مش حكومية.",
+   "use": "private = خاص. عكسها public.",
+   "ex2": "We had a private meeting.",
+   "ex2_ar": "كان عندنا اجتماع خاص.",
+   "rel": "personal (شخصي) · own (خاص)",
+   "ant": "public (عام)"
+  },
+  {
+   "w": "official",
+   "ipa": "/əˈfɪʃl/",
+   "pron": "أفيشَل",
+   "pos": "adjective / noun",
+   "ar": "رسمي / مسؤول",
+   "ex": "The official price is lower than the market price.",
+   "ex_ar": "السعر الرسمي أقل من سعر السوق.",
+   "use": "official = رسمي. officially = رسميًا. official (اسم) = مسؤول.",
+   "ex2": "An official from the bank visited us.",
+   "ex2_ar": "مسؤول من البنك زارنا.",
+   "rel": "formal (رسمي) · public (عام)",
+   "ant": "unofficial (غير رسمي)"
+  },
+  {
+   "w": "personally",
+   "ipa": "/ˈpɜːsənəli/",
+   "pron": "پيرسَنَلي",
+   "pos": "adverb",
+   "ar": "شخصيًا",
+   "ex": "Personally, I think the price is fair.",
+   "ex_ar": "شخصيًا، أنا شايف السعر عادل.",
+   "use": "personally = شخصيًا أو بنفسي.",
+   "ex2": "She personally checked every payment.",
+   "ex2_ar": "هي بنفسها راجعت كل دفعة.",
+   "rel": "myself (بنفسي) · privately (بشكل خاص)"
+  },
+  {
+   "w": "highly",
+   "ipa": "/ˈhaɪli/",
+   "pron": "هايلي",
+   "pos": "adverb",
+   "ar": "بدرجة عالية",
+   "ex": "The manager speaks highly of your work.",
+   "ex_ar": "المدير بيتكلم عن شغلك بدرجة عالية من التقدير.",
+   "use": "highly = بدرجة عالية. highly paid = بيقبض كويس.",
+   "ex2": "This is a highly important agreement.",
+   "ex2_ar": "ده اتفاق مهم بدرجة عالية.",
+   "rel": "very (جدًا) · extremely (للغاية)",
+   "ant": "slightly (قليلًا)"
+  },
+  {
+   "w": "particularly",
+   "ipa": "/pəˈtɪkjələli/",
+   "pron": "پَتيكيولَلي",
+   "pos": "adverb",
+   "ar": "بشكل خاص",
+   "ex": "The planning is particularly important this month.",
+   "ex_ar": "التخطيط مهم بشكل خاص الشهر ده.",
+   "use": "particularly = بشكل خاص. particular = معين.",
+   "ex2": "I am particularly interested in this job.",
+   "ex2_ar": "أنا مهتم بالوظيفة دي بشكل خاص.",
+   "rel": "especially (خصوصًا) · mainly (أساسًا)"
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect continuous: have been doing",
+  "ar": "بنستخدم have/has been + فعل + ing للحاجة اللي بدأت في الماضي ولسه مستمرة أو لسه خلصت وأثرها باين: I have been working here for two years. / She has been waiting since nine. بنستخدم for + مدة و since + نقطة بداية. الفرق عن المضارع التام البسيط: I have written three reports (عدد خلص) / I have been writing reports all morning (نشاط مستمر).",
+  "examples": [
+   [
+    "I have been working in marketing for two years.",
+    "أنا بشتغل في التسويق من سنتين."
+   ],
+   [
+    "She has been waiting for the manager since nine.",
+    "هي مستنية المدير من الساعة تسعة."
+   ],
+   [
+    "They have been planning the project all week.",
+    "هما بيخططوا للمشروع الأسبوع كله."
+   ],
+   [
+    "How long have you been saving up for the laptop?",
+    "بتدخر للابتوب من قد إيه؟"
+   ],
+   [
+    "He has been carrying out the checks since Monday.",
+    "هو بينفذ المراجعات من يوم الاتنين."
+   ],
+   [
+    "The company has been taking on new workers lately.",
+    "الشركة بتوظف عمال جداد مؤخرًا."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I am working here for two years.",
+    "I have been working here for two years.",
+    "المدة المستمرة بـ have been + ing."
+   ],
+   [
+    "She has been wait since nine.",
+    "She has been waiting since nine.",
+    "بعد have been الفعل + ing."
+   ],
+   [
+    "I have been knowing him for years.",
+    "I have known him for years.",
+    "know مش بنستخدمه مع ing."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "You look tired. Have you been working late?",
+   "ar": "شكلك تعبان. بتشتغل لحد متأخر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I have been carrying out checks since Monday.",
+   "ar": "أيوه، بنفذ مراجعات من يوم الاتنين."
+  },
+  {
+   "spk": "A",
+   "text": "Is the pressure high?",
+   "ar": "الضغط عالي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Very. But I get on with the team, so it is easier.",
+   "ar": "جدًا. لكني متوافق مع الفريق، فالأمر أسهل."
+  },
+  {
+   "spk": "A",
+   "text": "What are your duties now?",
+   "ar": "واجباتك إيه دلوقتي؟"
+  },
+  {
+   "spk": "B",
+   "text": "I assist the manager with payments and sort out problems at the till.",
+   "ar": "بساعد المدير في الدفعات وبحل المشاكل عند الكاشير."
+  },
+  {
+   "spk": "A",
+   "text": "Personally, I think your performance is highly valued.",
+   "ar": "شخصيًا، أنا شايف أداءك متقدّر بدرجة عالية."
+  },
+  {
+   "spk": "B",
+   "text": "Thanks. The organizer said the same, particularly about the planning.",
+   "ar": "شكرًا. المنظم قال نفس الكلام، خصوصًا عن التخطيط."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ working in marketing for two years.",
+   "options": [
+    "have been",
+    "am",
+    "has been",
+    "was"
+   ],
+   "answer": 0,
+   "why": "have been + ing للمدة المستمرة."
+  },
+  {
+   "type": "mcq",
+   "q": "She has been ___ for the manager since nine.",
+   "options": [
+    "waiting",
+    "wait",
+    "waited",
+    "waits"
+   ],
+   "answer": 0,
+   "why": "بعد has been الفعل + ing."
+  },
+  {
+   "type": "mcq",
+   "q": "How long ___ you been saving up?",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "do"
+   ],
+   "answer": 0,
+   "why": "you → have."
+  },
+  {
+   "type": "mcq",
+   "q": "Which phrasal verb means \"to solve a problem\"?",
+   "options": [
+    "sort out",
+    "take on",
+    "carry out",
+    "get on with"
+   ],
+   "answer": 0,
+   "why": "sort out = يحل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"private\" mean?",
+   "options": [
+    "خاص",
+    "يتطلب",
+    "بشكل خاص",
+    "تخطيط"
+   ],
+   "answer": 0,
+   "why": "private = خاص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"organized\" mean?",
+   "options": [
+    "ينفذ",
+    "مؤيد / مشجع",
+    "ضغط",
+    "منظم"
+   ],
+   "answer": 3,
+   "why": "organized = منظم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"highly\" mean?",
+   "options": [
+    "بدرجة عالية",
+    "منخرط / متورط",
+    "شخصيًا",
+    "واجب / مهمة"
+   ],
+   "answer": 0,
+   "why": "highly = بدرجة عالية"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ out a check every Friday.",
+   "answers": [
+    "carry"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: carry"
+  },
+  {
+   "type": "fill",
+   "q": "I ___ on with my manager very well.",
+   "answers": [
+    "get"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: get"
+  },
+  {
+   "type": "fill",
+   "q": "We must ___ out the payment problem today.",
+   "answers": [
+    "sort"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: sort"
+  },
+  {
+   "type": "fill",
+   "q": "It is my ___ to check the numbers every day.",
+   "answers": [
+    "duty"
+   ],
+   "why": "الفعل/الكلمة المناسبة هنا: duty"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Which word means \"how well someone does their job\"?",
+   "options": [
+    "performance",
+    "pressure",
+    "duty",
+    "planning"
+   ],
+   "answer": 0,
+   "why": "performance = أداء."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"duty\" mean?",
+   "options": [
+    "خاص",
+    "يوظف / يتحمل",
+    "تخطيط",
+    "واجب / مهمة"
+   ],
+   "answer": 3,
+   "why": "duty = واجب / مهمة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"organizer\" mean?",
+   "options": [
+    "خاص",
+    "منظّم",
+    "ينفذ",
+    "يحل / يرتب"
+   ],
+   "answer": 1,
+   "why": "organizer = منظّم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"personally\" mean?",
+   "options": [
+    "شخصيًا",
+    "ينفذ",
+    "ضغط",
+    "واجب / مهمة"
+   ],
+   "answer": 0,
+   "why": "personally = شخصيًا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"particularly\" mean?",
+   "options": [
+    "بشكل خاص",
+    "تخطيط",
+    "أداء",
+    "يساعد"
+   ],
+   "answer": 0,
+   "why": "particularly = بشكل خاص"
+  }
+ ]
+}
