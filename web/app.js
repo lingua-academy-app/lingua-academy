@@ -189,6 +189,7 @@ async function pHome() {
   ${cards}
   <div class="card"><b>${t('daily')}</b><div class="bar" style="margin:8px 0"><i style="width:${goal}%"></i></div></div>
   <div class="card row"><div class="sp"><b>${s.dueWords}</b> ${t('due')}</div><a class="btn" href="#/review">${t('start')}</a></div>
+  <div class="card row"><div class="sp"><b>${TX(CUML('h'))}</b><div class="mut" style="font-size:.85rem">${TX(CUML('sub'))}</div></div><a class="btn" href="#/cum">${t('start')}</a></div>
   ${mistN ? `<div class="card row"><div class="sp"><b>${mistN}</b> ${TX({ ar: 'كلمة من غلطاتك للمراجعة', en: 'words from your mistakes', de: 'Wörter aus deinen Fehlern' })}</div><a class="btn" href="#/mistakes">${TX({ ar: 'راجع غلطاتي', en: 'Review my mistakes', de: 'Meine Fehler wiederholen' })}</a></div>` : ''}
   <div class="card row"><div class="sp"><b>${t('learning')}</b></div><div class="seg" style="min-width:200px">${LANGS.map(l => `<button data-l="${l}" class="${lang === l ? 'on' : ''}">${LANGN[l]}</button>`).join('')}</div></div>
   <div class="card row"><a class="btn sp" style="text-align:center;text-decoration:none" href="#/placement">${t('placement')}</a><a class="btn ghost sp" style="text-align:center;text-decoration:none;background:transparent;color:var(--pri);border:1.5px solid var(--pri)" href="#/plan">${t('plan')}</a></div><a class="btn" style="display:block;text-align:center;text-decoration:none" href="#/learn">${t('continue')}</a>`, 'home');
@@ -621,8 +622,98 @@ async function route() {
     if (a === 'forgot') return pForgot();
     if (!S.token) return location.hash.startsWith('#/privacy') ? pPrivacy() : pAuth();
     if (!S.user) await loadMe(); applyUi();
-    ({ '': pHome, placement: pPlacement, privacy: pPrivacy, plan: pPlan, chat: pChat, learn: pLearn, lesson: () => pLesson(b), words: pWords, review: () => pReview(false), mistakes: () => pReview(true), me: pMe, progress: () => pProgress(b), exam: () => pExam(b, c2), grammar: () => pGrammar(b), stories: () => pStories(b), play: pPlay, friends: pPlay, story: () => pStory(b), cert: () => pCerts(), upgrade: pUpgrade, admin: () => pAdmin(b), auth: pHome }[a || ''] || pHome)();
+    ({ '': pHome, placement: pPlacement, privacy: pPrivacy, plan: pPlan, chat: pChat, learn: pLearn, lesson: () => pLesson(b), words: pWords, review: () => pReview(false), mistakes: () => pReview(true), cum: () => (b === 'run' ? pCumRun(S.user.settings.learning) : pCumulative()), me: pMe, progress: () => pProgress(b), exam: () => pExam(b, c2), grammar: () => pGrammar(b), stories: () => pStories(b), play: pPlay, friends: pPlay, story: () => pStory(b), cert: () => pCerts(), upgrade: pUpgrade, admin: () => pAdmin(b), auth: pHome }[a || ''] || pHome)();
   } catch (e) { app.innerHTML = `<div class="card"><p class="err">${esc(e.message)}</p><button onclick="location.reload()">↻</button></div>`; }
+}
+// Cumulative review: words and questions from every lesson already finished, spaced so old material keeps coming back.
+// Review only. It never changes lesson progress, scores or unlock state.
+const CUML = k => ({
+  h: { ar: 'مراجعة شاملة', en: 'Cumulative review', de: 'Gesamtwiederholung' },
+  sub: { ar: 'كلمات وأسئلة من كل الدروس اللي خلصتها، بترجعلك على فترات عشان اللي اتعلمته من زمان ميتنسيش.', en: 'Words and questions from every lesson you have finished, brought back in spaced rounds so early material keeps coming back.', de: 'Wörter und Fragen aus allen abgeschlossenen Lektionen, in Abständen wiederholt.' },
+  lessons: { ar: 'درس مكتمل', en: 'lessons done' },
+  pool: { ar: 'عنصر متاح', en: 'items in pool' },
+  due: { ar: 'مستحق النهاردة', en: 'due now' },
+  start: { ar: 'ابدأ ١٢ عنصر', en: 'Start 12 items' },
+  none: { ar: 'لازم تخلّص درس واحد على الأقل الأول، وبعدها المراجعة الشاملة بتتبني لوحدها.', en: 'Finish at least one lesson first. Cumulative review builds itself from there.' },
+  show: { ar: 'شوف المعنى', en: 'Show the meaning' },
+  from: { ar: 'من درس', en: 'from' },
+  done: { ar: 'خلصت المراجعة', en: 'Review finished' },
+  again: { ar: 'جولة تانية', en: 'Another round' },
+  empty: { ar: 'مفيش عناصر مستحقة دلوقتي. ارجع بعد شوية أو خلّص درس جديد.', en: 'Nothing is due right now. Come back later or finish a new lesson.' }
+}[k]);
+async function pCumulative() {
+  loading(); const lang = S.user.settings.learning;
+  let st = { lessons: 0, pool: 0, dueNow: 0 };
+  try { st = await api('/review/cumulative/stats?lang=' + lang); } catch { }
+  shell(`<div class="card"><h2>${TX(CUML('h'))}</h2><p class="mut">${TX(CUML('sub'))}</p>
+  <div class="row" style="margin-top:10px"><div class="stat sp"><b>${st.lessons}</b> ${TX(CUML('lessons'))}</div><div class="stat sp"><b>${st.pool}</b> ${TX(CUML('pool'))}</div><div class="stat sp"><b>${st.dueNow}</b> ${TX(CUML('due'))}</div></div>
+  ${st.lessons ? `<a class="btn" style="display:block;text-align:center;text-decoration:none;margin-top:12px" href="#/cum/run">${TX(CUML('start'))}</a>` : `<p class="mut">${TX(CUML('none'))}</p>`}</div>`, 'words');
+}
+async function pCumRun(lang) {
+  loading();
+  let d; try { d = await api('/review/cumulative?lang=' + lang + '&n=12'); } catch (e) { toast(e.message); return pCumulative(); }
+  if (!d.items || !d.items.length) { shell(`<div class="card"><p>${TX(CUML('empty'))}</p><a class="btn" href="#/cum">${t('home')}</a></div>`, 'words'); return; }
+  const items = d.items; let i = 0, right = 0;
+  const head = () => `<div class="row" style="padding-top:12px"><a class="x" href="#/cum" aria-label="close">✕</a><div class="bar sp"><i style="width:${Math.round(i / items.length * 100)}%"></i></div></div>`;
+  const rate = async (ref, q) => { try { await api('/review/cumulative/answer', { method: 'POST', body: { lang, ref, quality: q } }); } catch { } };
+  const next = () => { i++; render(); window.scrollTo(0, 0); };
+  function render() {
+    if (i >= items.length) {
+      const sc = items.length ? Math.round(right / items.length * 100) : 0;
+      shell(head() + `<div class="card">${mascot('celebrate', pick(CHEER[S.ui === 'ar' ? 'ar' : 'en']))}<h2>${TX(CUML('done'))}: ${sc}%</h2><div class="bar"><i style="width:${sc}%"></i></div><p class="mut">${right}/${items.length}</p><div class="row"><a class="btn sp" style="text-align:center;text-decoration:none" href="#/cum/run">${TX(CUML('again'))}</a><a class="btn ghost sp" style="text-align:center;text-decoration:none" href="#/">${t('home')}</a></div></div>`, 'words');
+      return;
+    }
+    const it = items[i], tag = `<span class="chip">${TX(CUML('from'))} ${esc(it.title || it.lesson)}</span>`;
+    if (it.kind === 'vocab') {
+      const pic = picOf(lang, it.w);
+      app.innerHTML = head() + `<div class="card">${tag}${pic ? `<div class="vbig">${picImg(pic, 'bigimg')}</div>` : ''}<h3 class="ltr" style="direction:auto">${esc(it.w)}</h3>${it.pron ? `<p class="mut ltr">${esc(it.pron)}</p>` : ''}${playBtn(it.w, lang)}<div id="rev"></div></div>`;
+      const rev = $('#rev');
+      rev.innerHTML = `<button id="sh" style="width:100%;margin-top:10px">${TX(CUML('show'))}</button>`;
+      $('#sh').onclick = () => {
+        rev.innerHTML = `<div class="fb ok"><b>${esc(it.ar)}</b>${it.ex ? `<div class="ltr" style="margin-top:6px">${esc(it.ex)}</div>` : ''}${it.ex_ar ? `<div class="mut">${esc(it.ex_ar)}</div>` : ''}</div><div class="row" style="margin-top:8px"><button class="ghost sp" data-q="0">${t('again')}</button><button class="ghost sp" data-q="1">${t('hard')}</button></div><div class="row" style="margin-top:6px"><button class="sp" data-q="2">${t('good')}</button><button class="sp" data-q="3">${t('easy')}</button></div>`;
+        rev.querySelectorAll('[data-q]').forEach(b => b.onclick = async () => { const q = +b.dataset.q; rev.querySelectorAll('[data-q]').forEach(x => x.disabled = true); await rate(it.ref, q); if (q > 1) right++; next(); });
+      };
+      return;
+    }
+    const e = it.e, say = e.say ? e.say : (e.type === 'mcq' || e.type === 'tf') ? String(e.q || '') : (e.type === 'translate' && e.dir !== 'ar2t') ? String(e.prompt || '') : '';
+    let body = '';
+    if (e.type === 'mcq') body = `<h3 class="ltr" style="direction:auto">${esc(e.q)}</h3><div>${e.options.map((o, n) => `<button class="opt" data-o="${n}">${esc(o)}</button>`).join('')}</div>`;
+    else if (e.type === 'tf') body = `<h3>${esc(e.q)}</h3><button class="opt" data-o="1">✔ True / صح</button><button class="opt" data-o="0">✘ False / خطأ</button>`;
+    else if (e.type === 'fill') body = `<h3 class="ltr">${esc(e.q)}</h3><input id="in" class="ltr" autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button>`;
+    else if (e.type === 'translate') body = `<h3 style="direction:auto">${esc(e.prompt)}</h3><input id="in" ${e.dir === 'ar2t' ? 'class="ltr"' : ''} autocomplete="off" autocapitalize="off" placeholder="${t('type')}"><button id="ck" style="margin-top:10px">${t('check')}</button>`;
+    else body = `<h3>${t('ordHint')}</h3><p class="mut">${esc(e.hint || '')}</p><div class="words ltr" id="ans"></div><div class="words ltr" id="bank"></div><button id="ck">${t('check')}</button>`;
+    app.innerHTML = head() + `<div class="card">${tag}${say ? ' ' + sentBtn(say, lang) : ''}${body}<div id="fb"></div></div>`;
+    let done = false;
+    const grade = async (ok, ansText) => {
+      if (done) return; done = true; if (ok) right++;
+      await rate(it.ref, ok ? 2 : 0);
+      try { LinguaFX.play(ok ? 'ok' : 'bad'); } catch { }
+      $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'bad'}"><b>${ok ? t('correct') : t('wrong')}</b>${ok ? '' : `<div>${t('answer')}: <span class="ltr">${esc(ansText)}</span></div>`}<div>${esc(e.why || '')}</div></div><button id="nx2" style="margin-top:10px">${t('next')}</button>`;
+      $('#nx2').onclick = next; $('#nx2').focus();
+    };
+    if (e.type === 'mcq' || e.type === 'tf') {
+      app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+        if (done) return; const n = +b.dataset.o, correct = e.type === 'mcq' ? e.answer : (e.answer ? 1 : 0);
+        app.querySelectorAll('.opt').forEach(x => { if (+x.dataset.o === correct) x.classList.add('right'); });
+        if (n !== correct) b.classList.add('wrong');
+        grade(n === correct, e.type === 'mcq' ? e.options[e.answer] : (e.answer ? 'True' : 'False'));
+      });
+    } else if (e.type === 'fill' || e.type === 'translate') {
+      const go = () => { const v = norm($('#in').value); if (!v) return; const acc = (e.answers || []).map(norm); grade(acc.includes(v), (e.answers || [])[0]); $('#ck').disabled = true; };
+      $('#ck').onclick = go; $('#in').onkeydown = k => { if (k.key === 'Enter') go(); }; $('#in').focus();
+    } else {
+      const words = [...(e.words || [])].sort(() => Math.random() - .5); const order = [];
+      const paint = () => {
+        $('#ans').innerHTML = order.map(n => `<span class="wchip" data-c="${n}">${esc(words[n])}</span>`).join('');
+        $('#bank').innerHTML = words.map((w, n) => `<span class="wchip" data-w="${n}" style="${order.includes(n) ? 'opacity:.25;pointer-events:none' : ''}">${esc(w)}</span>`).join('');
+        app.querySelectorAll('[data-w]').forEach(x => x.onclick = () => { if (!done) { order.push(+x.dataset.w); paint(); } });
+        app.querySelectorAll('[data-c]').forEach(x => x.onclick = () => { if (!done) { order.splice(order.indexOf(+x.dataset.c), 1); paint(); } });
+      };
+      paint();
+      $('#ck').onclick = () => { if (!order.length) return; grade(norm(order.map(n => words[n]).join(' ')) === norm(e.answer), e.answer); $('#ck').disabled = true; };
+    }
+  }
+  render();
 }
 // ---- Back button on every screen, and sensible Android hardware back ----
 // In-app history index: 0 = first screen of this session. Back goes one step back, or Home when there is nothing behind.

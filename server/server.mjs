@@ -385,6 +385,96 @@ R('GET', '/api/tts', async (req, res, q) => {
   res.writeHead(200, { 'content-type': 'audio/mpeg', 'cache-control': 'private, max-age=86400', 'x-tts-provider': r.provider, 'content-length': buf.length }); res.end(buf);
 });
 R('GET', '/api/tts/status', async (req, res) => { authUser(req); json(res, 200, { provider: CFG.geminiKey ? 'gemini' : 'edge', model: CFG.geminiKey ? CFG.geminiModel : null, voices: CFG.voices, geminiKeyConfigured: !!CFG.geminiKey }); });
+// ---- cumulative review: material from every lesson already finished, brought back on a spaced schedule ----
+// Review only: it never touches progress, lesson scores, unlock state or the word review table.
+db.exec(`CREATE TABLE IF NOT EXISTS review_items(user_id INTEGER NOT NULL, lang TEXT NOT NULL, ref TEXT NOT NULL, kind TEXT NOT NULL, lesson_id TEXT NOT NULL, level TEXT, ord INTEGER, due INTEGER NOT NULL, ease REAL NOT NULL DEFAULT 2.5, interval_days INTEGER NOT NULL DEFAULT 0, reps INTEGER NOT NULL DEFAULT 0, lapses INTEGER NOT NULL DEFAULT 0, miss INTEGER NOT NULL DEFAULT 0, last_at INTEGER, PRIMARY KEY(user_id, lang, ref))`);
+const lessonCache = new Map();
+function lessonOf(id) {
+  if (lessonCache.has(id)) return lessonCache.get(id);
+  const r = db.prepare('SELECT data FROM lessons WHERE id=?').get(id);
+  const v = r ? JSON.parse(r.data) : null; lessonCache.set(id, v); return v;
+}
+const finishedLessons = (uid, lang) => db.prepare('SELECT l.id,l.level,l.ord FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=? AND l.lang=? ORDER BY l.ord').all(uid, lang);
+function syncReview(uid, lang) {
+  const ins = db.prepare('INSERT OR IGNORE INTO review_items(user_id,lang,ref,kind,lesson_id,level,ord,due) VALUES(?,?,?,?,?,?,?,?)');
+  const now = Date.now(); let added = 0;
+  for (const l of finishedLessons(uid, lang)) {
+    const L = lessonOf(l.id); if (!L) continue;
+    for (const v of (L.vocab || [])) added += ins.run(uid, lang, 'v:' + v.w, 'vocab', l.id, l.level, l.ord, now).changes;
+    (L.exercises || []).forEach((e, i) => { added += ins.run(uid, lang, 'e:' + l.id + ':' + i, 'ex', l.id, l.level, l.ord, now).changes; });
+    (L.quiz || []).forEach((e, i) => { added += ins.run(uid, lang, 'q:' + l.id + ':' + i, 'ex', l.id, l.level, l.ord, now).changes; });
+  }
+  return added;
+}
+function reviewPayload(row) {
+  const L = lessonOf(row.lesson_id); if (!L) return null;
+  if (row.kind === 'vocab') { const w = (L.vocab || []).find(x => 'v:' + x.w === row.ref); return w ? { kind: 'vocab', ref: row.ref, lesson: row.lesson_id, level: row.level, title: L.title, w: w.w, ar: w.ar, pron: w.pron, pos: w.pos, ex: w.ex, ex_ar: w.ex_ar } : null; }
+  const parts = row.ref.split(':'), idx = +parts[parts.length - 1], arr = row.ref.startsWith('q:') ? (L.quiz || []) : (L.exercises || []), e = arr[idx];
+  return e ? { kind: 'ex', ref: row.ref, lesson: row.lesson_id, level: row.level, title: L.title, e } : null;
+}
+const cumLang = (u, q) => { const lang = q.get('lang') || JSON.parse(u.settings).learning; if (!LANGS.includes(lang)) throw new HttpErr(400, 'bad lang'); return lang; };
+R('GET', '/api/review/cumulative/stats', async (req, res, q) => {
+  const u = authUser(req); const lang = cumLang(u, q);
+  syncReview(u.id, lang);
+  const fin = finishedLessons(u.id, lang), now = Date.now();
+  const pool = db.prepare('SELECT COUNT(*) c FROM review_items WHERE user_id=? AND lang=?').get(u.id, lang).c;
+  const dueNow = db.prepare('SELECT COUNT(*) c FROM review_items WHERE user_id=? AND lang=? AND due<=?').get(u.id, lang, now).c;
+  const byLevel = db.prepare('SELECT level, COUNT(*) c FROM review_items WHERE user_id=? AND lang=? GROUP BY level ORDER BY level').all(u.id, lang);
+  json(res, 200, { lang, lessons: fin.length, pool, dueNow, levels: byLevel, oldestLesson: fin[0] ? fin[0].id : null, newestLesson: fin.length ? fin[fin.length - 1].id : null });
+});
+R('GET', '/api/review/cumulative', async (req, res, q) => {
+  const u = authUser(req); const lang = cumLang(u, q);
+  const n = Math.max(5, Math.min(30, +q.get('n') || 12));
+  const added = syncReview(u.id, lang);
+  const all = db.prepare('SELECT * FROM review_items WHERE user_id=? AND lang=?').all(u.id, lang);
+  const now = Date.now(), fin = finishedLessons(u.id, lang);
+  const recentIds = new Set(fin.slice(-3).map(x => x.id));
+  // Ties are common (a whole lesson enters the pool at once), so break them with a stable per-item jitter instead of letting the table order decide.
+  const jitter = x => { let h = 7; for (const ch of x.ref) h = (h * 31 + ch.charCodeAt(0)) % 100003; return h; };
+  // Oldest material first: earlier lessons win ties, so lesson 1 keeps coming back after months, not just the newest lesson.
+  const byOldest = (a, b) => a.due - b.due || (a.ord || 0) - (b.ord || 0) || (a.last_at || 0) - (b.last_at || 0) || jitter(a) - jitter(b);
+  const pickFrom = (rows, k) => {
+    const out = [], seen = new Set();
+    const due = rows.filter(x => x.due <= now).sort(byOldest);
+    const weak = rows.filter(x => x.miss > 0).sort((a, b) => b.miss - a.miss || (a.last_at || 0) - (b.last_at || 0));
+    const recent = rows.filter(x => recentIds.has(x.lesson_id)).sort((a, b) => (a.last_at || 0) - (b.last_at || 0) || jitter(a) - jitter(b));
+    const take = (arr, m) => { let c = 0; for (const x of arr) { if (c >= m || out.length >= k) break; if (seen.has(x.ref)) continue; seen.add(x.ref); out.push(x); c++; } };
+    take(due, Math.round(k * 0.4)); take(weak, Math.round(k * 0.3)); take(recent, Math.round(k * 0.3));
+    if (out.length < k) take([...rows].sort(byOldest), k - out.length);
+    return out;
+  };
+  const vocabRows = all.filter(x => x.kind === 'vocab'), exRows = all.filter(x => x.kind !== 'vocab');
+  const vQuota = vocabRows.length && exRows.length ? Math.ceil(n / 2) : (vocabRows.length ? n : 0);
+  const chosen = [...pickFrom(vocabRows, vQuota), ...pickFrom(exRows, n - vQuota)];
+  if (chosen.length < n) { const have = new Set(chosen.map(x => x.ref)); for (const x of [...all].sort(byOldest)) { if (chosen.length >= n) break; if (!have.has(x.ref)) { have.add(x.ref); chosen.push(x); } } }
+  // Guarantee: when material from the earliest finished lesson is due, at least two of its items are in the session,
+  // so something from lesson 1 really does come back even when the learner is far ahead.
+  const oldestId = fin.length ? fin[0].id : null;
+  if (oldestId) {
+    const oldestDue = all.filter(x => x.lesson_id === oldestId && x.due <= now);
+    const have = chosen.filter(x => x.lesson_id === oldestId).length;
+    if (oldestDue.length && have < 2) {
+      const extra = oldestDue.filter(x => !chosen.some(c => c.ref === x.ref)).sort(byOldest).slice(0, Math.min(2 - have, oldestDue.length));
+      for (const x of extra) { if (chosen.length >= n) chosen.pop(); chosen.push(x); }
+    }
+  }
+  const dueNow = all.filter(x => x.due <= now).length;
+  const items = chosen.map(reviewPayload).filter(Boolean);
+  for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
+  json(res, 200, { lang, requested: n, count: items.length, added, pool: all.length, dueNow, weak: all.filter(x => x.miss > 0).length, lessons: fin.length, items });
+});
+R('POST', '/api/review/cumulative/answer', async (req, res) => {
+  const u = authUser(req); const b = await body(req); need(b, 'lang', 'ref', 'quality');
+  if (!LANGS.includes(b.lang)) throw new HttpErr(400, 'bad lang');
+  const c = db.prepare('SELECT * FROM review_items WHERE user_id=? AND lang=? AND ref=?').get(u.id, b.lang, String(b.ref));
+  if (!c) throw new HttpErr(404, 'No such review item');
+  const q = Math.max(0, Math.min(3, +b.quality | 0)), nx = sm2(c, q);
+  db.prepare('UPDATE review_items SET ease=?,interval_days=?,reps=?,lapses=?,due=?,last_at=?,miss=? WHERE user_id=? AND lang=? AND ref=?')
+    .run(nx.ease, nx.interval_days, nx.reps, nx.lapses, nx.due, Date.now(), q > 0 ? Math.max(0, c.miss - 1) : c.miss + 1, u.id, b.lang, String(b.ref));
+  db.prepare('INSERT INTO review_log(user_id,day,n) VALUES(?,?,1) ON CONFLICT(user_id,day) DO UPDATE SET n=n+1').run(u.id, dayStr());
+  if (q > 0) addXp(u.id, 1, 'review', b.lang); else db.prepare('INSERT INTO errors(user_id,lang,item,at) VALUES(?,?,?,?)').run(u.id, b.lang, 'cum:' + String(b.ref).slice(0, 120), Date.now());
+  json(res, 200, { ok: true, next_due: nx.due, interval_days: nx.interval_days, reps: nx.reps, miss: q > 0 ? Math.max(0, c.miss - 1) : c.miss + 1 });
+});
 // ---- admin ----
 const admin = req => { const u = authUser(req); if (u.role !== 'admin') throw new HttpErr(403, 'Admin only'); return u; };
 R('GET', '/api/admin/lessons', async (req, res) => { admin(req); json(res, 200, { lessons: db.prepare('SELECT id,lang,level,unit,ord,title,published,updated_at FROM lessons ORDER BY lang,level,unit,ord').all() }); });
@@ -587,7 +677,7 @@ R('POST', '/api/speak/check', async (req, res) => {
   if (limited('speak' + u.id, 20, 60e3)) throw new HttpErr(429, 'Slow down a little');
   const L = LNAME_EN[b.lang]; let heard;
   try {
-    heard = await geminiJSON(`You check a language learner's pronunciation. The Arabic-speaking learner was asked to say this ${L} sentence: "${target}". Listen to the audio and return JSON: {"transcript": exactly what was said, written in the same script as the target sentence when it is the same sentence, "" if nothing intelligible, never corrected towards the target; "match": integer 0-100, how closely what was said matches the target sentence (0 if silent or another language; do not score accent, only whether the right words were said clearly); "wrong_words": array of up to 4 words from the target that were missing, wrong or unclear; "tip_ar": one short, kind tip in Egyptian Arabic about the most important pronunciation problem you actually heard, "" if it was fine}. Never invent words that were not said.`, [{ role: 'user', parts: [{ inlineData: { mimeType: String(b.mime).split(';')[0], data } }, { text: 'Audio of the learner.' }] }]);
+    heard = await geminiJSON(`You check a language learner's pronunciation. The Arabic-speaking learner was asked to say this ${L} sentence: "${target}". Listen to the audio and return JSON: {"transcript": exactly what was said. If the learner said the target sentence, write it in the target script; if they said something else, write what they actually said in the language they spoke (Latin letters are fine if you are unsure), and use "" only when the audio has no intelligible speech at all; never correct towards the target; "match": integer 0-100, how closely what was said matches the target sentence (0 if silent or another language; do not score accent, only whether the right words were said clearly); "wrong_words": array of up to 4 words from the target that were missing, wrong or unclear; "tip_ar": one short, kind tip in Egyptian Arabic about the most important problem you actually heard (a different sentence counts as a problem, say what was different), "" if it was fine}. Never invent words that were not said.`, [{ role: 'user', parts: [{ inlineData: { mimeType: String(b.mime).split(';')[0], data } }, { text: 'Audio of the learner.' }] }]);
   } catch (e) { console.error('speak check error', e.message); throw new HttpErr(502, 'Could not check the recording right now. Try again or skip.'); }
   const transcript = String(heard?.transcript || '').trim().slice(0, 300);
   if (!transcript) return json(res, 200, { transcript: '', score: 0, pass: false, unclear: true, wrong_words: [], tip_ar: '', message: 'لم أسمع صوتًا واضحًا. قرّب الميكروفون وجرّب تاني.' });
@@ -685,7 +775,7 @@ export async function runNotifier(now = Date.now(), send = (sub, payload) => web
   return sent;
 }
 // Guest cleanup: anonymous guest accounts with no activity for 30+ days are deleted with all their data. Upgraded accounts are never touched (role changes on upgrade).
-const GUEST_TTL_MS = 30 * 86400e3, USER_TABLES = ['activity', 'attempts', 'challenge_claims', 'chat_messages', 'errors', 'exam_sessions', 'invite_codes', 'lesson_state', 'level_results', 'notif_log', 'placements', 'plans', 'progress', 'push_subs', 'reset_tokens', 'review_log', 'social_settings', 'story_progress', 'vocab', 'xp_log'];
+const GUEST_TTL_MS = 30 * 86400e3, USER_TABLES = ['activity','review_items', 'attempts', 'challenge_claims', 'chat_messages', 'errors', 'exam_sessions', 'invite_codes', 'lesson_state', 'level_results', 'notif_log', 'placements', 'plans', 'progress', 'push_subs', 'reset_tokens', 'review_log', 'social_settings', 'story_progress', 'vocab', 'xp_log'];
 function cleanupGuests(now = Date.now()) {
   const cut = now - GUEST_TTL_MS; const ids = db.prepare("SELECT id FROM users WHERE role='guest' AND created_at<?").all(cut).map(r => r.id); let removed = 0;
   for (const id of ids) {
