@@ -1,0 +1,466 @@
+{
+ "id": "en-a2-u8-l3",
+ "lang": "en",
+ "level": "A2",
+ "unit": 8,
+ "unit_title": "Work and Study",
+ "order": 3,
+ "title": "I worked there in 2024: present perfect and past simple",
+ "goal": "Choose between the present perfect and the past simple when you talk about work.",
+ "explain_ar": "الفرق بسيط بس مهم: لو قلت الوقت (in 2024, last year, two years ago, yesterday) بنستخدم الماضي البسيط: I worked in a bank in 2024. لو مش قلت الوقت وبنتكلم عن تجربة أو حاجة مستمرة لحد دلوقتي، بنستخدم present perfect: I have worked in two banks. و for / since مع present perfect: I have worked here for three years / since 2023. وكلمات الشغل: unemployed (عاطل)، freelance (مستقل)، self-employed (شغال لحسابه)، contract (عقد)، permanent (دائم)، temporary (مؤقت)، earn a living (يكسب عيشه)، job search (البحث عن شغل).",
+ "vocab": [
+  {
+   "w": "career change",
+   "ipa": "/kəˈrɪə tʃeɪndʒ/",
+   "ar": "تغيير المجال المهني",
+   "pron": "كَريَر تشينج",
+   "pos": "noun",
+   "ex": "A career change at forty is not easy.",
+   "ex_ar": "تغيير المجال في الأربعين مش سهل.",
+   "rel": "promotion (ترقية) · resign (يستقيل)",
+   "use": "make a career change."
+  },
+  {
+   "w": "get promoted",
+   "ipa": "/ɡet prəˈməʊtɪd/",
+   "ar": "يترقى",
+   "pron": "جيت پروموتِد",
+   "pos": "verb",
+   "ex": "She got promoted to team leader last month.",
+   "ex_ar": "اترقّت لقائدة فريق الشهر اللي فات.",
+   "rel": "promotion (ترقية) · resign (يستقيل)",
+   "use": "get promoted to + الوظيفة."
+  },
+  {
+   "w": "earn a living",
+   "ipa": "/ˌɜːn ə ˈlɪvɪŋ/",
+   "ar": "يكسب عيشه",
+   "pron": "إرن أ ليفينج",
+   "pos": "verb",
+   "ex": "He earns a living by fixing phones.",
+   "ex_ar": "بيكسب عيشه من تصليح الموبايلات.",
+   "rel": "salary (راتب) · unemployed (عاطل)",
+   "use": "earn a living as / by + حاجة."
+  },
+  {
+   "w": "unemployed",
+   "ipa": "/ˌʌnɪmˈplɔɪd/",
+   "ar": "عاطل عن العمل",
+   "pron": "أنإمپلويد",
+   "pos": "adjective",
+   "ex": "He has been unemployed since June.",
+   "ex_ar": "عاطل من يونيو.",
+   "rel": "employed (بيشتغل) · employer (صاحب العمل)",
+   "use": "be unemployed. الفعل employ."
+  },
+  {
+   "w": "job search",
+   "ipa": "/ˈdʒɒb sɜːtʃ/",
+   "ar": "البحث عن عمل",
+   "pron": "چوب سيرتش",
+   "pos": "noun",
+   "ex": "My job search took four months.",
+   "ex_ar": "بحثي عن شغل خد أربع شهور.",
+   "rel": "interview (مقابلة) · application (طلب)",
+   "use": "start / continue a job search."
+  },
+  {
+   "w": "freelance",
+   "ipa": "/ˈfriːlɑːns/",
+   "ar": "مستقل (شغل حر)",
+   "pron": "فري لانس",
+   "pos": "adjective / verb",
+   "ex": "She works freelance as a translator.",
+   "ex_ar": "بتشتغل مترجمة مستقلة.",
+   "rel": "self-employed (لحسابه) · employee (موظف)",
+   "use": "work freelance. freelance writer."
+  },
+  {
+   "w": "self-employed",
+   "ipa": "/ˌself ɪmˈplɔɪd/",
+   "ar": "شغال لحسابه",
+   "pron": "سيلف إمپلويد",
+   "pos": "adjective",
+   "ex": "My uncle is self-employed; he has a small shop.",
+   "ex_ar": "عمي شغال لحسابه؛ عنده محل صغير.",
+   "rel": "freelance (مستقل) · employee (موظف)",
+   "use": "be self-employed."
+  },
+  {
+   "w": "contract",
+   "ipa": "/ˈkɒntrækt/",
+   "ar": "عقد",
+   "pron": "كونتراكت",
+   "pos": "noun",
+   "ex": "I signed a one-year contract with the company.",
+   "ex_ar": "وقعت عقد سنة مع الشركة.",
+   "rel": "agreement (اتفاق) · salary (راتب)",
+   "use": "sign a contract. الجمع contracts."
+  },
+  {
+   "w": "permanent",
+   "ipa": "/ˈpɜːmənənt/",
+   "ar": "دائم",
+   "pron": "پِرمَنِنت",
+   "pos": "adjective",
+   "ex": "After the internship, they offered me a permanent job.",
+   "ex_ar": "بعد التدريب عرضوا عليّا شغل دائم.",
+   "rel": "temporary (مؤقت) · contract (عقد)",
+   "use": "a permanent job / contract."
+  },
+  {
+   "w": "temporary",
+   "ipa": "/ˈtemprəri/",
+   "ar": "مؤقت",
+   "pron": "تيمپرَري",
+   "pos": "adjective",
+   "ex": "It is a temporary job for three months.",
+   "ex_ar": "ده شغل مؤقت لمدة تلات شهور.",
+   "rel": "permanent (دائم) · forever (للأبد)",
+   "use": "a temporary job / worker."
+  },
+  {
+   "w": "job fair",
+   "ipa": "/ˈdʒɒb feə/",
+   "ar": "معرض توظيف",
+   "pron": "چوب فير",
+   "pos": "noun",
+   "ex": "I met three employers at the job fair.",
+   "ex_ar": "قابلت تلات أصحاب عمل في معرض التوظيف.",
+   "rel": "interview (مقابلة) · employer (صاحب عمل)",
+   "use": "at a job fair. الجمع job fairs."
+  },
+  {
+   "w": "professional",
+   "ipa": "/prəˈfeʃənl/",
+   "ar": "محترف / مهني",
+   "pron": "پروفيشنَل",
+   "pos": "adjective",
+   "ex": "His emails are always short and professional.",
+   "ex_ar": "إيميلاته دايماً قصيرة ومهنية.",
+   "rel": "polite (مؤدب) · rude (وقح)",
+   "use": "a professional attitude. والاسم professional = محترف."
+  },
+  {
+   "w": "experienced",
+   "ipa": "/ɪkˈspɪəriənst/",
+   "ar": "ذو خبرة",
+   "pron": "إكسپيريِنست",
+   "pos": "adjective",
+   "ex": "We need an experienced driver.",
+   "ex_ar": "محتاجين سواق عنده خبرة.",
+   "rel": "experience (خبرة) · trainee (متدرب)",
+   "use": "an experienced + اسم."
+  },
+  {
+   "w": "team leader",
+   "ipa": "/ˈtiːm ˌliːdə/",
+   "ar": "قائد فريق",
+   "pron": "تيم ليدَر",
+   "pos": "noun",
+   "ex": "The team leader checks the work every evening.",
+   "ex_ar": "قائد الفريق بيراجع الشغل كل مسا.",
+   "rel": "manager (مدير) · trainee (متدرب)",
+   "use": "الجمع team leaders."
+  },
+  {
+   "w": "work from home",
+   "ipa": "/ˌwɜːk frəm ˈhəʊm/",
+   "ar": "يشتغل من البيت",
+   "pron": "وورك فروم هوم",
+   "pos": "verb",
+   "ex": "I work from home on Wednesdays.",
+   "ex_ar": "بشتغل من البيت أيام الأربع.",
+   "rel": "office (مكتب) · commute (رواح وجية)",
+   "use": "work from home = WFH اختصاراً."
+  },
+  {
+   "w": "business trip",
+   "ipa": "/ˈbɪznəs trɪp/",
+   "ar": "رحلة عمل",
+   "pron": "بيزنس تريب",
+   "pos": "noun",
+   "ex": "He is on a business trip to Saudi Arabia.",
+   "ex_ar": "هو في رحلة عمل للسعودية.",
+   "rel": "holiday (أجازة) · meeting (اجتماع)",
+   "use": "on a business trip. الجمع business trips."
+  },
+  {
+   "w": "annual leave",
+   "ipa": "/ˌænjuəl ˈliːv/",
+   "ar": "أجازة سنوية",
+   "pron": "أنيوَل ليف",
+   "pos": "noun",
+   "ex": "I have ten days of annual leave left.",
+   "ex_ar": "باقيلي عشر أيام أجازة سنوية.",
+   "rel": "day off (يوم أجازة) · sick leave (أجازة مرضية)",
+   "use": "غير معدود. take annual leave."
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect vs past simple at work",
+  "ar": "لو ذكرت الوقت (in 2024، last year، two years ago، yesterday) → ماضي بسيط: I worked in a bank in 2024. لو بتتكلم عن تجربة من غير وقت، أو حاجة بدأت ولسه مستمرة → present perfect: I have worked in two banks. و for + مدة / since + نقطة بداية مع present perfect: I have worked here for three years. / since 2023. سؤال بمتى؟ → When did you start? (ماضي). سؤال بخبرة؟ → Have you ever worked abroad? (present perfect).",
+  "examples": [
+   [
+    "I worked in a bank in 2024.",
+    "اشتغلت في بنك سنة 2024."
+   ],
+   [
+    "I have worked in two banks.",
+    "اشتغلت في بنكين (تجربة)."
+   ],
+   [
+    "She has been a team leader for six months.",
+    "هي قائدة فريق من ست شهور."
+   ],
+   [
+    "He has been unemployed since June.",
+    "عاطل من يونيو."
+   ],
+   [
+    "When did you sign the contract?",
+    "وقعت العقد امتى؟"
+   ],
+   [
+    "Have you ever had a permanent contract?",
+    "خدت عقد دائم قبل كده؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "I have worked there in 2024.",
+    "I worked there in 2024.",
+    "مع وقت محدد بنستخدم الماضي البسيط."
+   ],
+   [
+    "She has signed the contract last week.",
+    "She signed the contract last week.",
+    "last week = ماضي بسيط."
+   ],
+   [
+    "When have you started the job?",
+    "When did you start the job?",
+    "مع When بنستخدم الماضي البسيط."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How long have you worked at the hotel?",
+   "ar": "بقالك قد إيه بتشتغل في الفندق؟"
+  },
+  {
+   "spk": "B",
+   "text": "For three years. I started in 2023.",
+   "ar": "تلات سنين. بدأت سنة 2023."
+  },
+  {
+   "spk": "A",
+   "text": "And before that?",
+   "ar": "وقبل كده؟"
+  },
+  {
+   "spk": "B",
+   "text": "I worked freelance as a guide for a year.",
+   "ar": "اشتغلت مرشد حر لمدة سنة."
+  },
+  {
+   "spk": "A",
+   "text": "Have you ever had a permanent contract?",
+   "ar": "خدت عقد دائم قبل كده؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, my contract is temporary until December.",
+   "ar": "لأ، عقدي مؤقت لحد ديسمبر."
+  },
+  {
+   "spk": "A",
+   "text": "When does it finish?",
+   "ar": "بيخلص امتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "On the twenty-first. Then I will start a new job search.",
+   "ar": "في الواحد والعشرين. وبعدها هبدأ أدور على شغل تاني."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ in a bank in 2024.",
+   "options": [
+    "have worked",
+    "worked",
+    "work",
+    "have work"
+   ],
+   "answer": 1,
+   "why": "مع سنة محددة بنستخدم الماضي البسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ a team leader for six months.",
+   "options": [
+    "is",
+    "has been",
+    "was",
+    "be"
+   ],
+   "answer": 1,
+   "why": "for + مدة مع present perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "When ___ you sign the contract?",
+   "options": [
+    "have",
+    "did",
+    "has",
+    "do"
+   ],
+   "answer": 1,
+   "why": "مع When بنستخدم did + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: self-employed",
+   "options": [
+    "شغال لحسابه",
+    "عاطل",
+    "موظف حكومة",
+    "متدرب"
+   ],
+   "answer": 0,
+   "why": "self-employed = شغال لحسابه."
+  },
+  {
+   "type": "tf",
+   "q": "We use the past simple with 'last year'.",
+   "answer": true,
+   "why": "last year وقت محدد → ماضي بسيط."
+  },
+  {
+   "type": "tf",
+   "q": "'Since' is followed by a period of time, like three years.",
+   "answer": false,
+   "why": "since + نقطة بداية (2023)، و for + مدة (three years)."
+  },
+  {
+   "type": "fill",
+   "q": "He has been ___ since June, so he is looking for work.",
+   "answers": [
+    "unemployed"
+   ],
+   "why": "unemployed = عاطل."
+  },
+  {
+   "type": "fill",
+   "q": "My contract is ___ until December, not permanent.",
+   "answers": [
+    "temporary"
+   ],
+   "why": "temporary = مؤقت."
+  },
+  {
+   "type": "order",
+   "words": [
+    "have",
+    "here",
+    "I",
+    "for",
+    "worked",
+    "years",
+    "three"
+   ],
+   "answer": "I have worked here for three years",
+   "why": "for + مدة مع present perfect."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اشتغلت في بنك سنة 2024.",
+   "answers": [
+    "I worked in a bank in 2024",
+    "I worked in a bank in 2024.",
+    "I worked in a bank in 2024"
+   ],
+   "why": "وقت محدد → ماضي بسيط."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "She has been unemployed since June.",
+   "answers": [
+    "عاطلة من يونيو",
+    "هي عاطلة من يونيو",
+    "عاطلة من يونيو."
+   ],
+   "why": "since + نقطة بداية."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "They ___ me a permanent contract last month.",
+   "options": [
+    "have offered",
+    "offered",
+    "offer",
+    "has offered"
+   ],
+   "answer": 1,
+   "why": "last month = ماضي بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "Which one means work you do for yourself?",
+   "options": [
+    "freelance",
+    "annual leave",
+    "job fair",
+    "contract"
+   ],
+   "answer": 0,
+   "why": "freelance = شغل حر."
+  },
+  {
+   "type": "mcq",
+   "q": "I have worked from home ___ 2022.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "in"
+   ],
+   "answer": 1,
+   "why": "since + سنة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "did",
+    "when",
+    "start",
+    "you",
+    "the",
+    "job"
+   ],
+   "answer": "when did you start the job",
+   "why": "When did + فاعل + فعل مجرد."
+  },
+  {
+   "type": "mcq",
+   "q": "He earns a ___ by driving a taxi.",
+   "options": [
+    "living",
+    "leave",
+    "contract",
+    "search"
+   ],
+   "answer": 0,
+   "why": "earn a living = يكسب عيشه."
+  }
+ ]
+}

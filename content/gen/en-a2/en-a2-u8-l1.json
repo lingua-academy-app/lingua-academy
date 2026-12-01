@@ -1,0 +1,466 @@
+{
+ "id": "en-a2-u8-l1",
+ "lang": "en",
+ "level": "A2",
+ "unit": 8,
+ "unit_title": "Work and Study",
+ "order": 1,
+ "title": "Have you ever worked abroad? Present perfect with ever and never",
+ "goal": "Ask and answer about life experience at work using have you ever and never.",
+ "explain_ar": "عشان تسأل حد عن تجربة في حياته (من غير ما تحدد امتى): Have you ever worked abroad? التركيب: have / has + التصريف التالت (worked, been, had). و he / she / it بتاخد has. الرد: Yes, I have / No, I haven't. و never = ولا مرة: I have never had a full-time job. مهم: بنستخدم ever في السؤال و never في النفي، ومبنحطش never مع didn't. وكلمات الشغل: qualifications (مؤهلات)، employer (صاحب العمل)، promotion (ترقية)، resign (يستقيل)، internship (تدريب)، teamwork (عمل جماعي)، responsibility (مسؤولية).",
+ "vocab": [
+  {
+   "w": "qualifications",
+   "ipa": "/ˌkwɒlɪfɪˈkeɪʃnz/",
+   "ar": "مؤهلات",
+   "pron": "كواليفيكيشنز",
+   "pos": "noun",
+   "ex": "She has good qualifications for this job.",
+   "ex_ar": "عندها مؤهلات كويسة للشغل ده.",
+   "rel": "experience (خبرة) · skill (مهارة)",
+   "use": "غالباً جمع. a qualification = شهادة أو مؤهل واحد."
+  },
+  {
+   "w": "employer",
+   "ipa": "/ɪmˈplɔɪə/",
+   "ar": "صاحب العمل",
+   "pron": "إمپلويَر",
+   "pos": "noun",
+   "ex": "My employer pays for the training course.",
+   "ex_ar": "صاحب العمل بيدفع تكلفة كورس التدريب.",
+   "rel": "employee (الموظف) · manager (المدير)",
+   "use": "الجمع employers. خد بالك: employee هو اللي بيشتغل."
+  },
+  {
+   "w": "promotion",
+   "ipa": "/prəˈməʊʃn/",
+   "ar": "ترقية",
+   "pron": "پروموشِن",
+   "pos": "noun",
+   "ex": "He got a promotion after two years.",
+   "ex_ar": "خد ترقية بعد سنتين.",
+   "rel": "get promoted (يترقى) · resign (يستقيل)",
+   "use": "get a promotion = يترقى."
+  },
+  {
+   "w": "resign",
+   "ipa": "/rɪˈzaɪn/",
+   "ar": "يستقيل",
+   "pron": "ريزاين",
+   "pos": "verb",
+   "ex": "She resigned because she found a better job.",
+   "ex_ar": "استقالت لأنها لقيت شغل أحسن.",
+   "rel": "quit (يسيب الشغل) · apply (يتقدم)",
+   "use": "resign from + الوظيفة."
+  },
+  {
+   "w": "retired",
+   "ipa": "/rɪˈtaɪəd/",
+   "ar": "متقاعد",
+   "pron": "ريتايرد",
+   "pos": "adjective",
+   "ex": "My father retired last year after thirty years.",
+   "ex_ar": "بابا اتقاعد السنة اللي فاتت بعد تلاتين سنة.",
+   "rel": "retire (يتقاعد) · working (بيشتغل)",
+   "use": "retired صفة. الفعل retire."
+  },
+  {
+   "w": "internship",
+   "ipa": "/ˈɪntɜːnʃɪp/",
+   "ar": "تدريب عملي في شركة",
+   "pron": "إنتِرنشيب",
+   "pos": "noun",
+   "ex": "I did a three-month internship in a bank.",
+   "ex_ar": "عملت تدريب تلات شهور في بنك.",
+   "rel": "trainee (متدرب) · job (شغل)",
+   "use": "الجمع internships. do an internship."
+  },
+  {
+   "w": "trainee",
+   "ipa": "/ˌtreɪˈniː/",
+   "ar": "متدرب",
+   "pron": "تريني",
+   "pos": "noun",
+   "ex": "As a trainee, he works with a team leader.",
+   "ex_ar": "كمتدرب، بيشتغل مع قائد فريق.",
+   "rel": "internship (تدريب) · manager (مدير)",
+   "use": "الجمع trainees."
+  },
+  {
+   "w": "teamwork",
+   "ipa": "/ˈtiːmwɜːk/",
+   "ar": "عمل جماعي",
+   "pron": "تيم وورك",
+   "pos": "noun",
+   "ex": "This job needs good teamwork.",
+   "ex_ar": "الشغل ده محتاج عمل جماعي كويس.",
+   "rel": "team (فريق) · alone (لوحده)",
+   "use": "غير معدود. team work كاسم مركب."
+  },
+  {
+   "w": "responsibility",
+   "ipa": "/rɪˌspɒnsəˈbɪləti/",
+   "ar": "مسؤولية",
+   "pron": "ريسبونسِبِلِتي",
+   "pos": "noun",
+   "ex": "Checking the money is his responsibility.",
+   "ex_ar": "مراجعة الفلوس مسؤوليته.",
+   "rel": "duty (واجب) · care (اهتمام)",
+   "use": "الجمع responsibilities. take responsibility for."
+  },
+  {
+   "w": "job offer",
+   "ipa": "/ˈdʒɒb ˌɒfə/",
+   "ar": "عرض عمل",
+   "pron": "چوب أوفَر",
+   "pos": "noun",
+   "ex": "She got a job offer from a company in Dubai.",
+   "ex_ar": "جاتلها عرض عمل من شركة في دبي.",
+   "rel": "interview (مقابلة) · contract (عقد)",
+   "use": "get / accept / turn down a job offer."
+  },
+  {
+   "w": "manage",
+   "ipa": "/ˈmænɪdʒ/",
+   "ar": "يدير",
+   "pron": "مانِج",
+   "pos": "verb",
+   "ex": "She manages a team of ten people.",
+   "ex_ar": "بتدير فريق من عشر أشخاص.",
+   "rel": "manager (مدير) · lead (يقود)",
+   "use": "manage + فريق أو شركة. manage to = يقدر يعمل."
+  },
+  {
+   "w": "deal with",
+   "ipa": "/ˈdiːl wɪð/",
+   "ar": "يتعامل مع",
+   "pron": "ديل ويث",
+   "pos": "verb",
+   "ex": "I deal with customers every day.",
+   "ex_ar": "بتعامل مع العملاء كل يوم.",
+   "rel": "handle (يتعامل مع) · ignore (يتجاهل)",
+   "use": "deal with + مشكلة أو شخص. الماضي dealt."
+  },
+  {
+   "w": "customer service",
+   "ipa": "/ˌkʌstəmə ˈsɜːvɪs/",
+   "ar": "خدمة العملاء",
+   "pron": "كاستَمَر سيرڤِس",
+   "pos": "noun",
+   "ex": "He works in customer service and answers calls.",
+   "ex_ar": "بيشتغل في خدمة العملاء وبيرد على المكالمات.",
+   "rel": "customer (عميل) · support (دعم)",
+   "use": "غير معدود. customer service team."
+  },
+  {
+   "w": "reference",
+   "ipa": "/ˈrefrəns/",
+   "ar": "تزكية / مرجع",
+   "pron": "ريفِرِنس",
+   "pos": "noun",
+   "ex": "My old manager gave me a good reference.",
+   "ex_ar": "مديري القديم أداني تزكية كويسة.",
+   "rel": "cover letter (خطاب تقديم) · cv (السيرة)",
+   "use": "a reference from + الشخص."
+  },
+  {
+   "w": "cover letter",
+   "ipa": "/ˈkʌvə ˌletə/",
+   "ar": "خطاب تقديم",
+   "pron": "كاڤَر ليتَر",
+   "pos": "noun",
+   "ex": "Write a short cover letter with your CV.",
+   "ex_ar": "اكتب خطاب تقديم قصير مع سيرتك الذاتية.",
+   "rel": "cv (السيرة الذاتية) · application (طلب)",
+   "use": "الجمع cover letters."
+  },
+  {
+   "w": "office",
+   "ipa": "/ˈɒfɪs/",
+   "ar": "مكتب",
+   "pron": "أوفِس",
+   "pos": "noun",
+   "ex": "I share an office with two colleagues.",
+   "ex_ar": "بشارك مكتب مع زميلين.",
+   "rel": "workplace (مكان العمل) · home (البيت)",
+   "use": "in the office / at the office."
+  },
+  {
+   "w": "workplace",
+   "ipa": "/ˈwɜːkpleɪs/",
+   "ar": "مكان العمل",
+   "pron": "وورك پليس",
+   "pos": "noun",
+   "ex": "Our workplace is friendly and quiet.",
+   "ex_ar": "مكان شغلنا ودود وهادي.",
+   "rel": "office (مكتب) · staff (الموظفين)",
+   "use": "الجمع workplaces."
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect with ever and never",
+  "ar": "بنستخدم present perfect عشان نتكلم عن تجربة في الحياة من غير ما نقول امتى: have / has + التصريف التالت. السؤال: Have you ever worked in a hotel? الرد: Yes, I have. / No, I haven't. I have never worked in a hotel. ever = في أي وقت (في السؤال)، never = ولا مرة (في الإثبات المنفي). he / she / it بتاخد has: Has she ever had an internship? التصريف التالت: work → worked، be → been، have → had، do → done، go → been. ومهم: never بتيجي بدل not: I haven't never worked (غلط).",
+  "examples": [
+   [
+    "Have you ever had a full-time job?",
+    "اشتغلت شغل كامل قبل كده؟"
+   ],
+   [
+    "I have never worked in an office.",
+    "عمري ما اشتغلت في مكتب."
+   ],
+   [
+    "Has he ever done an internship?",
+    "عمل تدريب عملي قبل كده؟"
+   ],
+   [
+    "She has been a trainee for six months.",
+    "هي متدربة من ست شهور."
+   ],
+   [
+    "We have never had a female manager.",
+    "عمري ما اشتغلنا مع مديرة."
+   ],
+   [
+    "Have you ever written a cover letter?",
+    "كتبت خطاب تقديم قبل كده؟"
+   ]
+  ],
+  "mistakes": [
+   [
+    "Did you ever worked abroad?",
+    "Have you ever worked abroad?",
+    "السؤال بـ ever بيكون present perfect: have + تصريف تالت."
+   ],
+   [
+    "I haven't never had a promotion.",
+    "I have never had a promotion.",
+    "never بتيجي بدل not، مش معاها."
+   ],
+   [
+    "She have ever worked in a bank.",
+    "She has ever worked in a bank.",
+    "she بتاخد has."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you ever worked in a big company?",
+   "ar": "اشتغلت في شركة كبيرة قبل كده؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I have. I worked in a bank for two years.",
+   "ar": "أيوه. اشتغلت في بنك سنتين."
+  },
+  {
+   "spk": "A",
+   "text": "What did you do there?",
+   "ar": "كنت بتعمل إيه هناك؟"
+  },
+  {
+   "spk": "B",
+   "text": "I dealt with customers and checked the accounts.",
+   "ar": "كنت بتعامل مع العملاء وبأراجع الحسابات."
+  },
+  {
+   "spk": "A",
+   "text": "Have you ever managed a team?",
+   "ar": "درت فريق قبل كده؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, I haven't. But I have had a lot of responsibility.",
+   "ar": "لأ، ولا مرة. بس كانت عليّا مسؤولية كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "That is good for the interview.",
+   "ar": "ده كويس للمقابلة."
+  },
+  {
+   "spk": "B",
+   "text": "I hope so. I have never had an interview in English.",
+   "ar": "أتمنى. عمري ما عملت مقابلة بالإنجليزي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ you ever worked with children?",
+   "options": [
+    "Have",
+    "Has",
+    "Did",
+    "Are"
+   ],
+   "answer": 0,
+   "why": "you + have في present perfect."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ never had a promotion.",
+   "options": [
+    "have",
+    "has",
+    "is",
+    "did"
+   ],
+   "answer": 1,
+   "why": "she + has."
+  },
+  {
+   "type": "mcq",
+   "q": "I have never ___ in an office.",
+   "options": [
+    "work",
+    "worked",
+    "working",
+    "works"
+   ],
+   "answer": 1,
+   "why": "بعد have بنحط التصريف التالت: worked."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: a promotion",
+   "options": [
+    "ترقية",
+    "استقالة",
+    "مقابلة",
+    "عقد"
+   ],
+   "answer": 0,
+   "why": "promotion = ترقية."
+  },
+  {
+   "type": "tf",
+   "q": "'Ever' is common in questions about experience.",
+   "answer": true,
+   "why": "ever = في أي وقت، وبتيجي في السؤال."
+  },
+  {
+   "type": "tf",
+   "q": "We say 'I haven't never worked there'.",
+   "answer": false,
+   "why": "never بتيجي بدل not."
+  },
+  {
+   "type": "fill",
+   "q": "My ___ gave me a good reference when I left.",
+   "answers": [
+    "employer",
+    "manager",
+    "boss"
+   ],
+   "why": "صاحب العمل أو المدير هو اللي بيدي التزكية."
+  },
+  {
+   "type": "fill",
+   "q": "He did a three-month ___ in a hotel.",
+   "answers": [
+    "internship"
+   ],
+   "why": "internship = تدريب عملي."
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "have",
+    "ever",
+    "abroad",
+    "worked"
+   ],
+   "answer": "have you ever worked abroad",
+   "why": "السؤال: have + الفاعل + ever + تصريف تالت."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عمري ما اشتغلت في مكتب.",
+   "answers": [
+    "I have never worked in an office",
+    "I have never worked in an office.",
+    "I've never worked in an office"
+   ],
+   "why": "never + التصريف التالت."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Has she ever had a full-time job?",
+   "answers": [
+    "اشتغلت شغل كامل قبل كده",
+    "اشتغلت شغل كامل قبل كده؟",
+    "هل اشتغلت شغل كامل قبل كده؟"
+   ],
+   "why": "Has she ever = سؤال عن تجربة."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "___ he ever written a cover letter?",
+   "options": [
+    "Have",
+    "Has",
+    "Did",
+    "Is"
+   ],
+   "answer": 1,
+   "why": "he + has."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means the person who pays you?",
+   "options": [
+    "employer",
+    "employee",
+    "trainee",
+    "customer"
+   ],
+   "answer": 0,
+   "why": "employer = صاحب العمل."
+  },
+  {
+   "type": "mcq",
+   "q": "I have ___ dealt with customers; I prefer an office job.",
+   "options": [
+    "ever",
+    "never",
+    "yet",
+    "already"
+   ],
+   "answer": 1,
+   "why": "never = ولا مرة."
+  },
+  {
+   "type": "order",
+   "words": [
+    "have",
+    "I",
+    "a",
+    "never",
+    "had",
+    "promotion"
+   ],
+   "answer": "I have never had a promotion",
+   "why": "never بعد have."
+  },
+  {
+   "type": "mcq",
+   "q": "Good ___ means people work well together.",
+   "options": [
+    "teamwork",
+    "office",
+    "reference",
+    "contract"
+   ],
+   "answer": 0,
+   "why": "teamwork = عمل جماعي."
+  }
+ ]
+}

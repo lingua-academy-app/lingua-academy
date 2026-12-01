@@ -1,0 +1,464 @@
+{
+ "id": "en-a2-u8-l2",
+ "lang": "en",
+ "level": "A2",
+ "unit": 8,
+ "unit_title": "Work and Study",
+ "order": 2,
+ "title": "I've just handed it in: present perfect with just, already and yet",
+ "goal": "Talk about study tasks you have just finished, already done or not done yet.",
+ "explain_ar": "في الجامعة بنقول إيه اللي خلص وإيه اللي لسه: have / has + التصريف التالت + just / already / yet. just = لسه حالاً (I have just handed in my essay). already = خلاص عملتها (She has already finished the assignment). yet = لسه، وبتيجي في النفي والسؤال في الآخر (I haven't finished it yet. / Have you done it yet?). وكلمات الدراسة: lecture (محاضرة)، assignment (واجب/تكليف)، tutor (مدرس مساعد)، scholarship (منحة)، semester (فصل دراسي)، essay (مقال)، grade (درجة)، attendance (حضور)، hand in (يسلم)، concentrate (يركز)، campus (الحرم الجامعي).",
+ "vocab": [
+  {
+   "w": "lecture",
+   "ipa": "/ˈlektʃə/",
+   "ar": "محاضرة",
+   "pron": "ليكتشَر",
+   "pos": "noun",
+   "ex": "The lecture starts at nine in the main hall.",
+   "ex_ar": "المحاضرة بتبدأ تسعة في القاعة الكبيرة.",
+   "rel": "class (درس) · seminar (حلقة نقاش)",
+   "use": "الجمع lectures. attend a lecture."
+  },
+  {
+   "w": "assignment",
+   "ipa": "/əˈsaɪnmənt/",
+   "ar": "واجب / تكليف دراسي",
+   "pron": "أساينمِنت",
+   "pos": "noun",
+   "ex": "I have to hand in the assignment on Friday.",
+   "ex_ar": "لازم أسلم التكليف يوم الجمعة.",
+   "rel": "homework (واجب بيتي) · project (مشروع)",
+   "use": "الجمع assignments. do / hand in an assignment."
+  },
+  {
+   "w": "tutor",
+   "ipa": "/ˈtjuːtə/",
+   "ar": "مدرس مساعد / مدرس خصوصي",
+   "pron": "تيوتَر",
+   "pos": "noun",
+   "ex": "My tutor helped me plan the essay.",
+   "ex_ar": "المدرس المساعد ساعدني أخطط المقال.",
+   "rel": "teacher (مدرس) · student (طالب)",
+   "use": "الجمع tutors. personal tutor في الجامعات."
+  },
+  {
+   "w": "scholarship",
+   "ipa": "/ˈskɒləʃɪp/",
+   "ar": "منحة دراسية",
+   "pron": "سكولَرشيب",
+   "pos": "noun",
+   "ex": "She won a scholarship to study in Turkey.",
+   "ex_ar": "خدت منحة دراسية تدرس في تركيا.",
+   "rel": "fee (رسوم) · loan (قرض)",
+   "use": "win / get a scholarship. الجمع scholarships."
+  },
+  {
+   "w": "semester",
+   "ipa": "/sɪˈmestə/",
+   "ar": "فصل دراسي",
+   "pron": "سيمستَر",
+   "pos": "noun",
+   "ex": "The second semester begins in February.",
+   "ex_ar": "الفصل الدراسي التاني يبدأ في فبراير.",
+   "rel": "term (فصل) · year (سنة)",
+   "use": "الجمع semesters. in the first semester."
+  },
+  {
+   "w": "research",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "ar": "بحث",
+   "pron": "ريسيرتش",
+   "pos": "noun",
+   "ex": "He is doing research on old Cairo.",
+   "ex_ar": "بيعمل بحث عن القاهرة القديمة.",
+   "rel": "study (دراسة) · essay (مقال)",
+   "use": "غير معدود. do research on + موضوع."
+  },
+  {
+   "w": "essay",
+   "ipa": "/ˈeseɪ/",
+   "ar": "مقال",
+   "pron": "إيسَي",
+   "pos": "noun",
+   "ex": "I have just finished my essay about pollution.",
+   "ex_ar": "لسه مخلص مقالي عن التلوث.",
+   "rel": "assignment (تكليف) · report (تقرير)",
+   "use": "الجمع essays. write an essay on + موضوع."
+  },
+  {
+   "w": "grade",
+   "ipa": "/ɡreɪd/",
+   "ar": "درجة / تقدير",
+   "pron": "جريد",
+   "pos": "noun",
+   "ex": "She got a good grade in the test.",
+   "ex_ar": "خدت درجة كويسة في الاختبار.",
+   "rel": "mark (درجة) · score (نتيجة)",
+   "use": "get a grade. الجمع grades."
+  },
+  {
+   "w": "certificate",
+   "ipa": "/səˈtɪfɪkət/",
+   "ar": "شهادة",
+   "pron": "سِرتيفيكِت",
+   "pos": "noun",
+   "ex": "You get a certificate when you finish the course.",
+   "ex_ar": "بتاخد شهادة لما تخلص الكورس.",
+   "rel": "degree (شهادة جامعية) · diploma (دبلوم)",
+   "use": "الجمع certificates."
+  },
+  {
+   "w": "attendance",
+   "ipa": "/əˈtendəns/",
+   "ar": "حضور",
+   "pron": "أتِندِنس",
+   "pos": "noun",
+   "ex": "Attendance is important in this course.",
+   "ex_ar": "الحضور مهم في الكورس ده.",
+   "rel": "absent (غايب) · present (موجود)",
+   "use": "غير معدود. full attendance = حضور كامل."
+  },
+  {
+   "w": "hand in",
+   "ipa": "/ˌhænd ˈɪn/",
+   "ar": "يسلم (شغل للمدرس)",
+   "pron": "هاند إن",
+   "pos": "verb",
+   "ex": "Please hand in your homework on Monday.",
+   "ex_ar": "سلّم واجبك يوم الاتنين.",
+   "rel": "give back (يرجع) · submit (يقدم)",
+   "use": "hand in + الورقة أو التكليف."
+  },
+  {
+   "w": "concentrate",
+   "ipa": "/ˈkɒnsntreɪt/",
+   "ar": "يركز",
+   "pron": "كونسِنتريت",
+   "pos": "verb",
+   "ex": "I can't concentrate with the TV on.",
+   "ex_ar": "مش قادر أركز والتلفزيون شغال.",
+   "rel": "focus (يركز) · distract (يشوش)",
+   "use": "concentrate on + الحاجة."
+  },
+  {
+   "w": "focus on",
+   "ipa": "/ˈfəʊkəs ɒn/",
+   "ar": "يركز على",
+   "pron": "فوكَس أون",
+   "pos": "verb",
+   "ex": "This semester I want to focus on speaking.",
+   "ex_ar": "الفصل ده عايز أركز على الكلام.",
+   "rel": "concentrate on (مرادف) · ignore (يتجاهل)",
+   "use": "focus on + الحاجة. الماضي focused."
+  },
+  {
+   "w": "textbook",
+   "ipa": "/ˈtekstbʊk/",
+   "ar": "كتاب دراسي",
+   "pron": "تيكست بوك",
+   "pos": "noun",
+   "ex": "The exercises are in the textbook, page forty.",
+   "ex_ar": "التمارين في الكتاب صفحة أربعين.",
+   "rel": "notebook (كشكول) · dictionary (قاموس)",
+   "use": "الجمع textbooks."
+  },
+  {
+   "w": "summary",
+   "ipa": "/ˈsʌməri/",
+   "ar": "ملخص",
+   "pron": "سامَري",
+   "pos": "noun",
+   "ex": "Write a short summary of the article.",
+   "ex_ar": "اكتب ملخص قصير للمقال.",
+   "rel": "notes (ملاحظات) · details (تفاصيل)",
+   "use": "الجمع summaries. a summary of + حاجة."
+  },
+  {
+   "w": "campus",
+   "ipa": "/ˈkæmpəs/",
+   "ar": "الحرم الجامعي",
+   "pron": "كامپَس",
+   "pos": "noun",
+   "ex": "There is a library on campus.",
+   "ex_ar": "في مكتبة جوة الحرم الجامعي.",
+   "rel": "university (جامعة) · building (مبنى)",
+   "use": "on campus = جوة الحرم."
+  },
+  {
+   "w": "assessment",
+   "ipa": "/əˈsesmənt/",
+   "ar": "تقييم",
+   "pron": "أسِسمِنت",
+   "pos": "noun",
+   "ex": "The assessment has three parts: speaking, writing and a test.",
+   "ex_ar": "التقييم فيه تلات أجزاء: كلام وكتابة واختبار.",
+   "rel": "exam (اختبار) · grade (درجة)",
+   "use": "الجمع assessments."
+  }
+ ],
+ "grammar": {
+  "title": "Present perfect with just, already and yet",
+  "ar": "have / has + التصريف التالت + just / already / yet. just = لسه حالاً، قبل شوية: I have just handed in my essay. already = خلاص، قبل المتوقع: She has already finished the assignment. yet = لسه، في النفي والسؤال وبتحط في آخر الجملة: I haven't finished it yet. / Have you done it yet? ملاحظة: just و already بينهم وبين الفعل (بعد have)، لكن yet بتيجي في الآخر. ومبنستخدمش الماضي البسيط مع just في البريطاني: I just finished = أمريكي، I have just finished = بريطاني.",
+  "examples": [
+   [
+    "I have just handed in my essay.",
+    "لسه مسلم مقالي حالاً."
+   ],
+   [
+    "She has already finished the assignment.",
+    "هي خلصت التكليف خلاص."
+   ],
+   [
+    "I haven't started the research yet.",
+    "لسه مبدأتش البحث."
+   ],
+   [
+    "Have you done the assessment yet?",
+    "عملت التقييم ولا لسه؟"
+   ],
+   [
+    "We have already had two lectures this week.",
+    "خدنا محاضرتين الأسبوع ده خلاص."
+   ],
+   [
+    "He has just got his grade for the essay.",
+    "لسه جايب درجته في المقال."
+   ]
+  ],
+  "mistakes": [
+   [
+    "I have finished already it.",
+    "I have already finished it.",
+    "already بتجي بعد have وقبل الفعل."
+   ],
+   [
+    "I haven't finished it already.",
+    "I haven't finished it yet.",
+    "في النفي بنستخدم yet مش already."
+   ],
+   [
+    "She has just hand in her essay.",
+    "She has just handed in her essay.",
+    "بعد have بنحط التصريف التالت: handed."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you handed in the assignment yet?",
+   "ar": "سلمت التكليف ولا لسه؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I have just handed it in online.",
+   "ar": "أيوه، لسه مسلمه أونلاين حالاً."
+  },
+  {
+   "spk": "A",
+   "text": "Great. I haven't started mine yet.",
+   "ar": "عظيم. أنا لسه مبدأتش."
+  },
+  {
+   "spk": "B",
+   "text": "The tutor said it must be about the lecture on research.",
+   "ar": "المدرس المساعد قال لازم يكون عن محاضرة البحث."
+  },
+  {
+   "spk": "A",
+   "text": "I have already read the textbook chapter.",
+   "ar": "أنا خلاص قريت فصل الكتاب."
+  },
+  {
+   "spk": "B",
+   "text": "Then write a summary of it tonight.",
+   "ar": "يبقى اكتب ملخص ليه النهاردة بالليل."
+  },
+  {
+   "spk": "A",
+   "text": "I will. And I have already booked a study room on campus.",
+   "ar": "هعمل. وكمان خلاص حجزت أوضة مذاكرة في الحرم."
+  },
+  {
+   "spk": "B",
+   "text": "Good. The assessment is next week, so don't leave it late.",
+   "ar": "تمام. التقييم الأسبوع الجاي، فمتأجلهوش."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I have ___ finished the essay; I can relax now.",
+   "options": [
+    "yet",
+    "already",
+    "ever",
+    "never"
+   ],
+   "answer": 1,
+   "why": "already = خلاص."
+  },
+  {
+   "type": "mcq",
+   "q": "She hasn't handed in the assignment ___.",
+   "options": [
+    "already",
+    "just",
+    "yet",
+    "ever"
+   ],
+   "answer": 2,
+   "why": "في النفي بنستخدم yet في الآخر."
+  },
+  {
+   "type": "mcq",
+   "q": "We have ___ started the lecture; it is only nine.",
+   "options": [
+    "just",
+    "yet",
+    "never",
+    "ever"
+   ],
+   "answer": 0,
+   "why": "just = لسه حالاً."
+  },
+  {
+   "type": "mcq",
+   "q": "ما معنى: a scholarship",
+   "options": [
+    "منحة دراسية",
+    "رسوم دراسية",
+    "فصل دراسي",
+    "محاضرة"
+   ],
+   "answer": 0,
+   "why": "scholarship = منحة."
+  },
+  {
+   "type": "tf",
+   "q": "'Yet' usually goes at the end of the sentence.",
+   "answer": true,
+   "why": "yet في آخر الجملة."
+  },
+  {
+   "type": "tf",
+   "q": "After 'have' we use the past simple form.",
+   "answer": false,
+   "why": "بعد have بنحط التصريف التالت (past participle)."
+  },
+  {
+   "type": "fill",
+   "q": "Please ___ in your essay before Friday.",
+   "answers": [
+    "hand"
+   ],
+   "why": "hand in = يسلم."
+  },
+  {
+   "type": "fill",
+   "q": "I can't ___ when the TV is on.",
+   "answers": [
+    "concentrate"
+   ],
+   "why": "concentrate = يركز."
+  },
+  {
+   "type": "order",
+   "words": [
+    "have",
+    "already",
+    "I",
+    "the",
+    "read",
+    "textbook"
+   ],
+   "answer": "I have already read the textbook",
+   "why": "already بعد have."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لسه مخلص البحث حالاً.",
+   "answers": [
+    "I have just finished the research",
+    "I have just finished the research.",
+    "I've just finished the research"
+   ],
+   "why": "just + التصريف التالت."
+  },
+  {
+   "type": "translate",
+   "dir": "t2ar",
+   "prompt": "Have you done the assessment yet?",
+   "answers": [
+    "عملت التقييم ولا لسه",
+    "عملت التقييم ولا لسه؟",
+    "خلصت التقييم ولا لسه؟"
+   ],
+   "why": "yet في السؤال = ولا لسه."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "He has ___ got his grade for the essay.",
+   "options": [
+    "just",
+    "yet",
+    "ever",
+    "never"
+   ],
+   "answer": 0,
+   "why": "just = لسه حالاً."
+  },
+  {
+   "type": "mcq",
+   "q": "Which word means a talk given to many students?",
+   "options": [
+    "lecture",
+    "essay",
+    "grade",
+    "tutor"
+   ],
+   "answer": 0,
+   "why": "lecture = محاضرة."
+  },
+  {
+   "type": "mcq",
+   "q": "I haven't written the ___ yet.",
+   "options": [
+    "summary",
+    "semester",
+    "campus",
+    "attendance"
+   ],
+   "answer": 0,
+   "why": "summary = ملخص، وهو اللي بيتكتب."
+  },
+  {
+   "type": "order",
+   "words": [
+    "has",
+    "she",
+    "finished",
+    "already",
+    "it"
+   ],
+   "answer": "she has already finished it",
+   "why": "already بعد has."
+  },
+  {
+   "type": "mcq",
+   "q": "My ___ helped me choose my courses.",
+   "options": [
+    "tutor",
+    "textbook",
+    "certificate",
+    "grade"
+   ],
+   "answer": 0,
+   "why": "tutor = المدرس المساعد."
+  }
+ ]
+}
