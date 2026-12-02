@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u19-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 19,
+ "unit_title": "War, peace and diplomacy",
+ "order": 2,
+ "title": "Soldiers, weapons and forts: of + noun",
+ "goal": "Talk about military ranks, weapons and fortifications, and use of + abstract noun instead of adjectives.",
+ "explain_ar": "الدرس ده عن الرتب والأسلحة والحصون: spy, commander, warrior, general, sergeant, lieutenant, admiral, fleet, squadron, barracks, bunker, trench, grenade, rifle, sword, shield, armor, cannon, bayonet, fort. وفي القواعد: of + اسم مجرد بدل الصفة.",
+ "vocab": [
+  {
+   "w": "spy",
+   "ipa": "/spaɪ/",
+   "pron": "سباي",
+   "pos": "n./v.",
+   "ar": "جاسوس / يتجسس",
+   "ex": "The spy passed secrets to a foreign power.",
+   "ex_ar": "الجاسوس نقل أسرار لقوة أجنبية.",
+   "use": "شخص بيجمع معلومات سرية؛ التجسس spying أو espionage.",
+   "ex2": "She spied on the enemy camp.",
+   "ex2_ar": "اتجسست على معسكر العدو.",
+   "rel": "agent, informant, mole"
+  },
+  {
+   "w": "commander",
+   "ipa": "/kəˈmɑːndə/",
+   "pron": "كوماندَر",
+   "pos": "n.",
+   "ar": "قائد عسكري",
+   "ex": "The commander ordered an advance.",
+   "ex_ar": "القائد أمر بالتقدم.",
+   "use": "اللي بيقود وحدة عسكرية؛ الفعل command.",
+   "ex2": "She became the first female commander of the base.",
+   "ex2_ar": "بقت أول قائدة للقاعدة.",
+   "rel": "leader, officer, general"
+  },
+  {
+   "w": "warrior",
+   "ipa": "/ˈwɒriə/",
+   "pron": "ووريَر",
+   "pos": "n.",
+   "ar": "محارب",
+   "ex": "Ancient warriors fought with swords.",
+   "ex_ar": "المحاربين القدامى حاربوا بالسيوف.",
+   "use": "مقاتل شجاع، غالباً في سياق تاريخي أو أدبي.",
+   "ex2": "The statue honors a fallen warrior.",
+   "ex2_ar": "التمثال بيكرم محارب ميت.",
+   "rel": "fighter, soldier, combatant"
+  },
+  {
+   "w": "general",
+   "ipa": "/ˈdʒenərəl/",
+   "pron": "جينَرَل",
+   "pos": "n./adj.",
+   "ar": "لواء (رتبة) / عام",
+   "ex": "The general addressed his troops.",
+   "ex_ar": "اللواء خاطب قواته.",
+   "use": "أعلى الرتب العسكرية؛ وكصفة = عام: the general public.",
+   "ex2": "In general, the plan worked.",
+   "ex2_ar": "بشكل عام، الخطة نجحت.",
+   "rel": "commander, officer, leader"
+  },
+  {
+   "w": "sergeant",
+   "ipa": "/ˈsɑːdʒənt/",
+   "pron": "سارجِنت",
+   "pos": "n.",
+   "ar": "رقيب",
+   "ex": "The sergeant trained the new recruits.",
+   "ex_ar": "الرقيب درب المجندين الجداد.",
+   "use": "رتبة عسكرية متوسطة فوق الجندي وتحت الضابط.",
+   "ex2": "The sergeant checked the weapons.",
+   "ex2_ar": "الرقيب راجع الأسلحة.",
+   "rel": "officer, corporal, soldier"
+  },
+  {
+   "w": "lieutenant",
+   "ipa": "/lefˈtenənt/",
+   "pron": "ليفتِنَنت",
+   "pos": "n.",
+   "ar": "ملازم أول",
+   "ex": "The lieutenant led the patrol.",
+   "ex_ar": "الملازم قاد الدورية.",
+   "use": "رتبة ضابط صغير؛ النطق البريطاني lef- والأمريكي loo-.",
+   "ex2": "He was promoted to lieutenant.",
+   "ex2_ar": "اترقى لرتبة ملازم أول.",
+   "rel": "officer, captain, commander"
+  },
+  {
+   "w": "admiral",
+   "ipa": "/ˈædmərəl/",
+   "pron": "أدميرَل",
+   "pos": "n.",
+   "ar": "أميرال (قائد بحري)",
+   "ex": "The admiral commanded the whole fleet.",
+   "ex_ar": "الأميرال قاد الأسطول كله.",
+   "use": "أعلى رتبة في البحرية.",
+   "ex2": "The admiral inspected the warships.",
+   "ex2_ar": "الأميرال فتش السفن الحربية.",
+   "rel": "commander, naval officer, general"
+  },
+  {
+   "w": "fleet",
+   "ipa": "/fliːt/",
+   "pron": "فليت",
+   "pos": "n.",
+   "ar": "أسطول",
+   "ex": "The fleet sailed into the harbour.",
+   "ex_ar": "الأسطول دخل المينا.",
+   "use": "مجموعة سفن حربية أو تجارية تحت قيادة واحدة؛ وكمان أسطول عربيات.",
+   "ex2": "The company owns a fleet of trucks.",
+   "ex2_ar": "الشركة عندها أسطول عربيات نقل.",
+   "rel": "navy, flotilla, convoy"
+  },
+  {
+   "w": "squadron",
+   "ipa": "/ˈskwɒdrən/",
+   "pron": "سكوادرُن",
+   "pos": "n.",
+   "ar": "سرب (طائرات أو سفن)",
+   "ex": "A squadron of jets flew overhead.",
+   "ex_ar": "سرب طائرات عدى فوقنا.",
+   "use": "وحدة من الطائرات أو السفن أو المدرعات.",
+   "ex2": "The squadron returned at dusk.",
+   "ex2_ar": "السرب رجع وقت الغروب.",
+   "rel": "unit, fleet, formation"
+  },
+  {
+   "w": "barracks",
+   "ipa": "/ˈbærəks/",
+   "pron": "باراكس",
+   "pos": "n.",
+   "ar": "ثكنة عسكرية",
+   "ex": "The soldiers returned to the barracks.",
+   "ex_ar": "الجنود رجعوا للثكنة.",
+   "use": "مباني سكن الجنود؛ بتتعامل كجمع أو مفرد.",
+   "ex2": "The barracks houses two hundred men.",
+   "ex2_ar": "الثكنة فيها متين جندي.",
+   "rel": "camp, base, quarters"
+  },
+  {
+   "w": "bunker",
+   "ipa": "/ˈbʌŋkə/",
+   "pron": "بانكَر",
+   "pos": "n.",
+   "ar": "مخبأ حصين تحت الأرض",
+   "ex": "The officers hid in a concrete bunker.",
+   "ex_ar": "الضباط استخبوا في مخبأ خرساني.",
+   "use": "مخبأ محصن ضد القصف؛ وفي الجولف حفرة رمل.",
+   "ex2": "The bunker survived the bombing.",
+   "ex2_ar": "المخبأ نجا من القصف.",
+   "rel": "shelter, dugout, fort"
+  },
+  {
+   "w": "trench",
+   "ipa": "/trentʃ/",
+   "pron": "ترينش",
+   "pos": "n.",
+   "ar": "خندق",
+   "ex": "Soldiers slept in muddy trenches.",
+   "ex_ar": "الجنود ناموا في خنادق مليانة طين.",
+   "use": "حفرة طويلة للحماية في الحرب؛ حرب الخنادق trench warfare.",
+   "ex2": "They dug a trench around the camp.",
+   "ex2_ar": "حفروا خندق حوالين المعسكر.",
+   "rel": "ditch, dugout, channel"
+  },
+  {
+   "w": "grenade",
+   "ipa": "/ɡrəˈneɪd/",
+   "pron": "جرينيد",
+   "pos": "n.",
+   "ar": "قنبلة يدوية",
+   "ex": "He pulled the pin and threw the grenade.",
+   "ex_ar": "شال الأمان ورمى القنبلة اليدوية.",
+   "use": "قنبلة صغيرة بترميها بالإيد؛ hand grenade.",
+   "ex2": "The grenade exploded near the wall.",
+   "ex2_ar": "القنبلة انفجرت جنب الحيطة.",
+   "rel": "bomb, explosive, shell"
+  },
+  {
+   "w": "rifle",
+   "ipa": "/ˈraɪfl/",
+   "pron": "رايفِل",
+   "pos": "n.",
+   "ar": "بندقية",
+   "ex": "The hunter carried an old rifle.",
+   "ex_ar": "الصياد شايل بندقية قديمة.",
+   "use": "سلاح ناري طويل بدقة عالية للمسافات البعيدة.",
+   "ex2": "Soldiers cleaned their rifles.",
+   "ex2_ar": "الجنود نضفوا بنادقهم.",
+   "rel": "gun, firearm, musket"
+  },
+  {
+   "w": "sword",
+   "ipa": "/sɔːd/",
+   "pron": "سورد",
+   "pos": "n.",
+   "ar": "سيف",
+   "ex": "The knight drew his sword.",
+   "ex_ar": "الفارس سل سيفه.",
+   "use": "سلاح أبيض طويل؛ حرف w ساكنة في النطق!",
+   "ex2": "The museum displays medieval swords.",
+   "ex2_ar": "المتحف بيعرض سيوف من العصور الوسطى.",
+   "rel": "blade, dagger, saber"
+  },
+  {
+   "w": "shield",
+   "ipa": "/ʃiːld/",
+   "pron": "شيلد",
+   "pos": "n./v.",
+   "ar": "درع / يحمي",
+   "ex": "The warrior raised his shield.",
+   "ex_ar": "المحارب رفع درعه.",
+   "use": "قطعة حماية ضد الضربات؛ وكفعل = يحمي: shield from.",
+   "ex2": "Trees shielded the house from wind.",
+   "ex2_ar": "الشجر حمى البيت من الهوا.",
+   "rel": "protection, armor, cover"
+  },
+  {
+   "w": "armor",
+   "ipa": "/ˈɑːmə/",
+   "pron": "آرمَر",
+   "pos": "n.",
+   "ar": "درع / مدرعات",
+   "ex": "Knights wore heavy armor.",
+   "ex_ar": "الفرسان لبسوا دروع تقيلة.",
+   "use": "حماية معدنية للجسم؛ الإملاء البريطاني armour. وكمان العربيات المدرعة.",
+   "ex2": "The tank's armor stopped the shell.",
+   "ex2_ar": "درع الدبابة وقف القذيفة.",
+   "rel": "protection, shield, plating"
+  },
+  {
+   "w": "cannon",
+   "ipa": "/ˈkænən/",
+   "pron": "كانُن",
+   "pos": "n.",
+   "ar": "مدفع",
+   "ex": "The cannon fired once an hour.",
+   "ex_ar": "المدفع كان بيضرب كل ساعة.",
+   "use": "سلاح قديم كبير بيرمي قذائف؛ الجمع cannon أو cannons.",
+   "ex2": "Old cannons guard the castle.",
+   "ex2_ar": "مدافع قديمة بتحرس القلعة.",
+   "rel": "artillery, gun, mortar"
+  },
+  {
+   "w": "bayonet",
+   "ipa": "/ˈbeɪənət/",
+   "pron": "بايُنِت",
+   "pos": "n.",
+   "ar": "حراب (سكينة على البندقية)",
+   "ex": "The soldier fixed his bayonet.",
+   "ex_ar": "الجندي ركب الحراب.",
+   "use": "سكينة بتتركب في طرف البندقية للقتال القريب.",
+   "ex2": "Troops charged with bayonets.",
+   "ex2_ar": "القوات هجمت بالحراب.",
+   "rel": "blade, knife, dagger"
+  },
+  {
+   "w": "fort",
+   "ipa": "/fɔːt/",
+   "pron": "فورت",
+   "pos": "n.",
+   "ar": "حصن",
+   "ex": "The fort guarded the river crossing.",
+   "ex_ar": "الحصن حرس معبر النهر.",
+   "use": "مبنى عسكري محصن؛ أصغر من citadel.",
+   "ex2": "The old fort is open to visitors.",
+   "ex2_ar": "الحصن القديم مفتوح للزوار.",
+   "rel": "fortress, stronghold, citadel"
+  }
+ ],
+ "grammar": {
+  "title": "of + abstract noun = adjective",
+  "ar": "في الأسلوب الرسمي والأكاديمي بنستخدم of + اسم مجرد بدل الصفة: a discovery of great importance = اكتشاف مهم جداً، a matter of vital interest = مسألة بالغة الأهمية. الشكل: of + (great/vital/considerable/no) + اسم. a weapon of no use = سلاح بلا فايدة. بيدي نبرة رسمية أعلى من الصفة العادية، وشائع جداً في الكتابة الأكاديمية والتقارير.",
+  "examples": [
+   [
+    "The treaty is of great importance.",
+    "المعاهدة بالغة الأهمية."
+   ],
+   [
+    "This weapon is of little use today.",
+    "السلاح ده فايدته قليلة النهارده."
+   ],
+   [
+    "Her discovery was of considerable value.",
+    "اكتشافها كان ذا قيمة كبيرة."
+   ],
+   [
+    "The meeting proved of no interest.",
+    "الاجتماع طلع بلا فايدة تذكر."
+   ]
+  ],
+  "note": "التركيب بيكون بعد الفعل be أو بعد الاسم مباشرة: a matter of urgency. في الكلام اليومي بنستخدم الصفة العادية: very important."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Who commands the squadron?",
+   "ar": "مين بيقود السرب؟"
+  },
+  {
+   "spk": "B",
+   "text": "A commander of great experience.",
+   "ar": "قائد ذو خبرة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Is the old fort worth visiting?",
+   "ar": "الحصن القديم يستاهل الزيارة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it is of considerable historical value.",
+   "ar": "أيوه، قيمته التاريخية كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "Did the soldiers sleep in tents?",
+   "ar": "الجنود ناموا في خيام؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, in barracks near the trenches.",
+   "ar": "لأ، في ثكنة جنب الخنادق."
+  },
+  {
+   "spk": "A",
+   "text": "Is this rifle of any use in training?",
+   "ar": "البندقية دي ليها فايدة في التدريب؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is of vital use for new recruits.",
+   "ar": "لها فايدة أساسية للمجندين الجداد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The treaty is ___ great importance.",
+   "options": [
+    "of",
+    "with",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "why": "of + اسم مجرد = صفة رسمية."
+  },
+  {
+   "type": "mcq",
+   "q": "'A matter of vital interest' in everyday English is ___.",
+   "options": [
+    "a very important matter",
+    "a vital matter of interest",
+    "an interested matter",
+    "a matter vitally interested"
+   ],
+   "answer": 0,
+   "why": "of vital interest = very important."
+  },
+  {
+   "type": "mcq",
+   "q": "The highest rank in a navy is ___.",
+   "options": [
+    "admiral",
+    "general",
+    "colonel",
+    "sergeant"
+   ],
+   "answer": 0,
+   "why": "admiral = أميرال بحري."
+  },
+  {
+   "type": "mcq",
+   "q": "A protected underground shelter is a ___.",
+   "options": [
+    "bunker",
+    "trench",
+    "barracks",
+    "fort"
+   ],
+   "answer": 0,
+   "why": "bunker = مخبأ حصين."
+  },
+  {
+   "type": "mcq",
+   "q": "A knife fixed to the end of a rifle is a ___.",
+   "options": [
+    "bayonet",
+    "grenade",
+    "dagger",
+    "sword"
+   ],
+   "answer": 0,
+   "why": "bayonet = حراب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"warrior\" mean?",
+   "options": [
+    "ملازم أول",
+    "محارب",
+    "رقيب",
+    "لواء (رتبة) / عام"
+   ],
+   "answer": 1,
+   "why": "warrior = محارب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"barracks\" mean?",
+   "options": [
+    "مخبأ حصين تحت الأرض",
+    "خندق",
+    "قنبلة يدوية",
+    "ثكنة عسكرية"
+   ],
+   "answer": 3,
+   "why": "barracks = ثكنة عسكرية"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ passed secrets to a foreign power.",
+   "answers": [
+    "spy"
+   ],
+   "why": "الكلمة المناسبة هنا: spy (جاسوس / يتجسس)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ trained the new recruits.",
+   "answers": [
+    "sergeant"
+   ],
+   "why": "الكلمة المناسبة هنا: sergeant (رقيب)"
+  },
+  {
+   "type": "fill",
+   "q": "The officers hid in a concrete ___.",
+   "answers": [
+    "bunker"
+   ],
+   "why": "الكلمة المناسبة هنا: bunker (مخبأ حصين تحت الأرض)"
+  },
+  {
+   "type": "fill",
+   "q": "Knights wore heavy ___.",
+   "answers": [
+    "armor"
+   ],
+   "why": "الكلمة المناسبة هنا: armor (درع / مدرعات)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"warrior\" mean?",
+   "options": [
+    "بندقية",
+    "ملازم أول",
+    "محارب",
+    "ثكنة عسكرية"
+   ],
+   "answer": 2,
+   "why": "warrior = محارب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"admiral\" mean?",
+   "options": [
+    "أميرال (قائد بحري)",
+    "ثكنة عسكرية",
+    "بندقية",
+    "مدفع"
+   ],
+   "answer": 0,
+   "why": "admiral = أميرال (قائد بحري)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grenade\" mean?",
+   "options": [
+    "قنبلة يدوية",
+    "حصن",
+    "درع / يحمي",
+    "لواء (رتبة) / عام"
+   ],
+   "answer": 0,
+   "why": "grenade = قنبلة يدوية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sword\" mean?",
+   "options": [
+    "مدفع",
+    "ملازم أول",
+    "قائد عسكري",
+    "سيف"
+   ],
+   "answer": 3,
+   "why": "sword = سيف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fort\" mean?",
+   "options": [
+    "محارب",
+    "حصن",
+    "أميرال (قائد بحري)",
+    "مخبأ حصين تحت الأرض"
+   ],
+   "answer": 1,
+   "why": "fort = حصن"
+  }
+ ]
+}
