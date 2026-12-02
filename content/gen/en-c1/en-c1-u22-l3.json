@@ -1,0 +1,521 @@
+{
+ "id": "en-c1-u22-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 22,
+ "unit_title": "Clothing and shopping",
+ "order": 3,
+ "title": "Shopping and markets: far from + adjective",
+ "goal": "Talk about shopping, markets and sellers, and use far from + adjective.",
+ "explain_ar": "الدرس ده عن التسوق والأسواق: waistcoat, petticoat, poncho, shawl, beret, clearance, markdown, price tag, emporium, bazaar, peddler, hawker, barter, rip-off, window shopping, cash register, exchange counter, layaway, buyer, shopper. وفي القواعد: far from + صفة/مصدر.",
+ "vocab": [
+  {
+   "w": "waistcoat",
+   "ipa": "/ˈweɪskəʊt/",
+   "pron": "ويست-كوت",
+   "pos": "n.",
+   "ar": "سديري (فيست رسمي)",
+   "ex": "The groom wore a grey waistcoat.",
+   "ex_ar": "العريس لبس سديري رمادي.",
+   "use": "قطعة من غير أكمام بتتلبس تحت البدلة؛ أمريكياً vest.",
+   "ex2": "The waiters wore black waistcoats.",
+   "ex2_ar": "الجرسونات لبسوا سيداري سودا.",
+   "rel": "vest, garment, jacket"
+  },
+  {
+   "w": "petticoat",
+   "ipa": "/ˈpetɪkəʊt/",
+   "pron": "بيتي-كوت",
+   "pos": "n.",
+   "ar": "جيبة داخلية",
+   "ex": "The dress needed a petticoat under it.",
+   "ex_ar": "الفستان كان محتاج جيبة داخلية تحته.",
+   "use": "جيبة خفيفة بتتلبس تحت الفستان.",
+   "ex2": "Victorian ladies wore many petticoats.",
+   "ex2_ar": "ستات العصر الفيكتوري كانوا بيلبسوا جيب داخلية كتير.",
+   "rel": "underskirt, slip, undergarment"
+  },
+  {
+   "w": "poncho",
+   "ipa": "/ˈpɒntʃəʊ/",
+   "pron": "بونشو",
+   "pos": "n.",
+   "ar": "بونشو (غطاء كتف)",
+   "ex": "She wore a wool poncho.",
+   "ex_ar": "لبست بونشو صوف.",
+   "use": "قطعة قماش واحدة بفتحة للراس من أمريكا الجنوبية.",
+   "ex2": "A rain poncho kept him dry.",
+   "ex2_ar": "بونشو المطر خلاه ناشف.",
+   "rel": "cloak, cape, cover"
+  },
+  {
+   "w": "shawl",
+   "ipa": "/ʃɔːl/",
+   "pron": "شول",
+   "pos": "n.",
+   "ar": "شال",
+   "ex": "She wrapped a shawl around her shoulders.",
+   "ex_ar": "لفت شال حوالين كتافها.",
+   "use": "قطعة قماش كبيرة للكتف والدفا.",
+   "ex2": "Grandma knitted a warm shawl.",
+   "ex2_ar": "تاتا حيكت شال دافي.",
+   "rel": "scarf, wrap, stole"
+  },
+  {
+   "w": "beret",
+   "ipa": "/ˈbereɪ/",
+   "pron": "بيريه",
+   "pos": "n.",
+   "ar": "طاقية بيريه",
+   "ex": "The artist wore a black beret.",
+   "ex_ar": "الفنان لبس بيريه أسود.",
+   "use": "طاقية قماش مستديرة من غير حرف؛ فرنسية الأصل.",
+   "ex2": "Soldiers wear berets.",
+   "ex2_ar": "الجنود بيلبسوا بيريه.",
+   "rel": "cap, hat, headwear"
+  },
+  {
+   "w": "clearance",
+   "ipa": "/ˈklɪərəns/",
+   "pron": "كليرنس",
+   "pos": "n./adj.",
+   "ar": "تصفية (بيع)",
+   "ex": "I bought these shoes on clearance.",
+   "ex_ar": "اشتريت الجزمة دي في التصفية.",
+   "use": "بيع نهائي بأسعار مخفضة جداً؛ clearance sale.",
+   "ex2": "The clearance section was crowded.",
+   "ex2_ar": "قسم التصفية كان زحمة.",
+   "rel": "sale, discount, markdown"
+  },
+  {
+   "w": "markdown",
+   "ipa": "/ˈmɑːkdaʊn/",
+   "pron": "مارك-داون",
+   "pos": "n.",
+   "ar": "تخفيض سعر",
+   "ex": "The coat got a fifty percent markdown.",
+   "ex_ar": "البالطو نزل تخفيض خمسين في المية.",
+   "use": "تخفيض السعر الأصلي؛ عكسها markup.",
+   "ex2": "All winter items have markdowns.",
+   "ex2_ar": "كل حاجات الشتا عليها تخفيضات.",
+   "rel": "discount, reduction, price cut",
+   "ant": "markup"
+  },
+  {
+   "w": "price tag",
+   "ipa": "/ˈpraɪs tæɡ/",
+   "pron": "برايس تاج",
+   "pos": "n.",
+   "ar": "تيكيت السعر",
+   "ex": "The price tag says two hundred.",
+   "ex_ar": "تيكيت السعر مكتوب عليه ميتين.",
+   "use": "الكارت اللي عليه السعر؛ ومجازياً تكلفة أي حاجة.",
+   "ex2": "The car has a huge price tag.",
+   "ex2_ar": "العربية سعرها ضخم.",
+   "rel": "label, tag, price"
+  },
+  {
+   "w": "emporium",
+   "ipa": "/ɪmˈpɔːriəm/",
+   "pron": "إمبوريوم",
+   "pos": "n.",
+   "ar": "محل كبير فاخر",
+   "ex": "The old emporium sells everything.",
+   "ex_ar": "المحل الكبير القديم بيبيع كل حاجة.",
+   "use": "اسم فخم لمحل كبير متنوع البضاعة.",
+   "ex2": "A chocolate emporium opened downtown.",
+   "ex2_ar": "محل شوكولاتة كبير اتفتح وسط البلد.",
+   "rel": "store, shop, department store"
+  },
+  {
+   "w": "bazaar",
+   "ipa": "/bəˈzɑː/",
+   "pron": "بازار",
+   "pos": "n.",
+   "ar": "بازار / سوق شعبي",
+   "ex": "The bazaar was full of tourists.",
+   "ex_ar": "البازار كان مليان سياح.",
+   "use": "سوق شرقي مفتوح؛ ومعرض خيري charity bazaar.",
+   "ex2": "She bought spices at the bazaar.",
+   "ex2_ar": "اشترت توابل من البازار.",
+   "rel": "market, souk, fair"
+  },
+  {
+   "w": "peddler",
+   "ipa": "/ˈpedlə/",
+   "pron": "بيدلَر",
+   "pos": "n.",
+   "ar": "بائع متجول",
+   "ex": "The peddler sold ribbons door to door.",
+   "ex_ar": "البائع المتجول كان بيبيع شرايط من باب لباب.",
+   "use": "بياع بيلف بالبضاعة؛ أمريكياً peddler، بريطانياً pedlar.",
+   "ex2": "Peddlers once crossed the desert.",
+   "ex2_ar": "البياعين المتجولين كانوا بيقطعوا الصحرا.",
+   "rel": "hawker, vendor, seller"
+  },
+  {
+   "w": "hawker",
+   "ipa": "/ˈhɔːkə/",
+   "pron": "هوكَر",
+   "pos": "n.",
+   "ar": "بياع متجول بينادي",
+   "ex": "The hawker shouted about fresh fish.",
+   "ex_ar": "البياع كان بينادي على سمك طازة.",
+   "use": "بياع شارع بينادي على بضاعته.",
+   "ex2": "Hawkers filled the old streets.",
+   "ex2_ar": "البياعين المتجولين ملوا الشوارع القديمة.",
+   "rel": "peddler, vendor, street seller"
+  },
+  {
+   "w": "barter",
+   "ipa": "/ˈbɑːtə/",
+   "pron": "بارتَر",
+   "pos": "n./v.",
+   "ar": "مقايضة / يقايض",
+   "ex": "They bartered cloth for spices.",
+   "ex_ar": "قايضوا قماش بتوابل.",
+   "use": "تبادل سلع من غير فلوس.",
+   "ex2": "Before money, people bartered.",
+   "ex2_ar": "قبل الفلوس، الناس كانت بتقايض.",
+   "rel": "trade, exchange, swap"
+  },
+  {
+   "w": "rip-off",
+   "ipa": "/ˈrɪp ɒf/",
+   "pron": "ريب-أوف",
+   "pos": "n./adj.",
+   "ar": "نصب (سعر مبالغ فيه)",
+   "ex": "Ten dollars for water is a rip-off.",
+   "ex_ar": "عشرة دولار على مية دي نصب.",
+   "use": "حاجة سعرها أغلى بكتير من قيمتها؛ الفعل rip off = ينصب على.",
+   "ex2": "The tourist shop is a total rip-off.",
+   "ex2_ar": "محل السياح ده نصب في نصب.",
+   "rel": "overcharge, swindle, scam",
+   "ant": "bargain"
+  },
+  {
+   "w": "window shopping",
+   "ipa": "/ˈwɪndəʊ ˌʃɒpɪŋ/",
+   "pron": "ويندو شوبينج",
+   "pos": "n.",
+   "ar": "مشاهدة الفاترينات",
+   "ex": "We went window shopping after dinner.",
+   "ex_ar": "طلفنا على الفاترينات بعد العشا.",
+   "use": "الفرجة على البضاعة من غير شراء.",
+   "ex2": "Window shopping costs nothing.",
+   "ex2_ar": "الفرجة على الفاترينات ببلاش.",
+   "rel": "browsing, looking, strolling"
+  },
+  {
+   "w": "cash register",
+   "ipa": "/ˈkæʃ ˌredʒɪstə/",
+   "pron": "كاش ريجيستَر",
+   "pos": "n.",
+   "ar": "ماكينة الكاشير",
+   "ex": "The cash register was full of notes.",
+   "ex_ar": "ماكينة الكاشير كانت مليانة فلوس.",
+   "use": "الماكينة اللي بتحسب وتحتفظ بالفلوس في المحل.",
+   "ex2": "He works the cash register all day.",
+   "ex2_ar": "واقف على الكاشير طول اليوم.",
+   "rel": "till, register, checkout"
+  },
+  {
+   "w": "exchange counter",
+   "ipa": "/ɪksˈtʃeɪndʒ ˌkaʊntə/",
+   "pron": "إكستشينج كاونتَر",
+   "pos": "n.",
+   "ar": "شباك الاستبدال",
+   "ex": "Take the wrong size to the exchange counter.",
+   "ex_ar": "ودي المقاس الغلط لشباك الاستبدال.",
+   "use": "الشباك اللي بيستبدل أو يرجع المشتريات.",
+   "ex2": "The exchange counter closes at nine.",
+   "ex2_ar": "شباك الاستبدال بيقفل الساعة تسعة.",
+   "rel": "returns desk, counter, service desk"
+  },
+  {
+   "w": "layaway",
+   "ipa": "/ˈleɪəweɪ/",
+   "pron": "لاي-أواي",
+   "pos": "n.",
+   "ar": "حجز بالتقسيط (أمريكي)",
+   "ex": "She put the coat on layaway.",
+   "ex_ar": "حجزت البالطو بالتقسيط.",
+   "use": "نظام يحجز السلعة لحد ما تكمل ثمنها على دفعات.",
+   "ex2": "Layaway helped families before credit cards.",
+   "ex2_ar": "الحجز بالتقسيط ساعد العائلات قبل الفيزا.",
+   "rel": "installments, reserve, payment plan"
+  },
+  {
+   "w": "buyer",
+   "ipa": "/ˈbaɪə/",
+   "pron": "بايَر",
+   "pos": "n.",
+   "ar": "مشتري / مسؤول شراء",
+   "ex": "The buyer chose next season's collection.",
+   "ex_ar": "مسؤول الشراء اختار تشكيلة الموسم الجاي.",
+   "use": "اللي بيشتري؛ وفي الشركات مسؤول اختيار البضاعة.",
+   "ex2": "A buyer for a big store travels a lot.",
+   "ex2_ar": "مسؤول شراء محل كبير بيسافر كتير.",
+   "rel": "purchaser, customer, shopper",
+   "ant": "seller"
+  },
+  {
+   "w": "shopper",
+   "ipa": "/ˈʃɒpə/",
+   "pron": "شوبَر",
+   "pos": "n.",
+   "ar": "متسوق",
+   "ex": "The mall was full of shoppers.",
+   "ex_ar": "المول كان مليان متسوقين.",
+   "use": "أي حد بيتسوق.",
+   "ex2": "Shoppers waited for the doors to open.",
+   "ex2_ar": "المتسوقين استنوا الأبواب تفتح.",
+   "rel": "customer, buyer, consumer"
+  }
+ ],
+ "grammar": {
+  "title": "far from + adjective/gerund",
+  "ar": "Far from + صفة = بعيد كل البعد عن/مش... خالص: The price is far from cheap = السعر مش رخيص خالص. ومع المصدر: Far from being expensive, it was a bargain = بدل ما يكون غالي، كان رخيص. الصيغة دي بتنفي الصفة بشكل قوي وأدبي.",
+  "examples": [
+   [
+    "The price is far from cheap.",
+    "السعر مش رخيص خالص."
+   ],
+   [
+    "Far from being expensive, it was a bargain.",
+    "بدل ما يكون غالي، كان رخيص جداً."
+   ],
+   [
+    "The market is far from finished.",
+    "السوق لسه بعيد عن الانتهاء."
+   ],
+   [
+    "Far from helping, he made things worse.",
+    "بدل ما يساعد، زود الطين بلة."
+   ]
+  ],
+  "note": "far from + صفة/اسم/مصدر. عكسها nothing short of = لا شيء أقل من (تأكيد قوي)."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is the emporium cheap?",
+   "ar": "المحل الكبير ده رخيص؟"
+  },
+  {
+   "spk": "B",
+   "text": "Far from cheap, it's the priciest in town.",
+   "ar": "مش رخيص خالص، ده أغلى واحد في المدينة."
+  },
+  {
+   "spk": "A",
+   "text": "Was the bazaar crowded?",
+   "ar": "البازار كان زحمة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Far from crowded, it was almost empty.",
+   "ar": "مش زحمة خالص، كان فاضي تقريباً."
+  },
+  {
+   "spk": "A",
+   "text": "Did the hawker give you a good price?",
+   "ar": "البياع المتجول دالك سعر كويس؟"
+  },
+  {
+   "spk": "B",
+   "text": "Far from it, it was a rip-off.",
+   "ar": "عكس كده، كان نصب."
+  },
+  {
+   "spk": "A",
+   "text": "Is the sale over?",
+   "ar": "التخفيضات خلصت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Far from being over, it just started.",
+   "ar": "لسه مخلصتش، لسه بدأت."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The price is far ___ cheap.",
+   "options": [
+    "from",
+    "of",
+    "off",
+    "away"
+   ],
+   "answer": 0,
+   "why": "far from + صفة = مش... خالص."
+  },
+  {
+   "type": "mcq",
+   "q": "'Far from being expensive' means ___.",
+   "options": [
+    "it was not expensive at all",
+    "it was very expensive",
+    "it was almost expensive",
+    "it was far away"
+   ],
+   "answer": 0,
+   "why": "far from + مصدر = بدل ما يكون..."
+  },
+  {
+   "type": "mcq",
+   "q": "A seller who walks the streets calling out his goods is a ___.",
+   "options": [
+    "hawker",
+    "buyer",
+    "shopper",
+    "bargain"
+   ],
+   "answer": 0,
+   "why": "hawker = بياع متجول بينادي."
+  },
+  {
+   "type": "mcq",
+   "q": "Trading goods without money is called ___.",
+   "options": [
+    "barter",
+    "layaway",
+    "clearance",
+    "markdown"
+   ],
+   "answer": 0,
+   "why": "barter = مقايضة."
+  },
+  {
+   "type": "mcq",
+   "q": "Looking at shop windows without buying is ___.",
+   "options": [
+    "window shopping",
+    "clearance",
+    "barter",
+    "layaway"
+   ],
+   "answer": 0,
+   "why": "window shopping = فرجة على الفاترينات."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"poncho\" mean?",
+   "options": [
+    "تصفية (بيع)",
+    "بونشو (غطاء كتف)",
+    "طاقية بيريه",
+    "شال"
+   ],
+   "answer": 1,
+   "why": "poncho = بونشو (غطاء كتف)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bazaar\" mean?",
+   "options": [
+    "بائع متجول",
+    "بياع متجول بينادي",
+    "مقايضة / يقايض",
+    "بازار / سوق شعبي"
+   ],
+   "answer": 3,
+   "why": "bazaar = بازار / سوق شعبي"
+  },
+  {
+   "type": "fill",
+   "q": "The groom wore a grey ___.",
+   "answers": [
+    "waistcoat"
+   ],
+   "why": "الكلمة المناسبة هنا: waistcoat (سديري (فيست رسمي))"
+  },
+  {
+   "type": "fill",
+   "q": "The artist wore a black ___.",
+   "answers": [
+    "beret"
+   ],
+   "why": "الكلمة المناسبة هنا: beret (طاقية بيريه)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ sold ribbons door to door.",
+   "answers": [
+    "peddler"
+   ],
+   "why": "الكلمة المناسبة هنا: peddler (بائع متجول)"
+  },
+  {
+   "type": "fill",
+   "q": "Take the wrong size to the ___.",
+   "answers": [
+    "exchange counter"
+   ],
+   "why": "الكلمة المناسبة هنا: exchange counter (شباك الاستبدال)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"poncho\" mean?",
+   "options": [
+    "نصب (سعر مبالغ فيه)",
+    "تصفية (بيع)",
+    "بونشو (غطاء كتف)",
+    "بازار / سوق شعبي"
+   ],
+   "answer": 2,
+   "why": "poncho = بونشو (غطاء كتف)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"markdown\" mean?",
+   "options": [
+    "تخفيض سعر",
+    "بازار / سوق شعبي",
+    "نصب (سعر مبالغ فيه)",
+    "حجز بالتقسيط (أمريكي)"
+   ],
+   "answer": 0,
+   "why": "markdown = تخفيض سعر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"barter\" mean?",
+   "options": [
+    "مقايضة / يقايض",
+    "متسوق",
+    "ماكينة الكاشير",
+    "شال"
+   ],
+   "answer": 0,
+   "why": "barter = مقايضة / يقايض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"window shopping\" mean?",
+   "options": [
+    "حجز بالتقسيط (أمريكي)",
+    "تصفية (بيع)",
+    "جيبة داخلية",
+    "مشاهدة الفاترينات"
+   ],
+   "answer": 3,
+   "why": "window shopping = مشاهدة الفاترينات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shopper\" mean?",
+   "options": [
+    "بونشو (غطاء كتف)",
+    "متسوق",
+    "تخفيض سعر",
+    "بائع متجول"
+   ],
+   "answer": 1,
+   "why": "shopper = متسوق"
+  }
+ ]
+}
