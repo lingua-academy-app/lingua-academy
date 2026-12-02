@@ -82,7 +82,6 @@ a{color:var(--pri)}a.x,.head a{color:var(--mut);text-decoration:none;font-size:1
 button,.btn{box-shadow:none;border-radius:12px}button:active{transform:scale(.98)}
 .card{box-shadow:0 1px 3px rgba(40,45,90,.06);border-radius:16px}
 nav.tabs a.on{background:rgba(80,88,200,.1)}
-[data-theme=dark] button,[data-theme=dark] .btn{color:#10122a}
 .mascot svg{width:52px;height:52px}.mascot .say{font-weight:500;font-size:.95rem}
 
 .hero{background:linear-gradient(135deg,var(--pri),var(--pri2))}[data-theme=dark] .hero{background:linear-gradient(135deg,#3b34b0,#5a37b0);color:#eeeeff}
