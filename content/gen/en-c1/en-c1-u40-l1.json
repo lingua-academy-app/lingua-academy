@@ -1,0 +1,551 @@
+{
+ "id": "en-c1-u40-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 40,
+ "unit_title": "Change and stability",
+ "order": 1,
+ "title": "Change and progress: get, become, grow, turn",
+ "goal": "Talk about change and progress, and use get, become, grow and turn for change.",
+ "explain_ar": "الدرس ده عن التغيير والتقدم: phase, transition, evolution, setback, deterioration, fluctuation, tendency, transformation, adaptation, emergence, collapse, expansion, contraction, alter, modify, adjust, amend, transform, mutate, evolve, deviate, swap, substitute, restore, revert, renew. وفي القواعد: get و become و grow و turn.",
+ "vocab": [
+  {
+   "w": "phase",
+   "ipa": "/feɪz/",
+   "pron": "فيز",
+   "pos": "n.",
+   "ar": "مرحلة",
+   "ex": "The project enters a new phase.",
+   "ex_ar": "المشروع بيدخل مرحلة جديدة.",
+   "use": "فترة مميزة من تطور.",
+   "ex2": "It was just a teenage phase.",
+   "ex2_ar": "كانت مجرد مرحلة مراهقة.",
+   "rel": "stage, period"
+  },
+  {
+   "w": "transition",
+   "ipa": "/trænˈzɪʃn/",
+   "pron": "ترانزيشَن",
+   "pos": "n.",
+   "ar": "انتقال",
+   "ex": "The transition to online work was smooth.",
+   "ex_ar": "الانتقال للشغل أونلاين كان سلس.",
+   "use": "تغيير من حالة لحالة.",
+   "ex2": "She managed the transition well.",
+   "ex2_ar": "ديرت فترة الانتقال كويس.",
+   "rel": "change, shift"
+  },
+  {
+   "w": "evolution",
+   "ipa": "/ˌiːvəˈluːʃn/",
+   "pron": "إيفولوشَن",
+   "pos": "n.",
+   "ar": "تطور",
+   "ex": "The evolution of phones is fast.",
+   "ex_ar": "تطور الموبايلات سريع.",
+   "use": "تطور تدريجي عبر الزمن.",
+   "ex2": "We studied human evolution.",
+   "ex2_ar": "درسنا تطور الإنسان.",
+   "rel": "development, growth"
+  },
+  {
+   "w": "setback",
+   "ipa": "/ˈsetbæk/",
+   "pron": "سِتباك",
+   "pos": "n.",
+   "ar": "انتكاسة",
+   "ex": "The injury was a major setback.",
+   "ex_ar": "الإصابة كانت انتكاسة كبيرة.",
+   "use": "مشكلة بتأخر التقدم.",
+   "ex2": "He recovered from every setback.",
+   "ex2_ar": "كان بيقوم من كل انتكاسة.",
+   "rel": "reversal, blow"
+  },
+  {
+   "w": "deterioration",
+   "ipa": "/dɪˌtɪəriəˈreɪʃn/",
+   "pron": "ديتيريوريشن",
+   "pos": "n.",
+   "ar": "تدهور",
+   "ex": "We noticed a deterioration in his health.",
+   "ex_ar": "لاحظنا تدهور في صحته.",
+   "use": "الحال بيسوء.",
+   "ex2": "The deterioration of the road continued.",
+   "ex2_ar": "تدهور الطريق استمر.",
+   "rel": "decline, worsening"
+  },
+  {
+   "w": "fluctuation",
+   "ipa": "/ˌflʌktʃuˈeɪʃn/",
+   "pron": "فلاكتشويشَن",
+   "pos": "n.",
+   "ar": "تذبذب",
+   "ex": "Price fluctuations worry buyers.",
+   "ex_ar": "تذبذب الأسعار بيقلق المشتريين.",
+   "use": "طلعة ونزلة مستمرة.",
+   "ex2": "Temperature fluctuations are normal.",
+   "ex2_ar": "تذبذب الحرارة طبيعي.",
+   "rel": "variation, instability"
+  },
+  {
+   "w": "tendency",
+   "ipa": "/ˈtendənsi/",
+   "pron": "تِندِنسي",
+   "pos": "n.",
+   "ar": "ميل نزعة",
+   "ex": "He has a tendency to worry.",
+   "ex_ar": "عنده ميل للقلق.",
+   "use": "اتجاه طبيعي لحاجة.",
+   "ex2": "There is a tendency to delay.",
+   "ex2_ar": "فيه نزعة للتأجيل.",
+   "rel": "inclination, trend"
+  },
+  {
+   "w": "transformation",
+   "ipa": "/ˌtrænsfəˈmeɪʃn/",
+   "pron": "ترانسفورميشن",
+   "pos": "n.",
+   "ar": "تحول",
+   "ex": "The city saw a huge transformation.",
+   "ex_ar": "المدينة شافت تحول ضخم.",
+   "use": "تغيير كامل في الشكل.",
+   "ex2": "Her transformation surprised everyone.",
+   "ex2_ar": "تحولها فاجأ الكل.",
+   "rel": "change, metamorphosis"
+  },
+  {
+   "w": "adaptation",
+   "ipa": "/ˌædæpˈteɪʃn/",
+   "pron": "أدابتيشن",
+   "pos": "n.",
+   "ar": "تكيف",
+   "ex": "Adaptation to the heat took weeks.",
+   "ex_ar": "التكيف مع الحر استغرق أسابيع.",
+   "use": "تعديل النفس للظروف الجديدة.",
+   "ex2": "The film is an adaptation of the novel.",
+   "ex2_ar": "الفيلم اقتباس من الرواية.",
+   "rel": "adjustment"
+  },
+  {
+   "w": "emergence",
+   "ipa": "/ɪˈmɜːdʒəns/",
+   "pron": "إيميرجِنس",
+   "pos": "n.",
+   "ar": "ظهور بروز",
+   "ex": "The emergence of new media changed news.",
+   "ex_ar": "ظهور الإعلام الجديد غير الأخبار.",
+   "use": "بداية ظهور حاجة.",
+   "ex2": "We watched the emergence of a leader.",
+   "ex2_ar": "تابعنا بروز قائد.",
+   "rel": "rise, appearance"
+  },
+  {
+   "w": "collapse",
+   "ipa": "/kəˈlæps/",
+   "pron": "كولابس",
+   "pos": "n.",
+   "ar": "انهيار",
+   "ex": "The collapse of the bridge shocked the town.",
+   "ex_ar": "انهيار الكوبري صدم البلد.",
+   "use": "سقوط مفاجئ وكامل.",
+   "ex2": "The talks ended in collapse.",
+   "ex2_ar": "المفاوضات انتهت بالانهيار.",
+   "rel": "breakdown, fall"
+  },
+  {
+   "w": "expansion",
+   "ipa": "/ɪkˈspænʃn/",
+   "pron": "إكسبانشَن",
+   "pos": "n.",
+   "ar": "توسع تمدد",
+   "ex": "The expansion of the airport began.",
+   "ex_ar": "توسعة المطار بدأت.",
+   "use": "زيادة في الحجم أو النطاق.",
+   "ex2": "Rapid expansion created jobs.",
+   "ex2_ar": "التوسع السريع خلق وظايف.",
+   "rel": "growth, enlargement"
+  },
+  {
+   "w": "contraction",
+   "ipa": "/kənˈtrækʃn/",
+   "pron": "كونتراكشَن",
+   "pos": "n.",
+   "ar": "انكماش",
+   "ex": "The contraction of the market hurt sales.",
+   "ex_ar": "انكماش السوق ضر المبيعات.",
+   "use": "تقلص في الحجم؛ وكمان اختصار كلمات.",
+   "ex2": "\"Don't\" is a contraction.",
+   "ex2_ar": "\"Don't\" اختصار.",
+   "rel": "shrinkage",
+   "ant": "expansion"
+  },
+  {
+   "w": "alter",
+   "ipa": "/ˈɔːltə/",
+   "pron": "أولتَر",
+   "pos": "v.",
+   "ar": "يغير",
+   "ex": "Nothing can alter my decision.",
+   "ex_ar": "مفيش حاجة هتغير قراري.",
+   "use": "تغيير جزئي أو كامل.",
+   "ex2": "We altered the plan slightly.",
+   "ex2_ar": "غيرنا الخطة شوية.",
+   "rel": "change, modify"
+  },
+  {
+   "w": "modify",
+   "ipa": "/ˈmɒdɪfaɪ/",
+   "pron": "موديفاي",
+   "pos": "v.",
+   "ar": "يعدل",
+   "ex": "They modified the engine.",
+   "ex_ar": "عدلوا الموتور.",
+   "use": "تغيير صغير لتحسين.",
+   "ex2": "She modified her tone.",
+   "ex2_ar": "عدلت نبرتها.",
+   "rel": "adjust, alter"
+  },
+  {
+   "w": "adjust",
+   "ipa": "/əˈdʒʌst/",
+   "pron": "أجاست",
+   "pos": "v.",
+   "ar": "يظبط يتأقلم",
+   "ex": "He adjusted the mirror.",
+   "ex_ar": "ظبط المراية.",
+   "use": "تعديل دقيق؛ و adjust to = يتأقلم.",
+   "ex2": "She adjusted to the new city.",
+   "ex2_ar": "اتأقلمت على المدينة الجديدة.",
+   "rel": "adapt, fine-tune"
+  },
+  {
+   "w": "amend",
+   "ipa": "/əˈmend/",
+   "pron": "أمِند",
+   "pos": "v.",
+   "ar": "يعدل رسميا",
+   "ex": "They amended the contract.",
+   "ex_ar": "عدلوا العقد.",
+   "use": "تعديل رسمي لنص أو قانون.",
+   "ex2": "The law was amended in 2010.",
+   "ex2_ar": "القانون اتعدل سنة 2010.",
+   "rel": "revise, correct"
+  },
+  {
+   "w": "transform",
+   "ipa": "/trænsˈfɔːm/",
+   "pron": "ترانسفورم",
+   "pos": "v.",
+   "ar": "يحول",
+   "ex": "The makeover transformed the room.",
+   "ex_ar": "التجديد حول الأوضة.",
+   "use": "تغيير كامل.",
+   "ex2": "Education transformed her life.",
+   "ex2_ar": "التعليم حول حياتها.",
+   "rel": "change completely"
+  },
+  {
+   "w": "mutate",
+   "ipa": "/mjuːˈteɪt/",
+   "pron": "ميوتيت",
+   "pos": "v.",
+   "ar": "يتحور",
+   "ex": "The virus mutates quickly.",
+   "ex_ar": "الفيروس بيتحور بسرعة.",
+   "use": "تغيير في الشكل الجيني أو الطبيعة.",
+   "ex2": "The plan mutated over time.",
+   "ex2_ar": "الخطة اتحورت مع الوقت.",
+   "rel": "change, evolve"
+  },
+  {
+   "w": "evolve",
+   "ipa": "/ɪˈvɒlv/",
+   "pron": "إيفولف",
+   "pos": "v.",
+   "ar": "يتطور",
+   "ex": "His style evolved over years.",
+   "ex_ar": "أسلوبه اتطور عبر السنين.",
+   "use": "يتطور تدريجيا.",
+   "ex2": "The idea evolved into a plan.",
+   "ex2_ar": "الفكرة اتطورت لخطة.",
+   "rel": "develop, grow"
+  }
+ ],
+ "grammar": {
+  "title": "get و become و grow و turn للتغيير",
+  "ar": "get + صفة للتغيير العادي: It is getting cold. become أرسمي شوية: He became famous. grow للتغيير التدريجي: The noise grew louder. turn للألوان والتغيير الكامل: The leaves turned brown. go للتغيير السلبي: The milk went off.",
+  "examples": [
+   [
+    "It is getting cold outside.",
+    "الجو بيبرد بره."
+   ],
+   [
+    "The noise grew louder.",
+    "الصوت بقى أعلى تدريجيا."
+   ],
+   [
+    "The leaves turned brown.",
+    "الورق بقى لونه بني."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The weather is getting cold.",
+   "ar": "الجو بيبرد."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the leaves turned brown.",
+   "ar": "أيوه، والورق بقى بني."
+  },
+  {
+   "spk": "A",
+   "text": "Did the city change a lot?",
+   "ar": "المدينة اتغيرت كتير؟"
+  },
+  {
+   "spk": "B",
+   "text": "It evolved over the years.",
+   "ar": "اتطورت عبر السنين."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It is ___ cold outside.",
+   "options": [
+    "getting",
+    "get",
+    "got",
+    "gets"
+   ],
+   "answer": 0,
+   "why": "get + صفة للتغيير."
+  },
+  {
+   "type": "mcq",
+   "q": "The noise ___ louder.",
+   "options": [
+    "grew",
+    "grow",
+    "grows",
+    "growing"
+   ],
+   "answer": 0,
+   "why": "grow للتغيير التدريجي."
+  },
+  {
+   "type": "mcq",
+   "q": "The leaves ___ brown.",
+   "options": [
+    "turned",
+    "became",
+    "got",
+    "went"
+   ],
+   "answer": 0,
+   "why": "turn للألوان."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of expansion is ___.",
+   "options": [
+    "contraction",
+    "emergence",
+    "transition",
+    "evolution"
+   ],
+   "answer": 0,
+   "why": "contraction = انكماش."
+  },
+  {
+   "type": "mcq",
+   "q": "A problem that delays progress is a ___.",
+   "options": [
+    "setback",
+    "phase",
+    "tendency",
+    "renewal"
+   ],
+   "answer": 0,
+   "why": "setback = انتكاسة."
+  },
+  {
+   "type": "mcq",
+   "q": "To change an official text is to ___ it.",
+   "options": [
+    "amend",
+    "swap",
+    "deviate",
+    "mutate"
+   ],
+   "answer": 0,
+   "why": "amend = يعدل رسميا."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"evolution\" mean?",
+   "options": [
+    "تذبذب",
+    "تطور",
+    "تدهور",
+    "انتكاسة"
+   ],
+   "answer": 1,
+   "why": "evolution = تطور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"emergence\" mean?",
+   "options": [
+    "انهيار",
+    "توسع تمدد",
+    "انكماش",
+    "ظهور بروز"
+   ],
+   "answer": 3,
+   "why": "emergence = ظهور بروز"
+  },
+  {
+   "type": "fill",
+   "q": "The project enters a new ___.",
+   "answers": [
+    "phase"
+   ],
+   "why": "الكلمة المناسبة هنا: phase (مرحلة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of new media changed news.",
+   "answers": [
+    "emergence"
+   ],
+   "why": "الكلمة المناسبة هنا: emergence (ظهور بروز)"
+  },
+  {
+   "type": "fill",
+   "q": "The virus ___ quickly.",
+   "answers": [
+    "mutates"
+   ],
+   "why": "الكلمة المناسبة هنا: mutate (يتحور)"
+  },
+  {
+   "type": "fill",
+   "q": "His style ___ over years.",
+   "answers": [
+    "evolved"
+   ],
+   "why": "الكلمة المناسبة هنا: evolve (يتطور)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "getting",
+    "is",
+    "It",
+    "outside.",
+    "cold"
+   ],
+   "answer": "It is getting cold outside.",
+   "hint": "الجو بيبرد بره.",
+   "why": "الجملة الصح: It is getting cold outside."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الصوت بقى أعلى تدريجيا.",
+   "answers": [
+    "The noise grew louder."
+   ],
+   "why": "الجملة: The noise grew louder."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Yes,",
+    "the",
+    "and",
+    "brown.",
+    "leaves",
+    "turned"
+   ],
+   "answer": "Yes, and the leaves turned brown.",
+   "hint": "أيوه، والورق بقى بني.",
+   "why": "الجملة الصح: Yes, and the leaves turned brown."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "المدينة اتغيرت كتير؟",
+   "answers": [
+    "Did the city change a lot?"
+   ],
+   "why": "الجملة: Did the city change a lot?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"transition\" mean?",
+   "options": [
+    "انكماش",
+    "تكيف",
+    "تدهور",
+    "انتقال"
+   ],
+   "answer": 3,
+   "why": "transition = انتقال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fluctuation\" mean?",
+   "options": [
+    "يعدل رسميا",
+    "انكماش",
+    "تكيف",
+    "تذبذب"
+   ],
+   "answer": 3,
+   "why": "fluctuation = تذبذب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"collapse\" mean?",
+   "options": [
+    "انتقال",
+    "يحول",
+    "انهيار",
+    "يغير"
+   ],
+   "answer": 2,
+   "why": "collapse = انهيار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"amend\" mean?",
+   "options": [
+    "يعدل رسميا",
+    "انتكاسة",
+    "تحول",
+    "يتطور"
+   ],
+   "answer": 0,
+   "why": "amend = يعدل رسميا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mutate\" mean?",
+   "options": [
+    "انتقال",
+    "ظهور بروز",
+    "يتحور",
+    "تذبذب"
+   ],
+   "answer": 2,
+   "why": "mutate = يتحور"
+  }
+ ]
+}
