@@ -1,0 +1,542 @@
+{
+ "id": "en-c1-u29-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 29,
+ "unit_title": "The body and appearance",
+ "order": 1,
+ "title": "Parts of the body: no sooner ... than",
+ "goal": "Name body parts precisely, and use no sooner ... than.",
+ "explain_ar": "الدرس ده عن أجزاء الجسم: ankle, wrist, elbow, thigh, calf, shin, heel, thumb, palm, fist, waist, hip, spine, rib, skull, jaw, chin, cheek, forehead, eyebrow. وفي القواعد: no sooner ... than.",
+ "vocab": [
+  {
+   "w": "ankle",
+   "ipa": "/ˈæŋkl/",
+   "pron": "آنكل",
+   "pos": "n.",
+   "ar": "كاحل",
+   "ex": "She twisted her ankle while running.",
+   "ex_ar": "الدت كاحلها وهي بتركض.",
+   "use": "المفصل اللي بيوصل رجلك بقدمك؛ يتقال عليه كعب في العامية بالغلط أحياناً.",
+   "ex2": "His ankle swelled up after the match.",
+   "ex2_ar": "كاحله ورم بعد الماتش.",
+   "rel": "heel, foot"
+  },
+  {
+   "w": "wrist",
+   "ipa": "/rɪst/",
+   "pron": "ريست",
+   "pos": "n.",
+   "ar": "معصم / رسغ",
+   "ex": "He wears a watch on his left wrist.",
+   "ex_ar": "لابس ساعة على معصمه الشمال.",
+   "use": "المفصل بين إيدك وذراعك؛ الـ w ساكتة في النطق.",
+   "ex2": "The bracelet was tight on her wrist.",
+   "ex2_ar": "الأسوارة كانت ضيقة على رسغها.",
+   "rel": "hand, forearm"
+  },
+  {
+   "w": "elbow",
+   "ipa": "/ˈelbəʊ/",
+   "pron": "إلبو",
+   "pos": "n.",
+   "ar": "كوع",
+   "ex": "He leaned on his elbows and listened.",
+   "ex_ar": "اتسند على كوعه وسمع.",
+   "use": "المفصل في نص الذراع؛ وكفعل: يشق طريقه بكوعه.",
+   "ex2": "She elbowed her way through the crowd.",
+   "ex2_ar": "شقّت طريقها بالكوع وسط الزحمة.",
+   "rel": "arm, wrist"
+  },
+  {
+   "w": "thigh",
+   "ipa": "/θaɪ/",
+   "pron": "ثاي",
+   "pos": "n.",
+   "ar": "فخذ",
+   "ex": "The injection goes into the thigh muscle.",
+   "ex_ar": "الحقنة بتتاخد في عضلة الفخذ.",
+   "use": "الجزء اللي فوق الركبة من الرجل؛ الـ th هنا زي think مش this.",
+   "ex2": "His thighs ached after the climb.",
+   "ex2_ar": "فخاده وجعوه بعد التسلق.",
+   "rel": "leg, hip"
+  },
+  {
+   "w": "calf",
+   "ipa": "/kɑːf/",
+   "pron": "كاف",
+   "pos": "n.",
+   "ar": "سمانة الرجل",
+   "ex": "He pulled a calf muscle in training.",
+   "ex_ar": "شد عضلة السمانة في التمرين.",
+   "use": "الجزء اللحمي ورا الساق تحت الركبة؛ وكمان معناها عجل صغير حسب السياق.",
+   "ex2": "Her calves were sore after the hike.",
+   "ex2_ar": "سمانتها كانت بتوجعها بعد المشي الطويل.",
+   "rel": "shin, leg"
+  },
+  {
+   "w": "shin",
+   "ipa": "/ʃɪn/",
+   "pron": "شين",
+   "pos": "n.",
+   "ar": "قصبة الرجل",
+   "ex": "The ball hit him right on the shin.",
+   "ex_ar": "الكورة جت في قصبة رجله على طول.",
+   "use": "الجزء الأمامي من الساق تحت الركبة؛ لاعبي الكورة بيلبسوا shin pads.",
+   "ex2": "He kicked the table with his shin.",
+   "ex2_ar": "خبط قصبة رجله في الترابيزة.",
+   "rel": "calf, knee"
+  },
+  {
+   "w": "heel",
+   "ipa": "/hiːl/",
+   "pron": "هيل",
+   "pos": "n.",
+   "ar": "كعب القدم",
+   "ex": "Her heels hurt from standing all day.",
+   "ex_ar": "كعبها بيوجعها من الوقوف طول اليوم.",
+   "use": "الجزء الخلفي من القدم؛ وكمان كعب الجزمة.",
+   "ex2": "The new shoes rubbed his heel.",
+   "ex2_ar": "الجزمة الجديدة حكت في كعبه.",
+   "rel": "ankle, sole"
+  },
+  {
+   "w": "thumb",
+   "ipa": "/θʌm/",
+   "pron": "ثام",
+   "pos": "n.",
+   "ar": "إبهام",
+   "ex": "The baby sucked his thumb.",
+   "ex_ar": "الطفل كان بيمص إبهامه.",
+   "use": "الصباع القصير العريض؛ الـ b ساكتة في النطق.",
+   "ex2": "She gave a thumbs-up.",
+   "ex2_ar": "رفعت إبهامها علامة موافقة.",
+   "rel": "finger, fist"
+  },
+  {
+   "w": "palm",
+   "ipa": "/pɑːm/",
+   "pron": "بالم",
+   "pos": "n.",
+   "ar": "كف الإيد",
+   "ex": "He held the coin in his palm.",
+   "ex_ar": "ماسك العملة في كف إيده.",
+   "use": "الجزء الداخلي من الإيد؛ الـ l ساكتة في النطق.",
+   "ex2": "Sweat gathered in her palms.",
+   "ex2_ar": "العرق جم في كفوف إيديها.",
+   "rel": "hand, fist"
+  },
+  {
+   "w": "fist",
+   "ipa": "/fɪst/",
+   "pron": "فيست",
+   "pos": "n.",
+   "ar": "قبضة الإيد",
+   "ex": "He banged his fist on the table.",
+   "ex_ar": "دق بقبضته على الترابيزة.",
+   "use": "الإيد وهي مقبوضة؛ clench your fist = اقبض إيدك.",
+   "ex2": "She clenched her fists in anger.",
+   "ex2_ar": "قبضت إيديها من العصبية.",
+   "rel": "palm, punch"
+  },
+  {
+   "w": "waist",
+   "ipa": "/weɪst/",
+   "pron": "ويست",
+   "pos": "n.",
+   "ar": "وسط / خصر",
+   "ex": "The belt was loose around his waist.",
+   "ex_ar": "الحزام كان واسع على وسطه.",
+   "use": "الجزء الضيق من الجسم فوق الوسط؛ waist measurement = مقاس الخصر.",
+   "ex2": "She measured her waist for the dress.",
+   "ex2_ar": "قاست خصرها عشان الفستان.",
+   "rel": "hip, chest"
+  },
+  {
+   "w": "hip",
+   "ipa": "/hɪp/",
+   "pron": "هيب",
+   "pos": "n.",
+   "ar": "ورك",
+   "ex": "She stood with her hands on her hips.",
+   "ex_ar": "واقفة وحاطة إيديها على وركها.",
+   "use": "عظمة الجنب تحت الوسط؛ hip replacement = تغيير مفصل الورك.",
+   "ex2": "The old man broke his hip in a fall.",
+   "ex2_ar": "الراجل العجوز كسر وركه لما وقع.",
+   "rel": "waist, thigh"
+  },
+  {
+   "w": "spine",
+   "ipa": "/spaɪn/",
+   "pron": "سباين",
+   "pos": "n.",
+   "ar": "عمود فقري",
+   "ex": "Good posture protects your spine.",
+   "ex_ar": "الوقفة الصح بتحمي عمودك الفقري.",
+   "use": "سلسلة الفقرات من الرقبة للظهر؛ spinal = فقري.",
+   "ex2": "The injury affected his lower spine.",
+   "ex2_ar": "الإصابة أثرت على أسفل عموده الفقري.",
+   "rel": "backbone, back"
+  },
+  {
+   "w": "rib",
+   "ipa": "/rɪb/",
+   "pron": "ريب",
+   "pos": "n.",
+   "ar": "ضلع",
+   "ex": "He cracked a rib playing football.",
+   "ex_ar": "كسر ضلع وهو بيلعب كورة.",
+   "use": "العظمة المقوسة حوالين الصدر؛ rib cage = القفص الصدري.",
+   "ex2": "Her ribs hurt when she laughs.",
+   "ex2_ar": "ضلوعها بتوجعها لما تضحك.",
+   "rel": "chest, spine"
+  },
+  {
+   "w": "skull",
+   "ipa": "/skʌl/",
+   "pron": "سكال",
+   "pos": "n.",
+   "ar": "جمجمة",
+   "ex": "The helmet protects your skull.",
+   "ex_ar": "الخوذة بتحمي جمجمتك.",
+   "use": "عظمة الراس اللي بتحمي المخ.",
+   "ex2": "The X-ray showed no skull fracture.",
+   "ex2_ar": "الأشعة مبانتش فيها كسر في الجمجمة.",
+   "rel": "head, jaw"
+  },
+  {
+   "w": "jaw",
+   "ipa": "/dʒɔː/",
+   "pron": "جو",
+   "pos": "n.",
+   "ar": "فك",
+   "ex": "He broke his jaw in the accident.",
+   "ex_ar": "كسر فكه في الحادثة.",
+   "use": "العظمة اللي بتحرك بوقك؛ lower jaw = الفك السفلي.",
+   "ex2": "Her jaw dropped in surprise.",
+   "ex2_ar": "بقها اتفتح من الدهشة.",
+   "rel": "chin, skull"
+  },
+  {
+   "w": "chin",
+   "ipa": "/tʃɪn/",
+   "pron": "تشين",
+   "pos": "n.",
+   "ar": "دقن",
+   "ex": "He stroked his chin thoughtfully.",
+   "ex_ar": "بيمسح على دقنه وهو بيفكر.",
+   "use": "الجزء البارز تحت البق؛ double chin = دقن مزدوجة.",
+   "ex2": "She rested her chin on her hand.",
+   "ex2_ar": "سندت دقنها على إيدها.",
+   "rel": "jaw, cheek"
+  },
+  {
+   "w": "cheek",
+   "ipa": "/tʃiːk/",
+   "pron": "تشيك",
+   "pos": "n.",
+   "ar": "خد",
+   "ex": "Tears rolled down her cheeks.",
+   "ex_ar": "الدموع نزلت على خدودها.",
+   "use": "جانب الوش تحت العين؛ ومجازاً وقاحة: what a cheek!",
+   "ex2": "The child kissed his mother's cheek.",
+   "ex2_ar": "الطفل باس خد أمه.",
+   "rel": "face, chin"
+  },
+  {
+   "w": "forehead",
+   "ipa": "/ˈfɒrɪd/",
+   "pron": "فوريد",
+   "pos": "n.",
+   "ar": "جبهة / جبين",
+   "ex": "Sweat ran down his forehead.",
+   "ex_ar": "العرق نزل على جبهته.",
+   "use": "الجزء من الوش فوق الحواجب؛ النطق الشائع فوريد مش فورهيد.",
+   "ex2": "She kissed his forehead.",
+   "ex2_ar": "باست جبهته.",
+   "rel": "eyebrow, face"
+  },
+  {
+   "w": "eyebrow",
+   "ipa": "/ˈaɪbraʊ/",
+   "pron": "آيبراو",
+   "pos": "n.",
+   "ar": "حاجب",
+   "ex": "She raised an eyebrow at the price.",
+   "ex_ar": "رفعت حاجبها من سعره.",
+   "use": "شعر فوق العين؛ raise an eyebrow = يستغرب أو يستنكر.",
+   "ex2": "His eyebrows met in a frown.",
+   "ex2_ar": "حواجبه اتقربت من بعض وهو عابس.",
+   "rel": "forehead, eyelash"
+  }
+ ],
+ "grammar": {
+  "title": "no sooner ... than",
+  "ar": "No sooner + زمن + than: لما حاجة تحصل بعد التانية على طول. النمط: No sooner + had + فاعل + تصريف تالت + than + جملة عادية. No sooner had the doctor arrived than the patient fainted. (ما وصل الدكتور حتى أغمى على المريض). لاحظ القلب (inversion): الدكتور had قبل الفاعل. الجملة العادية: The doctor had no sooner arrived than the patient fainted. من غير قلب.",
+  "examples": [
+   [
+    "No sooner had the doctor arrived than the patient fainted.",
+    "ما وصل الدكتور حتى أغمى على المريض."
+   ],
+   [
+    "No sooner had she touched her wrist than she cried out in pain.",
+    "ما لمست معصمها حتى صرخت من الألم."
+   ],
+   [
+    "No sooner had the match started than he injured his ankle.",
+    "ما بدأ الماتش حتى أصاب كاحله."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What happened at the match?",
+   "ar": "إيه اللي حصل في الماتش؟"
+  },
+  {
+   "spk": "B",
+   "text": "No sooner had it started than Omar twisted his ankle.",
+   "ar": "ما بدأ حتى عمر الد كاحله."
+  },
+  {
+   "spk": "A",
+   "text": "Is it serious?",
+   "ar": "الموضوع خطير؟"
+  },
+  {
+   "spk": "B",
+   "text": "His ankle swelled up badly.",
+   "ar": "كاحله ورم جامد."
+  },
+  {
+   "spk": "A",
+   "text": "Did he see a doctor?",
+   "ar": "راح لدكتور؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and his wrist is hurt too.",
+   "ar": "أيوه، ومعصمه متأذي كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "No sooner ___ the doctor arrived ___ the patient fainted.",
+   "options": [
+    "had ... than",
+    "has ... when",
+    "did ... then",
+    "was ... as"
+   ],
+   "answer": 0,
+   "why": "no sooner + had + فاعل + than."
+  },
+  {
+   "type": "mcq",
+   "q": "'No sooner had the match started than he got injured' means he got injured ___.",
+   "options": [
+    "immediately after the start",
+    "before the match",
+    "long after it",
+    "during halftime"
+   ],
+   "answer": 0,
+   "why": "الإصابة حصلت فوراً بعد البداية."
+  },
+  {
+   "type": "mcq",
+   "q": "The joint between your hand and arm is your ___.",
+   "options": [
+    "wrist",
+    "elbow",
+    "ankle",
+    "waist"
+   ],
+   "answer": 0,
+   "why": "wrist = المعصم/الرسغ."
+  },
+  {
+   "type": "mcq",
+   "q": "The bone that protects the brain is the ___.",
+   "options": [
+    "skull",
+    "rib",
+    "spine",
+    "jaw"
+   ],
+   "answer": 0,
+   "why": "skull = الجمجمة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"elbow\" mean?",
+   "options": [
+    "قصبة الرجل",
+    "كوع",
+    "سمانة الرجل",
+    "فخذ"
+   ],
+   "answer": 1,
+   "why": "elbow = كوع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fist\" mean?",
+   "options": [
+    "وسط / خصر",
+    "ورك",
+    "عمود فقري",
+    "قبضة الإيد"
+   ],
+   "answer": 3,
+   "why": "fist = قبضة الإيد"
+  },
+  {
+   "type": "fill",
+   "q": "She twisted her ___ while running.",
+   "answers": [
+    "ankle"
+   ],
+   "why": "الكلمة المناسبة هنا: ankle (كاحل)"
+  },
+  {
+   "type": "fill",
+   "q": "The ball hit him right on the ___.",
+   "answers": [
+    "shin"
+   ],
+   "why": "الكلمة المناسبة هنا: shin (قصبة الرجل)"
+  },
+  {
+   "type": "fill",
+   "q": "The belt was loose around his ___.",
+   "answers": [
+    "waist"
+   ],
+   "why": "الكلمة المناسبة هنا: waist (وسط / خصر)"
+  },
+  {
+   "type": "fill",
+   "q": "He broke his ___ in the accident.",
+   "answers": [
+    "jaw"
+   ],
+   "why": "الكلمة المناسبة هنا: jaw (فك)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "patient",
+    "sooner",
+    "arrived",
+    "the",
+    "doctor",
+    "had",
+    "No",
+    "fainted.",
+    "than"
+   ],
+   "answer": "No sooner had the doctor arrived than the patient fainted.",
+   "hint": "ما وصل الدكتور حتى أغمى على المريض.",
+   "why": "الجملة الصح: No sooner had the doctor arrived than the patient fainted."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ما لمست معصمها حتى صرخت من الألم.",
+   "answers": [
+    "No sooner had she touched her wrist than she cried out in pain."
+   ],
+   "why": "الجملة: No sooner had she touched her wrist than she cried out in pain."
+  },
+  {
+   "type": "order",
+   "words": [
+    "too.",
+    "Yes,",
+    "wrist",
+    "hurt",
+    "and",
+    "is",
+    "his"
+   ],
+   "answer": "Yes, and his wrist is hurt too.",
+   "hint": "أيوه، ومعصمه متأذي كمان.",
+   "why": "الجملة الصح: Yes, and his wrist is hurt too."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "إيه اللي حصل في الماتش؟",
+   "answers": [
+    "What happened at the match?"
+   ],
+   "why": "الجملة: What happened at the match?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"elbow\" mean?",
+   "options": [
+    "ضلع",
+    "قصبة الرجل",
+    "كوع",
+    "قبضة الإيد"
+   ],
+   "answer": 2,
+   "why": "elbow = كوع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"heel\" mean?",
+   "options": [
+    "كعب القدم",
+    "قبضة الإيد",
+    "ضلع",
+    "خد"
+   ],
+   "answer": 0,
+   "why": "heel = كعب القدم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"spine\" mean?",
+   "options": [
+    "عمود فقري",
+    "حاجب",
+    "فك",
+    "فخذ"
+   ],
+   "answer": 0,
+   "why": "spine = عمود فقري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"skull\" mean?",
+   "options": [
+    "خد",
+    "قصبة الرجل",
+    "معصم / رسغ",
+    "جمجمة"
+   ],
+   "answer": 3,
+   "why": "skull = جمجمة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"eyebrow\" mean?",
+   "options": [
+    "كوع",
+    "حاجب",
+    "كعب القدم",
+    "وسط / خصر"
+   ],
+   "answer": 1,
+   "why": "eyebrow = حاجب"
+  }
+ ]
+}

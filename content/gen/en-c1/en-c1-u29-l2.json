@@ -1,0 +1,539 @@
+{
+ "id": "en-c1-u29-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 29,
+ "unit_title": "The body and appearance",
+ "order": 2,
+ "title": "Inside the body: hardly ... when",
+ "goal": "Name internal organs, and use hardly/scarcely ... when.",
+ "explain_ar": "الدرس ده عن الأعضاء الداخلية: kidney, liver, bladder, artery, vein, intestine, bowel, pancreas, spleen, gland, tonsil, nostril, sinus, gum, molar, pupil, iris, retina, eardrum, navel. وفي القواعد: hardly ... when و scarcely ... when.",
+ "vocab": [
+  {
+   "w": "kidney",
+   "ipa": "/ˈkɪdni/",
+   "pron": "كيدني",
+   "pos": "n.",
+   "ar": "كلية",
+   "ex": "The infection reached his kidneys.",
+   "ex_ar": "العدوى وصلت لكلىه.",
+   "use": "عضو بيفلتر الدم؛ kidney stones = حصوات كلى.",
+   "ex2": "She drinks water for her kidneys.",
+   "ex2_ar": "بتشرب مية كتير عشان كلىها.",
+   "rel": "liver, bladder"
+  },
+  {
+   "w": "liver",
+   "ipa": "/ˈlɪvə/",
+   "pron": "ليفر",
+   "pos": "n.",
+   "ar": "كبد",
+   "ex": "Fatty food harms the liver.",
+   "ex_ar": "الأكل الدهني بيأذي الكبد.",
+   "use": "أكبر عضو داخلي؛ بيتخلص من السموم.",
+   "ex2": "The doctor checked his liver.",
+   "ex2_ar": "الدكتور فحص كبده.",
+   "rel": "kidney, spleen"
+  },
+  {
+   "w": "bladder",
+   "ipa": "/ˈblædə/",
+   "pron": "بلادر",
+   "pos": "n.",
+   "ar": "مثانة",
+   "ex": "A full bladder wakes him at night.",
+   "ex_ar": "المثانة المليانة بتصحيه بالليل.",
+   "use": "العضو اللي بيخزن البول.",
+   "ex2": "Bladder infections are common.",
+   "ex2_ar": "التهابات المثانة منتشرة.",
+   "rel": "kidney, urine"
+  },
+  {
+   "w": "artery",
+   "ipa": "/ˈɑːtəri/",
+   "pron": "آرتري",
+   "pos": "n.",
+   "ar": "شريان",
+   "ex": "The artery carries blood from the heart.",
+   "ex_ar": "الشريان بينقل الدم من القلب.",
+   "use": "وعاء دموي خارج من القلب؛ جمعها arteries.",
+   "ex2": "A blocked artery causes a heart attack.",
+   "ex2_ar": "الشريان المسدود بيسبب أزمة قلبية.",
+   "rel": "vein (فرق), vessel"
+  },
+  {
+   "w": "vein",
+   "ipa": "/veɪn/",
+   "pron": "فين",
+   "pos": "n.",
+   "ar": "وريد",
+   "ex": "The nurse found a vein for the drip.",
+   "ex_ar": "التمريض لقى وريد للمحلول.",
+   "use": "وعاء دموي راجع للقلب؛ الدم فيه رايح للقلب عكس الشريان.",
+   "ex2": "Veins show blue under the skin.",
+   "ex2_ar": "الأوردة بتبان زرقا تحت الجلد.",
+   "rel": "artery (فرق), vessel"
+  },
+  {
+   "w": "intestine",
+   "ipa": "/ɪnˈtestɪn/",
+   "pron": "إنتيستن",
+   "pos": "n.",
+   "ar": "أمعاء",
+   "ex": "Food passes through the small intestine.",
+   "ex_ar": "الأكل بيعدي في الأمعاء الدقيقة.",
+   "use": "الماسورة الطويلة بعد المعدة؛ small/large intestine.",
+   "ex2": "His intestines were inflamed.",
+   "ex2_ar": "أمعاءه كانت ملتهبة.",
+   "rel": "bowel, stomach"
+  },
+  {
+   "w": "bowel",
+   "ipa": "/ˈbaʊəl/",
+   "pron": "باوِل",
+   "pos": "n.",
+   "ar": "أمعاء / قولون",
+   "ex": "The test checks bowel movement.",
+   "ex_ar": "التحليل بيفحص حركة الأمعاء.",
+   "use": "اسم تاني للأمعاء خاصة الغليظة؛ كلمة طبية مهذبة.",
+   "ex2": "A healthy bowel needs fibre.",
+   "ex2_ar": "الأمعاء السليمة محتاجة ألياف.",
+   "rel": "intestine, colon"
+  },
+  {
+   "w": "pancreas",
+   "ipa": "/ˈpæŋkriəs/",
+   "pron": "بانكرياس",
+   "pos": "n.",
+   "ar": "بنكرياس",
+   "ex": "The pancreas makes insulin.",
+   "ex_ar": "البنكرياس بيصنع الأنسولين.",
+   "use": "غدة ورا المعدة بتفرز أنسولين وإنزيمات هضم.",
+   "ex2": "Diabetes starts in the pancreas.",
+   "ex2_ar": "السكر بيبدأ من البنكرياس.",
+   "rel": "gland, insulin"
+  },
+  {
+   "w": "spleen",
+   "ipa": "/spliːn/",
+   "pron": "سبلين",
+   "pos": "n.",
+   "ar": "طحال",
+   "ex": "The spleen filters old blood cells.",
+   "ex_ar": "الطحال بيفلتر كرات الدم القديمة.",
+   "use": "عضو تحت الضلوع الشمال؛ ممكن يتشال والإنسان يعيش.",
+   "ex2": "His spleen was enlarged.",
+   "ex2_ar": "طحاله كان متضخم.",
+   "rel": "liver, gland"
+  },
+  {
+   "w": "gland",
+   "ipa": "/ɡlænd/",
+   "pron": "جلاند",
+   "pos": "n.",
+   "ar": "غدة",
+   "ex": "Swollen glands can mean infection.",
+   "ex_ar": "الغدد المتورمة ممكن تعني عدوى.",
+   "use": "عضو بيفرز مواد في الجسم؛ thyroid gland = الغدة الدرقية.",
+   "ex2": "The glands in her neck were swollen.",
+   "ex2_ar": "الغدد في رقبتها كانت ورمانة.",
+   "rel": "hormone, pancreas"
+  },
+  {
+   "w": "tonsil",
+   "ipa": "/ˈtɒnsl/",
+   "pron": "تونسل",
+   "pos": "n.",
+   "ar": "لوزة",
+   "ex": "The child had his tonsils removed.",
+   "ex_ar": "الطفل شال اللوزتين.",
+   "use": "غالباً بالجمع tonsils: قطعتين لحم في آخر الحلق.",
+   "ex2": "Her tonsils were red and swollen.",
+   "ex2_ar": "لوزتها كانت حمرا وورمانة.",
+   "rel": "throat, gland"
+  },
+  {
+   "w": "nostril",
+   "ipa": "/ˈnɒstrəl/",
+   "pron": "نوسترل",
+   "pos": "n.",
+   "ar": "منخر / فتحة الأنف",
+   "ex": "He breathed in through one nostril.",
+   "ex_ar": "خد نفس من منخر واحد.",
+   "use": "فتحة الأنف؛ عندنا اتنين.",
+   "ex2": "The smell filled his nostrils.",
+   "ex2_ar": "الريحة ملت مناخيره.",
+   "rel": "nose, sinus"
+  },
+  {
+   "w": "sinus",
+   "ipa": "/ˈsaɪnəs/",
+   "pron": "ساينس",
+   "pos": "n.",
+   "ar": "جيب أنفي",
+   "ex": "His sinuses are blocked from a cold.",
+   "ex_ar": "جيوبه الأنفية مسدودة من البرد.",
+   "use": "تجاويف هوائية في عظام الوش؛ sinusitis = التهاب الجيوب.",
+   "ex2": "Sinus pain presses behind the eyes.",
+   "ex2_ar": "ألم الجيوب بيدوس ورا العينين.",
+   "rel": "nostril, nose"
+  },
+  {
+   "w": "gum",
+   "ipa": "/ɡʌm/",
+   "pron": "جام",
+   "pos": "n.",
+   "ar": "لثة",
+   "ex": "Her gums bleed when she brushes.",
+   "ex_ar": "لثتها بتنزف وهي بتغسل سنانها.",
+   "use": "اللحم اللي ماسك السنان؛ وكمان معناها علكة حسب السياق.",
+   "ex2": "Healthy gums are pink.",
+   "ex2_ar": "اللثة السليمة لونها وردي.",
+   "rel": "tooth, molar"
+  },
+  {
+   "w": "molar",
+   "ipa": "/ˈməʊlə/",
+   "pron": "مولر",
+   "pos": "n.",
+   "ar": "ضرس خلفي",
+   "ex": "The dentist pulled out a molar.",
+   "ex_ar": "الدكتور خلع ضرس.",
+   "use": "الضرس الكبير في الآخر اللي بيطحن الأكل.",
+   "ex2": "A molar cracked on a hard sweet.",
+   "ex2_ar": "ضرس اتكسر على حاجة ساقعة.",
+   "rel": "tooth, gum"
+  },
+  {
+   "w": "pupil",
+   "ipa": "/ˈpjuːpl/",
+   "pron": "بيوبل",
+   "pos": "n.",
+   "ar": "بؤبؤ / حدقة",
+   "ex": "His pupils widened in the dark.",
+   "ex_ar": "بؤبؤ عينه وسع في الضلمة.",
+   "use": "النقطة السودا في نص العين؛ وكمان معناها تلميذ حسب السياق.",
+   "ex2": "The doctor shone light into her pupils.",
+   "ex2_ar": "الدكتور سلّط نور على حدقتها.",
+   "rel": "iris, eye"
+  },
+  {
+   "w": "iris",
+   "ipa": "/ˈaɪrɪs/",
+   "pron": "آيرس",
+   "pos": "n.",
+   "ar": "قزحية",
+   "ex": "The iris gives the eye its colour.",
+   "ex_ar": "القزحية بتدي العين لونها.",
+   "use": "الجزء الملون حوالين البؤبؤ.",
+   "ex2": "She has a green iris in one eye.",
+   "ex2_ar": "عندها قزحية خضرا في عين واحدة.",
+   "rel": "pupil, retina"
+  },
+  {
+   "w": "retina",
+   "ipa": "/ˈretɪnə/",
+   "pron": "ريتنا",
+   "pos": "n.",
+   "ar": "شبكية",
+   "ex": "Light hits the retina at the back of the eye.",
+   "ex_ar": "النور بيقع على الشبكية في آخر العين.",
+   "use": "الطبقة اللي بتستقبل الصورة في آخر العين.",
+   "ex2": "A damaged retina affects sight.",
+   "ex2_ar": "الشبكية المتأذية بتأثر على النظر.",
+   "rel": "iris, pupil"
+  },
+  {
+   "w": "eardrum",
+   "ipa": "/ˈɪədrʌm/",
+   "pron": "إيردرام",
+   "pos": "n.",
+   "ar": "طبلة الأذن",
+   "ex": "The loud bang burst his eardrum.",
+   "ex_ar": "الصوت العالي فجّر طبلة ودنه.",
+   "use": "الغشاء الرقيق جوه الودن اللي بينقل الصوت.",
+   "ex2": "Her eardrum healed in a month.",
+   "ex2_ar": "طبلة ودنها خفت في شهر.",
+   "rel": "ear, hearing"
+  },
+  {
+   "w": "navel",
+   "ipa": "/ˈneɪvl/",
+   "pron": "نيفل",
+   "pos": "n.",
+   "ar": "سرة",
+   "ex": "The baby's navel healed after a week.",
+   "ex_ar": "سرة البيبي خفت بعد أسبوع.",
+   "use": "العلامة في نص البطن مكان الحبل السري.",
+   "ex2": "A piercing decorated her navel.",
+   "ex2_ar": "بيرسنج مزين سرتها.",
+   "rel": "abdomen, belly"
+  }
+ ],
+ "grammar": {
+  "title": "hardly ... when / scarcely ... when",
+  "ar": "Hardly/Scarcely + had + فاعل + تصريف تالت + when + جملة: بالكاد حصلت الحاجة لما التانية حصلت فوراً. Hardly had the ambulance arrived when he fainted. (بالكاد وصلت الإسعاف لما أغمى عليه). نفس قلب no sooner لكن بنستخدم when مش than. ممنوع تقول hardly ... than.",
+  "examples": [
+   [
+    "Hardly had the ambulance arrived when he fainted.",
+    "بالكاد وصلت الإسعاف لما أغمى عليه."
+   ],
+   [
+    "Scarcely had she swallowed the pill when she felt dizzy.",
+    "بالكاد بلعت الحباية لما حست بدوخة."
+   ],
+   [
+    "Hardly had he opened his eyes when the pain returned.",
+    "بالكاد فتح عينيه لما الألم رجع."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why were you at the hospital?",
+   "ar": "ليه كنت في المستشفى؟"
+  },
+  {
+   "spk": "B",
+   "text": "Hardly had I eaten when my stomach hurt.",
+   "ar": "بالكاد كلت لما بطني وجعتني."
+  },
+  {
+   "spk": "A",
+   "text": "What did the doctor say?",
+   "ar": "الدكتور قال إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "My intestine is inflamed.",
+   "ar": "أمعائي ملتهبة."
+  },
+  {
+   "spk": "A",
+   "text": "Anything else wrong?",
+   "ar": "في حاجة تانية؟"
+  },
+  {
+   "spk": "B",
+   "text": "My tonsils are swollen too.",
+   "ar": "ولوزتي ورمانة كمان."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Hardly had the ambulance arrived ___ he fainted.",
+   "options": [
+    "when",
+    "than",
+    "then",
+    "as"
+   ],
+   "answer": 0,
+   "why": "hardly ... when مش than."
+  },
+  {
+   "type": "mcq",
+   "q": "'Scarcely had she swallowed the pill when she felt dizzy' means she felt dizzy ___.",
+   "options": [
+    "right after the pill",
+    "before the pill",
+    "without the pill",
+    "instead of the pill"
+   ],
+   "answer": 0,
+   "why": "الدوخة جات فوراً بعد البلع."
+  },
+  {
+   "type": "mcq",
+   "q": "Blood travels back to the heart through a ___.",
+   "options": [
+    "vein",
+    "artery",
+    "gland",
+    "sinus"
+   ],
+   "answer": 0,
+   "why": "vein = وريد؛ artery = شريان خارج من القلب."
+  },
+  {
+   "type": "mcq",
+   "q": "The organ that makes insulin is the ___.",
+   "options": [
+    "pancreas",
+    "spleen",
+    "kidney",
+    "liver"
+   ],
+   "answer": 0,
+   "why": "pancreas = البنكرياس."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bladder\" mean?",
+   "options": [
+    "أمعاء",
+    "مثانة",
+    "وريد",
+    "شريان"
+   ],
+   "answer": 1,
+   "why": "bladder = مثانة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gland\" mean?",
+   "options": [
+    "لوزة",
+    "منخر / فتحة الأنف",
+    "جيب أنفي",
+    "غدة"
+   ],
+   "answer": 3,
+   "why": "gland = غدة"
+  },
+  {
+   "type": "fill",
+   "q": "Fatty food harms the ___.",
+   "answers": [
+    "liver"
+   ],
+   "why": "الكلمة المناسبة هنا: liver (كبد)"
+  },
+  {
+   "type": "fill",
+   "q": "The test checks ___ movement.",
+   "answers": [
+    "bowel"
+   ],
+   "why": "الكلمة المناسبة هنا: bowel (أمعاء / قولون)"
+  },
+  {
+   "type": "fill",
+   "q": "He breathed in through one ___.",
+   "answers": [
+    "nostril"
+   ],
+   "why": "الكلمة المناسبة هنا: nostril (منخر / فتحة الأنف)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ gives the eye its colour.",
+   "answers": [
+    "iris"
+   ],
+   "why": "الكلمة المناسبة هنا: iris (قزحية)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "arrived",
+    "had",
+    "when",
+    "the",
+    "Hardly",
+    "ambulance",
+    "fainted.",
+    "he"
+   ],
+   "answer": "Hardly had the ambulance arrived when he fainted.",
+   "hint": "بالكاد وصلت الإسعاف لما أغمى عليه.",
+   "why": "الجملة الصح: Hardly had the ambulance arrived when he fainted."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بالكاد بلعت الحباية لما حست بدوخة.",
+   "answers": [
+    "Scarcely had she swallowed the pill when she felt dizzy."
+   ],
+   "why": "الجملة: Scarcely had she swallowed the pill when she felt dizzy."
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "Why",
+    "were",
+    "hospital?",
+    "you",
+    "at"
+   ],
+   "answer": "Why were you at the hospital?",
+   "hint": "ليه كنت في المستشفى؟",
+   "why": "الجملة الصح: Why were you at the hospital?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بالكاد كلت لما بطني وجعتني.",
+   "answers": [
+    "Hardly had I eaten when my stomach hurt."
+   ],
+   "why": "الجملة: Hardly had I eaten when my stomach hurt."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"kidney\" mean?",
+   "options": [
+    "كلية",
+    "شريان",
+    "منخر / فتحة الأنف",
+    "بنكرياس"
+   ],
+   "answer": 0,
+   "why": "kidney = كلية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vein\" mean?",
+   "options": [
+    "وريد",
+    "بنكرياس",
+    "منخر / فتحة الأنف",
+    "بؤبؤ / حدقة"
+   ],
+   "answer": 0,
+   "why": "vein = وريد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gland\" mean?",
+   "options": [
+    "جيب أنفي",
+    "كلية",
+    "قزحية",
+    "غدة"
+   ],
+   "answer": 3,
+   "why": "gland = غدة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gum\" mean?",
+   "options": [
+    "كلية",
+    "وريد",
+    "لثة",
+    "قزحية"
+   ],
+   "answer": 2,
+   "why": "gum = لثة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"retina\" mean?",
+   "options": [
+    "طحال",
+    "وريد",
+    "شبكية",
+    "كلية"
+   ],
+   "answer": 2,
+   "why": "retina = شبكية"
+  }
+ ]
+}
