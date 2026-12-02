@@ -1,4 +1,4 @@
-const SHELL='lingua-shell-v28',DATA='lingua-data-v13';
+const SHELL='lingua-shell-v29',DATA='lingua-data-v13';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(['/','/app.js','/net.js','/fx.js','/vis.js','/style.css','/icon.svg','/icon-192.png','/manifest.webmanifest'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==SHELL&&k!==DATA).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 self.addEventListener('push',e=>{let d={title:'Lingua Academy',body:''};try{d=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(d.title,{body:d.body,icon:'/icon-192.png',badge:'/icon.svg',data:{url:d.url||'/'}}))});

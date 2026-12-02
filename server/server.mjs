@@ -18,7 +18,7 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const webpush = createRequire(import.meta.url)('web-push');
-import { decide, localParts } from './notify.mjs';
+import { decide, localParts, formatMsg } from './notify.mjs';
 import { speechMatch } from './speak.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,6 +59,8 @@ CREATE TABLE IF NOT EXISTS chat_messages(id INTEGER PRIMARY KEY, user_id INTEGER
 CREATE INDEX IF NOT EXISTS idx_chat ON chat_messages(user_id, lang, id);
 CREATE TABLE IF NOT EXISTS push_subs(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, endpoint TEXT UNIQUE NOT NULL, sub TEXT NOT NULL, tz TEXT NOT NULL DEFAULT 'Africa/Cairo', created_at INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS notif_log(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, kind TEXT NOT NULL, day TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS streak_state(user_id INTEGER NOT NULL, lang TEXT NOT NULL, freezes INTEGER NOT NULL DEFAULT 1, earn_days INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id,lang));
+CREATE TABLE IF NOT EXISTS streak_freezes(user_id INTEGER NOT NULL, lang TEXT NOT NULL, day TEXT NOT NULL, at INTEGER NOT NULL, notified INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id,lang,day));
 CREATE TABLE IF NOT EXISTS review_log(user_id INTEGER NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(user_id, day));
 CREATE TABLE IF NOT EXISTS lesson_state(user_id INTEGER NOT NULL, lesson_id TEXT NOT NULL, state TEXT NOT NULL, updated_at INTEGER NOT NULL, PRIMARY KEY(user_id, lesson_id));
 CREATE TABLE IF NOT EXISTS login_log(id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, at INTEGER NOT NULL, kind TEXT NOT NULL);
@@ -218,19 +220,40 @@ const DEFAULT_SETTINGS = { uiLang: 'ar', theme: 'auto', teacher: 'female', speed
 const need = (o, ...k) => { for (const x of k) if (o[x] === undefined || o[x] === null || o[x] === '') throw new HttpErr(400, 'Missing ' + x); };
 
 function addXp(uid, amount, reason, lang) { if (!lang) { try { lang = JSON.parse(db.prepare('SELECT settings FROM users WHERE id=?').get(uid).settings).learning; } catch { } } db.prepare('INSERT INTO xp_log(user_id,amount,reason,day,at,lang) VALUES(?,?,?,?,?,?)').run(uid, amount, reason, dayStr(), Date.now(), LANGS.includes(lang) ? lang : 'en'); }
+// The previous day string, in the same timezone dayStr uses (Africa/Cairo).
+const prevDay = s => dayStr(new Date(s + 'T12:00:00Z').getTime() - 86400000);
+// Streak rules: a day counts only when at least one lesson was PASSED that day (xp_log reason='lesson').
+// One missed day is covered automatically by a streak freeze when the learner has one; a miss with no
+// freeze left resets the streak to zero. A freeze is consumed only when it actually saves the streak
+// (exactly one missed day), never when the gap is already too large to save.
+function applyStreakPolicy(uid, lang, lessonDays, today) {
+  if (!lessonDays.length || lessonDays[0] === today) return;
+  const anchor = prevDay(today);
+  if (lessonDays[0] === anchor || lessonDays[0] !== prevDay(anchor)) return;
+  db.prepare('INSERT OR IGNORE INTO streak_state(user_id,lang,freezes,earn_days) VALUES(?,?,1,0)').run(uid, lang);
+  const st = db.prepare('SELECT freezes FROM streak_state WHERE user_id=? AND lang=?').get(uid, lang);
+  if (st.freezes > 0) {
+    const r = db.prepare('INSERT OR IGNORE INTO streak_freezes(user_id,lang,day,at) VALUES(?,?,?,?)').run(uid, lang, anchor, Date.now());
+    if (r.changes) db.prepare('UPDATE streak_state SET freezes=freezes-1, earn_days=0 WHERE user_id=? AND lang=?').run(uid, lang);
+  }
+}
 function stats(uid, lang) {
   // Points, level and streak are kept separately for each language (xp_log.lang).
   const xp = db.prepare('SELECT COALESCE(SUM(amount),0) s FROM xp_log WHERE user_id=? AND lang=?').get(uid, lang).s;
-  const days = db.prepare('SELECT DISTINCT day FROM xp_log WHERE user_id=? AND lang=? ORDER BY day DESC').all(uid, lang).map(r => r.day);
+  const lessonDays = db.prepare("SELECT DISTINCT day FROM xp_log WHERE user_id=? AND lang=? AND reason='lesson' ORDER BY day DESC").all(uid, lang).map(r => r.day);
+  applyStreakPolicy(uid, lang, lessonDays, dayStr());
+  const frozen = db.prepare('SELECT day FROM streak_freezes WHERE user_id=? AND lang=?').all(uid, lang).map(r => r.day);
+  const days = [...new Set([...lessonDays, ...frozen])].sort().reverse();
   let streak = 0; let d = new Date(); if (days[0] !== dayStr()) d = new Date(Date.now() - 86400000);
   for (;;) { const s = dayStr(d.getTime()); if (days.includes(s)) { streak++; d = new Date(d.getTime() - 86400000); } else break; }
+  const streakFreezes = (db.prepare('SELECT freezes f FROM streak_state WHERE user_id=? AND lang=?').get(uid, lang) || { f: 1 }).f;
   const done = db.prepare('SELECT COUNT(*) c, COALESCE(AVG(best_score),0) a FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=? AND l.lang=?').get(uid, lang);
   const total = db.prepare('SELECT COUNT(*) c FROM lessons WHERE lang=? AND published=1').get(lang).c;
   const words = db.prepare('SELECT COUNT(*) c FROM vocab WHERE user_id=? AND lang=?').get(uid, lang).c;
   const due = db.prepare('SELECT COUNT(*) c FROM vocab WHERE user_id=? AND lang=? AND due<=?').get(uid, lang, Date.now()).c;
   const today = db.prepare('SELECT COALESCE(SUM(amount),0) s FROM xp_log WHERE user_id=? AND day=? AND lang=?').get(uid, dayStr(), lang).s;
   const level = Math.floor(Math.sqrt(xp / 50)) + 1;
-  return { xp, level, streak, lessonsDone: done.c, lessonsTotal: total, avgScore: Math.round(done.a), words, dueWords: due, todayXp: today };
+  return { xp, level, streak, streakFreezes, lessonsDone: done.c, lessonsTotal: total, avgScore: Math.round(done.a), words, dueWords: due, todayXp: today };
 }
 
 const routes = [];
@@ -360,8 +383,15 @@ R('POST', '/api/lessons/:id/complete', async (req, res, q, p) => {
   const prev = db.prepare('SELECT * FROM progress WHERE user_id=? AND lesson_id=?').get(u.id, p.id);
   const PASS = 70; let xp = 0;
   if (score >= PASS) {
+    const hadLessonToday = !!db.prepare("SELECT 1 FROM xp_log WHERE user_id=? AND lang=? AND reason='lesson' AND day=? LIMIT 1").get(u.id, les.lang, dayStr());
     db.prepare('INSERT INTO progress(user_id,lesson_id,best_score,attempts,completed_at) VALUES(?,?,?,1,?) ON CONFLICT(user_id,lesson_id) DO UPDATE SET best_score=MAX(best_score,excluded.best_score), attempts=attempts+1, completed_at=excluded.completed_at').run(u.id, p.id, score, Date.now());
     xp = prev ? 5 : 20 + Math.round(score / 10); addXp(u.id, xp, 'lesson', les.lang);
+    // Streak freeze re-earn: 7 days with a passed lesson earn back one freeze (max 1).
+    try {
+      db.prepare('INSERT OR IGNORE INTO streak_state(user_id,lang,freezes,earn_days) VALUES(?,?,1,0)').run(u.id, les.lang);
+      const st = db.prepare('SELECT freezes, earn_days FROM streak_state WHERE user_id=? AND lang=?').get(u.id, les.lang);
+      if (st.freezes < 1 && !hadLessonToday) { const n = st.earn_days + 1; db.prepare('UPDATE streak_state SET freezes=?, earn_days=? WHERE user_id=? AND lang=?').run(n >= 7 ? 1 : st.freezes, n >= 7 ? 0 : n, u.id, les.lang); }
+    } catch { }
   }
   db.prepare('DELETE FROM lesson_state WHERE user_id=? AND lesson_id=?').run(u.id, p.id);
   for (const w of (Array.isArray(b.wrong) ? b.wrong.slice(0, 30) : [])) db.prepare('INSERT INTO errors(user_id,lang,lesson_id,item,at) VALUES(?,?,?,?,?)').run(u.id, les.lang, p.id, String(w).slice(0, 200), Date.now());
@@ -842,12 +872,25 @@ export async function runNotifier(now = Date.now(), send = (sub, payload) => web
   const users = db.prepare('SELECT DISTINCT u.* FROM users u JOIN push_subs p ON p.user_id=u.id').all(); const sent = [];
   for (const u of users) {
     const st = JSON.parse(u.settings); const subs = db.prepare('SELECT * FROM push_subs WHERE user_id=?').all(u.id); const tz = subs[0].tz;
-    const { day } = localParts(now, tz); const lang = st.learning || 'en';
+    const { day, hour, minute } = localParts(now, tz); const lang = st.learning || 'en';
     const s = stats(u.id, lang); const last = db.prepare('SELECT MAX(at) m FROM xp_log WHERE user_id=?').get(u.id).m;
     const xpToday = db.prepare('SELECT COUNT(*) c FROM xp_log WHERE user_id=? AND day=?').get(u.id, dayStr(now, tz)).c;
+    const lessonToday = db.prepare("SELECT COUNT(*) c FROM xp_log WHERE user_id=? AND day=? AND reason='lesson'").get(u.id, dayStr(now, tz)).c > 0;
+    // Freeze-used notice: one push when a freeze just saved the streak. Old unnoticed freezes are skipped quietly.
+    try {
+      const fresh = db.prepare('SELECT day FROM streak_freezes WHERE user_id=? AND lang=? AND notified=0 AND at>?').all(u.id, lang, now - 3 * 86400e3);
+      db.prepare('UPDATE streak_freezes SET notified=1 WHERE user_id=? AND lang=? AND notified=0 AND at<=?').run(u.id, lang, now - 3 * 86400e3);
+      const mins = hour * 60 + minute;
+      if (fresh.length && st.notifications !== false && mins >= 8 * 60 && mins <= 22 * 60 + 30) {
+        const m = formatMsg('freeze', s.streak, st.uiLang, lang, Number(day.replace(/-/g, '')));
+        db.prepare('INSERT INTO notif_log(user_id,kind,day,at) VALUES(?,?,?,?)').run(u.id, 'freeze', day, now); // log first so a crash can never double-send
+        db.prepare('UPDATE streak_freezes SET notified=1 WHERE user_id=? AND lang=? AND notified=0').run(u.id, lang);
+        for (const sub of subs) { try { await send(JSON.parse(sub.sub), JSON.stringify({ title: m.title, body: m.body, url: '/#/learn' })); } catch (e) { if (e.statusCode === 404 || e.statusCode === 410) db.prepare('DELETE FROM push_subs WHERE id=?').run(sub.id); else console.error('push failed', e.statusCode || e.message); } }
+      }
+    } catch (e) { console.error('freeze notice', e.message); }
     const daysInactive = last ? Math.floor((now - last) / 864e5) : 0;
     const sentToday = db.prepare('SELECT kind FROM notif_log WHERE user_id=? AND day=?').all(u.id, day).map(r => r.kind);
-    const d = decide({ enabled: st.notifications !== false, reminderTime: st.reminderTime, reminderTimes: st.reminderTimes, tz, uiLang: st.uiLang, learning: lang, practicedToday: xpToday > 0, streak: s.streak, dueWords: s.dueWords, daysInactive, sentToday, now });
+    const d = decide({ enabled: st.notifications !== false, reminderTime: st.reminderTime, reminderTimes: st.reminderTimes, tz, uiLang: st.uiLang, learning: lang, practicedToday: xpToday > 0, lessonToday, streak: s.streak, dueWords: s.dueWords, daysInactive, sentToday, now });
     if (!d) continue;
     db.prepare('INSERT INTO notif_log(user_id,kind,day,at) VALUES(?,?,?,?)').run(u.id, d.kind, day, now); // log first so a crash can never double-send
     for (const sub of subs) { try { await send(JSON.parse(sub.sub), JSON.stringify({ title: d.title, body: d.body, url: '/#/learn' })); sent.push({ user: u.id, kind: d.kind }); } catch (e) { if (e.statusCode === 404 || e.statusCode === 410) db.prepare('DELETE FROM push_subs WHERE id=?').run(sub.id); else console.error('push failed', e.statusCode || e.message); } }
@@ -855,7 +898,7 @@ export async function runNotifier(now = Date.now(), send = (sub, payload) => web
   return sent;
 }
 // Guest cleanup: anonymous guest accounts with no activity for 30+ days are deleted with all their data. Upgraded accounts are never touched (role changes on upgrade).
-const GUEST_TTL_MS = 30 * 86400e3, USER_TABLES = ['activity','review_items', 'attempts', 'challenge_claims', 'chat_messages', 'errors', 'exam_sessions', 'invite_codes', 'lesson_state', 'level_results', 'notif_log', 'placements', 'plans', 'progress', 'push_subs', 'reset_tokens', 'review_log', 'social_settings', 'story_progress', 'vocab', 'xp_log'];
+const GUEST_TTL_MS = 30 * 86400e3, USER_TABLES = ['activity','review_items', 'attempts', 'challenge_claims', 'chat_messages', 'errors', 'exam_sessions', 'invite_codes', 'lesson_state', 'level_results', 'notif_log', 'placements', 'plans', 'progress', 'push_subs', 'reset_tokens', 'review_log', 'social_settings', 'streak_freezes', 'streak_state', 'story_progress', 'vocab', 'xp_log'];
 function cleanupGuests(now = Date.now()) {
   const cut = now - GUEST_TTL_MS; const ids = db.prepare("SELECT id FROM users WHERE role='guest' AND created_at<?").all(cut).map(r => r.id); let removed = 0;
   for (const id of ids) {
