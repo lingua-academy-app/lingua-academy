@@ -298,7 +298,12 @@ R('POST', '/api/auth/reset', async (req, res) => {
   db.prepare('UPDATE reset_tokens SET used=1 WHERE token_hash=?').run(h);
   json(res, 200, { ok: true });
 });
-R('GET', '/api/me', async (req, res) => { const u = authUser(req); const s = JSON.parse(u.settings); json(res, 200, { user: pub(u), stats: stats(u.id, s.learning || 'en') }); });
+R('GET', '/api/me', async (req, res) => {
+  const u = authUser(req); const s = JSON.parse(u.settings);
+  // Record a returning visit (guest or registered) so the owner panel sees everyone who opens the app, throttled to one row per user per hour.
+  try { const last = db.prepare('SELECT MAX(at) m FROM login_log WHERE user_id=?').get(u.id).m || 0; if (Date.now() - last > 3600e3) db.prepare('INSERT INTO login_log(user_id,at,kind) VALUES(?,?,?)').run(u.id, Date.now(), 'visit'); } catch { }
+  json(res, 200, { user: pub(u), stats: stats(u.id, s.learning || 'en') });
+});
 R('PUT', '/api/me', async (req, res) => {
   const u = authUser(req); const b = await body(req); const s = { ...JSON.parse(u.settings) };
   const allow = { uiLang: ['ar', 'en', 'de'], theme: ['auto', 'light', 'dark'], teacher: ['female', 'male'], speed: ['slow', 'normal', 'fast'], learning: LANGS };

@@ -131,6 +131,23 @@ await T('failed logins are audited; repeated failures raise a security notificat
   for (let i = 0; i < 5; i++) await call('POST', '/owner/login', { email: 'boss@academy.test', password: 'bad-bad-bad-' + i });
   const a = (await call('GET', '/owner/audit?action=login_failed', null, OT)).j; assert.ok(a.total >= 5 && a.items[0].at); assert.ok((await call('GET', '/owner/notifications?kind=unusual', null, OT)).j.total >= 1); const all = (await call('GET', '/owner/audit', null, OT)).j.items.map(x => x.action); for (const k of ['user_registered', 'login', 'owner_password_changed', 'points_changed']) assert.ok(all.includes(k) || a.actions.includes(k), k);
 });
+await T('owner guests endpoint lists everyone: guests AND registered accounts, with chosen language', async () => {
+  const freshGuest = (await call('POST', '/auth/guest', { name: 'Guesty' })).j;
+  const gl = (await call('GET', '/owner/guests', null, OT)).j;
+  const kinds = new Set(gl.items.map(x => x.kind)); assert.ok(kinds.has('guest') && kinds.has('user'), 'both guests and registered appear');
+  const sara = gl.items.find(x => x.email === 'sara@t.co'); assert.ok(sara && sara.learning === 'en', 'registered row has chosen language');
+  const g = gl.items.find(x => x.id === freshGuest.user.id); assert.ok(g && g.kind === 'guest' && g.name === 'Guesty' && g.learning === 'en', 'guest row with chosen language');
+  assert.ok(gl.totalAll >= gl.total && gl.items.every(x => x.lastAt >= x.createdAt));
+});
+await T('a returning user who opens the app without signing in is recorded as a visit (hourly throttle)', async () => {
+  const fresh = await reg('returner@t.co', 'Returner');
+  const before = db.prepare("SELECT COUNT(*) c FROM login_log WHERE user_id=? AND kind='visit'").get(fresh.user.id).c;
+  assert.equal((await call('GET', '/me', null, fresh.token)).s, 200);
+  const after = db.prepare("SELECT COUNT(*) c FROM login_log WHERE user_id=? AND kind='visit'").get(fresh.user.id).c;
+  assert.equal(after, before + 1, 'first open recorded');
+  assert.equal((await call('GET', '/me', null, fresh.token)).s, 200);
+  assert.equal(db.prepare("SELECT COUNT(*) c FROM login_log WHERE user_id=? AND kind='visit'").get(fresh.user.id).c, after, 'second open inside the hour not duplicated');
+});
 await T('owner page is served at /owner; learner app still at /; data persists after restart', async () => {
   assert.match(await (await fetch(B + '/owner')).text(), /Lingua Owner/); assert.doesNotMatch(await (await fetch(B + '/')).text(), /Lingua Owner/);
   srv.kill(); await sleep(500); const s2 = spawn('node', ['--no-warnings', 'server/server.mjs'], { env, stdio: 'ignore' }); await sleep(2200);
