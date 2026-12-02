@@ -1,0 +1,566 @@
+{
+ "id": "en-c1-u36-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 36,
+ "unit_title": "Beliefs and worship",
+ "order": 3,
+ "title": "Belief concepts: generic articles",
+ "goal": "Name belief concepts, and use articles for general statements.",
+ "explain_ar": "الدرس ده عن مفاهيم الإيمان: miracle, saint, demon, paradise, heaven, hell, sacred, holy, spiritual, soul, resurrection, sin, fasting, devout, pious, secular, divine, omen, prophecy, schism. وفي القواعد: الأدوات للتعميم.",
+ "vocab": [
+  {
+   "w": "miracle",
+   "ipa": "/ˈmɪrəkl/",
+   "pron": "ميراكَل",
+   "pos": "n.",
+   "ar": "معجزة",
+   "ex": "They prayed for a miracle.",
+   "ex_ar": "صلوا عشان معجزة.",
+   "use": "حدث خارق مش بيتفسر بالعلم.",
+   "ex2": "Her recovery was a miracle.",
+   "ex2_ar": "شفاها كان معجزة.",
+   "rel": "wonder, marvel"
+  },
+  {
+   "w": "saint",
+   "ipa": "/seɪnt/",
+   "pron": "سينت",
+   "pos": "n.",
+   "ar": "قديس",
+   "ex": "Saint George fought the dragon.",
+   "ex_ar": "القديس جورج حارب التنين.",
+   "use": "شخص مقدس بيتكرم بعد موته.",
+   "ex2": "The church is named after a saint.",
+   "ex2_ar": "الكنيسة متسمية على اسم قديس.",
+   "rel": "holy person",
+   "ant": "sinner"
+  },
+  {
+   "w": "demon",
+   "ipa": "/ˈdiːmən/",
+   "pron": "ديمَن",
+   "pos": "n.",
+   "ar": "شيطان",
+   "ex": "The story tells of demons.",
+   "ex_ar": "القصة بتحكي عن شياطين.",
+   "use": "روح شريرة؛ وكمان هوس داخلي.",
+   "ex2": "He fought his own demons.",
+   "ex2_ar": "حارب شياطينه الداخلية (مجاز).",
+   "rel": "devil, evil spirit",
+   "ant": "angel"
+  },
+  {
+   "w": "paradise",
+   "ipa": "/ˈpærədaɪs/",
+   "pron": "بارادايس",
+   "pos": "n.",
+   "ar": "الجنة",
+   "ex": "They believed in paradise.",
+   "ex_ar": "كانوا مؤمنين بالجنة.",
+   "use": "الجنة؛ وكمان مكان مثالي.",
+   "ex2": "The island is a paradise.",
+   "ex2_ar": "الجزيرة جنة (مجاز).",
+   "rel": "heaven, eden",
+   "ant": "hell"
+  },
+  {
+   "w": "heaven",
+   "ipa": "/ˈhevn/",
+   "pron": "هيفِن",
+   "pos": "n.",
+   "ar": "السماء",
+   "ex": "She looked up to heaven.",
+   "ex_ar": "بصت فوق للسماء.",
+   "use": "السماء والجنة.",
+   "ex2": "Thank heaven you are safe.",
+   "ex2_ar": "الحمد لله إنك بخير.",
+   "rel": "paradise, sky",
+   "ant": "hell"
+  },
+  {
+   "w": "hell",
+   "ipa": "/hel/",
+   "pron": "هيل",
+   "pos": "n.",
+   "ar": "الجحيم",
+   "ex": "He feared hell.",
+   "ex_ar": "كان بيخاف من الجحيم.",
+   "use": "جهنم؛ وكمان معاناة شديدة (مجاز).",
+   "ex2": "The traffic was hell.",
+   "ex2_ar": "الزحمة كانت جحيم (مجاز).",
+   "rel": "underworld, inferno",
+   "ant": "heaven"
+  },
+  {
+   "w": "sacred",
+   "ipa": "/ˈseɪkrɪd/",
+   "pron": "سيكرِد",
+   "pos": "adj.",
+   "ar": "مقدس",
+   "ex": "This is a sacred place.",
+   "ex_ar": "ده مكان مقدس.",
+   "use": "مقدس ومتعلق بالدين.",
+   "ex2": "The cow is sacred in India.",
+   "ex2_ar": "البقرة مقدسة في الهند.",
+   "rel": "holy, blessed",
+   "ant": "profane"
+  },
+  {
+   "w": "holy",
+   "ipa": "/ˈhəʊli/",
+   "pron": "هولي",
+   "pos": "adj.",
+   "ar": "مقدس",
+   "ex": "Friday is a holy day.",
+   "ex_ar": "الجمعة يوم مقدس.",
+   "use": "مقدس أو متدين جدا.",
+   "ex2": "They drank from the holy well.",
+   "ex2_ar": "شربوا من البير المقدس.",
+   "rel": "sacred, blessed",
+   "ant": "unholy"
+  },
+  {
+   "w": "spiritual",
+   "ipa": "/ˈspɪrɪtʃuəl/",
+   "pron": "سبيريتشوَال",
+   "pos": "adj.",
+   "ar": "روحاني",
+   "ex": "Music gives her spiritual peace.",
+   "ex_ar": "الموسيقى بتديها سلام روحاني.",
+   "use": "متعلق بالروح مش المادة.",
+   "ex2": "He went on a spiritual journey.",
+   "ex2_ar": "راح في رحلة روحانية.",
+   "rel": "religious, inner",
+   "ant": "material"
+  },
+  {
+   "w": "soul",
+   "ipa": "/səʊl/",
+   "pron": "سول",
+   "pos": "n.",
+   "ar": "روح",
+   "ex": "She has a kind soul.",
+   "ex_ar": "عندها روح طيبة.",
+   "use": "الروح؛ وكمان موسيقى السول.",
+   "ex2": "He sold his soul for money (مجاز).",
+   "ex2_ar": "باع روحه عشان الفلوس (مجاز).",
+   "rel": "spirit, essence",
+   "ant": "body"
+  },
+  {
+   "w": "resurrection",
+   "ipa": "/ˌrezəˈrekʃn/",
+   "pron": "ريزَريكشن",
+   "pos": "n.",
+   "ar": "القيامة",
+   "ex": "Christians celebrate the resurrection.",
+   "ex_ar": "المسيحيين بيحتفلوا بالقيامة.",
+   "use": "الرجوع للحياة بعد الموت.",
+   "ex2": "The film shows his resurrection.",
+   "ex2_ar": "الفيلم بيوري قيامته.",
+   "rel": "rising, rebirth"
+  },
+  {
+   "w": "sin",
+   "ipa": "/sɪn/",
+   "pron": "سين",
+   "pos": "n.",
+   "ar": "ذنب",
+   "ex": "He confessed his sins.",
+   "ex_ar": "اعترف بذنوبه.",
+   "use": "ذنب أو معصية في حق ربنا.",
+   "ex2": "Greed is a deadly sin.",
+   "ex2_ar": "الطمع من الكباير.",
+   "rel": "wrongdoing, transgression",
+   "ant": "virtue"
+  },
+  {
+   "w": "fasting",
+   "ipa": "/ˈfɑːstɪŋ/",
+   "pron": "فاستِنغ",
+   "pos": "n.",
+   "ar": "الصيام",
+   "ex": "Fasting is hard in summer.",
+   "ex_ar": "الصيام صعب في الصيف.",
+   "use": "الامتناع عن الأكل والشرب للعبادة.",
+   "ex2": "Fasting purifies the body.",
+   "ex2_ar": "الصيام بينقي الجسم.",
+   "rel": "abstinence"
+  },
+  {
+   "w": "devout",
+   "ipa": "/dɪˈvaʊt/",
+   "pron": "ديفاوت",
+   "pos": "adj.",
+   "ar": "متدين",
+   "ex": "She is a devout Muslim.",
+   "ex_ar": "هي مسلمة متدينة.",
+   "use": "متدين ومخلص في عبادته.",
+   "ex2": "The devout family prays together.",
+   "ex2_ar": "العيلة المتدينة بتصلي مع بعض.",
+   "rel": "pious, religious",
+   "ant": "irreligious"
+  },
+  {
+   "w": "pious",
+   "ipa": "/ˈpaɪəs/",
+   "pron": "بايَس",
+   "pos": "adj.",
+   "ar": "تقي",
+   "ex": "The pious man gave to charity.",
+   "ex_ar": "الرجل التقي اتصدق.",
+   "use": "ورع ومتدين بإخلاص (ساعات بمبالغة).",
+   "ex2": "She made a pious donation.",
+   "ex2_ar": "قدمت تبرع تقي.",
+   "rel": "devout, godly",
+   "ant": "impious"
+  },
+  {
+   "w": "secular",
+   "ipa": "/ˈsekjələ/",
+   "pron": "سيكيولَر",
+   "pos": "adj.",
+   "ar": "علماني",
+   "ex": "France is a secular state.",
+   "ex_ar": "فرنسا دولة علمانية.",
+   "use": "مش ديني؛ منفصل عن الدين.",
+   "ex2": "He prefers secular music.",
+   "ex2_ar": "يفضل الموسيقى العلمانية (مش الدينية).",
+   "rel": "non-religious, worldly",
+   "ant": "religious"
+  },
+  {
+   "w": "divine",
+   "ipa": "/dɪˈvaɪn/",
+   "pron": "ديفاين",
+   "pos": "adj.",
+   "ar": "إلهي",
+   "ex": "They believed in divine justice.",
+   "ex_ar": "كانوا مؤمنين بالعدل الإلهي.",
+   "use": "متعلق بربنا؛ وكمان رائع (مجاز).",
+   "ex2": "The cake tastes divine (مجاز).",
+   "ex2_ar": "الكيكة طعمها رائع (مجاز).",
+   "rel": "godly, heavenly",
+   "ant": "earthly"
+  },
+  {
+   "w": "omen",
+   "ipa": "/ˈəʊmən/",
+   "pron": "أومِن",
+   "pos": "n.",
+   "ar": "فأل",
+   "ex": "A black cat is a bad omen.",
+   "ex_ar": "القطة السودا فأل وحش.",
+   "use": "علامة بتنبأ بالمستقبل.",
+   "ex2": "The rainbow was a good omen.",
+   "ex2_ar": "قوس قزح كان فأل حلو.",
+   "rel": "sign, portent"
+  },
+  {
+   "w": "prophecy",
+   "ipa": "/ˈprɒfəsi/",
+   "pron": "بروفِسي",
+   "pos": "n.",
+   "ar": "نبوءة",
+   "ex": "The prophecy came true.",
+   "ex_ar": "النبوءة اتحققت.",
+   "use": "تنبؤ بالمستقبل.",
+   "ex2": "The old prophecy spoke of a king.",
+   "ex2_ar": "النبوءة القديمة اتكلمت عن ملك.",
+   "rel": "prediction, foretelling"
+  },
+  {
+   "w": "schism",
+   "ipa": "/ˈskɪzm/",
+   "pron": "سكيزم",
+   "pos": "n.",
+   "ar": "انشقاق",
+   "ex": "The schism split the church.",
+   "ex_ar": "الانشقاق قسم الكنيسة.",
+   "use": "انقسام ديني أو سياسي كبير.",
+   "ex2": "The Great Schism was in 1054.",
+   "ex2_ar": "الانشقاق الكبير كان في 1054.",
+   "rel": "split, division",
+   "ant": "unity"
+  }
+ ],
+ "grammar": {
+  "title": "الأدوات للتعميم (a/the/بدون)",
+  "ar": "للتعميم عن فئة كاملة: A lion is dangerous = الأسد كائن خطر (أي أسد)، أو The lion is dangerous (الفئة كلها)، أو Lions are dangerous (بدون أداة للجمع). التلاتة صح لكل الفئات: The church، a church، churches.",
+  "examples": [
+   [
+    "The church has shaped history.",
+    "الكنيسة كفئة أثرت في التاريخ."
+   ],
+   [
+    "A chapel is smaller than a church.",
+    "الكنيسة الصغيرة أصغر من الكنيسة (أي واحدة)."
+   ],
+   [
+    "Mosques face Mecca.",
+    "المساجد بتتجه للقبلة (كله)."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is a chapel a church?",
+   "ar": "الكنيسة الصغيرة كنيسة؟"
+  },
+  {
+   "spk": "B",
+   "text": "A chapel is smaller than a church.",
+   "ar": "الكنيسة الصغيرة أصغر من الكنيسة."
+  },
+  {
+   "spk": "A",
+   "text": "And mosques?",
+   "ar": "والمساجد؟"
+  },
+  {
+   "spk": "B",
+   "text": "Mosques face Mecca.",
+   "ar": "المساجد بتتجه للقبلة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ lion is a dangerous animal.",
+   "options": [
+    "The",
+    "Some",
+    "These",
+    "Much"
+   ],
+   "answer": 0,
+   "why": "the + مفرد للفئة كلها."
+  },
+  {
+   "type": "mcq",
+   "q": "___ are places of worship.",
+   "options": [
+    "Mosques",
+    "A mosque",
+    "The mosque",
+    "That mosque"
+   ],
+   "answer": 0,
+   "why": "جمع بدون أداة للتعميم."
+  },
+  {
+   "type": "mcq",
+   "q": "___ church is smaller than ___ cathedral.",
+   "options": [
+    "A ... a",
+    "The ... an",
+    "An ... a",
+    "Some ... the"
+   ],
+   "answer": 0,
+   "why": "a للتعميم عن أي واحد."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who never eats pork for faith keeps ___.",
+   "options": [
+    "kosher",
+    "secular",
+    "sacred",
+    "divine"
+   ],
+   "answer": 0,
+   "why": "kosher = حلال يهودي (halal إسلامي)."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of sacred is ___.",
+   "options": [
+    "profane",
+    "holy",
+    "divine",
+    "pious"
+   ],
+   "answer": 0,
+   "why": "profane = مدنس (عكس مقدس)."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of heaven is ___.",
+   "options": [
+    "hell",
+    "paradise",
+    "omen",
+    "soul"
+   ],
+   "answer": 0,
+   "why": "hell = الجحيم."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"demon\" mean?",
+   "options": [
+    "الجحيم",
+    "شيطان",
+    "السماء",
+    "الجنة"
+   ],
+   "answer": 1,
+   "why": "demon = شيطان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soul\" mean?",
+   "options": [
+    "القيامة",
+    "ذنب",
+    "الصيام",
+    "روح"
+   ],
+   "answer": 3,
+   "why": "soul = روح"
+  },
+  {
+   "type": "fill",
+   "q": "___ George fought the dragon.",
+   "answers": [
+    "Saint"
+   ],
+   "why": "الكلمة المناسبة هنا: saint (قديس)"
+  },
+  {
+   "type": "fill",
+   "q": "This is a ___ place.",
+   "answers": [
+    "sacred"
+   ],
+   "why": "الكلمة المناسبة هنا: sacred (مقدس)"
+  },
+  {
+   "type": "fill",
+   "q": "He confessed his ___.",
+   "answers": [
+    "sins"
+   ],
+   "why": "الكلمة المناسبة هنا: sin (ذنب)"
+  },
+  {
+   "type": "fill",
+   "q": "A black cat is a bad ___.",
+   "answers": [
+    "omen"
+   ],
+   "why": "الكلمة المناسبة هنا: omen (فأل)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "has",
+    "church",
+    "The",
+    "history.",
+    "shaped"
+   ],
+   "answer": "The church has shaped history.",
+   "hint": "الكنيسة كفئة أثرت في التاريخ.",
+   "why": "الجملة الصح: The church has shaped history."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الكنيسة الصغيرة أصغر من الكنيسة (أي واحدة).",
+   "answers": [
+    "A chapel is smaller than a church."
+   ],
+   "why": "الجملة: A chapel is smaller than a church."
+  },
+  {
+   "type": "order",
+   "words": [
+    "A",
+    "church.",
+    "chapel",
+    "is",
+    "a",
+    "smaller",
+    "than"
+   ],
+   "answer": "A chapel is smaller than a church.",
+   "hint": "الكنيسة الصغيرة أصغر من الكنيسة.",
+   "why": "الجملة الصح: A chapel is smaller than a church."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الكنيسة الصغيرة كنيسة؟",
+   "answers": [
+    "Is a chapel a church?"
+   ],
+   "why": "الجملة: Is a chapel a church?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"miracle\" mean?",
+   "options": [
+    "معجزة",
+    "الجنة",
+    "ذنب",
+    "مقدس"
+   ],
+   "answer": 0,
+   "why": "miracle = معجزة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hell\" mean?",
+   "options": [
+    "إلهي",
+    "الصيام",
+    "روحاني",
+    "الجحيم"
+   ],
+   "answer": 3,
+   "why": "hell = الجحيم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soul\" mean?",
+   "options": [
+    "الصيام",
+    "معجزة",
+    "إلهي",
+    "روح"
+   ],
+   "answer": 3,
+   "why": "soul = روح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"devout\" mean?",
+   "options": [
+    "معجزة",
+    "السماء",
+    "متدين",
+    "إلهي"
+   ],
+   "answer": 2,
+   "why": "devout = متدين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"secular\" mean?",
+   "options": [
+    "شيطان",
+    "علماني",
+    "مقدس",
+    "نبوءة"
+   ],
+   "answer": 1,
+   "why": "secular = علماني"
+  }
+ ]
+}
