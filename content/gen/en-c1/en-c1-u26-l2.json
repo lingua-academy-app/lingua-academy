@@ -1,0 +1,544 @@
+{
+ "id": "en-c1-u26-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 26,
+ "unit_title": "Food, cooking and eating",
+ "order": 2,
+ "title": "Taste and food quality: no matter how / whatever",
+ "goal": "Describe tastes and food quality, and use no matter how and whatever.",
+ "explain_ar": "الدرس ده عن الطعم وجودة الأكل: savoury, tangy, rancid, stale, ripe, unripe, chewy, greasy, crumb, glaze, syrup, mouth-watering, appetizing, tasteless, pungent, aromatic, undercooked, overcooked, burnt, tinned. وفي القواعد: no matter how و whatever.",
+ "vocab": [
+  {
+   "w": "savoury",
+   "ipa": "/ˈseɪvəri/",
+   "pron": "سايڤَري",
+   "pos": "adj./n.",
+   "ar": "مالح (مش حلو)",
+   "ex": "I prefer savoury snacks to sweet ones.",
+   "ex_ar": "بفضل الحاجات المالحة عن الحلو.",
+   "use": "طعم مالح أو متبل، عكس sweet.",
+   "ex2": "She baked a savoury pie.",
+   "ex2_ar": "عملت فطيرة مالحة.",
+   "rel": "salty, spicy (عكس sweet)"
+  },
+  {
+   "w": "tangy",
+   "ipa": "/ˈtæŋi/",
+   "pron": "تانجي",
+   "pos": "adj.",
+   "ar": "حامض منعش",
+   "ex": "The sauce has a tangy lemon taste.",
+   "ex_ar": "الصوص طعمه حامض ليمون منعش.",
+   "use": "طعم حامض حاد ومنعش زي الليمون أو الزبادي.",
+   "ex2": "The yoghurt is fresh and tangy.",
+   "ex2_ar": "الزبادي فريش وطعمه حامض حلو.",
+   "rel": "zesty, sharp"
+  },
+  {
+   "w": "rancid",
+   "ipa": "/ˈrænsɪd/",
+   "pron": "رانْسِد",
+   "pos": "adj.",
+   "ar": "زنخ / فاسد",
+   "ex": "The butter smells rancid.",
+   "ex_ar": "الزبدة ريحتها زنخة.",
+   "use": "أكل فيه دهون باظ وريحته وحشة، خصوصاً زبدة أو زيت قديم.",
+   "ex2": "Throw away that rancid oil.",
+   "ex2_ar": "ارمي الزيت الزنخ ده.",
+   "rel": "stale, off (عكس fresh)"
+  },
+  {
+   "w": "stale",
+   "ipa": "/steɪl/",
+   "pron": "ستايل",
+   "pos": "adj.",
+   "ar": "بايت / مش طازج",
+   "ex": "The bread has gone stale.",
+   "ex_ar": "العيش بايت.",
+   "use": "أكل فقد طزاجته زي العيش البايت أو البسكويت المفتر.",
+   "ex2": "These biscuits are stale.",
+   "ex2_ar": "البسكويت ده بايت ومفتر.",
+   "rel": "old, dry (عكس fresh)"
+  },
+  {
+   "w": "ripe",
+   "ipa": "/raɪp/",
+   "pron": "رايب",
+   "pos": "adj.",
+   "ar": "ناضج / مستوي",
+   "ex": "The mangoes are ripe and sweet.",
+   "ex_ar": "المانجا مستوية وحلوة.",
+   "use": "فاكهة وصلت لمرحلة الأكل؛ عكسها unripe.",
+   "ex2": "A ripe banana is yellow.",
+   "ex2_ar": "الموز المستوي لونه أصفر.",
+   "rel": "mature, ready (عكس unripe)"
+  },
+  {
+   "w": "unripe",
+   "ipa": "/ʌnˈraɪp/",
+   "pron": "أنْرايب",
+   "pos": "adj.",
+   "ar": "مش مستوي / أخضر",
+   "ex": "The bananas are still unripe.",
+   "ex_ar": "الموز لسه مش مستوي.",
+   "use": "فاكهة لسه محتاجة وقت عشان تستوي.",
+   "ex2": "Unripe mangoes are sour.",
+   "ex2_ar": "المانجا الخضرا طعمها حامض.",
+   "rel": "green, immature (عكس ripe)"
+  },
+  {
+   "w": "chewy",
+   "ipa": "/ˈtʃuːi/",
+   "pron": "تشووي",
+   "pos": "adj.",
+   "ar": "يحتاج مضغ / مطاطي",
+   "ex": "The steak was tough and chewy.",
+   "ex_ar": "الستيك كان ناشف وبيحتاج مضغ.",
+   "use": "أكل صلب محتاج مضغ كتير زي اللحمة الناشفة أو الكراميل.",
+   "ex2": "These sweets are soft and chewy.",
+   "ex2_ar": "الحلويات دي طرية ومطاطية.",
+   "rel": "tough, gummy (عكس tender)"
+  },
+  {
+   "w": "greasy",
+   "ipa": "/ˈɡriːsi/",
+   "pron": "جريسي",
+   "pos": "adj.",
+   "ar": "مليان دهن / مزيت",
+   "ex": "The chips were too greasy.",
+   "ex_ar": "البطاطس كانت مزيتة قوي.",
+   "use": "أكل فيه دهن أو زيت زيادة عن اللزوم.",
+   "ex2": "His hands were greasy after the meal.",
+   "ex2_ar": "إيديه كانت مدّهنة بعد الأكل.",
+   "rel": "oily, fatty"
+  },
+  {
+   "w": "crumb",
+   "ipa": "/krʌm/",
+   "pron": "كرام",
+   "pos": "n.",
+   "ar": "فتفتة",
+   "ex": "There were crumbs all over the table.",
+   "ex_ar": "كان فيه فتفتة على الترابيزة كلها.",
+   "use": "قطعة صغيرة جداً بتقع من العيش أو الكيك.",
+   "ex2": "She brushed the crumbs off her lap.",
+   "ex2_ar": "شالت الفتفتة من رجليها.",
+   "rel": "fragment, morsel"
+  },
+  {
+   "w": "glaze",
+   "ipa": "/ɡleɪz/",
+   "pron": "جلايز",
+   "pos": "n./v.",
+   "ar": "طلاء حلو / يطلي",
+   "ex": "Brush the cake with a sugar glaze.",
+   "ex_ar": "ادهن الكيكة بطبقة جليز سكر.",
+   "use": "طبقة لامعة حلوة أو مالحة بتتحط على الأكل زي الكيك واللحمة.",
+   "ex2": "The glaze made the ham shiny.",
+   "ex2_ar": "الجليز خلّى اللحم لمّاع.",
+   "rel": "coating, icing"
+  },
+  {
+   "w": "syrup",
+   "ipa": "/ˈsɪrəp/",
+   "pron": "سيرَب",
+   "pos": "n.",
+   "ar": "شربات / شراب تقيل",
+   "ex": "Pour some syrup over the pancakes.",
+   "ex_ar": "صب شوية شربات على البان كيك.",
+   "use": "سائل حلو تقيل زي العسل الأبيض أو شراب القمر.",
+   "ex2": "She likes her tea with syrup.",
+   "ex2_ar": "بتحب شايها بشربات.",
+   "rel": "molasses, sweetener"
+  },
+  {
+   "w": "mouth-watering",
+   "ipa": "/ˈmaʊθ ˌwɔːtərɪŋ/",
+   "pron": "ماوث ووترينج",
+   "pos": "adj.",
+   "ar": "بيشهي / يسيل اللعاب",
+   "ex": "The smell of the roast was mouth-watering.",
+   "ex_ar": "ريحة المحمر كانت بتشهي.",
+   "use": "أكل شكله أو ريحته تخليك نفسك تاكل حالاً.",
+   "ex2": "She showed us a mouth-watering cake.",
+   "ex2_ar": "ورّتنا كيكة تشهي.",
+   "rel": "appetizing, delicious"
+  },
+  {
+   "w": "appetizing",
+   "ipa": "/ˈæpɪtaɪzɪŋ/",
+   "pron": "أبِتايزينج",
+   "pos": "adj.",
+   "ar": "شهي / يفتح الشهية",
+   "ex": "The dish looked very appetizing.",
+   "ex_ar": "الطبق كان شكله شهي جداً.",
+   "use": "أكل شكله أو ريحته تفتح النفس.",
+   "ex2": "The soup smelled appetizing.",
+   "ex2_ar": "ريحة الشوربة كانت بتفتح الشهية.",
+   "rel": "tempting, mouth-watering"
+  },
+  {
+   "w": "tasteless",
+   "ipa": "/ˈteɪstləs/",
+   "pron": "تايستلِس",
+   "pos": "adj.",
+   "ar": "بلا طعم",
+   "ex": "The soup was completely tasteless.",
+   "ex_ar": "الشوربة كانت بلا طعم خالص.",
+   "use": "أكل مالوش طعم ولا نكهة.",
+   "ex2": "The vegetables were boiled and tasteless.",
+   "ex2_ar": "الخضار كان مسلوق وبلا طعم.",
+   "rel": "bland, flavourless (عكس tasty)"
+  },
+  {
+   "w": "pungent",
+   "ipa": "/ˈpʌndʒənt/",
+   "pron": "بَنچَنت",
+   "pos": "adj.",
+   "ar": "نفاذ / حاد الرائحة",
+   "ex": "The cheese has a pungent smell.",
+   "ex_ar": "الجبنة ريحتها نفاذة.",
+   "use": "ريحة أو طعم حاد وقوي زي الثوم أو الجبنة القديمة.",
+   "ex2": "Pungent spices filled the kitchen.",
+   "ex2_ar": "توابل نفاذة ملّت المطبخ.",
+   "rel": "sharp, strong"
+  },
+  {
+   "w": "aromatic",
+   "ipa": "/ˌærəˈmætɪk/",
+   "pron": "أروماتِك",
+   "pos": "adj.",
+   "ar": "عَطِر / زكي الرائحة",
+   "ex": "The rice is cooked with aromatic herbs.",
+   "ex_ar": "الرز متطبخ بأعشاب عَطرة.",
+   "use": "ريحة حلوة زكية زي البهارات والأعشاب.",
+   "ex2": "The kitchen smelled aromatic.",
+   "ex2_ar": "ريحة المطبخ كانت زكية.",
+   "rel": "fragrant, perfumed"
+  },
+  {
+   "w": "undercooked",
+   "ipa": "/ˌʌndəˈkʊkt/",
+   "pron": "أندَركوكت",
+   "pos": "adj.",
+   "ar": "نص سوى",
+   "ex": "The chicken is still undercooked.",
+   "ex_ar": "الفراخ لسه نص سوى.",
+   "use": "أكل محتاج سوى أكتر؛ خطير خصوصاً في الفراخ واللحمة.",
+   "ex2": "He sent back the undercooked fish.",
+   "ex2_ar": "رجّع السمك نص السوى.",
+   "rel": "raw, rare (عكس overcooked)"
+  },
+  {
+   "w": "overcooked",
+   "ipa": "/ˌəʊvəˈkʊkt/",
+   "pron": "أوڤَركوكت",
+   "pos": "adj.",
+   "ar": "متسوي زيادة / متهري",
+   "ex": "The vegetables were overcooked and soft.",
+   "ex_ar": "الخضار كان متسوي زيادة ومتهري.",
+   "use": "أكل اتسوى أكتر من اللازم فبقى متهري أو ناشف.",
+   "ex2": "Nobody likes overcooked pasta.",
+   "ex2_ar": "محدش بيحب المكرونة المتهريّة.",
+   "rel": "mushy, overdone (عكس undercooked)"
+  },
+  {
+   "w": "burnt",
+   "ipa": "/bɜːnt/",
+   "pron": "بيرنت",
+   "pos": "adj.",
+   "ar": "محروق",
+   "ex": "The toast is burnt.",
+   "ex_ar": "التوست محروق.",
+   "use": "أكل اتسوى لحد ما اسودّ وطعمه مر.",
+   "ex2": "She threw away the burnt rice.",
+   "ex2_ar": "رمت الرز المحروق.",
+   "rel": "scorched, charred"
+  },
+  {
+   "w": "tinned",
+   "ipa": "/tɪnd/",
+   "pron": "تِند",
+   "pos": "adj.",
+   "ar": "معلّب",
+   "ex": "We used tinned tomatoes for the sauce.",
+   "ex_ar": "استخدمنا طماطم معلّبة للصوص.",
+   "use": "أكل محفوظ في علبة معدنية (بريطاني) = canned (أمريكي).",
+   "ex2": "Tinned beans are quick to cook.",
+   "ex2_ar": "الفاصوليا المعلّبة سريعة التحضير.",
+   "rel": "canned, preserved (عكس fresh)"
+  }
+ ],
+ "grammar": {
+  "title": "no matter how / whatever",
+  "ar": "No matter how + صفة + جملة = مهما كان: No matter how hungry you are, don't eat rancid food. (مهما كنت جعان متاكلش أكل فاسد). وwhatever + اسم = أيّاً كان: Whatever you cook, keep it fresh. (أيّاً كان اللي بتطبخه خليه طازج). مفيش قلب بعدهم، الترتيب عادي.",
+  "examples": [
+   [
+    "No matter how stale the bread is, you can toast it.",
+    "مهما كان العيش بايت ممكن تحمّصه."
+   ],
+   [
+    "Whatever recipe you follow, taste as you cook.",
+    "أيّاً كانت الوصفة، دوّق وأنت بتطبخ."
+   ],
+   [
+    "No matter how appetizing it looks, check the smell first.",
+    "مهما كان شكله شهي، شمّه الأول."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "This cheese smells strange.",
+   "ar": "الجبنة دي ريحتها غريبة."
+  },
+  {
+   "spk": "B",
+   "text": "Whatever it costs, throw it out. It is rancid.",
+   "ar": "أيّاً كان ثمنها، ارميها. دي زنخة."
+  },
+  {
+   "spk": "A",
+   "text": "But the bread is only a day old.",
+   "ar": "بس العيش عمره يوم واحد."
+  },
+  {
+   "spk": "B",
+   "text": "No matter how fresh it is, keep it in a bag.",
+   "ar": "مهما كان طازج، خليه في كيس."
+  },
+  {
+   "spk": "A",
+   "text": "Is the chicken ready?",
+   "ar": "الفراخ استوت؟"
+  },
+  {
+   "spk": "B",
+   "text": "No matter how hungry we are, it is still undercooked.",
+   "ar": "مهما كنا جعانين، لسه نص سوى."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "No matter how hungry you are, ___ eat rancid food.",
+   "options": [
+    "don't",
+    "not",
+    "won't",
+    "doesn't"
+   ],
+   "answer": 0,
+   "why": "بعد no matter how جملة عادية بدون قلب."
+  },
+  {
+   "type": "mcq",
+   "q": "___ recipe you follow, taste as you cook.",
+   "options": [
+    "Whatever",
+    "However",
+    "Whenever",
+    "Wherever"
+   ],
+   "answer": 0,
+   "why": "whatever + اسم = أيّاً كان الشيء."
+  },
+  {
+   "type": "mcq",
+   "q": "Bread that is no longer fresh is ___.",
+   "options": [
+    "stale",
+    "ripe",
+    "tangy",
+    "aromatic"
+   ],
+   "answer": 0,
+   "why": "stale = بايت."
+  },
+  {
+   "type": "mcq",
+   "q": "A fruit ready to eat is ___.",
+   "options": [
+    "ripe",
+    "unripe",
+    "rancid",
+    "greasy"
+   ],
+   "answer": 0,
+   "why": "ripe = مستوي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rancid\" mean?",
+   "options": [
+    "مش مستوي / أخضر",
+    "زنخ / فاسد",
+    "ناضج / مستوي",
+    "بايت / مش طازج"
+   ],
+   "answer": 1,
+   "why": "rancid = زنخ / فاسد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"glaze\" mean?",
+   "options": [
+    "شربات / شراب تقيل",
+    "بيشهي / يسيل اللعاب",
+    "شهي / يفتح الشهية",
+    "طلاء حلو / يطلي"
+   ],
+   "answer": 3,
+   "why": "glaze = طلاء حلو / يطلي"
+  },
+  {
+   "type": "fill",
+   "q": "The sauce has a ___ lemon taste.",
+   "answers": [
+    "tangy"
+   ],
+   "why": "الكلمة المناسبة هنا: tangy (حامض منعش)"
+  },
+  {
+   "type": "fill",
+   "q": "The steak was tough and ___.",
+   "answers": [
+    "chewy"
+   ],
+   "why": "الكلمة المناسبة هنا: chewy (يحتاج مضغ / مطاطي)"
+  },
+  {
+   "type": "fill",
+   "q": "The soup was completely ___.",
+   "answers": [
+    "tasteless"
+   ],
+   "why": "الكلمة المناسبة هنا: tasteless (بلا طعم)"
+  },
+  {
+   "type": "fill",
+   "q": "The toast is ___.",
+   "answers": [
+    "burnt"
+   ],
+   "why": "الكلمة المناسبة هنا: burnt (محروق)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "No",
+    "matter",
+    "how",
+    "stale",
+    "the",
+    "bread",
+    "is,",
+    "you",
+    "can",
+    "toast",
+    "it."
+   ],
+   "answer": "No matter how stale the bread is, you can toast it.",
+   "hint": "مهما كان العيش بايت ممكن تحمّصه.",
+   "why": "الجملة الصح: No matter how stale the bread is, you can toast it."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيّاً كانت الوصفة، دوّق وأنت بتطبخ.",
+   "answers": [
+    "Whatever recipe you follow, taste as you cook."
+   ],
+   "why": "الجملة: Whatever recipe you follow, taste as you cook."
+  },
+  {
+   "type": "order",
+   "words": [
+    "But",
+    "the",
+    "bread",
+    "is",
+    "only",
+    "a",
+    "day",
+    "old."
+   ],
+   "answer": "But the bread is only a day old.",
+   "hint": "بس العيش عمره يوم واحد.",
+   "why": "الجملة الصح: But the bread is only a day old."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيّاً كان ثمنها، ارميها. دي زنخة.",
+   "answers": [
+    "Whatever it costs, throw it out. It is rancid."
+   ],
+   "why": "الجملة: Whatever it costs, throw it out. It is rancid."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"rancid\" mean?",
+   "options": [
+    "بلا طعم",
+    "مش مستوي / أخضر",
+    "زنخ / فاسد",
+    "طلاء حلو / يطلي"
+   ],
+   "answer": 2,
+   "why": "rancid = زنخ / فاسد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"chewy\" mean?",
+   "options": [
+    "يحتاج مضغ / مطاطي",
+    "طلاء حلو / يطلي",
+    "بلا طعم",
+    "متسوي زيادة / متهري"
+   ],
+   "answer": 0,
+   "why": "chewy = يحتاج مضغ / مطاطي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appetizing\" mean?",
+   "options": [
+    "شهي / يفتح الشهية",
+    "معلّب",
+    "عَطِر / زكي الرائحة",
+    "بايت / مش طازج"
+   ],
+   "answer": 0,
+   "why": "appetizing = شهي / يفتح الشهية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pungent\" mean?",
+   "options": [
+    "متسوي زيادة / متهري",
+    "مش مستوي / أخضر",
+    "حامض منعش",
+    "نفاذ / حاد الرائحة"
+   ],
+   "answer": 3,
+   "why": "pungent = نفاذ / حاد الرائحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tinned\" mean?",
+   "options": [
+    "زنخ / فاسد",
+    "معلّب",
+    "يحتاج مضغ / مطاطي",
+    "شربات / شراب تقيل"
+   ],
+   "answer": 1,
+   "why": "tinned = معلّب"
+  }
+ ]
+}

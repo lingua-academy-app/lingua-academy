@@ -1,0 +1,443 @@
+{
+ "id": "en-c1-u26-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 26,
+ "unit_title": "Food, cooking and eating",
+ "order": 4,
+ "title": "Unit 25 review test: Food, cooking and eating",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 26: كلمات الأكل والمطبخ والمطاعم، وقواعد الوحدة (القلب بعد only if/only when، وno matter how، وmay as well). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "mouth-watering",
+   "ipa": "/ˈmaʊθ ˌwɔːtərɪŋ/",
+   "pron": "ماوث ووترينج",
+   "pos": "adj.",
+   "ar": "بيشهي / يسيل اللعاب",
+   "ex": "The smell of the roast was mouth-watering.",
+   "ex_ar": "ريحة المحمر كانت بتشهي.",
+   "use": "أكل شكله أو ريحته تخليك نفسك تاكل حالاً.",
+   "ex2": "She showed us a mouth-watering cake.",
+   "ex2_ar": "ورّتنا كيكة تشهي.",
+   "rel": "appetizing, delicious"
+  },
+  {
+   "w": "soft drink",
+   "ipa": "/ˌsɒft ˈdrɪŋk/",
+   "pron": "سوفت درينك",
+   "pos": "n.",
+   "ar": "مشروب غازي",
+   "ex": "The kids ordered soft drinks.",
+   "ex_ar": "الأولاد طلبوا مشروبات غازية.",
+   "use": "مشروب بارد غير كحولي زي الكولا والسفن.",
+   "ex2": "Soft drinks are very sweet.",
+   "ex2_ar": "المشروبات الغازية حلوة قوي.",
+   "rel": "fizzy drink, soda"
+  },
+  {
+   "w": "tablespoon",
+   "ipa": "/ˈteɪblspuːn/",
+   "pron": "تيبلسبون",
+   "pos": "n.",
+   "ar": "معلقة كبيرة",
+   "ex": "Add two tablespoons of oil.",
+   "ex_ar": "حط معلقتين كبار زيت.",
+   "use": "معلقة الأكل الكبيرة؛ ومقياس في الوصفات (حوالي 15 مل).",
+   "ex2": "Stir in a tablespoon of honey.",
+   "ex2_ar": "قلّب معلقة كبيرة عسل.",
+   "rel": "teaspoon (أصغر), spoon"
+  },
+  {
+   "w": "rancid",
+   "ipa": "/ˈrænsɪd/",
+   "pron": "رانْسِد",
+   "pos": "adj.",
+   "ar": "زنخ / فاسد",
+   "ex": "The butter smells rancid.",
+   "ex_ar": "الزبدة ريحتها زنخة.",
+   "use": "أكل فيه دهون باظ وريحته وحشة، خصوصاً زبدة أو زيت قديم.",
+   "ex2": "Throw away that rancid oil.",
+   "ex2_ar": "ارمي الزيت الزنخ ده.",
+   "rel": "stale, off (عكس fresh)"
+  },
+  {
+   "w": "savoury",
+   "ipa": "/ˈseɪvəri/",
+   "pron": "سايڤَري",
+   "pos": "adj./n.",
+   "ar": "مالح (مش حلو)",
+   "ex": "I prefer savoury snacks to sweet ones.",
+   "ex_ar": "بفضل الحاجات المالحة عن الحلو.",
+   "use": "طعم مالح أو متبل، عكس sweet.",
+   "ex2": "She baked a savoury pie.",
+   "ex2_ar": "عملت فطيرة مالحة.",
+   "rel": "salty, spicy (عكس sweet)"
+  },
+  {
+   "w": "brunch",
+   "ipa": "/brʌntʃ/",
+   "pron": "برانش",
+   "pos": "n.",
+   "ar": "برانش (فطار متأخر)",
+   "ex": "We had brunch at eleven.",
+   "ex_ar": "اتفطرنا برانش الساعة حداشر.",
+   "use": "وجبة بين الفطار والغدا، بتتاكل آخر الصبح.",
+   "ex2": "Sunday brunch is a family habit.",
+   "ex2_ar": "برانش الحد عادة عائلية.",
+   "rel": "breakfast + lunch"
+  },
+  {
+   "w": "aromatic",
+   "ipa": "/ˌærəˈmætɪk/",
+   "pron": "أروماتِك",
+   "pos": "adj.",
+   "ar": "عَطِر / زكي الرائحة",
+   "ex": "The rice is cooked with aromatic herbs.",
+   "ex_ar": "الرز متطبخ بأعشاب عَطرة.",
+   "use": "ريحة حلوة زكية زي البهارات والأعشاب.",
+   "ex2": "The kitchen smelled aromatic.",
+   "ex2_ar": "ريحة المطبخ كانت زكية.",
+   "rel": "fragrant, perfumed"
+  },
+  {
+   "w": "peeler",
+   "ipa": "/ˈpiːlə/",
+   "pron": "بيلِر",
+   "pos": "n.",
+   "ar": "مقشرة",
+   "ex": "A peeler makes quick work of potatoes.",
+   "ex_ar": "المقشرة بتخلص البطاطس بسرعة.",
+   "use": "أداة صغيرة بتشيل قشر الخضار والفاكهة.",
+   "ex2": "He bought a new vegetable peeler.",
+   "ex2_ar": "اشترى مقشرة خضار جديدة.",
+   "rel": "peel (الفعل), knife"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 26 review",
+  "ar": "مراجعة: القلب بعد only if / only when (الفعل المساعد قبل الفاعل)، و no matter how / whatever (بدون قلب)، و may as well / might as well + مصدر (مالناش غير).",
+  "examples": [
+   [
+    "Only when the water boils should you add the pasta.",
+    "حط المكرونة بس لما الماية تغلي."
+   ],
+   [
+    "No matter how appetizing it looks, check the smell first.",
+    "مهما كان شكله شهي، شمّه الأول."
+   ],
+   [
+    "We might as well order the set menu.",
+    "مالناش غير نطلب القائمة الثابتة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How do I make the sauce smooth?",
+   "ar": "أعمل إيه عشان الصوص يبقى ناعم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Pass it through a sieve after cooking.",
+   "ar": "صفيه في منخل بعد الطبخ."
+  },
+  {
+   "spk": "A",
+   "text": "Is the chicken ready?",
+   "ar": "الفراخ استوت؟"
+  },
+  {
+   "spk": "B",
+   "text": "No matter how hungry we are, it is still undercooked.",
+   "ar": "مهما كنا جعانين، لسه نص سوى."
+  },
+  {
+   "spk": "A",
+   "text": "Should we start with an appetizer?",
+   "ar": "نبدأ بمقبلات؟"
+  },
+  {
+   "spk": "B",
+   "text": "We might as well try the house wine too.",
+   "ar": "مالناش غير نجرب نبيت المطعم كمان."
+  },
+  {
+   "spk": "A",
+   "text": "I am full. What about the rest?",
+   "ar": "شبعت. والباقي إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "We might as well ask for a doggy bag.",
+   "ar": "مالناش غير نطلب كيس للباقي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Only when the water boils ___ add the pasta.",
+   "options": [
+    "should you",
+    "you should",
+    "you will",
+    "you can"
+   ],
+   "answer": 0,
+   "why": "بعد only when قلب: الفعل المساعد قبل الفاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "No matter how hungry you are, ___ eat rancid food.",
+   "options": [
+    "don't",
+    "not",
+    "won't",
+    "doesn't"
+   ],
+   "answer": 0,
+   "why": "بعد no matter how جملة عادية بدون قلب."
+  },
+  {
+   "type": "mcq",
+   "q": "We might as well ___ the set menu.",
+   "options": [
+    "order",
+    "to order",
+    "ordering",
+    "ordered"
+   ],
+   "answer": 0,
+   "why": "might as well + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "You drain cooked pasta in a ___.",
+   "options": [
+    "colander",
+    "grater",
+    "rolling pin",
+    "apron"
+   ],
+   "answer": 0,
+   "why": "colander = مصفاة المكرونة."
+  },
+  {
+   "type": "mcq",
+   "q": "Bread that is no longer fresh is ___.",
+   "options": [
+    "stale",
+    "ripe",
+    "tangy",
+    "aromatic"
+   ],
+   "answer": 0,
+   "why": "stale = بايت."
+  },
+  {
+   "type": "mcq",
+   "q": "A fixed three-course meal at one price is a ___.",
+   "options": [
+    "set menu",
+    "a la carte",
+    "wine list",
+    "side dish"
+   ],
+   "answer": 0,
+   "why": "set menu = قائمة ثابتة بسعر واحد."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Only",
+    "if",
+    "you",
+    "stir",
+    "constantly",
+    "does",
+    "the",
+    "sauce",
+    "thicken"
+   ],
+   "answer": "Only if you stir constantly does the sauce thicken",
+   "hint": "الصوص بيتقل بس لو قلبت باستمرار",
+   "why": "الجملة الصح: Only if you stir constantly does the sauce thicken"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مالناش غير نطلب كيس للباقي.",
+   "answers": [
+    "We might as well ask for a doggy bag"
+   ],
+   "why": "الجملة: We might as well ask for a doggy bag"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mouth-watering\" mean?",
+   "options": [
+    "يقلي في زيت غزير",
+    "يقلب على نار عالية / أكل مقلي سريع",
+    "يفرم / لحم مفروم",
+    "بيشهي / يسيل اللعاب"
+   ],
+   "answer": 3,
+   "why": "mouth-watering = بيشهي / يسيل اللعاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soft drink\" mean?",
+   "options": [
+    "مشروب غازي",
+    "يطبخ على نار هادية بسائل قليل",
+    "عين البوتاجاز",
+    "يد الهاون"
+   ],
+   "answer": 0,
+   "why": "soft drink = مشروب غازي"
+  },
+  {
+   "type": "fill",
+   "q": "Add two ___ of oil.",
+   "answers": [
+    "tablespoons"
+   ],
+   "why": "الكلمة المناسبة هنا: tablespoon (معلقة كبيرة)"
+  },
+  {
+   "type": "fill",
+   "q": "The butter smells ___.",
+   "answers": [
+    "rancid"
+   ],
+   "why": "الكلمة المناسبة هنا: rancid (زنخ / فاسد)"
+  },
+  {
+   "type": "fill",
+   "q": "I prefer ___ snacks to sweet ones.",
+   "answers": [
+    "savoury"
+   ],
+   "why": "الكلمة المناسبة هنا: savoury (مالح (مش حلو))"
+  },
+  {
+   "type": "fill",
+   "q": "We had ___ at eleven.",
+   "answers": [
+    "brunch"
+   ],
+   "why": "الكلمة المناسبة هنا: brunch (برانش (فطار متأخر))"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"aromatic\" mean?",
+   "options": [
+    "مبشرة",
+    "عَطِر / زكي الرائحة",
+    "منخل / ينخل",
+    "طاسة ووك"
+   ],
+   "answer": 1,
+   "why": "aromatic = عَطِر / زكي الرائحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"peeler\" mean?",
+   "options": [
+    "فتاحة زجاجات",
+    "معلقة صغيرة",
+    "مصفاة",
+    "مقشرة"
+   ],
+   "answer": 3,
+   "why": "peeler = مقشرة"
+  },
+  {
+   "type": "fill",
+   "q": "The smell of the roast was ___.",
+   "answers": [
+    "mouth-watering"
+   ],
+   "why": "الكلمة المناسبة هنا: mouth-watering (بيشهي / يسيل اللعاب)"
+  },
+  {
+   "type": "fill",
+   "q": "The kids ordered ___s.",
+   "answers": [
+    "soft drink"
+   ],
+   "why": "الكلمة المناسبة هنا: soft drink (مشروب غازي)"
+  },
+  {
+   "type": "fill",
+   "q": "Add two ___ of oil.",
+   "answers": [
+    "tablespoons"
+   ],
+   "why": "الكلمة المناسبة هنا: tablespoon (معلقة كبيرة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"mouth-watering\" mean?",
+   "options": [
+    "بيشهي / يسيل اللعاب",
+    "فتاحة زجاجات",
+    "مصفاة",
+    "معلقة صغيرة"
+   ],
+   "answer": 0,
+   "why": "mouth-watering = بيشهي / يسيل اللعاب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"soft drink\" mean?",
+   "options": [
+    "برطمان",
+    "مشروب غازي",
+    "غطا",
+    "مريلة مطبخ"
+   ],
+   "answer": 1,
+   "why": "soft drink = مشروب غازي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tablespoon\" mean?",
+   "options": [
+    "مصفاة مكرونة",
+    "سباتولا",
+    "معلقة كبيرة",
+    "مغرفة"
+   ],
+   "answer": 2,
+   "why": "tablespoon = معلقة كبيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rancid\" mean?",
+   "options": [
+    "زنخ / فاسد",
+    "بايت / مش طازج",
+    "ناضج / مستوي",
+    "حامض منعش"
+   ],
+   "answer": 0,
+   "why": "rancid = زنخ / فاسد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"savoury\" mean?",
+   "options": [
+    "مالح (مش حلو)",
+    "يحتاج مضغ / مطاطي",
+    "مليان دهن / مزيت",
+    "مش مستوي / أخضر"
+   ],
+   "answer": 0,
+   "why": "savoury = مالح (مش حلو)"
+  }
+ ]
+}

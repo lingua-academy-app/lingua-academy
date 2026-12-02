@@ -1,0 +1,544 @@
+{
+ "id": "en-c1-u26-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 26,
+ "unit_title": "Food, cooking and eating",
+ "order": 1,
+ "title": "In the kitchen: only if / only when + inversion",
+ "goal": "Use kitchen tools and cooking methods, and invert after only if and only when.",
+ "explain_ar": "الدرس ده عن عدد وطرق المطبخ: mince, stir-fry, deep-fry, braise, hob, pestle, grater, peeler, wok, sieve, strainer, corkscrew, tablespoon, teaspoon, apron, lid, jar, spatula, ladle, colander. وفي القواعد: القلب بعد only if و only when.",
+ "vocab": [
+  {
+   "w": "mince",
+   "ipa": "/mɪns/",
+   "pron": "مينس",
+   "pos": "v./n.",
+   "ar": "يفرم / لحم مفروم",
+   "ex": "Mince the garlic finely.",
+   "ex_ar": "افرم الثوم ناعم.",
+   "use": "فرم اللحم أو الخضار لقطع صغيرة جداً؛ والاسم لحم مفروم.",
+   "ex2": "She bought half a kilo of mince.",
+   "ex2_ar": "اشترت نص كيلو لحم مفروم.",
+   "rel": "ground meat, chop"
+  },
+  {
+   "w": "stir-fry",
+   "ipa": "/ˈstɜː fraɪ/",
+   "pron": "ستير فراي",
+   "pos": "v./n.",
+   "ar": "يقلب على نار عالية / أكل مقلي سريع",
+   "ex": "Stir-fry the vegetables for two minutes.",
+   "ex_ar": "قلّب الخضار على نار عالية دقيقتين.",
+   "use": "قلي سريع على نار عالية مع تقليب مستمر، طريقة آسيوية.",
+   "ex2": "He made a chicken stir-fry.",
+   "ex2_ar": "عمل ستير فراي فراخ.",
+   "rel": "saute, fry"
+  },
+  {
+   "w": "deep-fry",
+   "ipa": "/ˌdiːp ˈfraɪ/",
+   "pron": "ديب فراي",
+   "pos": "v.",
+   "ar": "يقلي في زيت غزير",
+   "ex": "Deep-fry the potatoes until golden.",
+   "ex_ar": "اقلي البطاطس في زيت غزير لحد ما تدّهب.",
+   "use": "قلي الأكل مغطى بالكامل في زيت سخن كتير.",
+   "ex2": "They deep-fry the fish in oil.",
+   "ex2_ar": "بيقلوا السمك في زيت غزير.",
+   "rel": "fry, crisp"
+  },
+  {
+   "w": "braise",
+   "ipa": "/breɪz/",
+   "pron": "برايز",
+   "pos": "v.",
+   "ar": "يطبخ على نار هادية بسائل قليل",
+   "ex": "Braise the lamb for three hours.",
+   "ex_ar": "اطبخ الضاني على نار هادية بشوية سائل تلات ساعات.",
+   "use": "طبخ اللحم ببطء في سوائل قليلة عشان يبقى طري.",
+   "ex2": "She braised the beef in red wine.",
+   "ex2_ar": "طابخت اللحم البقري في نبيت أحمر.",
+   "rel": "stew, slow-cook"
+  },
+  {
+   "w": "hob",
+   "ipa": "/hɒb/",
+   "pron": "هوب",
+   "pos": "n.",
+   "ar": "عين البوتاجاز",
+   "ex": "The soup is on the hob.",
+   "ex_ar": "الشوربة على عين البوتاجاز.",
+   "use": "سطح البوتاجاز نفسه اللي بيتطبخ عليه (بريطاني).",
+   "ex2": "The pan was left on a hot hob.",
+   "ex2_ar": "الطاسة اتسابت على عين سخنة.",
+   "rel": "burner, stovetop"
+  },
+  {
+   "w": "pestle",
+   "ipa": "/ˈpesl/",
+   "pron": "بِستل",
+   "pos": "n.",
+   "ar": "يد الهاون",
+   "ex": "Crush the spices with a pestle.",
+   "ex_ar": "اهرس التوابل بيد الهاون.",
+   "use": "العصاية التقيلة اللي بتتهرس بيها جوة الهاون.",
+   "ex2": "He ground the pepper with a pestle.",
+   "ex2_ar": "طحن الفلفل بيد الهاون.",
+   "rel": "mortar (الهاون نفسه), grinder"
+  },
+  {
+   "w": "grater",
+   "ipa": "/ˈɡreɪtə/",
+   "pron": "جرايتِر",
+   "pos": "n.",
+   "ar": "مبشرة",
+   "ex": "Use the grater for the cheese.",
+   "ex_ar": "استخدم المبشرة للجبنة.",
+   "use": "أداة بتبشر الجبنة والخضار شرايط رفيعة.",
+   "ex2": "She washed the grater after lunch.",
+   "ex2_ar": "غسلت المبشرة بعد الغدا.",
+   "rel": "shredder"
+  },
+  {
+   "w": "peeler",
+   "ipa": "/ˈpiːlə/",
+   "pron": "بيلِر",
+   "pos": "n.",
+   "ar": "مقشرة",
+   "ex": "A peeler makes quick work of potatoes.",
+   "ex_ar": "المقشرة بتخلص البطاطس بسرعة.",
+   "use": "أداة صغيرة بتشيل قشر الخضار والفاكهة.",
+   "ex2": "He bought a new vegetable peeler.",
+   "ex2_ar": "اشترى مقشرة خضار جديدة.",
+   "rel": "peel (الفعل), knife"
+  },
+  {
+   "w": "wok",
+   "ipa": "/wɒk/",
+   "pron": "ووك",
+   "pos": "n.",
+   "ar": "طاسة ووك",
+   "ex": "Heat the wok before adding oil.",
+   "ex_ar": "سخّن الووك قبل ما تحط الزيت.",
+   "use": "طاسة آسيوية عميقة مدورة للقلي السريع.",
+   "ex2": "She cooked the noodles in a wok.",
+   "ex2_ar": "طبخت المكرونة في الووك.",
+   "rel": "pan, stir-fry"
+  },
+  {
+   "w": "sieve",
+   "ipa": "/sɪv/",
+   "pron": "سيف",
+   "pos": "n./v.",
+   "ar": "منخل / ينخل",
+   "ex": "Pass the sauce through a sieve.",
+   "ex_ar": "صفي الصوص في منخل.",
+   "use": "أداة بفتحات صغيرة بتفصل السائل عن الحتة الصلبة؛ والفعل ينخل.",
+   "ex2": "She sieved the flour before baking.",
+   "ex2_ar": "نخلت الدقيق قبل العجن.",
+   "rel": "sift, strain"
+  },
+  {
+   "w": "strainer",
+   "ipa": "/ˈstreɪnə/",
+   "pron": "ستراينِر",
+   "pos": "n.",
+   "ar": "مصفاة",
+   "ex": "Drain the pasta in a strainer.",
+   "ex_ar": "صفي المكرونة في المصفاة.",
+   "use": "مصفاة بتشيل الماية من المكرونة أو الشاي.",
+   "ex2": "He poured the tea through a strainer.",
+   "ex2_ar": "صب الشاي على مصفاة.",
+   "rel": "colander, sieve"
+  },
+  {
+   "w": "corkscrew",
+   "ipa": "/ˈkɔːkskruː/",
+   "pron": "كوركسكرو",
+   "pos": "n.",
+   "ar": "فتاحة زجاجات",
+   "ex": "I can't open the bottle without a corkscrew.",
+   "ex_ar": "مش هقدر أفتح الزجاجة من غير فتاحة.",
+   "use": "أداة لولبية بتطلع سدادة الفلين من الزجاجة.",
+   "ex2": "He twisted the corkscrew into the cork.",
+   "ex2_ar": "لف الفتاحة في سدادة الفلين.",
+   "rel": "bottle opener, cork"
+  },
+  {
+   "w": "tablespoon",
+   "ipa": "/ˈteɪblspuːn/",
+   "pron": "تيبلسبون",
+   "pos": "n.",
+   "ar": "معلقة كبيرة",
+   "ex": "Add two tablespoons of oil.",
+   "ex_ar": "حط معلقتين كبار زيت.",
+   "use": "معلقة الأكل الكبيرة؛ ومقياس في الوصفات (حوالي 15 مل).",
+   "ex2": "Stir in a tablespoon of honey.",
+   "ex2_ar": "قلّب معلقة كبيرة عسل.",
+   "rel": "teaspoon (أصغر), spoon"
+  },
+  {
+   "w": "teaspoon",
+   "ipa": "/ˈtiːspuːn/",
+   "pron": "تيسبون",
+   "pos": "n.",
+   "ar": "معلقة صغيرة",
+   "ex": "Add a teaspoon of salt.",
+   "ex_ar": "حط معلقة صغيرة ملح.",
+   "use": "معلقة الشاي الصغيرة؛ ومقياس في الوصفات (حوالي 5 مل).",
+   "ex2": "She stirred the coffee with a teaspoon.",
+   "ex2_ar": "قلبت القهوة بمعلقة صغيرة.",
+   "rel": "tablespoon (أكبر), spoon"
+  },
+  {
+   "w": "apron",
+   "ipa": "/ˈeɪprən/",
+   "pron": "ايبْرِن",
+   "pos": "n.",
+   "ar": "مريلة مطبخ",
+   "ex": "Put on an apron before you cook.",
+   "ex_ar": "البس المريلة قبل ما تطبخ.",
+   "use": "لبس بيتحط فوق الهدوم عشان يحميها من الوسخ أثناء الطبخ.",
+   "ex2": "Her apron was covered in flour.",
+   "ex2_ar": "مريلتها كانت متغطية دقيق.",
+   "rel": "pinny, overall"
+  },
+  {
+   "w": "lid",
+   "ipa": "/lɪd/",
+   "pron": "لِد",
+   "pos": "n.",
+   "ar": "غطا",
+   "ex": "Cover the pot with its lid.",
+   "ex_ar": "غطي الحلة بغطاها.",
+   "use": "الغطا بتاع الحلة أو العلبة.",
+   "ex2": "The lid was too hot to touch.",
+   "ex2_ar": "الغطا كان سخن قوي مايتلمسش.",
+   "rel": "cover, cap"
+  },
+  {
+   "w": "jar",
+   "ipa": "/dʒɑː/",
+   "pron": "جار",
+   "pos": "n.",
+   "ar": "برطمان",
+   "ex": "She opened a jar of olives.",
+   "ex_ar": "فتحت برطمان زيتون.",
+   "use": "علبة زجاج بغطا للمخللات والمربى.",
+   "ex2": "The jar fell and broke.",
+   "ex2_ar": "البرطمان وقع واتكسر.",
+   "rel": "pot, container"
+  },
+  {
+   "w": "spatula",
+   "ipa": "/ˈspætʃələ/",
+   "pron": "سباتشُلا",
+   "pos": "n.",
+   "ar": "سباتولا",
+   "ex": "Flip the pancakes with a spatula.",
+   "ex_ar": "اقلب البان كيك بالسباتولا.",
+   "use": "أداة مسطحة بتلزق فيها الأكل لما تقلبه أو تدهن.",
+   "ex2": "He scraped the bowl with a spatula.",
+   "ex2_ar": "كشط الطبق بالسباتولا.",
+   "rel": "turner, scraper"
+  },
+  {
+   "w": "ladle",
+   "ipa": "/ˈleɪdl/",
+   "pron": "لايدل",
+   "pos": "n.",
+   "ar": "مغرفة",
+   "ex": "Serve the soup with a ladle.",
+   "ex_ar": "قدّم الشوربة بالمغرفة.",
+   "use": "مغرفة كبيرة عميقة للشوربة والسوايل.",
+   "ex2": "He poured the sauce with a ladle.",
+   "ex2_ar": "صب الصوص بالمغرفة.",
+   "rel": "scoop, spoon"
+  },
+  {
+   "w": "colander",
+   "ipa": "/ˈkʌləndə/",
+   "pron": "كالَندَر",
+   "pos": "n.",
+   "ar": "مصفاة مكرونة",
+   "ex": "Leave the rice in the colander to drain.",
+   "ex_ar": "سيب الرز في المصفاة يتصفى.",
+   "use": "طبق بفتحات كتير لتصفية المكرونة والخضار من الماية.",
+   "ex2": "She rinsed the salad in a colander.",
+   "ex2_ar": "شطفت السلطة في المصفاة.",
+   "rel": "strainer, drainer"
+  }
+ ],
+ "grammar": {
+  "title": "only if / only when + inversion",
+  "ar": "لما الجملة تبدأ بـ Only if أو Only when، الفعل المساعد بييجي قبل الفاعل (زي السؤال): Only if you stir constantly does the sauce thicken. (الصوص بيتقل بس لو قلبت باستمرار). من غير only الترتيب عادي: The sauce thickens if you stir. فكر إن بعد only if/when لازم قلب: does he / did they / can you.",
+  "examples": [
+   [
+    "Only if you heat the wok first does the food fry properly.",
+    "الأكل بيتقلي صح بس لو سخنت الووك الأول."
+   ],
+   [
+    "Only when the water boils should you add the pasta.",
+    "حط المكرونة بس لما الماية تغلي."
+   ],
+   [
+    "Only if you use a sieve does the sauce become smooth.",
+    "الصوص بيبقى ناعم بس لو صفيته بمنخل."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "How do I make the sauce smooth?",
+   "ar": "أعمل إيه عشان الصوص يبقى ناعم؟"
+  },
+  {
+   "spk": "B",
+   "text": "Pass it through a sieve after cooking.",
+   "ar": "صفيه في منخل بعد الطبخ."
+  },
+  {
+   "spk": "A",
+   "text": "And when do I add the pasta?",
+   "ar": "وأحط المكرونة امتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "Only when the water boils should you add it.",
+   "ar": "تحطها بس لما الماية تغلي."
+  },
+  {
+   "spk": "A",
+   "text": "Should I cover the pot?",
+   "ar": "أغطي الحلة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, put the lid on and lower the heat.",
+   "ar": "أيوه، حط الغطا ووطي النار."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Only when the water boils ___ add the pasta.",
+   "options": [
+    "should you",
+    "you should",
+    "you will",
+    "you can"
+   ],
+   "answer": 0,
+   "why": "بعد only when قلب: الفعل المساعد قبل الفاعل."
+  },
+  {
+   "type": "mcq",
+   "q": "Only if you stir constantly ___ the sauce thicken.",
+   "options": [
+    "does",
+    "is",
+    "will be",
+    "has"
+   ],
+   "answer": 0,
+   "why": "does + الفاعل + المصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "You crush spices with a pestle and a ___.",
+   "options": [
+    "mortar",
+    "wok",
+    "colander",
+    "hob"
+   ],
+   "answer": 0,
+   "why": "الهاون ويده = mortar and pestle."
+  },
+  {
+   "type": "mcq",
+   "q": "You drain cooked pasta in a ___.",
+   "options": [
+    "colander",
+    "grater",
+    "rolling pin",
+    "apron"
+   ],
+   "answer": 0,
+   "why": "colander = مصفاة المكرونة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"deep-fry\" mean?",
+   "options": [
+    "يد الهاون",
+    "يقلي في زيت غزير",
+    "عين البوتاجاز",
+    "يطبخ على نار هادية بسائل قليل"
+   ],
+   "answer": 1,
+   "why": "deep-fry = يقلي في زيت غزير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sieve\" mean?",
+   "options": [
+    "مصفاة",
+    "فتاحة زجاجات",
+    "معلقة كبيرة",
+    "منخل / ينخل"
+   ],
+   "answer": 3,
+   "why": "sieve = منخل / ينخل"
+  },
+  {
+   "type": "fill",
+   "q": "___ the garlic finely.",
+   "answers": [
+    "Mince"
+   ],
+   "why": "الكلمة المناسبة هنا: mince (يفرم / لحم مفروم)"
+  },
+  {
+   "type": "fill",
+   "q": "Crush the spices with a ___.",
+   "answers": [
+    "pestle"
+   ],
+   "why": "الكلمة المناسبة هنا: pestle (يد الهاون)"
+  },
+  {
+   "type": "fill",
+   "q": "I can't open the bottle without a ___.",
+   "answers": [
+    "corkscrew"
+   ],
+   "why": "الكلمة المناسبة هنا: corkscrew (فتاحة زجاجات)"
+  },
+  {
+   "type": "fill",
+   "q": "Flip the pancakes with a ___.",
+   "answers": [
+    "spatula"
+   ],
+   "why": "الكلمة المناسبة هنا: spatula (سباتولا)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Only",
+    "if",
+    "you",
+    "heat",
+    "the",
+    "wok",
+    "first",
+    "does",
+    "the",
+    "food",
+    "fry",
+    "properly."
+   ],
+   "answer": "Only if you heat the wok first does the food fry properly.",
+   "hint": "الأكل بيتقلي صح بس لو سخنت الووك الأول.",
+   "why": "الجملة الصح: Only if you heat the wok first does the food fry properly."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "حط المكرونة بس لما الماية تغلي.",
+   "answers": [
+    "Only when the water boils should you add the pasta."
+   ],
+   "why": "الجملة: Only when the water boils should you add the pasta."
+  },
+  {
+   "type": "order",
+   "words": [
+    "How",
+    "do",
+    "I",
+    "make",
+    "the",
+    "sauce",
+    "smooth?"
+   ],
+   "answer": "How do I make the sauce smooth?",
+   "hint": "أعمل إيه عشان الصوص يبقى ناعم؟",
+   "why": "الجملة الصح: How do I make the sauce smooth?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "صفيه في منخل بعد الطبخ.",
+   "answers": [
+    "Pass it through a sieve after cooking."
+   ],
+   "why": "الجملة: Pass it through a sieve after cooking."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"deep-fry\" mean?",
+   "options": [
+    "معلقة صغيرة",
+    "يد الهاون",
+    "يقلي في زيت غزير",
+    "منخل / ينخل"
+   ],
+   "answer": 2,
+   "why": "deep-fry = يقلي في زيت غزير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grater\" mean?",
+   "options": [
+    "مبشرة",
+    "منخل / ينخل",
+    "معلقة صغيرة",
+    "سباتولا"
+   ],
+   "answer": 0,
+   "why": "grater = مبشرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tablespoon\" mean?",
+   "options": [
+    "معلقة كبيرة",
+    "مصفاة مكرونة",
+    "غطا",
+    "يطبخ على نار هادية بسائل قليل"
+   ],
+   "answer": 0,
+   "why": "tablespoon = معلقة كبيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"apron\" mean?",
+   "options": [
+    "سباتولا",
+    "يد الهاون",
+    "يقلب على نار عالية / أكل مقلي سريع",
+    "مريلة مطبخ"
+   ],
+   "answer": 3,
+   "why": "apron = مريلة مطبخ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"colander\" mean?",
+   "options": [
+    "يقلي في زيت غزير",
+    "مصفاة مكرونة",
+    "مبشرة",
+    "مصفاة"
+   ],
+   "answer": 1,
+   "why": "colander = مصفاة مكرونة"
+  }
+ ]
+}
