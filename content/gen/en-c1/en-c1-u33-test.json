@@ -7,7 +7,7 @@
   "order": 4,
   "title": "Unit 33 review test: Sports II: bat-and-ball and racket games",
   "goal": "Check the unit: vocabulary, grammar and a real conversation.",
-  "explain_ar": "اختبار الوحدة 33: كلمات رياضات المضرب والشتا والميا، وقواعد الوحدة (so/such و be used to و it's time). لازم تنجح عشان تكمل.",
+  "explain_ar": "اختبار الوحدة 33: كلمات رياضات المضرب والشتا والميا، وقواعد الوحدة (the + صفة للفئات و each/every والجمل الاسمية). لازم تنجح عشان تكمل.",
   "vocab": [
     {
       "w": "kayak",
@@ -145,19 +145,19 @@
   ],
   "grammar": {
     "title": "Unit 33 review",
-    "ar": "مراجعة: so و such، و be used to و get used to، و it's time + ماضي.",
+    "ar": "مراجعة: the + صفة للفئات (the press, the injured)، و each و every، والجمل الاسمية (what و that و whether).",
     "examples": [
       [
-        "The match was so exciting that nobody left.",
-        "الماتش كان مثير جدا لدرجة إن محدش مشي."
+        "The press loves a good scandal.",
+        "الصحافة بتحب الفضيحة الحلوة."
       ],
       [
-        "I'm used to playing on grass courts.",
-        "أنا متعود ألعب على ملاعب النجيلة."
+        "Each of the players has a coach.",
+        "كل واحد في اللاعيبة له مدرب."
       ],
       [
-        "It's time you learned to swim.",
-        "خلاص جرى وقتك تتعلم تعوم."
+        "What the coach said motivated the team.",
+        "اللي المدرب قاله حفز الفريق."
       ]
     ]
   },
@@ -169,8 +169,8 @@
     },
     {
       "spk": "B",
-      "text": "It was so exciting that I couldn't sit.",
-      "ar": "كان مثير جدا لدرجة إني مقدرتش أقعد."
+      "text": "The crowd never stopped cheering.",
+      "ar": "الجمهور مبطلش تشجيع."
     },
     {
       "spk": "A",
@@ -179,56 +179,56 @@
     },
     {
       "spk": "B",
-      "text": "Yes, I'm used to it.",
-      "ar": "أيوه، أنا متعود."
+      "text": "Each of my coaches pushes me hard.",
+      "ar": "كل واحد في المدربين بيدغط عليا."
     },
     {
       "spk": "A",
-      "text": "You never swim though.",
-      "ar": "بس انت أبدا متعومش."
+      "text": "Will you join the new club?",
+      "ar": "هتنضم للنادي الجديد؟"
     },
     {
       "spk": "B",
-      "text": "It's time I learned.",
-      "ar": "خلاص جرى وقتي أتعلم."
+      "text": "I don't know whether I'm ready.",
+      "ar": "مش عارف إذا كنت جاهز."
     }
   ],
   "exercises": [
     {
       "type": "mcq",
-      "q": "The match was ___ exciting that nobody left.",
+      "q": "___ criticised the referee after the match.",
       "options": [
-        "so",
-        "such",
-        "very",
-        "too"
+        "The press",
+        "Press",
+        "A press",
+        "Presses"
       ],
       "answer": 0,
-      "why": "so + صفة."
+      "why": "the + صفة = فئة."
     },
     {
       "type": "mcq",
-      "q": "I'm used to ___ on grass.",
+      "q": "___ of the finalists gets a trophy.",
       "options": [
-        "playing",
-        "play",
-        "played",
-        "plays"
+        "Each",
+        "Every",
+        "All",
+        "Whole"
       ],
       "answer": 0,
-      "why": "be used to + ing."
+      "why": "each of + جمع."
     },
     {
       "type": "mcq",
-      "q": "It's time you ___ to swim.",
+      "q": "___ the coach said motivated the team.",
       "options": [
-        "learned",
-        "learn",
-        "learning",
-        "learns"
+        "What",
+        "That",
+        "Which",
+        "It"
       ],
       "answer": 0,
-      "why": "it's time + ماضي."
+      "why": "What = اللي."
     },
     {
       "type": "mcq",
@@ -269,27 +269,26 @@
     {
       "type": "order",
       "words": [
-        "that",
-        "exciting",
-        "left",
-        "nobody",
-        "match",
-        "so",
-        "was",
-        "The"
+        "the",
+        "motivated",
+        "coach",
+        "What",
+        "the",
+        "said",
+        "team."
       ],
-      "answer": "The match was so exciting that nobody left",
-      "hint": "الماتش كان مثير لدرجة إن محدش مشي",
-      "why": "الجملة الصح: The match was so exciting that nobody left"
+      "answer": "What the coach said motivated the team.",
+      "hint": "اللي المدرب قاله حفز الفريق",
+      "why": "الجملة الصح: What the coach said motivated the team."
     },
     {
       "type": "translate",
       "dir": "ar2t",
-      "prompt": "خلاص جرى وقتك تتعلم تعوم.",
+      "prompt": "مش عارف إذا كان الفيلم هيخلص في وقته.",
       "answers": [
-        "It's time you learned to swim"
+        "I don't know whether the film will finish on time"
       ],
-      "why": "الجملة: It's time you learned to swim"
+      "why": "الجملة: I don't know whether the film will finish on time"
     },
     {
       "type": "mcq",
@@ -458,5 +457,5 @@
       "why": "century = المئة"
     }
   ],
-  "rev": 2026120224
+  "rev": 2026120231
 }
