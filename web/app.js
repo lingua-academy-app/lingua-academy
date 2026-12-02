@@ -211,8 +211,16 @@ async function pAuth(mode = 'login') {
   $('#rt') && ($('#rt').onclick = () => submitAuth(null));
 }
 function pForgot() {
-  app.innerHTML = `<div class="card" style="margin-top:10vh"><h2>${t('forgot')}</h2><form id="f"><label>${t('email')}</label><input name="email" type="email" required class="ltr"><button style="margin-top:10px">${t('send')}</button></form><p id="m" class="mut"></p><a href="#/auth">←</a></div>`;
-  $('#f').onsubmit = async e => { e.preventDefault(); try { await api('/auth/forgot', { method: 'POST', body: Object.fromEntries(new FormData(e.target)) }); $('#m').textContent = t('sent'); } catch (er) { $('#m').textContent = er.message; } };
+  app.innerHTML = `<div class="card" style="margin-top:10vh"><h2>${t('forgot')}</h2><form id="f"><label>${t('email')}</label><input name="email" type="email" required class="ltr"><button style="margin-top:10px">${t('send')}</button></form><p id="m"></p><a href="#/auth">←</a></div>`;
+  $('#f').onsubmit = async e => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button'), m = $('#m'), data = Object.fromEntries(new FormData(e.target));
+    e.target.querySelector('input').blur(); // close the keyboard so the feedback below the button is visible
+    btn.disabled = true; btn.innerHTML = '<span class="spin"></span>'; m.className = ''; m.textContent = '';
+    try { await api('/auth/forgot', { method: 'POST', body: data }); m.className = 'fb ok'; m.textContent = t('sent'); }
+    catch (er) { m.className = 'fb bad'; m.textContent = er.message; }
+    btn.disabled = false; btn.textContent = t('send');
+  };
 }
 function pReset(tok) {
   app.innerHTML = `<div class="card" style="margin-top:10vh"><h2>${t('newpw')}</h2><form id="f"><input name="password" type="password" minlength="8" required class="ltr"><button style="margin-top:10px">${t('continue')}</button></form><p id="m" class="err"></p></div>`;
