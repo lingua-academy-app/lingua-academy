@@ -1,0 +1,554 @@
+{
+ "id": "en-c1-u44-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 44,
+ "unit_title": "Debate, criticism and praise",
+ "order": 3,
+ "title": "Praise and honour: when it comes to",
+ "goal": "Talk about praise and honours, and use when it comes to + noun/-ing.",
+ "explain_ar": "الدرس ده عن المدح والتكريم: accolade, laurels, kudos, homage, exaltation, veneration, adulation, idolization, lionization, panegyric, encomium, rave, bravo, cheering, hailing, toast, salute, acclamation, plaudit, commendation, exalt, extol, laud. وفي القواعد: when it comes to + اسم/-ing.",
+ "vocab": [
+  {
+   "w": "accolade",
+   "ipa": "/ˈækəleɪd/",
+   "pron": "أكوليد",
+   "pos": "n.",
+   "ar": "تكريم رفيع",
+   "ex": "The Nobel is the highest accolade.",
+   "ex_ar": "النوبل أعلى تكريم.",
+   "use": "جايزة أو إشادة كبيرة.",
+   "ex2": "She won every accolade in music.",
+   "ex2_ar": "كسبت كل التكريمات في المزيكا.",
+   "rel": "award, honour"
+  },
+  {
+   "w": "laurels",
+   "ipa": "/ˈlɒrəlz/",
+   "pron": "لورِلز",
+   "pos": "n.",
+   "ar": "غار الفوز إنجازات",
+   "ex": "He rested on his laurels.",
+   "ex_ar": "استراح على أمجاده.",
+   "use": "رمز النصر والإنجاز؛ rest on your laurels = تكتفي بإنجازاتك القديمة.",
+   "ex2": "She earned her laurels young.",
+   "ex2_ar": "كسبت أمجادها وهي صغيرة.",
+   "rel": "honours, glory"
+  },
+  {
+   "w": "kudos",
+   "ipa": "/ˈkjuːdɒs/",
+   "pron": "كيودوس",
+   "pos": "n.",
+   "ar": "إشادة واعتزاز",
+   "ex": "Kudos to the whole team.",
+   "ex_ar": "كل الاحترام للفريق كله.",
+   "use": "مدح وسمعة من إنجاز.",
+   "ex2": "She got kudos for the design.",
+   "ex2_ar": "خدت إشادة على التصميم.",
+   "rel": "praise, credit"
+  },
+  {
+   "w": "homage",
+   "ipa": "/ˈhɒmɪdʒ/",
+   "pron": "هومِج",
+   "pos": "n.",
+   "ar": "تكريم إجلال",
+   "ex": "The film pays homage to old cinema.",
+   "ex_ar": "الفيلم بيكرم السينما القديمة.",
+   "use": "إظهار احترام عميق لحد.",
+   "ex2": "They paid homage to the founder.",
+   "ex2_ar": "كرموا المؤسس بإجلال.",
+   "rel": "tribute, honour"
+  },
+  {
+   "w": "exaltation",
+   "ipa": "/ˌeɡzɔːlˈteɪʃn/",
+   "pron": "إجزالتيشن",
+   "pos": "n.",
+   "ar": "تمجيد ابتهاج",
+   "ex": "The crowd was in exaltation.",
+   "ex_ar": "الجمهور كان في ابتهاج.",
+   "use": "فرح عظيم أو تمجيد.",
+   "ex2": "The hymn spoke of exaltation.",
+   "ex2_ar": "الترنيمة اتكلمت عن التمجيد.",
+   "rel": "elation, glorification"
+  },
+  {
+   "w": "veneration",
+   "ipa": "/ˌvenəˈreɪʃn/",
+   "pron": "ڤينَريشن",
+   "pos": "n.",
+   "ar": "إجلال تعظيم",
+   "ex": "The veneration of elders is common.",
+   "ex_ar": "تعظيم الكبار منتشر.",
+   "use": "احترام عميق جدا لحد أو حاجة.",
+   "ex2": "He earned veneration in the village.",
+   "ex2_ar": "كسب الإجلال في القرية.",
+   "rel": "reverence, respect",
+   "ant": "contempt"
+  },
+  {
+   "w": "adulation",
+   "ipa": "/ˌædjʊˈleɪʃn/",
+   "pron": "أديوليشن",
+   "pos": "n.",
+   "ar": "تملق إعجاب مفرط",
+   "ex": "The star grew tired of adulation.",
+   "ex_ar": "النجم زهق من الإعجاب المفرط.",
+   "use": "مدح مبالغ فيه.",
+   "ex2": "She disliked the adulation.",
+   "ex2_ar": "مبتحبش التملق.",
+   "rel": "flattery, worship"
+  },
+  {
+   "w": "idolization",
+   "ipa": "/ˌaɪdəlaɪˈzeɪʃn/",
+   "pron": "أيدَلايزيشن",
+   "pos": "n.",
+   "ar": "تقديس عبادة الأشخاص",
+   "ex": "The idolization of celebrities worries him.",
+   "ex_ar": "تقديس المشاهير بيقلقه.",
+   "use": "عبادة شخص كأنه مثالي.",
+   "ex2": "Her idolization of the singer grew.",
+   "ex2_ar": "تقديسها للمطرب كبر.",
+   "rel": "worship, adulation"
+  },
+  {
+   "w": "lionization",
+   "ipa": "/ˌlaɪənaɪˈzeɪʃn/",
+   "pron": "لايَنايزيشن",
+   "pos": "n.",
+   "ar": "تعظيم كالأسد",
+   "ex": "His lionization in the press was sudden.",
+   "ex_ar": "تعظيمه في الصحافة كان مفاجئ.",
+   "use": "معاملة حد كمشهور عظيم.",
+   "ex2": "The author faced lionization abroad.",
+   "ex2_ar": "الكاتب واجه التعظيم في الخارج.",
+   "rel": "celebration, adulation"
+  },
+  {
+   "w": "panegyric",
+   "ipa": "/ˌpænɪˈdʒɪrɪk/",
+   "pron": "بانيجيريك",
+   "pos": "n.",
+   "ar": "مديح رسمي",
+   "ex": "The panegyric praised the king.",
+   "ex_ar": "المديح أثنى على الملك.",
+   "use": "خطاب أو نص مدح رسمي طويل.",
+   "ex2": "She wrote a panegyric for the hero.",
+   "ex2_ar": "كتبت مديح للبطل.",
+   "rel": "eulogy, encomium"
+  },
+  {
+   "w": "encomium",
+   "ipa": "/enˈkəʊmiəm/",
+   "pron": "إينكوميَم",
+   "pos": "n.",
+   "ar": "إشادة بليغة",
+   "ex": "The encomium moved everyone.",
+   "ex_ar": "الإشادة البليغة حركت الكل.",
+   "use": "مدح رسمي وبليغ.",
+   "ex2": "He delivered an encomium at the ceremony.",
+   "ex2_ar": "ألقى إشادة في الاحتفال.",
+   "rel": "panegyric, tribute"
+  },
+  {
+   "w": "rave",
+   "ipa": "/reɪv/",
+   "pron": "ريڤ",
+   "pos": "n.",
+   "ar": "إشادة حماسية",
+   "ex": "The show got rave reviews.",
+   "ex_ar": "العرض خد مراجعات ماشية حماسية.",
+   "use": "مدح شديد الحماس.",
+   "ex2": "Her book earned raves.",
+   "ex2_ar": "كتابها كسب إشادات حماسية.",
+   "rel": "enthusiastic praise"
+  },
+  {
+   "w": "bravo",
+   "ipa": "/ˌbrɑːˈvəʊ/",
+   "pron": "براڤو",
+   "pos": "int.",
+   "ar": "برافو",
+   "ex": "\"Bravo!\" shouted the audience.",
+   "ex_ar": "\"برافو!\" صرخ الجمهور.",
+   "use": "صرخة إعجاب بعد أداء.",
+   "ex2": "They yelled bravo at the end.",
+   "ex2_ar": "صرخوا برافو في الآخر.",
+   "rel": "well done"
+  },
+  {
+   "w": "cheering",
+   "ipa": "/ˈtʃɪərɪŋ/",
+   "pron": "تشيرينج",
+   "pos": "n.",
+   "ar": "تشجيع تصفيق هتاف",
+   "ex": "The cheering lasted five minutes.",
+   "ex_ar": "الهتاف استمر خمس دقايق.",
+   "use": "أصوات فرح وتشجيع.",
+   "ex2": "Cheering filled the stadium.",
+   "ex2_ar": "الهتاف ملأ الاستاد.",
+   "rel": "applause, ovation"
+  },
+  {
+   "w": "hailing",
+   "ipa": "/ˈheɪlɪŋ/",
+   "pron": "هيلينج",
+   "pos": "n.",
+   "ar": "استقبال بالإشادة",
+   "ex": "The hailing of the new leader began.",
+   "ex_ar": "الإشادة بالقائد الجديد بدأت.",
+   "use": "إعلان حد بطل أو عظيم.",
+   "ex2": "His hailing as a genius continued.",
+   "ex2_ar": "وصفه كعبقري استمر.",
+   "rel": "acclaiming, saluting"
+  },
+  {
+   "w": "toast",
+   "ipa": "/təʊst/",
+   "pron": "توست",
+   "pos": "n.",
+   "ar": "نخب",
+   "ex": "They raised a toast to the bride.",
+   "ex_ar": "رفعوا نخب للعروسة.",
+   "use": "شرب على شرف حد.",
+   "ex2": "The toast honoured the winners.",
+   "ex2_ar": "النخب كرم الفايزين.",
+   "rel": "drink to, salute"
+  },
+  {
+   "w": "salute",
+   "ipa": "/səˈluːt/",
+   "pron": "سالوت",
+   "pos": "n.",
+   "ar": "تحية عسكرية إشادة",
+   "ex": "The soldiers gave a salute.",
+   "ex_ar": "الجنود أدوا التحية العسكرية.",
+   "use": "تحية رسمية أو تكريم.",
+   "ex2": "The show was a salute to nurses.",
+   "ex2_ar": "العرض كان تحية للممرضات.",
+   "rel": "tribute, greeting"
+  },
+  {
+   "w": "acclamation",
+   "ipa": "/ˌækləˈmeɪʃn/",
+   "pron": "أكلاميشن",
+   "pos": "n.",
+   "ar": "انتخاب بالتصفيق",
+   "ex": "He was chosen by acclamation.",
+   "ex_ar": "اتختار بالتصفيق.",
+   "use": "موافقة جماعية بالهتاف.",
+   "ex2": "The crowd's acclamation was loud.",
+   "ex2_ar": "تصفيق الجمهور كان عالي.",
+   "rel": "ovation, applause"
+  },
+  {
+   "w": "plaudit",
+   "ipa": "/ˈplɔːdɪt/",
+   "pron": "بلودِت",
+   "pos": "n.",
+   "ar": "إشادة رسمية",
+   "ex": "The play won plaudits from critics.",
+   "ex_ar": "المسرحية كسبت إشادات النقاد.",
+   "use": "مدح رسمي من خبراء.",
+   "ex2": "Her work earned plaudits.",
+   "ex2_ar": "شغلها كسب إشادات.",
+   "rel": "acclaim, commendation"
+  },
+  {
+   "w": "commendation",
+   "ipa": "/ˌkɒmenˈdeɪʃn/",
+   "pron": "كومينديشن",
+   "pos": "n.",
+   "ar": "شهادة تقدير",
+   "ex": "She earned a commendation.",
+   "ex_ar": "كسبت شهادة تقدير.",
+   "use": "تقدير رسمي مكتوب.",
+   "ex2": "The commendation hangs on the wall.",
+   "ex2_ar": "شهادة التقدير معلقة على الحيطة.",
+   "rel": "citation, honour"
+  }
+ ],
+ "grammar": {
+  "title": "when it comes to + اسم/-ing",
+  "ar": "when it comes to = لما ييجي الموضوع لـ...: When it comes to praise, he is generous (لما ييجي الموضوع للمدح، هو كريم). بعدها اسم أو -ing مش مصدر: When it comes to helping others (لما ييجي الموضوع لمساعدة الناس).",
+  "examples": [
+   [
+    "When it comes to praise, he is generous.",
+    "لما ييجي الموضوع للمدح، هو كريم."
+   ],
+   [
+    "When it comes to helping others, she is first.",
+    "لما ييجي الموضوع لمساعدة الناس، هي الأولى."
+   ],
+   [
+    "When it comes to football, nobody beats him.",
+    "لما ييجي الموضوع للكورة، محدش يقدر عليه."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "When it comes to awards, she won them all.",
+   "ar": "لما ييجي الموضوع للجوايز، كسبتهم كلهم."
+  },
+  {
+   "spk": "B",
+   "text": "Kudos to her, she deserves it.",
+   "ar": "كل الاحترام ليها، تستاهل."
+  },
+  {
+   "spk": "A",
+   "text": "Did the crowd like the show?",
+   "ar": "الجمهور عجبه العرض؟"
+  },
+  {
+   "spk": "B",
+   "text": "They gave her a standing ovation.",
+   "ar": "وقفوا يصفقوا ليها."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "When it comes ___ praise, he is generous.",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "with"
+   ],
+   "answer": 0,
+   "why": "when it comes to."
+  },
+  {
+   "type": "mcq",
+   "q": "When it comes to ___ others, she is first.",
+   "options": [
+    "helping",
+    "help",
+    "helped",
+    "helps"
+   ],
+   "answer": 0,
+   "why": "بعد to هنا -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "When it comes to football, nobody ___ him.",
+   "options": [
+    "beats",
+    "beat",
+    "beating",
+    "beaten"
+   ],
+   "answer": 0,
+   "why": "nobody beats him."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal written honour for good work is a ___.",
+   "options": [
+    "commendation",
+    "panegyric",
+    "adulation",
+    "toast"
+   ],
+   "answer": 0,
+   "why": "commendation = شهادة تقدير."
+  },
+  {
+   "type": "mcq",
+   "q": "Resting on your ___ means relying on past success.",
+   "options": [
+    "laurels",
+    "accolades",
+    "kudos",
+    "plaudits"
+   ],
+   "answer": 0,
+   "why": "rest on your laurels."
+  },
+  {
+   "type": "mcq",
+   "q": "To praise someone officially and strongly is to ___ them.",
+   "options": [
+    "laud",
+    "heckle",
+    "censure",
+    "rebuke"
+   ],
+   "answer": 0,
+   "why": "laud = يثني."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kudos\" mean?",
+   "options": [
+    "إجلال تعظيم",
+    "إشادة واعتزاز",
+    "تمجيد ابتهاج",
+    "تكريم إجلال"
+   ],
+   "answer": 1,
+   "why": "kudos = إشادة واعتزاز"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"panegyric\" mean?",
+   "options": [
+    "إشادة بليغة",
+    "إشادة حماسية",
+    "برافو",
+    "مديح رسمي"
+   ],
+   "answer": 3,
+   "why": "panegyric = مديح رسمي"
+  },
+  {
+   "type": "fill",
+   "q": "The Nobel is the highest ___.",
+   "answers": [
+    "accolade"
+   ],
+   "why": "الكلمة المناسبة هنا: accolade (تكريم رفيع)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ praised the king.",
+   "answers": [
+    "panegyric"
+   ],
+   "why": "الكلمة المناسبة هنا: panegyric (مديح رسمي)"
+  },
+  {
+   "type": "fill",
+   "q": "The play won ___ from critics.",
+   "answers": [
+    "plaudits"
+   ],
+   "why": "الكلمة المناسبة هنا: plaudit (إشادة رسمية)"
+  },
+  {
+   "type": "fill",
+   "q": "She earned a ___.",
+   "answers": [
+    "commendation"
+   ],
+   "why": "الكلمة المناسبة هنا: commendation (شهادة تقدير)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "praise,",
+    "it",
+    "he",
+    "comes",
+    "When",
+    "to",
+    "generous.",
+    "is"
+   ],
+   "answer": "When it comes to praise, he is generous.",
+   "hint": "لما ييجي الموضوع للمدح، هو كريم.",
+   "why": "الجملة الصح: When it comes to praise, he is generous."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لما ييجي الموضوع لمساعدة الناس، هي الأولى.",
+   "answers": [
+    "When it comes to helping others, she is first."
+   ],
+   "why": "الجملة: When it comes to helping others, she is first."
+  },
+  {
+   "type": "order",
+   "words": [
+    "deserves",
+    "Kudos",
+    "to",
+    "it.",
+    "her,",
+    "she"
+   ],
+   "answer": "Kudos to her, she deserves it.",
+   "hint": "كل الاحترام ليها، تستاهل.",
+   "why": "الجملة الصح: Kudos to her, she deserves it."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الجمهور عجبه العرض؟",
+   "answers": [
+    "Did the crowd like the show?"
+   ],
+   "why": "الجملة: Did the crowd like the show?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"laurels\" mean?",
+   "options": [
+    "برافو",
+    "تعظيم كالأسد",
+    "تمجيد ابتهاج",
+    "غار الفوز إنجازات"
+   ],
+   "answer": 3,
+   "why": "laurels = غار الفوز إنجازات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"veneration\" mean?",
+   "options": [
+    "تحية عسكرية إشادة",
+    "برافو",
+    "تعظيم كالأسد",
+    "إجلال تعظيم"
+   ],
+   "answer": 3,
+   "why": "veneration = إجلال تعظيم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"encomium\" mean?",
+   "options": [
+    "غار الفوز إنجازات",
+    "انتخاب بالتصفيق",
+    "إشادة بليغة",
+    "تشجيع تصفيق هتاف"
+   ],
+   "answer": 2,
+   "why": "encomium = إشادة بليغة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"salute\" mean?",
+   "options": [
+    "تحية عسكرية إشادة",
+    "تكريم إجلال",
+    "تقديس عبادة الأشخاص",
+    "شهادة تقدير"
+   ],
+   "answer": 0,
+   "why": "salute = تحية عسكرية إشادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plaudit\" mean?",
+   "options": [
+    "غار الفوز إنجازات",
+    "مديح رسمي",
+    "إشادة رسمية",
+    "إجلال تعظيم"
+   ],
+   "answer": 2,
+   "why": "plaudit = إشادة رسمية"
+  }
+ ]
+}

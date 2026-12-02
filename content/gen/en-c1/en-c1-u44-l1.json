@@ -1,0 +1,555 @@
+{
+ "id": "en-c1-u44-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 44,
+ "unit_title": "Debate, criticism and praise",
+ "order": 1,
+ "title": "Debate and response: negative questions",
+ "goal": "Argue and respond, and use negative questions like Isn't it obvious?.",
+ "explain_ar": "الدرس ده عن النقاش والرد: rebuttal, refutation, counterargument, retraction, clarification, elaboration, amplification, justification, validation, endorsement, invalidation, repudiation, denunciation, condemnation, vilification, glorification, diatribe, tirade, harangue, invective, vitriol. وفي القواعد: الأسئلة المنفية.",
+ "vocab": [
+  {
+   "w": "rebuttal",
+   "ipa": "/rɪˈbʌtl/",
+   "pron": "ريباتال",
+   "pos": "n.",
+   "ar": "دحض رد مفند",
+   "ex": "His rebuttal silenced the room.",
+   "ex_ar": "دحضه أسكت القاعة.",
+   "use": "رد بيدحض حجة بالأدلة.",
+   "ex2": "She wrote a sharp rebuttal.",
+   "ex2_ar": "كتبت رد مفند حاد.",
+   "rel": "refutation, counterargument"
+  },
+  {
+   "w": "refutation",
+   "ipa": "/ˌrefjuˈteɪʃn/",
+   "pron": "ريفيوتيشن",
+   "pos": "n.",
+   "ar": "تفنيد دحض",
+   "ex": "The refutation used strong evidence.",
+   "ex_ar": "التفنيد استخدم أدلة قوية.",
+   "use": "إثبات إن حجة غلط.",
+   "ex2": "His refutation was brilliant.",
+   "ex2_ar": "تفنيده كان عبقري.",
+   "rel": "rebuttal, disproof"
+  },
+  {
+   "w": "counterargument",
+   "ipa": "/ˌkaʊntərˈɑːɡjʊmənt/",
+   "pron": "كاونتَر-أرجيومِنت",
+   "pos": "n.",
+   "ar": "حجة مضادة",
+   "ex": "Her counterargument won the debate.",
+   "ex_ar": "حجتها المضادة كسبت المناظرة.",
+   "use": "حجة ضد الحجة الأصلية.",
+   "ex2": "He prepared a counterargument.",
+   "ex2_ar": "جهز حجة مضادة.",
+   "rel": "counterpoint"
+  },
+  {
+   "w": "retraction",
+   "ipa": "/rɪˈtrækʃn/",
+   "pron": "ريتراكشَن",
+   "pos": "n.",
+   "ar": "تراجع سحب تصريح",
+   "ex": "The paper printed a retraction.",
+   "ex_ar": "الجورنال طبع تراجع.",
+   "use": "سحب رسمي لكلام اتقال.",
+   "ex2": "He issued a public retraction.",
+   "ex2_ar": "أصدر تراجع علني.",
+   "rel": "withdrawal"
+  },
+  {
+   "w": "clarification",
+   "ipa": "/ˌklærɪfɪˈkeɪʃn/",
+   "pron": "كلاريفيكيشن",
+   "pos": "n.",
+   "ar": "توضيح",
+   "ex": "She asked for clarification.",
+   "ex_ar": "طلبت توضيح.",
+   "use": "بيان يوضح موقف أو كلام.",
+   "ex2": "The minister offered clarification.",
+   "ex2_ar": "الوزير قدم توضيح.",
+   "rel": "explanation"
+  },
+  {
+   "w": "elaboration",
+   "ipa": "/ɪˌlæbəˈreɪʃn/",
+   "pron": "إيلابوريشن",
+   "pos": "n.",
+   "ar": "تفصيل شرح موسع",
+   "ex": "The point needs elaboration.",
+   "ex_ar": "النقطة محتاجة تفصيل.",
+   "use": "شرح أكتر بالتفاصيل.",
+   "ex2": "His elaboration helped everyone.",
+   "ex2_ar": "شرحه الموسع ساعد الكل.",
+   "rel": "expansion, detail"
+  },
+  {
+   "w": "amplification",
+   "ipa": "/ˌæmplɪfɪˈkeɪʃn/",
+   "pron": "أمبليفيكيشن",
+   "pos": "n.",
+   "ar": "توسيع تضخيم",
+   "ex": "The idea needs no amplification.",
+   "ex_ar": "الفكرة مش محتاجة توسيع.",
+   "use": "زيادة التفصيل أو الصوت.",
+   "ex2": "Amplification of the signal failed.",
+   "ex2_ar": "تضخيم الإشارة فشل.",
+   "rel": "expansion, boosting"
+  },
+  {
+   "w": "justification",
+   "ipa": "/ˌdʒʌstɪfɪˈkeɪʃn/",
+   "pron": "جاستيفيكيشن",
+   "pos": "n.",
+   "ar": "تبرير مبرر",
+   "ex": "There is no justification for violence.",
+   "ex_ar": "مفيش مبرر للعنف.",
+   "use": "سبب مقبول لتصرف.",
+   "ex2": "He gave a weak justification.",
+   "ex2_ar": "قدم تبرير ضعيف.",
+   "rel": "reason, defence"
+  },
+  {
+   "w": "validation",
+   "ipa": "/ˌvælɪˈdeɪʃn/",
+   "pron": "ڤاليديشن",
+   "pos": "n.",
+   "ar": "تصديق تأكيد",
+   "ex": "The award was a validation of her work.",
+   "ex_ar": "الجايزة كانت تصديق على شغلها.",
+   "use": "تأكيد إن حاجة صح أو مقبولة.",
+   "ex2": "Data validation takes time.",
+   "ex2_ar": "التحقق من البيانات بياخد وقت.",
+   "rel": "confirmation, verification"
+  },
+  {
+   "w": "endorsement",
+   "ipa": "/ɪnˈdɔːsmənt/",
+   "pron": "إيندورسمِنت",
+   "pos": "n.",
+   "ar": "تأييد دعم",
+   "ex": "The endorsement boosted her campaign.",
+   "ex_ar": "التأييد قوى حملتها.",
+   "use": "دعم علني لشخص أو منتج.",
+   "ex2": "Celebrity endorsement sells.",
+   "ex2_ar": "تأييد المشاهير بيبيع.",
+   "rel": "support, backing",
+   "ant": "rejection"
+  },
+  {
+   "w": "invalidation",
+   "ipa": "/ɪnˌvælɪˈdeɪʃn/",
+   "pron": "إينڤاليديشن",
+   "pos": "n.",
+   "ar": "إبطال",
+   "ex": "The invalidation of the vote angered people.",
+   "ex_ar": "إبطال التصويت غضب الناس.",
+   "use": "إلغاء صلاحية حاجة رسميا.",
+   "ex2": "Invalidation of the contract followed.",
+   "ex2_ar": "إبطال العقد حصل بعدها.",
+   "rel": "nullification",
+   "ant": "validation"
+  },
+  {
+   "w": "repudiation",
+   "ipa": "/rɪˌpjuːdiˈeɪʃn/",
+   "pron": "ريبيودي-إيشَن",
+   "pos": "n.",
+   "ar": "تنصل رفض قاطع",
+   "ex": "The repudiation of the treaty shocked allies.",
+   "ex_ar": "التنصل من المعاهدة صدم الحلفاء.",
+   "use": "رفض قاطع لحجة أو التزام.",
+   "ex2": "His repudiation of the claim was firm.",
+   "ex2_ar": "رفضه القاطع للادعاء كان حازم.",
+   "rel": "rejection, denial"
+  },
+  {
+   "w": "denunciation",
+   "ipa": "/dɪˌnʌnsiˈeɪʃn/",
+   "pron": "دينانسي-إيشَن",
+   "pos": "n.",
+   "ar": "إدانة شجب",
+   "ex": "The denunciation of the attack was swift.",
+   "ex_ar": "إدانة الهجوم كانت سريعة.",
+   "use": "إعلان رسمي إن حاجة شريرة.",
+   "ex2": "She issued a strong denunciation.",
+   "ex2_ar": "أصدرت شجب قوي.",
+   "rel": "condemnation",
+   "ant": "praise"
+  },
+  {
+   "w": "condemnation",
+   "ipa": "/ˌkɒndemˈneɪʃn/",
+   "pron": "كونديمنيشن",
+   "pos": "n.",
+   "ar": "إدانة استنكار",
+   "ex": "The attack drew global condemnation.",
+   "ex_ar": "الهجوم جاب إدانة عالمية.",
+   "use": "تعبير قوي عن الرفض.",
+   "ex2": "His actions deserve condemnation.",
+   "ex2_ar": "تصرفاته تستاهل الاستنكار.",
+   "rel": "denunciation, censure",
+   "ant": "praise"
+  },
+  {
+   "w": "vilification",
+   "ipa": "/ˌvɪlɪfɪˈkeɪʃn/",
+   "pron": "ڤيليفيكيشن",
+   "pos": "n.",
+   "ar": "تشويه سمعة",
+   "ex": "The vilification in the press was cruel.",
+   "ex_ar": "التشويه في الصحافة كان قاسي.",
+   "use": "حملة إساءة لسمعة شخص.",
+   "ex2": "He faced vilification online.",
+   "ex2_ar": "واجه تشويه سمعة أونلاين.",
+   "rel": "defamation, slander",
+   "ant": "praise"
+  },
+  {
+   "w": "glorification",
+   "ipa": "/ˌɡlɔːrɪfɪˈkeɪʃn/",
+   "pron": "جلوريفيكيشن",
+   "pos": "n.",
+   "ar": "تمجيد",
+   "ex": "The film is a glorification of war.",
+   "ex_ar": "الفيلم تمجيد للحرب.",
+   "use": "تقديم حاجة كأنها عظيمة.",
+   "ex2": "They opposed the glorification of violence.",
+   "ex2_ar": "عارضوا تمجيد العنف.",
+   "rel": "exaltation, idealization",
+   "ant": "condemnation"
+  },
+  {
+   "w": "diatribe",
+   "ipa": "/ˈdaɪətraɪb/",
+   "pron": "داياترايب",
+   "pos": "n.",
+   "ar": "هجوم كلامي طويل",
+   "ex": "He launched a diatribe against the media.",
+   "ex_ar": "شن هجوم كلامي على الإعلام.",
+   "use": "خطاب نقدي طويل وعنيف.",
+   "ex2": "Her diatribe lasted ten minutes.",
+   "ex2_ar": "هجومها الكلامي استمر عشر دقايق.",
+   "rel": "tirade, rant"
+  },
+  {
+   "w": "tirade",
+   "ipa": "/taɪˈreɪd/",
+   "pron": "تايريد",
+   "pos": "n.",
+   "ar": "خطبة غاضبة",
+   "ex": "She burst into a tirade.",
+   "ex_ar": "انفجرت في خطبة غاضبة.",
+   "use": "كلام طويل مليان غضب.",
+   "ex2": "His tirade shocked the guests.",
+   "ex2_ar": "خطابه الغاضب صدم الضيوف.",
+   "rel": "diatribe, outburst"
+  },
+  {
+   "w": "harangue",
+   "ipa": "/həˈræŋ/",
+   "pron": "هارانج",
+   "pos": "n.",
+   "ar": "موعظة طويلة مملة",
+   "ex": "His harangue lasted an hour.",
+   "ex_ar": "موعظته استمرت ساعة.",
+   "use": "كلام طويل وممل بيلقى على الناس.",
+   "ex2": "We endured the harangue politely.",
+   "ex2_ar": "اتحملنا الموعظة بأدب.",
+   "rel": "lecture, sermon"
+  },
+  {
+   "w": "invective",
+   "ipa": "/ɪnˈvektɪv/",
+   "pron": "إينڤيكتيڤ",
+   "pos": "n.",
+   "ar": "شتائم هجوم لفظي",
+   "ex": "The speech was pure invective.",
+   "ex_ar": "الخطاب كان شتائم خالصة.",
+   "use": "كلام مهين ومسيء.",
+   "ex2": "He shouted invective at the referee.",
+   "ex2_ar": "صرخ شتائم على الحكم.",
+   "rel": "abuse, insults"
+  }
+ ],
+ "grammar": {
+  "title": "الأسئلة المنفية: Isn't it ...? و Don't you think ...?",
+  "ar": "السؤال المنفي بيعبر عن رأي أو توقع إجابة نعم: Isn't it obvious? (مش واضح؟ = أكيد واضح). Don't you think it's wrong? (مش رأيك إنه غلط؟). بنستخدمه في النقاش عشان نقنع أو نتفاجئ: Didn't you hear the news? (مسمعتش الخبر؟).",
+  "examples": [
+   [
+    "Isn't it obvious?",
+    "مش واضح؟"
+   ],
+   [
+    "Don't you think it's wrong?",
+    "مش رأيك إنه غلط؟"
+   ],
+   [
+    "Didn't you hear the news?",
+    "مسمعتش الخبر؟"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Don't you think he was wrong?",
+   "ar": "مش رأيك إنه كان غلطان؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and his rebuttal was weak.",
+   "ar": "أيوه، ودحضه كان ضعيف."
+  },
+  {
+   "spk": "A",
+   "text": "Isn't the evidence clear enough?",
+   "ar": "مش الدليل واضح كفاية؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is, but he issued a retraction.",
+   "ar": "واضح، بس هو أصدر تراجع."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ it obvious?",
+   "options": [
+    "Isn't",
+    "Doesn't",
+    "Hasn't",
+    "Wasn't being"
+   ],
+   "answer": 0,
+   "why": "Isn't it obvious = مش واضح؟"
+  },
+  {
+   "type": "mcq",
+   "q": "___ you think it's wrong?",
+   "options": [
+    "Don't",
+    "Aren't",
+    "Isn't",
+    "Won't be"
+   ],
+   "answer": 0,
+   "why": "Don't you think = مش رأيك."
+  },
+  {
+   "type": "mcq",
+   "q": "___ you hear the news?",
+   "options": [
+    "Didn't",
+    "Don't",
+    "Aren't",
+    "Isn't"
+   ],
+   "answer": 0,
+   "why": "ماضي: Didn't you hear."
+  },
+  {
+   "type": "mcq",
+   "q": "A public statement of support is an ___.",
+   "options": [
+    "endorsement",
+    "retraction",
+    "invalidation",
+    "repudiation"
+   ],
+   "answer": 0,
+   "why": "endorsement = تأييد."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal withdrawal of something said is a ___.",
+   "options": [
+    "retraction",
+    "clarification",
+    "validation",
+    "elaboration"
+   ],
+   "answer": 0,
+   "why": "retraction = تراجع."
+  },
+  {
+   "type": "mcq",
+   "q": "A long, angry verbal attack is a ___.",
+   "options": [
+    "tirade",
+    "endorsement",
+    "justification",
+    "validation"
+   ],
+   "answer": 0,
+   "why": "tirade = خطبة غاضبة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"counterargument\" mean?",
+   "options": [
+    "تفصيل شرح موسع",
+    "حجة مضادة",
+    "توضيح",
+    "تراجع سحب تصريح"
+   ],
+   "answer": 1,
+   "why": "counterargument = حجة مضادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"endorsement\" mean?",
+   "options": [
+    "إبطال",
+    "تنصل رفض قاطع",
+    "إدانة شجب",
+    "تأييد دعم"
+   ],
+   "answer": 3,
+   "why": "endorsement = تأييد دعم"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ silenced the room.",
+   "answers": [
+    "rebuttal"
+   ],
+   "why": "الكلمة المناسبة هنا: rebuttal (دحض رد مفند)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ boosted her campaign.",
+   "answers": [
+    "endorsement"
+   ],
+   "why": "الكلمة المناسبة هنا: endorsement (تأييد دعم)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ lasted an hour.",
+   "answers": [
+    "harangue"
+   ],
+   "why": "الكلمة المناسبة هنا: harangue (موعظة طويلة مملة)"
+  },
+  {
+   "type": "fill",
+   "q": "The speech was pure ___.",
+   "answers": [
+    "invective"
+   ],
+   "why": "الكلمة المناسبة هنا: invective (شتائم هجوم لفظي)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Isn't",
+    "obvious?",
+    "it"
+   ],
+   "answer": "Isn't it obvious?",
+   "hint": "مش واضح؟",
+   "why": "الجملة الصح: Isn't it obvious?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مش رأيك إنه غلط؟",
+   "answers": [
+    "Don't you think it's wrong?"
+   ],
+   "why": "الجملة: Don't you think it's wrong?"
+  },
+  {
+   "type": "order",
+   "words": [
+    "retraction.",
+    "a",
+    "is,",
+    "he",
+    "issued",
+    "but",
+    "It"
+   ],
+   "answer": "It is, but he issued a retraction.",
+   "hint": "واضح، بس هو أصدر تراجع.",
+   "why": "الجملة الصح: It is, but he issued a retraction."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مش رأيك إنه كان غلطان؟",
+   "answers": [
+    "Don't you think he was wrong?"
+   ],
+   "why": "الجملة: Don't you think he was wrong?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"refutation\" mean?",
+   "options": [
+    "إدانة شجب",
+    "تصديق تأكيد",
+    "توضيح",
+    "تفنيد دحض"
+   ],
+   "answer": 3,
+   "why": "refutation = تفنيد دحض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"elaboration\" mean?",
+   "options": [
+    "هجوم كلامي طويل",
+    "إدانة شجب",
+    "تصديق تأكيد",
+    "تفصيل شرح موسع"
+   ],
+   "answer": 3,
+   "why": "elaboration = تفصيل شرح موسع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"invalidation\" mean?",
+   "options": [
+    "تفنيد دحض",
+    "خطبة غاضبة",
+    "إبطال",
+    "إدانة استنكار"
+   ],
+   "answer": 2,
+   "why": "invalidation = إبطال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"diatribe\" mean?",
+   "options": [
+    "هجوم كلامي طويل",
+    "تراجع سحب تصريح",
+    "تبرير مبرر",
+    "شتائم هجوم لفظي"
+   ],
+   "answer": 0,
+   "why": "diatribe = هجوم كلامي طويل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"harangue\" mean?",
+   "options": [
+    "تفنيد دحض",
+    "تأييد دعم",
+    "موعظة طويلة مملة",
+    "تفصيل شرح موسع"
+   ],
+   "answer": 2,
+   "why": "harangue = موعظة طويلة مملة"
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "id": "en-c1-u44-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 44,
+ "unit_title": "Debate, criticism and praise",
+ "order": 2,
+ "title": "Criticism and rebuke: if anything and if at all",
+ "goal": "Talk about criticism, and use if anything, if at all and if ever.",
+ "explain_ar": "الدرس ده عن النقد والتوبيخ: admonition, rebuke, reprimand, reproach, censure, castigation, chastisement, scolding, upbraiding, berating, lambasting, heckling, taunting, jeering, sneering, mockery, ridicule, derision, scorn, disdain, faultfinding, nitpicking, quibbling. وفي القواعد: if anything و if at all و if ever.",
+ "vocab": [
+  {
+   "w": "admonition",
+   "ipa": "/ˌædməˈnɪʃn/",
+   "pron": "أدمونيشَن",
+   "pos": "n.",
+   "ar": "تنبيه توبيخ خفيف",
+   "ex": "She ignored the teacher's admonition.",
+   "ex_ar": "تجاهلت تنبيه المدرسة.",
+   "use": "تحذير أو توبيخ لطيف.",
+   "ex2": "His admonition was gentle.",
+   "ex2_ar": "تنبيهه كان لطيف.",
+   "rel": "warning, rebuke"
+  },
+  {
+   "w": "rebuke",
+   "ipa": "/rɪˈbjuːk/",
+   "pron": "ريبيوك",
+   "pos": "n.",
+   "ar": "توبيخ",
+   "ex": "He received a sharp rebuke.",
+   "ex_ar": "استقبل توبيخ حاد.",
+   "use": "نقد قوي لتصرف غلط.",
+   "ex2": "The minister faced a public rebuke.",
+   "ex2_ar": "الوزير واجه توبيخ علني.",
+   "rel": "reprimand, reproach",
+   "ant": "praise"
+  },
+  {
+   "w": "reprimand",
+   "ipa": "/ˈreprɪmɑːnd/",
+   "pron": "ريبريماند",
+   "pos": "n.",
+   "ar": "توبيخ رسمي",
+   "ex": "The officer got a reprimand.",
+   "ex_ar": "الضابط خد توبيخ رسمي.",
+   "use": "عقوبة كلامية رسمية في الشغل.",
+   "ex2": "A written reprimand followed.",
+   "ex2_ar": "توبيخ مكتوب حصل بعدها.",
+   "rel": "rebuke, admonition"
+  },
+  {
+   "w": "reproach",
+   "ipa": "/rɪˈprəʊtʃ/",
+   "pron": "ريبروتش",
+   "pos": "n.",
+   "ar": "لوم عتاب",
+   "ex": "Her eyes were full of reproach.",
+   "ex_ar": "عينيها كانت مليانة عتاب.",
+   "use": "لوم بسبب خيبة أمل.",
+   "ex2": "His behaviour is beyond reproach.",
+   "ex2_ar": "سلوكه فوق أي لوم.",
+   "rel": "blame, criticism"
+  },
+  {
+   "w": "censure",
+   "ipa": "/ˈsenʃə/",
+   "pron": "سينشَر",
+   "pos": "n.",
+   "ar": "استنكار رسمي",
+   "ex": "The senate passed a censure.",
+   "ex_ar": "مجلس الشيوخ أصدر استنكار.",
+   "use": "إدانة رسمية مكتوبة.",
+   "ex2": "He faced censure from the board.",
+   "ex2_ar": "واجه استنكار من المجلس.",
+   "rel": "condemnation, rebuke",
+   "ant": "praise"
+  },
+  {
+   "w": "castigation",
+   "ipa": "/ˌkæstɪˈɡeɪʃn/",
+   "pron": "كاستيجيشن",
+   "pos": "n.",
+   "ar": "تأنيب قاسي",
+   "ex": "The castigation was broadcast live.",
+   "ex_ar": "التأنيب القاسي اتذاع لايف.",
+   "use": "عقاب كلامي عنيف.",
+   "ex2": "His castigation of the team was harsh.",
+   "ex2_ar": "تأنيبه للفريق كان قاسي.",
+   "rel": "chastisement"
+  },
+  {
+   "w": "chastisement",
+   "ipa": "/tʃæˈstaɪzmənt/",
+   "pron": "تشاستايزمِنت",
+   "pos": "n.",
+   "ar": "تأديب تقريع",
+   "ex": "The chastisement stung deeply.",
+   "ex_ar": "التأديب وجع بعمق.",
+   "use": "عقاب أو تقريع شديد.",
+   "ex2": "She remembered the chastisement.",
+   "ex2_ar": "افتكرت التقريع.",
+   "rel": "castigation, punishment"
+  },
+  {
+   "w": "scolding",
+   "ipa": "/ˈskəʊldɪŋ/",
+   "pron": "سكولدينج",
+   "pos": "n.",
+   "ar": "زعيق توبيخ",
+   "ex": "The child got a scolding.",
+   "ex_ar": "الطفل خد توبيخ.",
+   "use": "توبيخ عادي من كبير لصغير.",
+   "ex2": "A gentle scolding was enough.",
+   "ex2_ar": "توبيخ لطيف كان كفاية.",
+   "rel": "telling-off"
+  },
+  {
+   "w": "upbraiding",
+   "ipa": "/ʌpˈbreɪdɪŋ/",
+   "pron": "أب-برايدينج",
+   "pos": "n.",
+   "ar": "تقريع تأنيب",
+   "ex": "His upbraiding of the waiter was unfair.",
+   "ex_ar": "تقريعه للويتر كان ظلم.",
+   "use": "تأنيب حد بقوة.",
+   "ex2": "She faced upbraiding from her boss.",
+   "ex2_ar": "واجهت تقريع من مديرها.",
+   "rel": "rebuke, scolding"
+  },
+  {
+   "w": "berating",
+   "ipa": "/bɪˈreɪtɪŋ/",
+   "pron": "بيريتينج",
+   "pos": "n.",
+   "ar": "تعنيف",
+   "ex": "His berating of the staff was loud.",
+   "ex_ar": "تعنيفه للموظفين كان عالي.",
+   "use": "زعيق طويل وقاسي.",
+   "ex2": "The berating continued for minutes.",
+   "ex2_ar": "التعنيف استمر دقايق.",
+   "rel": "scolding, castigation"
+  },
+  {
+   "w": "lambasting",
+   "ipa": "/læmˈbeɪstɪŋ/",
+   "pron": "لام-بيستينج",
+   "pos": "n.",
+   "ar": "هجوم نقدي عنيف",
+   "ex": "The film got a lambasting from critics.",
+   "ex_ar": "الفيلم خد هجوم عنيف من النقاد.",
+   "use": "نقد قاسي جدا في العلن.",
+   "ex2": "Her lambasting went viral.",
+   "ex2_ar": "هجومها النقدي انتشر.",
+   "rel": "slating, savaging"
+  },
+  {
+   "w": "heckling",
+   "ipa": "/ˈheklɪŋ/",
+   "pron": "هيكلينج",
+   "pos": "n.",
+   "ar": "مقاطعة مستفزة",
+   "ex": "The speaker endured constant heckling.",
+   "ex_ar": "المتحدث اتحمل مقاطعات مستفزة.",
+   "use": "صياح مقاطع من الجمهور.",
+   "ex2": "Heckling ruined the debate.",
+   "ex2_ar": "المقاطعات خربت المناظرة.",
+   "rel": "jeering, barracking"
+  },
+  {
+   "w": "taunting",
+   "ipa": "/ˈtɔːntɪŋ/",
+   "pron": "تونتينج",
+   "pos": "n.",
+   "ar": "سخرية استفزاز",
+   "ex": "The taunting made him angry.",
+   "ex_ar": "السخرية الاستفزازية عصبته.",
+   "use": "استفزاز بالسخرية.",
+   "ex2": "Their taunting continued online.",
+   "ex2_ar": "استفزازهم استمر أونلاين.",
+   "rel": "teasing, jeering"
+  },
+  {
+   "w": "jeering",
+   "ipa": "/ˈdʒɪərɪŋ/",
+   "pron": "جيرينج",
+   "pos": "n.",
+   "ar": "استهزاء جماعي",
+   "ex": "The crowd's jeering was loud.",
+   "ex_ar": "استهزاء الجمهور كان عالي.",
+   "use": "ضحك ساخر جماعي.",
+   "ex2": "He left amid jeering.",
+   "ex2_ar": "خرج وسط الاستهزاء.",
+   "rel": "mockery, taunting"
+  },
+  {
+   "w": "sneering",
+   "ipa": "/ˈsnɪərɪŋ/",
+   "pron": "سنيرينج",
+   "pos": "n.",
+   "ar": "سخرية متعالية",
+   "ex": "Her sneering tone annoyed everyone.",
+   "ex_ar": "نبرتها الساخرة عصبت الكل.",
+   "use": "ابتسامة وكلام متعالي.",
+   "ex2": "I hate sneering comments.",
+   "ex2_ar": "بكره التعليقات المتعالية.",
+   "rel": "scorn, smirking"
+  },
+  {
+   "w": "mockery",
+   "ipa": "/ˈmɒkəri/",
+   "pron": "موكَري",
+   "pos": "n.",
+   "ar": "سخرية استهزاء",
+   "ex": "His mockery hurt her feelings.",
+   "ex_ar": "سخريته جرحت مشاعرها.",
+   "use": "ضحك على حد بقصد الإهانة.",
+   "ex2": "The trial was a mockery of justice.",
+   "ex2_ar": "المحاكمة كانت استهزاء بالعدالة.",
+   "rel": "ridicule, derision",
+   "ant": "respect"
+  },
+  {
+   "w": "ridicule",
+   "ipa": "/ˈrɪdɪkjuːl/",
+   "pron": "ريديكيول",
+   "pos": "n.",
+   "ar": "سخرية جارحة",
+   "ex": "He faced public ridicule.",
+   "ex_ar": "واجه سخرية علنية.",
+   "use": "ضحك على حد قدام الناس.",
+   "ex2": "Her idea met with ridicule.",
+   "ex2_ar": "فكرتها قوبلت بالسخرية.",
+   "rel": "mockery, scorn",
+   "ant": "respect"
+  },
+  {
+   "w": "derision",
+   "ipa": "/dɪˈrɪʒn/",
+   "pron": "ديريژَن",
+   "pos": "n.",
+   "ar": "استهزاء احتقار",
+   "ex": "They greeted the plan with derision.",
+   "ex_ar": "قابلوا الخطة بالاستهزاء.",
+   "use": "سخرية فيها احتقار.",
+   "ex2": "His speech drew derision.",
+   "ex2_ar": "خطابه جاب استهزاء.",
+   "rel": "mockery, contempt",
+   "ant": "respect"
+  },
+  {
+   "w": "scorn",
+   "ipa": "/skɔːn/",
+   "pron": "سكورن",
+   "pos": "n.",
+   "ar": "احتقار سخرية",
+   "ex": "She looked at him with scorn.",
+   "ex_ar": "بصتله باحتقار.",
+   "use": "شعور إن حد أقل منك.",
+   "ex2": "He poured scorn on the idea.",
+   "ex2_ar": "صب سخريته على الفكرة.",
+   "rel": "contempt, disdain",
+   "ant": "respect"
+  },
+  {
+   "w": "disdain",
+   "ipa": "/dɪsˈdeɪn/",
+   "pron": "ديس-دين",
+   "pos": "n.",
+   "ar": "ازدراء تعالي",
+   "ex": "He showed disdain for the rules.",
+   "ex_ar": "أظهر ازدراء للقواعد.",
+   "use": "احتقار هادي ومتعالي.",
+   "ex2": "Her disdain was obvious.",
+   "ex2_ar": "ازدراؤها كان واضح.",
+   "rel": "contempt, scorn",
+   "ant": "admiration"
+  }
+ ],
+ "grammar": {
+  "title": "if anything و if at all و if ever",
+  "ar": "if anything = لو فيه حاجة (بالعكس): He is not lazy; if anything, he works too hard (مش كسلان؛ بالعكس، بيشتغل كتير أوي). if at all = إن وجد أصلا: I rarely see him, if at all (بشوفه نادرا، إن شوفته أصلا). if ever = إن حصل: He visits if ever he can (بيزور لو قدر أصلا).",
+  "examples": [
+   [
+    "He is not lazy; if anything, he works too hard.",
+    "مش كسلان؛ بالعكس، بيشتغل كتير أوي."
+   ],
+   [
+    "I rarely see him, if at all.",
+    "بشوفه نادرا، إن شوفته أصلا."
+   ],
+   [
+    "She criticizes me, if ever she calls.",
+    "بتنتقدني، إن كلمتني أصلا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Was the boss angry this morning?",
+   "ar": "المدير كان متعصب الصبح؟"
+  },
+  {
+   "spk": "B",
+   "text": "He gave the team a real scolding.",
+   "ar": "عمل للفريق توبيخ حقيقي."
+  },
+  {
+   "spk": "A",
+   "text": "Does he ever praise anyone at all?",
+   "ar": "بيمدح حد أصلا؟"
+  },
+  {
+   "spk": "B",
+   "text": "If anything, he criticizes too much.",
+   "ar": "بالعكس، بينتقد كتير أوي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He is not lazy; if ___, he works too hard.",
+   "options": [
+    "anything",
+    "ever",
+    "all",
+    "once"
+   ],
+   "answer": 0,
+   "why": "if anything = بالعكس."
+  },
+  {
+   "type": "mcq",
+   "q": "I rarely see him, if at ___.",
+   "options": [
+    "all",
+    "anything",
+    "ever",
+    "once"
+   ],
+   "answer": 0,
+   "why": "if at all = إن وجد أصلا."
+  },
+  {
+   "type": "mcq",
+   "q": "She visits, if ___ she can.",
+   "options": [
+    "ever",
+    "anything",
+    "at all",
+    "only"
+   ],
+   "answer": 0,
+   "why": "if ever = إن حصل."
+  },
+  {
+   "type": "mcq",
+   "q": "An official written condemnation is a ___.",
+   "options": [
+    "censure",
+    "scolding",
+    "heckling",
+    "taunt"
+   ],
+   "answer": 0,
+   "why": "censure = استنكار رسمي."
+  },
+  {
+   "type": "mcq",
+   "q": "Interrupting a speaker with hostile shouts is ___.",
+   "options": [
+    "heckling",
+    "scolding",
+    "nitpicking",
+    "upbraiding"
+   ],
+   "answer": 0,
+   "why": "heckling = مقاطعة مستفزة."
+  },
+  {
+   "type": "mcq",
+   "q": "Focusing on tiny, trivial mistakes is ___.",
+   "options": [
+    "nitpicking",
+    "lambasting",
+    "jeering",
+    "berating"
+   ],
+   "answer": 0,
+   "why": "nitpicking = انتقاد تفصيلي ممل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"reprimand\" mean?",
+   "options": [
+    "تأنيب قاسي",
+    "توبيخ رسمي",
+    "استنكار رسمي",
+    "لوم عتاب"
+   ],
+   "answer": 1,
+   "why": "reprimand = توبيخ رسمي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"berating\" mean?",
+   "options": [
+    "هجوم نقدي عنيف",
+    "مقاطعة مستفزة",
+    "سخرية استفزاز",
+    "تعنيف"
+   ],
+   "answer": 3,
+   "why": "berating = تعنيف"
+  },
+  {
+   "type": "fill",
+   "q": "She ignored the teacher's ___.",
+   "answers": [
+    "admonition"
+   ],
+   "why": "الكلمة المناسبة هنا: admonition (تنبيه توبيخ خفيف)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ of the staff was loud.",
+   "answers": [
+    "berating"
+   ],
+   "why": "الكلمة المناسبة هنا: berating (تعنيف)"
+  },
+  {
+   "type": "fill",
+   "q": "She looked at him with ___.",
+   "answers": [
+    "scorn"
+   ],
+   "why": "الكلمة المناسبة هنا: scorn (احتقار سخرية)"
+  },
+  {
+   "type": "fill",
+   "q": "He showed ___ for the rules.",
+   "answers": [
+    "disdain"
+   ],
+   "why": "الكلمة المناسبة هنا: disdain (ازدراء تعالي)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "works",
+    "too",
+    "is",
+    "anything,",
+    "lazy;",
+    "if",
+    "not",
+    "He",
+    "hard.",
+    "he"
+   ],
+   "answer": "He is not lazy; if anything, he works too hard.",
+   "hint": "مش كسلان؛ بالعكس، بيشتغل كتير أوي.",
+   "why": "الجملة الصح: He is not lazy; if anything, he works too hard."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بشوفه نادرا، إن شوفته أصلا.",
+   "answers": [
+    "I rarely see him, if at all."
+   ],
+   "why": "الجملة: I rarely see him, if at all."
+  },
+  {
+   "type": "order",
+   "words": [
+    "scolding.",
+    "He",
+    "team",
+    "real",
+    "gave",
+    "a",
+    "the"
+   ],
+   "answer": "He gave the team a real scolding.",
+   "hint": "عمل للفريق توبيخ حقيقي.",
+   "why": "الجملة الصح: He gave the team a real scolding."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بيمدح حد أصلا؟",
+   "answers": [
+    "Does he ever praise anyone at all?"
+   ],
+   "why": "الجملة: Does he ever praise anyone at all?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"rebuke\" mean?",
+   "options": [
+    "سخرية استفزاز",
+    "تقريع تأنيب",
+    "استنكار رسمي",
+    "توبيخ"
+   ],
+   "answer": 3,
+   "why": "rebuke = توبيخ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"castigation\" mean?",
+   "options": [
+    "سخرية جارحة",
+    "سخرية استفزاز",
+    "تقريع تأنيب",
+    "تأنيب قاسي"
+   ],
+   "answer": 3,
+   "why": "castigation = تأنيب قاسي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lambasting\" mean?",
+   "options": [
+    "توبيخ",
+    "استهزاء احتقار",
+    "هجوم نقدي عنيف",
+    "استهزاء جماعي"
+   ],
+   "answer": 2,
+   "why": "lambasting = هجوم نقدي عنيف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ridicule\" mean?",
+   "options": [
+    "سخرية جارحة",
+    "لوم عتاب",
+    "زعيق توبيخ",
+    "ازدراء تعالي"
+   ],
+   "answer": 0,
+   "why": "ridicule = سخرية جارحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scorn\" mean?",
+   "options": [
+    "توبيخ",
+    "تعنيف",
+    "احتقار سخرية",
+    "تأنيب قاسي"
+   ],
+   "answer": 2,
+   "why": "scorn = احتقار سخرية"
+  }
+ ]
+}
