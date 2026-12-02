@@ -1,0 +1,551 @@
+{
+ "id": "en-c1-u38-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 38,
+ "unit_title": "Advanced verbs: speaking, thinking, moving",
+ "order": 2,
+ "title": "Ways of thinking: verbs with -ing only",
+ "goal": "Use exact verbs for thinking and judging, and use verbs that take -ing only.",
+ "explain_ar": "الدرس ده عن أفعال التفكير الدقيقة: meditate, deliberate, evaluate, assess, reckon, suppose, envision, visualize, conceive, analyze, recollect, grasp, comprehend, fathom, perceive, detect, distinguish, daydream, hypothesize, theorize, rationalize, justify, interpret, misjudge, estimate, calculate, gauge, focus, absorb, register, recognize. وفي القواعد: أفعال بتجي مع ing بس.",
+ "vocab": [
+  {
+   "w": "meditate",
+   "ipa": "/ˈmedɪteɪt/",
+   "pron": "ميديتيت",
+   "pos": "v.",
+   "ar": "يتأمل",
+   "ex": "She meditates every morning.",
+   "ex_ar": "بتتأمل كل صبح.",
+   "use": "تفكير عميق وهادئ لتصفية الذهن.",
+   "ex2": "He meditated on the problem.",
+   "ex2_ar": "تأمل في المشكلة.",
+   "rel": "reflect, contemplate"
+  },
+  {
+   "w": "deliberate",
+   "ipa": "/dɪˈlɪbəreɪt/",
+   "pron": "ديليبَريت",
+   "pos": "v.",
+   "ar": "يتداول بروية",
+   "ex": "The jury deliberated for hours.",
+   "ex_ar": "المحلفين تداولوا لساعات.",
+   "use": "يفكر ببطء وعناية قبل قرار.",
+   "ex2": "They deliberated over the offer.",
+   "ex2_ar": "تداولوا في العرض بروية.",
+   "rel": "consider, ponder"
+  },
+  {
+   "w": "evaluate",
+   "ipa": "/ɪˈvæljueɪt/",
+   "pron": "إيفاليويت",
+   "pos": "v.",
+   "ar": "يقيّم",
+   "ex": "We evaluated the results.",
+   "ex_ar": "قيّمنا النتايج.",
+   "use": "يحكم على القيمة أو الجودة بمعايير.",
+   "ex2": "She evaluated his performance.",
+   "ex2_ar": "قيّمت أداءه.",
+   "rel": "assess, judge"
+  },
+  {
+   "w": "assess",
+   "ipa": "/əˈses/",
+   "pron": "أسِس",
+   "pos": "v.",
+   "ar": "يقدّر / يقيّم",
+   "ex": "The doctor assessed the patient.",
+   "ex_ar": "الدكتور قيّم حالة المريض.",
+   "use": "يفحص ويحدد الحجم أو القيمة.",
+   "ex2": "They assessed the damage.",
+   "ex2_ar": "قدّروا الضرر.",
+   "rel": "evaluate, appraise"
+  },
+  {
+   "w": "reckon",
+   "ipa": "/ˈrekən/",
+   "pron": "ريكِن",
+   "pos": "v.",
+   "ar": "يظن / يحسب",
+   "ex": "I reckon it will rain.",
+   "ex_ar": "أظن إنه هيمطر.",
+   "use": "برأيي / بحسب (غير رسمي).",
+   "ex2": "She reckoned the cost quickly.",
+   "ex2_ar": "حسبت التكلفة بسرعة.",
+   "rel": "think, estimate"
+  },
+  {
+   "w": "suppose",
+   "ipa": "/səˈpəʊz/",
+   "pron": "سابوز",
+   "pos": "v.",
+   "ar": "يفترض",
+   "ex": "I suppose you are right.",
+   "ex_ar": "أفترض إنك صح.",
+   "use": "يفترض أو يظن.",
+   "ex2": "He is supposed to arrive at six.",
+   "ex2_ar": "المفروض يوصل الساعة ستة.",
+   "rel": "assume, presume"
+  },
+  {
+   "w": "envision",
+   "ipa": "/ɪnˈvɪʒn/",
+   "pron": "إنفيجِن",
+   "pos": "v.",
+   "ar": "يتصور مستقبلا",
+   "ex": "She envisions a better future.",
+   "ex_ar": "بتتصور مستقبل أحسن.",
+   "use": "يتخيل صورة مستقبلية.",
+   "ex2": "He envisioned the new city.",
+   "ex2_ar": "تصور المدينة الجديدة.",
+   "rel": "imagine, picture"
+  },
+  {
+   "w": "visualize",
+   "ipa": "/ˈvɪʒuəlaɪz/",
+   "pron": "فيجوالايز",
+   "pos": "v.",
+   "ar": "يتخيل بصريا",
+   "ex": "Visualize your goal every day.",
+   "ex_ar": "تخيل هدفك كل يوم.",
+   "use": "يرسم صورة ذهنية.",
+   "ex2": "I visualized the room empty.",
+   "ex2_ar": "تخيلت الأوضة فاضية.",
+   "rel": "picture, imagine"
+  },
+  {
+   "w": "conceive",
+   "ipa": "/kənˈsiːv/",
+   "pron": "كونسيف",
+   "pos": "v.",
+   "ar": "يتصور فكرة",
+   "ex": "Who conceived this plan?",
+   "ex_ar": "مين اللي تصور الفكرة دي؟",
+   "use": "يبتكر فكرة؛ conceive of = يتخيل.",
+   "ex2": "I cannot conceive of failure.",
+   "ex2_ar": "مش قادر أتخيل الفشل.",
+   "rel": "imagine, devise"
+  },
+  {
+   "w": "analyze",
+   "ipa": "/ˈænəlaɪz/",
+   "pron": "أنالايز",
+   "pos": "v.",
+   "ar": "يحلل",
+   "ex": "They analyzed the data.",
+   "ex_ar": "حللوا البيانات.",
+   "use": "يفكك حاجة لأجزاء عشان يفهمها.",
+   "ex2": "She analyzed his behavior.",
+   "ex2_ar": "حللت تصرفاته.",
+   "rel": "examine, study"
+  },
+  {
+   "w": "recollect",
+   "ipa": "/ˌrekəˈlekt/",
+   "pron": "ريكولِكت",
+   "pos": "v.",
+   "ar": "يتذكر بجهد",
+   "ex": "I cannot recollect his name.",
+   "ex_ar": "مش قادر أتذكر اسمه.",
+   "use": "يفتكر حاجة قديمة بمجهود.",
+   "ex2": "She recollected the day fondly.",
+   "ex2_ar": "اتذكرت اليوم بحنو.",
+   "rel": "recall, remember"
+  },
+  {
+   "w": "grasp",
+   "ipa": "/ɡrɑːsp/",
+   "pron": "غراسب",
+   "pos": "v.",
+   "ar": "يستوعب",
+   "ex": "He grasped the idea quickly.",
+   "ex_ar": "استوعب الفكرة بسرعة.",
+   "use": "يفهم تماما؛ وكمان يمسك.",
+   "ex2": "She grasped my hand.",
+   "ex2_ar": "أمسكت إيدي.",
+   "rel": "understand, grip"
+  },
+  {
+   "w": "comprehend",
+   "ipa": "/ˌkɒmprɪˈhend/",
+   "pron": "كومبريهِند",
+   "pos": "v.",
+   "ar": "يدرك",
+   "ex": "I cannot comprehend such cruelty.",
+   "ex_ar": "مش قادر أدرك القسوة دي.",
+   "use": "يفهم بعمق (رسمي).",
+   "ex2": "She comprehended the risks.",
+   "ex2_ar": "أدركت المخاطر.",
+   "rel": "understand, grasp"
+  },
+  {
+   "w": "fathom",
+   "ipa": "/ˈfæðəm/",
+   "pron": "فاذَم",
+   "pos": "v.",
+   "ar": "يسبر غور",
+   "ex": "I cannot fathom his motives.",
+   "ex_ar": "مش قادر أسبر غور دوافعه.",
+   "use": "يفهم حاجة غامضة بصعوبة.",
+   "ex2": "She could not fathom the decision.",
+   "ex2_ar": "مش قادرة تفهم القرار.",
+   "rel": "understand, grasp"
+  },
+  {
+   "w": "perceive",
+   "ipa": "/pəˈsiːv/",
+   "pron": "بِرسيف",
+   "pos": "v.",
+   "ar": "يدرك بحواسه",
+   "ex": "I perceived a change in her tone.",
+   "ex_ar": "أدركت تغير في نبرتها.",
+   "use": "يلاحظ ويفهم بالحواس أو الحدس.",
+   "ex2": "He is perceived as honest.",
+   "ex2_ar": "متدرَك كشخص أمين.",
+   "rel": "notice, sense"
+  },
+  {
+   "w": "detect",
+   "ipa": "/dɪˈtekt/",
+   "pron": "ديتِكت",
+   "pos": "v.",
+   "ar": "يكتشف أثر",
+   "ex": "The test detects the virus early.",
+   "ex_ar": "التحليل بيكتشف الفيروس بدري.",
+   "use": "يلاحظ حاجة صعبة الملاحظة.",
+   "ex2": "She detected a lie in his voice.",
+   "ex2_ar": "اكتشفت كدبة في صوته.",
+   "rel": "discover, notice"
+  },
+  {
+   "w": "distinguish",
+   "ipa": "/dɪˈstɪŋɡwɪʃ/",
+   "pron": "ديستينغويش",
+   "pos": "v.",
+   "ar": "يميز بين",
+   "ex": "Can you distinguish the twins?",
+   "ex_ar": "تقدر تميز بين التوأم؟",
+   "use": "يفرق بين حاجتين.",
+   "ex2": "He distinguishes fact from opinion.",
+   "ex2_ar": "بيميز بين الحقيقة والرأي.",
+   "rel": "differentiate, tell apart"
+  },
+  {
+   "w": "daydream",
+   "ipa": "/ˈdeɪdriːm/",
+   "pron": "ديدريم",
+   "pos": "v.",
+   "ar": "يحلم يقظة",
+   "ex": "She daydreams in class.",
+   "ex_ar": "بتحلم يقظة في الحصة.",
+   "use": "أحلام يقظة عن حاجات حلوة.",
+   "ex2": "He daydreamed about the sea.",
+   "ex2_ar": "حلم يقظة عن البحر.",
+   "rel": "dream, fantasize"
+  },
+  {
+   "w": "hypothesize",
+   "ipa": "/haɪˈpɒθəsaɪz/",
+   "pron": "هايبوثِسايز",
+   "pos": "v.",
+   "ar": "يضع فرضية",
+   "ex": "Scientists hypothesize a link.",
+   "ex_ar": "العلماء بيضعوا فرضية عن علاقة.",
+   "use": "يفترض تفسيرا للاختبار.",
+   "ex2": "We hypothesized that he left early.",
+   "ex2_ar": "افترضنا إنه مشي بدري.",
+   "rel": "theorize, speculate"
+  },
+  {
+   "w": "theorize",
+   "ipa": "/ˈθɪəraɪz/",
+   "pron": "ثيورايز",
+   "pos": "v.",
+   "ar": "ينظّر",
+   "ex": "Critics theorize about the ending.",
+   "ex_ar": "النقاد بينظروا عن النهاية.",
+   "use": "يبني نظريات وتفسيرات.",
+   "ex2": "They theorized about his absence.",
+   "ex2_ar": "نظّروا عن سبب غيابه.",
+   "rel": "hypothesize, speculate"
+  }
+ ],
+ "grammar": {
+  "title": "أفعال بتجي مع -ing بس",
+  "ar": "أفعال زي imagine, fancy, involve, postpone, resist, risk, mind بتيجي بعدها -ing بس: I imagine living by the sea. مش to live. و mind بيجي في السؤال والنفي: Do you mind waiting? I do not mind waiting.",
+  "examples": [
+   [
+    "I imagine living by the sea.",
+    "متخيل نفسي عايش عند البحر."
+   ],
+   [
+    "They postponed making a decision.",
+    "أجلوا اتخاذ القرار."
+   ],
+   [
+    "Do you mind waiting a moment?",
+    "تمانع تستنى لحظة؟"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Do you mind waiting outside?",
+   "ar": "تمانع تستنى بره؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not at all, take your time.",
+   "ar": "خالص، خد وقتك."
+  },
+  {
+   "spk": "A",
+   "text": "I am still evaluating the offer.",
+   "ar": "لسه بقيّم العرض."
+  },
+  {
+   "spk": "B",
+   "text": "Do not postpone it too long.",
+   "ar": "متأجلوش أكتر من كده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I imagine ___ by the sea.",
+   "options": [
+    "living",
+    "to live",
+    "live",
+    "lived"
+   ],
+   "answer": 0,
+   "why": "imagine + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They postponed ___ a decision.",
+   "options": [
+    "making",
+    "to make",
+    "make",
+    "made"
+   ],
+   "answer": 0,
+   "why": "postpone + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "Do you mind ___ a moment?",
+   "options": [
+    "waiting",
+    "to wait",
+    "wait",
+    "waited"
+   ],
+   "answer": 0,
+   "why": "mind + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "To understand something mysterious with effort is to ___.",
+   "options": [
+    "fathom",
+    "daydream",
+    "stammer",
+    "blurt"
+   ],
+   "answer": 0,
+   "why": "fathom = يسبر غور."
+  },
+  {
+   "type": "mcq",
+   "q": "To tell the twins apart is to ___.",
+   "options": [
+    "distinguish",
+    "misjudge",
+    "gauge",
+    "reckon"
+   ],
+   "answer": 0,
+   "why": "distinguish = يميز بين."
+  },
+  {
+   "type": "mcq",
+   "q": "To estimate by feel, not numbers, is to ___.",
+   "options": [
+    "gauge",
+    "calculate",
+    "converse",
+    "proclaim"
+   ],
+   "answer": 0,
+   "why": "gauge = يجس/يقيس تقديريا."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"evaluate\" mean?",
+   "options": [
+    "يفترض",
+    "يقيّم",
+    "يظن / يحسب",
+    "يقدّر / يقيّم"
+   ],
+   "answer": 1,
+   "why": "evaluate = يقيّم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"analyze\" mean?",
+   "options": [
+    "يتذكر بجهد",
+    "يستوعب",
+    "يدرك",
+    "يحلل"
+   ],
+   "answer": 3,
+   "why": "analyze = يحلل"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ every morning.",
+   "answers": [
+    "meditates"
+   ],
+   "why": "الكلمة المناسبة هنا: meditate (يتأمل)"
+  },
+  {
+   "type": "fill",
+   "q": "Who ___ this plan?",
+   "answers": [
+    "conceived"
+   ],
+   "why": "الكلمة المناسبة هنا: conceive (يتصور فكرة)"
+  },
+  {
+   "type": "fill",
+   "q": "The test ___ the virus early.",
+   "answers": [
+    "detects"
+   ],
+   "why": "الكلمة المناسبة هنا: detect (يكتشف أثر)"
+  },
+  {
+   "type": "fill",
+   "q": "Critics ___ about the ending.",
+   "answers": [
+    "theorize"
+   ],
+   "why": "الكلمة المناسبة هنا: theorize (ينظّر)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "living",
+    "imagine",
+    "I",
+    "sea.",
+    "by"
+   ],
+   "answer": "I imagine living by the sea.",
+   "hint": "متخيل نفسي عايش عند البحر.",
+   "why": "الجملة الصح: I imagine living by the sea."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أجلوا اتخاذ القرار.",
+   "answers": [
+    "They postponed making a decision."
+   ],
+   "why": "الجملة: They postponed making a decision."
+  },
+  {
+   "type": "order",
+   "words": [
+    "your",
+    "Not",
+    "at",
+    "time.",
+    "all,",
+    "take"
+   ],
+   "answer": "Not at all, take your time.",
+   "hint": "خالص، خد وقتك.",
+   "why": "الجملة الصح: Not at all, take your time."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "لسه بقيّم العرض.",
+   "answers": [
+    "I am still evaluating the offer."
+   ],
+   "why": "الجملة: I am still evaluating the offer."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"evaluate\" mean?",
+   "options": [
+    "يسبر غور",
+    "يفترض",
+    "يقيّم",
+    "يحلل"
+   ],
+   "answer": 2,
+   "why": "evaluate = يقيّم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"envision\" mean?",
+   "options": [
+    "يتصور مستقبلا",
+    "يحلل",
+    "يسبر غور",
+    "يحلم يقظة"
+   ],
+   "answer": 0,
+   "why": "envision = يتصور مستقبلا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"grasp\" mean?",
+   "options": [
+    "يستوعب",
+    "يقيّم",
+    "يدرك بحواسه",
+    "يضع فرضية"
+   ],
+   "answer": 0,
+   "why": "grasp = يستوعب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"daydream\" mean?",
+   "options": [
+    "يتصور فكرة",
+    "يظن / يحسب",
+    "يحلم يقظة",
+    "يتأمل"
+   ],
+   "answer": 2,
+   "why": "daydream = يحلم يقظة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hypothesize\" mean?",
+   "options": [
+    "يتداول بروية",
+    "يحلل",
+    "يضع فرضية",
+    "يفترض"
+   ],
+   "answer": 2,
+   "why": "hypothesize = يضع فرضية"
+  }
+ ]
+}

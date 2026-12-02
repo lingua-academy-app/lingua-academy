@@ -1,0 +1,554 @@
+{
+ "id": "en-c1-u38-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 38,
+ "unit_title": "Advanced verbs: speaking, thinking, moving",
+ "order": 1,
+ "title": "Ways of speaking: dare and need",
+ "goal": "Use exact verbs for ways of speaking, and use dare and need as modals and ordinary verbs.",
+ "explain_ar": "الدرس ده عن أفعال الكلام الدقيقة: murmur, mutter, stammer, stutter, yell, shriek, exclaim, proclaim, declare, converse, bicker, urge, beg, plead, implore, inquire, boast, grumble, moan, groan, blurt, babble, chatter, retort, interrupt, intervene. وفي القواعد: dare و need كفعل ناقص وفعل عادي.",
+ "vocab": [
+  {
+   "w": "murmur",
+   "ipa": "/ˈmɜːmə/",
+   "pron": "ميرمَر",
+   "pos": "v.",
+   "ar": "يهمس بصوت خافت",
+   "ex": "She murmured a quiet thanks.",
+   "ex_ar": "همست شكر هادئ.",
+   "use": "كلام خافت مش واضح.",
+   "ex2": "He murmured something and left.",
+   "ex2_ar": "همس بحاجة ومشي.",
+   "rel": "whisper, mutter",
+   "ant": "shout"
+  },
+  {
+   "w": "mutter",
+   "ipa": "/ˈmʌtə/",
+   "pron": "ماتَر",
+   "pos": "v.",
+   "ar": "يتمتم",
+   "ex": "He muttered an apology.",
+   "ex_ar": "تمتم باعتذار.",
+   "use": "بتتكلم بصوت واطي ومتضايق.",
+   "ex2": "She muttered under her breath.",
+   "ex2_ar": "تمتمت بينها وبين نفسها.",
+   "rel": "mumble, murmur"
+  },
+  {
+   "w": "stammer",
+   "ipa": "/ˈstæmə/",
+   "pron": "ستامَر",
+   "pos": "v.",
+   "ar": "يتلعثم",
+   "ex": "He stammered his name.",
+   "ex_ar": "تلعثم وهو بيقول اسمه.",
+   "use": "بتكرر الحروف من التوتر.",
+   "ex2": "She stammered in surprise.",
+   "ex2_ar": "تلعثمت من المفاجأة.",
+   "rel": "stutter, falter"
+  },
+  {
+   "w": "stutter",
+   "ipa": "/ˈstʌtə/",
+   "pron": "ستاتَر",
+   "pos": "v.",
+   "ar": "يهته",
+   "ex": "The boy stutters when nervous.",
+   "ex_ar": "الولد بيهته لما يتوتر.",
+   "use": "تكرار غير إرادي للأصوات.",
+   "ex2": "He stuttered through the speech.",
+   "ex2_ar": "هته طول الخطاب.",
+   "rel": "stammer"
+  },
+  {
+   "w": "yell",
+   "ipa": "/jel/",
+   "pron": "يِل",
+   "pos": "v.",
+   "ar": "يصرخ",
+   "ex": "She yelled for help.",
+   "ex_ar": "صرخت تطلب النجدة.",
+   "use": "صوت عالي جدا من خوف أو غضب.",
+   "ex2": "He yelled at the referee.",
+   "ex2_ar": "صرخ في الحكم.",
+   "rel": "shout, scream",
+   "ant": "whisper"
+  },
+  {
+   "w": "shriek",
+   "ipa": "/ʃriːk/",
+   "pron": "شريك",
+   "pos": "v.",
+   "ar": "يصرخ بحدّة",
+   "ex": "She shrieked with laughter.",
+   "ex_ar": "صرخت من الضحك بصوت حاد.",
+   "use": "صرخة حادة عالية.",
+   "ex2": "He shrieked in pain.",
+   "ex2_ar": "صرخ صرخة حادة من الألم.",
+   "rel": "scream, screech"
+  },
+  {
+   "w": "exclaim",
+   "ipa": "/ɪkˈskleɪm/",
+   "pron": "إكسكليم",
+   "pos": "v.",
+   "ar": "يهتف",
+   "ex": "\"What a view!\" she exclaimed.",
+   "ex_ar": "\"ياله من منظر!\" هتفت.",
+   "use": "بتقول حاجة فجأة وبصوت عالي من انفعال.",
+   "ex2": "He exclaimed in delight.",
+   "ex2_ar": "هتف من الفرح.",
+   "rel": "cry out, declare"
+  },
+  {
+   "w": "proclaim",
+   "ipa": "/prəˈkleɪm/",
+   "pron": "بروكليم",
+   "pos": "v.",
+   "ar": "يعلن رسميا",
+   "ex": "They proclaimed independence.",
+   "ex_ar": "أعلنوا الاستقلال.",
+   "use": "إعلان رسمي وواضح.",
+   "ex2": "He proclaimed his innocence.",
+   "ex2_ar": "أعلن براءته.",
+   "rel": "declare, announce"
+  },
+  {
+   "w": "declare",
+   "ipa": "/dɪˈkleə/",
+   "pron": "ديكلير",
+   "pos": "v.",
+   "ar": "يعلن",
+   "ex": "She declared her love.",
+   "ex_ar": "أعلنت حبها.",
+   "use": "بتقول حاجة بشكل رسمي وواضح.",
+   "ex2": "They declared the shop closed.",
+   "ex2_ar": "أعلنوا إن المحل اتقفل.",
+   "rel": "announce, state"
+  },
+  {
+   "w": "converse",
+   "ipa": "/kənˈvɜːs/",
+   "pron": "كونفيرس",
+   "pos": "v.",
+   "ar": "يتحادث",
+   "ex": "They conversed for hours.",
+   "ex_ar": "تحادثوا لساعات.",
+   "use": "يتكلم مع حد (فصيح).",
+   "ex2": "She conversed with the guests.",
+   "ex2_ar": "تحادثت مع الضيوف.",
+   "rel": "talk, chat"
+  },
+  {
+   "w": "bicker",
+   "ipa": "/ˈbɪkə/",
+   "pron": "بيكَر",
+   "pos": "v.",
+   "ar": "يتخانق على تافه",
+   "ex": "The kids bicker over toys.",
+   "ex_ar": "الأطفال بيتخانقوا على اللعب.",
+   "use": "خناقات صغيرة وتافهة.",
+   "ex2": "They bickered all evening.",
+   "ex2_ar": "فضلوا يتخانقوا طول الليل.",
+   "rel": "squabble, argue"
+  },
+  {
+   "w": "urge",
+   "ipa": "/ɜːdʒ/",
+   "pron": "أرج",
+   "pos": "v.",
+   "ar": "يحث",
+   "ex": "I urged him to see a doctor.",
+   "ex_ar": "حثيته يكشف عند دكتور.",
+   "use": "بتنصح بقوة.",
+   "ex2": "She urged caution.",
+   "ex2_ar": "حثّت على الحذر.",
+   "rel": "press, encourage"
+  },
+  {
+   "w": "beg",
+   "ipa": "/beɡ/",
+   "pron": "بِغ",
+   "pos": "v.",
+   "ar": "يتوسل",
+   "ex": "He begged for another chance.",
+   "ex_ar": "توسل عشان فرصة تانية.",
+   "use": "طلب بإلحاح شديد.",
+   "ex2": "She begged him to stay.",
+   "ex2_ar": "توسلتله يفضل.",
+   "rel": "plead, implore"
+  },
+  {
+   "w": "plead",
+   "ipa": "/pliːd/",
+   "pron": "بليد",
+   "pos": "v.",
+   "ar": "يتضرع",
+   "ex": "She pleaded for mercy.",
+   "ex_ar": "تضرعت طلبا للرحمة.",
+   "use": "توسل رسمي أو عاطفي؛ وفي المحكمة: يدفع بـ.",
+   "ex2": "He pleaded not guilty.",
+   "ex2_ar": "دفع بأنه غير مذنب.",
+   "rel": "beg, appeal"
+  },
+  {
+   "w": "implore",
+   "ipa": "/ɪmˈplɔː/",
+   "pron": "إمبلور",
+   "pos": "v.",
+   "ar": "يتوسل بحرارة",
+   "ex": "She implored him to forgive her.",
+   "ex_ar": "توسلتله بحرارة يسامحها.",
+   "use": "أقوى من beg، أدبية أكتر.",
+   "ex2": "He implored the king for help.",
+   "ex2_ar": "توسل للملك بالمساعدة.",
+   "rel": "beg, beseech"
+  },
+  {
+   "w": "inquire",
+   "ipa": "/ɪnˈkwaɪə/",
+   "pron": "إنكواير",
+   "pos": "v.",
+   "ar": "يستفسر",
+   "ex": "She inquired about the price.",
+   "ex_ar": "استفسرت عن السعر.",
+   "use": "يسأل بشكل رسمي.",
+   "ex2": "He inquired where the office was.",
+   "ex2_ar": "استفسر مكان المكتب.",
+   "rel": "ask, question"
+  },
+  {
+   "w": "boast",
+   "ipa": "/bəʊst/",
+   "pron": "بوست",
+   "pos": "v.",
+   "ar": "يتفاخر",
+   "ex": "He boasted about his car.",
+   "ex_ar": "اتفاخر بعربيته.",
+   "use": "كلام مبالغ فيه عن نفسك.",
+   "ex2": "She boasted of her grades.",
+   "ex2_ar": "اتفاخرت بدرجاتها.",
+   "rel": "brag, show off"
+  },
+  {
+   "w": "grumble",
+   "ipa": "/ˈɡrʌmbl/",
+   "pron": "غرامبَل",
+   "pos": "v.",
+   "ar": "يتذمر",
+   "ex": "He grumbled about the weather.",
+   "ex_ar": "اتذمر من الجو.",
+   "use": "شكوى بصوت واطي ومستمر.",
+   "ex2": "She grumbled all morning.",
+   "ex2_ar": "فضلت تتذمر طول الصبح.",
+   "rel": "complain, mutter"
+  },
+  {
+   "w": "moan",
+   "ipa": "/məʊn/",
+   "pron": "مون",
+   "pos": "v.",
+   "ar": "يئن / يتذمر",
+   "ex": "He moaned in pain.",
+   "ex_ar": "أنّ من الألم.",
+   "use": "صوت ألم؛ وكمان شكوى مملة.",
+   "ex2": "Stop moaning about work.",
+   "ex2_ar": "بطل تذمر من الشغل.",
+   "rel": "groan, whine"
+  },
+  {
+   "w": "groan",
+   "ipa": "/ɡrəʊn/",
+   "pron": "غرون",
+   "pos": "v.",
+   "ar": "يتأوه",
+   "ex": "She groaned at the bad joke.",
+   "ex_ar": "تأوهت من النكتة الوحشة.",
+   "use": "صوت ألم أو ضيق طويل.",
+   "ex2": "He groaned and stood up.",
+   "ex2_ar": "تأوه ووقف.",
+   "rel": "moan, sigh"
+  }
+ ],
+ "grammar": {
+  "title": "dare و need كفعل ناقص وفعل عادي",
+  "ar": "dare و need ليهم شكلين: كأفعال ناقصة (modals) من غير to ومن غير s: He dare not go / Need she come? وده شائع في النفي والسؤال. وكأفعال عادية بـ to وبـ s: He does not dare to go / She needs to rest.",
+  "examples": [
+   [
+    "He dare not speak to her.",
+    "مش بيجرؤ يكلمها."
+   ],
+   [
+    "Need she come tomorrow?",
+    "محتاجة تيجي بكرة؟"
+   ],
+   [
+    "She needs to rest more.",
+    "محتاجة ترتاح أكتر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Will you tell him the truth?",
+   "ar": "هتقوله الحقيقة؟"
+  },
+  {
+   "spk": "B",
+   "text": "I dare not tell him.",
+   "ar": "مش بجرؤ أقوله."
+  },
+  {
+   "spk": "A",
+   "text": "Need we hide it?",
+   "ar": "محتاجين نخبيها؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and do not blurt it out.",
+   "ar": "أيوه، ومتخليش الكلام يفلت منك."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He dare ___ tell her the truth.",
+   "options": [
+    "not",
+    "not to",
+    "does not",
+    "no"
+   ],
+   "answer": 0,
+   "why": "dare كفعل ناقص: dare not + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "___ she come tomorrow?",
+   "options": [
+    "Need",
+    "Does need",
+    "Needs",
+    "Needed"
+   ],
+   "answer": 0,
+   "why": "need كفعل ناقص في السؤال."
+  },
+  {
+   "type": "mcq",
+   "q": "As an ordinary verb, need takes ___.",
+   "options": [
+    "to + verb",
+    "bare verb",
+    "-ing",
+    "past"
+   ],
+   "answer": 0,
+   "why": "need to do."
+  },
+  {
+   "type": "mcq",
+   "q": "To say something suddenly without thinking is to ___.",
+   "options": [
+    "blurt",
+    "murmur",
+    "bicker",
+    "inquire"
+   ],
+   "answer": 0,
+   "why": "blurt out = يفلت منه الكلام."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of whisper is ___.",
+   "options": [
+    "yell",
+    "murmur",
+    "mutter",
+    "stammer"
+   ],
+   "answer": 0,
+   "why": "yell = يصرخ."
+  },
+  {
+   "type": "mcq",
+   "q": "To ask formally about something is to ___.",
+   "options": [
+    "inquire",
+    "boast",
+    "grumble",
+    "retort"
+   ],
+   "answer": 0,
+   "why": "inquire = يستفسر."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stammer\" mean?",
+   "options": [
+    "يصرخ بحدّة",
+    "يتلعثم",
+    "يصرخ",
+    "يهته"
+   ],
+   "answer": 1,
+   "why": "stammer = يتلعثم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"converse\" mean?",
+   "options": [
+    "يتخانق على تافه",
+    "يحث",
+    "يتوسل",
+    "يتحادث"
+   ],
+   "answer": 3,
+   "why": "converse = يتحادث"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ a quiet thanks.",
+   "answers": [
+    "murmured"
+   ],
+   "why": "الكلمة المناسبة هنا: murmur (يهمس بصوت خافت)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ for hours.",
+   "answers": [
+    "conversed"
+   ],
+   "why": "الكلمة المناسبة هنا: converse (يتحادث)"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ him to forgive her.",
+   "answers": [
+    "implored"
+   ],
+   "why": "الكلمة المناسبة هنا: implore (يتوسل بحرارة)"
+  },
+  {
+   "type": "fill",
+   "q": "She ___ at the bad joke.",
+   "answers": [
+    "groaned"
+   ],
+   "why": "الكلمة المناسبة هنا: groan (يتأوه)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "to",
+    "not",
+    "dare",
+    "He",
+    "her.",
+    "speak"
+   ],
+   "answer": "He dare not speak to her.",
+   "hint": "مش بيجرؤ يكلمها.",
+   "why": "الجملة الصح: He dare not speak to her."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "محتاجة تيجي بكرة؟",
+   "answers": [
+    "Need she come tomorrow?"
+   ],
+   "why": "الجملة: Need she come tomorrow?"
+  },
+  {
+   "type": "order",
+   "words": [
+    "and",
+    "Yes,",
+    "blurt",
+    "it",
+    "out.",
+    "do",
+    "not"
+   ],
+   "answer": "Yes, and do not blurt it out.",
+   "hint": "أيوه، ومتخليش الكلام يفلت منك.",
+   "why": "الجملة الصح: Yes, and do not blurt it out."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "هتقوله الحقيقة؟",
+   "answers": [
+    "Will you tell him the truth?"
+   ],
+   "why": "الجملة: Will you tell him the truth?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"mutter\" mean?",
+   "options": [
+    "يتوسل",
+    "يعلن",
+    "يصرخ",
+    "يتمتم"
+   ],
+   "answer": 3,
+   "why": "mutter = يتمتم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shriek\" mean?",
+   "options": [
+    "يتفاخر",
+    "يتوسل",
+    "يعلن",
+    "يصرخ بحدّة"
+   ],
+   "answer": 3,
+   "why": "shriek = يصرخ بحدّة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bicker\" mean?",
+   "options": [
+    "يتمتم",
+    "يتذمر",
+    "يتخانق على تافه",
+    "يتضرع"
+   ],
+   "answer": 2,
+   "why": "bicker = يتخانق على تافه"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"boast\" mean?",
+   "options": [
+    "يتفاخر",
+    "يهته",
+    "يعلن رسميا",
+    "يتأوه"
+   ],
+   "answer": 0,
+   "why": "boast = يتفاخر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"moan\" mean?",
+   "options": [
+    "يتمتم",
+    "يتحادث",
+    "يئن / يتذمر",
+    "يصرخ بحدّة"
+   ],
+   "answer": 2,
+   "why": "moan = يئن / يتذمر"
+  }
+ ]
+}
