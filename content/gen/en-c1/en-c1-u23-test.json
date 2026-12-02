@@ -1,0 +1,441 @@
+{
+ "id": "en-c1-u23-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 23,
+ "unit_title": "Money, banking and finance",
+ "order": 4,
+ "title": "Unit 23 review test: Money, banking and finance",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 23: كلمات الفلوس والبنوك والاستثمار، وقواعد الوحدة (القلب بعد under no circumstances و at no time، وnot a + اسم، وlittle did + فاعل + فعل). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "counterfeit money",
+   "ipa": "/ˌkaʊntəfɪt ˈmʌni/",
+   "pron": "كاونتَرفِت ماني",
+   "pos": "n.",
+   "ar": "فلوس مزورة",
+   "ex": "The shop received counterfeit money.",
+   "ex_ar": "المحل استلم فلوس مزورة.",
+   "use": "أوراق بنكنوت مقلدة؛ الصفة counterfeit = مزور.",
+   "ex2": "He was caught printing counterfeit money.",
+   "ex2_ar": "اتقبض عليه بيطبع فلوس مزورة.",
+   "rel": "fake money, forged notes, forgery"
+  },
+  {
+   "w": "bribery",
+   "ipa": "/ˈbraɪbəri/",
+   "pron": "برايبَري",
+   "pos": "n.",
+   "ar": "رشوة (الجريمة)",
+   "ex": "The official was jailed for bribery.",
+   "ex_ar": "الموظف اتسجن بتهمة الرشوة.",
+   "use": "جريمة دفع أو أخذ فلوس مقابل خدمة غير قانونية؛ الرشوة نفسها bribe.",
+   "ex2": "Bribery ruins fair competition.",
+   "ex2_ar": "الرشوة بتبوظ المنافسة العادلة.",
+   "rel": "corruption, kickback, graft"
+  },
+  {
+   "w": "loan shark",
+   "ipa": "/ˈləʊn ʃɑːk/",
+   "pron": "لون شارك",
+   "pos": "n.",
+   "ar": "مرابي",
+   "ex": "A loan shark charged him double.",
+   "ex_ar": "المرابي طلب منه الضعف.",
+   "use": "شخص بيقرض بفوايد وحشية وغير قانونية.",
+   "ex2": "Never borrow from a loan shark.",
+   "ex2_ar": "متستلفش أبداً من مرابي.",
+   "rel": "usurer, moneylender, lender"
+  },
+  {
+   "w": "credit score",
+   "ipa": "/ˈkredɪt skɔː/",
+   "pron": "كريدِت سكور",
+   "pos": "n.",
+   "ar": "السكور الائتماني",
+   "ex": "Paying on time raised her credit score.",
+   "ex_ar": "السداد في المعاد علا السكور الائتماني بتاعها.",
+   "use": "رقم بيقيس تاريخك في السداد؛ بيأثر على القروض.",
+   "ex2": "Check your credit score before applying.",
+   "ex2_ar": "شوف السكور بتاعك قبل ما تقدم على قرض.",
+   "rel": "score, rating, credit history"
+  },
+  {
+   "w": "stock market",
+   "ipa": "/ˈstɒk ˌmɑːkɪt/",
+   "pron": "ستوك ماركِت",
+   "pos": "n.",
+   "ar": "سوق الأسهم (البورصة)",
+   "ex": "The stock market crashed in October.",
+   "ex_ar": "البورصة انهارت في أكتوبر.",
+   "use": "السوق اللي بتتباع وتتشترى فيه الأسهم.",
+   "ex2": "He follows the stock market daily.",
+   "ex2_ar": "بيتابع البورصة كل يوم.",
+   "rel": "exchange, bourse, market"
+  },
+  {
+   "w": "exchange rate",
+   "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+   "pron": "إكستشينج ريت",
+   "pos": "n.",
+   "ar": "سعر الصرف",
+   "ex": "The exchange rate rose again.",
+   "ex_ar": "سعر الصرف ارتفع تاني.",
+   "use": "سعر تحويل عملة لعملة تانية.",
+   "ex2": "Check the exchange rate before you travel.",
+   "ex2_ar": "شوف سعر الصرف قبل ما تسافر.",
+   "rel": "rate, conversion, currency"
+  },
+  {
+   "w": "mutual fund",
+   "ipa": "/ˈmjuːtʃuəl fʌnd/",
+   "pron": "ميوتشوَال فاند",
+   "pos": "n.",
+   "ar": "صندوق استثمار مشترك",
+   "ex": "A mutual fund spreads the risk.",
+   "ex_ar": "الصندوق المشترك بيوزع المخاطرة.",
+   "use": "صندوق بيجمع فلوس ناس كتير ويستثمرها في أسهم متنوعة.",
+   "ex2": "He invests monthly in a mutual fund.",
+   "ex2_ar": "بيستثمر كل شهر في صندوق مشترك.",
+   "rel": "fund, investment fund, portfolio"
+  },
+  {
+   "w": "buy now pay later",
+   "ipa": "/baɪ naʊ peɪ ˈleɪtə/",
+   "pron": "باي ناو باي ليتَر",
+   "pos": "n.",
+   "ar": "اشترِ دلوقتي وادفع بعدين",
+   "ex": "Buy now pay later is popular online.",
+   "ex_ar": "نظام اشترِ دلوقتي وادفع بعدين منتشر أونلاين.",
+   "use": "خدمة بتقسم الفاتورة دفعات من غير فوايد ظاهرية.",
+   "ex2": "He used buy now pay later for the phone.",
+   "ex2_ar": "استخدم نظام ادفع بعدين للموبايل.",
+   "rel": "installments, credit, deferred payment"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 23 review",
+  "ar": "مراجعة: Under no circumstances / at no time + قلب، وnot a + اسم للنفي القوي، وlittle did + فاعل + فعل بمعنى معمره عرف.",
+  "examples": [
+   [
+    "Under no circumstances should you share your PIN.",
+    "تحت أي ظرف متشاركش رقمك السري."
+   ],
+   [
+    "Not a penny was left.",
+    "ولا قرش فضل."
+   ],
+   [
+    "Little did he know the scheme was fake.",
+    "معمره عرف إن النظام نصب."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Can I share my card details online?",
+   "ar": "أقدر أشارك بيانات كارتي أونلاين؟"
+  },
+  {
+   "spk": "B",
+   "text": "Under no circumstances should you do that.",
+   "ar": "تحت أي ظرف متعملش كده."
+  },
+  {
+   "spk": "A",
+   "text": "Did anyone buy your shares?",
+   "ar": "حد اشترى أسهمك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not a single share was sold.",
+   "ar": "ولا سهم واحد اتباع."
+  },
+  {
+   "spk": "A",
+   "text": "Did the investor check the scheme?",
+   "ar": "المستثمر راجع النظام؟"
+  },
+  {
+   "spk": "B",
+   "text": "Little did he know it was a Ponzi scheme.",
+   "ar": "معمره عرف إنه مخطط بونزي."
+  },
+  {
+   "spk": "A",
+   "text": "Will the transfer fee be refunded?",
+   "ar": "رسوم التحويل هترجع؟"
+  },
+  {
+   "spk": "B",
+   "text": "Under no circumstances are fees refunded.",
+   "ar": "الرسوم مبترجعش تحت أي ظرف."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Under no circumstances ___ you share your PIN.",
+   "options": [
+    "should",
+    "you should",
+    "you will",
+    "will you not"
+   ],
+   "answer": 0,
+   "why": "قلب الفاعل والمساعد بعد تعبير النفي."
+  },
+  {
+   "type": "mcq",
+   "q": "Not a ___ penny was left.",
+   "options": [
+    "single",
+    "one",
+    "few",
+    "many"
+   ],
+   "answer": 0,
+   "why": "not a single + اسم للتأكيد القوي."
+  },
+  {
+   "type": "mcq",
+   "q": "Little ___ he know that the scheme was fake.",
+   "options": [
+    "did",
+    "was",
+    "had",
+    "would"
+   ],
+   "answer": 0,
+   "why": "Little did + فاعل + فعل للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "At no time ___ the bank ask for my password.",
+   "options": [
+    "did",
+    "has",
+    "does",
+    "had"
+   ],
+   "answer": 0,
+   "why": "At no time + did + فاعل + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "A bank employee who serves customers at the counter is a ___.",
+   "options": [
+    "teller",
+    "broker",
+    "guarantor",
+    "debtor"
+   ],
+   "answer": 0,
+   "why": "teller = موظف الصرافة."
+  },
+  {
+   "type": "mcq",
+   "q": "A period when share prices keep falling is a ___.",
+   "options": [
+    "bear market",
+    "bull market",
+    "hedge fund",
+    "surplus"
+   ],
+   "answer": 0,
+   "why": "bear market = سوق هابط."
+  },
+  {
+   "type": "mcq",
+   "q": "Property offered as security for a loan is ___.",
+   "options": [
+    "collateral",
+    "alimony",
+    "VAT",
+    "usury"
+   ],
+   "answer": 0,
+   "why": "collateral = الضمان."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who lends money at cruel illegal rates is a ___.",
+   "options": [
+    "loan shark",
+    "guarantor",
+    "creditor",
+    "teller"
+   ],
+   "answer": 0,
+   "why": "loan shark = مرابي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"counterfeit money\" mean?",
+   "options": [
+    "حساب توفير",
+    "سعر الفايدة",
+    "موظف الصرافة في البنك",
+    "فلوس مزورة"
+   ],
+   "answer": 3,
+   "why": "counterfeit money = فلوس مزورة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bribery\" mean?",
+   "options": [
+    "رشوة (الجريمة)",
+    "حساب جاري",
+    "سحب فلوس",
+    "مسحوب على المكشوف"
+   ],
+   "answer": 0,
+   "why": "bribery = رشوة (الجريمة)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ charged him double.",
+   "answers": [
+    "loan shark"
+   ],
+   "why": "الكلمة المناسبة هنا: loan shark (مرابي)"
+  },
+  {
+   "type": "fill",
+   "q": "Paying on time raised her ___.",
+   "answers": [
+    "credit score"
+   ],
+   "why": "الكلمة المناسبة هنا: credit score (السكور الائتماني)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ crashed in October.",
+   "answers": [
+    "stock market"
+   ],
+   "why": "الكلمة المناسبة هنا: stock market (سوق الأسهم (البورصة))"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ rose again.",
+   "answers": [
+    "exchange rate"
+   ],
+   "why": "الكلمة المناسبة هنا: exchange rate (سعر الصرف)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mutual fund\" mean?",
+   "options": [
+    "حوالة بنكية",
+    "صندوق استثمار مشترك",
+    "كشف حساب",
+    "خدمات بنكية إلكترونية"
+   ],
+   "answer": 1,
+   "why": "mutual fund = صندوق استثمار مشترك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"buy now pay later\" mean?",
+   "options": [
+    "كارت خصم مباشر",
+    "كارت ائتمان (فيزا)",
+    "رسوم التحويل",
+    "اشترِ دلوقتي وادفع بعدين"
+   ],
+   "answer": 3,
+   "why": "buy now pay later = اشترِ دلوقتي وادفع بعدين"
+  },
+  {
+   "type": "fill",
+   "q": "The shop received ___.",
+   "answers": [
+    "counterfeit money"
+   ],
+   "why": "الكلمة المناسبة هنا: counterfeit money (فلوس مزورة)"
+  },
+  {
+   "type": "fill",
+   "q": "The official was jailed for ___.",
+   "answers": [
+    "bribery"
+   ],
+   "why": "الكلمة المناسبة هنا: bribery (رشوة (الجريمة))"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ charged him double.",
+   "answers": [
+    "loan shark"
+   ],
+   "why": "الكلمة المناسبة هنا: loan shark (مرابي)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"counterfeit money\" mean?",
+   "options": [
+    "فلوس مزورة",
+    "كارت خصم مباشر",
+    "رسوم التحويل",
+    "كارت ائتمان (فيزا)"
+   ],
+   "answer": 0,
+   "why": "counterfeit money = فلوس مزورة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bribery\" mean?",
+   "options": [
+    "مقدم (دفعة أولى)",
+    "رشوة (الجريمة)",
+    "شريحة الكارت",
+    "يسحب الكارت / يمرر"
+   ],
+   "answer": 1,
+   "why": "bribery = رشوة (الجريمة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loan shark\" mean?",
+   "options": [
+    "مدخرات الطوارئ (عش الزوجية)",
+    "بدون فوايد",
+    "مرابي",
+    "خطة تقسيط"
+   ],
+   "answer": 2,
+   "why": "loan shark = مرابي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"credit score\" mean?",
+   "options": [
+    "السكور الائتماني",
+    "أسهم",
+    "توزيعات أرباح",
+    "سهم / مخزون"
+   ],
+   "answer": 0,
+   "why": "credit score = السكور الائتماني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stock market\" mean?",
+   "options": [
+    "سوق الأسهم (البورصة)",
+    "سوق صاعد",
+    "سوق هابط",
+    "أصل (ممتلكات قيمة)"
+   ],
+   "answer": 0,
+   "why": "stock market = سوق الأسهم (البورصة)"
+  }
+ ]
+}

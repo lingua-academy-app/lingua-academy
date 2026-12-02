@@ -1,0 +1,520 @@
+{
+ "id": "en-c1-u23-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 23,
+ "unit_title": "Money, banking and finance",
+ "order": 3,
+ "title": "Debts and financial crimes: little did + subject + verb",
+ "goal": "Talk about debts, taxes and financial crimes, and use little did + subject + verb.",
+ "explain_ar": "الدرس ده عن الديون والجرايم المالية: debtor, creditor, loan shark, usury, collateral, guarantor, foreclosure, debt collector, compound interest, tax return, tax haven, VAT, alimony, bribery, money laundering, tax evasion, insider trading, pyramid scheme, ponzi scheme, counterfeit money. وفي القواعد: little did + فاعل + فعل.",
+ "vocab": [
+  {
+   "w": "debtor",
+   "ipa": "/ˈdetə/",
+   "pron": "ديتَر",
+   "pos": "n.",
+   "ar": "مدين (اللي عليه الدين)",
+   "ex": "The debtor asked for more time.",
+   "ex_ar": "المدين طلب مهلة زيادة.",
+   "use": "الشخص اللي عليه فلوس لحد؛ عكسه creditor.",
+   "ex2": "Debtors can negotiate their debts.",
+   "ex2_ar": "المدينين يقدروا يتفاوضوا على ديونهم.",
+   "rel": "borrower, defaulter, owe",
+   "ant": "creditor"
+  },
+  {
+   "w": "creditor",
+   "ipa": "/ˈkredɪtə/",
+   "pron": "كريدِتَر",
+   "pos": "n.",
+   "ar": "دائن (اللي ليه الدين)",
+   "ex": "The creditors demanded payment.",
+   "ex_ar": "الدائنين طالبوا بالسداد.",
+   "use": "الشخص أو البنك اللي ليه فلوس على غيره.",
+   "ex2": "The company owes money to fifty creditors.",
+   "ex2_ar": "الشركة مديونة لخمسين دائن.",
+   "rel": "lender, claimant",
+   "ant": "debtor"
+  },
+  {
+   "w": "loan shark",
+   "ipa": "/ˈləʊn ʃɑːk/",
+   "pron": "لون شارك",
+   "pos": "n.",
+   "ar": "مرابي",
+   "ex": "A loan shark charged him double.",
+   "ex_ar": "المرابي طلب منه الضعف.",
+   "use": "شخص بيقرض بفوايد وحشية وغير قانونية.",
+   "ex2": "Never borrow from a loan shark.",
+   "ex2_ar": "متستلفش أبداً من مرابي.",
+   "rel": "usurer, moneylender, lender"
+  },
+  {
+   "w": "usury",
+   "ipa": "/ˈjuːʒəri/",
+   "pron": "يوجَري",
+   "pos": "n.",
+   "ar": "ربا / فايدة جشعة",
+   "ex": "The law forbids usury.",
+   "ex_ar": "القانون بيحرم الربا.",
+   "use": "أخذ فايدة مبالغ فيها أو محرمة.",
+   "ex2": "Ancient laws punished usury.",
+   "ex2_ar": "القوانين القديمة كانت بتعاقب على الربا.",
+   "rel": "extortionate interest, overcharging"
+  },
+  {
+   "w": "collateral",
+   "ipa": "/kəˈlætərəl/",
+   "pron": "كولاتِرال",
+   "pos": "n.",
+   "ar": "ضمان (رهن)",
+   "ex": "He offered his car as collateral.",
+   "ex_ar": "قدم عربيته كضمان للقرض.",
+   "use": "حاجة قيمة بتحطها ضمان لو مسددتش القرض البنك ياخدها.",
+   "ex2": "The loan requires collateral.",
+   "ex2_ar": "القرض محتاج ضمان.",
+   "rel": "security, guarantee, pledge"
+  },
+  {
+   "w": "guarantor",
+   "ipa": "/ˌɡærənˈtɔː/",
+   "pron": "جارانتور",
+   "pos": "n.",
+   "ar": "ضامن",
+   "ex": "His father acted as guarantor.",
+   "ex_ar": "أبوه وقف ضامن ليه.",
+   "use": "شخص بيضمن سداد قرضك لو انت مسددتش.",
+   "ex2": "The bank asked for a guarantor.",
+   "ex2_ar": "البنك طلب ضامن.",
+   "rel": "sponsor, backer, surety"
+  },
+  {
+   "w": "foreclosure",
+   "ipa": "/fɔːˈkləʊʒə/",
+   "pron": "فوركلوجَر",
+   "pos": "n.",
+   "ar": "حجز البنك على العقار",
+   "ex": "The family faced foreclosure.",
+   "ex_ar": "العيلة واجهت حجز البنك على البيت.",
+   "use": "لما البنك ياخد البيت عشان القرض ما اتسددش.",
+   "ex2": "Foreclosure took their home.",
+   "ex2_ar": "الحجز خد بيتهم.",
+   "rel": "repossession, seizure, eviction"
+  },
+  {
+   "w": "debt collector",
+   "ipa": "/ˈdet kəˌlektə/",
+   "pron": "ديت كوليكتَر",
+   "pos": "n.",
+   "ar": "محصل ديون",
+   "ex": "The debt collector called every day.",
+   "ex_ar": "محصل الديون كان بيكلم كل يوم.",
+   "use": "شخص أو شركة شغلتها تحصيل الديون المتأخرة.",
+   "ex2": "Debt collectors cannot threaten you.",
+   "ex2_ar": "محصلين الديون ميقدروش يهددوك.",
+   "rel": "collector, bailiff, agent"
+  },
+  {
+   "w": "compound interest",
+   "ipa": "/ˌkɒmpaʊnd ˈɪntrəst/",
+   "pron": "كومباوند إنترِست",
+   "pos": "n.",
+   "ar": "فايدة مركبة",
+   "ex": "Compound interest doubles money fast.",
+   "ex_ar": "الفايدة المركبة بتضاعف الفلوس بسرعة.",
+   "use": "فايدة على الفلوس وعلى الفايدة نفسها؛ عكسها simple interest.",
+   "ex2": "Compound interest grows savings.",
+   "ex2_ar": "الفايدة المركبة بتكبر المدخرات.",
+   "rel": "interest, accumulated interest"
+  },
+  {
+   "w": "tax return",
+   "ipa": "/ˈtæks rɪˌtɜːn/",
+   "pron": "تاكس ريتيرن",
+   "pos": "n.",
+   "ar": "إقرار ضريبي",
+   "ex": "He filed his tax return online.",
+   "ex_ar": "قدم إقراره الضريبي أونلاين.",
+   "use": "الورقة اللي بتقول فيها دخلك للضرايب كل سنة.",
+   "ex2": "Her tax return showed a refund.",
+   "ex2_ar": "إقرارها الضريبي طلع فيه استرداد.",
+   "rel": "return, declaration, filing"
+  },
+  {
+   "w": "tax haven",
+   "ipa": "/ˈtæks ˌheɪvn/",
+   "pron": "تاكس هايڤِن",
+   "pos": "n.",
+   "ar": "ملاذ ضريبي",
+   "ex": "The company moved to a tax haven.",
+   "ex_ar": "الشركة نقلت لملاذ ضريبي.",
+   "use": "بلد ضرايبها شبه معدومة بتهرب لها الشركات.",
+   "ex2": "Tax havens attract foreign money.",
+   "ex2_ar": "الملاذات الضريبية بتجذب الفلوس الأجنبية.",
+   "rel": "haven, offshore, shelter"
+  },
+  {
+   "w": "VAT",
+   "ipa": "/ˌviː eɪ ˈtiː/",
+   "pron": "ڤي إيه تي",
+   "pos": "n.",
+   "ar": "ضريبة القيمة المضافة",
+   "ex": "The price includes VAT.",
+   "ex_ar": "السعر شامل ضريبة القيمة المضافة.",
+   "use": "ضريبة بتتاخد على البيع والشراء؛ في مصر 14%.",
+   "ex2": "VAT was added to the bill.",
+   "ex2_ar": "الضريبة اتحسبت على الفاتورة.",
+   "rel": "tax, sales tax, duty"
+  },
+  {
+   "w": "alimony",
+   "ipa": "/ˈælɪməni/",
+   "pron": "ألِمُني",
+   "pos": "n.",
+   "ar": "نفقة بعد الطلاق",
+   "ex": "He pays alimony every month.",
+   "ex_ar": "بيدفع نفقة كل شهر.",
+   "use": "فلوس بيدفعها المطلق لطليقته بأمر المحكمة.",
+   "ex2": "The court set the alimony.",
+   "ex2_ar": "المحكمة حددت النفقة.",
+   "rel": "maintenance, support, settlement"
+  },
+  {
+   "w": "bribery",
+   "ipa": "/ˈbraɪbəri/",
+   "pron": "برايبَري",
+   "pos": "n.",
+   "ar": "رشوة (الجريمة)",
+   "ex": "The official was jailed for bribery.",
+   "ex_ar": "الموظف اتسجن بتهمة الرشوة.",
+   "use": "جريمة دفع أو أخذ فلوس مقابل خدمة غير قانونية؛ الرشوة نفسها bribe.",
+   "ex2": "Bribery ruins fair competition.",
+   "ex2_ar": "الرشوة بتبوظ المنافسة العادلة.",
+   "rel": "corruption, kickback, graft"
+  },
+  {
+   "w": "money laundering",
+   "ipa": "/ˈmʌni ˌlɔːndərɪŋ/",
+   "pron": "ماني لوندَرينج",
+   "pos": "n.",
+   "ar": "غسيل أموال",
+   "ex": "He was arrested for money laundering.",
+   "ex_ar": "اتقبض عليه بتهمة غسيل الأموال.",
+   "use": "إخفاء مصدر الفلوس الحرام بإظهارها كإنها حلال.",
+   "ex2": "The casino was used for money laundering.",
+   "ex2_ar": "الكازينو استخدم في غسيل الأموال.",
+   "rel": "laundering, financial crime, concealment"
+  },
+  {
+   "w": "tax evasion",
+   "ipa": "/ˈtæks ɪˌveɪʒn/",
+   "pron": "تاكس إيڤيجن",
+   "pos": "n.",
+   "ar": "تهرب ضريبي",
+   "ex": "Tax evasion is a crime.",
+   "ex_ar": "التهرب الضريبي جريمة.",
+   "use": "عدم دفع الضرايب بطرق غير قانونية؛ tax avoidance القانونية حاجة تانية.",
+   "ex2": "The businessman was fined for tax evasion.",
+   "ex2_ar": "راجل الأعمال اتغرام بتهمة التهرب الضريبي.",
+   "rel": "evasion, fraud, avoidance"
+  },
+  {
+   "w": "insider trading",
+   "ipa": "/ɪnˌsaɪdə ˈtreɪdɪŋ/",
+   "pron": "إنسايدَر تريدينج",
+   "pos": "n.",
+   "ar": "تداول بمعلومات داخلية",
+   "ex": "She was accused of insider trading.",
+   "ex_ar": "اتهمت بالتداول بمعلومات داخلية.",
+   "use": "شراء أو بيع أسهم بناءً على معلومات سرية من جوه الشركة.",
+   "ex2": "Insider trading is illegal everywhere.",
+   "ex2_ar": "التداول الداخلي غير قانوني في كل حتة.",
+   "rel": "illegal trading, securities fraud"
+  },
+  {
+   "w": "pyramid scheme",
+   "ipa": "/ˈpɪrəmɪd skiːm/",
+   "pron": "بيرامِد سكيم",
+   "pos": "n.",
+   "ar": "نظام هرمي (نصب)",
+   "ex": "The pyramid scheme collapsed.",
+   "ex_ar": "النظام الهرمي انهار.",
+   "use": "نصبة بتاخد فلوس الأعضاء الجداد تدفعها للأقدم.",
+   "ex2": "Many lost savings in the pyramid scheme.",
+   "ex2_ar": "كتير خسروا مدخراتهم في النظام الهرمي.",
+   "rel": "scheme, scam, fraud"
+  },
+  {
+   "w": "ponzi scheme",
+   "ipa": "/ˈpɒnzi skiːm/",
+   "pron": "بونزي سكيم",
+   "pos": "n.",
+   "ar": "مخطط بونزي (نصب استثماري)",
+   "ex": "The Ponzi scheme promised huge returns.",
+   "ex_ar": "مخطط بونزي وعد بأرباح ضخمة.",
+   "use": "نصبة استثمارية بتدفع الأرباح من فلوس المستثمرين الجداد.",
+   "ex2": "The Ponzi scheme stole millions.",
+   "ex2_ar": "مخطط بونزي سرق ملايين.",
+   "rel": "scheme, scam, fraud"
+  },
+  {
+   "w": "counterfeit money",
+   "ipa": "/ˌkaʊntəfɪt ˈmʌni/",
+   "pron": "كاونتَرفِت ماني",
+   "pos": "n.",
+   "ar": "فلوس مزورة",
+   "ex": "The shop received counterfeit money.",
+   "ex_ar": "المحل استلم فلوس مزورة.",
+   "use": "أوراق بنكنوت مقلدة؛ الصفة counterfeit = مزور.",
+   "ex2": "He was caught printing counterfeit money.",
+   "ex2_ar": "اتقبض عليه بيطبع فلوس مزورة.",
+   "rel": "fake money, forged notes, forgery"
+  }
+ ],
+ "grammar": {
+  "title": "Little did + subject + verb",
+  "ar": "Little did + فاعل + فعل = لم يكن يعلم/يتوقع أبداً (أسلوب أدبي درامي): Little did he know that the scheme was fake = معمره عرف إن النظام نصب. زي القلب بعد التعابير النافية: بنقلب المساعد قبل الفاعل. الماضي: Little did he know؛ الحاضر: Little does he know.",
+  "examples": [
+   [
+    "Little did he know that the scheme was fake.",
+    "معمره عرف إن النظام نصب."
+   ],
+   [
+    "Little did she realize the debt would grow.",
+    "معمره توقعت إن الدين هيكبر."
+   ],
+   [
+    "Little did they suspect the broker.",
+    "معمروا شكوا في الوسيط."
+   ],
+   [
+    "Little does he know what awaits him.",
+    "ميعرفش اللي مستنيه."
+   ]
+  ],
+  "note": "Little did he know = he didn't know at all. الأفعال الشائعة معاها: know, realize, suspect, expect, imagine."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did the investor check the scheme?",
+   "ar": "المستثمر راجع النظام؟"
+  },
+  {
+   "spk": "B",
+   "text": "Little did he know it was a Ponzi scheme.",
+   "ar": "معمره عرف إنه مخطط بونزي."
+  },
+  {
+   "spk": "A",
+   "text": "Did the debtors expect foreclosure?",
+   "ar": "المدينين توقعوا الحجز؟"
+  },
+  {
+   "spk": "B",
+   "text": "Little did they suspect it.",
+   "ar": "معمروا توقعوها."
+  },
+  {
+   "spk": "A",
+   "text": "Did she check the broker's license?",
+   "ar": "راجعت ترخيص الوسيط؟"
+  },
+  {
+   "spk": "B",
+   "text": "Little did she realize he was a fraud.",
+   "ar": "معمره أدركت إنه نصاب."
+  },
+  {
+   "spk": "A",
+   "text": "Did the family expect the debt collector?",
+   "ar": "العيلة كانت متوقعة محصل الديون؟"
+  },
+  {
+   "spk": "B",
+   "text": "Little did they imagine the debt had doubled.",
+   "ar": "معمروا تخيلوا إن الدين اتضاعف."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Little ___ he know that the scheme was fake.",
+   "options": [
+    "did",
+    "was",
+    "had",
+    "would"
+   ],
+   "answer": 0,
+   "why": "Little did + فاعل + فعل للماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "'Little did she realize' means ___.",
+   "options": [
+    "she did not realize at all",
+    "she realized a little",
+    "she realized slowly",
+    "she pretended not to realize"
+   ],
+   "answer": 0,
+   "why": "معمرها أدركت خالص."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who lends money at cruel illegal interest rates is a ___.",
+   "options": [
+    "loan shark",
+    "guarantor",
+    "creditor",
+    "broker"
+   ],
+   "answer": 0,
+   "why": "loan shark = مرابي."
+  },
+  {
+   "type": "mcq",
+   "q": "Property offered as security for a loan is ___.",
+   "options": [
+    "collateral",
+    "alimony",
+    "VAT",
+    "usury"
+   ],
+   "answer": 0,
+   "why": "collateral = الضمان."
+  },
+  {
+   "type": "mcq",
+   "q": "Hiding the illegal source of money is called money ___.",
+   "options": [
+    "laundering",
+    "evasion",
+    "trading",
+    "banking"
+   ],
+   "answer": 0,
+   "why": "money laundering = غسيل أموال."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loan shark\" mean?",
+   "options": [
+    "ضامن",
+    "مرابي",
+    "ضمان (رهن)",
+    "ربا / فايدة جشعة"
+   ],
+   "answer": 1,
+   "why": "loan shark = مرابي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tax return\" mean?",
+   "options": [
+    "ملاذ ضريبي",
+    "ضريبة القيمة المضافة",
+    "نفقة بعد الطلاق",
+    "إقرار ضريبي"
+   ],
+   "answer": 3,
+   "why": "tax return = إقرار ضريبي"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ asked for more time.",
+   "answers": [
+    "debtor"
+   ],
+   "why": "الكلمة المناسبة هنا: debtor (مدين (اللي عليه الدين))"
+  },
+  {
+   "type": "fill",
+   "q": "He offered his car as ___.",
+   "answers": [
+    "collateral"
+   ],
+   "why": "الكلمة المناسبة هنا: collateral (ضمان (رهن))"
+  },
+  {
+   "type": "fill",
+   "q": "The company moved to a ___.",
+   "answers": [
+    "tax haven"
+   ],
+   "why": "الكلمة المناسبة هنا: tax haven (ملاذ ضريبي)"
+  },
+  {
+   "type": "fill",
+   "q": "She was accused of ___.",
+   "answers": [
+    "insider trading"
+   ],
+   "why": "الكلمة المناسبة هنا: insider trading (تداول بمعلومات داخلية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"loan shark\" mean?",
+   "options": [
+    "رشوة (الجريمة)",
+    "ضامن",
+    "مرابي",
+    "إقرار ضريبي"
+   ],
+   "answer": 2,
+   "why": "loan shark = مرابي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"foreclosure\" mean?",
+   "options": [
+    "حجز البنك على العقار",
+    "إقرار ضريبي",
+    "رشوة (الجريمة)",
+    "نظام هرمي (نصب)"
+   ],
+   "answer": 0,
+   "why": "foreclosure = حجز البنك على العقار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"alimony\" mean?",
+   "options": [
+    "نفقة بعد الطلاق",
+    "فلوس مزورة",
+    "تهرب ضريبي",
+    "ربا / فايدة جشعة"
+   ],
+   "answer": 0,
+   "why": "alimony = نفقة بعد الطلاق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"money laundering\" mean?",
+   "options": [
+    "نظام هرمي (نصب)",
+    "ضامن",
+    "دائن (اللي ليه الدين)",
+    "غسيل أموال"
+   ],
+   "answer": 3,
+   "why": "money laundering = غسيل أموال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"counterfeit money\" mean?",
+   "options": [
+    "مرابي",
+    "فلوس مزورة",
+    "حجز البنك على العقار",
+    "ملاذ ضريبي"
+   ],
+   "answer": 1,
+   "why": "counterfeit money = فلوس مزورة"
+  }
+ ]
+}

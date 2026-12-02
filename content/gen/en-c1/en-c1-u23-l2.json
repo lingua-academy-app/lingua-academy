@@ -1,0 +1,522 @@
+{
+ "id": "en-c1-u23-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 23,
+ "unit_title": "Money, banking and finance",
+ "order": 2,
+ "title": "Investing and markets: not a + noun",
+ "goal": "Talk about stocks, markets and investing, and use not a + noun for strong negation.",
+ "explain_ar": "الدرس ده عن الاستثمار والبورصة: stock, shares, stock market, dividend, asset, bull market, bear market, broker, stockbroker, trader, investor, mutual fund, hedge fund, securities, derivatives, leverage, credit rating, credit score, profit margin, surplus. وفي القواعد: not a + اسم للنفي القوي.",
+ "vocab": [
+  {
+   "w": "stock",
+   "ipa": "/stɒk/",
+   "pron": "ستوك",
+   "pos": "n.",
+   "ar": "سهم / مخزون",
+   "ex": "She bought stock in a tech company.",
+   "ex_ar": "اشترت أسهم في شركة تكنولوجيا.",
+   "use": "حصة ملكية في شركة؛ وكمان مخزون البضاعة.",
+   "ex2": "The shop ran out of stock.",
+   "ex2_ar": "المحل خلص مخزونه.",
+   "rel": "share, equity, inventory"
+  },
+  {
+   "w": "shares",
+   "ipa": "/ʃeəz/",
+   "pron": "شيرز",
+   "pos": "n.",
+   "ar": "أسهم",
+   "ex": "He owns a thousand shares.",
+   "ex_ar": "يملك ألف سهم.",
+   "use": "وحدات الملكية في شركة؛ صاحبها shareholder.",
+   "ex2": "The shares rose ten percent.",
+   "ex2_ar": "الأسهم ارتفعت عشرة في المية.",
+   "rel": "stocks, equity, securities"
+  },
+  {
+   "w": "stock market",
+   "ipa": "/ˈstɒk ˌmɑːkɪt/",
+   "pron": "ستوك ماركِت",
+   "pos": "n.",
+   "ar": "سوق الأسهم (البورصة)",
+   "ex": "The stock market crashed in October.",
+   "ex_ar": "البورصة انهارت في أكتوبر.",
+   "use": "السوق اللي بتتباع وتتشترى فيه الأسهم.",
+   "ex2": "He follows the stock market daily.",
+   "ex2_ar": "بيتابع البورصة كل يوم.",
+   "rel": "exchange, bourse, market"
+  },
+  {
+   "w": "dividend",
+   "ipa": "/ˈdɪvɪdend/",
+   "pron": "ديڤِدِند",
+   "pos": "n.",
+   "ar": "توزيعات أرباح",
+   "ex": "The company pays a yearly dividend.",
+   "ex_ar": "الشركة بتوزع أرباح كل سنة.",
+   "use": "جزء من أرباح الشركة بيتاخد لكل سهم.",
+   "ex2": "She lives off her dividends.",
+   "ex2_ar": "عايشة على توزيعات الأرباح.",
+   "rel": "payout, profit share, return"
+  },
+  {
+   "w": "asset",
+   "ipa": "/ˈæset/",
+   "pron": "أسِت",
+   "pos": "n.",
+   "ar": "أصل (ممتلكات قيمة)",
+   "ex": "Property is his biggest asset.",
+   "ex_ar": "العقار أكبر أصوله.",
+   "use": "حاجة قيمة بتملكها؛ عكسها liability.",
+   "ex2": "The factory is the company's main asset.",
+   "ex2_ar": "المصنع هو الأصل الرئيسي للشركة.",
+   "rel": "property, possession, resource",
+   "ant": "liability"
+  },
+  {
+   "w": "bull market",
+   "ipa": "/ˈbʊl ˌmɑːkɪt/",
+   "pron": "بول ماركِت",
+   "pos": "n.",
+   "ar": "سوق صاعد",
+   "ex": "A bull market made everyone rich.",
+   "ex_ar": "السوق الصاعد غنّى الكل.",
+   "use": "فترة أسعار الأسهم فيها بترتفع باستمرار.",
+   "ex2": "Investors love a bull market.",
+   "ex2_ar": "المستثمرين بيحبوا السوق الصاعد.",
+   "rel": "rising market, boom, uptrend",
+   "ant": "bear market"
+  },
+  {
+   "w": "bear market",
+   "ipa": "/ˈbeə ˌmɑːkɪt/",
+   "pron": "بير ماركِت",
+   "pos": "n.",
+   "ar": "سوق هابط",
+   "ex": "The bear market lasted two years.",
+   "ex_ar": "السوق الهابط استمر سنتين.",
+   "use": "فترة أسعار الأسهم فيها بتنزل باستمرار.",
+   "ex2": "Many lost money in the bear market.",
+   "ex2_ar": "كتير خسروا في السوق الهابط.",
+   "rel": "falling market, decline, downturn",
+   "ant": "bull market"
+  },
+  {
+   "w": "broker",
+   "ipa": "/ˈbrəʊkə/",
+   "pron": "بروكَر",
+   "pos": "n.",
+   "ar": "وسيط مالي (سمسار)",
+   "ex": "Her broker advised her to sell.",
+   "ex_ar": "الوسيط نصحها تبيع.",
+   "use": "وسيط بيشتري ويبيع أسهم لحسابك.",
+   "ex2": "The broker took a small commission.",
+   "ex2_ar": "الوسيط خد عمولة صغيرة.",
+   "rel": "agent, dealer, intermediary"
+  },
+  {
+   "w": "stockbroker",
+   "ipa": "/ˈstɒkbrəʊkə/",
+   "pron": "ستوك-بروكَر",
+   "pos": "n.",
+   "ar": "سمسار بورصة",
+   "ex": "The stockbroker manages his portfolio.",
+   "ex_ar": "سمسار البورصة بيدير محفظته.",
+   "use": "وسيط متخصص في شراء وبيع الأسهم.",
+   "ex2": "She became a licensed stockbroker.",
+   "ex2_ar": "بقت سمسار بورصة مرخصة.",
+   "rel": "broker, trader, agent"
+  },
+  {
+   "w": "trader",
+   "ipa": "/ˈtreɪdə/",
+   "pron": "تريدَر",
+   "pos": "n.",
+   "ar": "متداول / تاجر",
+   "ex": "The trader bought low and sold high.",
+   "ex_ar": "المتداول اشترى رخيص وباع غالي.",
+   "use": "شخص بيشتري ويبيع أسهم أو سلع بسرعة للربح.",
+   "ex2": "Traders watch the screens all day.",
+   "ex2_ar": "المتداولين مراقبين الشاشات طول اليوم.",
+   "rel": "dealer, merchant, broker"
+  },
+  {
+   "w": "investor",
+   "ipa": "/ɪnˈvestə/",
+   "pron": "إنڤيستَر",
+   "pos": "n.",
+   "ar": "مستثمر",
+   "ex": "Foreign investors built the factory.",
+   "ex_ar": "مستثمرين أجانب بنوا المصنع.",
+   "use": "شخص بيحط فلوس في مشروع أو أسهم عشان تكبر.",
+   "ex2": "Every investor wants low risk.",
+   "ex2_ar": "كل مستثمر عايز مخاطرة قليلة.",
+   "rel": "shareholder, backer, financier"
+  },
+  {
+   "w": "mutual fund",
+   "ipa": "/ˈmjuːtʃuəl fʌnd/",
+   "pron": "ميوتشوَال فاند",
+   "pos": "n.",
+   "ar": "صندوق استثمار مشترك",
+   "ex": "A mutual fund spreads the risk.",
+   "ex_ar": "الصندوق المشترك بيوزع المخاطرة.",
+   "use": "صندوق بيجمع فلوس ناس كتير ويستثمرها في أسهم متنوعة.",
+   "ex2": "He invests monthly in a mutual fund.",
+   "ex2_ar": "بيستثمر كل شهر في صندوق مشترك.",
+   "rel": "fund, investment fund, portfolio"
+  },
+  {
+   "w": "hedge fund",
+   "ipa": "/ˈhedʒ fʌnd/",
+   "pron": "هيدج فاند",
+   "pos": "n.",
+   "ar": "صندوق تحوط",
+   "ex": "The hedge fund bet against the market.",
+   "ex_ar": "صندوق التحوط راهن ضد السوق.",
+   "use": "صندوق استثماري جريء للأغنياء بيستخدم استراتيجيات معقدة.",
+   "ex2": "Hedge funds manage billions.",
+   "ex2_ar": "صناديق التحوط بتدير مليارات.",
+   "rel": "fund, investment, speculation"
+  },
+  {
+   "w": "securities",
+   "ipa": "/sɪˈkjʊərətiz/",
+   "pron": "سيكيوريتيز",
+   "pos": "n.",
+   "ar": "أوراق مالية",
+   "ex": "The bank trades in securities.",
+   "ex_ar": "البنك بيتعامل في الأوراق المالية.",
+   "use": "مصطلح عام للأسهم والسندات وأدوات الاستثمار.",
+   "ex2": "Securities laws protect investors.",
+   "ex2_ar": "قوانين الأوراق المالية بتحمي المستثمرين.",
+   "rel": "stocks, bonds, investments"
+  },
+  {
+   "w": "derivatives",
+   "ipa": "/dɪˈrɪvətɪvz/",
+   "pron": "ديريڤَتِڤز",
+   "pos": "n.",
+   "ar": "مشتقات مالية",
+   "ex": "Derivatives can be very risky.",
+   "ex_ar": "المشتقات المالية ممكن تكون خطرة جداً.",
+   "use": "عقود مالية قيمتها مبنية على أصل تاني زي الأسهم أو العملات.",
+   "ex2": "He trades currency derivatives.",
+   "ex2_ar": "بيتداول في مشتقات العملات.",
+   "rel": "futures, options, contracts"
+  },
+  {
+   "w": "leverage",
+   "ipa": "/ˈliːvərɪdʒ/",
+   "pron": "ليڤَرِج",
+   "pos": "n./v.",
+   "ar": "رافعة مالية / نفوذ",
+   "ex": "He used leverage to double his gains.",
+   "ex_ar": "استخدم رافعة مالية عشان يضاعف مكاسبه.",
+   "use": "الاقتراض عشان تستثمر بمبلغ أكبر؛ ومجازياً نفوذ.",
+   "ex2": "Her experience gave her leverage in talks.",
+   "ex2_ar": "خبرتها دتها نفوذ في المفاوضات.",
+   "rel": "borrowing, gearing, influence"
+  },
+  {
+   "w": "credit rating",
+   "ipa": "/ˈkredɪt ˌreɪtɪŋ/",
+   "pron": "كريدِت ريتينج",
+   "pos": "n.",
+   "ar": "تصنيف ائتماني",
+   "ex": "The country's credit rating was lowered.",
+   "ex_ar": "التصنيف الائتماني للبلد اتخفض.",
+   "use": "تقييم قدرتك على سداد الديون؛ للأفراد والشركات والدول.",
+   "ex2": "A good credit rating gets cheap loans.",
+   "ex2_ar": "التصنيف الكويس بيجيب قروض رخيصة.",
+   "rel": "rating, score, grade"
+  },
+  {
+   "w": "credit score",
+   "ipa": "/ˈkredɪt skɔː/",
+   "pron": "كريدِت سكور",
+   "pos": "n.",
+   "ar": "السكور الائتماني",
+   "ex": "Paying on time raised her credit score.",
+   "ex_ar": "السداد في المعاد علا السكور الائتماني بتاعها.",
+   "use": "رقم بيقيس تاريخك في السداد؛ بيأثر على القروض.",
+   "ex2": "Check your credit score before applying.",
+   "ex2_ar": "شوف السكور بتاعك قبل ما تقدم على قرض.",
+   "rel": "score, rating, credit history"
+  },
+  {
+   "w": "profit margin",
+   "ipa": "/ˈprɒfɪt ˌmɑːdʒɪn/",
+   "pron": "بروفِت مارجِن",
+   "pos": "n.",
+   "ar": "هامش الربح",
+   "ex": "The restaurant has a thin profit margin.",
+   "ex_ar": "المطعم هامش ربحه ضعيف.",
+   "use": "الفرق بين التكلفة وسعر البيع كنسبة.",
+   "ex2": "Online sales improved the profit margin.",
+   "ex2_ar": "البيع أونلاين حسن هامش الربح.",
+   "rel": "margin, markup, profit"
+  },
+  {
+   "w": "surplus",
+   "ipa": "/ˈsɜːpləs/",
+   "pron": "سيربلَس",
+   "pos": "n./adj.",
+   "ar": "فائض",
+   "ex": "The budget ended with a surplus.",
+   "ex_ar": "الميزانية خلصت بفائض.",
+   "use": "زيادة عن الحاجة؛ عكسها deficit عجز.",
+   "ex2": "The country exports its oil surplus.",
+   "ex2_ar": "البلد بتصدر فائض البترول.",
+   "rel": "excess, extra, remainder",
+   "ant": "deficit"
+  }
+ ],
+ "grammar": {
+  "title": "Not a + noun for strong negation",
+  "ar": "Not a + اسم مفرد = لا واحد ولا أي: Not a single share was sold = ولا سهم واحد اتباع. Not a penny was left = ولا قرش فضل. أقوى بكتير من no أو not any، وبتستخدم للتأكيد الدرامي. لاحظ: مع العدد بنستخدم not one: Not one investor complained.",
+  "examples": [
+   [
+    "Not a single share was sold.",
+    "ولا سهم واحد اتباع."
+   ],
+   [
+    "Not a penny was left in the account.",
+    "ولا قرش فضل في الحساب."
+   ],
+   [
+    "Not a word was said about the losses.",
+    "ولا كلمة اتقالت عن الخساير."
+   ],
+   [
+    "Not one investor complained.",
+    "ولا مستثمر واحد اشتكى."
+   ]
+  ],
+  "note": "Not a + مفرد (not a penny)، Not one + مفرد للتأكيد على العدد. الاتنين أقوى من didn't... any."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did anyone buy your shares?",
+   "ar": "حد اشترى أسهمك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not a single share was sold.",
+   "ar": "ولا سهم واحد اتباع."
+  },
+  {
+   "spk": "A",
+   "text": "How much is left in the account?",
+   "ar": "فضل كام في الحساب؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not a penny.",
+   "ar": "ولا قرش."
+  },
+  {
+   "spk": "A",
+   "text": "Did the traders say anything?",
+   "ar": "المتداولين قالوا حاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not a word about the bear market.",
+   "ar": "ولا كلمة عن السوق الهابط."
+  },
+  {
+   "spk": "A",
+   "text": "Did any investor complain?",
+   "ar": "في مستثمر اشتكى؟"
+  },
+  {
+   "spk": "B",
+   "text": "Not one.",
+   "ar": "ولا واحد."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Not a ___ penny was left.",
+   "options": [
+    "single",
+    "one",
+    "few",
+    "many"
+   ],
+   "answer": 0,
+   "why": "not a single + اسم للتأكيد القوي."
+  },
+  {
+   "type": "mcq",
+   "q": "'Not a penny was left' means ___.",
+   "options": [
+    "nothing was left",
+    "a penny was left",
+    "many pennies were left",
+    "a penny was lost"
+   ],
+   "answer": 0,
+   "why": "ولا قرش فضل خالص."
+  },
+  {
+   "type": "mcq",
+   "q": "A period when share prices keep rising is a ___.",
+   "options": [
+    "bull market",
+    "bear market",
+    "hedge fund",
+    "mutual fund"
+   ],
+   "answer": 0,
+   "why": "bull market = سوق صاعد."
+  },
+  {
+   "type": "mcq",
+   "q": "Money paid to shareholders from company profits is a ___.",
+   "options": [
+    "dividend",
+    "surplus",
+    "deposit",
+    "premium"
+   ],
+   "answer": 0,
+   "why": "dividend = توزيعات أرباح."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of a budget surplus is a budget ___.",
+   "options": [
+    "deficit",
+    "asset",
+    "margin",
+    "leverage"
+   ],
+   "answer": 0,
+   "why": "deficit = عجز، عكس الفائض."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stock market\" mean?",
+   "options": [
+    "سوق صاعد",
+    "سوق الأسهم (البورصة)",
+    "أصل (ممتلكات قيمة)",
+    "توزيعات أرباح"
+   ],
+   "answer": 1,
+   "why": "stock market = سوق الأسهم (البورصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trader\" mean?",
+   "options": [
+    "مستثمر",
+    "صندوق استثمار مشترك",
+    "صندوق تحوط",
+    "متداول / تاجر"
+   ],
+   "answer": 3,
+   "why": "trader = متداول / تاجر"
+  },
+  {
+   "type": "fill",
+   "q": "She bought ___ in a tech company.",
+   "answers": [
+    "stock"
+   ],
+   "why": "الكلمة المناسبة هنا: stock (سهم / مخزون)"
+  },
+  {
+   "type": "fill",
+   "q": "Property is his biggest ___.",
+   "answers": [
+    "asset"
+   ],
+   "why": "الكلمة المناسبة هنا: asset (أصل (ممتلكات قيمة))"
+  },
+  {
+   "type": "fill",
+   "q": "Foreign ___ built the factory.",
+   "answers": [
+    "investors"
+   ],
+   "why": "الكلمة المناسبة هنا: investor (مستثمر)"
+  },
+  {
+   "type": "fill",
+   "q": "The country's ___ was lowered.",
+   "answers": [
+    "credit rating"
+   ],
+   "why": "الكلمة المناسبة هنا: credit rating (تصنيف ائتماني)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"stock market\" mean?",
+   "options": [
+    "أوراق مالية",
+    "سوق صاعد",
+    "سوق الأسهم (البورصة)",
+    "متداول / تاجر"
+   ],
+   "answer": 2,
+   "why": "stock market = سوق الأسهم (البورصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bear market\" mean?",
+   "options": [
+    "سوق هابط",
+    "متداول / تاجر",
+    "أوراق مالية",
+    "السكور الائتماني"
+   ],
+   "answer": 0,
+   "why": "bear market = سوق هابط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hedge fund\" mean?",
+   "options": [
+    "صندوق تحوط",
+    "فائض",
+    "رافعة مالية / نفوذ",
+    "توزيعات أرباح"
+   ],
+   "answer": 0,
+   "why": "hedge fund = صندوق تحوط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"derivatives\" mean?",
+   "options": [
+    "السكور الائتماني",
+    "سوق صاعد",
+    "أسهم",
+    "مشتقات مالية"
+   ],
+   "answer": 3,
+   "why": "derivatives = مشتقات مالية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"surplus\" mean?",
+   "options": [
+    "سوق الأسهم (البورصة)",
+    "فائض",
+    "سوق هابط",
+    "مستثمر"
+   ],
+   "answer": 1,
+   "why": "surplus = فائض"
+  }
+ ]
+}
