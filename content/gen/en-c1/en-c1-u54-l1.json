@@ -1,0 +1,547 @@
+{
+ "id": "en-c1-u54-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 54,
+ "unit_title": "Sleep, dreams and rest",
+ "order": 1,
+ "title": "Sleep and waking",
+ "goal": "Talk about sleep, tiredness and waking, and use be in the habit of + -ing.",
+ "explain_ar": "الدرس ده عن النوم والصحيان: sleepy, drowsy, doze, nap, snooze, slumber, insomniac, sleepless, oversleep, bedtime, yawning, snore, snoring, awake, awaken, groggy, lethargic, refreshed, rested, tuck in, fall asleep, wide awake, sound asleep, night owl, hit the hay, lie-in, heavy sleeper, toss and turn. وفي القواعد: be in the habit of + -ing.",
+ "vocab": [
+  {
+   "w": "sleepy",
+   "ipa": "/ˈsliːpi/",
+   "pron": "سليبي",
+   "pos": "adj.",
+   "ar": "نعسان",
+   "ex": "I feel sleepy after lunch.",
+   "ex_ar": "بحس بنعاس بعد الغدا.",
+   "use": "محتاج ينام.",
+   "ex2": "The baby looks sleepy.",
+   "ex2_ar": "البيبي شكله نعسان.",
+   "rel": "drowsy",
+   "ant": "alert"
+  },
+  {
+   "w": "drowsy",
+   "ipa": "/ˈdraʊzi/",
+   "pron": "دراوزي",
+   "pos": "adj.",
+   "ar": "نعسان مثقل",
+   "ex": "The medicine makes me drowsy.",
+   "ex_ar": "الدوا بيخليني نعسان.",
+   "use": "نعسان وثقيل من دوا أو تعب.",
+   "ex2": "Drowsy drivers cause accidents.",
+   "ex2_ar": "السواقين النعسانين بيعملوا حوادث.",
+   "rel": "sleepy",
+   "ant": "wide awake"
+  },
+  {
+   "w": "doze",
+   "ipa": "/dəʊz/",
+   "pron": "دوز",
+   "pos": "v.",
+   "ar": "يغفو",
+   "ex": "He dozed on the sofa.",
+   "ex_ar": "غفى على الكنبة.",
+   "use": "ينام نومة خفيفة.",
+   "ex2": "She dozed during the film.",
+   "ex2_ar": "غفيت وقت الفيلم.",
+   "rel": "nap, snooze"
+  },
+  {
+   "w": "nap",
+   "ipa": "/næp/",
+   "pron": "ناب",
+   "pos": "n.",
+   "ar": "قيلولة غفوة",
+   "ex": "I take a nap after work.",
+   "ex_ar": "باخد غفوة بعد الشغل.",
+   "use": "نومة قصيرة في النهار.",
+   "ex2": "A short nap helps.",
+   "ex2_ar": "غفوة قصيرة بتساعد.",
+   "rel": "doze, snooze"
+  },
+  {
+   "w": "snooze",
+   "ipa": "/snuːz/",
+   "pron": "سنوز",
+   "pos": "v.",
+   "ar": "يغفو يرقد",
+   "ex": "He snoozed for an hour.",
+   "ex_ar": "غفى ساعة.",
+   "use": "ينام نومة خفيفة (عامي).",
+   "ex2": "I snoozed the alarm.",
+   "ex2_ar": "أجلت المنبه.",
+   "rel": "doze, nap"
+  },
+  {
+   "w": "slumber",
+   "ipa": "/ˈslʌmbə/",
+   "pron": "سلامبَر",
+   "pos": "n.",
+   "ar": "سبات نوم",
+   "ex": "A deep slumber.",
+   "ex_ar": "سبات عميق.",
+   "use": "نوم (أدبي).",
+   "ex2": "She fell into a slumber.",
+   "ex2_ar": "وقعت في سبات.",
+   "rel": "sleep, rest"
+  },
+  {
+   "w": "insomniac",
+   "ipa": "/ɪnˈsɒmniæk/",
+   "pron": "إنسومنياك",
+   "pos": "n.",
+   "ar": "مريض أرق",
+   "ex": "He is an insomniac.",
+   "ex_ar": "هو مريض أرق.",
+   "use": "شخص مش بيعرف ينام.",
+   "ex2": "An insomniac needs routine.",
+   "ex2_ar": "مريض الأرق محتاج روتين.",
+   "rel": "sleepless person"
+  },
+  {
+   "w": "sleepless",
+   "ipa": "/ˈsliːpləs/",
+   "pron": "سليبلِس",
+   "pos": "adj.",
+   "ar": "بلا نوم",
+   "ex": "I spent a sleepless night.",
+   "ex_ar": "عديت ليلة بلا نوم.",
+   "use": "ليلة من غير نوم.",
+   "ex2": "Sleepless nights exhausted him.",
+   "ex2_ar": "الليالي بلا نوم أرهقته.",
+   "rel": "wakeful"
+  },
+  {
+   "w": "oversleep",
+   "ipa": "/ˌəʊvəˈsliːp/",
+   "pron": "أوڤَرسليب",
+   "pos": "v.",
+   "ar": "ينام عن المعاد",
+   "ex": "I overslept this morning.",
+   "ex_ar": "نمت عن المعاد الصبح.",
+   "use": "يفوته المعاد من كتر النوم.",
+   "ex2": "Do not oversleep tomorrow.",
+   "ex2_ar": "متنامش عن المعاد بكرة.",
+   "rel": "sleep in"
+  },
+  {
+   "w": "bedtime",
+   "ipa": "/ˈbedtaɪm/",
+   "pron": "بيدتايم",
+   "pos": "n.",
+   "ar": "معاد النوم",
+   "ex": "Ten o'clock is my bedtime.",
+   "ex_ar": "الساعة عشرة معاد نومي.",
+   "use": "وقت النوم المعتاد.",
+   "ex2": "It is past your bedtime.",
+   "ex2_ar": "فات معاد نومك.",
+   "rel": "lights-out time"
+  },
+  {
+   "w": "yawning",
+   "ipa": "/ˈjɔːnɪŋ/",
+   "pron": "يونينج",
+   "pos": "n.",
+   "ar": "تثاؤب",
+   "ex": "His yawning was contagious.",
+   "ex_ar": "تثاؤبه كان معدي.",
+   "use": "التثاؤب المتكرر.",
+   "ex2": "Yawning means tiredness.",
+   "ex2_ar": "التثاؤب علامة تعب.",
+   "rel": "yawn"
+  },
+  {
+   "w": "snore",
+   "ipa": "/snɔː/",
+   "pron": "سنور",
+   "pos": "v.",
+   "ar": "يشخر",
+   "ex": "My uncle snores loudly.",
+   "ex_ar": "عمي بيشخر بصوت عالي.",
+   "use": "يطلع صوت وهو نايم.",
+   "ex2": "He snores every night.",
+   "ex2_ar": "بيشخر كل ليلة.",
+   "rel": "saw logs"
+  },
+  {
+   "w": "snoring",
+   "ipa": "/ˈsnɔːrɪŋ/",
+   "pron": "سنورينج",
+   "pos": "n.",
+   "ar": "شخير",
+   "ex": "His snoring kept me up.",
+   "ex_ar": "شخيره سهرني.",
+   "use": "صوت الشخير.",
+   "ex2": "Loud snoring can be a problem.",
+   "ex2_ar": "الشخير العالي ممكن يبقى مشكلة.",
+   "rel": "snore"
+  },
+  {
+   "w": "awake",
+   "ipa": "/əˈweɪk/",
+   "pron": "أويك",
+   "pos": "adj.",
+   "ar": "صاحي",
+   "ex": "I am still awake.",
+   "ex_ar": "لسه صاحي.",
+   "use": "مش نايم.",
+   "ex2": "She stayed awake all night.",
+   "ex2_ar": "فضلت صاحية طول الليل.",
+   "rel": "wakeful",
+   "ant": "asleep"
+  },
+  {
+   "w": "awaken",
+   "ipa": "/əˈweɪkən/",
+   "pron": "أويكِن",
+   "pos": "v.",
+   "ar": "يصحي يوقظ",
+   "ex": "The noise awakened her.",
+   "ex_ar": "الصوت صحاها.",
+   "use": "يصحي (رسمي/أدبي).",
+   "ex2": "He awakened at dawn.",
+   "ex2_ar": "صحي الفجر.",
+   "rel": "wake, rouse"
+  },
+  {
+   "w": "groggy",
+   "ipa": "/ˈɡrɒɡi/",
+   "pron": "جروجي",
+   "pos": "adj.",
+   "ar": "دوخة بعد النوم",
+   "ex": "I felt groggy all morning.",
+   "ex_ar": "حسيت بدوخة طول الصبح.",
+   "use": "مش في كامل وعيه بعد النوم.",
+   "ex2": "The nap left me groggy.",
+   "ex2_ar": "الغفوة سابتني دوخة.",
+   "rel": "dazed, dizzy",
+   "ant": "alert"
+  },
+  {
+   "w": "lethargic",
+   "ipa": "/ləˈθɑːdʒɪk/",
+   "pron": "ليثارجيك",
+   "pos": "adj.",
+   "ar": "خامل فاتر",
+   "ex": "The heat made me lethargic.",
+   "ex_ar": "الحر خلى جسمي خامل.",
+   "use": "طاقة قليلة وكسل.",
+   "ex2": "He felt lethargic after lunch.",
+   "ex2_ar": "حس بخمول بعد الغدا.",
+   "rel": "sluggish, listless",
+   "ant": "energetic"
+  },
+  {
+   "w": "refreshed",
+   "ipa": "/rɪˈfreʃt/",
+   "pron": "ريفريشت",
+   "pos": "adj.",
+   "ar": "منتعش",
+   "ex": "I woke up refreshed.",
+   "ex_ar": "صحيت منتعش.",
+   "use": "حاسس بطاقة بعد الراحة.",
+   "ex2": "A shower left me refreshed.",
+   "ex2_ar": "الدوش انتشلني.",
+   "rel": "energized, rested",
+   "ant": "tired"
+  },
+  {
+   "w": "rested",
+   "ipa": "/ˈrestɪd/",
+   "pron": "ريستِد",
+   "pos": "adj.",
+   "ar": "مستريح",
+   "ex": "I feel rested today.",
+   "ex_ar": "حاسس إني مستريح النهارده.",
+   "use": "خد راحة كفاية.",
+   "ex2": "She looked well rested.",
+   "ex2_ar": "شكلها مستريحة.",
+   "rel": "refreshed",
+   "ant": "tired"
+  },
+  {
+   "w": "tuck in",
+   "ipa": "/ˌtʌk ˈɪn/",
+   "pron": "تاك إن",
+   "pos": "phr. v.",
+   "ar": "يدس في السرير",
+   "ex": "She will tuck in the kids.",
+   "ex_ar": "هتدس الولاد في سرايرهم.",
+   "use": "تغطي الطفل كويس قبل النوم.",
+   "ex2": "Tuck in your shirt.",
+   "ex2_ar": "دس قميصك في البنطلون.",
+   "rel": "cover up"
+  }
+ ],
+ "grammar": {
+  "title": "be in the habit of / have a habit of + -ing",
+  "ar": "be in the habit of + -ing = متعود على: I am in the habit of reading before bed (متعود أقرا قبل النوم). have a habit of + -ing = عندك عادة: He has a habit of oversleeping (عنده عادة ينام عن المعاد). بتتستعمل للعادات المتكررة.",
+  "examples": [
+   [
+    "I am in the habit of reading before bed.",
+    "متعود أقرا قبل النوم."
+   ],
+   [
+    "He has a habit of oversleeping.",
+    "عنده عادة ينام عن المعاد."
+   ],
+   [
+    "She is in the habit of napping after lunch.",
+    "متعودة تاخد قيلولة بعد الغدا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why do you look so sleepy?",
+   "ar": "ليه شكلك نعسان كده؟"
+  },
+  {
+   "spk": "B",
+   "text": "I tossed and turned all night.",
+   "ar": "اتقلبت في السرير طول الليل."
+  },
+  {
+   "spk": "A",
+   "text": "Are you a night owl?",
+   "ar": "إنت بتسهر كتير؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, I fall asleep late.",
+   "ar": "أيوه، بنام متأخر."
+  },
+  {
+   "spk": "A",
+   "text": "I feel groggy every morning.",
+   "ar": "بحس بدوخة كل صبح."
+  },
+  {
+   "spk": "B",
+   "text": "Try an early bedtime today.",
+   "ar": "جرب تنام بدري النهارده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I am in the habit of ___ before bed.",
+   "options": [
+    "reading",
+    "read",
+    "to read",
+    "reads"
+   ],
+   "answer": 0,
+   "why": "in the habit of + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "A person who loves staying up late is a night ___.",
+   "options": [
+    "owl",
+    "cat",
+    "bat",
+    "rat"
+   ],
+   "answer": 0,
+   "why": "night owl = بومة ليل."
+  },
+  {
+   "type": "mcq",
+   "q": "To go to bed (informal) is to hit the ___.",
+   "options": [
+    "hay",
+    "sack-cloth",
+    "pillow-case",
+    "straw-roof"
+   ],
+   "answer": 0,
+   "why": "hit the hay = يروح ينام."
+  },
+  {
+   "type": "mcq",
+   "q": "To keep moving in bed unable to sleep is to toss and ___.",
+   "options": [
+    "turn",
+    "roll",
+    "spin",
+    "twist"
+   ],
+   "answer": 0,
+   "why": "toss and turn = يتقلب في السرير."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"doze\" mean?",
+   "options": [
+    "سبات نوم",
+    "يغفو",
+    "يغفو يرقد",
+    "قيلولة غفوة"
+   ],
+   "answer": 1,
+   "why": "doze = يغفو"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bedtime\" mean?",
+   "options": [
+    "تثاؤب",
+    "يشخر",
+    "شخير",
+    "معاد النوم"
+   ],
+   "answer": 3,
+   "why": "bedtime = معاد النوم"
+  },
+  {
+   "type": "fill",
+   "q": "I feel ___ after lunch.",
+   "answers": [
+    "sleepy"
+   ],
+   "why": "الكلمة المناسبة هنا: sleepy (نعسان)"
+  },
+  {
+   "type": "fill",
+   "q": "Ten o'clock is my ___.",
+   "answers": [
+    "bedtime"
+   ],
+   "why": "الكلمة المناسبة هنا: bedtime (معاد النوم)"
+  },
+  {
+   "type": "fill",
+   "q": "I feel ___ today.",
+   "answers": [
+    "rested"
+   ],
+   "why": "الكلمة المناسبة هنا: rested (مستريح)"
+  },
+  {
+   "type": "fill",
+   "q": "She will ___ the kids.",
+   "answers": [
+    "tuck in"
+   ],
+   "why": "الكلمة المناسبة هنا: tuck in (يدس في السرير)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "before",
+    "of",
+    "am",
+    "the",
+    "habit",
+    "in",
+    "I",
+    "bed.",
+    "reading"
+   ],
+   "answer": "I am in the habit of reading before bed.",
+   "hint": "متعود أقرا قبل النوم.",
+   "why": "الجملة الصح: I am in the habit of reading before bed."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "عنده عادة ينام عن المعاد.",
+   "answers": [
+    "He has a habit of oversleeping."
+   ],
+   "why": "الجملة: He has a habit of oversleeping."
+  },
+  {
+   "type": "order",
+   "words": [
+    "sleepy?",
+    "Why",
+    "so",
+    "do",
+    "you",
+    "look"
+   ],
+   "answer": "Why do you look so sleepy?",
+   "hint": "ليه شكلك نعسان كده؟",
+   "why": "الجملة الصح: Why do you look so sleepy?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اتقلبت في السرير طول الليل.",
+   "answers": [
+    "I tossed and turned all night."
+   ],
+   "why": "الجملة: I tossed and turned all night."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"drowsy\" mean?",
+   "options": [
+    "شخير",
+    "ينام عن المعاد",
+    "يغفو يرقد",
+    "نعسان مثقل"
+   ],
+   "answer": 3,
+   "why": "drowsy = نعسان مثقل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slumber\" mean?",
+   "options": [
+    "خامل فاتر",
+    "شخير",
+    "ينام عن المعاد",
+    "سبات نوم"
+   ],
+   "answer": 3,
+   "why": "slumber = سبات نوم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"yawning\" mean?",
+   "options": [
+    "نعسان مثقل",
+    "منتعش",
+    "تثاؤب",
+    "صاحي"
+   ],
+   "answer": 2,
+   "why": "yawning = تثاؤب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lethargic\" mean?",
+   "options": [
+    "خامل فاتر",
+    "قيلولة غفوة",
+    "بلا نوم",
+    "يدس في السرير"
+   ],
+   "answer": 0,
+   "why": "lethargic = خامل فاتر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rested\" mean?",
+   "options": [
+    "نعسان مثقل",
+    "معاد النوم",
+    "مستريح",
+    "سبات نوم"
+   ],
+   "answer": 2,
+   "why": "rested = مستريح"
+  }
+ ]
+}

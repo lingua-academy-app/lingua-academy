@@ -1,0 +1,545 @@
+{
+ "id": "en-c1-u52-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 52,
+ "unit_title": "Fear, courage and safety",
+ "order": 3,
+ "title": "Safety, danger and protection",
+ "goal": "Talk about safety, hazards and protection, and use prevent, stop and protect + from + -ing.",
+ "explain_ar": "الدرس ده عن الأمان والخطر: insecure, hazardous, precaution, protective, safeguard, precautionary, negligent, clumsy, fragile, flammable, first aid, evacuation, extinguish, barricade, lifebuoy, fire drill, smoke detector, first-aid kit, crash helmet, airbag, evacuee, take refuge, out of harm's way, better safe than sorry, on the safe side. وفي القواعد: prevent و stop و protect + from + -ing.",
+ "vocab": [
+  {
+   "w": "insecure",
+   "ipa": "/ˌɪnsɪˈkjʊə/",
+   "pron": "إنسيكيور",
+   "pos": "adj.",
+   "ar": "غير آمن",
+   "ex": "The old bridge is insecure.",
+   "ex_ar": "الكوبري القديم مش آمن.",
+   "use": "مش محمي أو مش ثابت.",
+   "ex2": "An insecure door lock.",
+   "ex2_ar": "قفل باب مش آمن.",
+   "rel": "unsafe",
+   "ant": "secure"
+  },
+  {
+   "w": "hazardous",
+   "ipa": "/ˈhæzədəs/",
+   "pron": "هازَردَس",
+   "pos": "adj.",
+   "ar": "خطير",
+   "ex": "Hazardous waste must be sealed.",
+   "ex_ar": "المخلفات الخطيرة لازم تتقفل.",
+   "use": "فيه خطر على الصحة أو الأمان.",
+   "ex2": "Hazardous driving conditions.",
+   "ex2_ar": "ظروف قيادة خطيرة.",
+   "rel": "dangerous, risky",
+   "ant": "safe"
+  },
+  {
+   "w": "precaution",
+   "ipa": "/prɪˈkɔːʃn/",
+   "pron": "بريكوشَن",
+   "pos": "n.",
+   "ar": "احتياط",
+   "ex": "Take precautions against fire.",
+   "ex_ar": "خد احتياطات ضد الحريق.",
+   "use": "خطوة أمان قبل الخطر.",
+   "ex2": "Safety precautions save lives.",
+   "ex2_ar": "احتياطات الأمان بتحمي الأرواح.",
+   "rel": "safeguard, measure"
+  },
+  {
+   "w": "protective",
+   "ipa": "/prəˈtektɪv/",
+   "pron": "بروتيكتيڤ",
+   "pos": "adj.",
+   "ar": "وقائي حامي",
+   "ex": "Wear protective gloves.",
+   "ex_ar": "البس جوانتي واقي.",
+   "use": "بيحمي من الأذى.",
+   "ex2": "A protective helmet.",
+   "ex2_ar": "خوذة واقية.",
+   "rel": "defensive"
+  },
+  {
+   "w": "safeguard",
+   "ipa": "/ˈseɪfɡɑːd/",
+   "pron": "سيفجارد",
+   "pos": "v.",
+   "ar": "يحمي يحصن",
+   "ex": "The law safeguards workers.",
+   "ex_ar": "القانون بيحمي العمال.",
+   "use": "يحمي بشكل رسمي.",
+   "ex2": "Safeguards protect your data.",
+   "ex2_ar": "الحمايات بتحمي بياناتك.",
+   "rel": "protect, secure",
+   "ant": "endanger"
+  },
+  {
+   "w": "precautionary",
+   "ipa": "/prɪˈkɔːʃənəri/",
+   "pron": "بريكوشَنَري",
+   "pos": "adj.",
+   "ar": "احترازي",
+   "ex": "A precautionary check.",
+   "ex_ar": "فحص احترازي.",
+   "use": "احتياط قبل وقوع مشكلة.",
+   "ex2": "They took precautionary steps.",
+   "ex2_ar": "اخدوا خطوات احترازية.",
+   "rel": "preventive"
+  },
+  {
+   "w": "negligent",
+   "ipa": "/ˈneɡlɪdʒənt/",
+   "pron": "نيجليجِنت",
+   "pos": "adj.",
+   "ar": "مهمل",
+   "ex": "The driver was negligent.",
+   "ex_ar": "السواق كان مهمل.",
+   "use": "مش بياخد باله من مسؤوليته.",
+   "ex2": "A negligent landlord.",
+   "ex2_ar": "مالك مهمل.",
+   "rel": "careless, remiss",
+   "ant": "careful"
+  },
+  {
+   "w": "clumsy",
+   "ipa": "/ˈklʌmzi/",
+   "pron": "كلامزي",
+   "pos": "adj.",
+   "ar": "أخرق",
+   "ex": "I am clumsy with tools.",
+   "ex_ar": "أنا أخرق في العدة.",
+   "use": "بيتحرك بشكل مش مظبوط.",
+   "ex2": "A clumsy mistake.",
+   "ex2_ar": "غلطة من الأخرق.",
+   "rel": "awkward",
+   "ant": "graceful"
+  },
+  {
+   "w": "fragile",
+   "ipa": "/ˈfrædʒaɪl/",
+   "pron": "فراجايل",
+   "pos": "adj.",
+   "ar": "هش قابل للكسر",
+   "ex": "This vase is fragile.",
+   "ex_ar": "الفازة دي هشة.",
+   "use": "ممكن يتكسر بسهولة.",
+   "ex2": "Handle the box, it is fragile.",
+   "ex2_ar": "شيل الكارتونة بالراحة، هشة.",
+   "rel": "delicate, breakable",
+   "ant": "sturdy"
+  },
+  {
+   "w": "flammable",
+   "ipa": "/ˈflæməbl/",
+   "pron": "فلامَبَل",
+   "pos": "adj.",
+   "ar": "قابل للاشتعال",
+   "ex": "Keep flammable liquids away.",
+   "ex_ar": "بعّد السوائل القابلة للاشتعال.",
+   "use": "يمسك في النار بسرعة.",
+   "ex2": "Gas is highly flammable.",
+   "ex2_ar": "الغاز بيشتعل بسرعة كبيرة.",
+   "rel": "inflammable",
+   "ant": "fireproof"
+  },
+  {
+   "w": "evacuation",
+   "ipa": "/ɪˌvækjuˈeɪʃn/",
+   "pron": "إيفاكيو إيشَن",
+   "pos": "n.",
+   "ar": "إخلاء",
+   "ex": "The evacuation took ten minutes.",
+   "ex_ar": "الإخلاء خد عشر دقايق.",
+   "use": "خروج الناس من مكان خطر.",
+   "ex2": "An emergency evacuation.",
+   "ex2_ar": "إخلاء طوارئ.",
+   "rel": "evacuation drill"
+  },
+  {
+   "w": "extinguish",
+   "ipa": "/ɪkˈstɪŋɡwɪʃ/",
+   "pron": "إكستينجويش",
+   "pos": "v.",
+   "ar": "يطفئ",
+   "ex": "Firefighters extinguished the fire.",
+   "ex_ar": "الإطفاية طفت النار.",
+   "use": "يطفي نار أو نور.",
+   "ex2": "Extinguish your cigarette.",
+   "ex2_ar": "اطفي سيجارتك.",
+   "rel": "put out",
+   "ant": "ignite"
+  },
+  {
+   "w": "barricade",
+   "ipa": "/ˌbærɪˈkeɪd/",
+   "pron": "باريكيد",
+   "pos": "n.",
+   "ar": "حاجز ساتر",
+   "ex": "They built a barricade.",
+   "ex_ar": "عملوا حاجز.",
+   "use": "حاجز يقفل طريق أو مدخل.",
+   "ex2": "Police set up barricades.",
+   "ex2_ar": "البوليس حط حواجز.",
+   "rel": "barrier, blockade"
+  },
+  {
+   "w": "lifebuoy",
+   "ipa": "/ˈlaɪfbɔɪ/",
+   "pron": "لايفبوي",
+   "pos": "n.",
+   "ar": "طوق نجاة",
+   "ex": "Grab the lifebuoy.",
+   "ex_ar": "امسك طوق النجاة.",
+   "use": "طوق ينقذ الغرقى.",
+   "ex2": "A lifebuoy hangs on the wall.",
+   "ex2_ar": "طوق نجاة متعلق على الحيطة.",
+   "rel": "life ring"
+  },
+  {
+   "w": "fire drill",
+   "ipa": "/ˈfaɪə drɪl/",
+   "pron": "فاير دريل",
+   "pos": "n.",
+   "ar": "تدريب إخلاء",
+   "ex": "We had a fire drill today.",
+   "ex_ar": "كان عندنا تدريب إخلاء النهارده.",
+   "use": "تمرين خروج عند الحريق.",
+   "ex2": "The school runs fire drills.",
+   "ex2_ar": "المدرسة بتعمل تدريبات إخلاء.",
+   "rel": "evacuation drill"
+  },
+  {
+   "w": "smoke detector",
+   "ipa": "/ˈsməʊk dɪtektə/",
+   "pron": "سموك ديتيكتَر",
+   "pos": "n.",
+   "ar": "كاشف دخان",
+   "ex": "The smoke detector beeped.",
+   "ex_ar": "كاشف الدخان صوّت.",
+   "use": "جهاز بينبه لوجود دخان.",
+   "ex2": "Check your smoke detector.",
+   "ex2_ar": "شيك على كاشف الدخان.",
+   "rel": "smoke alarm"
+  },
+  {
+   "w": "first-aid kit",
+   "ipa": "/ˌfɜːst ˈeɪd kɪt/",
+   "pron": "فيرست إيد كيت",
+   "pos": "n.",
+   "ar": "شنطة إسعافات",
+   "ex": "Keep a first-aid kit in the car.",
+   "ex_ar": "سيب شنطة إسعافات في العربية.",
+   "use": "شنطة فيها أدوات إسعاف بسيطة.",
+   "ex2": "The first-aid kit has bandages.",
+   "ex2_ar": "شنطة الإسعافات فيها شاش.",
+   "rel": "medical kit"
+  },
+  {
+   "w": "crash helmet",
+   "ipa": "/ˈkræʃˌhelmɪt/",
+   "pron": "كراش هيلمِت",
+   "pos": "n.",
+   "ar": "خوذة حماية",
+   "ex": "Always wear a crash helmet.",
+   "ex_ar": "دايما البس خوذة.",
+   "use": "خوذة تحمي دماغك في الحوادث.",
+   "ex2": "A crash helmet saved his life.",
+   "ex2_ar": "خوذة أنقذت حياته.",
+   "rel": "safety helmet"
+  },
+  {
+   "w": "airbag",
+   "ipa": "/ˈeəbæɡ/",
+   "pron": "إيرباج",
+   "pos": "n.",
+   "ar": "وسادة هوائية",
+   "ex": "The airbag opened instantly.",
+   "ex_ar": "الوسادة الهوائية فتحت فورا.",
+   "use": "كيس هوا بيفتح وقت الحادثة.",
+   "ex2": "This car has six airbags.",
+   "ex2_ar": "العربية دي فيها ست وسادات هوائية.",
+   "rel": "safety cushion"
+  },
+  {
+   "w": "evacuee",
+   "ipa": "/ɪˌvækjuˈiː/",
+   "pron": "إيفاكيو إي",
+   "pos": "n.",
+   "ar": "شخص مُخلى",
+   "ex": "The evacuees waited outside.",
+   "ex_ar": "الناس المُخلاة استنّت برا.",
+   "use": "شخص اتنقل من مكان خطر.",
+   "ex2": "Evacuees returned home.",
+   "ex2_ar": "المُخليين رجعوا بيوتهم.",
+   "rel": "displaced person"
+  }
+ ],
+ "grammar": {
+  "title": "prevent / stop / protect + object + from + -ing",
+  "ar": "أفعال المنع والحماية بتيجي مع from + -ing: prevent: The fence prevents dogs from entering (السور بيمنع الكلاب تدخل). stop: Nothing stops you from trying (مفيش حاجة تمنعك تجرب). protect من: protect from + noun أو -ing: This cream protects skin from drying (الكريم بيحمي البشرة من الجفاف).",
+  "examples": [
+   [
+    "The fence prevents dogs from entering.",
+    "السور بيمنع الكلاب تدخل."
+   ],
+   [
+    "Nothing stops you from trying.",
+    "مفيش حاجة تمنعك تجرب."
+   ],
+   [
+    "This cream protects skin from drying.",
+    "الكريم بيحمي البشرة من الجفاف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is this building safe?",
+   "ar": "المبنى ده آمن؟"
+  },
+  {
+   "spk": "B",
+   "text": "We had a fire drill yesterday.",
+   "ar": "عملنا تدريب إخلاء امبارح."
+  },
+  {
+   "spk": "A",
+   "text": "Wear a crash helmet always.",
+   "ar": "البس خوذة دايما."
+  },
+  {
+   "spk": "B",
+   "text": "Better safe than sorry, right?",
+   "ar": "الاحتياط واجب، صح؟"
+  },
+  {
+   "spk": "A",
+   "text": "Keep medicine out of harm's way.",
+   "ar": "خلّي الدوا في مأمن."
+  },
+  {
+   "spk": "B",
+   "text": "I will bring a first-aid kit.",
+   "ar": "هجيب شنطة إسعافات."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The lock prevents thieves ___ entering.",
+   "options": [
+    "from",
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": 0,
+   "why": "prevent + from + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "A device that warns you about smoke is a smoke ___.",
+   "options": [
+    "detector",
+    "maker",
+    "filler",
+    "eater"
+   ],
+   "answer": 0,
+   "why": "smoke detector = كاشف دخان."
+  },
+  {
+   "type": "mcq",
+   "q": "Take an umbrella: better safe than ___.",
+   "options": [
+    "sorry",
+    "sad",
+    "late",
+    "wet"
+   ],
+   "answer": 0,
+   "why": "المثل: better safe than sorry."
+  },
+  {
+   "type": "mcq",
+   "q": "To put out a fire is to ___ it.",
+   "options": [
+    "extinguish",
+    "exhaust",
+    "extend",
+    "expose"
+   ],
+   "answer": 0,
+   "why": "extinguish = يطفئ."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"precaution\" mean?",
+   "options": [
+    "احترازي",
+    "احتياط",
+    "يحمي يحصن",
+    "وقائي حامي"
+   ],
+   "answer": 1,
+   "why": "precaution = احتياط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flammable\" mean?",
+   "options": [
+    "إخلاء",
+    "يطفئ",
+    "حاجز ساتر",
+    "قابل للاشتعال"
+   ],
+   "answer": 3,
+   "why": "flammable = قابل للاشتعال"
+  },
+  {
+   "type": "fill",
+   "q": "The old bridge is ___.",
+   "answers": [
+    "insecure"
+   ],
+   "why": "الكلمة المناسبة هنا: insecure (غير آمن)"
+  },
+  {
+   "type": "fill",
+   "q": "Keep ___ liquids away.",
+   "answers": [
+    "flammable"
+   ],
+   "why": "الكلمة المناسبة هنا: flammable (قابل للاشتعال)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ opened instantly.",
+   "answers": [
+    "airbag"
+   ],
+   "why": "الكلمة المناسبة هنا: airbag (وسادة هوائية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ waited outside.",
+   "answers": [
+    "evacuees"
+   ],
+   "why": "الكلمة المناسبة هنا: evacuee (شخص مُخلى)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "from",
+    "prevents",
+    "fence",
+    "The",
+    "entering.",
+    "dogs"
+   ],
+   "answer": "The fence prevents dogs from entering.",
+   "hint": "السور بيمنع الكلاب تدخل.",
+   "why": "الجملة الصح: The fence prevents dogs from entering."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مفيش حاجة تمنعك تجرب.",
+   "answers": [
+    "Nothing stops you from trying."
+   ],
+   "why": "الجملة: Nothing stops you from trying."
+  },
+  {
+   "type": "order",
+   "words": [
+    "drill",
+    "We",
+    "had",
+    "yesterday.",
+    "a",
+    "fire"
+   ],
+   "answer": "We had a fire drill yesterday.",
+   "hint": "عملنا تدريب إخلاء امبارح.",
+   "why": "الجملة الصح: We had a fire drill yesterday."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "خلّي الدوا في مأمن.",
+   "answers": [
+    "Keep medicine out of harm's way."
+   ],
+   "why": "الجملة: Keep medicine out of harm's way."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"hazardous\" mean?",
+   "options": [
+    "حاجز ساتر",
+    "هش قابل للكسر",
+    "يحمي يحصن",
+    "خطير"
+   ],
+   "answer": 3,
+   "why": "hazardous = خطير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"precautionary\" mean?",
+   "options": [
+    "شنطة إسعافات",
+    "حاجز ساتر",
+    "هش قابل للكسر",
+    "احترازي"
+   ],
+   "answer": 3,
+   "why": "precautionary = احترازي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"evacuation\" mean?",
+   "options": [
+    "خطير",
+    "خوذة حماية",
+    "إخلاء",
+    "طوق نجاة"
+   ],
+   "answer": 2,
+   "why": "evacuation = إخلاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"first-aid kit\" mean?",
+   "options": [
+    "شنطة إسعافات",
+    "وقائي حامي",
+    "أخرق",
+    "شخص مُخلى"
+   ],
+   "answer": 0,
+   "why": "first-aid kit = شنطة إسعافات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"airbag\" mean?",
+   "options": [
+    "خطير",
+    "قابل للاشتعال",
+    "وسادة هوائية",
+    "احترازي"
+   ],
+   "answer": 2,
+   "why": "airbag = وسادة هوائية"
+  }
+ ]
+}
