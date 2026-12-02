@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u21-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 21,
+ "unit_title": "Music, sound and performance",
+ "order": 1,
+ "title": "Voices and instruments: many a + singular noun",
+ "goal": "Talk about voices, instruments and songs, and use many a + singular noun.",
+ "explain_ar": "الدرس ده عن الأصوات والآلات والأغاني: tempo, chord, tenor, soprano, flute, cello, maestro, duet, trio, quartet, anthem, ballad, lullaby, serenade, baritone, alto, falsetto, octave, hymn, karaoke. وفي القواعد: many a + اسم مفرد.",
+ "vocab": [
+  {
+   "w": "tempo",
+   "ipa": "/ˈtempəʊ/",
+   "pron": "تيمبو",
+   "pos": "n.",
+   "ar": "سرعة الإيقاع الموسيقي",
+   "ex": "The song has a slow tempo.",
+   "ex_ar": "الأغنية إيقاعها بطيء.",
+   "use": "سرعة القطعة الموسيقية؛ ومجازياً إيقاع أي حاجة: the tempo of city life.",
+   "ex2": "The conductor raised the tempo.",
+   "ex2_ar": "المايسترو علا سرعة الإيقاع.",
+   "rel": "pace, rhythm, speed"
+  },
+  {
+   "w": "chord",
+   "ipa": "/kɔːd/",
+   "pron": "كورد",
+   "pos": "n.",
+   "ar": "ترادف نغمات (كورد)",
+   "ex": "He played three chords on the guitar.",
+   "ex_ar": "عزف تلات كوردات على الجيتار.",
+   "use": "تلت نغمات أو أكتر بتتعزف مع بعض.",
+   "ex2": "The song uses only four chords.",
+   "ex2_ar": "الأغنية بتستخدم أربع كوردات بس.",
+   "rel": "harmony, note, arpeggio"
+  },
+  {
+   "w": "tenor",
+   "ipa": "/ˈtenə/",
+   "pron": "تينَر",
+   "pos": "n./adj.",
+   "ar": "صوت تينور (أعلى صوت رجالي)",
+   "ex": "The tenor sang the main role.",
+   "ex_ar": "التينور غنى الدور الرئيسي.",
+   "use": "أعلى صوت غنائي رجالي؛ أشهرهم Pavarotti.",
+   "ex2": "He has a clear tenor voice.",
+   "ex2_ar": "عنده صوت تينور صافي.",
+   "rel": "voice, singer, baritone"
+  },
+  {
+   "w": "soprano",
+   "ipa": "/səˈprɑːnəʊ/",
+   "pron": "سوبرانو",
+   "pos": "n./adj.",
+   "ar": "صوت سوبرانو (أعلى صوت نسائي)",
+   "ex": "The soprano reached the high notes.",
+   "ex_ar": "السوبرانو وصلت للنغمات العالية.",
+   "use": "أعلى صوت غنائي نسائي أو ولادي.",
+   "ex2": "Her soprano voice filled the hall.",
+   "ex2_ar": "صوتها السوبرانو ملأ القاعة.",
+   "rel": "voice, singer, diva"
+  },
+  {
+   "w": "flute",
+   "ipa": "/fluːt/",
+   "pron": "فلوت",
+   "pos": "n.",
+   "ar": "فلوت (ناي)",
+   "ex": "She plays the flute in the orchestra.",
+   "ex_ar": "بتعزف فلوت في الأوركسترا.",
+   "use": "آلة نفخ خشبية أو معدنية عالية الصوت.",
+   "ex2": "The flute solo was beautiful.",
+   "ex2_ar": "سولو الفلوت كان جميل.",
+   "rel": "instrument, recorder, piccolo"
+  },
+  {
+   "w": "cello",
+   "ipa": "/ˈtʃeləʊ/",
+   "pron": "تشيلو",
+   "pos": "n.",
+   "ar": "تشيلو (كمانجة كبيرة)",
+   "ex": "The cello has a deep warm sound.",
+   "ex_ar": "التشيلو صوته عميق ودافي.",
+   "use": "آلة وترية كبيرة بتتعزف قاعد؛ العازف cellist.",
+   "ex2": "He practiced the cello for years.",
+   "ex2_ar": "تمرن على التشيلو سنين.",
+   "rel": "instrument, violin, strings"
+  },
+  {
+   "w": "maestro",
+   "ipa": "/ˈmaɪstrəʊ/",
+   "pron": "مايسترو",
+   "pos": "n.",
+   "ar": "مايسترو (قائد أوركسترا عظيم)",
+   "ex": "The maestro raised his baton.",
+   "ex_ar": "المايسترو رفع عصا القيادة.",
+   "use": "لقب احترام لقائد أوركسترا أو موسيقي عبقري.",
+   "ex2": "The audience cheered the maestro.",
+   "ex2_ar": "الجمهور صفق للمايسترو.",
+   "rel": "conductor, master, virtuoso"
+  },
+  {
+   "w": "duet",
+   "ipa": "/djuːˈet/",
+   "pron": "دويتو",
+   "pos": "n.",
+   "ar": "دويتو (غناء أو عزف ثنائي)",
+   "ex": "They sang a duet together.",
+   "ex_ar": "غنوا دويتو مع بعض.",
+   "use": "قطعة لاتنين مغنيين أو عازفين.",
+   "ex2": "Their duet won the competition.",
+   "ex2_ar": "الدويتو بتاعهم كسب المسابقة.",
+   "rel": "duo, pair, couple"
+  },
+  {
+   "w": "trio",
+   "ipa": "/ˈtriːəʊ/",
+   "pron": "تريو",
+   "pos": "n.",
+   "ar": "ثلاثي موسيقي",
+   "ex": "A jazz trio played at the cafe.",
+   "ex_ar": "تلاتي جاز عزف في الكافيه.",
+   "use": "مجموعة من تلاتة عازفين أو مغنيين.",
+   "ex2": "The violin trio performed beautifully.",
+   "ex2_ar": "التلاتي عزف بشكل جميل.",
+   "rel": "threesome, group, band"
+  },
+  {
+   "w": "quartet",
+   "ipa": "/kwɔːˈtet/",
+   "pron": "كوارتيت",
+   "pos": "n.",
+   "ar": "رباعي موسيقي",
+   "ex": "A string quartet played at the wedding.",
+   "ex_ar": "رباعي وتريات عزف في الفرح.",
+   "use": "مجموعة من أربعة موسيقيين.",
+   "ex2": "The quartet rehearsed every week.",
+   "ex2_ar": "الرباعي كان بيتمرن كل أسبوع.",
+   "rel": "foursome, ensemble, group"
+  },
+  {
+   "w": "anthem",
+   "ipa": "/ˈænθəm/",
+   "pron": "أنثَم",
+   "pos": "n.",
+   "ar": "نشيد وطني",
+   "ex": "The anthem played before the match.",
+   "ex_ar": "النشيد الوطني اتعزف قبل الماتش.",
+   "use": "أغنية رسمية لبلد أو منظمة؛ national anthem.",
+   "ex2": "Everyone stood for the anthem.",
+   "ex2_ar": "الكل وقف وقت النشيد.",
+   "rel": "hymn, song, march"
+  },
+  {
+   "w": "ballad",
+   "ipa": "/ˈbæləd/",
+   "pron": "بالاد",
+   "pos": "n.",
+   "ar": "أغنية قصصية هادية",
+   "ex": "She sang a ballad about lost love.",
+   "ex_ar": "غنت أغنية حزينة عن حب ضايع.",
+   "use": "أغنية بطيئة بتحكي قصة؛ power ballad في الروك.",
+   "ex2": "The old ballad made everyone cry.",
+   "ex2_ar": "الأغنية القديمة خلت الكل يعيط.",
+   "rel": "song, romance, folk song"
+  },
+  {
+   "w": "lullaby",
+   "ipa": "/ˈlʌləbaɪ/",
+   "pron": "لالاباي",
+   "pos": "n.",
+   "ar": "تهويدة (أغنية نوم للأطفال)",
+   "ex": "The mother sang a lullaby to the baby.",
+   "ex_ar": "الأم غنت تهويدة للبيبي.",
+   "use": "أغنية هادية بتنوم الأطفال.",
+   "ex2": "The lullaby put him to sleep.",
+   "ex2_ar": "التهويدة نومته.",
+   "rel": "cradle song, song, tune"
+  },
+  {
+   "w": "serenade",
+   "ipa": "/ˌserəˈneɪd/",
+   "pron": "سيرينيد",
+   "pos": "n./v.",
+   "ar": "أغنية غزلية تحت الشباك",
+   "ex": "He sang her a serenade under her window.",
+   "ex_ar": "غنالها أغنية تحت شباكها.",
+   "use": "أغنية رومانسية بتتغنى لحد في الليل؛ الفعل = يغني لحد.",
+   "ex2": "The band serenaded the bride.",
+   "ex2_ar": "الفرقة غنت للعروسة.",
+   "rel": "love song, ballad, romance"
+  },
+  {
+   "w": "baritone",
+   "ipa": "/ˈbærɪtəʊn/",
+   "pron": "باريتون",
+   "pos": "n./adj.",
+   "ar": "صوت باريتون (وسط بين تينور وباس)",
+   "ex": "The baritone sang the villain's role.",
+   "ex_ar": "الباريتون غنى دور الشرير.",
+   "use": "صوت رجالي متوسط العمق.",
+   "ex2": "He spoke in a warm baritone.",
+   "ex2_ar": "اتكلم بصوت باريتون دافي.",
+   "rel": "voice, singer, bass"
+  },
+  {
+   "w": "alto",
+   "ipa": "/ˈæltəʊ/",
+   "pron": "ألتو",
+   "pos": "n./adj.",
+   "ar": "صوت ألتو (أعمق صوت نسائي)",
+   "ex": "The alto section sang the harmony.",
+   "ex_ar": "قسم الألتو غنى الهارموني.",
+   "use": "أعمق صوت غنائي نسائي؛ وفي الولاد countertenor.",
+   "ex2": "Her alto voice is rare.",
+   "ex2_ar": "صوتها الألتو نادر.",
+   "rel": "voice, contralto, singer"
+  },
+  {
+   "w": "falsetto",
+   "ipa": "/fɔːlˈsetəʊ/",
+   "pron": "فالسيتو",
+   "pos": "n./adj.",
+   "ar": "صوت رأسي حاد (فالسيتو)",
+   "ex": "He sang the chorus in falsetto.",
+   "ex_ar": "غنى الكورس بالفالسيتو.",
+   "use": "طريقة غناء بتطلع نغمات أعلى من الصوت الطبيعي للراجل.",
+   "ex2": "The singer switched to falsetto.",
+   "ex2_ar": "المغني حول للفالسيتو.",
+   "rel": "voice, high voice, head voice"
+  },
+  {
+   "w": "octave",
+   "ipa": "/ˈɒktɪv/",
+   "pron": "أوكتايف",
+   "pos": "n.",
+   "ar": "أوكتاف (ثمان نغمات)",
+   "ex": "Her voice spans three octaves.",
+   "ex_ar": "صوتها بيغطي تلات أوكتافات.",
+   "use": "المسافة بين نغمة ونفس النغمة الأعلى أو الأوطى.",
+   "ex2": "He jumped an octave in the chorus.",
+   "ex2_ar": "طلع أوكتاف في الكورس.",
+   "rel": "interval, scale, range"
+  },
+  {
+   "w": "hymn",
+   "ipa": "/hɪm/",
+   "pron": "هِم",
+   "pos": "n.",
+   "ar": "ترنيمة دينية",
+   "ex": "The choir sang a hymn.",
+   "ex_ar": "الجوقة غنت ترنيمة.",
+   "use": "أغنية دينية بتتغنى في العبادة.",
+   "ex2": "The old hymn calmed the congregation.",
+   "ex2_ar": "الترنيمة القديمة هدت المصلين.",
+   "rel": "song, anthem, chant"
+  },
+  {
+   "w": "karaoke",
+   "ipa": "/ˌkæriˈəʊki/",
+   "pron": "كاريوكي",
+   "pos": "n.",
+   "ar": "كاريوكي",
+   "ex": "We sang karaoke all night.",
+   "ex_ar": "غنينا كاريوكي طول الليل.",
+   "use": "غناء على موسيقى مسجلة من غير صوت المغني الأصلي.",
+   "ex2": "He sang his favorite song at karaoke.",
+   "ex2_ar": "غنى أغنيته المفضلة في الكاريوكي.",
+   "rel": "singalong, music, entertainment"
+  }
+ ],
+ "grammar": {
+  "title": "many a + singular noun",
+  "ar": "Many a + اسم مفرد = كتير من (بأسلوب أدبي رسمي). الفعل بيبقى مفرد رغم المعنى الجمع: Many a singer dreams of fame = مغنيين كتير بيحلموا بالشهرة. الشكل العادي many singers بس many a أرقى وأدبي. تستخدمها في الكتابة والخطب.",
+  "examples": [
+   [
+    "Many a singer dreams of fame.",
+    "مغنيين كتير بيحلموا بالشهرة."
+   ],
+   [
+    "Many a student has failed this exam.",
+    "طلبة كتير سقطوا في الامتحان ده."
+   ],
+   [
+    "Many a song tells the same story.",
+    "أغانٍ كتير بتحكي نفس القصة."
+   ],
+   [
+    "Many a night she practiced alone.",
+    "ليالٍ كتير اتمرنت لوحدها."
+   ]
+  ],
+  "note": "الفعل دايماً مفرد بعد many a: Many a singer dreams (مش dream). في الكلام اليومي نقول many singers."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What voice type do you have?",
+   "ar": "نوع صوتك إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "I'm a tenor, and she is a soprano.",
+   "ar": "أنا تينور، وهي سوبرانو."
+  },
+  {
+   "spk": "A",
+   "text": "Will you sing a duet together?",
+   "ar": "هتغنوا دويتو مع بعض؟"
+  },
+  {
+   "spk": "B",
+   "text": "Many a duet has made us famous.",
+   "ar": "دويتوهات كتير شهرتنا."
+  },
+  {
+   "spk": "A",
+   "text": "Who leads the orchestra?",
+   "ar": "مين بيقود الأوركسترا؟"
+  },
+  {
+   "spk": "B",
+   "text": "A famous maestro from Italy.",
+   "ar": "مايسترو مشهور من إيطاليا."
+  },
+  {
+   "spk": "A",
+   "text": "Many a musician dreams of playing here.",
+   "ar": "موسيقيين كتير بيحلموا يعزفوا هنا."
+  },
+  {
+   "spk": "B",
+   "text": "Many a night we rehearsed for this.",
+   "ar": "ليالٍ كتير اتمرنا عشان ده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Many a singer ___ of fame.",
+   "options": [
+    "dreams",
+    "dream",
+    "dreaming",
+    "dreamed"
+   ],
+   "answer": 0,
+   "why": "الفعل مفرد بعد many a."
+  },
+  {
+   "type": "mcq",
+   "q": "'Many a student has failed' means ___.",
+   "options": [
+    "many students have failed",
+    "one student failed",
+    "few students failed",
+    "no student failed"
+   ],
+   "answer": 0,
+   "why": "many a + مفرد = كتير من."
+  },
+  {
+   "type": "mcq",
+   "q": "The highest male singing voice is the ___.",
+   "options": [
+    "tenor",
+    "baritone",
+    "bass",
+    "alto"
+   ],
+   "answer": 0,
+   "why": "tenor = أعلى صوت رجالي."
+  },
+  {
+   "type": "mcq",
+   "q": "A gentle song that puts children to sleep is a ___.",
+   "options": [
+    "lullaby",
+    "anthem",
+    "hymn",
+    "ballad"
+   ],
+   "answer": 0,
+   "why": "lullaby = تهويدة."
+  },
+  {
+   "type": "mcq",
+   "q": "A group of four musicians is a ___.",
+   "options": [
+    "quartet",
+    "trio",
+    "duet",
+    "choir"
+   ],
+   "answer": 0,
+   "why": "quartet = رباعي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tenor\" mean?",
+   "options": [
+    "تشيلو (كمانجة كبيرة)",
+    "صوت تينور (أعلى صوت رجالي)",
+    "فلوت (ناي)",
+    "صوت سوبرانو (أعلى صوت نسائي)"
+   ],
+   "answer": 1,
+   "why": "tenor = صوت تينور (أعلى صوت رجالي)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"quartet\" mean?",
+   "options": [
+    "نشيد وطني",
+    "أغنية قصصية هادية",
+    "تهويدة (أغنية نوم للأطفال)",
+    "رباعي موسيقي"
+   ],
+   "answer": 3,
+   "why": "quartet = رباعي موسيقي"
+  },
+  {
+   "type": "fill",
+   "q": "The song has a slow ___.",
+   "answers": [
+    "tempo"
+   ],
+   "why": "الكلمة المناسبة هنا: tempo (سرعة الإيقاع الموسيقي)"
+  },
+  {
+   "type": "fill",
+   "q": "She plays the ___ in the orchestra.",
+   "answers": [
+    "flute"
+   ],
+   "why": "الكلمة المناسبة هنا: flute (فلوت (ناي))"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ played before the match.",
+   "answers": [
+    "anthem"
+   ],
+   "why": "الكلمة المناسبة هنا: anthem (نشيد وطني)"
+  },
+  {
+   "type": "fill",
+   "q": "He sang the chorus in ___.",
+   "answers": [
+    "falsetto"
+   ],
+   "why": "الكلمة المناسبة هنا: falsetto (صوت رأسي حاد (فالسيتو))"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"tenor\" mean?",
+   "options": [
+    "أغنية غزلية تحت الشباك",
+    "تشيلو (كمانجة كبيرة)",
+    "صوت تينور (أعلى صوت رجالي)",
+    "رباعي موسيقي"
+   ],
+   "answer": 2,
+   "why": "tenor = صوت تينور (أعلى صوت رجالي)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"maestro\" mean?",
+   "options": [
+    "مايسترو (قائد أوركسترا عظيم)",
+    "رباعي موسيقي",
+    "أغنية غزلية تحت الشباك",
+    "أوكتاف (ثمان نغمات)"
+   ],
+   "answer": 0,
+   "why": "maestro = مايسترو (قائد أوركسترا عظيم)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lullaby\" mean?",
+   "options": [
+    "تهويدة (أغنية نوم للأطفال)",
+    "كاريوكي",
+    "صوت ألتو (أعمق صوت نسائي)",
+    "صوت سوبرانو (أعلى صوت نسائي)"
+   ],
+   "answer": 0,
+   "why": "lullaby = تهويدة (أغنية نوم للأطفال)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"baritone\" mean?",
+   "options": [
+    "أوكتاف (ثمان نغمات)",
+    "تشيلو (كمانجة كبيرة)",
+    "ترادف نغمات (كورد)",
+    "صوت باريتون (وسط بين تينور وباس)"
+   ],
+   "answer": 3,
+   "why": "baritone = صوت باريتون (وسط بين تينور وباس)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"karaoke\" mean?",
+   "options": [
+    "صوت تينور (أعلى صوت رجالي)",
+    "كاريوكي",
+    "مايسترو (قائد أوركسترا عظيم)",
+    "نشيد وطني"
+   ],
+   "answer": 1,
+   "why": "karaoke = كاريوكي"
+  }
+ ]
+}
