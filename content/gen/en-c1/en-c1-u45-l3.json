@@ -1,0 +1,549 @@
+{
+ "id": "en-c1-u45-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 45,
+ "unit_title": "Language, light and movement",
+ "order": 3,
+ "title": "Movement quality: What a ...! and How ...!",
+ "goal": "Describe how things move, and use What a and How for exclamations.",
+ "explain_ar": "الدرس ده عن أنواع الحركة: dart, hurtle, careen, lurch, wobble, teeter, totter, dawdle, loiter, meander, ramble, rove, swoop, plunge, leap, bound, gallop, trot, scamper, scurry, scuttle, scramble, clamber, plummet, tumble, topple, capsize, zigzag, backtrack, shortcut, ascend, descend. وفي القواعد: What a ...! و How ...!",
+ "vocab": [
+  {
+   "w": "dart",
+   "ipa": "/dɑːt/",
+   "pron": "دارت",
+   "pos": "v.",
+   "ar": "ينطلق فجأة",
+   "ex": "The mouse darted under the sofa.",
+   "ex_ar": "الفار انطلق تحت الكنبة.",
+   "use": "حركة سريعة مفاجئة.",
+   "ex2": "She darted across the road.",
+   "ex2_ar": "انطلقت عبر الطريق.",
+   "rel": "dash, shoot"
+  },
+  {
+   "w": "hurtle",
+   "ipa": "/ˈhɜːtl/",
+   "pron": "هيرتل",
+   "pos": "v.",
+   "ar": "يندفع بسرعة",
+   "ex": "The truck hurtled down the hill.",
+   "ex_ar": "الشاحنة اندفعت نازلة التل.",
+   "use": "سرعة كبيرة خطيرة.",
+   "ex2": "The car hurtled past us.",
+   "ex2_ar": "العربية اندفعت جنبنا.",
+   "rel": "speed, race"
+  },
+  {
+   "w": "careen",
+   "ipa": "/kəˈriːn/",
+   "pron": "كارين",
+   "pos": "v.",
+   "ar": "يميل بسرعة خطيرة",
+   "ex": "The bus careened around the corner.",
+   "ex_ar": "الأتوبيس مال بسرعة حوالين الكورنر.",
+   "use": "اندفاع مائل بلا سيطرة كاملة.",
+   "ex2": "The ship careened in the storm.",
+   "ex2_ar": "المركب مال في العاصفة.",
+   "rel": "lurch, career"
+  },
+  {
+   "w": "lurch",
+   "ipa": "/lɜːtʃ/",
+   "pron": "ليرتش",
+   "pos": "v.",
+   "ar": "يتمايل فجأة",
+   "ex": "The train lurched forward.",
+   "ex_ar": "القطر اتمايل فجأة لقدام.",
+   "use": "حركة مفاجئة غير متوازنة.",
+   "ex2": "He lurched to the door.",
+   "ex2_ar": "مشى متمايل للباب.",
+   "rel": "stagger, sway"
+  },
+  {
+   "w": "wobble",
+   "ipa": "/ˈwɒbl/",
+   "pron": "ووبل",
+   "pos": "v.",
+   "ar": "يتهادى يهتز",
+   "ex": "The table wobbles on this floor.",
+   "ex_ar": "الترابيزة بتهتز على الأرض دي.",
+   "use": "اهتزاز يمين وشمال بلا ثبات.",
+   "ex2": "The bike wobbled then fell.",
+   "ex2_ar": "العجلة تهاديت وبعدين وقعت.",
+   "rel": "teeter, shake"
+  },
+  {
+   "w": "teeter",
+   "ipa": "/ˈtiːtə/",
+   "pron": "تيتَر",
+   "pos": "v.",
+   "ar": "يتمايل على الحافة",
+   "ex": "The vase teetered on the edge.",
+   "ex_ar": "الفازة اتمايلت على الحرف.",
+   "use": "توازن خطر على وشك الوقوع.",
+   "ex2": "She teetered in high heels.",
+   "ex2_ar": "اتمايلت في الكعب العالي.",
+   "rel": "totter, wobble"
+  },
+  {
+   "w": "totter",
+   "ipa": "/ˈtɒtə/",
+   "pron": "توتَر",
+   "pos": "v.",
+   "ar": "يمشي متمايل",
+   "ex": "The old man tottered across the room.",
+   "ex_ar": "العجوز مشي متمايل عبر الأوضة.",
+   "use": "مشي ضعيف مهتز.",
+   "ex2": "The pile of books tottered.",
+   "ex2_ar": "كومة الكتب اتمايلت.",
+   "rel": "teeter, stagger"
+  },
+  {
+   "w": "dawdle",
+   "ipa": "/ˈdɔːdl/",
+   "pron": "دودل",
+   "pos": "v.",
+   "ar": "يتباطأ",
+   "ex": "Stop dawdling or we will be late.",
+   "ex_ar": "بطل تباطؤ وإلا هنتأخر.",
+   "use": "تمهل وضياع وقت.",
+   "ex2": "He dawdled on the way home.",
+   "ex2_ar": "اتباطأ في الطريق للبيت.",
+   "rel": "dally, linger",
+   "ant": "hurry"
+  },
+  {
+   "w": "loiter",
+   "ipa": "/ˈlɔɪtə/",
+   "pron": "لويتَر",
+   "pos": "v.",
+   "ar": "يتسكع",
+   "ex": "Do not loiter outside the shop.",
+   "ex_ar": "متتسكعش بره المحل.",
+   "use": "وقفة بلا هدف واضح.",
+   "ex2": "Teens loitered in the park.",
+   "ex2_ar": "المراهقين اتسكعوا في الجنينة.",
+   "rel": "linger, hang around"
+  },
+  {
+   "w": "meander",
+   "ipa": "/miˈændə/",
+   "pron": "مي-أندَر",
+   "pos": "v.",
+   "ar": "يتعرج يتجول",
+   "ex": "We meandered through the old town.",
+   "ex_ar": "تجولنا في البلدة القديمة.",
+   "use": "مشي أو سير بمنحنيات بلا استعجال.",
+   "ex2": "The river meanders to the sea.",
+   "ex2_ar": "النهر بيتعرج للبحر.",
+   "rel": "wander, wind"
+  },
+  {
+   "w": "ramble",
+   "ipa": "/ˈræmbl/",
+   "pron": "رامبل",
+   "pos": "v.",
+   "ar": "يتجول يهذي",
+   "ex": "They rambled through the hills.",
+   "ex_ar": "تجولوا في الهضاب.",
+   "use": "مشي طويل للمتعة؛ وكمان كلام طويل مشتت.",
+   "ex2": "He rambled about his youth.",
+   "ex2_ar": "اتكلم مشتت عن شبابه.",
+   "rel": "wander, roam"
+  },
+  {
+   "w": "rove",
+   "ipa": "/rəʊv/",
+   "pron": "روڤ",
+   "pos": "v.",
+   "ar": "يجوب يتنقل",
+   "ex": "His eyes roved the room.",
+   "ex_ar": "عينيه جابت الأوضة.",
+   "use": "تنقل مستمر بلا ثبات.",
+   "ex2": "Bands roved the desert.",
+   "ex2_ar": "عصابات جابت الصحرا.",
+   "rel": "roam, wander"
+  },
+  {
+   "w": "swoop",
+   "ipa": "/swuːp/",
+   "pron": "سووب",
+   "pos": "v.",
+   "ar": "ينقض",
+   "ex": "The eagle swooped on its prey.",
+   "ex_ar": "النسر انقض على فريسته.",
+   "use": "نزول سريع من فوق.",
+   "ex2": "Police swooped on the gang.",
+   "ex2_ar": "الشرطة داهمت العصابة.",
+   "rel": "dive, pounce"
+  },
+  {
+   "w": "plunge",
+   "ipa": "/plʌndʒ/",
+   "pron": "بلانج",
+   "pos": "v.",
+   "ar": "يغوص يهبط بسرعة",
+   "ex": "He plunged into the pool.",
+   "ex_ar": "غاص في البسين.",
+   "use": "قفز أو هبوط قوي.",
+   "ex2": "Prices plunged overnight.",
+   "ex2_ar": "الأسعار هبطت بين ليلة وضحاها.",
+   "rel": "dive, drop"
+  },
+  {
+   "w": "leap",
+   "ipa": "/liːp/",
+   "pron": "ليب",
+   "pos": "v.",
+   "ar": "يقفز",
+   "ex": "She leapt over the puddle.",
+   "ex_ar": "قفزت فوق البركة.",
+   "use": "قفزة عالية أو بعيدة.",
+   "ex2": "He leapt at the chance.",
+   "ex2_ar": "انقض على الفرصة.",
+   "rel": "jump, spring"
+  },
+  {
+   "w": "bound",
+   "ipa": "/baʊnd/",
+   "pron": "باوند",
+   "pos": "v.",
+   "ar": "يثب يقفز بنشاط",
+   "ex": "The dog bounded towards us.",
+   "ex_ar": "الكلب قفز بنشاط نحونا.",
+   "use": "قفزات قوية وخفيفة.",
+   "ex2": "She bounded up the stairs.",
+   "ex2_ar": "قفزت طالعة السلم.",
+   "rel": "leap, spring"
+  },
+  {
+   "w": "gallop",
+   "ipa": "/ˈɡæləp/",
+   "pron": "جالَب",
+   "pos": "v.",
+   "ar": "يركض (حصان)",
+   "ex": "The horse galloped across the field.",
+   "ex_ar": "الحصان ركض عبر الحقل.",
+   "use": "أسرع مشية للحصان.",
+   "ex2": "They galloped away at dawn.",
+   "ex2_ar": "ركضوا بعيد وقت الفجر.",
+   "rel": "run, race"
+  },
+  {
+   "w": "trot",
+   "ipa": "/trɒt/",
+   "pron": "تروت",
+   "pos": "v.",
+   "ar": "يخب (حصان)",
+   "ex": "The pony trotted along the path.",
+   "ex_ar": "المهر خب على الطريق.",
+   "use": "جري متوسط للحصان.",
+   "ex2": "He trotted to keep up.",
+   "ex2_ar": "جرى خفيف عشان يلحق.",
+   "rel": "jog, run"
+  },
+  {
+   "w": "scamper",
+   "ipa": "/ˈskæmpə/",
+   "pron": "سكامبَر",
+   "pos": "v.",
+   "ar": "يجري بخفة",
+   "ex": "The kids scampered home.",
+   "ex_ar": "العيال جريت بخفة للبيت.",
+   "use": "جري سريع بخطوات صغيرة.",
+   "ex2": "The squirrel scampered up the tree.",
+   "ex2_ar": "السنجاب جري بخفة على الشجرة.",
+   "rel": "scurry, dart"
+  },
+  {
+   "w": "scurry",
+   "ipa": "/ˈskʌri/",
+   "pron": "سكاري",
+   "pos": "v.",
+   "ar": "يجري مستعجل",
+   "ex": "Mice scurry at night.",
+   "ex_ar": "الفيران بتجري مستعجلة في الليل.",
+   "use": "جري قصير سريع.",
+   "ex2": "People scurried to the shelter.",
+   "ex2_ar": "الناس جريت مستعجلة للملجأ.",
+   "rel": "scamper, rush"
+  }
+ ],
+ "grammar": {
+  "title": "What a ...! و How ...! للتعجب",
+  "ar": "التعجب: What a + adjective + noun: What a fast car! (ياله من عربية سريعة!). What + adjective + plural/uncountable: What beautiful flowers! How + adjective/adverb: How fast he runs! (بيركض إزاي!).",
+  "examples": [
+   [
+    "What a fast car!",
+    "ياله من عربية سريعة!"
+   ],
+   [
+    "How fast he runs!",
+    "بيركض إزاي!"
+   ],
+   [
+    "What beautiful flowers!",
+    "ياله من ورود جميلة!"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What a fast horse!",
+   "ar": "ياله من حصان سريع!"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it galloped past us.",
+   "ar": "أيوه، ركض جنبنا."
+  },
+  {
+   "spk": "A",
+   "text": "How quickly he scrambled up!",
+   "ar": "اتسلق إزاي بسرعة!"
+  },
+  {
+   "spk": "B",
+   "text": "What a climb that was!",
+   "ar": "ياله من تسلق كان ده!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ a fast car!",
+   "options": [
+    "What",
+    "How",
+    "So",
+    "Such"
+   ],
+   "answer": 0,
+   "why": "What a + صفة + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "___ fast he runs!",
+   "options": [
+    "How",
+    "What",
+    "What a",
+    "So"
+   ],
+   "answer": 0,
+   "why": "How + صفة/حال."
+  },
+  {
+   "type": "mcq",
+   "q": "What ___ flowers!",
+   "options": [
+    "beautiful",
+    "a beautiful",
+    "beauty",
+    "beautifully"
+   ],
+   "answer": 0,
+   "why": "What + صفة + جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "To fall fast and hard is to ___.",
+   "options": [
+    "plummet",
+    "meander",
+    "dawdle",
+    "wobble"
+   ],
+   "answer": 0,
+   "why": "plummet = يهوي."
+  },
+  {
+   "type": "mcq",
+   "q": "To walk without hurry, wandering, is to ___.",
+   "options": [
+    "meander",
+    "hurtle",
+    "dart",
+    "swoop"
+   ],
+   "answer": 0,
+   "why": "meander = يتجول."
+  },
+  {
+   "type": "mcq",
+   "q": "When a boat turns over in the water, it ___.",
+   "options": [
+    "capsizes",
+    "topples",
+    "tumbles",
+    "teeters"
+   ],
+   "answer": 0,
+   "why": "capsize = ينقلب (مركب)."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"careen\" mean?",
+   "options": [
+    "يتمايل على الحافة",
+    "يميل بسرعة خطيرة",
+    "يتهادى يهتز",
+    "يتمايل فجأة"
+   ],
+   "answer": 1,
+   "why": "careen = يميل بسرعة خطيرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meander\" mean?",
+   "options": [
+    "يتجول يهذي",
+    "يجوب يتنقل",
+    "ينقض",
+    "يتعرج يتجول"
+   ],
+   "answer": 3,
+   "why": "meander = يتعرج يتجول"
+  },
+  {
+   "type": "fill",
+   "q": "The mouse ___ under the sofa.",
+   "answers": [
+    "darted"
+   ],
+   "why": "الكلمة المناسبة هنا: dart (ينطلق فجأة)"
+  },
+  {
+   "type": "fill",
+   "q": "We ___ through the old town.",
+   "answers": [
+    "meandered"
+   ],
+   "why": "الكلمة المناسبة هنا: meander (يتعرج يتجول)"
+  },
+  {
+   "type": "fill",
+   "q": "The kids ___ home.",
+   "answers": [
+    "scampered"
+   ],
+   "why": "الكلمة المناسبة هنا: scamper (يجري بخفة)"
+  },
+  {
+   "type": "fill",
+   "q": "Mice ___ at night.",
+   "answers": [
+    "scurry"
+   ],
+   "why": "الكلمة المناسبة هنا: scurry (يجري مستعجل)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "fast",
+    "What",
+    "a",
+    "car!"
+   ],
+   "answer": "What a fast car!",
+   "hint": "ياله من عربية سريعة!",
+   "why": "الجملة الصح: What a fast car!"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بيركض إزاي!",
+   "answers": [
+    "How fast he runs!"
+   ],
+   "why": "الجملة: How fast he runs!"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Yes,",
+    "us.",
+    "it",
+    "past",
+    "galloped"
+   ],
+   "answer": "Yes, it galloped past us.",
+   "hint": "أيوه، ركض جنبنا.",
+   "why": "الجملة الصح: Yes, it galloped past us."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اتسلق إزاي بسرعة!",
+   "answers": [
+    "How quickly he scrambled up!"
+   ],
+   "why": "الجملة: How quickly he scrambled up!"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"hurtle\" mean?",
+   "options": [
+    "ينقض",
+    "يتسكع",
+    "يتهادى يهتز",
+    "يندفع بسرعة"
+   ],
+   "answer": 3,
+   "why": "hurtle = يندفع بسرعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"teeter\" mean?",
+   "options": [
+    "يركض (حصان)",
+    "ينقض",
+    "يتسكع",
+    "يتمايل على الحافة"
+   ],
+   "answer": 3,
+   "why": "teeter = يتمايل على الحافة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ramble\" mean?",
+   "options": [
+    "يندفع بسرعة",
+    "يخب (حصان)",
+    "يتجول يهذي",
+    "يغوص يهبط بسرعة"
+   ],
+   "answer": 2,
+   "why": "ramble = يتجول يهذي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gallop\" mean?",
+   "options": [
+    "يركض (حصان)",
+    "يتمايل فجأة",
+    "يتباطأ",
+    "يجري مستعجل"
+   ],
+   "answer": 0,
+   "why": "gallop = يركض (حصان)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"scamper\" mean?",
+   "options": [
+    "يندفع بسرعة",
+    "يتعرج يتجول",
+    "يجري بخفة",
+    "يتمايل على الحافة"
+   ],
+   "answer": 2,
+   "why": "scamper = يجري بخفة"
+  }
+ ]
+}

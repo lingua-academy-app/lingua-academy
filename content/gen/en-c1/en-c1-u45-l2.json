@@ -1,0 +1,550 @@
+{
+ "id": "en-c1-u45-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 45,
+ "unit_title": "Language, light and movement",
+ "order": 2,
+ "title": "Light and vision: anyway and in any case",
+ "goal": "Describe light and darkness, and use anyway, anyhow and in any case.",
+ "explain_ar": "الدرس ده عن النور والضلمة: gleam, glimmer, glow, glare, glint, flicker, shimmer, sparkle, twinkle, dazzle, radiance, brilliance, luster, sheen, luminescence, luminosity, iridescence, flare, murk, opacity, translucence, duskiness, shadowiness, glimmering. وفي القواعد: anyway و anyhow و in any case.",
+ "vocab": [
+  {
+   "w": "gleam",
+   "ipa": "/ɡliːm/",
+   "pron": "جلييم",
+   "pos": "n.",
+   "ar": "لمعة",
+   "ex": "A gleam of light appeared.",
+   "ex_ar": "لمعة نور ظهرت.",
+   "use": "ضوء خفيف وناعم.",
+   "ex2": "A gleam lit her eyes.",
+   "ex2_ar": "لمعة نورت عينيها.",
+   "rel": "glimmer, glow"
+  },
+  {
+   "w": "glimmer",
+   "ipa": "/ˈɡlɪmə/",
+   "pron": "جليمَر",
+   "pos": "n.",
+   "ar": "وميض خافت",
+   "ex": "A glimmer of hope remained.",
+   "ex_ar": "فضل وميض أمل خافت.",
+   "use": "ضوء ضعيف متردد.",
+   "ex2": "We saw a glimmer in the dark.",
+   "ex2_ar": "شفنا وميض في الضلمة.",
+   "rel": "gleam, flicker"
+  },
+  {
+   "w": "glow",
+   "ipa": "/ɡləʊ/",
+   "pron": "جلو",
+   "pos": "n.",
+   "ar": "توهج",
+   "ex": "The glow of the fire warmed us.",
+   "ex_ar": "توهج النار دفانا.",
+   "use": "ضوء دافي مستمر.",
+   "ex2": "Her face had a healthy glow.",
+   "ex2_ar": "وشها كان فيه توهج صحي.",
+   "rel": "radiance, warmth"
+  },
+  {
+   "w": "glare",
+   "ipa": "/ɡleə/",
+   "pron": "جلير",
+   "pos": "n.",
+   "ar": "وهج ساطع",
+   "ex": "The glare of the sun hurt my eyes.",
+   "ex_ar": "وهج الشمس وجع عيني.",
+   "use": "ضوء قوي مزعج.",
+   "ex2": "He shielded his eyes from the glare.",
+   "ex2_ar": "غطى عينيه من الوهج.",
+   "rel": "dazzle, blaze"
+  },
+  {
+   "w": "glint",
+   "ipa": "/ɡlɪnt/",
+   "pron": "جلينت",
+   "pos": "n.",
+   "ar": "بريق لمعة معدنية",
+   "ex": "A glint of metal showed in the sand.",
+   "ex_ar": "بريق معدن ظهر في الرملة.",
+   "use": "لمعة سريعة من سطح لامع.",
+   "ex2": "There was a glint in his eye.",
+   "ex2_ar": "كان فيه بريق في عينه.",
+   "rel": "sparkle, flash"
+  },
+  {
+   "w": "flicker",
+   "ipa": "/ˈflɪkə/",
+   "pron": "فليكَر",
+   "pos": "v.",
+   "ar": "يرفرف يومض",
+   "ex": "The candle flickered in the wind.",
+   "ex_ar": "الشمعة رفرفت في الريح.",
+   "use": "ضوء بيروح وييجي.",
+   "ex2": "Hope flickered in her heart.",
+   "ex2_ar": "الأمل رفرف في قلبها.",
+   "rel": "flutter, waver"
+  },
+  {
+   "w": "shimmer",
+   "ipa": "/ˈʃɪmə/",
+   "pron": "شيمَر",
+   "pos": "v.",
+   "ar": "يلمع برقة",
+   "ex": "The lake shimmered at sunset.",
+   "ex_ar": "البحيرة لمعت برقة وقت الغروب.",
+   "use": "لمعان هادي مهتز.",
+   "ex2": "Her dress shimmered.",
+   "ex2_ar": "فستانها لمع برقة.",
+   "rel": "gleam, glimmer"
+  },
+  {
+   "w": "sparkle",
+   "ipa": "/ˈspɑːkl/",
+   "pron": "سباركل",
+   "pos": "v.",
+   "ar": "يتلألأ",
+   "ex": "Her eyes sparkled with joy.",
+   "ex_ar": "عينيها اتلألأت من الفرح.",
+   "use": "لمعان سريع متكرر.",
+   "ex2": "The diamonds sparkle.",
+   "ex2_ar": "الألماس بيتلألأ.",
+   "rel": "glitter, twinkle"
+  },
+  {
+   "w": "twinkle",
+   "ipa": "/ˈtwɪŋkl/",
+   "pron": "توينكل",
+   "pos": "v.",
+   "ar": "يومض يتلألأ",
+   "ex": "Stars twinkle at night.",
+   "ex_ar": "النجوم بتلمع في الليل.",
+   "use": "لمعان خفيف متقطع.",
+   "ex2": "His eyes twinkled with fun.",
+   "ex2_ar": "عينيه اتلألأت بالمرح.",
+   "rel": "sparkle, shimmer"
+  },
+  {
+   "w": "dazzle",
+   "ipa": "/ˈdæzl/",
+   "pron": "دازل",
+   "pos": "v.",
+   "ar": "يبهر يعمي بالنور",
+   "ex": "The headlights dazzle drivers.",
+   "ex_ar": "أنوار العربيات بتبهر السواقين.",
+   "use": "ضوء قوي بيمنع الرؤية.",
+   "ex2": "Her talent dazzled the judges.",
+   "ex2_ar": "موهبتها أبهرت الحكام.",
+   "rel": "blind, bedazzle"
+  },
+  {
+   "w": "radiance",
+   "ipa": "/ˈreɪdiəns/",
+   "pron": "رايديانس",
+   "pos": "n.",
+   "ar": "إشعاع نور",
+   "ex": "The radiance of the sun filled the room.",
+   "ex_ar": "إشعاع الشمس ملأ الأوضة.",
+   "use": "نور قوي جميل.",
+   "ex2": "Her radiance lit the party.",
+   "ex2_ar": "إشراقها نورت الحفلة.",
+   "rel": "brilliance, glow"
+  },
+  {
+   "w": "brilliance",
+   "ipa": "/ˈbrɪljəns/",
+   "pron": "بريليانس",
+   "pos": "n.",
+   "ar": "بريق تألق",
+   "ex": "The brilliance of the stars amazed us.",
+   "ex_ar": "بريق النجوم أدهشنا.",
+   "use": "ضوء شديد؛ وكمان ذكاء خارق.",
+   "ex2": "Her brilliance won the prize.",
+   "ex2_ar": "تألقها كسب الجايزة.",
+   "rel": "radiance, genius"
+  },
+  {
+   "w": "luster",
+   "ipa": "/ˈlʌstə/",
+   "pron": "لاستَر",
+   "pos": "n.",
+   "ar": "لمعة سطح",
+   "ex": "The pearl lost its luster.",
+   "ex_ar": "اللؤلؤة فقدت لمعتها.",
+   "use": "لمعة سطح ناعمة.",
+   "ex2": "Polishing restored the luster.",
+   "ex2_ar": "التلميع رجع اللمعة.",
+   "rel": "sheen, gloss"
+  },
+  {
+   "w": "sheen",
+   "ipa": "/ʃiːn/",
+   "pron": "شيين",
+   "pos": "n.",
+   "ar": "لمعة ناعمة",
+   "ex": "The silk had a soft sheen.",
+   "ex_ar": "الحرير كان ليه لمعة ناعمة.",
+   "use": "لمعان خفيف على سطح.",
+   "ex2": "Her hair has a healthy sheen.",
+   "ex2_ar": "شعرها ليه لمعة صحية.",
+   "rel": "luster, shine"
+  },
+  {
+   "w": "luminescence",
+   "ipa": "/ˌluːmɪˈnesns/",
+   "pron": "لومينيسِنس",
+   "pos": "n.",
+   "ar": "تلألؤ ذاتي",
+   "ex": "The luminescence of the plankton glowed.",
+   "ex_ar": "تلألؤ العوالق لمع.",
+   "use": "ضوء طالع من الحاجة نفسها بلا حرارة.",
+   "ex2": "We watched the luminescence.",
+   "ex2_ar": "تفرجنا على التلألؤ.",
+   "rel": "glow, phosphorescence"
+  },
+  {
+   "w": "luminosity",
+   "ipa": "/ˌluːmɪˈnɒsəti/",
+   "pron": "لومينوسيتي",
+   "pos": "n.",
+   "ar": "استنارة",
+   "ex": "The luminosity of the moon increased.",
+   "ex_ar": "استنارة القمر زادت.",
+   "use": "مقدار النور اللي طالع من حاجة.",
+   "ex2": "Stars vary in luminosity.",
+   "ex2_ar": "النجوم بتختلف في الاستنارة.",
+   "rel": "brightness, radiance"
+  },
+  {
+   "w": "iridescence",
+   "ipa": "/ˌɪrɪˈdesns/",
+   "pron": "إيريديسِنس",
+   "pos": "n.",
+   "ar": "تلون قزحي",
+   "ex": "The iridescence of the shell amazed her.",
+   "ex_ar": "تلون الصدفة القزحي أدهشها.",
+   "use": "ألوان بتتغير حسب الزاوية.",
+   "ex2": "The soap bubble showed iridescence.",
+   "ex2_ar": "فقاعة الصابون أظهرت التلون القزحي.",
+   "rel": "rainbow sheen"
+  },
+  {
+   "w": "flare",
+   "ipa": "/fleə/",
+   "pron": "فلير",
+   "pos": "n.",
+   "ar": "وهج مفاجئ",
+   "ex": "A flare lit the night sky.",
+   "ex_ar": "وهج مفاجئ نور سما الليل.",
+   "use": "انفجار ضوء قصير؛ وكمان إشارة استغاثة.",
+   "ex2": "The flare faded quickly.",
+   "ex2_ar": "الوهج خفت بسرعة.",
+   "rel": "burst, flash"
+  },
+  {
+   "w": "murk",
+   "ipa": "/mɜːk/",
+   "pron": "ميرك",
+   "pos": "n.",
+   "ar": "ظلام كدر",
+   "ex": "We could not see in the murk.",
+   "ex_ar": "مقدرناش نشوف في الظلام الكدر.",
+   "use": "ضلمة تقيلة وكدر.",
+   "ex2": "Fish hid in the murk.",
+   "ex2_ar": "السمك اتخبى في الكدر.",
+   "rel": "darkness, gloom"
+  },
+  {
+   "w": "opacity",
+   "ipa": "/əʊˈpæsəti/",
+   "pron": "أوباسيتي",
+   "pos": "n.",
+   "ar": "عتامة",
+   "ex": "The opacity of the glass hid everything.",
+   "ex_ar": "عتامة الزجاج خبت كل حاجة.",
+   "use": "عدم نفاذ الضوء.",
+   "ex2": "They tested the opacity of the paint.",
+   "ex2_ar": "اختبروا عتامة البوية.",
+   "rel": "opaqueness",
+   "ant": "transparency"
+  }
+ ],
+ "grammar": {
+  "title": "anyway و anyhow و in any case",
+  "ar": "anyway / anyhow / in any case معناهم \"على أي حال\" أو \"مهما يكن\": Anyway, let's start (على أي حال، يلا نبدأ). It was raining, but we went out anyway (كان بيمطر، بس خرجنا برضه). بنستخدمها للرجوع للموضوع الأساسي أو تأكيد إن القرار ثابت.",
+  "examples": [
+   [
+    "Anyway, let's start.",
+    "على أي حال، يلا نبدأ."
+   ],
+   [
+    "It was raining, but we went out anyway.",
+    "كان بيمطر، بس خرجنا برضه."
+   ],
+   [
+    "In any case, we tried our best.",
+    "على أي حال، عملنا اللي علينا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The sun's glare is too strong.",
+   "ar": "وهج الشمس قوي أوي."
+  },
+  {
+   "spk": "B",
+   "text": "Anyway, let's keep walking.",
+   "ar": "على أي حال، يلا نكمل ماشيين."
+  },
+  {
+   "spk": "A",
+   "text": "Look at the lake shimmer now.",
+   "ar": "بص على لمعان البحيرة دلوقتي."
+  },
+  {
+   "spk": "B",
+   "text": "In any case, it is beautiful here.",
+   "ar": "على أي حال، المكان هنا جميل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___, let's start.",
+   "options": [
+    "Anyway",
+    "Any",
+    "Anywhere",
+    "Anyone"
+   ],
+   "answer": 0,
+   "why": "Anyway = على أي حال."
+  },
+  {
+   "type": "mcq",
+   "q": "It was raining, but we went out ___.",
+   "options": [
+    "anyway",
+    "anyhow much",
+    "in any",
+    "any case"
+   ],
+   "answer": 0,
+   "why": "برضه = anyway في آخر الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "In ___ case, we tried our best.",
+   "options": [
+    "any",
+    "every",
+    "some",
+    "no"
+   ],
+   "answer": 0,
+   "why": "in any case."
+  },
+  {
+   "type": "mcq",
+   "q": "A soft, unsteady light is a ___.",
+   "options": [
+    "glimmer",
+    "glare",
+    "flare",
+    "dazzle"
+   ],
+   "answer": 0,
+   "why": "glimmer = وميض خافت."
+  },
+  {
+   "type": "mcq",
+   "q": "A strong, annoying light is a ___.",
+   "options": [
+    "glare",
+    "sheen",
+    "glimmer",
+    "twinkle"
+   ],
+   "answer": 0,
+   "why": "glare = وهج ساطع."
+  },
+  {
+   "type": "mcq",
+   "q": "Light produced by the object itself is ___.",
+   "options": [
+    "luminescence",
+    "opacity",
+    "murk",
+    "glint"
+   ],
+   "answer": 0,
+   "why": "luminescence = تلألؤ ذاتي."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"glow\" mean?",
+   "options": [
+    "يرفرف يومض",
+    "توهج",
+    "بريق لمعة معدنية",
+    "وهج ساطع"
+   ],
+   "answer": 1,
+   "why": "glow = توهج"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dazzle\" mean?",
+   "options": [
+    "إشعاع نور",
+    "بريق تألق",
+    "لمعة سطح",
+    "يبهر يعمي بالنور"
+   ],
+   "answer": 3,
+   "why": "dazzle = يبهر يعمي بالنور"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ of light appeared.",
+   "answers": [
+    "gleam"
+   ],
+   "why": "الكلمة المناسبة هنا: gleam (لمعة)"
+  },
+  {
+   "type": "fill",
+   "q": "The headlights ___ drivers.",
+   "answers": [
+    "dazzle"
+   ],
+   "why": "الكلمة المناسبة هنا: dazzle (يبهر يعمي بالنور)"
+  },
+  {
+   "type": "fill",
+   "q": "We could not see in the ___.",
+   "answers": [
+    "murk"
+   ],
+   "why": "الكلمة المناسبة هنا: murk (ظلام كدر)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ of the glass hid everything.",
+   "answers": [
+    "opacity"
+   ],
+   "why": "الكلمة المناسبة هنا: opacity (عتامة)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "Anyway,",
+    "start.",
+    "let's"
+   ],
+   "answer": "Anyway, let's start.",
+   "hint": "على أي حال، يلا نبدأ.",
+   "why": "الجملة الصح: Anyway, let's start."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كان بيمطر، بس خرجنا برضه.",
+   "answers": [
+    "It was raining, but we went out anyway."
+   ],
+   "why": "الجملة: It was raining, but we went out anyway."
+  },
+  {
+   "type": "order",
+   "words": [
+    "here.",
+    "beautiful",
+    "any",
+    "it",
+    "is",
+    "case,",
+    "In"
+   ],
+   "answer": "In any case, it is beautiful here.",
+   "hint": "على أي حال، المكان هنا جميل.",
+   "why": "الجملة الصح: In any case, it is beautiful here."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "وهج الشمس قوي أوي.",
+   "answers": [
+    "The sun's glare is too strong."
+   ],
+   "why": "الجملة: The sun's glare is too strong."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"glimmer\" mean?",
+   "options": [
+    "لمعة سطح",
+    "يومض يتلألأ",
+    "بريق لمعة معدنية",
+    "وميض خافت"
+   ],
+   "answer": 3,
+   "why": "glimmer = وميض خافت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flicker\" mean?",
+   "options": [
+    "تلون قزحي",
+    "لمعة سطح",
+    "يومض يتلألأ",
+    "يرفرف يومض"
+   ],
+   "answer": 3,
+   "why": "flicker = يرفرف يومض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"radiance\" mean?",
+   "options": [
+    "وميض خافت",
+    "وهج مفاجئ",
+    "إشعاع نور",
+    "لمعة ناعمة"
+   ],
+   "answer": 2,
+   "why": "radiance = إشعاع نور"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"iridescence\" mean?",
+   "options": [
+    "تلون قزحي",
+    "وهج ساطع",
+    "يتلألأ",
+    "عتامة"
+   ],
+   "answer": 0,
+   "why": "iridescence = تلون قزحي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"murk\" mean?",
+   "options": [
+    "وميض خافت",
+    "يبهر يعمي بالنور",
+    "ظلام كدر",
+    "يرفرف يومض"
+   ],
+   "answer": 2,
+   "why": "murk = ظلام كدر"
+  }
+ ]
+}
