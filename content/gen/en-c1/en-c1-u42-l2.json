@@ -1,0 +1,570 @@
+{
+ "id": "en-c1-u42-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 42,
+ "unit_title": "Philosophy and abstract ideas",
+ "order": 2,
+ "title": "Values and character: It is kind of you to",
+ "goal": "Talk about values and character, and use It + adjective + of/for + object + to-infinitive.",
+ "explain_ar": "الدرس ده عن القيم والشخصية: honesty, dishonesty, betrayal, selfishness, greed, honour, guilt, shame, forgiveness, gratitude, kindness, cruelty, generosity, decency, courtesy, candour, tact, discretion, fidelity, devotion, vengeance, bigotry, indifference, selflessness, thoughtfulness, bravery, cowardice, audacity, recklessness. وفي القواعد: It + adjective + of/for + مفعول + to-infinitive.",
+ "vocab": [
+  {
+   "w": "honesty",
+   "ipa": "/ˈɒnəsti/",
+   "pron": "أونِستي",
+   "pos": "n.",
+   "ar": "صدق أمانة",
+   "ex": "Honesty is rare in politics.",
+   "ex_ar": "الصدق نادر في السياسة.",
+   "use": "قول الحقيقة دايما.",
+   "ex2": "I value honesty above all.",
+   "ex2_ar": "بقدر الصدق فوق أي حاجة.",
+   "rel": "truthfulness",
+   "ant": "dishonesty"
+  },
+  {
+   "w": "dishonesty",
+   "ipa": "/dɪsˈɒnəsti/",
+   "pron": "ديس أونِستي",
+   "pos": "n.",
+   "ar": "نصب عدم أمانة",
+   "ex": "Dishonesty destroyed his career.",
+   "ex_ar": "عدم الأمانة دمرت مستقبله.",
+   "use": "عادة الكذب والخداع.",
+   "ex2": "She could not forgive his dishonesty.",
+   "ex2_ar": "مقدرتش تسامحه على كذبه.",
+   "rel": "deceit",
+   "ant": "honesty"
+  },
+  {
+   "w": "betrayal",
+   "ipa": "/bɪˈtreɪəl/",
+   "pron": "بِترايال",
+   "pos": "n.",
+   "ar": "خيانة",
+   "ex": "His betrayal broke her trust.",
+   "ex_ar": "خيانته كسرت ثقتها.",
+   "use": "طعنة في الضهر لحد واثق فيك.",
+   "ex2": "The betrayal hurt for years.",
+   "ex2_ar": "الخيانة وجعت سنين.",
+   "rel": "treachery",
+   "ant": "loyalty"
+  },
+  {
+   "w": "selfishness",
+   "ipa": "/ˈselfɪʃnəs/",
+   "pron": "سِلفيشنِس",
+   "pos": "n.",
+   "ar": "أنانية",
+   "ex": "Selfishness isolates people.",
+   "ex_ar": "الأنانية بتعزل الناس.",
+   "use": "التفكير في نفسك بس.",
+   "ex2": "His selfishness cost him friends.",
+   "ex2_ar": "أنانيته كلفته صحابه.",
+   "rel": "egotism",
+   "ant": "selflessness"
+  },
+  {
+   "w": "greed",
+   "ipa": "/ɡriːd/",
+   "pron": "جريد",
+   "pos": "n.",
+   "ar": "طمع",
+   "ex": "Greed drove him to steal.",
+   "ex_ar": "الطمع خلاه يسرق.",
+   "use": "رغبة جامحة في المزيد.",
+   "ex2": "Greed ruined the company.",
+   "ex2_ar": "الطمع خرب الشركة.",
+   "rel": "avarice",
+   "ant": "generosity"
+  },
+  {
+   "w": "honour",
+   "ipa": "/ˈɒnə/",
+   "pron": "أونَر",
+   "pos": "n.",
+   "ar": "شرف",
+   "ex": "He defended his honour.",
+   "ex_ar": "دافع عن شرفه.",
+   "use": "سمعة وكرامة الشخص.",
+   "ex2": "It was an honour to meet her.",
+   "ex2_ar": "كان شرف أقابلها.",
+   "rel": "dignity, integrity",
+   "ant": "dishonour"
+  },
+  {
+   "w": "guilt",
+   "ipa": "/ɡɪlt/",
+   "pron": "جيلت",
+   "pos": "n.",
+   "ar": "ذنب إحساس بالذنب",
+   "ex": "Guilt kept him awake.",
+   "ex_ar": "الإحساس بالذنب خلاه صاحي.",
+   "use": "شعور إنك غلطت؛ وكمان إدانة قانونية.",
+   "ex2": "She admitted her guilt.",
+   "ex2_ar": "اعترفت بذنبها.",
+   "rel": "remorse, culpability",
+   "ant": "innocence"
+  },
+  {
+   "w": "shame",
+   "ipa": "/ʃeɪm/",
+   "pron": "شيم",
+   "pos": "n.",
+   "ar": "عار خجل",
+   "ex": "He hid his face in shame.",
+   "ex_ar": "خبى وشه من العار.",
+   "use": "إحساس مذل بالغلط.",
+   "ex2": "There is no shame in failing.",
+   "ex2_ar": "مفيش عار في الفشل.",
+   "rel": "disgrace, embarrassment",
+   "ant": "pride"
+  },
+  {
+   "w": "forgiveness",
+   "ipa": "/fəˈɡɪvnəs/",
+   "pron": "فورجيڤنِس",
+   "pos": "n.",
+   "ar": "مغفرة مسامحة",
+   "ex": "Forgiveness freed her heart.",
+   "ex_ar": "المسامحة حررت قلبها.",
+   "use": "قرار تعفي عن غلطة حد.",
+   "ex2": "He begged for forgiveness.",
+   "ex2_ar": "استسمح وطلب المغفرة.",
+   "rel": "pardon, mercy",
+   "ant": "revenge"
+  },
+  {
+   "w": "gratitude",
+   "ipa": "/ˈɡrætɪtjuːd/",
+   "pron": "جراتيتيود",
+   "pos": "n.",
+   "ar": "امتنان",
+   "ex": "She expressed her gratitude.",
+   "ex_ar": "عبرت عن امتنانها.",
+   "use": "شكر من القلب.",
+   "ex2": "We felt deep gratitude.",
+   "ex2_ar": "حسينا بامتنان عميق.",
+   "rel": "thankfulness",
+   "ant": "ingratitude"
+  },
+  {
+   "w": "kindness",
+   "ipa": "/ˈkaɪndnəs/",
+   "pron": "كايندنِس",
+   "pos": "n.",
+   "ar": "طيبة لطف",
+   "ex": "Her kindness touched everyone.",
+   "ex_ar": "طيبتها لمست الكل.",
+   "use": "سلوك حنين مع الناس.",
+   "ex2": "Small acts of kindness matter.",
+   "ex2_ar": "أعمال الطيبة الصغيرة مهمة.",
+   "rel": "goodness, warmth",
+   "ant": "cruelty"
+  },
+  {
+   "w": "cruelty",
+   "ipa": "/ˈkruːəlti/",
+   "pron": "كرويلتي",
+   "pos": "n.",
+   "ar": "قسوة",
+   "ex": "The cruelty shocked the jury.",
+   "ex_ar": "القسوة صدمت هيئة المحلفين.",
+   "use": "متعة إيذاء الغير.",
+   "ex2": "He showed no cruelty.",
+   "ex2_ar": "ماظهرش قسوة.",
+   "rel": "brutality",
+   "ant": "kindness"
+  },
+  {
+   "w": "generosity",
+   "ipa": "/ˌdʒenəˈrɒsəti/",
+   "pron": "جينَروسيتي",
+   "pos": "n.",
+   "ar": "كرم",
+   "ex": "Their generosity fed the village.",
+   "ex_ar": "كرمهم أطعم القرية.",
+   "use": "إعطاء بلا انتظار مقابل.",
+   "ex2": "Her generosity knows no limits.",
+   "ex2_ar": "كرمها ملوش حدود.",
+   "rel": "liberality",
+   "ant": "stinginess"
+  },
+  {
+   "w": "decency",
+   "ipa": "/ˈdiːsnsi/",
+   "pron": "ديسِنسي",
+   "pos": "n.",
+   "ar": "أدب احترام",
+   "ex": "Common decency demands an apology.",
+   "ex_ar": "الأدب العادي بيطلب اعتذار.",
+   "use": "سلوك محترم مقبول.",
+   "ex2": "He had the decency to apologise.",
+   "ex2_ar": "كان عنده الأدب إنه يعتذر.",
+   "rel": "propriety",
+   "ant": "indecency"
+  },
+  {
+   "w": "courtesy",
+   "ipa": "/ˈkɜːtəsi/",
+   "pron": "كيرتِسي",
+   "pos": "n.",
+   "ar": "لباقة مجاملة",
+   "ex": "He treated them with courtesy.",
+   "ex_ar": "عاملهم بلباقة.",
+   "use": "أسلوب مهذب في التعامل.",
+   "ex2": "Courtesy costs nothing.",
+   "ex2_ar": "اللباقة مبتكلفش حاجة.",
+   "rel": "politeness",
+   "ant": "rudeness"
+  },
+  {
+   "w": "candour",
+   "ipa": "/ˈkændə/",
+   "pron": "كاندَر",
+   "pos": "n.",
+   "ar": "صراحة",
+   "ex": "I admire your candour.",
+   "ex_ar": "بعجبني صراحتك.",
+   "use": "كلام صريح ومباشر.",
+   "ex2": "His candour surprised the room.",
+   "ex2_ar": "صراحته فاجأت القاعة.",
+   "rel": "frankness, openness"
+  },
+  {
+   "w": "tact",
+   "ipa": "/tækt/",
+   "pron": "تاكت",
+   "pos": "n.",
+   "ar": "لباقة ذوق",
+   "ex": "She handled it with tact.",
+   "ex_ar": "تعاملت مع الموقف بذوق.",
+   "use": "قول الصح من غير ما تجرح.",
+   "ex2": "Tact avoids offence.",
+   "ex2_ar": "اللباقة بتمنع الجرح.",
+   "rel": "diplomacy, sensitivity"
+  },
+  {
+   "w": "discretion",
+   "ipa": "/dɪˈskreʃn/",
+   "pron": "ديسكريشَن",
+   "pos": "n.",
+   "ar": "كتمان تقدير",
+   "ex": "Discretion protects secrets.",
+   "ex_ar": "الكتمان بيحمي الأسرار.",
+   "use": "قدرة تخبي المعلومة وتتصرف صح.",
+   "ex2": "Use your own discretion.",
+   "ex2_ar": "تصرف بتقديرك الشخصي.",
+   "rel": "prudence",
+   "ant": "indiscretion"
+  },
+  {
+   "w": "fidelity",
+   "ipa": "/fɪˈdeləti/",
+   "pron": "فيديليتي",
+   "pos": "n.",
+   "ar": "وفاء إخلاص",
+   "ex": "Fidelity matters in marriage.",
+   "ex_ar": "الوفاء مهم في الجواز.",
+   "use": "ولاء ثابت في العلاقة.",
+   "ex2": "The translation kept fidelity to the text.",
+   "ex2_ar": "الترجمة حافظت على أمانة النص.",
+   "rel": "loyalty, faithfulness",
+   "ant": "infidelity"
+  },
+  {
+   "w": "devotion",
+   "ipa": "/dɪˈvəʊʃn/",
+   "pron": "ديڤوشَن",
+   "pos": "n.",
+   "ar": "تفاني إخلاص",
+   "ex": "His devotion to the team is total.",
+   "ex_ar": "تفانيه للفريق كامل.",
+   "use": "حب وعطاء بلا حدود.",
+   "ex2": "Her devotion inspired others.",
+   "ex2_ar": "إخلاصها ألهم الناس.",
+   "rel": "dedication, commitment"
+  }
+ ],
+ "grammar": {
+  "title": "It + adjective + of/for + مفعول + to-infinitive",
+  "ar": "It is kind of you to help (من ذوقك إنك تساعد): نستخدم of لما الصفة بتوصف الشخص نفسه (kind, nice, clever, stupid, brave). نستخدم for لما الصفة بتوصف الموقف: It is important for me to wait (المهم بالنسبة لي أستنى). It was brave of her to speak (كانت شجاعة منها إنها تتكلم).",
+  "examples": [
+   [
+    "It is kind of you to help.",
+    "من ذوقك إنك تساعد."
+   ],
+   [
+    "It was brave of her to speak.",
+    "كانت شجاعة منها إنها تتكلم."
+   ],
+   [
+    "It is important for me to wait.",
+    "المهم بالنسبة لي أستنى."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "It was kind of you to come.",
+   "ar": "من ذوقك إنك جيت."
+  },
+  {
+   "spk": "B",
+   "text": "Her generosity amazed everyone here.",
+   "ar": "كرمها أدهش الكل هنا."
+  },
+  {
+   "spk": "A",
+   "text": "It is hard for me to forgive.",
+   "ar": "صعب عليا أسامح."
+  },
+  {
+   "spk": "B",
+   "text": "Forgiveness takes real courage.",
+   "ar": "المسامحة محتاجة شجاعة حقيقية."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It is kind ___ you to help.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "from"
+   ],
+   "answer": 0,
+   "why": "الصفة بتوصف الشخص: kind of you."
+  },
+  {
+   "type": "mcq",
+   "q": "It is important ___ me to wait.",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "why": "الصفة بتوصف الموقف: important for me."
+  },
+  {
+   "type": "mcq",
+   "q": "It was brave ___ her to speak.",
+   "options": [
+    "of",
+    "for",
+    "by",
+    "with"
+   ],
+   "answer": 0,
+   "why": "brave صفة في الشخص: of her."
+  },
+  {
+   "type": "mcq",
+   "q": "Delighting in hurting others is ___.",
+   "options": [
+    "cruelty",
+    "kindness",
+    "candour",
+    "tact"
+   ],
+   "answer": 0,
+   "why": "cruelty = قسوة."
+  },
+  {
+   "type": "mcq",
+   "q": "Thankfulness from the heart is ___.",
+   "options": [
+    "gratitude",
+    "guilt",
+    "shame",
+    "bigotry"
+   ],
+   "answer": 0,
+   "why": "gratitude = امتنان."
+  },
+  {
+   "type": "mcq",
+   "q": "Running from danger or duty shows ___.",
+   "options": [
+    "cowardice",
+    "bravery",
+    "devotion",
+    "fidelity"
+   ],
+   "answer": 0,
+   "why": "cowardice = جبن."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"betrayal\" mean?",
+   "options": [
+    "شرف",
+    "خيانة",
+    "طمع",
+    "أنانية"
+   ],
+   "answer": 1,
+   "why": "betrayal = خيانة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gratitude\" mean?",
+   "options": [
+    "طيبة لطف",
+    "قسوة",
+    "كرم",
+    "امتنان"
+   ],
+   "answer": 3,
+   "why": "gratitude = امتنان"
+  },
+  {
+   "type": "fill",
+   "q": "___ is rare in politics.",
+   "answers": [
+    "Honesty"
+   ],
+   "why": "الكلمة المناسبة هنا: honesty (صدق أمانة)"
+  },
+  {
+   "type": "fill",
+   "q": "She expressed her ___.",
+   "answers": [
+    "gratitude"
+   ],
+   "why": "الكلمة المناسبة هنا: gratitude (امتنان)"
+  },
+  {
+   "type": "fill",
+   "q": "___ matters in marriage.",
+   "answers": [
+    "Fidelity"
+   ],
+   "why": "الكلمة المناسبة هنا: fidelity (وفاء إخلاص)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ to the team is total.",
+   "answers": [
+    "devotion"
+   ],
+   "why": "الكلمة المناسبة هنا: devotion (تفاني إخلاص)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "you",
+    "kind",
+    "is",
+    "It",
+    "to",
+    "of",
+    "help."
+   ],
+   "answer": "It is kind of you to help.",
+   "hint": "من ذوقك إنك تساعد.",
+   "why": "الجملة الصح: It is kind of you to help."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كانت شجاعة منها إنها تتكلم.",
+   "answers": [
+    "It was brave of her to speak."
+   ],
+   "why": "الجملة: It was brave of her to speak."
+  },
+  {
+   "type": "order",
+   "words": [
+    "was",
+    "It",
+    "you",
+    "to",
+    "come.",
+    "kind",
+    "of"
+   ],
+   "answer": "It was kind of you to come.",
+   "hint": "من ذوقك إنك جيت.",
+   "why": "الجملة الصح: It was kind of you to come."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "صعب عليا أسامح.",
+   "answers": [
+    "It is hard for me to forgive."
+   ],
+   "why": "الجملة: It is hard for me to forgive."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"dishonesty\" mean?",
+   "options": [
+    "كرم",
+    "مغفرة مسامحة",
+    "طمع",
+    "نصب عدم أمانة"
+   ],
+   "answer": 3,
+   "why": "dishonesty = نصب عدم أمانة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"honour\" mean?",
+   "options": [
+    "لباقة ذوق",
+    "كرم",
+    "مغفرة مسامحة",
+    "شرف"
+   ],
+   "answer": 3,
+   "why": "honour = شرف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kindness\" mean?",
+   "options": [
+    "نصب عدم أمانة",
+    "كتمان تقدير",
+    "طيبة لطف",
+    "أدب احترام"
+   ],
+   "answer": 2,
+   "why": "kindness = طيبة لطف"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tact\" mean?",
+   "options": [
+    "لباقة ذوق",
+    "أنانية",
+    "عار خجل",
+    "تفاني إخلاص"
+   ],
+   "answer": 0,
+   "why": "tact = لباقة ذوق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fidelity\" mean?",
+   "options": [
+    "نصب عدم أمانة",
+    "امتنان",
+    "وفاء إخلاص",
+    "شرف"
+   ],
+   "answer": 2,
+   "why": "fidelity = وفاء إخلاص"
+  }
+ ]
+}

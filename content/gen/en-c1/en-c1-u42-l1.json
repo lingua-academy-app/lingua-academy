@@ -1,0 +1,563 @@
+{
+ "id": "en-c1-u42-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 42,
+ "unit_title": "Philosophy and abstract ideas",
+ "order": 1,
+ "title": "Truth and claims: advise doing / advise me to do",
+ "goal": "Talk about truth and claims, and use advise, allow, permit and forbid with -ing or to-infinitive.",
+ "explain_ar": "الدرس ده عن الحقيقة والادعاءات: assumption, scepticism, certainty, falsehood, vagueness, clarity, accuracy, rationale, assertion, credibility, plausibility, fabrication, distortion, exaggeration, understatement, intricacy, coherence, inconsistency, contradiction, misconception, veracity, impartiality, equivalence, generalisation, literal, figurative. وفي القواعد: advise doing و advise me to do.",
+ "vocab": [
+  {
+   "w": "assumption",
+   "ipa": "/əˈsʌmpʃn/",
+   "pron": "أسامبشَن",
+   "pos": "n.",
+   "ar": "افتراض",
+   "ex": "His assumption proved wrong.",
+   "ex_ar": "افتراضه طلع غلط.",
+   "use": "حاجة بناخدها كأنها حقيقة من غير دليل.",
+   "ex2": "Your plan rests on one assumption.",
+   "ex2_ar": "خطتك مبنية على افتراض واحد.",
+   "rel": "presumption, supposition"
+  },
+  {
+   "w": "scepticism",
+   "ipa": "/ˈskeptɪsɪzəm/",
+   "pron": "سكِبتيسيزم",
+   "pos": "n.",
+   "ar": "تشكك شك",
+   "ex": "Her scepticism saved the team.",
+   "ex_ar": "تشككها أنقذ الفريق.",
+   "use": "شك صحي في الادعاءات.",
+   "ex2": "The claim met with scepticism.",
+   "ex2_ar": "الادعاء قوبل بالتشكك.",
+   "rel": "doubt, disbelief",
+   "ant": "credulity"
+  },
+  {
+   "w": "certainty",
+   "ipa": "/ˈsɜːtnti/",
+   "pron": "سيرتَنتي",
+   "pos": "n.",
+   "ar": "يقين",
+   "ex": "There is no certainty in science.",
+   "ex_ar": "مفيش يقين مطلق في العلم.",
+   "use": "ثقة كاملة إن حاجة حق.",
+   "ex2": "Nothing is a certainty.",
+   "ex2_ar": "مفيش حاجة مؤكدة.",
+   "rel": "confidence",
+   "ant": "doubt"
+  },
+  {
+   "w": "falsehood",
+   "ipa": "/ˈfɔːlshʊd/",
+   "pron": "فولسهود",
+   "pos": "n.",
+   "ar": "كذب زيف",
+   "ex": "The report spread falsehood.",
+   "ex_ar": "التقرير نشر الزيف.",
+   "use": "حاجة غير حقيقية.",
+   "ex2": "He repeated the falsehood.",
+   "ex2_ar": "كرر الكذبة.",
+   "rel": "lie, untruth",
+   "ant": "truth"
+  },
+  {
+   "w": "vagueness",
+   "ipa": "/ˈveɪɡnəs/",
+   "pron": "ڤيجنِس",
+   "pos": "n.",
+   "ar": "غموض",
+   "ex": "The vagueness of the plan worried us.",
+   "ex_ar": "غموض الخطة قلقنا.",
+   "use": "نقص الوضوح.",
+   "ex2": "His vagueness hid the truth.",
+   "ex2_ar": "غموضه خبى الحقيقة.",
+   "rel": "ambiguity",
+   "ant": "clarity"
+  },
+  {
+   "w": "clarity",
+   "ipa": "/ˈklærəti/",
+   "pron": "كلاريتي",
+   "pos": "n.",
+   "ar": "وضوح",
+   "ex": "She writes with great clarity.",
+   "ex_ar": "بتكتب بوضوح كبير.",
+   "use": "سهولة الفهم.",
+   "ex2": "Clarity avoids conflict.",
+   "ex2_ar": "الوضوح بيمنع الخلاف.",
+   "rel": "clearness, precision",
+   "ant": "vagueness"
+  },
+  {
+   "w": "accuracy",
+   "ipa": "/ˈækjərəsi/",
+   "pron": "أكيوراسي",
+   "pos": "n.",
+   "ar": "دقة",
+   "ex": "Accuracy matters in science.",
+   "ex_ar": "الدقة مهمة في العلم.",
+   "use": "مطابقة الحقيقة بلا خطأ.",
+   "ex2": "Check the accuracy of the data.",
+   "ex2_ar": "راجع دقة البيانات.",
+   "rel": "precision, exactness",
+   "ant": "inaccuracy"
+  },
+  {
+   "w": "rationale",
+   "ipa": "/ˌræʃəˈnɑːl/",
+   "pron": "راشونال",
+   "pos": "n.",
+   "ar": "مبرر منطقي",
+   "ex": "The rationale behind the law is clear.",
+   "ex_ar": "المبرر ورا القانون واضح.",
+   "use": "السبب المنطقي لقرار.",
+   "ex2": "Explain your rationale.",
+   "ex2_ar": "اشرح مبررك.",
+   "rel": "reasoning, basis"
+  },
+  {
+   "w": "assertion",
+   "ipa": "/əˈsɜːʃn/",
+   "pron": "أسيرشَن",
+   "pos": "n.",
+   "ar": "تأكيد ادعاء",
+   "ex": "His assertion lacks evidence.",
+   "ex_ar": "ادعاؤه ناقصه دليل.",
+   "use": "تصريح واثق بلا برهان.",
+   "ex2": "She rejected the assertion.",
+   "ex2_ar": "رفضت الادعاء.",
+   "rel": "claim, declaration"
+  },
+  {
+   "w": "credibility",
+   "ipa": "/ˌkredəˈbɪləti/",
+   "pron": "كريديبيليتي",
+   "pos": "n.",
+   "ar": "مصداقية",
+   "ex": "The scandal damaged her credibility.",
+   "ex_ar": "الفضيحة ضربت مصداقيتها.",
+   "use": "قدرة الناس على تصديقك.",
+   "ex2": "The source lost credibility.",
+   "ex2_ar": "المصدر فقد المصداقية.",
+   "rel": "trustworthiness"
+  },
+  {
+   "w": "plausibility",
+   "ipa": "/ˌplɔːzəˈbɪləti/",
+   "pron": "بلوزيبيليتي",
+   "pos": "n.",
+   "ar": "معقولية",
+   "ex": "The theory has some plausibility.",
+   "ex_ar": "النظرية ليها شوية معقولية.",
+   "use": "إن الحاجة تبان ممكنة الحدوث.",
+   "ex2": "We tested the plausibility of the excuse.",
+   "ex2_ar": "اختبرنا معقولية العذر.",
+   "rel": "believability",
+   "ant": "implausibility"
+  },
+  {
+   "w": "fabrication",
+   "ipa": "/ˌfæbrɪˈkeɪʃn/",
+   "pron": "فابريكيشن",
+   "pos": "n.",
+   "ar": "اختلاق تلفيق",
+   "ex": "The story is pure fabrication.",
+   "ex_ar": "الحكاية تلفيق في تلفيق.",
+   "use": "اختراع كذبة أو حاجة مصنوعة.",
+   "ex2": "He admitted the fabrication.",
+   "ex2_ar": "اعترف بالتلفيق.",
+   "rel": "invention, forgery"
+  },
+  {
+   "w": "distortion",
+   "ipa": "/dɪˈstɔːʃn/",
+   "pron": "ديستورشَن",
+   "pos": "n.",
+   "ar": "تشويه",
+   "ex": "The mirror gave a distortion of her face.",
+   "ex_ar": "المراية شوهت وشها.",
+   "use": "تغيير الحقيقة أو الشكل.",
+   "ex2": "Media distortion misleads people.",
+   "ex2_ar": "تشويه الإعلام بيضلل الناس.",
+   "rel": "twist, misrepresentation"
+  },
+  {
+   "w": "exaggeration",
+   "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+   "pron": "إجزاجَريشن",
+   "pos": "n.",
+   "ar": "مبالغة",
+   "ex": "His story is full of exaggeration.",
+   "ex_ar": "حكايته مليانة مبالغة.",
+   "use": "تكبير الحاجة عن حجمها.",
+   "ex2": "It is no exaggeration to say so.",
+   "ex2_ar": "مفيش مبالغة في الكلام ده.",
+   "rel": "overstatement",
+   "ant": "understatement"
+  },
+  {
+   "w": "understatement",
+   "ipa": "/ˈʌndəsteɪtmənt/",
+   "pron": "أندرستيتمِنت",
+   "pos": "n.",
+   "ar": "تهوين",
+   "ex": "\"Not bad\" was an understatement.",
+   "ex_ar": "\"مش وحش\" كان تهوين.",
+   "use": "تصغير الحاجة عن حجمها عمدا.",
+   "ex2": "To call him rich is an understatement.",
+   "ex2_ar": "نقول عليه غني ده تهوين.",
+   "rel": "minimisation",
+   "ant": "exaggeration"
+  },
+  {
+   "w": "intricacy",
+   "ipa": "/ˈɪntrɪkəsi/",
+   "pron": "إنتريكاسي",
+   "pos": "n.",
+   "ar": "تعقيد تشابك",
+   "ex": "The intricacy of the design amazed us.",
+   "ex_ar": "تعقيد التصميم أدهشنا.",
+   "use": "تفاصيل كتير متشابكة.",
+   "ex2": "I admire the intricacy of the plot.",
+   "ex2_ar": "بعجبني تشابك الحبكة.",
+   "rel": "complexity",
+   "ant": "simplicity"
+  },
+  {
+   "w": "coherence",
+   "ipa": "/kəʊˈhɪərəns/",
+   "pron": "كوهيرَنس",
+   "pos": "n.",
+   "ar": "تماسك منطقي",
+   "ex": "Her argument lost coherence.",
+   "ex_ar": "حجتها فقدت التماسك.",
+   "use": "ترابط الأفكار بمنطق.",
+   "ex2": "The essay lacks coherence.",
+   "ex2_ar": "المقال ناقصه تماسك.",
+   "rel": "consistency, logic",
+   "ant": "incoherence"
+  },
+  {
+   "w": "inconsistency",
+   "ipa": "/ˌɪnkənˈsɪstənsi/",
+   "pron": "إينكونسيستِنسي",
+   "pos": "n.",
+   "ar": "تناقض عدم ثبات",
+   "ex": "The inconsistency in his answers was clear.",
+   "ex_ar": "عدم الثبات في إجاباته كان واضح.",
+   "use": "تغيير بين مرة ومرة.",
+   "ex2": "She spotted the inconsistency.",
+   "ex2_ar": "لاحظت التناقض.",
+   "rel": "discrepancy",
+   "ant": "consistency"
+  },
+  {
+   "w": "contradiction",
+   "ipa": "/ˌkɒntrəˈdɪkʃn/",
+   "pron": "كونتراديكشَن",
+   "pos": "n.",
+   "ar": "تناقض",
+   "ex": "There is a contradiction in his story.",
+   "ex_ar": "فيه تناقض في حكايته.",
+   "use": "حاجتين ميعرفوش يصحوا مع بعض.",
+   "ex2": "He lives in contradiction.",
+   "ex2_ar": "عايش في تناقض.",
+   "rel": "conflict, opposition",
+   "ant": "agreement"
+  },
+  {
+   "w": "misconception",
+   "ipa": "/ˌmɪskənˈsepʃn/",
+   "pron": "ميسكونسيبشَن",
+   "pos": "n.",
+   "ar": "مفهوم خاطئ",
+   "ex": "It is a common misconception.",
+   "ex_ar": "ده مفهوم خاطئ منتشر.",
+   "use": "فكرة غلط عند ناس كتير.",
+   "ex2": "The book corrects the misconception.",
+   "ex2_ar": "الكتاب بيصحح المفهوم الغلط.",
+   "rel": "misunderstanding, fallacy"
+  }
+ ],
+ "grammar": {
+  "title": "advise و allow و permit و forbid: advise doing و advise me to do",
+  "ar": "advise, allow, permit, forbid معناها ينصح/يسمح/يمنع. لو مفيش مفعول بعدها نستخدم -ing: They allow parking here (بيسمحوا بالركن هنا). لو فيه مفعول نستخدم to-infinitive: They allow me to park here (بيسمحولي أركن هنا). في المبني للمجهول: Smoking is forbidden (التدخين ممنوع) و You are forbidden to smoke (ممنوع تدخن).",
+  "examples": [
+   [
+    "They allow parking here.",
+    "بيسمحوا بالركن هنا."
+   ],
+   [
+    "They allow me to park here.",
+    "بيسمحولي أركن هنا."
+   ],
+   [
+    "I advise waiting until morning.",
+    "أنصح بالاستنى للصبح."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is his theory really credible?",
+   "ar": "نظريته معقولة فعلا؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it rests on a false assumption.",
+   "ar": "لأ، مبنية على افتراض غلط."
+  },
+  {
+   "spk": "A",
+   "text": "I advise checking the sources first.",
+   "ar": "أنصح بمراجعة المصادر الأول."
+  },
+  {
+   "spk": "B",
+   "text": "They advise waiting for the evidence.",
+   "ar": "بينصحوا بالاستنى للدليل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "They allow ___ here.",
+   "options": [
+    "parking",
+    "to park",
+    "park",
+    "parked"
+   ],
+   "answer": 0,
+   "why": "مفيش مفعول: allow + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They allow me ___ here.",
+   "options": [
+    "to park",
+    "parking",
+    "park",
+    "parked"
+   ],
+   "answer": 0,
+   "why": "فيه مفعول: allow + مفعول + to-infinitive."
+  },
+  {
+   "type": "mcq",
+   "q": "Smoking is ___ in hospitals.",
+   "options": [
+    "forbidden",
+    "forbid",
+    "forbidding",
+    "forbade"
+   ],
+   "answer": 0,
+   "why": "مبني للمجهول: is forbidden."
+  },
+  {
+   "type": "mcq",
+   "q": "A belief without evidence is an ___.",
+   "options": [
+    "assumption",
+    "accuracy",
+    "coherence",
+    "clarity"
+   ],
+   "answer": 0,
+   "why": "assumption = افتراض."
+  },
+  {
+   "type": "mcq",
+   "q": "The ability to be believed is ___.",
+   "options": [
+    "credibility",
+    "intricacy",
+    "veracity",
+    "vagueness"
+   ],
+   "answer": 0,
+   "why": "credibility = مصداقية."
+  },
+  {
+   "type": "mcq",
+   "q": "Two things that cannot both be true show a ___.",
+   "options": [
+    "contradiction",
+    "equivalence",
+    "distortion",
+    "rationale"
+   ],
+   "answer": 0,
+   "why": "contradiction = تناقض."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"certainty\" mean?",
+   "options": [
+    "وضوح",
+    "يقين",
+    "غموض",
+    "كذب زيف"
+   ],
+   "answer": 1,
+   "why": "certainty = يقين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"credibility\" mean?",
+   "options": [
+    "معقولية",
+    "اختلاق تلفيق",
+    "تشويه",
+    "مصداقية"
+   ],
+   "answer": 3,
+   "why": "credibility = مصداقية"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ proved wrong.",
+   "answers": [
+    "assumption"
+   ],
+   "why": "الكلمة المناسبة هنا: assumption (افتراض)"
+  },
+  {
+   "type": "fill",
+   "q": "The scandal damaged her ___.",
+   "answers": [
+    "credibility"
+   ],
+   "why": "الكلمة المناسبة هنا: credibility (مصداقية)"
+  },
+  {
+   "type": "fill",
+   "q": "There is a ___ in his story.",
+   "answers": [
+    "contradiction"
+   ],
+   "why": "الكلمة المناسبة هنا: contradiction (تناقض)"
+  },
+  {
+   "type": "fill",
+   "q": "It is a common ___.",
+   "answers": [
+    "misconception"
+   ],
+   "why": "الكلمة المناسبة هنا: misconception (مفهوم خاطئ)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "parking",
+    "They",
+    "allow",
+    "here."
+   ],
+   "answer": "They allow parking here.",
+   "hint": "بيسمحوا بالركن هنا.",
+   "why": "الجملة الصح: They allow parking here."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بيسمحولي أركن هنا.",
+   "answers": [
+    "They allow me to park here."
+   ],
+   "why": "الجملة: They allow me to park here."
+  },
+  {
+   "type": "order",
+   "words": [
+    "No,",
+    "assumption.",
+    "it",
+    "false",
+    "on",
+    "a",
+    "rests"
+   ],
+   "answer": "No, it rests on a false assumption.",
+   "hint": "لأ، مبنية على افتراض غلط.",
+   "why": "الجملة الصح: No, it rests on a false assumption."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أنصح بمراجعة المصادر الأول.",
+   "answers": [
+    "I advise checking the sources first."
+   ],
+   "why": "الجملة: I advise checking the sources first."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"scepticism\" mean?",
+   "options": [
+    "تشويه",
+    "تأكيد ادعاء",
+    "غموض",
+    "تشكك شك"
+   ],
+   "answer": 3,
+   "why": "scepticism = تشكك شك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"clarity\" mean?",
+   "options": [
+    "تماسك منطقي",
+    "تشويه",
+    "تأكيد ادعاء",
+    "وضوح"
+   ],
+   "answer": 3,
+   "why": "clarity = وضوح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"plausibility\" mean?",
+   "options": [
+    "تشكك شك",
+    "تناقض عدم ثبات",
+    "معقولية",
+    "مبالغة"
+   ],
+   "answer": 2,
+   "why": "plausibility = معقولية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"coherence\" mean?",
+   "options": [
+    "تماسك منطقي",
+    "كذب زيف",
+    "مبرر منطقي",
+    "مفهوم خاطئ"
+   ],
+   "answer": 0,
+   "why": "coherence = تماسك منطقي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"contradiction\" mean?",
+   "options": [
+    "تشكك شك",
+    "مصداقية",
+    "تناقض",
+    "وضوح"
+   ],
+   "answer": 2,
+   "why": "contradiction = تناقض"
+  }
+ ]
+}
