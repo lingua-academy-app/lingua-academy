@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u25-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 25,
+ "unit_title": "Family, marriage and growing up",
+ "order": 3,
+ "title": "Relatives and family life: the Hassans are / family is or are",
+ "goal": "Talk about relatives and family life, and use the + surname plural and family as singular or plural.",
+ "explain_ar": "الدرس ده عن الأقارب والعيلة: nephew, niece, twin, triplets, stepmother, stepfather, stepson, stepdaughter, half-brother, half-sister, godfather, godmother, great-grandfather, guardian, next of kin, family tree, maiden name, namesake, kin, kinship. وفي القواعد: the + لقب جمع و family مفرد أو جمع.",
+ "vocab": [
+  {
+   "w": "nephew",
+   "ipa": "/ˈnefjuː/",
+   "pron": "نيفيو",
+   "pos": "n.",
+   "ar": "ابن الأخ/الأخت",
+   "ex": "My nephew started school.",
+   "ex_ar": "ابن أخويا بدأ مدرسة.",
+   "use": "ابن أخوك أو أختك؛ البنت niece.",
+   "ex2": "She bought a gift for her nephew.",
+   "ex2_ar": "اشترت هدية لابن أخوها.",
+   "rel": "niece (عكس), cousin, relative"
+  },
+  {
+   "w": "niece",
+   "ipa": "/niːs/",
+   "pron": "نيس",
+   "pos": "n.",
+   "ar": "بنت الأخ/الأخت",
+   "ex": "His niece loves drawing.",
+   "ex_ar": "بنت أخوه بتحب الرسم.",
+   "use": "بنت أخوك أو أختك.",
+   "ex2": "My niece is learning piano.",
+   "ex2_ar": "بنت أختي بتتعلم بيانو.",
+   "rel": "nephew (عكس), cousin, relative"
+  },
+  {
+   "w": "twin",
+   "ipa": "/twɪn/",
+   "pron": "توين",
+   "pos": "n./adj.",
+   "ar": "توأم",
+   "ex": "The twins look identical.",
+   "ex_ar": "التوأم شبه بعض بالظبط.",
+   "use": "واحد من اتنين اتولدوا مع بعض؛ identical/fraternal twins.",
+   "ex2": "She has a twin sister.",
+   "ex2_ar": "عندها أخت توأم.",
+   "rel": "double, pair, sibling"
+  },
+  {
+   "w": "triplets",
+   "ipa": "/ˈtrɪplɪts/",
+   "pron": "تريبلِتس",
+   "pos": "n.",
+   "ar": "توأم تلاتة",
+   "ex": "She gave birth to triplets.",
+   "ex_ar": "ولدت توأم تلاتة.",
+   "use": "تلات أطفال اتولدوا في نفس البطن.",
+   "ex2": "Raising triplets is hard work.",
+   "ex2_ar": "تربية توأم تلاتة شغلانة صعبة.",
+   "rel": "three babies, twins, siblings"
+  },
+  {
+   "w": "stepmother",
+   "ipa": "/ˈstepmʌðə/",
+   "pron": "ستيب-ماذَر",
+   "pos": "n.",
+   "ar": "مرات الأب",
+   "ex": "His stepmother raised him kindly.",
+   "ex_ar": "مرات أبوه ربته بحنية.",
+   "use": "مرات الأب التانية مش الأم الحقيقية.",
+   "ex2": "The stepmother in the story was evil.",
+   "ex2_ar": "مرات الأب في الحكاية كانت شريرة.",
+   "rel": "stepparent, stepmother"
+  },
+  {
+   "w": "stepfather",
+   "ipa": "/ˈstepfɑːðə/",
+   "pron": "ستيب-فاذَر",
+   "pos": "n.",
+   "ar": "جوز الأم",
+   "ex": "Her stepfather taught her to drive.",
+   "ex_ar": "جوز أمها علمها السواقة.",
+   "use": "جوز الأم التاني مش الأب الحقيقي.",
+   "ex2": "He respects his stepfather.",
+   "ex2_ar": "بيحترم جوز أمه.",
+   "rel": "stepparent, stepfather"
+  },
+  {
+   "w": "stepson",
+   "ipa": "/ˈstepsʌn/",
+   "pron": "ستيب-سان",
+   "pos": "n.",
+   "ar": "ابن الزوج/الزوجة",
+   "ex": "His stepson calls him dad.",
+   "ex_ar": "ابن مراته بيناديه بابا.",
+   "use": "ابن جوزك أو مراتك من جوازة تانية.",
+   "ex2": "She loves her stepson like her own.",
+   "ex2_ar": "بتحب ابن جوزها زي ابنها.",
+   "rel": "stepchild, son"
+  },
+  {
+   "w": "stepdaughter",
+   "ipa": "/ˈstepdɔːtə/",
+   "pron": "ستيب-دوتَر",
+   "pos": "n.",
+   "ar": "بنت الزوج/الزوجة",
+   "ex": "The stepdaughter joined the family.",
+   "ex_ar": "بنت جوزها دخلت العيلة.",
+   "use": "بنت جوزك أو مراتك من جوازة تانية.",
+   "ex2": "Her stepdaughter visits on weekends.",
+   "ex2_ar": "بنت جوزها بتيجي في الأجازات.",
+   "rel": "stepchild, daughter"
+  },
+  {
+   "w": "half-brother",
+   "ipa": "/ˈhɑːf ˌbrʌðə/",
+   "pron": "هالف-براذَر",
+   "pos": "n.",
+   "ar": "أخ من أب أو أم فقط",
+   "ex": "His half-brother lives abroad.",
+   "ex_ar": "أخوه غير الشقيق عايش بره.",
+   "use": "أخ بيشاركك أب أو أم بس مش الاتنين.",
+   "ex2": "They are half-brothers.",
+   "ex2_ar": "هم أخوات غير أشقاء.",
+   "rel": "brother, sibling, relative"
+  },
+  {
+   "w": "half-sister",
+   "ipa": "/ˈhɑːf ˌsɪstə/",
+   "pron": "هالف-سيستَر",
+   "pos": "n.",
+   "ar": "أخت من أب أو أم فقط",
+   "ex": "My half-sister is ten years younger.",
+   "ex_ar": "أختي غير الشقيقة أصغر مني بعشر سنين.",
+   "use": "أخت بتشاركك أب أو أم بس.",
+   "ex2": "She met her half-sister last year.",
+   "ex2_ar": "اتقابلت مع أختها غير الشقيقة السنة اللي فاتت.",
+   "rel": "sister, sibling, relative"
+  },
+  {
+   "w": "godfather",
+   "ipa": "/ˈɡɒdfɑːðə/",
+   "pron": "جود-فاذَر",
+   "pos": "n.",
+   "ar": "عراب (أب روحي)",
+   "ex": "His godfather gave him a gold coin.",
+   "ex_ar": "عرابه داله عملة دهب.",
+   "use": "الشاهد الروحي على تعميد الطفل؛ والبنت godmother.",
+   "ex2": "She asked her uncle to be godfather.",
+   "ex2_ar": "طلبت من عمها يبقى العراب.",
+   "rel": "sponsor, guardian, godparent"
+  },
+  {
+   "w": "godmother",
+   "ipa": "/ˈɡɒdmʌðə/",
+   "pron": "جود-ماذَر",
+   "pos": "n.",
+   "ar": "عرابة (أم روحية)",
+   "ex": "The fairy godmother granted her wish.",
+   "ex_ar": "العرابة الطيبة حققت أمنيتها.",
+   "use": "الشاهدة الروحية على تعميد الطفلة.",
+   "ex2": "Her godmother sends gifts every year.",
+   "ex2_ar": "عرابتها بتبعتلها هدايا كل سنة.",
+   "rel": "sponsor, guardian, godparent"
+  },
+  {
+   "w": "great-grandfather",
+   "ipa": "/ˌɡreɪt ˈɡrænfɑːðə/",
+   "pron": "جريت-جراندفاذَر",
+   "pos": "n.",
+   "ar": "أب الجد (جد الأب/الأم)",
+   "ex": "My great-grandfather came from Upper Egypt.",
+   "ex_ar": "جد جدي جاي من الصعيد.",
+   "use": "أبو جدك؛ والست great-grandmother.",
+   "ex2": "The photo shows his great-grandfather.",
+   "ex2_ar": "الصورة فيها جد جده.",
+   "rel": "ancestor, forefather, grandfather"
+  },
+  {
+   "w": "guardian",
+   "ipa": "/ˈɡɑːdiən/",
+   "pron": "جارديان",
+   "pos": "n.",
+   "ar": "وصي قانوني",
+   "ex": "Her aunt became her legal guardian.",
+   "ex_ar": "خالتها بقت وصيتها القانونية.",
+   "use": "شخص مسؤول قانوناً عن طفل يتيم؛ وكمان حارس.",
+   "ex2": "The court appointed a guardian.",
+   "ex2_ar": "المحكمة عينت وصي.",
+   "rel": "protector, custodian, keeper"
+  },
+  {
+   "w": "next of kin",
+   "ipa": "/ˌnekst əv ˈkɪn/",
+   "pron": "نيكست أوف كين",
+   "pos": "n.",
+   "ar": "أقرب الأقارب",
+   "ex": "The hospital contacted her next of kin.",
+   "ex_ar": "المستشفى كلمت أقرب أقاربها.",
+   "use": "أقرب قريب ليك قانوناً؛ بيتسأل في الطوارئ.",
+   "ex2": "Write your next of kin on the form.",
+   "ex2_ar": "اكتب أقرب أقاربك في الاستمارة.",
+   "rel": "closest relative, family, kin"
+  },
+  {
+   "w": "family tree",
+   "ipa": "/ˈfæməli triː/",
+   "pron": "فامِلي تري",
+   "pos": "n.",
+   "ar": "شجرة العيلة",
+   "ex": "She drew her family tree.",
+   "ex_ar": "رسمت شجرة عيلتها.",
+   "use": "رسم بيوضح الأجداد والأقارب عبر الأجيال.",
+   "ex2": "Our family tree goes back centuries.",
+   "ex2_ar": "شجرة عيلتنا بترجع قرون.",
+   "rel": "genealogy, lineage, ancestry"
+  },
+  {
+   "w": "maiden name",
+   "ipa": "/ˈmeɪdn neɪm/",
+   "pron": "ميدِن نيم",
+   "pos": "n.",
+   "ar": "اسم البنت قبل الجواز",
+   "ex": "Her maiden name was Hassan.",
+   "ex_ar": "اسمها قبل الجواز كان حسن.",
+   "use": "لقب الست قبل ما تتجوز وتاخد لقب جوزها.",
+   "ex2": "She kept her maiden name.",
+   "ex2_ar": "احتفظت باسمها قبل الجواز.",
+   "rel": "birth name, family name, surname"
+  },
+  {
+   "w": "namesake",
+   "ipa": "/ˈneɪmseɪk/",
+   "pron": "نيم-سيك",
+   "pos": "n.",
+   "ar": "اللي بيحمل نفس الاسم",
+   "ex": "He is named after his namesake grandfather.",
+   "ex_ar": "اتسمى على اسم جده اللي بيحمل نفس اسمه.",
+   "use": "شخص أو حاجة بيحملوا نفس الاسم.",
+   "ex2": "The cafe's namesake is a famous singer.",
+   "ex2_ar": "اللي الكافيه اتسمى على اسمه مغني مشهور.",
+   "rel": "same name, eponym"
+  },
+  {
+   "w": "kin",
+   "ipa": "/kɪn/",
+   "pron": "كين",
+   "pos": "n.",
+   "ar": "أقارب (كلمة رسمية)",
+   "ex": "All his kin attended the funeral.",
+   "ex_ar": "كل أقاربه حضروا الجنازة.",
+   "use": "الأهل والأقارب؛ next of kin = أقرب قريب.",
+   "ex2": "She has no kin in this country.",
+   "ex2_ar": "مالهاش أقارب في البلد دي.",
+   "rel": "relatives, family, kinsfolk"
+  },
+  {
+   "w": "kinship",
+   "ipa": "/ˈkɪnʃɪp/",
+   "pron": "كين-شِب",
+   "pos": "n.",
+   "ar": "صلة القرابة",
+   "ex": "Kinship matters in the village.",
+   "ex_ar": "صلة القرابة مهمة في القرية.",
+   "use": "علاقة القرابة بين الناس؛ ومجازياً شعور انتماء: a sense of kinship.",
+   "ex2": "He felt a kinship with the strangers.",
+   "ex2_ar": "حس بانتماء للغرباء دول.",
+   "rel": "relationship, ties, bond"
+  }
+ ],
+ "grammar": {
+  "title": "the + surname plural and family: singular or plural",
+  "ar": "The + لقب العيلة في الجمع = عيلة كذا كلها: The Hassans are coming = عيلة حسن جايين (فعل جمع دايماً). أما كلمة family كاسم جمع: ممكن مفرد لو بنتكلم عنها كوحدة: My family is big، أو جمع لو بنتكلم عن الأفراد: My family are all doctors. بريطانياً الاتنين صح، أمريكياً المفرد أشهر.",
+  "examples": [
+   [
+    "The Hassans are coming to dinner.",
+    "عيلة حسن جايين على العشا."
+   ],
+   [
+    "My family is very big.",
+    "عيلتي كبيرة جداً."
+   ],
+   [
+    "My family are all doctors.",
+    "أفراد عيلتي كلهم دكاترة."
+   ],
+   [
+    "The Smiths live next door.",
+    "عيلة سميث ساكنة جنبنا."
+   ]
+  ],
+  "note": "The + لقب جمع فعله دايماً جمع. family/team/government مفرد أو جمع حسب المعنى: وحدة ولا أفراد."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Who is coming to the reunion?",
+   "ar": "مين جاي للم الشمل؟"
+  },
+  {
+   "spk": "B",
+   "text": "The Hassans are all coming.",
+   "ar": "عيلة حسن كلها جاية."
+  },
+  {
+   "spk": "A",
+   "text": "Is your family big?",
+   "ar": "عيلتك كبيرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "My family is huge.",
+   "ar": "عيلتي ضخمة."
+  },
+  {
+   "spk": "A",
+   "text": "What do they do?",
+   "ar": "بيشتغلوا إيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "My family are all doctors.",
+   "ar": "أفراد عيلتي كلهم دكاترة."
+  },
+  {
+   "spk": "A",
+   "text": "Who lives next door?",
+   "ar": "مين ساكن جنبكم؟"
+  },
+  {
+   "spk": "B",
+   "text": "The Smiths live next door.",
+   "ar": "عيلة سميث ساكنة جنبنا."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The Hassans ___ coming to dinner.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": 0,
+   "why": "The + لقب جمع فعله جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "'My family are all doctors' treats family as ___.",
+   "options": [
+    "individuals",
+    "one unit",
+    "a place",
+    "an object"
+   ],
+   "answer": 0,
+   "why": "جمع لما نقصد الأفراد."
+  },
+  {
+   "type": "mcq",
+   "q": "Your father's second wife is your ___.",
+   "options": [
+    "stepmother",
+    "godmother",
+    "half-sister",
+    "guardian"
+   ],
+   "answer": 0,
+   "why": "stepmother = مرات الأب."
+  },
+  {
+   "type": "mcq",
+   "q": "A brother who shares only one parent with you is a ___.",
+   "options": [
+    "half-brother",
+    "stepbrother",
+    "godfather",
+    "cousin"
+   ],
+   "answer": 0,
+   "why": "half-brother = أخ من أب أو أم فقط."
+  },
+  {
+   "type": "mcq",
+   "q": "A woman's family name before marriage is her ___.",
+   "options": [
+    "maiden name",
+    "namesake",
+    "kinship",
+    "family tree"
+   ],
+   "answer": 0,
+   "why": "maiden name = اسمها قبل الجواز."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"twin\" mean?",
+   "options": [
+    "جوز الأم",
+    "توأم",
+    "مرات الأب",
+    "توأم تلاتة"
+   ],
+   "answer": 1,
+   "why": "twin = توأم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"half-sister\" mean?",
+   "options": [
+    "عراب (أب روحي)",
+    "عرابة (أم روحية)",
+    "أب الجد (جد الأب/الأم)",
+    "أخت من أب أو أم فقط"
+   ],
+   "answer": 3,
+   "why": "half-sister = أخت من أب أو أم فقط"
+  },
+  {
+   "type": "fill",
+   "q": "My ___ started school.",
+   "answers": [
+    "nephew"
+   ],
+   "why": "الكلمة المناسبة هنا: nephew (ابن الأخ/الأخت)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ raised him kindly.",
+   "answers": [
+    "stepmother"
+   ],
+   "why": "الكلمة المناسبة هنا: stepmother (مرات الأب)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ gave him a gold coin.",
+   "answers": [
+    "godfather"
+   ],
+   "why": "الكلمة المناسبة هنا: godfather (عراب (أب روحي))"
+  },
+  {
+   "type": "fill",
+   "q": "Her ___ was Hassan.",
+   "answers": [
+    "maiden name"
+   ],
+   "why": "الكلمة المناسبة هنا: maiden name (اسم البنت قبل الجواز)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"twin\" mean?",
+   "options": [
+    "وصي قانوني",
+    "جوز الأم",
+    "توأم",
+    "أخت من أب أو أم فقط"
+   ],
+   "answer": 2,
+   "why": "twin = توأم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stepson\" mean?",
+   "options": [
+    "ابن الزوج/الزوجة",
+    "أخت من أب أو أم فقط",
+    "وصي قانوني",
+    "اللي بيحمل نفس الاسم"
+   ],
+   "answer": 0,
+   "why": "stepson = ابن الزوج/الزوجة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"great-grandfather\" mean?",
+   "options": [
+    "أب الجد (جد الأب/الأم)",
+    "صلة القرابة",
+    "شجرة العيلة",
+    "توأم تلاتة"
+   ],
+   "answer": 0,
+   "why": "great-grandfather = أب الجد (جد الأب/الأم)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"next of kin\" mean?",
+   "options": [
+    "اللي بيحمل نفس الاسم",
+    "جوز الأم",
+    "بنت الأخ/الأخت",
+    "أقرب الأقارب"
+   ],
+   "answer": 3,
+   "why": "next of kin = أقرب الأقارب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"kinship\" mean?",
+   "options": [
+    "توأم",
+    "صلة القرابة",
+    "ابن الزوج/الزوجة",
+    "عراب (أب روحي)"
+   ],
+   "answer": 1,
+   "why": "kinship = صلة القرابة"
+  }
+ ]
+}
