@@ -1,0 +1,540 @@
+{
+ "id": "en-c1-u32-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 32,
+ "unit_title": "Tools, DIY and materials",
+ "order": 1,
+ "title": "Hand tools: cleft sentences",
+ "goal": "Name hand tools, and use cleft sentences for emphasis.",
+ "explain_ar": "الدرس ده عن العدة اليدوية: spanner, wrench, pliers, chisel, blade, toolbox, stepladder, screw, hook, nut, washer, clamp, mallet, hatchet, crowbar, rasp, awl, workbench, tack, dowel. وفي القواعد: جمل التقسيم It was ... that و What ... is.",
+ "vocab": [
+  {
+   "w": "spanner",
+   "ipa": "/ˈspænə/",
+   "pron": "سبانر",
+   "pos": "n.",
+   "ar": "مفتاح إنجليزي",
+   "ex": "Tighten the nut with a spanner.",
+   "ex_ar": "صاحي الصامولة بالمفتاح الإنجليزي.",
+   "use": "مفتاح بفتحة ثابتة للصواميل (بريطاني) = wrench (أمريكي).",
+   "ex2": "He threw a spanner in the works.",
+   "ex2_ar": "عطّل الخطة كلها.",
+   "rel": "wrench, nut"
+  },
+  {
+   "w": "wrench",
+   "ipa": "/rentʃ/",
+   "pron": "رينتش",
+   "pos": "n.",
+   "ar": "مفتاح (أمريكي)",
+   "ex": "Grab the adjustable wrench.",
+   "ex_ar": "هات المفتاح القابل للتعديل.",
+   "use": "مفتاح الصواميل (أمريكي)؛ وكفعل: يلوي بقوة.",
+   "ex2": "She wrenched the bolt loose.",
+   "ex2_ar": "لوّت البولت وفكته.",
+   "rel": "spanner, twist"
+  },
+  {
+   "w": "pliers",
+   "ipa": "/ˈplaɪəz/",
+   "pron": "بلايرز",
+   "pos": "n.",
+   "ar": "بنسة / كماشة",
+   "ex": "Pull the nail out with pliers.",
+   "ex_ar": "اقلع المسمار بالبنسة.",
+   "use": "أداة بفكين للمسك والقص (a pair of pliers).",
+   "ex2": "The pliers gripped the wire.",
+   "ex2_ar": "البنسة ماسكة السلك.",
+   "rel": "pincers, grip"
+  },
+  {
+   "w": "chisel",
+   "ipa": "/ˈtʃɪzl/",
+   "pron": "تشيزل",
+   "pos": "n.",
+   "ar": "إزميل",
+   "ex": "He cut the joint with a chisel.",
+   "ex_ar": "قطع الوصلة بالإزميل.",
+   "use": "أداة حادة بتراس مسطح للنحت في الخشب والحجر.",
+   "ex2": "The chisel slipped and nicked him.",
+   "ex2_ar": "الإزميل زحلق وخبطه.",
+   "rel": "blade, carve"
+  },
+  {
+   "w": "blade",
+   "ipa": "/bleɪd/",
+   "pron": "بليد",
+   "pos": "n.",
+   "ar": "شفرة / نصل",
+   "ex": "The saw blade is dull.",
+   "ex_ar": "شفرة المنشار باهتة.",
+   "use": "الجزء الحاد القاطع في أي أداة.",
+   "ex2": "Replace the blade carefully.",
+   "ex2_ar": "غيّر الشفرة بحذر.",
+   "rel": "edge, knife"
+  },
+  {
+   "w": "toolbox",
+   "ipa": "/ˈtuːlbɒks/",
+   "pron": "تول بوكس",
+   "pos": "n.",
+   "ar": "شنطة عدد",
+   "ex": "The toolbox was under the stairs.",
+   "ex_ar": "شنطة العدد تحت السلم.",
+   "use": "صندوق معدني لحمل العدد.",
+   "ex2": "He opened his toolbox.",
+   "ex2_ar": "فتح شنطة عدته.",
+   "rel": "tool, kit"
+  },
+  {
+   "w": "stepladder",
+   "ipa": "/ˈsteplædə/",
+   "pron": "ستيب لادر",
+   "pos": "n.",
+   "ar": "سلم صغير بدرجات",
+   "ex": "She climbed the stepladder.",
+   "ex_ar": "طلعت على السلم الصغير.",
+   "use": "سلم قصير بيقف لوحده من غير سند.",
+   "ex2": "The stepladder wobbled.",
+   "ex2_ar": "السلم الصغير بيهتز.",
+   "rel": "ladder, steps"
+  },
+  {
+   "w": "screw",
+   "ipa": "/skruː/",
+   "pron": "سكرو",
+   "pos": "n.",
+   "ar": "برغي",
+   "ex": "Drive the screw in straight.",
+   "ex_ar": "ادق البرغي مستقيم.",
+   "use": "مسمار ملولب بيتربط بالمفك.",
+   "ex2": "A loose screw rattled.",
+   "ex2_ar": "برغي بايظ بيخبط.",
+   "rel": "screwdriver, bolt"
+  },
+  {
+   "w": "hook",
+   "ipa": "/hʊk/",
+   "pron": "هوك",
+   "pos": "n.",
+   "ar": "خطاف / علاقة",
+   "ex": "Hang your coat on the hook.",
+   "ex_ar": "علّق بالطوك على الخطاف.",
+   "use": "قطعة معقوفة للتعليق.",
+   "ex2": "The hook pulled out of the wall.",
+   "ex2_ar": "الخطاف اتقلع من الحيطة.",
+   "rel": "peg, hanger"
+  },
+  {
+   "w": "nut",
+   "ipa": "/nʌt/",
+   "pron": "نات",
+   "pos": "n.",
+   "ar": "صامولة",
+   "ex": "The nut was rusted shut.",
+   "ex_ar": "الصامولة صديت واتقفلت.",
+   "use": "القطعة السداسية اللي بتتربط على البولت؛ وكمان بندق.",
+   "ex2": "Loosen the nut first.",
+   "ex2_ar": "رخّي الصامولة الأول.",
+   "rel": "bolt, washer"
+  },
+  {
+   "w": "washer",
+   "ipa": "/ˈwɒʃə/",
+   "pron": "واشر",
+   "pos": "n.",
+   "ar": "وردة (حلقة معدنية)",
+   "ex": "Add a washer under the nut.",
+   "ex_ar": "حط وردة تحت الصامولة.",
+   "use": "حلقة مسطحة بتوزع الضغط تحت الصامولة.",
+   "ex2": "The tap needs a new washer.",
+   "ex2_ar": "الحنفية محتاجة وردة جديدة.",
+   "rel": "nut, bolt"
+  },
+  {
+   "w": "clamp",
+   "ipa": "/klæmp/",
+   "pron": "كلامب",
+   "pos": "n.",
+   "ar": "ملزمة / كلابس",
+   "ex": "Hold the wood with a clamp.",
+   "ex_ar": "ثبت الخشب بالملزمة.",
+   "use": "أداة بتدوس وتثبت القطع أثناء الشغل.",
+   "ex2": "The clamp held the joint tight.",
+   "ex2_ar": "الملزمة ماسكة الوصلة بإحكام.",
+   "rel": "vice, grip"
+  },
+  {
+   "w": "mallet",
+   "ipa": "/ˈmælɪt/",
+   "pron": "ماليت",
+   "pos": "n.",
+   "ar": "مطرقة خشبية / مطرقة مطاط",
+   "ex": "Tap the chisel with a mallet.",
+   "ex_ar": "ادق الإزميل بالمطرقة الخشبية.",
+   "use": "مطرقة خشب أو مطاط مش معدن عشان متبوظش السطح.",
+   "ex2": "The mallet struck softly.",
+   "ex2_ar": "المطرقة الخشبية بتدق برفق.",
+   "rel": "hammer, chisel"
+  },
+  {
+   "w": "hatchet",
+   "ipa": "/ˈhætʃɪt/",
+   "pron": "هاتشيت",
+   "pos": "n.",
+   "ar": "بلطة صغيرة",
+   "ex": "He split kindling with a hatchet.",
+   "ex_ar": "شق الحطب بالبلطة الصغيرة.",
+   "use": "فأس صغيرة بإيد واحدة.",
+   "ex2": "The hatchet was razor sharp.",
+   "ex2_ar": "البلطة حادة زي موس.",
+   "rel": "axe, blade"
+  },
+  {
+   "w": "crowbar",
+   "ipa": "/ˈkrəʊbɑː/",
+   "pron": "كروبار",
+   "pos": "n.",
+   "ar": "عتلة / جروبار",
+   "ex": "Prise the door open with a crowbar.",
+   "ex_ar": "افتح الباب بالعتلة.",
+   "use": "قضيب حديد معقوف للفك والرفع.",
+   "ex2": "The crowbar lifted the flagstone.",
+   "ex2_ar": "العتلة رفعت البلاطة.",
+   "rel": "lever, bar"
+  },
+  {
+   "w": "rasp",
+   "ipa": "/rɑːsp/",
+   "pron": "راسب",
+   "pos": "n.",
+   "ar": "مبرد خشب خشن",
+   "ex": "Smooth the edge with a rasp.",
+   "ex_ar": "نعّم الحرف بالمبرد.",
+   "use": "مبرد خشن للخشب.",
+   "ex2": "The rasp bit into the wood.",
+   "ex2_ar": "المبرد بياكل في الخشب.",
+   "rel": "file, sandpaper"
+  },
+  {
+   "w": "awl",
+   "ipa": "/ɔːl/",
+   "pron": "أول",
+   "pos": "n.",
+   "ar": "مخراز",
+   "ex": "Make a hole with an awl first.",
+   "ex_ar": "اعمل ثقب بالمخراز الأول.",
+   "use": "أداة مدببة لثقوب البداية في الخشب والجلد.",
+   "ex2": "The awl pierced the leather.",
+   "ex2_ar": "المخراز خرم الجلد.",
+   "rel": "punch, drill"
+  },
+  {
+   "w": "workbench",
+   "ipa": "/ˈwɜːkbentʃ/",
+   "pron": "ويرك بنش",
+   "pos": "n.",
+   "ar": "طاولة شغل / بنش",
+   "ex": "Clamp it to the workbench.",
+   "ex_ar": "ثبته على طاولة الشغل.",
+   "use": "الطاولة القوية اللي بيتعمل عليها الشغل اليدوي.",
+   "ex2": "The workbench was covered in shavings.",
+   "ex2_ar": "طاولة الشغل مغطاية نشارة.",
+   "rel": "workshop, vice"
+  },
+  {
+   "w": "tack",
+   "ipa": "/tæk/",
+   "pron": "تاك",
+   "pos": "n.",
+   "ar": "دبوس صغير / مسمار قصير",
+   "ex": "Fix the carpet with tacks.",
+   "ex_ar": "ثبت السجادة بدبابيس صغيرة.",
+   "use": "مسمار صغير راسه عريضة.",
+   "ex2": "A tack stuck in his thumb.",
+   "ex2_ar": "دبوس دخل في إبهامه.",
+   "rel": "nail, pin"
+  },
+  {
+   "w": "dowel",
+   "ipa": "/ˈdaʊəl/",
+   "pron": "داوِل",
+   "pos": "n.",
+   "ar": "عود تثبيت خشبي",
+   "ex": "Join the boards with dowels.",
+   "ex_ar": "وصّل الألواح بأعواد التثبيت.",
+   "use": "عود خشبي أسطواني بيدخل في ثقبين ويوصل قطعتين.",
+   "ex2": "The dowel glued the joint.",
+   "ex2_ar": "عود التثبيت لزق الوصلة.",
+   "rel": "peg, joint"
+  }
+ ],
+ "grammar": {
+  "title": "cleft sentences",
+  "ar": "جملة التقسيم بتركز على جزء معين: It + be + المهم + that/who: It was the washer that stopped the leak. (اللي وقف التسريب هو الوردة). أو What + جملة + be: What I need is a bigger spanner. (اللي محتاجه مفتاح أكبر). بنستخدمها عشان نركز على حاجة واحدة.",
+  "examples": [
+   [
+    "It was the washer that stopped the leak.",
+    "اللي وقف التسريب هو الوردة."
+   ],
+   [
+    "What I need is a bigger spanner.",
+    "اللي محتاجه مفتاح أكبر."
+   ],
+   [
+    "It was Omar who fixed the tap.",
+    "اللي صلح الحنفية هو عمر."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The tap still drips.",
+   "ar": "الحنفية لسه بتنقط."
+  },
+  {
+   "spk": "B",
+   "text": "It was the washer that caused it.",
+   "ar": "اللي عملها هو الوردة."
+  },
+  {
+   "spk": "A",
+   "text": "What do you need now?",
+   "ar": "محتاج إيه دلوقتي؟"
+  },
+  {
+   "spk": "B",
+   "text": "What I need is a bigger spanner.",
+   "ar": "اللي محتاجه مفتاح أكبر."
+  },
+  {
+   "spk": "A",
+   "text": "Who fixed the door?",
+   "ar": "مين صلح الباب؟"
+  },
+  {
+   "spk": "B",
+   "text": "It was Omar who fixed it.",
+   "ar": "اللي صلحه هو عمر."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It was the washer ___ stopped the leak.",
+   "options": [
+    "that",
+    "what",
+    "which it",
+    "who"
+   ],
+   "answer": 0,
+   "why": "It was X that..."
+  },
+  {
+   "type": "mcq",
+   "q": "'What I need is a bigger spanner' emphasises ___.",
+   "options": [
+    "the bigger spanner",
+    "me",
+    "needing",
+    "the size"
+   ],
+   "answer": 0,
+   "why": "what + جملة + be يركز على الحاجة."
+  },
+  {
+   "type": "mcq",
+   "q": "You turn a nut with a ___.",
+   "options": [
+    "spanner",
+    "chisel",
+    "rasp",
+    "awl"
+   ],
+   "answer": 0,
+   "why": "spanner = مفتاح إنجليزي."
+  },
+  {
+   "type": "mcq",
+   "q": "A rubber or wooden hammer is a ___.",
+   "options": [
+    "mallet",
+    "hatchet",
+    "crowbar",
+    "clamp"
+   ],
+   "answer": 0,
+   "why": "mallet = مطرقة خشبية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pliers\" mean?",
+   "options": [
+    "شنطة عدد",
+    "بنسة / كماشة",
+    "شفرة / نصل",
+    "إزميل"
+   ],
+   "answer": 1,
+   "why": "pliers = بنسة / كماشة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"nut\" mean?",
+   "options": [
+    "وردة (حلقة معدنية)",
+    "ملزمة / كلابس",
+    "مطرقة خشبية / مطرقة مطاط",
+    "صامولة"
+   ],
+   "answer": 3,
+   "why": "nut = صامولة"
+  },
+  {
+   "type": "fill",
+   "q": "Tighten the nut with a ___.",
+   "answers": [
+    "spanner"
+   ],
+   "why": "الكلمة المناسبة هنا: spanner (مفتاح إنجليزي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was under the stairs.",
+   "answers": [
+    "toolbox"
+   ],
+   "why": "الكلمة المناسبة هنا: toolbox (شنطة عدد)"
+  },
+  {
+   "type": "fill",
+   "q": "Add a ___ under the nut.",
+   "answers": [
+    "washer"
+   ],
+   "why": "الكلمة المناسبة هنا: washer (وردة (حلقة معدنية))"
+  },
+  {
+   "type": "fill",
+   "q": "Smooth the edge with a ___.",
+   "answers": [
+    "rasp"
+   ],
+   "why": "الكلمة المناسبة هنا: rasp (مبرد خشب خشن)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "that",
+    "was",
+    "stopped",
+    "the",
+    "It",
+    "washer",
+    "leak.",
+    "the"
+   ],
+   "answer": "It was the washer that stopped the leak.",
+   "hint": "اللي وقف التسريب هو الوردة.",
+   "why": "الجملة الصح: It was the washer that stopped the leak."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اللي محتاجه مفتاح أكبر.",
+   "answers": [
+    "What I need is a bigger spanner."
+   ],
+   "why": "الجملة: What I need is a bigger spanner."
+  },
+  {
+   "type": "order",
+   "words": [
+    "was",
+    "It",
+    "that",
+    "caused",
+    "it.",
+    "the",
+    "washer"
+   ],
+   "answer": "It was the washer that caused it.",
+   "hint": "اللي عملها هو الوردة.",
+   "why": "الجملة الصح: It was the washer that caused it."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اللي محتاجه مفتاح أكبر.",
+   "answers": [
+    "What I need is a bigger spanner."
+   ],
+   "why": "الجملة: What I need is a bigger spanner."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"pliers\" mean?",
+   "options": [
+    "بلطة صغيرة",
+    "شنطة عدد",
+    "بنسة / كماشة",
+    "صامولة"
+   ],
+   "answer": 2,
+   "why": "pliers = بنسة / كماشة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stepladder\" mean?",
+   "options": [
+    "سلم صغير بدرجات",
+    "صامولة",
+    "بلطة صغيرة",
+    "طاولة شغل / بنش"
+   ],
+   "answer": 0,
+   "why": "stepladder = سلم صغير بدرجات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mallet\" mean?",
+   "options": [
+    "مطرقة خشبية / مطرقة مطاط",
+    "عود تثبيت خشبي",
+    "مبرد خشب خشن",
+    "إزميل"
+   ],
+   "answer": 0,
+   "why": "mallet = مطرقة خشبية / مطرقة مطاط"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"crowbar\" mean?",
+   "options": [
+    "طاولة شغل / بنش",
+    "شنطة عدد",
+    "مفتاح (أمريكي)",
+    "عتلة / جروبار"
+   ],
+   "answer": 3,
+   "why": "crowbar = عتلة / جروبار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dowel\" mean?",
+   "options": [
+    "بنسة / كماشة",
+    "عود تثبيت خشبي",
+    "سلم صغير بدرجات",
+    "وردة (حلقة معدنية)"
+   ],
+   "answer": 1,
+   "why": "dowel = عود تثبيت خشبي"
+  }
+ ]
+}

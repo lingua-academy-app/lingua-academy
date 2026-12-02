@@ -57472,6 +57472,440 @@
   "rev": 2026120226
  },
  {
+  "id": "en-c1-u32-test",
+  "lang": "en",
+  "level": "C1",
+  "unit": 29,
+  "unit_title": "Tools, DIY and materials",
+  "order": 4,
+  "title": "Unit 29 review test: Tools, DIY and materials",
+  "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+  "explain_ar": "اختبار الوحدة 32: كلمات العدة والصيانة والخامات، وقواعد الوحدة (جمل التقسيم و wish + would و wish + past perfect). لازم تنجح عشان تكمل.",
+  "vocab": [
+   {
+    "w": "screw",
+    "ipa": "/skruː/",
+    "pron": "سكرو",
+    "pos": "n.",
+    "ar": "برغي",
+    "ex": "Drive the screw in straight.",
+    "ex_ar": "ادق البرغي مستقيم.",
+    "use": "مسمار ملولب بيتربط بالمفك.",
+    "ex2": "A loose screw rattled.",
+    "ex2_ar": "برغي بايظ بيخبط.",
+    "rel": "screwdriver, bolt"
+   },
+   {
+    "w": "washer",
+    "ipa": "/ˈwɒʃə/",
+    "pron": "واشر",
+    "pos": "n.",
+    "ar": "وردة (حلقة معدنية)",
+    "ex": "Add a washer under the nut.",
+    "ex_ar": "حط وردة تحت الصامولة.",
+    "use": "حلقة مسطحة بتوزع الضغط تحت الصامولة.",
+    "ex2": "The tap needs a new washer.",
+    "ex2_ar": "الحنفية محتاجة وردة جديدة.",
+    "rel": "nut, bolt"
+   },
+   {
+    "w": "grease",
+    "ipa": "/ɡriːs/",
+    "pron": "جريس",
+    "pos": "n.",
+    "ar": "شحم / جريس",
+    "ex": "Grease the hinges to stop the squeak.",
+    "ex_ar": "شحم المفصلات عشان الصرصرة توقف.",
+    "use": "مادة دهنية سميكة للتزليق؛ وكفعل: يشحم.",
+    "ex2": "His hands were black with grease.",
+    "ex2_ar": "إيديه سودا من الشحم.",
+    "rel": "oil, lubricate"
+   },
+   {
+    "w": "aluminium",
+    "ipa": "/ˌæləˈmɪniəm/",
+    "pron": "ألومينيوم",
+    "pos": "n.",
+    "ar": "ألومنيوم",
+    "ex": "The ladder is aluminium.",
+    "ex_ar": "السلم ألومنيوم.",
+    "use": "معدن خفيف فضي مش بيصدي (بريطاني) = aluminum (أمريكي).",
+    "ex2": "Aluminium foil wrapped the food.",
+    "ex2_ar": "ورق الألومنيوم لف الأكل.",
+    "rel": "steel, light"
+   },
+   {
+    "w": "awl",
+    "ipa": "/ɔːl/",
+    "pron": "أول",
+    "pos": "n.",
+    "ar": "مخراز",
+    "ex": "Make a hole with an awl first.",
+    "ex_ar": "اعمل ثقب بالمخراز الأول.",
+    "use": "أداة مدببة لثقوب البداية في الخشب والجلد.",
+    "ex2": "The awl pierced the leather.",
+    "ex2_ar": "المخراز خرم الجلد.",
+    "rel": "punch, drill"
+   },
+   {
+    "w": "hook",
+    "ipa": "/hʊk/",
+    "pron": "هوك",
+    "pos": "n.",
+    "ar": "خطاف / علاقة",
+    "ex": "Hang your coat on the hook.",
+    "ex_ar": "علّق بالطوك على الخطاف.",
+    "use": "قطعة معقوفة للتعليق.",
+    "ex2": "The hook pulled out of the wall.",
+    "ex2_ar": "الخطاف اتقلع من الحيطة.",
+    "rel": "peg, hanger"
+   },
+   {
+    "w": "pewter",
+    "ipa": "/ˈpjuːtə/",
+    "pron": "بيوتير",
+    "pos": "n.",
+    "ar": "معدن البيوتر",
+    "ex": "The tankard is pewter.",
+    "ex_ar": "الكوب المعدني بيوتر.",
+    "use": "سبيكة رمادية باهتة من القصدير للأواني القديمة.",
+    "ex2": "Pewter plates lined the shelf.",
+    "ex2_ar": "أطباق البيوتر على الرف.",
+    "rel": "tin, alloy"
+   },
+   {
+    "w": "ash",
+    "ipa": "/æʃ/",
+    "pron": "آش",
+    "pos": "n.",
+    "ar": "رماد",
+    "ex": "Cold ash filled the fireplace.",
+    "ex_ar": "رماد بارد مالي المدفأة.",
+    "use": "الباقي الرمادي بعد الحرق؛ وكمان نوع شجر.",
+    "ex2": "She swept the ash away.",
+    "ex2_ar": "كنست الرماد.",
+    "rel": "cinders, soot"
+   }
+  ],
+  "grammar": {
+   "title": "Unit 32 review",
+   "ar": "مراجعة: جمل التقسيم It was ... that، و wish + would للتمني بالتغيير، و wish + past perfect للندم.",
+   "examples": [
+    [
+     "It was the washer that stopped the leak.",
+     "اللي وقف التسريب هو الوردة."
+    ],
+    [
+     "I wish the tap would stop dripping.",
+     "يا ريت الحنفية تبطل تنقط."
+    ],
+    [
+     "I wish I had bought brass taps.",
+     "يا ريتني اشتريت حنفيات نحاس."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The tap still drips.",
+    "ar": "الحنفية لسه بتنقط."
+   },
+   {
+    "spk": "B",
+    "text": "It was the washer that caused it.",
+    "ar": "اللي عملها هو الوردة."
+   },
+   {
+    "spk": "A",
+    "text": "The tap keeps dripping.",
+    "ar": "الحنفية بتفضل تنقط."
+   },
+   {
+    "spk": "B",
+    "text": "I wish it would stop.",
+    "ar": "يا ريتها تبطل."
+   },
+   {
+    "spk": "A",
+    "text": "The tap rusted already.",
+    "ar": "الحنفية صديت بدري."
+   },
+   {
+    "spk": "B",
+    "text": "I wish I had bought brass ones.",
+    "ar": "يا ريتني اشتريت نحاس."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "It was the washer ___ stopped the leak.",
+    "options": [
+     "that",
+     "what",
+     "which it",
+     "who"
+    ],
+    "answer": 0,
+    "why": "It was X that..."
+   },
+   {
+    "type": "mcq",
+    "q": "I wish the tap ___ stop dripping.",
+    "options": [
+     "would",
+     "will",
+     "did",
+     "had"
+    ],
+    "answer": 0,
+    "why": "wish + would."
+   },
+   {
+    "type": "mcq",
+    "q": "I wish I ___ bought brass taps.",
+    "options": [
+     "had",
+     "have",
+     "would",
+     "did"
+    ],
+    "answer": 0,
+    "why": "wish + past perfect للندم."
+   },
+   {
+    "type": "mcq",
+    "q": "You turn a nut with a ___.",
+    "options": [
+     "spanner",
+     "chisel",
+     "rasp",
+     "awl"
+    ],
+    "answer": 0,
+    "why": "spanner = مفتاح إنجليزي."
+   },
+   {
+    "type": "mcq",
+    "q": "The opposite of assemble is ___.",
+    "options": [
+     "dismantle",
+     "weld",
+     "patch",
+     "clamp"
+    ],
+    "answer": 0,
+    "why": "dismantle = يفك."
+   },
+   {
+    "type": "mcq",
+    "q": "A light metal that doesn't rust is ___.",
+    "options": [
+     "aluminium",
+     "lead",
+     "iron",
+     "copper"
+    ],
+    "answer": 0,
+    "why": "aluminium = ألومنيوم خفيف."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "leak",
+     "It",
+     "the",
+     "was",
+     "washer",
+     "stopped",
+     "that"
+    ],
+    "answer": "It was the washer that stopped the leak",
+    "hint": "اللي وقف التسريب هو الوردة",
+    "why": "الجملة الصح: It was the washer that stopped the leak"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يا ريتني اشتريت حنفيات نحاس.",
+    "answers": [
+     "I wish I had bought brass taps",
+     "I wish I'd bought brass taps"
+    ],
+    "why": "الجملة: I wish I had bought brass taps"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"screw\" mean?",
+    "options": [
+     "بنسة / كماشة",
+     "مفتاح (أمريكي)",
+     "مفتاح إنجليزي",
+     "برغي"
+    ],
+    "answer": 3,
+    "why": "screw = برغي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"washer\" mean?",
+    "options": [
+     "وردة (حلقة معدنية)",
+     "إزميل",
+     "شفرة / نصل",
+     "شنطة عدد"
+    ],
+    "answer": 0,
+    "why": "washer = وردة (حلقة معدنية)"
+   },
+   {
+    "type": "fill",
+    "q": "___ the hinges to stop the squeak.",
+    "answers": [
+     "Grease"
+    ],
+    "why": "الكلمة المناسبة هنا: grease (شحم / جريس)"
+   },
+   {
+    "type": "fill",
+    "q": "The ladder is ___.",
+    "answers": [
+     "aluminium"
+    ],
+    "why": "الكلمة المناسبة هنا: aluminium (ألومنيوم)"
+   },
+   {
+    "type": "fill",
+    "q": "Make a hole with an ___ first.",
+    "answers": [
+     "awl"
+    ],
+    "why": "الكلمة المناسبة هنا: awl (مخراز)"
+   },
+   {
+    "type": "fill",
+    "q": "Hang your coat on the ___.",
+    "answers": [
+     "hook"
+    ],
+    "why": "الكلمة المناسبة هنا: hook (خطاف / علاقة)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"pewter\" mean?",
+    "options": [
+     "سلم صغير بدرجات",
+     "معدن البيوتر",
+     "ملزمة / كلابس",
+     "صامولة"
+    ],
+    "answer": 1,
+    "why": "pewter = معدن البيوتر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"ash\" mean?",
+    "options": [
+     "بلطة صغيرة",
+     "عتلة / جروبار",
+     "مطرقة خشبية / مطرقة مطاط",
+     "رماد"
+    ],
+    "answer": 3,
+    "why": "ash = رماد"
+   },
+   {
+    "type": "fill",
+    "q": "Drive the ___ in straight.",
+    "answers": [
+     "screw"
+    ],
+    "why": "الكلمة المناسبة هنا: screw (برغي)"
+   },
+   {
+    "type": "fill",
+    "q": "Add a ___ under the nut.",
+    "answers": [
+     "washer"
+    ],
+    "why": "الكلمة المناسبة هنا: washer (وردة (حلقة معدنية))"
+   },
+   {
+    "type": "fill",
+    "q": "___ the hinges to stop the squeak.",
+    "answers": [
+     "Grease"
+    ],
+    "why": "الكلمة المناسبة هنا: grease (شحم / جريس)"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"screw\" mean?",
+    "options": [
+     "برغي",
+     "بلطة صغيرة",
+     "مطرقة خشبية / مطرقة مطاط",
+     "عتلة / جروبار"
+    ],
+    "answer": 0,
+    "why": "screw = برغي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"washer\" mean?",
+    "options": [
+     "دبوس صغير / مسمار قصير",
+     "وردة (حلقة معدنية)",
+     "طاولة شغل / بنش",
+     "مبرد خشب خشن"
+    ],
+    "answer": 1,
+    "why": "washer = وردة (حلقة معدنية)"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"grease\" mean?",
+    "options": [
+     "ورق زجاج / سنفرة",
+     "عود تثبيت خشبي",
+     "شحم / جريس",
+     "غراء"
+    ],
+    "answer": 2,
+    "why": "grease = شحم / جريس"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"aluminium\" mean?",
+    "options": [
+     "ألومنيوم",
+     "رولة دهان",
+     "ورنيش",
+     "فرشة دهان"
+    ],
+    "answer": 0,
+    "why": "aluminium = ألومنيوم"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"awl\" mean?",
+    "options": [
+     "مخراز",
+     "بقعة",
+     "نقطة / تقطير",
+     "صدأ"
+    ],
+    "answer": 0,
+    "why": "awl = مخراز"
+   }
+  ],
+  "rev": 2026120227
+ },
+ {
   "id": "en-c1-u30-l1",
   "lang": "en",
   "level": "C1",
@@ -60706,5 +61140,1626 @@
    }
   ],
   "rev": 2026120226
+ },
+ {
+  "id": "en-c1-u32-l1",
+  "lang": "en",
+  "level": "C1",
+  "unit": 32,
+  "unit_title": "Tools, DIY and materials",
+  "order": 1,
+  "title": "Hand tools: cleft sentences",
+  "goal": "Name hand tools, and use cleft sentences for emphasis.",
+  "explain_ar": "الدرس ده عن العدة اليدوية: spanner, wrench, pliers, chisel, blade, toolbox, stepladder, screw, hook, nut, washer, clamp, mallet, hatchet, crowbar, rasp, awl, workbench, tack, dowel. وفي القواعد: جمل التقسيم It was ... that و What ... is.",
+  "vocab": [
+   {
+    "w": "spanner",
+    "ipa": "/ˈspænə/",
+    "pron": "سبانر",
+    "pos": "n.",
+    "ar": "مفتاح إنجليزي",
+    "ex": "Tighten the nut with a spanner.",
+    "ex_ar": "صاحي الصامولة بالمفتاح الإنجليزي.",
+    "use": "مفتاح بفتحة ثابتة للصواميل (بريطاني) = wrench (أمريكي).",
+    "ex2": "He threw a spanner in the works.",
+    "ex2_ar": "عطّل الخطة كلها.",
+    "rel": "wrench, nut"
+   },
+   {
+    "w": "wrench",
+    "ipa": "/rentʃ/",
+    "pron": "رينتش",
+    "pos": "n.",
+    "ar": "مفتاح (أمريكي)",
+    "ex": "Grab the adjustable wrench.",
+    "ex_ar": "هات المفتاح القابل للتعديل.",
+    "use": "مفتاح الصواميل (أمريكي)؛ وكفعل: يلوي بقوة.",
+    "ex2": "She wrenched the bolt loose.",
+    "ex2_ar": "لوّت البولت وفكته.",
+    "rel": "spanner, twist"
+   },
+   {
+    "w": "pliers",
+    "ipa": "/ˈplaɪəz/",
+    "pron": "بلايرز",
+    "pos": "n.",
+    "ar": "بنسة / كماشة",
+    "ex": "Pull the nail out with pliers.",
+    "ex_ar": "اقلع المسمار بالبنسة.",
+    "use": "أداة بفكين للمسك والقص (a pair of pliers).",
+    "ex2": "The pliers gripped the wire.",
+    "ex2_ar": "البنسة ماسكة السلك.",
+    "rel": "pincers, grip"
+   },
+   {
+    "w": "chisel",
+    "ipa": "/ˈtʃɪzl/",
+    "pron": "تشيزل",
+    "pos": "n.",
+    "ar": "إزميل",
+    "ex": "He cut the joint with a chisel.",
+    "ex_ar": "قطع الوصلة بالإزميل.",
+    "use": "أداة حادة بتراس مسطح للنحت في الخشب والحجر.",
+    "ex2": "The chisel slipped and nicked him.",
+    "ex2_ar": "الإزميل زحلق وخبطه.",
+    "rel": "blade, carve"
+   },
+   {
+    "w": "blade",
+    "ipa": "/bleɪd/",
+    "pron": "بليد",
+    "pos": "n.",
+    "ar": "شفرة / نصل",
+    "ex": "The saw blade is dull.",
+    "ex_ar": "شفرة المنشار باهتة.",
+    "use": "الجزء الحاد القاطع في أي أداة.",
+    "ex2": "Replace the blade carefully.",
+    "ex2_ar": "غيّر الشفرة بحذر.",
+    "rel": "edge, knife"
+   },
+   {
+    "w": "toolbox",
+    "ipa": "/ˈtuːlbɒks/",
+    "pron": "تول بوكس",
+    "pos": "n.",
+    "ar": "شنطة عدد",
+    "ex": "The toolbox was under the stairs.",
+    "ex_ar": "شنطة العدد تحت السلم.",
+    "use": "صندوق معدني لحمل العدد.",
+    "ex2": "He opened his toolbox.",
+    "ex2_ar": "فتح شنطة عدته.",
+    "rel": "tool, kit"
+   },
+   {
+    "w": "stepladder",
+    "ipa": "/ˈsteplædə/",
+    "pron": "ستيب لادر",
+    "pos": "n.",
+    "ar": "سلم صغير بدرجات",
+    "ex": "She climbed the stepladder.",
+    "ex_ar": "طلعت على السلم الصغير.",
+    "use": "سلم قصير بيقف لوحده من غير سند.",
+    "ex2": "The stepladder wobbled.",
+    "ex2_ar": "السلم الصغير بيهتز.",
+    "rel": "ladder, steps"
+   },
+   {
+    "w": "screw",
+    "ipa": "/skruː/",
+    "pron": "سكرو",
+    "pos": "n.",
+    "ar": "برغي",
+    "ex": "Drive the screw in straight.",
+    "ex_ar": "ادق البرغي مستقيم.",
+    "use": "مسمار ملولب بيتربط بالمفك.",
+    "ex2": "A loose screw rattled.",
+    "ex2_ar": "برغي بايظ بيخبط.",
+    "rel": "screwdriver, bolt"
+   },
+   {
+    "w": "hook",
+    "ipa": "/hʊk/",
+    "pron": "هوك",
+    "pos": "n.",
+    "ar": "خطاف / علاقة",
+    "ex": "Hang your coat on the hook.",
+    "ex_ar": "علّق بالطوك على الخطاف.",
+    "use": "قطعة معقوفة للتعليق.",
+    "ex2": "The hook pulled out of the wall.",
+    "ex2_ar": "الخطاف اتقلع من الحيطة.",
+    "rel": "peg, hanger"
+   },
+   {
+    "w": "nut",
+    "ipa": "/nʌt/",
+    "pron": "نات",
+    "pos": "n.",
+    "ar": "صامولة",
+    "ex": "The nut was rusted shut.",
+    "ex_ar": "الصامولة صديت واتقفلت.",
+    "use": "القطعة السداسية اللي بتتربط على البولت؛ وكمان بندق.",
+    "ex2": "Loosen the nut first.",
+    "ex2_ar": "رخّي الصامولة الأول.",
+    "rel": "bolt, washer"
+   },
+   {
+    "w": "washer",
+    "ipa": "/ˈwɒʃə/",
+    "pron": "واشر",
+    "pos": "n.",
+    "ar": "وردة (حلقة معدنية)",
+    "ex": "Add a washer under the nut.",
+    "ex_ar": "حط وردة تحت الصامولة.",
+    "use": "حلقة مسطحة بتوزع الضغط تحت الصامولة.",
+    "ex2": "The tap needs a new washer.",
+    "ex2_ar": "الحنفية محتاجة وردة جديدة.",
+    "rel": "nut, bolt"
+   },
+   {
+    "w": "clamp",
+    "ipa": "/klæmp/",
+    "pron": "كلامب",
+    "pos": "n.",
+    "ar": "ملزمة / كلابس",
+    "ex": "Hold the wood with a clamp.",
+    "ex_ar": "ثبت الخشب بالملزمة.",
+    "use": "أداة بتدوس وتثبت القطع أثناء الشغل.",
+    "ex2": "The clamp held the joint tight.",
+    "ex2_ar": "الملزمة ماسكة الوصلة بإحكام.",
+    "rel": "vice, grip"
+   },
+   {
+    "w": "mallet",
+    "ipa": "/ˈmælɪt/",
+    "pron": "ماليت",
+    "pos": "n.",
+    "ar": "مطرقة خشبية / مطرقة مطاط",
+    "ex": "Tap the chisel with a mallet.",
+    "ex_ar": "ادق الإزميل بالمطرقة الخشبية.",
+    "use": "مطرقة خشب أو مطاط مش معدن عشان متبوظش السطح.",
+    "ex2": "The mallet struck softly.",
+    "ex2_ar": "المطرقة الخشبية بتدق برفق.",
+    "rel": "hammer, chisel"
+   },
+   {
+    "w": "hatchet",
+    "ipa": "/ˈhætʃɪt/",
+    "pron": "هاتشيت",
+    "pos": "n.",
+    "ar": "بلطة صغيرة",
+    "ex": "He split kindling with a hatchet.",
+    "ex_ar": "شق الحطب بالبلطة الصغيرة.",
+    "use": "فأس صغيرة بإيد واحدة.",
+    "ex2": "The hatchet was razor sharp.",
+    "ex2_ar": "البلطة حادة زي موس.",
+    "rel": "axe, blade"
+   },
+   {
+    "w": "crowbar",
+    "ipa": "/ˈkrəʊbɑː/",
+    "pron": "كروبار",
+    "pos": "n.",
+    "ar": "عتلة / جروبار",
+    "ex": "Prise the door open with a crowbar.",
+    "ex_ar": "افتح الباب بالعتلة.",
+    "use": "قضيب حديد معقوف للفك والرفع.",
+    "ex2": "The crowbar lifted the flagstone.",
+    "ex2_ar": "العتلة رفعت البلاطة.",
+    "rel": "lever, bar"
+   },
+   {
+    "w": "rasp",
+    "ipa": "/rɑːsp/",
+    "pron": "راسب",
+    "pos": "n.",
+    "ar": "مبرد خشب خشن",
+    "ex": "Smooth the edge with a rasp.",
+    "ex_ar": "نعّم الحرف بالمبرد.",
+    "use": "مبرد خشن للخشب.",
+    "ex2": "The rasp bit into the wood.",
+    "ex2_ar": "المبرد بياكل في الخشب.",
+    "rel": "file, sandpaper"
+   },
+   {
+    "w": "awl",
+    "ipa": "/ɔːl/",
+    "pron": "أول",
+    "pos": "n.",
+    "ar": "مخراز",
+    "ex": "Make a hole with an awl first.",
+    "ex_ar": "اعمل ثقب بالمخراز الأول.",
+    "use": "أداة مدببة لثقوب البداية في الخشب والجلد.",
+    "ex2": "The awl pierced the leather.",
+    "ex2_ar": "المخراز خرم الجلد.",
+    "rel": "punch, drill"
+   },
+   {
+    "w": "workbench",
+    "ipa": "/ˈwɜːkbentʃ/",
+    "pron": "ويرك بنش",
+    "pos": "n.",
+    "ar": "طاولة شغل / بنش",
+    "ex": "Clamp it to the workbench.",
+    "ex_ar": "ثبته على طاولة الشغل.",
+    "use": "الطاولة القوية اللي بيتعمل عليها الشغل اليدوي.",
+    "ex2": "The workbench was covered in shavings.",
+    "ex2_ar": "طاولة الشغل مغطاية نشارة.",
+    "rel": "workshop, vice"
+   },
+   {
+    "w": "tack",
+    "ipa": "/tæk/",
+    "pron": "تاك",
+    "pos": "n.",
+    "ar": "دبوس صغير / مسمار قصير",
+    "ex": "Fix the carpet with tacks.",
+    "ex_ar": "ثبت السجادة بدبابيس صغيرة.",
+    "use": "مسمار صغير راسه عريضة.",
+    "ex2": "A tack stuck in his thumb.",
+    "ex2_ar": "دبوس دخل في إبهامه.",
+    "rel": "nail, pin"
+   },
+   {
+    "w": "dowel",
+    "ipa": "/ˈdaʊəl/",
+    "pron": "داوِل",
+    "pos": "n.",
+    "ar": "عود تثبيت خشبي",
+    "ex": "Join the boards with dowels.",
+    "ex_ar": "وصّل الألواح بأعواد التثبيت.",
+    "use": "عود خشبي أسطواني بيدخل في ثقبين ويوصل قطعتين.",
+    "ex2": "The dowel glued the joint.",
+    "ex2_ar": "عود التثبيت لزق الوصلة.",
+    "rel": "peg, joint"
+   }
+  ],
+  "grammar": {
+   "title": "cleft sentences",
+   "ar": "جملة التقسيم بتركز على جزء معين: It + be + المهم + that/who: It was the washer that stopped the leak. (اللي وقف التسريب هو الوردة). أو What + جملة + be: What I need is a bigger spanner. (اللي محتاجه مفتاح أكبر). بنستخدمها عشان نركز على حاجة واحدة.",
+   "examples": [
+    [
+     "It was the washer that stopped the leak.",
+     "اللي وقف التسريب هو الوردة."
+    ],
+    [
+     "What I need is a bigger spanner.",
+     "اللي محتاجه مفتاح أكبر."
+    ],
+    [
+     "It was Omar who fixed the tap.",
+     "اللي صلح الحنفية هو عمر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The tap still drips.",
+    "ar": "الحنفية لسه بتنقط."
+   },
+   {
+    "spk": "B",
+    "text": "It was the washer that caused it.",
+    "ar": "اللي عملها هو الوردة."
+   },
+   {
+    "spk": "A",
+    "text": "What do you need now?",
+    "ar": "محتاج إيه دلوقتي؟"
+   },
+   {
+    "spk": "B",
+    "text": "What I need is a bigger spanner.",
+    "ar": "اللي محتاجه مفتاح أكبر."
+   },
+   {
+    "spk": "A",
+    "text": "Who fixed the door?",
+    "ar": "مين صلح الباب؟"
+   },
+   {
+    "spk": "B",
+    "text": "It was Omar who fixed it.",
+    "ar": "اللي صلحه هو عمر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "It was the washer ___ stopped the leak.",
+    "options": [
+     "that",
+     "what",
+     "which it",
+     "who"
+    ],
+    "answer": 0,
+    "why": "It was X that..."
+   },
+   {
+    "type": "mcq",
+    "q": "'What I need is a bigger spanner' emphasises ___.",
+    "options": [
+     "the bigger spanner",
+     "me",
+     "needing",
+     "the size"
+    ],
+    "answer": 0,
+    "why": "what + جملة + be يركز على الحاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "You turn a nut with a ___.",
+    "options": [
+     "spanner",
+     "chisel",
+     "rasp",
+     "awl"
+    ],
+    "answer": 0,
+    "why": "spanner = مفتاح إنجليزي."
+   },
+   {
+    "type": "mcq",
+    "q": "A rubber or wooden hammer is a ___.",
+    "options": [
+     "mallet",
+     "hatchet",
+     "crowbar",
+     "clamp"
+    ],
+    "answer": 0,
+    "why": "mallet = مطرقة خشبية."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"pliers\" mean?",
+    "options": [
+     "شنطة عدد",
+     "بنسة / كماشة",
+     "شفرة / نصل",
+     "إزميل"
+    ],
+    "answer": 1,
+    "why": "pliers = بنسة / كماشة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"nut\" mean?",
+    "options": [
+     "وردة (حلقة معدنية)",
+     "ملزمة / كلابس",
+     "مطرقة خشبية / مطرقة مطاط",
+     "صامولة"
+    ],
+    "answer": 3,
+    "why": "nut = صامولة"
+   },
+   {
+    "type": "fill",
+    "q": "Tighten the nut with a ___.",
+    "answers": [
+     "spanner"
+    ],
+    "why": "الكلمة المناسبة هنا: spanner (مفتاح إنجليزي)"
+   },
+   {
+    "type": "fill",
+    "q": "The ___ was under the stairs.",
+    "answers": [
+     "toolbox"
+    ],
+    "why": "الكلمة المناسبة هنا: toolbox (شنطة عدد)"
+   },
+   {
+    "type": "fill",
+    "q": "Add a ___ under the nut.",
+    "answers": [
+     "washer"
+    ],
+    "why": "الكلمة المناسبة هنا: washer (وردة (حلقة معدنية))"
+   },
+   {
+    "type": "fill",
+    "q": "Smooth the edge with a ___.",
+    "answers": [
+     "rasp"
+    ],
+    "why": "الكلمة المناسبة هنا: rasp (مبرد خشب خشن)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "that",
+     "was",
+     "stopped",
+     "the",
+     "It",
+     "washer",
+     "leak.",
+     "the"
+    ],
+    "answer": "It was the washer that stopped the leak.",
+    "hint": "اللي وقف التسريب هو الوردة.",
+    "why": "الجملة الصح: It was the washer that stopped the leak."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اللي محتاجه مفتاح أكبر.",
+    "answers": [
+     "What I need is a bigger spanner."
+    ],
+    "why": "الجملة: What I need is a bigger spanner."
+   },
+   {
+    "type": "order",
+    "words": [
+     "was",
+     "It",
+     "that",
+     "caused",
+     "it.",
+     "the",
+     "washer"
+    ],
+    "answer": "It was the washer that caused it.",
+    "hint": "اللي عملها هو الوردة.",
+    "why": "الجملة الصح: It was the washer that caused it."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اللي محتاجه مفتاح أكبر.",
+    "answers": [
+     "What I need is a bigger spanner."
+    ],
+    "why": "الجملة: What I need is a bigger spanner."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"pliers\" mean?",
+    "options": [
+     "بلطة صغيرة",
+     "شنطة عدد",
+     "بنسة / كماشة",
+     "صامولة"
+    ],
+    "answer": 2,
+    "why": "pliers = بنسة / كماشة"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"stepladder\" mean?",
+    "options": [
+     "سلم صغير بدرجات",
+     "صامولة",
+     "بلطة صغيرة",
+     "طاولة شغل / بنش"
+    ],
+    "answer": 0,
+    "why": "stepladder = سلم صغير بدرجات"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"mallet\" mean?",
+    "options": [
+     "مطرقة خشبية / مطرقة مطاط",
+     "عود تثبيت خشبي",
+     "مبرد خشب خشن",
+     "إزميل"
+    ],
+    "answer": 0,
+    "why": "mallet = مطرقة خشبية / مطرقة مطاط"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"crowbar\" mean?",
+    "options": [
+     "طاولة شغل / بنش",
+     "شنطة عدد",
+     "مفتاح (أمريكي)",
+     "عتلة / جروبار"
+    ],
+    "answer": 3,
+    "why": "crowbar = عتلة / جروبار"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"dowel\" mean?",
+    "options": [
+     "بنسة / كماشة",
+     "عود تثبيت خشبي",
+     "سلم صغير بدرجات",
+     "وردة (حلقة معدنية)"
+    ],
+    "answer": 1,
+    "why": "dowel = عود تثبيت خشبي"
+   }
+  ],
+  "rev": 2026120227
+ },
+ {
+  "id": "en-c1-u32-l2",
+  "lang": "en",
+  "level": "C1",
+  "unit": 32,
+  "unit_title": "Tools, DIY and materials",
+  "order": 2,
+  "title": "DIY jobs: wish + would",
+  "goal": "Talk about DIY jobs and repairs, and use wish + would.",
+  "explain_ar": "الدرس ده عن شغل الصيانة: glue, sandpaper, paintbrush, roller, varnish, grease, rust, stain, drip, tap, funnel, hose, padlock, unscrew, tighten, loosen, assemble, dismantle, patch, weld. وفي القواعد: wish + would.",
+  "vocab": [
+   {
+    "w": "glue",
+    "ipa": "/ɡluː/",
+    "pron": "جلو",
+    "pos": "n.",
+    "ar": "غراء",
+    "ex": "The glue takes an hour to set.",
+    "ex_ar": "الغراء بياخد ساعة ينشف.",
+    "use": "مادة لزجة بتثبت القطع ببعض؛ wood glue = غراء خشب.",
+    "ex2": "Glue the joint before clamping.",
+    "ex2_ar": "لزق الوصلة قبل الملزمة.",
+    "rel": "paste, adhesive"
+   },
+   {
+    "w": "sandpaper",
+    "ipa": "/ˈsændpeɪpə/",
+    "pron": "ساند بيبر",
+    "pos": "n.",
+    "ar": "ورق زجاج / سنفرة",
+    "ex": "Rub it smooth with sandpaper.",
+    "ex_ar": "سنفره لحد ما ينعم.",
+    "use": "ورق خشن بيزيل الطبقات وينعم الأسطح.",
+    "ex2": "The sandpaper wore out quickly.",
+    "ex2_ar": "ورق الزجاج خلص بسرعة.",
+    "rel": "rasp, smooth"
+   },
+   {
+    "w": "paintbrush",
+    "ipa": "/ˈpeɪntbrʌʃ/",
+    "pron": "بينت براش",
+    "pos": "n.",
+    "ar": "فرشة دهان",
+    "ex": "Clean the paintbrush in water.",
+    "ex_ar": "اغسل فرشة الدهان بالمية.",
+    "use": "الفرشة اللي بندهن بيها الحيطة.",
+    "ex2": "The paintbrush left streaks.",
+    "ex2_ar": "فرشة الدهان سابت خطوط.",
+    "rel": "roller, brush"
+   },
+   {
+    "w": "roller",
+    "ipa": "/ˈrəʊlə/",
+    "pron": "رولر",
+    "pos": "n.",
+    "ar": "رولة دهان",
+    "ex": "Cover the wall fast with a roller.",
+    "ex_ar": "غطي الحيطة بسرعة بالرولة.",
+    "use": "أسطوانة دهان بتلف وبتغطي مساحات كبيرة.",
+    "ex2": "The roller dripped paint.",
+    "ex2_ar": "الرولة بتنقط دهان.",
+    "rel": "paintbrush, tray"
+   },
+   {
+    "w": "varnish",
+    "ipa": "/ˈvɑːnɪʃ/",
+    "pron": "فارنيش",
+    "pos": "n.",
+    "ar": "ورنيش",
+    "ex": "Two coats of varnish protect the wood.",
+    "ex_ar": "وشين ورنيش بيحمي الخشب.",
+    "use": "طبقة شفافة لامعة بتحمي الخشب.",
+    "ex2": "The varnish dried glossy.",
+    "ex2_ar": "الورنيش نشف لامع.",
+    "rel": "polish, coat"
+   },
+   {
+    "w": "grease",
+    "ipa": "/ɡriːs/",
+    "pron": "جريس",
+    "pos": "n.",
+    "ar": "شحم / جريس",
+    "ex": "Grease the hinges to stop the squeak.",
+    "ex_ar": "شحم المفصلات عشان الصرصرة توقف.",
+    "use": "مادة دهنية سميكة للتزليق؛ وكفعل: يشحم.",
+    "ex2": "His hands were black with grease.",
+    "ex2_ar": "إيديه سودا من الشحم.",
+    "rel": "oil, lubricate"
+   },
+   {
+    "w": "rust",
+    "ipa": "/rʌst/",
+    "pron": "راست",
+    "pos": "n.",
+    "ar": "صدأ",
+    "ex": "Rust ate through the gate.",
+    "ex_ar": "الصدأ أكل في البوابة.",
+    "use": "الطبقة الحمرا اللي بتعملها المية على الحديد؛ وكفعل: يصدي.",
+    "ex2": "Scrub the rust off.",
+    "ex2_ar": "ادعك الصدأ.",
+    "rel": "corrosion, iron"
+   },
+   {
+    "w": "stain",
+    "ipa": "/steɪn/",
+    "pron": "ستين",
+    "pos": "n.",
+    "ar": "بقعة",
+    "ex": "The wine left a stain.",
+    "ex_ar": "النبيت ساب بقعة.",
+    "use": "علامة متغيرة اللون صعبة تتشال؛ wood stain = مادة تلوين الخشب.",
+    "ex2": "The stain spread on the carpet.",
+    "ex2_ar": "البقعة انتشرت على السجاد.",
+    "rel": "mark, spot"
+   },
+   {
+    "w": "drip",
+    "ipa": "/drɪp/",
+    "pron": "دريب",
+    "pos": "n.",
+    "ar": "نقطة / تقطير",
+    "ex": "A drip fell from the tap.",
+    "ex_ar": "نقطة نزلت من الحنفية.",
+    "use": "نقطة مية واحدة؛ وكفعل: ينقط.",
+    "ex2": "The ceiling drip kept him awake.",
+    "ex2_ar": "تنقيط السقف صهره.",
+    "rel": "leak, drop"
+   },
+   {
+    "w": "tap",
+    "ipa": "/tæp/",
+    "pron": "تاب",
+    "pos": "n.",
+    "ar": "حنفية",
+    "ex": "Turn the tap off tightly.",
+    "ex_ar": "اقفل الحنفية كويس.",
+    "use": "صنبور المية (بريطاني) = faucet (أمريكي).",
+    "ex2": "The tap washer needs changing.",
+    "ex2_ar": "وردة الحنفية محتاجة تتغير.",
+    "rel": "faucet, valve"
+   },
+   {
+    "w": "funnel",
+    "ipa": "/ˈfʌnl/",
+    "pron": "فانل",
+    "pos": "n.",
+    "ar": "قمع",
+    "ex": "Pour the oil through a funnel.",
+    "ex_ar": "صب الزيت في قمع.",
+    "use": "أداة مخروطية بتوصل السائل لثقب صغير.",
+    "ex2": "The funnel slipped and spilled.",
+    "ex2_ar": "القمع زحلق وسال.",
+    "rel": "pour, spout"
+   },
+   {
+    "w": "hose",
+    "ipa": "/həʊz/",
+    "pron": "هوز",
+    "pos": "n.",
+    "ar": "خرطوم",
+    "ex": "Water the garden with a hose.",
+    "ex_ar": "اسقي الجنينة بالخرطوم.",
+    "use": "ماسورة مرنة للمية.",
+    "ex2": "The hose kinked and stopped.",
+    "ex2_ar": "الخرطوم اتلف ومية وقفت.",
+    "rel": "pipe, tube"
+   },
+   {
+    "w": "padlock",
+    "ipa": "/ˈpædlɒk/",
+    "pron": "بادلوك",
+    "pos": "n.",
+    "ar": "قفل معلق",
+    "ex": "Lock the shed with a padlock.",
+    "ex_ar": "اقفل المخزن بقفل معلق.",
+    "use": "قفل منفصل بيتعلق في قفل الباب.",
+    "ex2": "The padlock froze in winter.",
+    "ex2_ar": "القفل اتجمد في الشتا.",
+    "rel": "lock, chain"
+   },
+   {
+    "w": "unscrew",
+    "ipa": "/ʌnˈskruː/",
+    "pron": "آن سكرو",
+    "pos": "v.",
+    "ar": "يفك البرغي",
+    "ex": "Unscrew the lid carefully.",
+    "ex_ar": "فك الغطا بالراحة.",
+    "use": "عكس screw: يلف عشان يفك.",
+    "ex2": "He unscrewed the back panel.",
+    "ex2_ar": "فك براغي اللوح الخلفي.",
+    "rel": "loosen, open"
+   },
+   {
+    "w": "tighten",
+    "ipa": "/ˈtaɪtn/",
+    "pron": "تايتن",
+    "pos": "v.",
+    "ar": "يصاحي / يشد",
+    "ex": "Tighten the screws evenly.",
+    "ex_ar": "صاحي البراغي بالتساوي.",
+    "use": "يشد حاجة لحد ما تثبت؛ عكس loosen.",
+    "ex2": "Tighten the tap to stop the drip.",
+    "ex2_ar": "صاحي الحنفية عشان التنقيط يقف.",
+    "rel": "fasten, secure"
+   },
+   {
+    "w": "loosen",
+    "ipa": "/ˈluːsn/",
+    "pron": "لوزن",
+    "pos": "v.",
+    "ar": "يرخي",
+    "ex": "Loosen the nut half a turn.",
+    "ex_ar": "رخّي الصامولة نص لفة.",
+    "use": "يخلي حاجة أرخى؛ عكس tighten.",
+    "ex2": "Loosen the lid first.",
+    "ex2_ar": "رخّي الغطا الأول.",
+    "rel": "unscrew, relax"
+   },
+   {
+    "w": "assemble",
+    "ipa": "/əˈsembl/",
+    "pron": "أسيمبل",
+    "pos": "v.",
+    "ar": "يركب",
+    "ex": "Assemble the parts in order.",
+    "ex_ar": "ركب القطع بالترتيب.",
+    "use": "يجمع ويركب القطع عشان تكوّن حاجة كاملة.",
+    "ex2": "The shelf took an hour to assemble.",
+    "ex2_ar": "الرف خد ساعة يتركب.",
+    "rel": "build, put together"
+   },
+   {
+    "w": "dismantle",
+    "ipa": "/dɪsˈmæntl/",
+    "pron": "ديسمانتل",
+    "pos": "v.",
+    "ar": "يفك",
+    "ex": "Dismantle the old shed.",
+    "ex_ar": "فك المخزن القديم.",
+    "use": "يفك حاجة مركبة لقطع؛ عكس assemble.",
+    "ex2": "They dismantled the scaffolding.",
+    "ex2_ar": "فكوا السقالات.",
+    "rel": "take apart, remove"
+   },
+   {
+    "w": "patch",
+    "ipa": "/pætʃ/",
+    "pron": "باتش",
+    "pos": "v. / n.",
+    "ar": "يرقع / رقعة",
+    "ex": "Patch the hole in the wall.",
+    "ex_ar": "ارقع الحتة في الحيطة.",
+    "use": "يصلح جزء تالف بقطعة تغطيه.",
+    "ex2": "The patch matched the paint.",
+    "ex2_ar": "الرقعة نفس لون الدهان.",
+    "rel": "mend, repair"
+   },
+   {
+    "w": "weld",
+    "ipa": "/weld/",
+    "pron": "ويلد",
+    "pos": "v.",
+    "ar": "يلحم معدن",
+    "ex": "Weld the crack in the frame.",
+    "ex_ar": "الحم الشرخ في الهيكل.",
+    "use": "يوصل معدن بمعدن بالحرارة العالية.",
+    "ex2": "The weld held firm.",
+    "ex2_ar": "اللحام ماسك بإحكام.",
+    "rel": "solder, join"
+   }
+  ],
+  "grammar": {
+   "title": "wish + would",
+   "ar": "wish + فاعل + would = تمني إن حاجة تتغير (غالباً عادة مزعجة): I wish the tap would stop dripping. (يا ريت الحنفية تبطل تنقط). ممنوع would مع نفس الفاعل (مش I wish I would). للمستحيل في الحاضر: wish + ماضي: I wish I knew plumbing.",
+   "examples": [
+    [
+     "I wish the tap would stop dripping.",
+     "يا ريت الحنفية تبطل تنقط."
+    ],
+    [
+     "I wish you would clean your tools.",
+     "يا ريتك تنضف عدتك."
+    ],
+    [
+     "I wish I knew plumbing.",
+     "يا ريتني كنت بعرف سباكة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The tap keeps dripping.",
+    "ar": "الحنفية بتفضل تنقط."
+   },
+   {
+    "spk": "B",
+    "text": "I wish it would stop.",
+    "ar": "يا ريتها تبطل."
+   },
+   {
+    "spk": "A",
+    "text": "Did you tighten it?",
+    "ar": "صاحيتها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Yes, but the washer is old.",
+    "ar": "أيوه، بس الوردة قديمة."
+   },
+   {
+    "spk": "A",
+    "text": "Your tools are everywhere.",
+    "ar": "عدتك في كل حتة."
+   },
+   {
+    "spk": "B",
+    "text": "I wish I had a bigger toolbox.",
+    "ar": "يا ريتني كان عندي شنطة عدد أكبر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I wish the tap ___ stop dripping.",
+    "options": [
+     "would",
+     "will",
+     "did",
+     "had"
+    ],
+    "answer": 0,
+    "why": "wish + would لتغيير حاجة مزعجة."
+   },
+   {
+    "type": "mcq",
+    "q": "'I wish I knew plumbing' uses the past to talk about ___.",
+    "options": [
+     "now",
+     "yesterday",
+     "next week",
+     "a habit"
+    ],
+    "answer": 0,
+    "why": "wish + ماضي = تمني عن الحاضر."
+   },
+   {
+    "type": "mcq",
+    "q": "To make a screw tighter you ___ it.",
+    "options": [
+     "tighten",
+     "loosen",
+     "unscrew",
+     "patch"
+    ],
+    "answer": 0,
+    "why": "tighten = يصاحي."
+   },
+   {
+    "type": "mcq",
+    "q": "The opposite of assemble is ___.",
+    "options": [
+     "dismantle",
+     "weld",
+     "patch",
+     "clamp"
+    ],
+    "answer": 0,
+    "why": "dismantle = يفك."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"paintbrush\" mean?",
+    "options": [
+     "شحم / جريس",
+     "فرشة دهان",
+     "ورنيش",
+     "رولة دهان"
+    ],
+    "answer": 1,
+    "why": "paintbrush = فرشة دهان"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"tap\" mean?",
+    "options": [
+     "قمع",
+     "خرطوم",
+     "قفل معلق",
+     "حنفية"
+    ],
+    "answer": 3,
+    "why": "tap = حنفية"
+   },
+   {
+    "type": "fill",
+    "q": "Rub it smooth with ___.",
+    "answers": [
+     "sandpaper"
+    ],
+    "why": "الكلمة المناسبة هنا: sandpaper (ورق زجاج / سنفرة)"
+   },
+   {
+    "type": "fill",
+    "q": "___ ate through the gate.",
+    "answers": [
+     "Rust"
+    ],
+    "why": "الكلمة المناسبة هنا: rust (صدأ)"
+   },
+   {
+    "type": "fill",
+    "q": "Water the garden with a ___.",
+    "answers": [
+     "hose"
+    ],
+    "why": "الكلمة المناسبة هنا: hose (خرطوم)"
+   },
+   {
+    "type": "fill",
+    "q": "___ the parts in order.",
+    "answers": [
+     "Assemble"
+    ],
+    "why": "الكلمة المناسبة هنا: assemble (يركب)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "would",
+     "the",
+     "wish",
+     "I",
+     "stop",
+     "tap",
+     "dripping."
+    ],
+    "answer": "I wish the tap would stop dripping.",
+    "hint": "يا ريت الحنفية تبطل تنقط.",
+    "why": "الجملة الصح: I wish the tap would stop dripping."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يا ريتك تنضف عدتك.",
+    "answers": [
+     "I wish you would clean your tools."
+    ],
+    "why": "الجملة: I wish you would clean your tools."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wish",
+     "I",
+     "a",
+     "bigger",
+     "toolbox.",
+     "I",
+     "had"
+    ],
+    "answer": "I wish I had a bigger toolbox.",
+    "hint": "يا ريتني كان عندي شنطة عدد أكبر.",
+    "why": "الجملة الصح: I wish I had a bigger toolbox."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه، بس الوردة قديمة.",
+    "answers": [
+     "Yes, but the washer is old."
+    ],
+    "why": "الجملة: Yes, but the washer is old."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"glue\" mean?",
+    "options": [
+     "غراء",
+     "رولة دهان",
+     "خرطوم",
+     "بقعة"
+    ],
+    "answer": 0,
+    "why": "glue = غراء"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"varnish\" mean?",
+    "options": [
+     "ورنيش",
+     "بقعة",
+     "خرطوم",
+     "يرخي"
+    ],
+    "answer": 0,
+    "why": "varnish = ورنيش"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"tap\" mean?",
+    "options": [
+     "قفل معلق",
+     "غراء",
+     "يركب",
+     "حنفية"
+    ],
+    "answer": 3,
+    "why": "tap = حنفية"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"unscrew\" mean?",
+    "options": [
+     "غراء",
+     "ورنيش",
+     "يفك البرغي",
+     "يركب"
+    ],
+    "answer": 2,
+    "why": "unscrew = يفك البرغي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"dismantle\" mean?",
+    "options": [
+     "نقطة / تقطير",
+     "ورنيش",
+     "يفك",
+     "غراء"
+    ],
+    "answer": 2,
+    "why": "dismantle = يفك"
+   }
+  ],
+  "rev": 2026120227
+ },
+ {
+  "id": "en-c1-u32-l3",
+  "lang": "en",
+  "level": "C1",
+  "unit": 32,
+  "unit_title": "Tools, DIY and materials",
+  "order": 3,
+  "title": "Materials: wish + past perfect",
+  "goal": "Name building and craft materials, and use wish + past perfect.",
+  "explain_ar": "الدرس ده عن الخامات: copper, brass, bronze, lead, steel, aluminium, rubber, glass, clay, porcelain, marble, granite, limestone, sandstone, gravel, ash, pewter, zinc, nickel, chrome. وفي القواعد: wish + past perfect.",
+  "vocab": [
+   {
+    "w": "copper",
+    "ipa": "/ˈkɒpə/",
+    "pron": "كوبر",
+    "pos": "n.",
+    "ar": "نحاس",
+    "ex": "The pipes are made of copper.",
+    "ex_ar": "المواسير معمولة من النحاس.",
+    "use": "معدن أحمر بيوصل الكهربا والحرارة كويس.",
+    "ex2": "Copper turns green with age.",
+    "ex2_ar": "النحاس بيخضر مع الوقت.",
+    "rel": "brass, bronze"
+   },
+   {
+    "w": "brass",
+    "ipa": "/brɑːs/",
+    "pron": "براس",
+    "pos": "n.",
+    "ar": "نحاس أصفر",
+    "ex": "The door handles are brass.",
+    "ex_ar": "مقابض الباب نحاس أصفر.",
+    "use": "سبيكة صفرا لامعة من نحاس وزنك.",
+    "ex2": "She polished the brass.",
+    "ex2_ar": "لمّعت النحاس الأصفر.",
+    "rel": "copper, bronze"
+   },
+   {
+    "w": "bronze",
+    "ipa": "/brɒnz/",
+    "pron": "برونز",
+    "pos": "n.",
+    "ar": "برونز",
+    "ex": "The statue is bronze.",
+    "ex_ar": "التمثال برونز.",
+    "use": "سبيكة بنية من نحاس وقصدير؛ وميدالية المركز التالت.",
+    "ex2": "The bronze gleamed in the sun.",
+    "ex2_ar": "البرونز لامع في الشمس.",
+    "rel": "brass, copper"
+   },
+   {
+    "w": "lead",
+    "ipa": "/led/",
+    "pron": "ليد",
+    "pos": "n.",
+    "ar": "رصاص (معدن)",
+    "ex": "Old pipes were made of lead.",
+    "ex_ar": "المواسير القديمة كانت رصاص.",
+    "use": "معدن تقيل رمادي سام؛ النطق ليد مش لييد.",
+    "ex2": "Lead paint was banned.",
+    "ex2_ar": "دهان الرصاص اتمنع.",
+    "rel": "metal, heavy"
+   },
+   {
+    "w": "steel",
+    "ipa": "/stiːl/",
+    "pron": "ستيل",
+    "pos": "n.",
+    "ar": "صلب / استيل",
+    "ex": "The frame is solid steel.",
+    "ex_ar": "الهيكل صلب ماسيف.",
+    "use": "حديد مقوى بالكربون؛ أقوى من الحديد العادي.",
+    "ex2": "Stainless steel doesn't rust.",
+    "ex2_ar": "الاستيل المقاوم مش بيصدي.",
+    "rel": "iron, metal"
+   },
+   {
+    "w": "aluminium",
+    "ipa": "/ˌæləˈmɪniəm/",
+    "pron": "ألومينيوم",
+    "pos": "n.",
+    "ar": "ألومنيوم",
+    "ex": "The ladder is aluminium.",
+    "ex_ar": "السلم ألومنيوم.",
+    "use": "معدن خفيف فضي مش بيصدي (بريطاني) = aluminum (أمريكي).",
+    "ex2": "Aluminium foil wrapped the food.",
+    "ex2_ar": "ورق الألومنيوم لف الأكل.",
+    "rel": "steel, light"
+   },
+   {
+    "w": "rubber",
+    "ipa": "/ˈrʌbə/",
+    "pron": "رابر",
+    "pos": "n.",
+    "ar": "مطاط",
+    "ex": "The seal is made of rubber.",
+    "ex_ar": "الجوان معمول من المطاط.",
+    "use": "مادة مرنة مانعة للمية؛ وكمان استيكة (بريطاني).",
+    "ex2": "Rubber gloves protected her hands.",
+    "ex2_ar": "جوانتي مطاط حما إيديها.",
+    "rel": "elastic, seal"
+   },
+   {
+    "w": "glass",
+    "ipa": "/ɡlɑːs/",
+    "pron": "جلاس",
+    "pos": "n.",
+    "ar": "زجاج",
+    "ex": "The pane is thick glass.",
+    "ex_ar": "اللوح زجاج تقيل.",
+    "use": "مادة صلبة شفافة بتتعمل من الرمل.",
+    "ex2": "Broken glass covered the floor.",
+    "ex2_ar": "زجاج مكسور مغطي الأرض.",
+    "rel": "pane, window"
+   },
+   {
+    "w": "clay",
+    "ipa": "/kleɪ/",
+    "pron": "كلاي",
+    "pos": "n.",
+    "ar": "طين / صلصال",
+    "ex": "The pot is made of clay.",
+    "ex_ar": "الطاجن معمول من الطين.",
+    "use": "تراب لزج بيتشكل ويتحرق في الفرن.",
+    "ex2": "She shaped the clay on the wheel.",
+    "ex2_ar": "شكلت الطين على الدولاب.",
+    "rel": "mud, porcelain"
+   },
+   {
+    "w": "porcelain",
+    "ipa": "/ˈpɔːsəlɪn/",
+    "pron": "بورسلين",
+    "pos": "n.",
+    "ar": "بورسلين",
+    "ex": "The cups are fine porcelain.",
+    "ex_ar": "الفناجين بورسلين فاخر.",
+    "use": "سيراميك أبيض ناعم غالي.",
+    "ex2": "The porcelain vase shattered.",
+    "ex2_ar": "الفازة البورسلين اتكسرت.",
+    "rel": "china, clay"
+   },
+   {
+    "w": "marble",
+    "ipa": "/ˈmɑːbl/",
+    "pron": "ماربل",
+    "pos": "n.",
+    "ar": "رخام",
+    "ex": "The floor is white marble.",
+    "ex_ar": "الأرض رخام أبيض.",
+    "use": "حجر فاخر بعروق ملونة للأرضيات والتماثيل.",
+    "ex2": "Cold marble chilled her feet.",
+    "ex2_ar": "الرخام البارد برد رجليها.",
+    "rel": "granite, stone"
+   },
+   {
+    "w": "granite",
+    "ipa": "/ˈɡrænɪt/",
+    "pron": "جرانيت",
+    "pos": "n.",
+    "ar": "جرانيت",
+    "ex": "The worktop is granite.",
+    "ex_ar": "سطح المطبخ جرانيت.",
+    "use": "حجر صلب جداً بتحمل.",
+    "ex2": "Granite cliffs faced the sea.",
+    "ex2_ar": "منحدرات جرانيت قبالة البحر.",
+    "rel": "marble, limestone"
+   },
+   {
+    "w": "limestone",
+    "ipa": "/ˈlaɪmstəʊn/",
+    "pron": "لايم ستون",
+    "pos": "n.",
+    "ar": "حجر جيري",
+    "ex": "The cottage is built of limestone.",
+    "ex_ar": "الكوخ مبني من الحجر الجيري.",
+    "use": "حجر أبيض ناعم نسبياً بيتعمل منه الأسمنت.",
+    "ex2": "Limestone weathers slowly.",
+    "ex2_ar": "الحجر الجيري بيتآكل ببطء.",
+    "rel": "sandstone, granite"
+   },
+   {
+    "w": "sandstone",
+    "ipa": "/ˈsændstəʊn/",
+    "pron": "ساند ستون",
+    "pos": "n.",
+    "ar": "حجر رملي",
+    "ex": "The wall is red sandstone.",
+    "ex_ar": "السور حجر رملي أحمر.",
+    "use": "حجر متكون من رمل مضغوط.",
+    "ex2": "Sandstone is easy to carve.",
+    "ex2_ar": "الحجر الرملي سهل ينحت.",
+    "rel": "limestone, granite"
+   },
+   {
+    "w": "gravel",
+    "ipa": "/ˈɡrævl/",
+    "pron": "جرافل",
+    "pos": "n.",
+    "ar": "حصى",
+    "ex": "The path is covered in gravel.",
+    "ex_ar": "الطريق مغطى بالحصى.",
+    "use": "حصى صغير للطرق والجنائن.",
+    "ex2": "Gravel crunched underfoot.",
+    "ex2_ar": "الحصى بيطقطق تحت الرجل.",
+    "rel": "stone, pebble"
+   },
+   {
+    "w": "ash",
+    "ipa": "/æʃ/",
+    "pron": "آش",
+    "pos": "n.",
+    "ar": "رماد",
+    "ex": "Cold ash filled the fireplace.",
+    "ex_ar": "رماد بارد مالي المدفأة.",
+    "use": "الباقي الرمادي بعد الحرق؛ وكمان نوع شجر.",
+    "ex2": "She swept the ash away.",
+    "ex2_ar": "كنست الرماد.",
+    "rel": "cinders, soot"
+   },
+   {
+    "w": "pewter",
+    "ipa": "/ˈpjuːtə/",
+    "pron": "بيوتير",
+    "pos": "n.",
+    "ar": "معدن البيوتر",
+    "ex": "The tankard is pewter.",
+    "ex_ar": "الكوب المعدني بيوتر.",
+    "use": "سبيكة رمادية باهتة من القصدير للأواني القديمة.",
+    "ex2": "Pewter plates lined the shelf.",
+    "ex2_ar": "أطباق البيوتر على الرف.",
+    "rel": "tin, alloy"
+   },
+   {
+    "w": "zinc",
+    "ipa": "/zɪnk/",
+    "pron": "زينك",
+    "pos": "n.",
+    "ar": "زنك",
+    "ex": "The bucket is galvanised zinc.",
+    "ex_ar": "الجردل زنك مجلفن.",
+    "use": "معدن أبيض مزرق بيحمي الحديد من الصدأ.",
+    "ex2": "Zinc covered the roof.",
+    "ex2_ar": "الزنك مغطي السقف.",
+    "rel": "tin, metal"
+   },
+   {
+    "w": "nickel",
+    "ipa": "/ˈnɪkl/",
+    "pron": "نيكل",
+    "pos": "n.",
+    "ar": "نيكل",
+    "ex": "The coins contain nickel.",
+    "ex_ar": "العملات فيها نيكل.",
+    "use": "معدن فضي صلب بيدخل في السبائك والعملات.",
+    "ex2": "The tap is nickel-plated.",
+    "ex2_ar": "الحنفية مطلية نيكل.",
+    "rel": "chrome, zinc"
+   },
+   {
+    "w": "chrome",
+    "ipa": "/krəʊm/",
+    "pron": "كروم",
+    "pos": "n.",
+    "ar": "كروم",
+    "ex": "The taps are polished chrome.",
+    "ex_ar": "الحنفيات كروم ملمع.",
+    "use": "معدن لامع جداً للتشطيبات.",
+    "ex2": "Chrome trim shone on the car.",
+    "ex2_ar": "الكروم لامع على العربية.",
+    "rel": "nickel, shiny"
+   }
+  ],
+  "grammar": {
+   "title": "wish + past perfect",
+   "ar": "wish + past perfect = ندم على حاجة في الماضي: I wish I had bought brass taps. (يا ريتني اشتريت حنفيات نحاس). I wish I hadn't used cheap glue. (يا ريتني ما استخدمتش غراء رخيص). للندم دايماً past perfect بعد wish.",
+   "examples": [
+    [
+     "I wish I had bought brass taps.",
+     "يا ريتني اشتريت حنفيات نحاس."
+    ],
+    [
+     "I wish I hadn't used cheap glue.",
+     "يا ريتني ما استخدمتش غراء رخيص."
+    ],
+    [
+     "She wishes she had chosen marble.",
+     "بتتمنى لو كانت اختارت رخام."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "The tap rusted already.",
+    "ar": "الحنفية صديت بدري."
+   },
+   {
+    "spk": "B",
+    "text": "I wish I had bought brass ones.",
+    "ar": "يا ريتني اشتريت نحاس."
+   },
+   {
+    "spk": "A",
+    "text": "And the shelf fell down.",
+    "ar": "والرف وقع."
+   },
+   {
+    "spk": "B",
+    "text": "I wish I hadn't used cheap glue.",
+    "ar": "يا ريتني ما استخدمتش غراء رخيص."
+   },
+   {
+    "spk": "A",
+    "text": "The floor looks lovely though.",
+    "ar": "بس الأرض شكلها حلو."
+   },
+   {
+    "spk": "B",
+    "text": "Yes, marble was the right choice.",
+    "ar": "أيوه، الرخام كان اختيار صح."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "I wish I ___ bought brass taps.",
+    "options": [
+     "had",
+     "have",
+     "would",
+     "did"
+    ],
+    "answer": 0,
+    "why": "wish + past perfect للندم."
+   },
+   {
+    "type": "mcq",
+    "q": "'I wish I hadn't used cheap glue' expresses ___.",
+    "options": [
+     "regret about the past",
+     "a future plan",
+     "a present habit",
+     "advice"
+    ],
+    "answer": 0,
+    "why": "ندم على قرار ماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "Pipes that carry water are often made of ___.",
+    "options": [
+     "copper",
+     "clay",
+     "rubber",
+     "ash"
+    ],
+    "answer": 0,
+    "why": "copper = نحاس للمواسير."
+   },
+   {
+    "type": "mcq",
+    "q": "A light metal that doesn't rust is ___.",
+    "options": [
+     "aluminium",
+     "lead",
+     "iron",
+     "copper"
+    ],
+    "answer": 0,
+    "why": "aluminium = ألومنيوم خفيف."
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"bronze\" mean?",
+    "options": [
+     "ألومنيوم",
+     "برونز",
+     "صلب / استيل",
+     "رصاص (معدن)"
+    ],
+    "answer": 1,
+    "why": "bronze = برونز"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"porcelain\" mean?",
+    "options": [
+     "رخام",
+     "جرانيت",
+     "حجر جيري",
+     "بورسلين"
+    ],
+    "answer": 3,
+    "why": "porcelain = بورسلين"
+   },
+   {
+    "type": "fill",
+    "q": "The statue is ___.",
+    "answers": [
+     "bronze"
+    ],
+    "why": "الكلمة المناسبة هنا: bronze (برونز)"
+   },
+   {
+    "type": "fill",
+    "q": "The pane is thick ___.",
+    "answers": [
+     "glass"
+    ],
+    "why": "الكلمة المناسبة هنا: glass (زجاج)"
+   },
+   {
+    "type": "fill",
+    "q": "The cottage is built of ___.",
+    "answers": [
+     "limestone"
+    ],
+    "why": "الكلمة المناسبة هنا: limestone (حجر جيري)"
+   },
+   {
+    "type": "fill",
+    "q": "The bucket is galvanised ___.",
+    "answers": [
+     "zinc"
+    ],
+    "why": "الكلمة المناسبة هنا: zinc (زنك)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "bought",
+     "I",
+     "wish",
+     "I",
+     "brass",
+     "had",
+     "taps."
+    ],
+    "answer": "I wish I had bought brass taps.",
+    "hint": "يا ريتني اشتريت حنفيات نحاس.",
+    "why": "الجملة الصح: I wish I had bought brass taps."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يا ريتني ما استخدمتش غراء رخيص.",
+    "answers": [
+     "I wish I hadn't used cheap glue."
+    ],
+    "why": "الجملة: I wish I hadn't used cheap glue."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wish",
+     "I",
+     "bought",
+     "brass",
+     "ones.",
+     "I",
+     "had"
+    ],
+    "answer": "I wish I had bought brass ones.",
+    "hint": "يا ريتني اشتريت نحاس.",
+    "why": "الجملة الصح: I wish I had bought brass ones."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يا ريتني ما استخدمتش غراء رخيص.",
+    "answers": [
+     "I wish I hadn't used cheap glue."
+    ],
+    "why": "الجملة: I wish I hadn't used cheap glue."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "What does \"brass\" mean?",
+    "options": [
+     "حجر جيري",
+     "طين / صلصال",
+     "صلب / استيل",
+     "نحاس أصفر"
+    ],
+    "answer": 3,
+    "why": "brass = نحاس أصفر"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"aluminium\" mean?",
+    "options": [
+     "معدن البيوتر",
+     "حجر جيري",
+     "طين / صلصال",
+     "ألومنيوم"
+    ],
+    "answer": 3,
+    "why": "aluminium = ألومنيوم"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"clay\" mean?",
+    "options": [
+     "كروم",
+     "طين / صلصال",
+     "جرانيت",
+     "رماد"
+    ],
+    "answer": 1,
+    "why": "clay = طين / صلصال"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"sandstone\" mean?",
+    "options": [
+     "نحاس",
+     "صلب / استيل",
+     "حجر رملي",
+     "معدن البيوتر"
+    ],
+    "answer": 2,
+    "why": "sandstone = حجر رملي"
+   },
+   {
+    "type": "mcq",
+    "q": "What does \"nickel\" mean?",
+    "options": [
+     "نحاس أصفر",
+     "بورسلين",
+     "نيكل",
+     "ألومنيوم"
+    ],
+    "answer": 2,
+    "why": "nickel = نيكل"
+   }
+  ],
+  "rev": 2026120227
  }
 ]
