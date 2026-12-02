@@ -391,6 +391,51 @@
      "انا بخير شكرا"
     ],
     "why": "I'm fine, thank you = بخير، شكرا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "My",
+     "Omar.",
+     "name"
+    ],
+    "answer": "My name is Omar.",
+    "hint": "اسمي عمر.",
+    "why": "الجملة الصح: My name is Omar."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا سارة، تشرفت بمعرفتك.",
+    "answers": [
+     "I'm Sara, nice to meet you."
+    ],
+    "why": "الجملة: I'm Sara, nice to meet you."
+   },
+   {
+    "type": "order",
+    "words": [
+     "What's",
+     "your",
+     "I'm",
+     "name?",
+     "Sara.",
+     "morning!",
+     "Good"
+    ],
+    "answer": "Good morning! I'm Sara. What's your name?",
+    "hint": "صباح الخير! أنا سارة. ما اسمك؟",
+    "why": "الجملة الصح: Good morning! I'm Sara. What's your name?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "صباح الخير يا سارة. اسمي عمر.",
+    "answers": [
+     "Good morning, Sara. My name is Omar."
+    ],
+    "why": "الجملة: Good morning, Sara. My name is Omar."
    }
   ],
   "quiz": [
@@ -459,7 +504,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u1-l2",
@@ -852,6 +897,51 @@
      "إحنا طلبة"
     ],
     "why": "We are students = احنا طلبة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "am",
+     "I",
+     "from",
+     "Egypt."
+    ],
+    "answer": "I am from Egypt.",
+    "hint": "أنا من مصر.",
+    "why": "الجملة الصح: I am from Egypt."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي مدرسة.",
+    "answers": [
+     "She is a teacher."
+    ],
+    "why": "الجملة: She is a teacher."
+   },
+   {
+    "type": "order",
+    "words": [
+     "am.",
+     "is",
+     "name",
+     "I",
+     "Karim.",
+     "Yes,",
+     "My"
+    ],
+    "answer": "Yes, I am. My name is Karim.",
+    "hint": "أيوه. اسمي كريم.",
+    "why": "الجملة الصح: Yes, I am. My name is Karim."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "جميل. يبقى احنا في نفس الفصل.",
+    "answers": [
+     "Great. We're in the same class, then."
+    ],
+    "why": "الجملة: Great. We're in the same class, then."
    }
   ],
   "quiz": [
@@ -920,7 +1010,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u1-l3",
@@ -1309,6 +1399,52 @@
      "ده موبايلك؟"
     ],
     "why": "Is this your phone? = ده موبايلك؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Sara.",
+     "This",
+     "is",
+     "my",
+     "friend,"
+    ],
+    "answer": "This is my friend, Sara.",
+    "hint": "دي صاحبتي سارة.",
+    "why": "الجملة الصح: This is my friend, Sara."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اسمه عمر واسمها سارة.",
+    "answers": [
+     "His name is Omar and her name is Sara."
+    ],
+    "why": "الجملة: His name is Omar and her name is Sara."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "my",
+     "Hi,",
+     "This",
+     "Layla.",
+     "friend,",
+     "Sara."
+    ],
+    "answer": "Hi, Layla. This is my friend, Sara.",
+    "hint": "أهلا يا ليلى. دي صاحبتي سارة.",
+    "why": "الجملة الصح: Hi, Layla. This is my friend, Sara."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بجد؟ ابن خالتي ساكن في المنصورة كمان.",
+    "answers": [
+     "Really? My cousin lives in Mansoura too."
+    ],
+    "why": "الجملة: Really? My cousin lives in Mansoura too."
    }
   ],
   "quiz": [
@@ -1377,7 +1513,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u1-test",
@@ -1670,6 +1806,30 @@
      "اسمها ساره وهي طالبه"
     ],
     "why": "Her name is Sara and she is a student."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Good",
+     "you",
+     "new",
+     "a",
+     "student?",
+     "afternoon.",
+     "Are"
+    ],
+    "answer": "Good afternoon. Are you a new student?",
+    "hint": "مساء الخير. أنت طالب جديد؟",
+    "why": "الجملة الصح: Good afternoon. Are you a new student?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه. اسمي هناء.",
+    "answers": [
+     "Yes, I am. My name is Hana."
+    ],
+    "why": "الجملة: Yes, I am. My name is Hana."
    }
   ],
   "quiz": [
@@ -1726,7 +1886,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u2-l1",
@@ -2118,6 +2278,51 @@
      "في 5 طلبة في الفصل"
     ],
     "why": "There are five students = في خمسة طلبة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "years",
+     "old.",
+     "I'm",
+     "twenty"
+    ],
+    "answer": "I'm twenty years old.",
+    "hint": "عندي عشرين سنة.",
+    "why": "الجملة الصح: I'm twenty years old."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أختي عندها سنة.",
+    "answers": [
+     "My sister is one year old."
+    ],
+    "why": "الجملة: My sister is one year old."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Yes,",
+     "am.",
+     "I",
+     "Youssef.",
+     "My",
+     "name",
+     "is"
+    ],
+    "answer": "Yes, I am. My name is Youssef.",
+    "hint": "أيوه. اسمي يوسف.",
+    "why": "الجملة الصح: Yes, I am. My name is Youssef."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا منى. عندك كام سنة يا يوسف؟",
+    "answers": [
+     "I'm Mona. How old are you, Youssef?"
+    ],
+    "why": "الجملة: I'm Mona. How old are you, Youssef?"
    }
   ],
   "quiz": [
@@ -2186,7 +2391,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u2-l2",
@@ -2574,6 +2779,56 @@
      "رقم موبايلي صفر واحد صفر"
     ],
     "why": "My phone number is zero one zero."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "email",
+     "I",
+     "and",
+     "phone",
+     "address.",
+     "an",
+     "have"
+    ],
+    "answer": "I have a phone and an email address.",
+    "hint": "عندي تليفون وعنوان إيميل.",
+    "why": "الجملة الصح: I have a phone and an email address."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي مدرسة إنجليزي.",
+    "answers": [
+     "She is an English teacher."
+    ],
+    "why": "الجملة: She is an English teacher."
+   },
+   {
+    "type": "order",
+    "words": [
+     "name,",
+     "Good",
+     "have",
+     "I",
+     "your",
+     "morning.",
+     "please?",
+     "Can"
+    ],
+    "answer": "Good morning. Can I have your name, please?",
+    "hint": "صباح الخير. ممكن اسمك من فضلك؟",
+    "why": "الجملة الصح: Good morning. Can I have your name, please?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اسم عيلتك بيتهجّى إزاي؟",
+    "answers": [
+     "How do you spell your surname?"
+    ],
+    "why": "الجملة: How do you spell your surname?"
    }
   ],
   "quiz": [
@@ -2642,7 +2897,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u2-l3",
@@ -3031,6 +3286,56 @@
      "بخلص الشغل الساعة اربعة"
     ],
     "why": "I finish work at four o'clock."
+   },
+   {
+    "type": "order",
+    "words": [
+     "eight.",
+     "What",
+     "half",
+     "time",
+     "it?",
+     "past",
+     "is",
+     "—",
+     "It's"
+    ],
+    "answer": "What time is it? — It's half past eight.",
+    "hint": "الساعة كام؟ — تمانية ونص.",
+    "why": "الجملة الصح: What time is it? — It's half past eight."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الحصة بتبدأ الساعة تسعة.",
+    "answers": [
+     "The class starts at nine o'clock."
+    ],
+    "why": "الجملة: The class starts at nine o'clock."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Let's",
+     "Yes,",
+     "late.",
+     "I'm",
+     "go",
+     "in.",
+     "never"
+    ],
+    "answer": "Yes, I'm never late. Let's go in.",
+    "hint": "أيوه، عمري ما بتأخر. يلا ندخل.",
+    "why": "الجملة الصح: Yes, I'm never late. Let's go in."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لو سمحت، الساعة كام؟",
+    "answers": [
+     "Excuse me, what time is it?"
+    ],
+    "why": "الجملة: Excuse me, what time is it?"
    }
   ],
   "quiz": [
@@ -3099,7 +3404,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u2-test",
@@ -3393,6 +3698,30 @@
      "الساعة 9 إلا ربع"
     ],
     "why": "quarter to nine = إلا ربع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "what",
+     "does",
+     "class",
+     "start?",
+     "your",
+     "time",
+     "And"
+    ],
+    "answer": "And what time does your class start?",
+    "hint": "وحصتك بتبدأ الساعة كام؟",
+    "why": "الجملة الصح: And what time does your class start?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الساعة ستة إلا ربع بالليل.",
+    "answers": [
+     "At quarter to six in the evening."
+    ],
+    "why": "الجملة: At quarter to six in the evening."
    }
   ],
   "quiz": [
@@ -3451,7 +3780,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u3-l1",
@@ -3840,6 +4169,52 @@
      "أبوي وأمي ساكنين في الجيزة"
     ],
     "why": "My parents live in Giza."
+   },
+   {
+    "type": "order",
+    "words": [
+     "name",
+     "is",
+     "My",
+     "father's",
+     "Ahmed."
+    ],
+    "answer": "My father's name is Ahmed.",
+    "hint": "اسم بابا أحمد.",
+    "why": "الجملة الصح: My father's name is Ahmed."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أخو سارة دكتور.",
+    "answers": [
+     "Sara's brother is a doctor."
+    ],
+    "why": "الجملة: Sara's brother is a doctor."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Is",
+     "family?",
+     "a",
+     "your",
+     "this",
+     "of",
+     "photo"
+    ],
+    "answer": "Is this a photo of your family?",
+    "hint": "دي صورة عيلتك؟",
+    "why": "الجملة الصح: Is this a photo of your family?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ده أخويا علي. عنده خمسة وعشرين.",
+    "answers": [
+     "That's my brother, Ali. He's twenty-five."
+    ],
+    "why": "الجملة: That's my brother, Ali. He's twenty-five."
    }
   ],
   "quiz": [
@@ -3909,7 +4284,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u3-l2",
@@ -4297,6 +4672,52 @@
      "عمي عنده لحيه قصيره"
     ],
     "why": "My uncle has a short beard."
+   },
+   {
+    "type": "order",
+    "words": [
+     "has",
+     "long",
+     "sister",
+     "black",
+     "hair.",
+     "My"
+    ],
+    "answer": "My sister has long black hair.",
+    "hint": "أختي شعرها طويل وأسود.",
+    "why": "الجملة الصح: My sister has long black hair."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو طويل ونحيف.",
+    "answers": [
+     "He is tall and slim."
+    ],
+    "why": "الجملة: He is tall and slim."
+   },
+   {
+    "type": "order",
+    "words": [
+     "with",
+     "that",
+     "man",
+     "glasses?",
+     "is",
+     "Who"
+    ],
+    "answer": "Who is that man with glasses?",
+    "hint": "مين الراجل اللي بالنظارة ده؟",
+    "why": "الجملة الصح: Who is that man with glasses?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "والست اللي جنبه؟",
+    "answers": [
+     "And the woman next to him?"
+    ],
+    "why": "الجملة: And the woman next to him?"
    }
   ],
   "quiz": [
@@ -4365,7 +4786,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u3-l3",
@@ -4759,6 +5180,51 @@
      "هي ليس عندها سيارة"
     ],
     "why": "hasn't got = معندوش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "two",
+     "sisters.",
+     "got",
+     "I've"
+    ],
+    "answer": "I've got two sisters.",
+    "hint": "عندي أختين.",
+    "why": "الجملة الصح: I've got two sisters."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندها موبايل جديد.",
+    "answers": [
+     "She's got a new phone."
+    ],
+    "why": "الجملة: She's got a new phone."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sisters?",
+     "you",
+     "brothers",
+     "got",
+     "Have",
+     "or",
+     "any"
+    ],
+    "answer": "Have you got any brothers or sisters?",
+    "hint": "عندك أخوات؟",
+    "why": "الجملة الصح: Have you got any brothers or sisters?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندي أخت واحدة. هي طالبة.",
+    "answers": [
+     "I've got one sister. She's a student."
+    ],
+    "why": "الجملة: I've got one sister. She's a student."
    }
   ],
   "quiz": [
@@ -4827,7 +5293,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u3-test",
@@ -5122,6 +5588,29 @@
      "مراته عندها شعر طويل"
     ],
     "why": "His wife has got long hair."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "family?",
+     "got",
+     "big",
+     "a",
+     "Have"
+    ],
+    "answer": "Have you got a big family?",
+    "hint": "عندك عيلة كبيرة؟",
+    "why": "الجملة الصح: Have you got a big family?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه. عندي تلاتة أخوات ولاد وأختين.",
+    "answers": [
+     "Yes. I've got three brothers and two sisters."
+    ],
+    "why": "الجملة: Yes. I've got three brothers and two sisters."
    }
   ],
   "quiz": [
@@ -5179,7 +5668,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u4-l1",
@@ -5570,6 +6059,56 @@
      "لا توجد كراسي في الغرفة"
     ],
     "why": "There aren't any = مفيش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "room.",
+     "desk",
+     "my",
+     "a",
+     "and",
+     "in",
+     "There",
+     "a",
+     "is",
+     "bed"
+    ],
+    "answer": "There is a bed and a desk in my room.",
+    "hint": "في سرير ومكتب في أوضتي.",
+    "why": "الجملة الصح: There is a bed and a desk in my room."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في تلات أوض في شقتي.",
+    "answers": [
+     "There are three rooms in my flat."
+    ],
+    "why": "الجملة: There are three rooms in my flat."
+   },
+   {
+    "type": "order",
+    "words": [
+     "your",
+     "And",
+     "is",
+     "bedroom?",
+     "in",
+     "what"
+    ],
+    "answer": "And what is in your bedroom?",
+    "hint": "وفي أوضة نومك إيه؟",
+    "why": "الجملة الصح: And what is in your bedroom?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مفيش كراسي، بس في كنبة.",
+    "answers": [
+     "There aren't any chairs, but there's a sofa."
+    ],
+    "why": "الجملة: There aren't any chairs, but there's a sofa."
    }
   ],
   "quiz": [
@@ -5627,7 +6166,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u4-l2",
@@ -6014,6 +6553,54 @@
      "هل يوجد حليب"
     ],
     "why": "Is there any milk? = في لبن؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "some",
+     "fridge.",
+     "the",
+     "There",
+     "milk",
+     "is",
+     "in"
+    ],
+    "answer": "There is some milk in the fridge.",
+    "hint": "في لبن في التلاجة.",
+    "why": "الجملة الصح: There is some milk in the fridge."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مفيش بيض.",
+    "answers": [
+     "There aren't any eggs."
+    ],
+    "why": "الجملة: There aren't any eggs."
+   },
+   {
+    "type": "order",
+    "words": [
+     "There",
+     "eggs,",
+     "cheese.",
+     "bread",
+     "are",
+     "and",
+     "some"
+    ],
+    "answer": "There are eggs, bread and some cheese.",
+    "hint": "في بيض وعيش وشوية جبنة.",
+    "why": "الجملة الصح: There are eggs, bread and some cheese."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "تمام. الفطار جاهز في خمس دقايق.",
+    "answers": [
+     "OK. Breakfast is ready in five minutes."
+    ],
+    "why": "الجملة: OK. Breakfast is ready in five minutes."
    }
   ],
   "quiz": [
@@ -6071,7 +6658,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u4-l3",
@@ -6458,6 +7045,56 @@
      "المطبخ جنب الحمامة"
     ],
     "why": "next to = جنب."
+   },
+   {
+    "type": "order",
+    "words": [
+     "—",
+     "bed.",
+     "phone?",
+     "on",
+     "is",
+     "the",
+     "It's",
+     "Where",
+     "my"
+    ],
+    "answer": "Where is my phone? — It's on the bed.",
+    "hint": "فين موبايلي؟ — على السرير.",
+    "why": "الجملة الصح: Where is my phone? — It's on the bed."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المفاتيح في شنطتي.",
+    "answers": [
+     "The keys are in my bag."
+    ],
+    "why": "الجملة: The keys are in my bag."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bathroom?",
+     "And",
+     "the",
+     "you.",
+     "where",
+     "is",
+     "Thank"
+    ],
+    "answer": "Thank you. And where is the bathroom?",
+    "hint": "شكرا. وفين الحمام؟",
+    "why": "الجملة الصح: Thank you. And where is the bathroom?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لو سمحت، فين مفتاحي؟",
+    "answers": [
+     "Excuse me, where is my key?"
+    ],
+    "why": "الجملة: Excuse me, where is my key?"
    }
   ],
   "quiz": [
@@ -6518,7 +7155,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u4-test",
@@ -6813,6 +7450,30 @@
      "مفيش بيضه"
     ],
     "why": "There aren't any = مفيش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "kitchen?",
+     "there",
+     "the",
+     "any",
+     "food",
+     "Is",
+     "in"
+    ],
+    "answer": "Is there any food in the kitchen?",
+    "hint": "في أكل في المطبخ؟",
+    "why": "الجملة الصح: Is there any food in the kitchen?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شقتك قريبة من المترو؟",
+    "answers": [
+     "Is your flat near the metro?"
+    ],
+    "why": "الجملة: Is your flat near the metro?"
    }
   ],
   "quiz": [
@@ -6871,7 +7532,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u5-l1",
@@ -7261,6 +7922,57 @@
      "هي لا تطبخ يوم الجمعة"
     ],
     "why": "doesn't = مش / ما ... ش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "at",
+     "I",
+     "up",
+     "get",
+     "six",
+     "wake",
+     "up",
+     "fifteen.",
+     "and",
+     "six",
+     "at"
+    ],
+    "answer": "I wake up at six and get up at six fifteen.",
+    "hint": "بصحى الساعة ستة وبقوم ستة وربع.",
+    "why": "الجملة الصح: I wake up at six and get up at six fifteen."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي بتفطر مع عيلتها.",
+    "answers": [
+     "She has breakfast with her family."
+    ],
+    "why": "الجملة: She has breakfast with her family."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "do",
+     "What",
+     "up?",
+     "time",
+     "wake"
+    ],
+    "answer": "What time do you wake up?",
+    "hint": "بتصحى الساعة كام؟",
+    "why": "الجملة الصح: What time do you wake up?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتفطر في البيت؟",
+    "answers": [
+     "Do you have breakfast at home?"
+    ],
+    "why": "الجملة: Do you have breakfast at home?"
    }
   ],
   "quiz": [
@@ -7331,7 +8043,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u5-l2",
@@ -7720,6 +8432,55 @@
      "هل هو عادة يتغدى عند الظهر؟"
     ],
     "why": "Does ... usually = عادةً + سؤال."
+   },
+   {
+    "type": "order",
+    "words": [
+     "work",
+     "—",
+     "don't.",
+     "No,",
+     "Do",
+     "you",
+     "Friday?",
+     "on",
+     "I"
+    ],
+    "answer": "Do you work on Friday? — No, I don't.",
+    "hint": "بتشتغل يوم الجمعة؟ — لأ.",
+    "why": "الجملة الصح: Do you work on Friday? — No, I don't."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أختك بتدرس إنجليزي؟ — أيوه.",
+    "answers": [
+     "Does your sister study English? — Yes, she does."
+    ],
+    "why": "الجملة: Does your sister study English? — Yes, she does."
+   },
+   {
+    "type": "order",
+    "words": [
+     "your",
+     "start?",
+     "day",
+     "time",
+     "What",
+     "does"
+    ],
+    "answer": "What time does your day start?",
+    "hint": "يومك بيبدأ الساعة كام؟",
+    "why": "الجملة الصح: What time does your day start?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مرتين في الأسبوع. عمري ما بدرس نص الليل!",
+    "answers": [
+     "Twice a week. I never study at midnight!"
+    ],
+    "why": "الجملة: Twice a week. I never study at midnight!"
    }
   ],
   "quiz": [
@@ -7792,7 +8553,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u5-l3",
@@ -8182,6 +8943,53 @@
      "الدورة تبدأ في أكتوبر"
     ],
     "why": "in + شهر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "on",
+     "My",
+     "birthday",
+     "17",
+     "January.",
+     "is"
+    ],
+    "answer": "My birthday is on 17 January.",
+    "hint": "عيد ميلادي يوم 17 يناير.",
+    "why": "الجملة الصح: My birthday is on 17 January."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الكورس بيبدأ في سبتمبر.",
+    "answers": [
+     "The course starts in September."
+    ],
+    "why": "الجملة: The course starts in September."
+   },
+   {
+    "type": "order",
+    "words": [
+     "third",
+     "on",
+     "September,",
+     "September.",
+     "In",
+     "the",
+     "of"
+    ],
+    "answer": "In September, on the third of September.",
+    "hint": "في سبتمبر، يوم 3 سبتمبر.",
+    "why": "الجملة الصح: In September, on the third of September."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندك وقت يوم الخميس الصبح؟",
+    "answers": [
+     "Do you have time on Thursday morning?"
+    ],
+    "why": "الجملة: Do you have time on Thursday morning?"
    }
   ],
   "quiz": [
@@ -8251,7 +9059,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u5-test",
@@ -8551,6 +9359,29 @@
      "عيد ميلادي يوم الحادي والعشرين من مارس"
     ],
     "why": "on + تاريخ."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "up?",
+     "get",
+     "What",
+     "do",
+     "time"
+    ],
+    "answer": "What time do you get up?",
+    "hint": "بتقوم الساعة كام؟",
+    "why": "الجملة الصح: What time do you get up?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الساعة ستة. أنا دايماً بفطر في البيت.",
+    "answers": [
+     "At six. I always have breakfast at home."
+    ],
+    "why": "الجملة: At six. I always have breakfast at home."
    }
   ],
   "quiz": [
@@ -8609,7 +9440,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u6-l1",
@@ -8999,6 +9830,52 @@
      "المادة دي سهلة لي"
     ],
     "why": "easy for me = سهلة عليّا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "got",
+     "I've",
+     "a",
+     "new",
+     "notebook."
+    ],
+    "answer": "I've got a new notebook.",
+    "hint": "عندي كشكول جديد.",
+    "why": "الجملة الصح: I've got a new notebook."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندها قاموسين.",
+    "answers": [
+     "She has got two dictionaries."
+    ],
+    "why": "الجملة: She has got two dictionaries."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Is",
+     "difficult",
+     "English",
+     "a",
+     "you?",
+     "for",
+     "subject"
+    ],
+    "answer": "Is English a difficult subject for you?",
+    "hint": "الإنجليزي مادة صعبة عليك؟",
+    "why": "الجملة الصح: Is English a difficult subject for you?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "سهل دلوقتي. بتمرن كل يوم.",
+    "answers": [
+     "It's easy now. I practice every day."
+    ],
+    "why": "الجملة: It's easy now. I practice every day."
    }
   ],
   "quiz": [
@@ -9069,7 +9946,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u6-l2",
@@ -9459,6 +10336,56 @@
      "تقدر تشرحها تاني؟"
     ],
     "why": "Can you...? = ممكن...؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "understand",
+     "fast.",
+     "can't",
+     "can",
+     "English,",
+     "I",
+     "I",
+     "but",
+     "speak"
+    ],
+    "answer": "I can understand English, but I can't speak fast.",
+    "hint": "أنا بفهم إنجليزي، بس مش بقدر أتكلم بسرعة.",
+    "why": "الجملة الصح: I can understand English, but I can't speak fast."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن تشرح القاعدة دي؟ — أيوه.",
+    "answers": [
+     "Can you explain this rule? — Yes, I can."
+    ],
+    "why": "الجملة: Can you explain this rule? — Yes, I can."
+   },
+   {
+    "type": "order",
+    "words": [
+     "question?",
+     "with",
+     "this",
+     "you",
+     "Can",
+     "help",
+     "me"
+    ],
+    "answer": "Can you help me with this question?",
+    "hint": "ممكن تساعدني في السؤال ده؟",
+    "why": "الجملة الصح: Can you help me with this question?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "طبعاً. إيه اللي مش فاهمه؟",
+    "answers": [
+     "Of course. What don't you understand?"
+    ],
+    "why": "الجملة: Of course. What don't you understand?"
    }
   ],
   "quiz": [
@@ -9527,7 +10454,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u6-l3",
@@ -9918,6 +10845,53 @@
      "لا يجب أن تأتي يوم الجمعة"
     ],
     "why": "don't have to = مش لازم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "teacher.",
+     "must",
+     "You",
+     "to",
+     "the",
+     "listen"
+    ],
+    "answer": "You must listen to the teacher.",
+    "hint": "لازم تسمع للمدرس.",
+    "why": "الجملة الصح: You must listen to the teacher."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممنوع تستخدم الموبايل في الفصل.",
+    "answers": [
+     "You mustn't use your phone in class."
+    ],
+    "why": "الجملة: You mustn't use your phone in class."
+   },
+   {
+    "type": "order",
+    "words": [
+     "class?",
+     "rules",
+     "in",
+     "What",
+     "the",
+     "your",
+     "are"
+    ],
+    "answer": "What are the rules in your class?",
+    "hint": "إيه القواعد في فصلك؟",
+    "why": "الجملة الصح: What are the rules in your class?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم تجيبوا كتبكم؟",
+    "answers": [
+     "Must you bring your own books?"
+    ],
+    "why": "الجملة: Must you bring your own books?"
    }
   ],
   "quiz": [
@@ -9989,7 +10963,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u6-test",
@@ -10288,6 +11262,30 @@
      "هل يمكن أن تعيرني قاموسك؟"
     ],
     "why": "lend me = تسلّفني."
+   },
+   {
+    "type": "order",
+    "words": [
+     "this",
+     "with",
+     "help",
+     "me",
+     "you",
+     "Can",
+     "exercise?"
+    ],
+    "answer": "Can you help me with this exercise?",
+    "hint": "ممكن تساعدني في التمرين ده؟",
+    "why": "الجملة الصح: Can you help me with this exercise?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه. عندنا إنجليزي يوم الثلاث.",
+    "answers": [
+     "Yes, I have. We have English on Tuesday."
+    ],
+    "why": "الجملة: Yes, I have. We have English on Tuesday."
    }
   ],
   "quiz": [
@@ -10358,7 +11356,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u7-l1",
@@ -10747,6 +11745,64 @@
      "ماذا تعمل أختك؟"
     ],
     "why": "What does ... do? = شغلها إيه؟"
+   },
+   {
+    "type": "order",
+    "words": [
+     "—",
+     "weekend.",
+     "at",
+     "the",
+     "do?",
+     "you",
+     "I'm",
+     "shop",
+     "but",
+     "What",
+     "in",
+     "student,",
+     "a",
+     "a",
+     "do",
+     "work",
+     "I"
+    ],
+    "answer": "What do you do? — I'm a student, but I work in a shop at the weekend.",
+    "hint": "شغلك إيه؟ — أنا طالب، بس بشتغل في محل في الويك إند.",
+    "why": "الجملة الصح: What do you do? — I'm a student, but I work in a shop at the weekend."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أبويا مهندس.",
+    "answers": [
+     "My father is an engineer."
+    ],
+    "why": "الجملة: My father is an engineer."
+   },
+   {
+    "type": "order",
+    "words": [
+     "What",
+     "he",
+     "your",
+     "does",
+     "brother?",
+     "do?",
+     "And"
+    ],
+    "answer": "And your brother? What does he do?",
+    "hint": "وأخوك؟ بيشتغل إيه؟",
+    "why": "الجملة الصح: And your brother? What does he do?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو مهندس في شركة كبيرة.",
+    "answers": [
+     "He's an engineer in a big company."
+    ],
+    "why": "الجملة: He's an engineer in a big company."
    }
   ],
   "quiz": [
@@ -10816,7 +11872,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u7-l2",
@@ -11207,6 +12263,55 @@
      "مديري بيعملنا تدريب كل شهر"
     ],
     "why": "gives us = بيدينا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "I",
+     "small",
+     "for",
+     "company",
+     "Cairo.",
+     "a",
+     "work",
+     "in"
+    ],
+    "answer": "I work for a small company in Cairo.",
+    "hint": "بشتغل في شركة صغيرة في القاهرة.",
+    "why": "الجملة الصح: I work for a small company in Cairo."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي بتشتغل في بنك في وسط البلد.",
+    "answers": [
+     "She works at a bank in the city centre."
+    ],
+    "why": "الجملة: She works at a bank in the city centre."
+   },
+   {
+    "type": "order",
+    "words": [
+     "we",
+     "Yes,",
+     "morning.",
+     "meeting",
+     "every",
+     "a",
+     "have"
+    ],
+    "answer": "Yes, we have a meeting every morning.",
+    "hint": "أيوه، عندنا اجتماع كل صباح.",
+    "why": "الجملة الصح: Yes, we have a meeting every morning."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بشتغل في شركة صغيرة في القاهرة.",
+    "answers": [
+     "I work for a small company in Cairo."
+    ],
+    "why": "الجملة: I work for a small company in Cairo."
    }
   ],
   "quiz": [
@@ -11277,7 +12382,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u7-l3",
@@ -11667,6 +12772,55 @@
      "عايز أشتغل في شركة عالمية"
     ],
     "why": "I'd like to = أحب / أود."
+   },
+   {
+    "type": "order",
+    "words": [
+     "for",
+     "new",
+     "job.",
+     "apply",
+     "I",
+     "a",
+     "to",
+     "want"
+    ],
+    "answer": "I want to apply for a new job.",
+    "hint": "عايز أقدّم على شغل جديد.",
+    "why": "الجملة الصح: I want to apply for a new job."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي عايزة تدخل الجامعة السنة الجاية.",
+    "answers": [
+     "She wants to study at university next year."
+    ],
+    "why": "الجملة: She wants to study at university next year."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "continue",
+     "you",
+     "do",
+     "want",
+     "And",
+     "studying?"
+    ],
+    "answer": "And do you want to continue studying?",
+    "hint": "وعايز تكمل دراسة؟",
+    "why": "الجملة الصح: And do you want to continue studying?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عايز تعمل إيه بعد الجامعة؟",
+    "answers": [
+     "What do you want to do after university?"
+    ],
+    "why": "الجملة: What do you want to do after university?"
    }
   ],
   "quiz": [
@@ -11742,7 +12896,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u7-test",
@@ -12041,6 +13195,31 @@
      "جدولي كامل هذا الأسبوع"
     ],
     "why": "full = مليان."
+   },
+   {
+    "type": "order",
+    "words": [
+     "experience.",
+     "and",
+     "Yes,",
+     "a",
+     "lot",
+     "has",
+     "he",
+     "of"
+    ],
+    "answer": "Yes, and he has a lot of experience.",
+    "hint": "أيوه، وعنده خبرة كبيرة.",
+    "why": "الجملة الصح: Yes, and he has a lot of experience."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "وإنت؟ عايز تعمل إيه؟",
+    "answers": [
+     "And you? What do you want to do?"
+    ],
+    "why": "الجملة: And you? What do you want to do?"
    }
   ],
   "quiz": [
@@ -12112,7 +13291,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u8-l1",
@@ -12502,6 +13681,52 @@
      "في خصم عشرين في المية النهاردة"
     ],
     "why": "discount = خصم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "How",
+     "is",
+     "much",
+     "this",
+     "bag?"
+    ],
+    "answer": "How much is this bag?",
+    "hint": "الشنطة دي بكام؟",
+    "why": "الجملة الصح: How much is this bag?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الجزم دي بكام؟ — 400 جنيه.",
+    "answers": [
+     "How much are these shoes? — They're 400 pounds."
+    ],
+    "why": "الجملة: How much are these shoes? — They're 400 pounds."
+   },
+   {
+    "type": "order",
+    "words": [
+     "how",
+     "me,",
+     "much",
+     "Excuse",
+     "is",
+     "bag?",
+     "this"
+    ],
+    "answer": "Excuse me, how much is this bag?",
+    "hint": "لو سمحت، الشنطة دي بكام؟",
+    "why": "الجملة الصح: Excuse me, how much is this bag?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بكام بالخصم؟",
+    "answers": [
+     "How much is it with the discount?"
+    ],
+    "why": "الجملة: How much is it with the discount?"
    }
   ],
   "quiz": [
@@ -12571,7 +13796,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u8-l2",
@@ -12962,6 +14187,55 @@
      "البس الجاكيت بتاعك قبل ما تنزل"
     ],
     "why": "put on = يلبس."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wearing",
+     "I'm",
+     "shirt",
+     "trousers.",
+     "black",
+     "white",
+     "a",
+     "and"
+    ],
+    "answer": "I'm wearing a white shirt and black trousers.",
+    "hint": "أنا لابس قميص أبيض وبنطلون أسود.",
+    "why": "الجملة الصح: I'm wearing a white shirt and black trousers."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "البس بالطو، الجو برد بره.",
+    "answers": [
+     "Put on your coat, it's cold outside."
+    ],
+    "why": "الجملة: Put on your coat, it's cold outside."
+   },
+   {
+    "type": "order",
+    "words": [
+     "it",
+     "colour.",
+     "I",
+     "that",
+     "like",
+     "new?",
+     "Is"
+    ],
+    "answer": "I like that colour. Is it new?",
+    "hint": "بحب اللون ده. جديد؟",
+    "why": "الجملة الصح: I like that colour. Is it new?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه، اشتريته في التخفيضات.",
+    "answers": [
+     "Yes, I bought it in the sale."
+    ],
+    "why": "الجملة: Yes, I bought it in the sale."
    }
   ],
   "quiz": [
@@ -13031,7 +14305,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u8-l3",
@@ -13421,6 +14695,52 @@
      "انت عايز كام قميص"
     ],
     "why": "How many + جمع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "How",
+     "the",
+     "is",
+     "total?",
+     "much"
+    ],
+    "answer": "How much is the total?",
+    "hint": "الإجمالي كام؟",
+    "why": "الجملة الصح: How much is the total?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عايز كام قميص؟",
+    "answers": [
+     "How many shirts do you want?"
+    ],
+    "why": "الجملة: How many shirts do you want?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "The",
+     "Of",
+     "total",
+     "is",
+     "pounds.",
+     "course.",
+     "450"
+    ],
+    "answer": "Of course. The total is 450 pounds.",
+    "hint": "طبعاً. الإجمالي 450 جنيه.",
+    "why": "الجملة الصح: Of course. The total is 450 pounds."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن الفاتورة لو سمحت؟",
+    "answers": [
+     "Can I have the bill, please?"
+    ],
+    "why": "الجملة: Can I have the bill, please?"
    }
   ],
   "quiz": [
@@ -13491,7 +14811,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u8-test",
@@ -13790,6 +15110,30 @@
      "الإجمالي 450 جنيه بالضريبة"
     ],
     "why": "including tax = شامل الضريبة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "blue",
+     "this",
+     "Yes,",
+     "is",
+     "much",
+     "how",
+     "jacket?"
+    ],
+    "answer": "Yes, how much is this blue jacket?",
+    "hint": "أيوه، الجاكيت الأزرق ده بكام؟",
+    "why": "الجملة الصح: Yes, how much is this blue jacket?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بـ 600 جنيه، بس في خصم 20%.",
+    "answers": [
+     "It's 600 pounds, but there's a 20% discount."
+    ],
+    "why": "الجملة: It's 600 pounds, but there's a 20% discount."
    }
   ],
   "quiz": [
@@ -13860,7 +15204,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u9-l1",
@@ -14251,6 +15595,53 @@
      "الرحلة قد إيه؟"
     ],
     "why": "How long = قد إيه (مدة)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "by",
+     "work",
+     "bus.",
+     "I",
+     "go"
+    ],
+    "answer": "I go to work by bus.",
+    "hint": "بروح الشغل بالأتوبيس.",
+    "why": "الجملة الصح: I go to work by bus."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي بتسافر القاهرة بالقطر.",
+    "answers": [
+     "She travels to Cairo by train."
+    ],
+    "why": "الجملة: She travels to Cairo by train."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bus.",
+     "faster",
+     "By",
+     "than",
+     "It's",
+     "the",
+     "train."
+    ],
+    "answer": "By train. It's faster than the bus.",
+    "hint": "بالقطر. أسرع من الأتوبيس.",
+    "why": "الجملة الصح: By train. It's faster than the bus."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "القطر بيقوم من أنهي رصيف؟",
+    "answers": [
+     "Which platform does the train leave from?"
+    ],
+    "why": "الجملة: Which platform does the train leave from?"
    }
   ],
   "quiz": [
@@ -14321,7 +15712,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u9-l2",
@@ -14711,6 +16102,54 @@
      "كيف أصل إلى الشاطئ؟"
     ],
     "why": "How do I get to...?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "do",
+     "the",
+     "I",
+     "to",
+     "museum?",
+     "How",
+     "get"
+    ],
+    "answer": "How do I get to the museum?",
+    "hint": "أوصل للمتحف إزاي؟",
+    "why": "الجملة الصح: How do I get to the museum?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "امشي على طول وخد شمال عند الإشارة.",
+    "answers": [
+     "Go straight and turn left at the traffic lights."
+    ],
+    "why": "الجملة: Go straight and turn left at the traffic lights."
+   },
+   {
+    "type": "order",
+    "words": [
+     "And",
+     "near",
+     "here?",
+     "there",
+     "is",
+     "pharmacy",
+     "a"
+    ],
+    "answer": "And is there a pharmacy near here?",
+    "hint": "وفي صيدلية قريبة من هنا؟",
+    "why": "الجملة الصح: And is there a pharmacy near here?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه، قصاد المستشفى، على اليمين.",
+    "answers": [
+     "Yes, opposite the hospital, on the right."
+    ],
+    "why": "الجملة: Yes, opposite the hospital, on the right."
    }
   ],
   "quiz": [
@@ -14782,7 +16221,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u9-l3",
@@ -15171,6 +16610,55 @@
      "هنعمل جولة في المدينة"
     ],
     "why": "take a tour = يعمل جولة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "travel",
+     "I'm",
+     "Turkey",
+     "next",
+     "to",
+     "month.",
+     "to",
+     "going"
+    ],
+    "answer": "I'm going to travel to Turkey next month.",
+    "hint": "هسافر تركيا الشهر الجاي.",
+    "why": "الجملة الصح: I'm going to travel to Turkey next month."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هتقعد في فندق صغير.",
+    "answers": [
+     "She's going to stay in a small hotel."
+    ],
+    "why": "الجملة: She's going to stay in a small hotel."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "July?",
+     "there",
+     "weather",
+     "in",
+     "like",
+     "What's"
+    ],
+    "answer": "What's the weather like there in July?",
+    "hint": "الجو هناك في يوليو عامل إيه؟",
+    "why": "الجملة الصح: What's the weather like there in July?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هتعمل إيه الصيف ده؟",
+    "answers": [
+     "What are you going to do this summer?"
+    ],
+    "why": "الجملة: What are you going to do this summer?"
    }
   ],
   "quiz": [
@@ -15242,7 +16730,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u9-test",
@@ -15540,6 +17028,30 @@
      "امشي على طول واعدي الكوبري"
     ],
     "why": "الأمر + cross."
+   },
+   {
+    "type": "order",
+    "words": [
+     "In",
+     "near",
+     "the",
+     "small",
+     "a",
+     "Nile.",
+     "hotel"
+    ],
+    "answer": "In a small hotel near the Nile.",
+    "hint": "في فندق صغير جنب النيل.",
+    "why": "الجملة الصح: In a small hotel near the Nile."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هتسافر أسوان إزاي؟",
+    "answers": [
+     "How are you going to travel to Aswan?"
+    ],
+    "why": "الجملة: How are you going to travel to Aswan?"
    }
   ],
   "quiz": [
@@ -15612,7 +17124,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u10-l1",
@@ -16000,6 +17512,53 @@
      "ركبتي بتوجعني لما بجري"
     ],
     "why": "hurts + when I run."
+   },
+   {
+    "type": "order",
+    "words": [
+     "tired.",
+     "My",
+     "head",
+     "and",
+     "hurts",
+     "I'm"
+    ],
+    "answer": "My head hurts and I'm tired.",
+    "hint": "راسي بيوجعني وأنا تعبان.",
+    "why": "الجملة الصح: My head hurts and I'm tired."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "قدميا بتوجعني بعد الشغل.",
+    "answers": [
+     "My feet hurt after work."
+    ],
+    "why": "الجملة: My feet hurt after work."
+   },
+   {
+    "type": "order",
+    "words": [
+     "body",
+     "feels",
+     "hot.",
+     "My",
+     "know.",
+     "I",
+     "don't"
+    ],
+    "answer": "I don't know. My body feels hot.",
+    "hint": "مش عارف. جسمي حاسس إنه سخن.",
+    "why": "الجملة الصح: I don't know. My body feels hot."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شوية بس. معدتي بتوجعني كمان.",
+    "answers": [
+     "Only a little. My stomach hurts too."
+    ],
+    "why": "الجملة: Only a little. My stomach hurts too."
    }
   ],
   "quiz": [
@@ -16069,7 +17628,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u10-l2",
@@ -16458,6 +18017,54 @@
      "ارتاح وهتحس إنك أحسن"
     ],
     "why": "will feel better."
+   },
+   {
+    "type": "order",
+    "words": [
+     "cough.",
+     "cold",
+     "and",
+     "have",
+     "I",
+     "a",
+     "a"
+    ],
+    "answer": "I have a cold and a cough.",
+    "hint": "عندي برد وكحة.",
+    "why": "الجملة الصح: I have a cold and a cough."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندها حرارة عالية.",
+    "answers": [
+     "She has a high fever."
+    ],
+    "why": "الجملة: She has a high fever."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Yes,",
+     "little.",
+     "hurts.",
+     "And",
+     "a",
+     "head",
+     "my"
+    ],
+    "answer": "Yes, a little. And my head hurts.",
+    "hint": "أيوه، شوية. وراسي بيوجعني.",
+    "why": "الجملة الصح: Yes, a little. And my head hurts."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "روح البيت، خد دوا وارتاح.",
+    "answers": [
+     "Go home, take some medicine and rest."
+    ],
+    "why": "الجملة: Go home, take some medicine and rest."
    }
   ],
   "quiz": [
@@ -16525,7 +18132,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u10-l3",
@@ -16915,6 +18522,52 @@
      "الأحسن تشوف دكتور"
     ],
     "why": "should = نصيحة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "and",
+     "rest",
+     "water.",
+     "should",
+     "drink",
+     "You"
+    ],
+    "answer": "You should rest and drink water.",
+    "hint": "لازم ترتاح وتشرب ماية.",
+    "why": "الجملة الصح: You should rest and drink water."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مش الأحسن تشرب قهوة بالليل.",
+    "answers": [
+     "You shouldn't drink coffee at night."
+    ],
+    "why": "الجملة: You shouldn't drink coffee at night."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "Do",
+     "blood",
+     "need",
+     "test?",
+     "I"
+    ],
+    "answer": "Do I need a blood test?",
+    "hint": "محتاج تحليل دم؟",
+    "why": "الجملة الصح: Do I need a blood test?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لأ. دي روشتة لشوية أقراص.",
+    "answers": [
+     "No. Here is a prescription for some tablets."
+    ],
+    "why": "الجملة: No. Here is a prescription for some tablets."
    }
   ],
   "quiz": [
@@ -16985,7 +18638,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u10-test",
@@ -17281,6 +18934,31 @@
      "مينفعش تاكل كتير بالليل"
     ],
     "why": "shouldn't = مش الأحسن."
+   },
+   {
+    "type": "order",
+    "words": [
+     "fever.",
+     "I",
+     "hurts",
+     "a",
+     "have",
+     "and",
+     "My",
+     "head"
+    ],
+    "answer": "My head hurts and I have a fever.",
+    "hint": "راسي بيوجعني وعندي حرارة.",
+    "why": "الجملة الصح: My head hurts and I have a fever."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم تروح البيت وترتاح.",
+    "answers": [
+     "You should go home and rest."
+    ],
+    "why": "الجملة: You should go home and rest."
    }
   ],
   "quiz": [
@@ -17353,7 +19031,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u11-l1",
@@ -17742,6 +19420,55 @@
      "خليك هادي وماتعيطش"
     ],
     "why": "الأمر: stay calm / don't cry."
+   },
+   {
+    "type": "order",
+    "words": [
+     "I'm",
+     "coming.",
+     "because",
+     "is",
+     "happy",
+     "my",
+     "brother"
+    ],
+    "answer": "I'm happy because my brother is coming.",
+    "hint": "أنا مبسوط عشان أخويا جاي.",
+    "why": "الجملة الصح: I'm happy because my brother is coming."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي زعلانة من الخبر.",
+    "answers": [
+     "She is sad about the news."
+    ],
+    "why": "الجملة: She is sad about the news."
+   },
+   {
+    "type": "order",
+    "words": [
+     "from",
+     "My",
+     "sister",
+     "I'm",
+     "excited.",
+     "Dubai.",
+     "is",
+     "coming"
+    ],
+    "answer": "I'm excited. My sister is coming from Dubai.",
+    "hint": "أنا متحمس. أختي جاية من دبي.",
+    "why": "الجملة الصح: I'm excited. My sister is coming from Dubai."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ده حلو. متوتر كمان؟",
+    "answers": [
+     "That's great. Are you nervous too?"
+    ],
+    "why": "الجملة: That's great. Are you nervous too?"
    }
   ],
   "quiz": [
@@ -17810,7 +19537,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u11-l2",
@@ -18200,6 +19927,54 @@
      "ماتبقاش قليل الأدب مع الويتر"
     ],
     "why": "rude to someone."
+   },
+   {
+    "type": "order",
+    "words": [
+     "film",
+     "is",
+     "I'm",
+     "bored.",
+     "boring,",
+     "The",
+     "so"
+    ],
+    "answer": "The film is boring, so I'm bored.",
+    "hint": "الفيلم ممل، فأنا زهقان.",
+    "why": "الجملة الصح: The film is boring, so I'm bored."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الإنجليزي مثير للاهتمام وأنا مهتم بيه.",
+    "answers": [
+     "English is interesting and I'm interested in it."
+    ],
+    "why": "الجملة: English is interesting and I'm interested in it."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "think",
+     "Really?",
+     "I",
+     "interesting.",
+     "story",
+     "is"
+    ],
+    "answer": "Really? I think the story is interesting.",
+    "hint": "بجد؟ أنا شايف القصة مثيرة للاهتمام.",
+    "why": "الجملة الصح: Really? I think the story is interesting."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا متفاجئ إنك محبيتوش.",
+    "answers": [
+     "I'm surprised you didn't like it."
+    ],
+    "why": "الجملة: I'm surprised you didn't like it."
    }
   ],
   "quiz": [
@@ -18270,7 +20045,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u11-l3",
@@ -18657,6 +20432,54 @@
      "متقلقش يمكن إنت صح"
     ],
     "why": "maybe = يمكن."
+   },
+   {
+    "type": "order",
+    "words": [
+     "interesting.",
+     "In",
+     "my",
+     "book",
+     "this",
+     "is",
+     "opinion,"
+    ],
+    "answer": "In my opinion, this book is interesting.",
+    "hint": "في رأيي، الكتاب ده مثير للاهتمام.",
+    "why": "الجملة الصح: In my opinion, this book is interesting."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا موافق معاك في رأيك في الفيلم.",
+    "answers": [
+     "I agree with you about the film."
+    ],
+    "why": "الجملة: I agree with you about the film."
+   },
+   {
+    "type": "order",
+    "words": [
+     "with",
+     "it's",
+     "expensive.",
+     "but",
+     "you,",
+     "I",
+     "agree"
+    ],
+    "answer": "I agree with you, but it's expensive.",
+    "hint": "أنا موافق معاك، بس هو غالي.",
+    "why": "الجملة الصح: I agree with you, but it's expensive."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "متقلقش. أتمنى تنضم لينا.",
+    "answers": [
+     "Don't worry. I hope you join us."
+    ],
+    "why": "الجملة: Don't worry. I hope you join us."
    }
   ],
   "quiz": [
@@ -18725,7 +20548,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u11-test",
@@ -19023,6 +20846,30 @@
      "من وجهة نظري الدرس شيق"
     ],
     "why": "In my opinion."
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "I",
+     "disagree.",
+     "I'm",
+     "class.",
+     "his",
+     "bored"
+    ],
+    "answer": "I disagree. I'm bored in his class.",
+    "hint": "أنا مش موافق. أنا زهقان في حصته.",
+    "why": "الجملة الصح: I disagree. I'm bored in his class."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ليه؟ إنت متوتر من الاختبار؟",
+    "answers": [
+     "Why? Are you nervous about the test?"
+    ],
+    "why": "الجملة: Why? Are you nervous about the test?"
    }
   ],
   "quiz": [
@@ -19092,7 +20939,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u12-l1",
@@ -19483,6 +21330,54 @@
      "ممكن باسورد الواي فاي؟"
     ],
     "why": "Can I have...?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "learn",
+     "use",
+     "app",
+     "to",
+     "I",
+     "English.",
+     "an"
+    ],
+    "answer": "I use an app to learn English.",
+    "hint": "بستخدم تطبيق عشان أتعلم إنجليزي.",
+    "why": "الجملة الصح: I use an app to learn English."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن كلمة سر الواي فاي؟",
+    "answers": [
+     "Can I have the wifi password?"
+    ],
+    "why": "الجملة: Can I have the wifi password?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "password",
+     "on",
+     "the",
+     "Yes.",
+     "is",
+     "The",
+     "screen."
+    ],
+    "answer": "Yes. The password is on the screen.",
+    "hint": "أيوه. كلمة السر على الشاشة.",
+    "why": "الجملة الصح: Yes. The password is on the screen."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أقدر أبحث عن التطبيق على النت؟",
+    "answers": [
+     "Can I search for the app online?"
+    ],
+    "why": "الجملة: Can I search for the app online?"
    }
   ],
   "quiz": [
@@ -19552,7 +21447,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u12-l2",
@@ -19941,6 +21836,57 @@
      "الجو مغيم وبارد شوية في الخريف"
     ],
     "why": "cloudy + cool."
+   },
+   {
+    "type": "order",
+    "words": [
+     "weather",
+     "It's",
+     "—",
+     "What's",
+     "and",
+     "hot",
+     "like",
+     "the",
+     "sunny.",
+     "today?"
+    ],
+    "answer": "What's the weather like today? — It's hot and sunny.",
+    "hint": "الجو عامل إيه النهاردة؟ — حر ومشمس.",
+    "why": "الجملة الصح: What's the weather like today? — It's hot and sunny."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتمطر، فخد شمسية.",
+    "answers": [
+     "It's raining, so take an umbrella."
+    ],
+    "why": "الجملة: It's raining, so take an umbrella."
+   },
+   {
+    "type": "order",
+    "words": [
+     "What's",
+     "Cairo",
+     "like",
+     "weather",
+     "the",
+     "in",
+     "today?"
+    ],
+    "answer": "What's the weather like in Cairo today?",
+    "hint": "الجو في القاهرة عامل إيه النهاردة؟",
+    "why": "الجملة الصح: What's the weather like in Cairo today?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مش النهاردة، بس الريح قوية.",
+    "answers": [
+     "Not today, but the wind is strong."
+    ],
+    "why": "الجملة: Not today, but the wind is strong."
    }
   ],
   "quiz": [
@@ -20011,7 +21957,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u12-l3",
@@ -20399,6 +22345,52 @@
      "بالمناسبة هو جه الأسبوع اللي فات"
     ],
     "why": "came = جه."
+   },
+   {
+    "type": "order",
+    "words": [
+     "yesterday.",
+     "home",
+     "I",
+     "was",
+     "at"
+    ],
+    "answer": "I was at home yesterday.",
+    "hint": "كنت في البيت امبارح.",
+    "why": "الجملة الصح: I was at home yesterday."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كانوا تعبانين جداً امبارح بالليل.",
+    "answers": [
+     "They were very tired last night."
+    ],
+    "why": "الجملة: They were very tired last night."
+   },
+   {
+    "type": "order",
+    "words": [
+     "go",
+     "out",
+     "Did",
+     "you",
+     "in",
+     "evening?",
+     "the"
+    ],
+    "answer": "Did you go out in the evening?",
+    "hint": "خرجت بالليل؟",
+    "why": "الجملة الصح: Did you go out in the evening?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "طبعاً. خلي بالك من نفسك! أشوفك قريب.",
+    "answers": [
+     "Of course. Take care! See you soon."
+    ],
+    "why": "الجملة: Of course. Take care! See you soon."
    }
   ],
   "quiz": [
@@ -20469,7 +22461,7 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  },
  {
   "id": "en-a1-u12-test",
@@ -20767,6 +22759,29 @@
      "الجو حر جداً النهاردة بس امبارح كان بارد"
     ],
     "why": "was = كان."
+   },
+   {
+    "type": "order",
+    "words": [
+     "app?",
+     "you",
+     "Did",
+     "download",
+     "the",
+     "learning"
+    ],
+    "answer": "Did you download the learning app?",
+    "hint": "نزّلت تطبيق التعلم؟",
+    "why": "الجملة الصح: Did you download the learning app?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الجو عامل إيه النهاردة؟",
+    "answers": [
+     "What's the weather like today?"
+    ],
+    "why": "الجملة: What's the weather like today?"
    }
   ],
   "quiz": [
@@ -20837,6 +22852,6 @@
    "at": "2026-12-01",
    "humanReviewed": false
   },
-  "rev": 2026120109
+  "rev": 2026120230
  }
 ]

@@ -441,6 +441,54 @@
      "plan"
     ],
     "why": "الكلمة المناسبة هنا: plan"
+   },
+   {
+    "type": "order",
+    "words": [
+     "work",
+     "usually",
+     "nine.",
+     "start",
+     "I",
+     "at"
+    ],
+    "answer": "I usually start work at nine.",
+    "hint": "أنا عادةً ببدأ شغل الساعة تسعة.",
+    "why": "الجملة الصح: I usually start work at nine."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا ببدأ متأخر النهاردة بسبب الزحمة.",
+    "answers": [
+     "I'm starting late today because of the traffic."
+    ],
+    "why": "الجملة: I'm starting late today because of the traffic."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "Hi!",
+     "this",
+     "often?",
+     "come",
+     "Do",
+     "club",
+     "you"
+    ],
+    "answer": "Hi! Do you come to this club often?",
+    "hint": "أهلا! إنت بتيجي النادي ده كتير؟",
+    "why": "الجملة الصح: Hi! Do you come to this club often?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتشتغل إيه؟ إنت طالب؟",
+    "answers": [
+     "What do you do? Are you a student?"
+    ],
+    "why": "الجملة: What do you do? Are you a student?"
    }
   ],
   "quiz": [
@@ -505,7 +553,7 @@
     "why": "relax = يرتاح / يهدي"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u1-l2",
@@ -949,6 +997,55 @@
      "days"
     ],
     "why": "الكلمة المناسبة هنا: days"
+   },
+   {
+    "type": "order",
+    "words": [
+     "email?",
+     "often",
+     "your",
+     "do",
+     "you",
+     "check",
+     "How"
+    ],
+    "answer": "How often do you check your email?",
+    "hint": "بتراجع إيميلك كل قد إيه؟",
+    "why": "الجملة الصح: How often do you check your email?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "براجعه كل صباح ومرتين بعد الضهر.",
+    "answers": [
+     "I check it every morning and twice in the afternoon."
+    ],
+    "why": "الجملة: I check it every morning and twice in the afternoon."
+   },
+   {
+    "type": "order",
+    "words": [
+     "How",
+     "you",
+     "come",
+     "do",
+     "to",
+     "often",
+     "club?",
+     "this"
+    ],
+    "answer": "How often do you come to this club?",
+    "hint": "بتيجي النادي ده كل قد إيه؟",
+    "why": "الجملة الصح: How often do you come to this club?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ده ذكي. أنا تقريباً مابذاكرش في أيام الأسبوع.",
+    "answers": [
+     "That's smart. I never study during the week."
+    ],
+    "why": "الجملة: That's smart. I never study during the week."
    }
   ],
   "quiz": [
@@ -1013,7 +1110,7 @@
     "why": "repeat = يكرر"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u1-l3",
@@ -1463,6 +1560,54 @@
      "early"
     ],
     "why": "الكلمة المناسبة هنا: early"
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "English",
+     "I'm",
+     "at",
+     "studying",
+     "moment."
+    ],
+    "answer": "I'm studying English at the moment.",
+    "hint": "بدرس إنجليزي دلوقتي.",
+    "why": "الجملة الصح: I'm studying English at the moment."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي ساكنة مع خالتها لمدة تلات شهور.",
+    "answers": [
+     "She's living with her aunt for three months."
+    ],
+    "why": "الجملة: She's living with her aunt for three months."
+   },
+   {
+    "type": "order",
+    "words": [
+     "still",
+     "you",
+     "City?",
+     "Nasr",
+     "Are",
+     "in",
+     "Nice.",
+     "living"
+    ],
+    "answer": "Nice. Are you still living in Nasr City?",
+    "hint": "جميل. لسه ساكن في مدينة نصر؟",
+    "why": "الجملة الصح: Nice. Are you still living in Nasr City?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ذكي. بتلاقي وقت للإنجليزي إزاي؟",
+    "answers": [
+     "Smart. How are you finding time for English?"
+    ],
+    "why": "الجملة: Smart. How are you finding time for English?"
    }
   ],
   "quiz": [
@@ -1527,7 +1672,7 @@
     "why": "at least = على الأقل"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u1-test",
@@ -1904,6 +2049,29 @@
     ],
     "answer": "I move my desk near the window in summer",
     "hint": "رتّب الجملة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "English?",
+     "How",
+     "study",
+     "often",
+     "do"
+    ],
+    "answer": "How often do you study English?",
+    "hint": "بتذاكر إنجليزي كل قد إيه؟",
+    "why": "الجملة الصح: How often do you study English?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الكورس مرن؟",
+    "answers": [
+     "Is the course free?"
+    ],
+    "why": "الجملة: Is the course free?"
    }
   ],
   "quiz": [
@@ -1968,7 +2136,7 @@
     "why": "quickly = بسرعة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u2-l1",
@@ -2402,6 +2570,52 @@
      "traffic"
     ],
     "why": "الكلمة المناسبة هنا: traffic"
+   },
+   {
+    "type": "order",
+    "words": [
+     "aunt",
+     "We",
+     "last",
+     "my",
+     "Friday.",
+     "visited"
+    ],
+    "answer": "We visited my aunt last Friday.",
+    "hint": "زرنا خالتي الجمعة اللي فاتت.",
+    "why": "الجملة الصح: We visited my aunt last Friday."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ذاكرت ساعتين امبارح.",
+    "answers": [
+     "I studied for two hours yesterday."
+    ],
+    "why": "الجملة: I studied for two hours yesterday."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Twenty?",
+     "everyone?",
+     "did",
+     "put",
+     "Where",
+     "you"
+    ],
+    "answer": "Twenty? Where did you put everyone?",
+    "hint": "عشرين؟ حطيتوهم فين كلهم؟",
+    "why": "الجملة الصح: Twenty? Where did you put everyone?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ارتحتوا خالص؟",
+    "answers": [
+     "Did you rest at all?"
+    ],
+    "why": "الجملة: Did you rest at all?"
    }
   ],
   "quiz": [
@@ -2466,7 +2680,7 @@
     "why": "guitar = جيتار"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u2-l2",
@@ -2893,6 +3107,53 @@
      "music"
     ],
     "why": "الكلمة المناسبة هنا: music"
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "went",
+     "We",
+     "Alexandria.",
+     "a",
+     "to",
+     "wedding"
+    ],
+    "answer": "We went to a wedding in Alexandria.",
+    "hint": "روحنا فرح في إسكندرية.",
+    "why": "الجملة الصح: We went to a wedding in Alexandria."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كان في ألعاب نارية بعد الحفل.",
+    "answers": [
+     "There were shows after the wedding."
+    ],
+    "why": "الجملة: There were shows after the wedding."
+   },
+   {
+    "type": "order",
+    "words": [
+     "was",
+     "the",
+     "Alexandria?",
+     "How",
+     "to",
+     "trip"
+    ],
+    "answer": "How was the trip to Alexandria?",
+    "hint": "الرحلة لإسكندرية كانت عاملة إيه؟",
+    "why": "الجملة الصح: How was the trip to Alexandria?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "جميلة، بس مشغولة. روحنا لفرح ابن عمي.",
+    "answers": [
+     "Great, but busy. We went for my cousin's wedding."
+    ],
+    "why": "الجملة: Great, but busy. We went for my cousin's wedding."
    }
   ],
   "quiz": [
@@ -2957,7 +3218,7 @@
     "why": "hall = قاعة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u2-l3",
@@ -3399,6 +3660,58 @@
      "mentioned"
     ],
     "why": "الكلمة المناسبة هنا: mentioned"
+   },
+   {
+    "type": "order",
+    "words": [
+     "go",
+     "Yes,",
+     "—",
+     "the",
+     "I",
+     "you",
+     "Did",
+     "festival?",
+     "to",
+     "did."
+    ],
+    "answer": "Did you go to the festival? — Yes, I did.",
+    "hint": "رحت المهرجان؟ — أيوه.",
+    "why": "الجملة الصح: Did you go to the festival? — Yes, I did."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "قعدت فين في إسكندرية؟",
+    "answers": [
+     "Where did you stay in Alexandria?"
+    ],
+    "why": "الجملة: Where did you stay in Alexandria?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "your",
+     "trip",
+     "to",
+     "festival?",
+     "the",
+     "Did",
+     "enjoy",
+     "you"
+    ],
+    "answer": "Did you enjoy your trip to the festival?",
+    "hint": "استمتعت برحلتك للمهرجان؟",
+    "why": "الجملة الصح: Did you enjoy your trip to the festival?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ده وحش. كنتوا خايفين؟",
+    "answers": [
+     "That's bad. Were you scared?"
+    ],
+    "why": "الجملة: That's bad. Were you scared?"
    }
   ],
   "quiz": [
@@ -3463,7 +3776,7 @@
     "why": "unfortunately = للأسف"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u2-test",
@@ -3816,6 +4129,31 @@
      "We danced for two hours at the wedding."
     ],
     "why": "الترجمة الصح: We danced for two hours at the wedding."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "last",
+     "you",
+     "the",
+     "go",
+     "festival",
+     "Did",
+     "weekend?"
+    ],
+    "answer": "Did you go to the festival last weekend?",
+    "hint": "رحت المهرجان الويكند اللي فات؟",
+    "why": "الجملة الصح: Did you go to the festival last weekend?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الموسيقى كانت حلوة؟",
+    "answers": [
+     "Was the music good?"
+    ],
+    "why": "الجملة: Was the music good?"
    }
   ],
   "quiz": [
@@ -3880,7 +4218,7 @@
     "why": "smile = يبتسم / ابتسامة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u3-l1",
@@ -4318,6 +4656,56 @@
      "check-in"
     ],
     "why": "الكلمة المناسبة هنا: check-in"
+   },
+   {
+    "type": "order",
+    "words": [
+     "we",
+     "were",
+     "gate.",
+     "the",
+     "still",
+     "at",
+     "waiting",
+     "At",
+     "nine"
+    ],
+    "answer": "At nine we were still waiting at the gate.",
+    "hint": "الساعة تسعة كنا لسه بنستني عند البوابة.",
+    "why": "الجملة الصح: At nine we were still waiting at the gate."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كنت ببص في الخريطة لما سمعت اسمي.",
+    "answers": [
+     "I was looking at the map when I heard my name."
+    ],
+    "why": "الجملة: I was looking at the map when I heard my name."
+   },
+   {
+    "type": "order",
+    "words": [
+     "all?",
+     "the",
+     "railway",
+     "Did",
+     "use",
+     "you",
+     "at"
+    ],
+    "answer": "Did you use the railway at all?",
+    "hint": "استخدمتوا سكة الحديد خالص؟",
+    "why": "الجملة الصح: Did you use the railway at all?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "رحلتك كانت عاملة إيه؟ كل حاجة مشيت تمام؟",
+    "answers": [
+     "How was your trip? Did everything go well?"
+    ],
+    "why": "الجملة: How was your trip? Did everything go well?"
    }
   ],
   "quiz": [
@@ -4382,7 +4770,7 @@
     "why": "ship = سفينة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u3-l2",
@@ -4820,6 +5208,55 @@
      "mountains"
     ],
     "why": "الكلمة المناسبة هنا: mountains"
+   },
+   {
+    "type": "order",
+    "words": [
+     "While",
+     "we",
+     "dolphins.",
+     "were",
+     "saw",
+     "sailing,",
+     "we"
+    ],
+    "answer": "While we were sailing, we saw dolphins.",
+    "hint": "وأحنا بنبحر شفنا دلافين.",
+    "why": "الجملة الصح: While we were sailing, we saw dolphins."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لما العاصفة بدأت، الكل جري لجوه.",
+    "answers": [
+     "When the storm started, everyone ran inside."
+    ],
+    "why": "الجملة: When the storm started, everyone ran inside."
+   },
+   {
+    "type": "order",
+    "words": [
+     "of",
+     "part",
+     "trip?",
+     "the",
+     "What",
+     "was",
+     "the",
+     "best"
+    ],
+    "answer": "What was the best part of the trip?",
+    "hint": "إيه أحلى حاجة في الرحلة؟",
+    "why": "الجملة الصح: What was the best part of the trip?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شفتوا الغابة كمان؟",
+    "answers": [
+     "Did you see the forest too?"
+    ],
+    "why": "الجملة: Did you see the forest too?"
    }
   ],
   "quiz": [
@@ -4884,7 +5321,7 @@
     "why": "forest = غابة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u3-l3",
@@ -5323,6 +5760,57 @@
      "ask"
     ],
     "why": "الكلمة المناسبة هنا: ask"
+   },
+   {
+    "type": "order",
+    "words": [
+     "was",
+     "bag",
+     "were",
+     "noticed",
+     "What",
+     "you",
+     "when",
+     "you",
+     "the",
+     "missing?",
+     "doing"
+    ],
+    "answer": "What were you doing when you noticed the bag was missing?",
+    "hint": "كنت بتعمل إيه لما لاحظت إن الشنطة ضايعة؟",
+    "why": "الجملة الصح: What were you doing when you noticed the bag was missing?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كنت بتستنى على بوابة 12؟ — أيوه.",
+    "answers": [
+     "Were you waiting at gate 12? — Yes, I was."
+    ],
+    "why": "الجملة: Were you waiting at gate 12? — Yes, I was."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "doing",
+     "that?",
+     "What",
+     "before",
+     "were"
+    ],
+    "answer": "What were you doing before that?",
+    "hint": "كنت بتعمل إيه قبل كده؟",
+    "why": "الجملة الصح: What were you doing before that?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شكلك تعبان. حصل إيه؟",
+    "answers": [
+     "You look tired. What happened?"
+    ],
+    "why": "الجملة: You look tired. What happened?"
    }
   ],
   "quiz": [
@@ -5387,7 +5875,7 @@
     "why": "cost = تكلفة / يكلف"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u3-test",
@@ -5758,6 +6246,30 @@
      "van"
     ],
     "why": "الكلمة المناسبة هنا: van"
+   },
+   {
+    "type": "order",
+    "words": [
+     "were",
+     "What",
+     "when",
+     "doing",
+     "realized?",
+     "you",
+     "you"
+    ],
+    "answer": "What were you doing when you realized?",
+    "hint": "كنتوا بتعملوا إيه لما أدركتوا؟",
+    "why": "الجملة الصح: What were you doing when you realized?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الجزيرة كانت عاملة إيه؟",
+    "answers": [
+     "How was the island?"
+    ],
+    "why": "الجملة: How was the island?"
    }
   ],
   "quiz": [
@@ -5822,7 +6334,7 @@
     "why": "island = جزيرة"
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u4-l1",
@@ -6255,6 +6767,56 @@
      "التوصيل مجاني إذا استخدمت الكوبون ده"
     ],
     "why": "delivery = توصيل، coupon = كوبون خصم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "It's",
+     "pounds.",
+     "this",
+     "—",
+     "jacket?",
+     "much",
+     "600",
+     "How"
+    ],
+    "answer": "How much is this jacket? — It's 600 pounds.",
+    "hint": "الچاكيت ده بكام؟ — بـ600 جنيه.",
+    "why": "الجملة الصح: How much is this jacket? — It's 600 pounds."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندك كام شنطة؟ — واحدة بس.",
+    "answers": [
+     "How many bags do you have? — Only one."
+    ],
+    "why": "الجملة: How many bags do you have? — Only one."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bag?",
+     "is",
+     "me,",
+     "much",
+     "how",
+     "this",
+     "Excuse"
+    ],
+    "answer": "Excuse me, how much is this bag?",
+    "hint": "لو سمحت، الشنطة دي بكام؟",
+    "why": "الجملة الصح: Excuse me, how much is this bag?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بـ450 جنيه، وقيمتها حلوة بالنسبة لسعرها.",
+    "answers": [
+     "It's 450 pounds, and it's good value for money."
+    ],
+    "why": "الجملة: It's 450 pounds, and it's good value for money."
    }
   ],
   "quiz": [
@@ -6319,7 +6881,7 @@
     "why": "voucher = قسيمة شراء أو هدية."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u4-l2",
@@ -6753,6 +7315,59 @@
      "في عمولة على التحويل، وماكينة الصراف عطلانة"
     ],
     "why": "fee = رسوم، out of order = عطلان."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "like",
+     "I'd",
+     "and",
+     "rice",
+     "oil,",
+     "of",
+     "please.",
+     "bottle",
+     "of",
+     "kilo",
+     "a"
+    ],
+    "answer": "I'd like a kilo of rice and a bottle of oil, please.",
+    "hint": "عايز كيلو رز وازازة زيت لو سمحت.",
+    "why": "الجملة الصح: I'd like a kilo of rice and a bottle of oil, please."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "باكت البسكوت بكام؟",
+    "answers": [
+     "How much does a packet of biscuits cost?"
+    ],
+    "why": "الجملة: How much does a packet of biscuits cost?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Excuse",
+     "the",
+     "nearest",
+     "me,",
+     "is",
+     "branch?",
+     "where"
+    ],
+    "answer": "Excuse me, where is the nearest branch?",
+    "hint": "لو سمحت، أقرب فرع فين؟",
+    "why": "الجملة الصح: Excuse me, where is the nearest branch?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه. سعر صرف الدولار النهاردة كام؟",
+    "answers": [
+     "Yes. What's the exchange rate for dollars today?"
+    ],
+    "why": "الجملة: Yes. What's the exchange rate for dollars today?"
    }
   ],
   "quiz": [
@@ -6818,7 +7433,7 @@
     "why": "pension = معاش بعد التقاعد."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u4-l3",
@@ -7250,6 +7865,59 @@
      "أنا بوفر، فبقارن الأسعار قبل ما أشتري أي حاجة غالية"
     ],
     "why": "saving up = يوفر، shop around = يقارن الأسعار."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "there's",
+     "me,",
+     "with",
+     "I'm",
+     "this",
+     "problem",
+     "Excuse",
+     "bag.",
+     "afraid"
+    ],
+    "answer": "Excuse me, I'm afraid there's a problem with this bag.",
+    "hint": "لو سمحت، للأسف في مشكلة في الشنطة دي.",
+    "why": "الجملة الصح: Excuse me, I'm afraid there's a problem with this bag."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اشتريتها الأسبوع اللي فات، والسحاب باظ.",
+    "answers": [
+     "I bought it last week, and the zip is broken."
+    ],
+    "why": "الجملة: I bought it last week, and the zip is broken."
+   },
+   {
+    "type": "order",
+    "words": [
+     "hear",
+     "I'm",
+     "sorry",
+     "wrong",
+     "What's",
+     "with",
+     "to",
+     "that.",
+     "them?"
+    ],
+    "answer": "I'm sorry to hear that. What's wrong with them?",
+    "hint": "آسف أسمع ده. المشكلة إيه؟",
+    "why": "الجملة الصح: I'm sorry to hear that. What's wrong with them?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه، اهو. الضمان سنة.",
+    "answers": [
+     "Yes, here it is. The warranty is one year."
+    ],
+    "why": "الجملة: Yes, here it is. The warranty is one year."
    }
   ],
   "quiz": [
@@ -7315,7 +7983,7 @@
     "why": "second-hand = مستعمل."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u4-test",
@@ -7688,6 +8356,30 @@
      "split"
     ],
     "why": "split the bill = يقسّموا الحساب."
+   },
+   {
+    "type": "order",
+    "words": [
+     "for",
+     "was",
+     "pounds,",
+     "900",
+     "and",
+     "free.",
+     "delivery"
+    ],
+    "answer": "900 pounds, and delivery was for free.",
+    "hint": "900 جنيه، والتوصيل كان ببلاش.",
+    "why": "الجملة الصح: 900 pounds, and delivery was for free."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اللابتوب كلف كام في الإجمالي؟",
+    "answers": [
+     "How much did the laptop cost in total?"
+    ],
+    "why": "الجملة: How much did the laptop cost in total?"
    }
   ],
   "quiz": [
@@ -7753,7 +8445,7 @@
     "why": "second-hand = مستعمل."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u5-l1",
@@ -8186,6 +8878,54 @@
      "الأول اغلي المية، ثم أضف الأرز وقليل من الملح"
     ],
     "why": "first/then للترتيب، boil/add أوامر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "onion",
+     "First,",
+     "garlic.",
+     "the",
+     "chop",
+     "the",
+     "and"
+    ],
+    "answer": "First, chop the onion and the garlic.",
+    "hint": "أول حاجة، قطّع البصل والتوم.",
+    "why": "الجملة الصح: First, chop the onion and the garlic."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بعدين سخّن الزيت في طاسة.",
+    "answers": [
+     "Then heat the oil in a pan."
+    ],
+    "why": "الجملة: Then heat the oil in a pan."
+   },
+   {
+    "type": "order",
+    "words": [
+     "First,",
+     "onions",
+     "two",
+     "some",
+     "garlic.",
+     "chop",
+     "and"
+    ],
+    "answer": "First, chop two onions and some garlic.",
+    "hint": "أول حاجة، قطّع بصلتين وشوية توم.",
+    "why": "الجملة الصح: First, chop two onions and some garlic."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أكيد. إيه أول مكوّن؟",
+    "answers": [
+     "Sure. What's the first ingredient?"
+    ],
+    "why": "الجملة: Sure. What's the first ingredient?"
    }
   ],
   "quiz": [
@@ -8250,7 +8990,7 @@
     "why": "taste = يتذوق، serve = يقدّم."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u5-l2",
@@ -8683,6 +9423,52 @@
      "اخبز العيش ثم قدمه مع طبق من الشوربة"
     ],
     "why": "bake = يخبز، serve = يقدّم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "chicken,",
+     "like",
+     "the",
+     "I'd",
+     "please."
+    ],
+    "answer": "I'd like the chicken, please.",
+    "hint": "عايز الفراخ لو سمحت.",
+    "why": "الجملة الصح: I'd like the chicken, please."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن قهوتين لو سمحت؟",
+    "answers": [
+     "Could we have two coffees, please?"
+    ],
+    "why": "الجملة: Could we have two coffees, please?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "for",
+     "evening.",
+     "table",
+     "two,",
+     "Good",
+     "please.",
+     "A"
+    ],
+    "answer": "Good evening. A table for two, please.",
+    "hint": "مساء الخير. ترابيزة لاتنين لو سمحت.",
+    "why": "الجملة الصح: Good evening. A table for two, please."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "تمام. ممكن مناديل كمان لو سمحت؟",
+    "answers": [
+     "Perfect. Could we have some napkins too, please?"
+    ],
+    "why": "الجملة: Perfect. Could we have some napkins too, please?"
    }
   ],
   "quiz": [
@@ -8746,7 +9532,7 @@
     "why": "napkin = منديل سفرة."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u5-l3",
@@ -9179,6 +9965,53 @@
      "بسخن البواقي في الميكروويف وأكلها مع عيش طازج"
     ],
     "why": "leftovers، microwave، fresh bread."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "The",
+     "too",
+     "sauce",
+     "for",
+     "me.",
+     "spicy"
+    ],
+    "answer": "The sauce is too spicy for me.",
+    "hint": "الصوص حار أكتر من اللازم بالنسبالي.",
+    "why": "الجملة الصح: The sauce is too spicy for me."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في ملح كتير أوي في الشوربة دي.",
+    "answers": [
+     "There's too much salt in this soup."
+    ],
+    "why": "الجملة: There's too much salt in this soup."
+   },
+   {
+    "type": "order",
+    "words": [
+     "home",
+     "Do",
+     "at",
+     "cook",
+     "you",
+     "much?"
+    ],
+    "answer": "Do you cook at home much?",
+    "hint": "بتطبخ في البيت كتير؟",
+    "why": "الجملة الصح: Do you cook at home much?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المطعم الجديد كان عامل إيه؟",
+    "answers": [
+     "How was the new restaurant?"
+    ],
+    "why": "الجملة: How was the new restaurant?"
    }
   ],
   "quiz": [
@@ -9244,7 +10077,7 @@
     "why": "homemade = معمول في البيت."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u5-test",
@@ -9616,6 +10449,30 @@
      "raw"
     ],
     "why": "raw = نيء."
+   },
+   {
+    "type": "order",
+    "words": [
+     "great.",
+     "cooking?",
+     "It",
+     "you",
+     "What",
+     "are",
+     "smells"
+    ],
+    "answer": "What are you cooking? It smells great.",
+    "hint": "بتطبخ إيه؟ ريحته حلوة جداً.",
+    "why": "الجملة الصح: What are you cooking? It smells great."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن الحساب لو سمحت؟",
+    "answers": [
+     "Could we have the bill, please?"
+    ],
+    "why": "الجملة: Could we have the bill, please?"
    }
   ],
   "quiz": [
@@ -9680,7 +10537,7 @@
     "why": "ingredients = مكونات."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u6-l1",
@@ -10121,6 +10978,53 @@
      "المكتبة الجديدة أكثر حداثة من القديمة، لكنها أبعد عن شقتي"
     ],
     "why": "more modern، further (شاذة)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "than",
+     "bigger",
+     "is",
+     "Cairo",
+     "much",
+     "Alexandria."
+    ],
+    "answer": "Cairo is much bigger than Alexandria.",
+    "hint": "القاهرة أكبر بكتير من إسكندرية.",
+    "why": "الجملة الصح: Cairo is much bigger than Alexandria."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الريف أهدى وأكثر سكوناً.",
+    "answers": [
+     "The countryside is quieter and more peaceful."
+    ],
+    "why": "الجملة: The countryside is quieter and more peaceful."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "city?",
+     "back",
+     "Would",
+     "to",
+     "the",
+     "go"
+    ],
+    "answer": "Would you go back to the city?",
+    "hint": "هترجع المدينة تاني؟",
+    "why": "الجملة الصح: Would you go back to the city?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أهدى بكتير من وسط البلد، والهوا أنضف.",
+    "answers": [
+     "Much quieter than downtown, and the air is cleaner."
+    ],
+    "why": "الجملة: Much quieter than downtown, and the air is cleaner."
    }
   ],
   "quiz": [
@@ -10187,7 +11091,7 @@
     "why": "historic = تاريخي."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u6-l2",
@@ -10620,6 +11524,55 @@
      "السكان يقولون إن الميدان الجديد هو المكان الأنسب للعائلات"
     ],
     "why": "residents = سكان، most convenient = أريح."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "oldest",
+     "is",
+     "in",
+     "This",
+     "the",
+     "city.",
+     "mosque"
+    ],
+    "answer": "This is the oldest mosque in the city.",
+    "hint": "ده أقدم جامع في المدينة.",
+    "why": "الجملة الصح: This is the oldest mosque in the city."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المترو أسرع طريقة للتنقل هنا.",
+    "answers": [
+     "The metro is the fastest way to travel here."
+    ],
+    "why": "الجملة: The metro is the fastest way to travel here."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "way",
+     "best",
+     "to",
+     "get",
+     "What's",
+     "downtown?"
+    ],
+    "answer": "What's the best way to get downtown?",
+    "hint": "إيه أحسن طريقة للوصول لوسط البلد؟",
+    "why": "الجملة الصح: What's the best way to get downtown?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الركن فعلاً وحش للدرجة دي؟",
+    "answers": [
+     "Is parking really that bad?"
+    ],
+    "why": "الجملة: Is parking really that bad?"
    }
   ],
   "quiz": [
@@ -10684,7 +11637,7 @@
     "why": "skyline = أفق المدينة."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u6-l3",
@@ -11121,6 +12074,33 @@
      "هناك الكثير من القمامة في الأزقة قرب السوق"
     ],
     "why": "litter = زبالة، alleys = حارات."
+   },
+   {
+    "type": "order",
+    "words": [
+     "is",
+     "big",
+     "one.",
+     "as",
+     "old",
+     "the",
+     "new",
+     "as",
+     "flat",
+     "The"
+    ],
+    "answer": "The new flat is as big as the old one.",
+    "hint": "الشقة الجديدة قديمة زي القديمة في المساحة.",
+    "why": "الجملة الصح: The new flat is as big as the old one."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الضاحية مش زحمة زي الوسط.",
+    "answers": [
+     "The suburb isn't as busy as the centre."
+    ],
+    "why": "الجملة: The suburb isn't as busy as the centre."
    }
   ],
   "quiz": [
@@ -11188,7 +12168,7 @@
     "why": "one-way street = اتجاه واحد."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u6-test",
@@ -11563,6 +12543,30 @@
      "litter"
     ],
     "why": "litter = زبالة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "family?",
+     "better",
+     "area",
+     "is",
+     "a",
+     "Which",
+     "for"
+    ],
+    "answer": "Which area is better for a family?",
+    "hint": "أنهي منطقة أحسن لعيلة؟",
+    "why": "الجملة الصح: Which area is better for a family?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بس مش أبعد من الوسط؟",
+    "answers": [
+     "But isn't it further from the centre?"
+    ],
+    "why": "الجملة: But isn't it further from the centre?"
    }
   ],
   "quiz": [
@@ -11630,7 +12634,7 @@
     "why": "pedestrian crossing = معبر مشاة."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u7-l1",
@@ -12066,6 +13070,56 @@
      "هي مش لازم تيجي العيادة النهاردة"
     ],
     "why": "doesn't have to = مش لازم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "I",
+     "take",
+     "have",
+     "medicine",
+     "day.",
+     "to",
+     "twice",
+     "this"
+    ],
+    "answer": "I have to take this medicine twice a day.",
+    "hint": "لازم آخد الدوا ده مرتين في اليوم.",
+    "why": "الجملة الصح: I have to take this medicine twice a day."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم تشوف دكتور الأسنان يوم الخميس.",
+    "answers": [
+     "She has to see the dentist on Thursday."
+    ],
+    "why": "الجملة: She has to see the dentist on Thursday."
+   },
+   {
+    "type": "order",
+    "words": [
+     "symptoms?",
+     "had",
+     "How",
+     "long",
+     "these",
+     "you",
+     "have"
+    ],
+    "answer": "How long have you had these symptoms?",
+    "hint": "بقالك قد إيه عندك الأعراض دي؟",
+    "why": "الجملة الصح: How long have you had these symptoms?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم تشتغل الأسبوع ده؟",
+    "answers": [
+     "Do you have to work this week?"
+    ],
+    "why": "الجملة: Do you have to work this week?"
    }
   ],
   "quiz": [
@@ -12130,7 +13184,7 @@
     "why": "sore throat = التهاب في الزور."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u7-l2",
@@ -12565,6 +13619,55 @@
      "أنت مش لازم تروح الجيم كل يوم"
     ],
     "why": "don't have to = مش لازم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "You",
+     "eat",
+     "the",
+     "blood",
+     "before",
+     "mustn't",
+     "test."
+    ],
+    "answer": "You mustn't eat before the blood test.",
+    "hint": "ممنوع تاكل قبل تحليل الدم.",
+    "why": "الجملة الصح: You mustn't eat before the blood test."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مش لازم تخلص التمرين كله.",
+    "answers": [
+     "You don't have to finish the whole workout."
+    ],
+    "why": "الجملة: You don't have to finish the whole workout."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "I",
+     "lose",
+     "doctor",
+     "have",
+     "weight.",
+     "says",
+     "My"
+    ],
+    "answer": "My doctor says I have to lose weight.",
+    "hint": "الدكتور بيقولي لازم أخس.",
+    "why": "الجملة الصح: My doctor says I have to lose weight."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم تبطل الرز خالص؟",
+    "answers": [
+     "Do you have to give up rice completely?"
+    ],
+    "why": "الجملة: Do you have to give up rice completely?"
    }
   ],
   "quiz": [
@@ -12630,7 +13733,7 @@
     "why": "plenty of + اسم."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u7-l3",
@@ -13064,6 +14167,55 @@
      "ما تجرب تقعد دقيقة"
     ],
     "why": "Why don't you = ما + الفعل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "minute?",
+     "a",
+     "don't",
+     "you",
+     "for",
+     "Why",
+     "down",
+     "sit"
+    ],
+    "answer": "Why don't you sit down for a minute?",
+    "hint": "ما تقعد دقيقة؟",
+    "why": "الجملة الصح: Why don't you sit down for a minute?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "جرب تحط ضمادة باردة على الحرق.",
+    "answers": [
+     "Try putting a cold bandage on the burn."
+    ],
+    "why": "الجملة: Try putting a cold bandage on the burn."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bandage",
+     "on",
+     "Should",
+     "put",
+     "I",
+     "a",
+     "it?"
+    ],
+    "answer": "Should I put a bandage on it?",
+    "hint": "أحط عليها ضمادة؟",
+    "why": "الجملة الصح: Should I put a bandage on it?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لأ، بس بيوجعني وشكله أحمر.",
+    "answers": [
+     "No, but it hurts and it looks red."
+    ],
+    "why": "الجملة: No, but it hurts and it looks red."
    }
   ],
   "quiz": [
@@ -13129,7 +14281,7 @@
     "why": "a risk of + حاجة."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u7-test",
@@ -13506,6 +14658,30 @@
     ],
     "answer": 0,
     "why": "a risk of + حاجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "was",
+     "You",
+     "How",
+     "your",
+     "look",
+     "week?",
+     "tired."
+    ],
+    "answer": "How was your week? You look tired.",
+    "hint": "أسبوعك كان عامل إيه؟ شكلك تعبان.",
+    "why": "الجملة الصح: How was your week? You look tired."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "متأسف. هو كويس؟",
+    "answers": [
+     "I am sorry. Is he all right?"
+    ],
+    "why": "الجملة: I am sorry. Is he all right?"
    }
   ],
   "quiz": [
@@ -13569,7 +14745,7 @@
     "why": "lose weight = يخس."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u8-l1",
@@ -14005,6 +15181,46 @@
      "هل اشتغلت شغل كامل قبل كده؟"
     ],
     "why": "Has she ever = سؤال عن تجربة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Have",
+     "job?",
+     "a",
+     "full-time",
+     "ever",
+     "you",
+     "had"
+    ],
+    "answer": "Have you ever had a full-time job?",
+    "hint": "اشتغلت شغل كامل قبل كده؟",
+    "why": "الجملة الصح: Have you ever had a full-time job?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "you",
+     "ever",
+     "company?",
+     "in",
+     "worked",
+     "Have",
+     "big"
+    ],
+    "answer": "Have you ever worked in a big company?",
+    "hint": "اشتغلت في شركة كبيرة قبل كده؟",
+    "why": "الجملة الصح: Have you ever worked in a big company?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كنت بتعامل مع العملاء وبأراجع الحسابات.",
+    "answers": [
+     "I dealt with customers and checked the accounts."
+    ],
+    "why": "الجملة: I dealt with customers and checked the accounts."
    }
   ],
   "quiz": [
@@ -14070,7 +15286,7 @@
     "why": "teamwork = عمل جماعي."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u8-l2",
@@ -14505,6 +15721,54 @@
      "خلصت التقييم ولا لسه؟"
     ],
     "why": "yet في السؤال = ولا لسه."
+   },
+   {
+    "type": "order",
+    "words": [
+     "handed",
+     "I",
+     "just",
+     "have",
+     "my",
+     "in",
+     "essay."
+    ],
+    "answer": "I have just handed in my essay.",
+    "hint": "لسه مسلم مقالي حالاً.",
+    "why": "الجملة الصح: I have just handed in my essay."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي خلصت التكليف خلاص.",
+    "answers": [
+     "She has already finished the assignment."
+    ],
+    "why": "الجملة: She has already finished the assignment."
+   },
+   {
+    "type": "order",
+    "words": [
+     "assignment",
+     "in",
+     "yet?",
+     "handed",
+     "the",
+     "Have",
+     "you"
+    ],
+    "answer": "Have you handed in the assignment yet?",
+    "hint": "سلمت التكليف ولا لسه؟",
+    "why": "الجملة الصح: Have you handed in the assignment yet?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا خلاص قريت فصل الكتاب.",
+    "answers": [
+     "I have already read the textbook chapter."
+    ],
+    "why": "الجملة: I have already read the textbook chapter."
    }
   ],
   "quiz": [
@@ -14569,7 +15833,7 @@
     "why": "tutor = المدرس المساعد."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u8-l3",
@@ -15007,6 +16271,54 @@
      "عاطلة من يونيو."
     ],
     "why": "since + نقطة بداية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "in",
+     "bank",
+     "a",
+     "2024.",
+     "worked",
+     "I"
+    ],
+    "answer": "I worked in a bank in 2024.",
+    "hint": "اشتغلت في بنك سنة 2024.",
+    "why": "الجملة الصح: I worked in a bank in 2024."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اشتغلت في بنكين (تجربة).",
+    "answers": [
+     "I have worked in two banks."
+    ],
+    "why": "الجملة: I have worked in two banks."
+   },
+   {
+    "type": "order",
+    "words": [
+     "three",
+     "2023.",
+     "For",
+     "started",
+     "years.",
+     "in",
+     "I"
+    ],
+    "answer": "For three years. I started in 2023.",
+    "hint": "تلات سنين. بدأت سنة 2023.",
+    "why": "الجملة الصح: For three years. I started in 2023."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "خدت عقد دائم قبل كده؟",
+    "answers": [
+     "Have you ever had a permanent contract?"
+    ],
+    "why": "الجملة: Have you ever had a permanent contract?"
    }
   ],
   "quiz": [
@@ -15072,7 +16384,7 @@
     "why": "earn a living = يكسب عيشه."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u8-test",
@@ -15449,6 +16761,30 @@
     ],
     "answer": 1,
     "why": "she + has."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Jordan",
+     "worked",
+     "in",
+     "Yes,",
+     "2022.",
+     "I",
+     "in"
+    ],
+    "answer": "Yes, I worked in Jordan in 2022.",
+    "hint": "أيوه، اشتغلت في الأردن سنة 2022.",
+    "why": "الجملة الصح: Yes, I worked in Jordan in 2022."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "خلصت دراستك دلوقتي؟",
+    "answers": [
+     "Have you finished your studies now?"
+    ],
+    "why": "الجملة: Have you finished your studies now?"
    }
   ],
   "quiz": [
@@ -15515,7 +16851,7 @@
     "why": "سنة محددة = ماضي بسيط."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u9-l1",
@@ -15950,6 +17286,57 @@
      "لو مخدتش نسخة من بياناتك هتضيع"
     ],
     "why": "الشرط المنفي: don't + فعل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "you",
+     "If",
+     "page.",
+     "it",
+     "a",
+     "link,",
+     "click",
+     "will",
+     "that",
+     "open",
+     "new"
+    ],
+    "answer": "If you click that link, it will open a new page.",
+    "hint": "لو ضغطت على الرابط ده، هيفتح صفحة جديدة.",
+    "why": "الجملة الصح: If you click that link, it will open a new page."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لو مخدتش نسخة احتياطية، هتضيع صورك.",
+    "answers": [
+     "If you don't back up your phone, you will lose your photos."
+    ],
+    "why": "الجملة: If you don't back up your phone, you will lose your photos."
+   },
+   {
+    "type": "order",
+    "words": [
+     "slow",
+     "is",
+     "My",
+     "phone",
+     "today.",
+     "very"
+    ],
+    "answer": "My phone is very slow today.",
+    "hint": "موبايلي بطيء جداً النهاردة.",
+    "why": "الجملة الصح: My phone is very slow today."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لو عندك تحديث للسيستم، نزّله.",
+    "answers": [
+     "If you have a software update, install it."
+    ],
+    "why": "الجملة: If you have a software update, install it."
    }
   ],
   "quiz": [
@@ -16017,7 +17404,7 @@
     "why": "subscription = اشتراك."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u9-l2",
@@ -16452,6 +17839,54 @@
      "لما تروح البيت ابعتلي فويس نوت"
     ],
     "why": "when + مضارع بسيط."
+   },
+   {
+    "type": "order",
+    "words": [
+     "know.",
+     "you",
+     "Unless",
+     "will",
+     "nobody",
+     "reply,"
+    ],
+    "answer": "Unless you reply, nobody will know.",
+    "hint": "لو مردتش، محدش هيعرف.",
+    "why": "الجملة الصح: Unless you reply, nobody will know."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لما توصل البيت، ابعتلي رسالة.",
+    "answers": [
+     "When you get home, send me a message."
+    ],
+    "why": "الجملة: When you get home, send me a message."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "morning?",
+     "chat",
+     "Did",
+     "see",
+     "group",
+     "this",
+     "you"
+    ],
+    "answer": "Did you see the group chat this morning?",
+    "hint": "شفت الشات الجماعي الصبح؟",
+    "why": "الجملة الصح: Did you see the group chat this morning?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لأ، كتمته. كان مزعج أوي.",
+    "answers": [
+     "No, I muted it. It was too noisy."
+    ],
+    "why": "الجملة: No, I muted it. It was too noisy."
    }
   ],
   "quiz": [
@@ -16517,7 +17952,7 @@
     "why": "followers = متابعين."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u9-l3",
@@ -16952,6 +18387,53 @@
      "هما مش هيستبدلوا المدرسين تماماً"
     ],
     "why": "won't = مش هـ."
+   },
+   {
+    "type": "order",
+    "words": [
+     "do",
+     "think",
+     "I",
+     "housework.",
+     "more",
+     "robots",
+     "will"
+    ],
+    "answer": "I think robots will do more housework.",
+    "hint": "أعتقد الروبوتات هتعمل شغل بيت أكتر.",
+    "why": "الجملة الصح: I think robots will do more housework."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الناس غالباً هتدفع بموبايلاتها.",
+    "answers": [
+     "People will probably pay with their phones."
+    ],
+    "why": "الجملة: People will probably pay with their phones."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Will",
+     "they",
+     "replace",
+     "And",
+     "teachers?",
+     "robots?"
+    ],
+    "answer": "And robots? Will they replace teachers?",
+    "hint": "والروبوتات؟ هتستبدل المدرسين؟",
+    "why": "الجملة الصح: And robots? Will they replace teachers?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ولادي هيكبروا مع بيوت ذكية.",
+    "answers": [
+     "My children will grow up with smart homes."
+    ],
+    "why": "الجملة: My children will grow up with smart homes."
    }
   ],
   "quiz": [
@@ -17016,7 +18498,7 @@
     "why": "GPS = تحديد المواقع."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u9-test",
@@ -17393,6 +18875,30 @@
     ],
     "answer": 0,
     "why": "if = لو (ممكن)."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "install",
+     "if",
+     "And",
+     "update?",
+     "I",
+     "new"
+    ],
+    "answer": "And if I install the new update?",
+    "hint": "ولو نزلت التحديث الجديد؟",
+    "why": "الجملة الصح: And if I install the new update?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "تفتكر اللابتوبات هتختفي يوم؟",
+    "answers": [
+     "Do you think laptops will disappear one day?"
+    ],
+    "why": "الجملة: Do you think laptops will disappear one day?"
    }
   ],
   "quiz": [
@@ -17457,7 +18963,7 @@
     "why": "satellite = قمر صناعي."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u10-l1",
@@ -17982,6 +19488,53 @@
      "هينزل مطر غزير في الشمال"
     ],
     "why": "There will be + اسم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "rain",
+     "will",
+     "evening.",
+     "probably",
+     "this",
+     "It"
+    ],
+    "answer": "It will probably rain this evening.",
+    "hint": "على الأرجح هتمطر المسا.",
+    "why": "الجملة الصح: It will probably rain this evening."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هيبقى حر بالتأكيد في الويك إند.",
+    "answers": [
+     "It will definitely be hot at the weekend."
+    ],
+    "why": "الجملة: It will definitely be hot at the weekend."
+   },
+   {
+    "type": "order",
+    "words": [
+     "app",
+     "seen",
+     "the",
+     "weather",
+     "today?",
+     "Have",
+     "you"
+    ],
+    "answer": "Have you seen the weather app today?",
+    "hint": "شفت تطبيق الطقس النهاردة؟",
+    "why": "الجملة الصح: Have you seen the weather app today?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هيحصل فيضان جنب السوق تاني؟",
+    "answers": [
+     "Will it flood near the market again?"
+    ],
+    "why": "الجملة: Will it flood near the market again?"
    }
   ],
   "quiz": [
@@ -18046,7 +19599,7 @@
     "why": "freezing = برد قارص."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u10-l2",
@@ -18573,6 +20126,55 @@
      "متطلع للويك إند"
     ],
     "why": "look forward to + اسم."
+   },
+   {
+    "type": "order",
+    "words": [
+     "to",
+     "might",
+     "We",
+     "the",
+     "on",
+     "Friday.",
+     "go",
+     "beach"
+    ],
+    "answer": "We might go to the beach on Friday.",
+    "hint": "يمكن نروح البحر يوم الجمعة.",
+    "why": "الجملة الصح: We might go to the beach on Friday."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يمكن ميبقاش عندي وقت أحجز التذاكر.",
+    "answers": [
+     "I might not have time to book the tickets."
+    ],
+    "why": "الجملة: I might not have time to book the tickets."
+   },
+   {
+    "type": "order",
+    "words": [
+     "we",
+     "Should",
+     "bus",
+     "advance?",
+     "book",
+     "in",
+     "the"
+    ],
+    "answer": "Should we book the bus in advance?",
+    "hint": "نحجز الباص مقدماً؟",
+    "why": "الجملة الصح: Should we book the bus in advance?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يمكن مخلصش الشغل قبل اتنين.",
+    "answers": [
+     "I might not finish work before two."
+    ],
+    "why": "الجملة: I might not finish work before two."
    }
   ],
   "quiz": [
@@ -18637,7 +20239,7 @@
     "why": "الماضي backed out."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u10-l3",
@@ -19162,6 +20764,54 @@
      "تحب أفتح الشباك؟"
     ],
     "why": "Shall I = عرض مساعدة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "I'll",
+     "the",
+     "It's",
+     "very",
+     "window.",
+     "close",
+     "windy."
+    ],
+    "answer": "It's very windy. I'll close the window.",
+    "hint": "في هوا شديد. هقفل الشباك.",
+    "why": "الجملة الصح: It's very windy. I'll close the window."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هساعدك تشيل جراكن الميه.",
+    "answers": [
+     "I'll help you carry the water bottles."
+    ],
+    "why": "الجملة: I'll help you carry the water bottles."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "window.",
+     "There",
+     "leak",
+     "near",
+     "is",
+     "a"
+    ],
+    "answer": "There is a leak near the window.",
+    "hint": "في تسريب جنب الشباك.",
+    "why": "الجملة الصح: There is a leak near the window."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عندك مؤونة ميه؟",
+    "answers": [
+     "Do you have a supply of water?"
+    ],
+    "why": "الجملة: Do you have a supply of water?"
    }
   ],
   "quiz": [
@@ -19226,7 +20876,7 @@
     "why": "risky = فيه مخاطرة."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u10-test",
@@ -19601,6 +21251,29 @@
     ],
     "answer": 0,
     "why": "evacuate = يجلي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "it",
+     "weekend?",
+     "rain",
+     "Will",
+     "the",
+     "at"
+    ],
+    "answer": "Will it rain at the weekend?",
+    "hint": "هتمطر في الويك إند؟",
+    "why": "الجملة الصح: Will it rain at the weekend?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يبقى يمكن نأجل الرحلة.",
+    "answers": [
+     "Then we might postpone the trip."
+    ],
+    "why": "الجملة: Then we might postpone the trip."
    }
   ],
   "quiz": [
@@ -19666,7 +21339,7 @@
     "why": "damage = ضرر."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u11-l1",
@@ -20191,6 +21864,44 @@
      "أنا ممتن لمساعدتك"
     ],
     "why": "grateful for + حاجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "spoke",
+     "customer.",
+     "to",
+     "the",
+     "politely",
+     "She"
+    ],
+    "answer": "She spoke politely to the customer.",
+    "hint": "كلمت العميل بأدب.",
+    "why": "الجملة الصح: She spoke politely to the customer."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Are",
+     "You",
+     "you",
+     "exhausted.",
+     "all",
+     "look",
+     "right?"
+    ],
+    "answer": "You look exhausted. Are you all right?",
+    "hint": "شكلك منهك. إنت كويس؟",
+    "why": "الجملة الصح: You look exhausted. Are you all right?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "شكراً. أنا شاكر إنك قلت كده.",
+    "answers": [
+     "Thanks. I am grateful you said that."
+    ],
+    "why": "الجملة: Thanks. I am grateful you said that."
    }
   ],
   "quiz": [
@@ -20255,7 +21966,7 @@
     "why": "jealous = غيور."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u11-l2",
@@ -20780,6 +22491,52 @@
      "وعدت تتصل بيا كل يوم"
     ],
     "why": "promise + to + فعل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "meeting",
+     "I",
+     "new",
+     "enjoy",
+     "people."
+    ],
+    "answer": "I enjoy meeting new people.",
+    "hint": "بحب أقابل ناس جديدة.",
+    "why": "الجملة الصح: I enjoy meeting new people."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مش مشكلة عندها تشتغل متأخر.",
+    "answers": [
+     "She doesn't mind working late."
+    ],
+    "why": "الجملة: She doesn't mind working late."
+   },
+   {
+    "type": "order",
+    "words": [
+     "her?",
+     "Do",
+     "like",
+     "And",
+     "parents?",
+     "your",
+     "they"
+    ],
+    "answer": "And your parents? Do they like her?",
+    "hint": "وأهلك؟ بيحبوها؟",
+    "why": "الجملة الصح: And your parents? Do they like her?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه. أمي بتحب تقعد معاها.",
+    "answers": [
+     "They do. My mother enjoys spending time with her."
+    ],
+    "why": "الجملة: They do. My mother enjoys spending time with her."
    }
   ],
   "quiz": [
@@ -20844,7 +22601,7 @@
     "why": "divorced = مطلق."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u11-l3",
@@ -21370,6 +23127,57 @@
      "هي وست صاحبتها بعد الخبر الوحش"
     ],
     "why": "comfort = يواسي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "the",
+     "He",
+     "angry",
+     "left",
+     "room.",
+     "so",
+     "that",
+     "he",
+     "was"
+    ],
+    "answer": "He was so angry that he left the room.",
+    "hint": "كان غضبان لدرجة إنه ساب الأوضة.",
+    "why": "الجملة الصح: He was so angry that he left the room."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كانت فكرة حلوة لدرجة إننا بدأنا فوراً.",
+    "answers": [
+     "It was such a good idea that we started at once."
+    ],
+    "why": "الجملة: It was such a good idea that we started at once."
+   },
+   {
+    "type": "order",
+    "words": [
+     "do.",
+     "a",
+     "to",
+     "bad",
+     "such",
+     "was",
+     "thing",
+     "That"
+    ],
+    "answer": "That was such a bad thing to do.",
+    "hint": "ده تصرف وحش جداً.",
+    "why": "الجملة الصح: That was such a bad thing to do."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اتكسفت لدرجة إني مقدرتش أتكلم.",
+    "answers": [
+     "I was so embarrassed that I couldn't speak."
+    ],
+    "why": "الجملة: I was so embarrassed that I couldn't speak."
    }
   ],
   "quiz": [
@@ -21434,7 +23242,7 @@
     "why": "shrug = يرفع كتفه."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u11-test",
@@ -21811,6 +23619,30 @@
     ],
     "answer": 0,
     "why": "shrug = يرفع كتفه."
+   },
+   {
+    "type": "order",
+    "words": [
+     "How",
+     "are",
+     "things",
+     "with",
+     "your",
+     "flatmate?",
+     "new"
+    ],
+    "answer": "How are things with your new flatmate?",
+    "hint": "الأمور عاملة إيه مع رفيقك الجديد في الشقة؟",
+    "why": "الجملة الصح: How are things with your new flatmate?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتفاهم كويس أغلب الوقت.",
+    "answers": [
+     "We get on well most of the time."
+    ],
+    "why": "الجملة: We get on well most of the time."
    }
   ],
   "quiz": [
@@ -21875,7 +23707,7 @@
     "why": "such a + صفة + اسم."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u12-l1",
@@ -22400,6 +24232,55 @@
      "إحنا ماكانش عندنا كمبيوتر"
     ],
     "why": "didn't use to = ماكانش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "play",
+     "used",
+     "I",
+     "in",
+     "football",
+     "street.",
+     "to",
+     "the"
+    ],
+    "answer": "I used to play football in the street.",
+    "hint": "كنت بلعب كورة في الشارع.",
+    "why": "الجملة الصح: I used to play football in the street."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ماكانش عندنا كمبيوتر.",
+    "answers": [
+     "We didn't use to have a computer."
+    ],
+    "why": "الجملة: We didn't use to have a computer."
+   },
+   {
+    "type": "order",
+    "words": [
+     "on",
+     "watch",
+     "you",
+     "TV?",
+     "did",
+     "what",
+     "And"
+    ],
+    "answer": "And what did you watch on TV?",
+    "hint": "وكنت بتتفرج على إيه في التلفزيون؟",
+    "why": "الجملة الصح: And what did you watch on TV?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "صح. الأيام دي الأطفال بيقعدوا جوة أكتر.",
+    "answers": [
+     "True. These days children stay indoors more."
+    ],
+    "why": "الجملة: True. These days children stay indoors more."
    }
   ],
   "quiz": [
@@ -22465,7 +24346,7 @@
     "why": "heritage = تراث."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u12-l2",
@@ -22990,6 +24871,56 @@
      "هما بنوا مول جديد"
     ],
     "why": "present perfect للتغيير."
+   },
+   {
+    "type": "order",
+    "words": [
+     "used",
+     "quiet,",
+     "it",
+     "area",
+     "crowded.",
+     "is",
+     "to",
+     "be",
+     "The",
+     "but",
+     "now"
+    ],
+    "answer": "The area used to be quiet, but now it is crowded.",
+    "hint": "المنطقة كانت هادية، بس دلوقتي مزدحمة.",
+    "why": "الجملة الصح: The area used to be quiet, but now it is crowded."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بنوا مول جديد.",
+    "answers": [
+     "They have built a new shopping centre."
+    ],
+    "why": "الجملة: They have built a new shopping centre."
+   },
+   {
+    "type": "order",
+    "words": [
+     "street",
+     "completely",
+     "looks",
+     "different.",
+     "This"
+    ],
+    "answer": "This street looks completely different.",
+    "hint": "الشارع ده شكله مختلف خالص.",
+    "why": "الجملة الصح: This street looks completely different."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أيوه، كان مليان محلات صغيرة زمان.",
+    "answers": [
+     "Yes, it used to be full of small shops."
+    ],
+    "why": "الجملة: Yes, it used to be full of small shops."
    }
   ],
   "quiz": [
@@ -23054,7 +24985,7 @@
     "why": "overcrowded = مزدحم أوي."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u12-l3",
@@ -23583,6 +25514,55 @@
      "جودة الحياة اتحسنت"
     ],
     "why": "present perfect للنتيجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "lot",
+     "a",
+     "changed",
+     "has",
+     "city",
+     "since",
+     "2020.",
+     "The"
+    ],
+    "answer": "The city has changed a lot since 2020.",
+    "hint": "المدينة اتغيرت كتير من 2020.",
+    "why": "الجملة الصح: The city has changed a lot since 2020."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كنت بمشي للمدرسة، بس دلوقتي بركب الباص.",
+    "answers": [
+     "I used to walk to school, but now I take the bus."
+    ],
+    "why": "الجملة: I used to walk to school, but now I take the bus."
+   },
+   {
+    "type": "order",
+    "words": [
+     "get",
+     "think",
+     "cheaper?",
+     "will",
+     "you",
+     "it",
+     "Do"
+    ],
+    "answer": "Do you think it will get cheaper?",
+    "hint": "تفتكر هيبقى أرخص؟",
+    "why": "الجملة الصح: Do you think it will get cheaper?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يمكن، لو ناس أكتر استخدموه.",
+    "answers": [
+     "It might, if more people use it."
+    ],
+    "why": "الجملة: It might, if more people use it."
    }
   ],
   "quiz": [
@@ -23649,7 +25629,7 @@
     "why": "challenge = تحدي."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  },
  {
   "id": "en-a2-u12-test",
@@ -24026,6 +26006,30 @@
     ],
     "answer": 0,
     "why": "بعد if مضارع بسيط."
+   },
+   {
+    "type": "order",
+    "words": [
+     "town",
+     "be",
+     "your",
+     "to",
+     "use",
+     "Did",
+     "quieter?"
+    ],
+    "answer": "Did your town use to be quieter?",
+    "hint": "بلدك كانت أهدى زمان؟",
+    "why": "الجملة الصح: Did your town use to be quieter?"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "جودة الحياة تحسنت؟",
+    "answers": [
+     "Has the quality of life improved?"
+    ],
+    "why": "الجملة: Has the quality of life improved?"
    }
   ],
   "quiz": [
@@ -24092,6 +26096,6 @@
     "why": "a rise in."
    }
   ],
-  "rev": 2026120132
+  "rev": 2026120230
  }
 ]
