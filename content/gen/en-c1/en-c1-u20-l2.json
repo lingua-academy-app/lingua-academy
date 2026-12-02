@@ -1,0 +1,519 @@
+{
+ "id": "en-c1-u20-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 20,
+ "unit_title": "The sea, the weather and space",
+ "order": 2,
+ "title": "Weather and disasters: were + to-infinitive",
+ "goal": "Talk about weather and natural disasters, and use were + to-infinitive in formal conditionals.",
+ "explain_ar": "الدرس ده عن الطقس والكوارث: monsoon, gust, tremor, aftershock, epicenter, magnitude, humidity, precipitation, downpour, hailstorm, squall, tempest, whirlwind, sleet, slush, icicle, haze, dew, barometer, meteorology. وفي القواعد: were + to-infinitive للشرط الرسمي.",
+ "vocab": [
+  {
+   "w": "monsoon",
+   "ipa": "/mɒnˈsuːn/",
+   "pron": "مونسون",
+   "pos": "n.",
+   "ar": "رياح وأمطار موسمية (مونسون)",
+   "ex": "The monsoon floods the fields every summer.",
+   "ex_ar": "المونسون بيغرق الحقول كل صيف.",
+   "use": "موسم أمطار غزيرة في جنوب آسيا؛ monsoon season.",
+   "ex2": "Rice depends on the monsoon rains.",
+   "ex2_ar": "الأرز بيعتمد على أمطار المونسون.",
+   "rel": "rainy season, storm, rainfall"
+  },
+  {
+   "w": "gust",
+   "ipa": "/ɡʌst/",
+   "pron": "جاست",
+   "pos": "n./v.",
+   "ar": "هبة رياح قوية مفاجئة",
+   "ex": "A gust blew his hat off.",
+   "ex_ar": "هبة هوا طيرت قبعته.",
+   "use": "دفعة هوا قصيرة وقوية؛ الصفة gusty.",
+   "ex2": "The wind gusted to eighty kilometers an hour.",
+   "ex2_ar": "الهوا هب بسرعة تمانين كيلو في الساعة.",
+   "rel": "blast, blow, wind"
+  },
+  {
+   "w": "tremor",
+   "ipa": "/ˈtremə/",
+   "pron": "تريمَر",
+   "pos": "n.",
+   "ar": "هزة أرضية خفيفة",
+   "ex": "A tremor shook the city at dawn.",
+   "ex_ar": "هزة خفيفة ضربت المدينة الفجر.",
+   "use": "اهتزاز خفيف للأرض؛ وكمان رعشة في الإيد.",
+   "ex2": "Her hands showed a slight tremor.",
+   "ex2_ar": "إيديها كان فيها رعشة خفيفة.",
+   "rel": "quake, shake, vibration"
+  },
+  {
+   "w": "aftershock",
+   "ipa": "/ˈɑːftəʃɒk/",
+   "pron": "آفتَر-شوك",
+   "pos": "n.",
+   "ar": "هزة ارتدادية بعد زلزال",
+   "ex": "Aftershocks continued for days.",
+   "ex_ar": "الهزات الارتدادية استمرت أيام.",
+   "use": "هزات صغيرة بتيجي بعد الزلزال الكبير.",
+   "ex2": "A strong aftershock damaged more homes.",
+   "ex2_ar": "هزة ارتدادية قوية ضرت بيوت أكتر.",
+   "rel": "tremor, quake, earthquake"
+  },
+  {
+   "w": "epicenter",
+   "ipa": "/ˈepɪsentə/",
+   "pron": "إبي-سنتَر",
+   "pos": "n.",
+   "ar": "مركز الزلزال",
+   "ex": "The epicenter was under the sea.",
+   "ex_ar": "مركز الزلزال كان تحت البحر.",
+   "use": "النقطة على السطح فوق مصدر الزلزال مباشرة؛ بريطانياً epicentre.",
+   "ex2": "Towns near the epicenter suffered most.",
+   "ex2_ar": "المدن القريبة من المركز اتضرت أكتر حاجة.",
+   "rel": "center, focus, source"
+  },
+  {
+   "w": "magnitude",
+   "ipa": "/ˈmæɡnɪtjuːd/",
+   "pron": "ماجنيتيود",
+   "pos": "n.",
+   "ar": "قوة الزلزال / حجم",
+   "ex": "The quake measured magnitude seven.",
+   "ex_ar": "الزلزال قياسه سبع درجات.",
+   "use": "مقياس قوة الزلزال على سلم ريختر؛ وكمان حجم/أهمية حاجة.",
+   "ex2": "They underestimated the magnitude of the problem.",
+   "ex2_ar": "استهانوا بحجم المشكلة.",
+   "rel": "size, scale, intensity"
+  },
+  {
+   "w": "humidity",
+   "ipa": "/hjuːˈmɪdəti/",
+   "pron": "هيومِدِتي",
+   "pos": "n.",
+   "ar": "رطوبة",
+   "ex": "The humidity made everyone sweat.",
+   "ex_ar": "الرطوبة خلت الكل يعرق.",
+   "use": "كمية بخار المية في الهوا؛ الصفة humid.",
+   "ex2": "Ninety percent humidity is hard to bear.",
+   "ex2_ar": "رطوبة تسعين في المية صعب تتحملها.",
+   "rel": "moisture, dampness, mugginess",
+   "ant": "dryness"
+  },
+  {
+   "w": "precipitation",
+   "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+   "pron": "بري-سيبيتيشن",
+   "pos": "n.",
+   "ar": "هطول (مطر أو تلج)",
+   "ex": "Precipitation is expected tonight.",
+   "ex_ar": "متوقع هطول أمطار الليلة.",
+   "use": "الاسم الرسمي للمطر والتلج والبرد في النشرة الجوية.",
+   "ex2": "Annual precipitation is low in deserts.",
+   "ex2_ar": "الهطول السنوي قليل في الصحاري.",
+   "rel": "rainfall, rain, snow"
+  },
+  {
+   "w": "downpour",
+   "ipa": "/ˈdaʊnpɔː/",
+   "pron": "داون-بور",
+   "pos": "n.",
+   "ar": "سيل مطر غزير",
+   "ex": "The downpour flooded the streets in minutes.",
+   "ex_ar": "سيل المطر غرق الشوارع في دقايق.",
+   "use": "مطرة غزيرة جداً ومفاجئة.",
+   "ex2": "We got caught in a downpour.",
+   "ex2_ar": "السيل لحقنا في الشارع.",
+   "rel": "deluge, torrent, rainstorm"
+  },
+  {
+   "w": "hailstorm",
+   "ipa": "/ˈheɪlstɔːm/",
+   "pron": "هيل-ستورم",
+   "pos": "n.",
+   "ar": "عاصفة بَرَد",
+   "ex": "The hailstorm broke car windows.",
+   "ex_ar": "عاصفة البرد كسرت زجاج العربيات.",
+   "use": "عاصفة فيها حبات تلج (بَرَد) بتنزل بقوة.",
+   "ex2": "A hailstorm ruined the crops.",
+   "ex2_ar": "عاصفة بَرَد خربت المحاصيل.",
+   "rel": "storm, hail, tempest"
+  },
+  {
+   "w": "squall",
+   "ipa": "/skwɔːl/",
+   "pron": "سكوول",
+   "pos": "n.",
+   "ar": "عاصفة بحرية مفاجئة قصيرة",
+   "ex": "A sudden squall hit the fishing boats.",
+   "ex_ar": "عاصفة مفاجئة ضربت مراكب الصيد.",
+   "use": "هبة عاصفة قصيرة وعنيفة، غالباً في البحر.",
+   "ex2": "The squall passed as fast as it came.",
+   "ex2_ar": "العاصفة عدت بنفس سرعة ما جت.",
+   "rel": "gust, storm, tempest"
+  },
+  {
+   "w": "tempest",
+   "ipa": "/ˈtempɪst/",
+   "pron": "تيمبِست",
+   "pos": "n.",
+   "ar": "عاصفة شديدة (أدبي)",
+   "ex": "The tempest sank three ships.",
+   "ex_ar": "العاصفة غرقت تلات سفن.",
+   "use": "كلمة أدبية قديمة لعاصفة قوية؛ مسرحية شكسبير The Tempest.",
+   "ex2": "They weathered the tempest in a cave.",
+   "ex2_ar": "نجوا من العاصفة في كهف.",
+   "rel": "storm, gale, hurricane"
+  },
+  {
+   "w": "whirlwind",
+   "ipa": "/ˈwɜːlwɪnd/",
+   "pron": "وِرل-ويند",
+   "pos": "n./adj.",
+   "ar": "إعصار دوار / سريع دوار",
+   "ex": "A whirlwind lifted dust into the air.",
+   "ex_ar": "إعصار دوار رفع التراب في الهوا.",
+   "use": "رياح بتلف بشكل حلزوني؛ ومجازياً: a whirlwind tour = جولة سريعة جداً.",
+   "ex2": "Their wedding was a whirlwind affair.",
+   "ex2_ar": "فرحهم كان سريع ومكثف.",
+   "rel": "tornado, cyclone, vortex"
+  },
+  {
+   "w": "sleet",
+   "ipa": "/sliːt/",
+   "pron": "سليت",
+   "pos": "n.",
+   "ar": "مطر متجمد (خليط مطر وتلج)",
+   "ex": "Sleet made the roads slippery.",
+   "ex_ar": "المطر المتجمد خلى الطرق زلقة.",
+   "use": "خليط مطر وتلج بينزل مع بعض.",
+   "ex2": "The rain turned to sleet at night.",
+   "ex2_ar": "المطر تحول لمطر متجمد بالليل.",
+   "rel": "hail, snow, slush"
+  },
+  {
+   "w": "slush",
+   "ipa": "/slʌʃ/",
+   "pron": "سلاش",
+   "pos": "n.",
+   "ar": "ثلج ذائب طيني",
+   "ex": "Brown slush covered the sidewalks.",
+   "ex_ar": "تلج ذائب طيني غطى الأرصفة.",
+   "use": "تلج نص دايب مع مية وطين في الشوارع.",
+   "ex2": "My boots soaked in the slush.",
+   "ex2_ar": "جزمتي اتبلت في التلج الدايب.",
+   "rel": "sleet, snow, mud"
+  },
+  {
+   "w": "icicle",
+   "ipa": "/ˈaɪsɪkl/",
+   "pron": "آيسِكِل",
+   "pos": "n.",
+   "ar": "عمود تلج معلق",
+   "ex": "Icicles hung from the roof.",
+   "ex_ar": "أعمدة تلج معلقة من السقف.",
+   "use": "قطعة تلج مدببة معلقة نازلة من حرف.",
+   "ex2": "An icicle fell and shattered.",
+   "ex2_ar": "عمود تلج وقع واتكسر.",
+   "rel": "ice, frost, frozen water"
+  },
+  {
+   "w": "haze",
+   "ipa": "/heɪz/",
+   "pron": "هيز",
+   "pos": "n.",
+   "ar": "ضباب خفيف / شبورة",
+   "ex": "A haze covered the valley.",
+   "ex_ar": "شبورة غطت الوادي.",
+   "use": "ضباب خفيف أو جو مغبر بيخفي الرؤية؛ الصفة hazy.",
+   "ex2": "The mountains disappeared in the haze.",
+   "ex2_ar": "الجبال اختفت في الشبورة.",
+   "rel": "mist, fog, smog"
+  },
+  {
+   "w": "dew",
+   "ipa": "/djuː/",
+   "pron": "ديو",
+   "pos": "n.",
+   "ar": "ندى",
+   "ex": "Dew covered the grass at sunrise.",
+   "ex_ar": "الندى غطى الحشايش وقت الشروق.",
+   "use": "قطرات مية صغيرة بتتكون بالليل على الأسطح الباردة.",
+   "ex2": "The spider web sparkled with dew.",
+   "ex2_ar": "خيط العنكبوت لمع بالندى.",
+   "rel": "moisture, droplets, condensation"
+  },
+  {
+   "w": "barometer",
+   "ipa": "/bəˈrɒmɪtə/",
+   "pron": "بارومِتَر",
+   "pos": "n.",
+   "ar": "باروميتر (مقياس ضغط جوي)",
+   "ex": "The barometer predicted a storm.",
+   "ex_ar": "الباروميتر تنبأ بعاصفة.",
+   "use": "جهاز بيقيس الضغط الجوي؛ ومجازياً مؤشر: a barometer of public opinion.",
+   "ex2": "The election is a barometer of public mood.",
+   "ex2_ar": "الانتخابات مؤشر لرأي الناس.",
+   "rel": "instrument, gauge, indicator"
+  },
+  {
+   "w": "meteorology",
+   "ipa": "/ˌmiːtiəˈrɒlədʒi/",
+   "pron": "ميتيورولوجي",
+   "pos": "n.",
+   "ar": "علم الأرصاد الجوية",
+   "ex": "She studies meteorology at university.",
+   "ex_ar": "بتدرس أرصاد جوية في الجامعة.",
+   "use": "علم الطقس والتنبؤ؛ المتخصص meteorologist.",
+   "ex2": "Meteorology relies on satellites.",
+   "ex2_ar": "علم الأرصاد بيعتمد على الأقمار الصناعية.",
+   "rel": "weather science, forecasting, climatology"
+  }
+ ],
+ "grammar": {
+  "title": "were + to-infinitive in formal conditionals",
+  "ar": "في الأسلوب الرسمي بنستخدم were + الفاعل + to + مصدر للشرط الافتراضي: If it were to rain, the match would stop = لو مطرت (افتراضياً)، الماتش هيقف. وبنقدر نشيل if ونقلب: Were it to rain, the match would stop. الشكل ده أرقى من if it rained وبيستخدم في الأخبار والكتابة الرسمية. مع الماضي: Were it to have rained نادرة.",
+  "examples": [
+   [
+    "If it were to rain, the match would stop.",
+    "لو مطرت، الماتش هيقف."
+   ],
+   [
+    "Were a storm to hit, the ships would shelter.",
+    "لو عاصفة ضربت، السفن هتحتمي."
+   ],
+   [
+    "Were the temperature to drop, pipes would freeze.",
+    "لو الحرارة نزلت، المواسير هتتجمد."
+   ],
+   [
+    "If we were to lose power, hospitals would struggle.",
+    "لو الكهربا قطعت، المستشفيات هتعاني."
+   ]
+  ],
+  "note": "مبنستخدمهاش في الكلام اليومي؛ هناك نقول if it rains أو if it rained. الشكل المقلوب Were it to... أرقى صيغة."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Will the regatta happen tomorrow?",
+   "ar": "سباق المراكب هيحصل بكرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Were the wind to calm down, yes.",
+   "ar": "لو الهوا هدي، أيوه."
+  },
+  {
+   "spk": "A",
+   "text": "And if a squall hits?",
+   "ar": "ولو عاصفة مفاجئة ضربت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Were a squall to hit, the boats would return.",
+   "ar": "لو عاصفة ضربت، المراكب هترجع."
+  },
+  {
+   "spk": "A",
+   "text": "Did the hailstorm damage much?",
+   "ar": "عاصفة البرد ضرت حاجة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Were it to have lasted longer, the crops would be gone.",
+   "ar": "لو كانت استمرت أكتر، المحاصيل كانت راحت."
+  },
+  {
+   "spk": "A",
+   "text": "How do you predict all this?",
+   "ar": "بتتوقع الكلام ده إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "The barometer tells us the pressure.",
+   "ar": "الباروميتر بيقولنا الضغط."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ it to rain, the match would stop.",
+   "options": [
+    "Were",
+    "Was",
+    "Is",
+    "Would"
+   ],
+   "answer": 0,
+   "why": "قلب were بدل if في الشرط الرسمي."
+  },
+  {
+   "type": "mcq",
+   "q": "If a storm ___ to hit, the ships would shelter.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "be"
+   ],
+   "answer": 0,
+   "why": "were + to-infinitive للشرط الافتراضي الرسمي."
+  },
+  {
+   "type": "mcq",
+   "q": "A small earthquake that follows a bigger one is an ___.",
+   "options": [
+    "aftershock",
+    "tremor",
+    "epicenter",
+    "magnitude"
+   ],
+   "answer": 0,
+   "why": "aftershock = هزة ارتدادية."
+  },
+  {
+   "type": "mcq",
+   "q": "A mix of rain and snow falling together is ___.",
+   "options": [
+    "sleet",
+    "slush",
+    "dew",
+    "haze"
+   ],
+   "answer": 0,
+   "why": "sleet = مطر متجمد."
+  },
+  {
+   "type": "mcq",
+   "q": "The science of weather forecasting is ___.",
+   "options": [
+    "meteorology",
+    "seismology",
+    "geology",
+    "astronomy"
+   ],
+   "answer": 0,
+   "why": "meteorology = علم الأرصاد الجوية."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tremor\" mean?",
+   "options": [
+    "قوة الزلزال / حجم",
+    "هزة أرضية خفيفة",
+    "مركز الزلزال",
+    "هزة ارتدادية بعد زلزال"
+   ],
+   "answer": 1,
+   "why": "tremor = هزة أرضية خفيفة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hailstorm\" mean?",
+   "options": [
+    "عاصفة بحرية مفاجئة قصيرة",
+    "عاصفة شديدة (أدبي)",
+    "إعصار دوار / سريع دوار",
+    "عاصفة بَرَد"
+   ],
+   "answer": 3,
+   "why": "hailstorm = عاصفة بَرَد"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ floods the fields every summer.",
+   "answers": [
+    "monsoon"
+   ],
+   "why": "الكلمة المناسبة هنا: monsoon (رياح وأمطار موسمية (مونسون))"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was under the sea.",
+   "answers": [
+    "epicenter"
+   ],
+   "why": "الكلمة المناسبة هنا: epicenter (مركز الزلزال)"
+  },
+  {
+   "type": "fill",
+   "q": "A sudden ___ hit the fishing boats.",
+   "answers": [
+    "squall"
+   ],
+   "why": "الكلمة المناسبة هنا: squall (عاصفة بحرية مفاجئة قصيرة)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ covered the valley.",
+   "answers": [
+    "haze"
+   ],
+   "why": "الكلمة المناسبة هنا: haze (ضباب خفيف / شبورة)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"tremor\" mean?",
+   "options": [
+    "مطر متجمد (خليط مطر وتلج)",
+    "قوة الزلزال / حجم",
+    "هزة أرضية خفيفة",
+    "عاصفة بَرَد"
+   ],
+   "answer": 2,
+   "why": "tremor = هزة أرضية خفيفة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"humidity\" mean?",
+   "options": [
+    "رطوبة",
+    "عاصفة بَرَد",
+    "مطر متجمد (خليط مطر وتلج)",
+    "ندى"
+   ],
+   "answer": 0,
+   "why": "humidity = رطوبة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"whirlwind\" mean?",
+   "options": [
+    "إعصار دوار / سريع دوار",
+    "علم الأرصاد الجوية",
+    "عمود تلج معلق",
+    "هزة ارتدادية بعد زلزال"
+   ],
+   "answer": 0,
+   "why": "whirlwind = إعصار دوار / سريع دوار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slush\" mean?",
+   "options": [
+    "ندى",
+    "قوة الزلزال / حجم",
+    "هبة رياح قوية مفاجئة",
+    "ثلج ذائب طيني"
+   ],
+   "answer": 3,
+   "why": "slush = ثلج ذائب طيني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meteorology\" mean?",
+   "options": [
+    "هزة أرضية خفيفة",
+    "علم الأرصاد الجوية",
+    "رطوبة",
+    "عاصفة بحرية مفاجئة قصيرة"
+   ],
+   "answer": 1,
+   "why": "meteorology = علم الأرصاد الجوية"
+  }
+ ]
+}

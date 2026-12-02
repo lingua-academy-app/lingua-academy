@@ -1,0 +1,441 @@
+{
+ "id": "en-c1-u20-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 20,
+ "unit_title": "The sea, the weather and space",
+ "order": 4,
+ "title": "Unit 20 review test: The sea, the weather and space",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 20: كلمات البحر والطقس والفضاء، وقواعد الوحدة (The moment + جملة، وwere + to-infinitive، وdare كفعل مساعد). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "astronaut",
+   "ipa": "/ˈæstrənɔːt/",
+   "pron": "أسترونوت",
+   "pos": "n.",
+   "ar": "رائد فضاء",
+   "ex": "The astronaut floated in the station.",
+   "ex_ar": "رائد الفضاء كان عايم في المحطة.",
+   "use": "شخص مدرب بيسافر للفضاء؛ الروسي cosmonaut.",
+   "ex2": "She dreamed of becoming an astronaut.",
+   "ex2_ar": "كان حلمها تبقى رائدة فضاء.",
+   "rel": "cosmonaut, spaceman, pilot"
+  },
+  {
+   "w": "seal",
+   "ipa": "/siːl/",
+   "pron": "سيل",
+   "pos": "n./v.",
+   "ar": "فقمة (حيوان) / يختم",
+   "ex": "A seal balanced a ball on its nose.",
+   "ex_ar": "فقمة بتوازن كورة على مناخيرها.",
+   "use": "حيوان بحري بشوارب؛ والفعل seal = يختم أو يقفل بإحكام.",
+   "ex2": "They sealed the envelope.",
+   "ex2_ar": "ختموا الخطاب.",
+   "rel": "walrus, sea lion, stamp"
+  },
+  {
+   "w": "gravity",
+   "ipa": "/ˈɡrævəti/",
+   "pron": "جراڤِتي",
+   "pos": "n.",
+   "ar": "جاذبية",
+   "ex": "Gravity keeps us on the ground.",
+   "ex_ar": "الجاذبية بتخلينا على الأرض.",
+   "use": "القوة اللي بتجذب الأجسام لبعضها؛ نيوتن اكتشفها.",
+   "ex2": "In space there is almost no gravity.",
+   "ex2_ar": "في الفضاء مفيش جاذبية تقريباً.",
+   "rel": "force, pull, weight"
+  },
+  {
+   "w": "monsoon",
+   "ipa": "/mɒnˈsuːn/",
+   "pron": "مونسون",
+   "pos": "n.",
+   "ar": "رياح وأمطار موسمية (مونسون)",
+   "ex": "The monsoon floods the fields every summer.",
+   "ex_ar": "المونسون بيغرق الحقول كل صيف.",
+   "use": "موسم أمطار غزيرة في جنوب آسيا؛ monsoon season.",
+   "ex2": "Rice depends on the monsoon rains.",
+   "ex2_ar": "الأرز بيعتمد على أمطار المونسون.",
+   "rel": "rainy season, storm, rainfall"
+  },
+  {
+   "w": "shrimp",
+   "ipa": "/ʃrɪmp/",
+   "pron": "شريمب",
+   "pos": "n.",
+   "ar": "جمبري صغير",
+   "ex": "The paella is full of shrimp.",
+   "ex_ar": "البايلا مليانة جمبري.",
+   "use": "قشري صغير بينطبخ؛ في أمريكا shrimp وفي بريطانيا prawn.",
+   "ex2": "He peeled the shrimp carefully.",
+   "ex2_ar": "قشر الجمبري بحرص.",
+   "rel": "prawn, shellfish, lobster"
+  },
+  {
+   "w": "seagull",
+   "ipa": "/ˈsiːɡʌl/",
+   "pron": "سي-جال",
+   "pos": "n.",
+   "ar": "نورس",
+   "ex": "Seagulls stole chips from tourists.",
+   "ex_ar": "النوارس سرقت الشيبسي من السياح.",
+   "use": "طائر بحري أبيض بيعيش جنب السواحل.",
+   "ex2": "A seagull followed the ferry.",
+   "ex2_ar": "نورس مشي ورا العبارة.",
+   "rel": "gull, bird, tern"
+  },
+  {
+   "w": "pearl",
+   "ipa": "/pɜːl/",
+   "pron": "بيرل",
+   "pos": "n./adj.",
+   "ar": "لؤلؤة",
+   "ex": "She wore a pearl necklace.",
+   "ex_ar": "كانت لابسة عقد لؤلؤ.",
+   "use": "جوهرة بيضاء من المحار؛ ومجازياً حاجة نادرة وجميلة.",
+   "ex2": "Her grandmother's pearls are precious.",
+   "ex2_ar": "لؤلؤ جدتها غالي جداً.",
+   "rel": "gem, jewel, oyster"
+  },
+  {
+   "w": "meteorology",
+   "ipa": "/ˌmiːtiəˈrɒlədʒi/",
+   "pron": "ميتيورولوجي",
+   "pos": "n.",
+   "ar": "علم الأرصاد الجوية",
+   "ex": "She studies meteorology at university.",
+   "ex_ar": "بتدرس أرصاد جوية في الجامعة.",
+   "use": "علم الطقس والتنبؤ؛ المتخصص meteorologist.",
+   "ex2": "Meteorology relies on satellites.",
+   "ex2_ar": "علم الأرصاد بيعتمد على الأقمار الصناعية.",
+   "rel": "weather science, forecasting, climatology"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 20 review",
+  "ar": "مراجعة: The moment/the minute + جملة بمعنى أول ما، وwere + to-infinitive للشرط الرسمي، وdare كفعل مساعد (dare not, how dare you, I daresay).",
+  "examples": [
+   [
+    "The moment the storm started, the boats returned.",
+    "أول ما العاصفة بدأت، المراكب رجعت."
+   ],
+   [
+    "Were it to rain, the match would stop.",
+    "لو مطرت، الماتش هيقف."
+   ],
+   [
+    "He dare not leave the capsule.",
+    "ميجرؤش يسيب الكبسولة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did the boats survive the squall?",
+   "ar": "المراكب نجت من العاصفة؟"
+  },
+  {
+   "spk": "B",
+   "text": "The moment the wind changed, they turned back.",
+   "ar": "أول ما الهوا غير اتجاهه، رجعوا."
+  },
+  {
+   "spk": "A",
+   "text": "Will the regatta happen tomorrow?",
+   "ar": "سباق المراكب هيحصل بكرة؟"
+  },
+  {
+   "spk": "B",
+   "text": "Were the wind to calm down, yes.",
+   "ar": "لو الهوا هدي، أيوه."
+  },
+  {
+   "spk": "A",
+   "text": "Did you watch the liftoff?",
+   "ar": "اتفرجت على الإقلاع؟"
+  },
+  {
+   "spk": "B",
+   "text": "How could anyone dare miss it!",
+   "ar": "إزاي حد يجرؤ يفوته!"
+  },
+  {
+   "spk": "A",
+   "text": "Will we ever reach another galaxy?",
+   "ar": "هنوصل لمجرة تانية يوم ما؟"
+  },
+  {
+   "spk": "B",
+   "text": "I daresay not in our lifetime.",
+   "ar": "على الأرجح مش في عمرنا."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ it to rain, the match would stop.",
+   "options": [
+    "Were",
+    "Was",
+    "Is",
+    "Would"
+   ],
+   "answer": 0,
+   "why": "قلب were بدل if في الشرط الرسمي."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ not leave the capsule.",
+   "options": [
+    "dare",
+    "dares to",
+    "dared to",
+    "daring"
+   ],
+   "answer": 0,
+   "why": "dare كفعل مساعد: dare not + مصدر من غير to."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the storm started, the boats returned.",
+   "options": [
+    "The moment",
+    "The while",
+    "The during",
+    "The yet"
+   ],
+   "answer": 0,
+   "why": "The moment + جملة = أول ما."
+  },
+  {
+   "type": "mcq",
+   "q": "'I daresay' means ___.",
+   "options": [
+    "I suppose / probably",
+    "I dare you",
+    "I say it boldly",
+    "I refuse to say"
+   ],
+   "answer": 0,
+   "why": "I daresay = أظن/على الأرجح."
+  },
+  {
+   "type": "mcq",
+   "q": "A small earthquake that follows a bigger one is an ___.",
+   "options": [
+    "aftershock",
+    "tremor",
+    "epicenter",
+    "magnitude"
+   ],
+   "answer": 0,
+   "why": "aftershock = هزة ارتدادية."
+  },
+  {
+   "type": "mcq",
+   "q": "The moment a rocket leaves the ground is called ___.",
+   "options": [
+    "liftoff",
+    "countdown",
+    "re-entry",
+    "spacewalk"
+   ],
+   "answer": 0,
+   "why": "liftoff = لحظة الإقلاع."
+  },
+  {
+   "type": "mcq",
+   "q": "A mix of rain and snow falling together is ___.",
+   "options": [
+    "sleet",
+    "slush",
+    "dew",
+    "haze"
+   ],
+   "answer": 0,
+   "why": "sleet = مطر متجمد."
+  },
+  {
+   "type": "mcq",
+   "q": "A light-year measures ___.",
+   "options": [
+    "distance",
+    "time",
+    "speed",
+    "brightness"
+   ],
+   "answer": 0,
+   "why": "سنة ضوئية = مسافة مش زمن."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"astronaut\" mean?",
+   "options": [
+    "دولفين",
+    "حوت",
+    "مد وجزر",
+    "رائد فضاء"
+   ],
+   "answer": 3,
+   "why": "astronaut = رائد فضاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"seal\" mean?",
+   "options": [
+    "فقمة (حيوان) / يختم",
+    "قرش",
+    "أخطبوط",
+    "قنديل بحر"
+   ],
+   "answer": 0,
+   "why": "seal = فقمة (حيوان) / يختم"
+  },
+  {
+   "type": "fill",
+   "q": "___ keeps us on the ground.",
+   "answers": [
+    "Gravity"
+   ],
+   "why": "الكلمة المناسبة هنا: gravity (جاذبية)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ floods the fields every summer.",
+   "answers": [
+    "monsoon"
+   ],
+   "why": "الكلمة المناسبة هنا: monsoon (رياح وأمطار موسمية (مونسون))"
+  },
+  {
+   "type": "fill",
+   "q": "The paella is full of ___.",
+   "answers": [
+    "shrimp"
+   ],
+   "why": "الكلمة المناسبة هنا: shrimp (جمبري صغير)"
+  },
+  {
+   "type": "fill",
+   "q": "___ stole chips from tourists.",
+   "answers": [
+    "Seagulls"
+   ],
+   "why": "الكلمة المناسبة هنا: seagull (نورس)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pearl\" mean?",
+   "options": [
+    "حبار / سوبيا",
+    "لؤلؤة",
+    "بطريق",
+    "طحالب بحرية"
+   ],
+   "answer": 1,
+   "why": "pearl = لؤلؤة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meteorology\" mean?",
+   "options": [
+    "محار",
+    "استاكوزا / جراد البحر",
+    "فظ بحري (والروس)",
+    "علم الأرصاد الجوية"
+   ],
+   "answer": 3,
+   "why": "meteorology = علم الأرصاد الجوية"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ floated in the station.",
+   "answers": [
+    "astronaut"
+   ],
+   "why": "الكلمة المناسبة هنا: astronaut (رائد فضاء)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ balanced a ball on its nose.",
+   "answers": [
+    "seal"
+   ],
+   "why": "الكلمة المناسبة هنا: seal (فقمة (حيوان) / يختم)"
+  },
+  {
+   "type": "fill",
+   "q": "___ keeps us on the ground.",
+   "answers": [
+    "Gravity"
+   ],
+   "why": "الكلمة المناسبة هنا: gravity (جاذبية)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"astronaut\" mean?",
+   "options": [
+    "رائد فضاء",
+    "محار",
+    "فظ بحري (والروس)",
+    "استاكوزا / جراد البحر"
+   ],
+   "answer": 0,
+   "why": "astronaut = رائد فضاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"seal\" mean?",
+   "options": [
+    "تونة",
+    "فقمة (حيوان) / يختم",
+    "سلمون",
+    "سلطعون / كابوريا"
+   ],
+   "answer": 1,
+   "why": "seal = فقمة (حيوان) / يختم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gravity\" mean?",
+   "options": [
+    "هزة أرضية خفيفة",
+    "قنفذ بحر",
+    "جاذبية",
+    "هبة رياح قوية مفاجئة"
+   ],
+   "answer": 2,
+   "why": "gravity = جاذبية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"monsoon\" mean?",
+   "options": [
+    "رياح وأمطار موسمية (مونسون)",
+    "مركز الزلزال",
+    "قوة الزلزال / حجم",
+    "هزة ارتدادية بعد زلزال"
+   ],
+   "answer": 0,
+   "why": "monsoon = رياح وأمطار موسمية (مونسون)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shrimp\" mean?",
+   "options": [
+    "جمبري صغير",
+    "هطول (مطر أو تلج)",
+    "سيل مطر غزير",
+    "رطوبة"
+   ],
+   "answer": 0,
+   "why": "shrimp = جمبري صغير"
+  }
+ ]
+}

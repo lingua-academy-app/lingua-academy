@@ -1,0 +1,518 @@
+{
+ "id": "en-c1-u20-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 20,
+ "unit_title": "The sea, the weather and space",
+ "order": 1,
+ "title": "The sea and sea creatures: the moment + clause",
+ "goal": "Talk about the sea and its creatures, and use the moment / the minute + clause for immediate succession.",
+ "explain_ar": "الدرس ده عن البحر وكائناته: tide, whale, dolphin, shark, octopus, jellyfish, squid, seaweed, seagull, penguin, seal, walrus, oyster, pearl, lobster, crab, shrimp, salmon, tuna, urchin. وفي القواعد: the moment / the minute + جملة.",
+ "vocab": [
+  {
+   "w": "tide",
+   "ipa": "/taɪd/",
+   "pron": "تايد",
+   "pos": "n.",
+   "ar": "مد وجزر",
+   "ex": "The tide comes in twice a day.",
+   "ex_ar": "المد بيعلى مرتين في اليوم.",
+   "use": "حركة صعود ونزول البحر؛ high tide و low tide.",
+   "ex2": "We walked on the sand at low tide.",
+   "ex2_ar": "مشينا على الرمل وقت الجزر.",
+   "rel": "current, wave, sea"
+  },
+  {
+   "w": "whale",
+   "ipa": "/weɪl/",
+   "pron": "ويل",
+   "pos": "n.",
+   "ar": "حوت",
+   "ex": "A blue whale is the largest animal on Earth.",
+   "ex_ar": "الحوت الأزرق أكبر حيوان على الأرض.",
+   "use": "حيوان بحري ضخم من الثدييات مش سمك؛ whale watching رحلة مشاهدة الحيتان.",
+   "ex2": "Whales communicate over long distances.",
+   "ex2_ar": "الحيتان بتتواصل عبر مسافات بعيدة.",
+   "rel": "dolphin, mammal, orca"
+  },
+  {
+   "w": "dolphin",
+   "ipa": "/ˈdɒlfɪn/",
+   "pron": "دولفِن",
+   "pos": "n.",
+   "ar": "دولفين",
+   "ex": "Dolphins followed our boat.",
+   "ex_ar": "الدلافين مشيت ورا مركبنا.",
+   "use": "ثديي بحري ذكي ومرح؛ بيتدرب في العروض.",
+   "ex2": "The dolphin jumped through the hoop.",
+   "ex2_ar": "الدولفين نط من الطوق.",
+   "rel": "whale, porpoise, mammal"
+  },
+  {
+   "w": "shark",
+   "ipa": "/ʃɑːk/",
+   "pron": "شارك",
+   "pos": "n.",
+   "ar": "قرش",
+   "ex": "A shark circled the fishing boat.",
+   "ex_ar": "قرش لف حوالين مركب الصيد.",
+   "use": "سمكة مفترسة بأسنان حادة؛ loan shark = مرابي.",
+   "ex2": "Most sharks never attack humans.",
+   "ex2_ar": "معظم القروش مبتتهجمش البشر.",
+   "rel": "predator, fish, jaws"
+  },
+  {
+   "w": "octopus",
+   "ipa": "/ˈɒktəpəs/",
+   "pron": "أوكتُبُس",
+   "pos": "n.",
+   "ar": "أخطبوط",
+   "ex": "The octopus changed color to hide.",
+   "ex_ar": "الأخطبوط غير لونه عشان يستخبى.",
+   "use": "كائن بحري بتمن أذرع؛ الجمع octopuses.",
+   "ex2": "An octopus can squeeze through tiny gaps.",
+   "ex2_ar": "الأخطبوط يقدر يعدي من فتحات صغيرة جداً.",
+   "rel": "squid, tentacle, mollusk"
+  },
+  {
+   "w": "jellyfish",
+   "ipa": "/ˈdʒelifɪʃ/",
+   "pron": "جيلي-فِش",
+   "pos": "n.",
+   "ar": "قنديل بحر",
+   "ex": "Jellyfish stung several swimmers.",
+   "ex_ar": "قنديل البحر لسع كذا واحد بيعوم.",
+   "use": "كائن شفاف زيلاتيني بيلسع؛ مش سمك حقيقي.",
+   "ex2": "A swarm of jellyfish closed the beach.",
+   "ex2_ar": "سرب قناديل البحر قفل الشط.",
+   "rel": "stinger, plankton, medusa"
+  },
+  {
+   "w": "squid",
+   "ipa": "/skwɪd/",
+   "pron": "سكويد",
+   "pos": "n.",
+   "ar": "حبار / سوبيا",
+   "ex": "Fishermen caught a giant squid.",
+   "ex_ar": "الصيادين مسكوا حبار ضخم.",
+   "use": "كائن بحري بعشر أذرع؛ بيتاكل مقلي.",
+   "ex2": "Squid ink is used in pasta.",
+   "ex2_ar": "حبر الحبار بيتستخدم في المكرونة.",
+   "rel": "octopus, calamari, mollusk"
+  },
+  {
+   "w": "seaweed",
+   "ipa": "/ˈsiːwiːd/",
+   "pron": "سي-ويد",
+   "pos": "n.",
+   "ar": "طحالب بحرية",
+   "ex": "Seaweed covered the rocks.",
+   "ex_ar": "الطحالب غطت الصخور.",
+   "use": "نبات البحر؛ بيتاكل في آسيا وبيتعمل منه منتجات.",
+   "ex2": "The tide brought in fresh seaweed.",
+   "ex2_ar": "المد جاب طحالب جديدة.",
+   "rel": "algae, kelp, plant"
+  },
+  {
+   "w": "seagull",
+   "ipa": "/ˈsiːɡʌl/",
+   "pron": "سي-جال",
+   "pos": "n.",
+   "ar": "نورس",
+   "ex": "Seagulls stole chips from tourists.",
+   "ex_ar": "النوارس سرقت الشيبسي من السياح.",
+   "use": "طائر بحري أبيض بيعيش جنب السواحل.",
+   "ex2": "A seagull followed the ferry.",
+   "ex2_ar": "نورس مشي ورا العبارة.",
+   "rel": "gull, bird, tern"
+  },
+  {
+   "w": "penguin",
+   "ipa": "/ˈpeŋɡwɪn/",
+   "pron": "بينجوِين",
+   "pos": "n.",
+   "ar": "بطريق",
+   "ex": "Penguins huddle together for warmth.",
+   "ex_ar": "البطاريق بتتلزق في بعضها للدفا.",
+   "use": "طائر بحري مش بيطير، بيعيش في القطب الجنوبي.",
+   "ex2": "The penguin slid on the ice.",
+   "ex2_ar": "البطريق اتزحلق على التلج.",
+   "rel": "bird, Antarctica, seal"
+  },
+  {
+   "w": "seal",
+   "ipa": "/siːl/",
+   "pron": "سيل",
+   "pos": "n./v.",
+   "ar": "فقمة (حيوان) / يختم",
+   "ex": "A seal balanced a ball on its nose.",
+   "ex_ar": "فقمة بتوازن كورة على مناخيرها.",
+   "use": "حيوان بحري بشوارب؛ والفعل seal = يختم أو يقفل بإحكام.",
+   "ex2": "They sealed the envelope.",
+   "ex2_ar": "ختموا الخطاب.",
+   "rel": "walrus, sea lion, stamp"
+  },
+  {
+   "w": "walrus",
+   "ipa": "/ˈwɔːlrəs/",
+   "pron": "وُولرُس",
+   "pos": "n.",
+   "ar": "فظ بحري (والروس)",
+   "ex": "The walrus has two long tusks.",
+   "ex_ar": "الفظ البحري له نابين طويلين.",
+   "use": "حيوان ضخم قطبي بأنياب طويلة، أكبر من الفقمة.",
+   "ex2": "Walruses rest on floating ice.",
+   "ex2_ar": "الفظ بيرتاح على التلج الطافي.",
+   "rel": "seal, tusk, mammal"
+  },
+  {
+   "w": "oyster",
+   "ipa": "/ˈɔɪstə/",
+   "pron": "أوستَر",
+   "pos": "n.",
+   "ar": "محار",
+   "ex": "We ordered a dozen oysters.",
+   "ex_ar": "طلبنا دستة محار.",
+   "use": "محارة بتاكل نية؛ اللؤلؤ بيتكون جواها.",
+   "ex2": "The oyster hid a pearl inside.",
+   "ex2_ar": "المحارة كانت مستخبية جواها لؤلؤة.",
+   "rel": "mollusk, shell, pearl"
+  },
+  {
+   "w": "pearl",
+   "ipa": "/pɜːl/",
+   "pron": "بيرل",
+   "pos": "n./adj.",
+   "ar": "لؤلؤة",
+   "ex": "She wore a pearl necklace.",
+   "ex_ar": "كانت لابسة عقد لؤلؤ.",
+   "use": "جوهرة بيضاء من المحار؛ ومجازياً حاجة نادرة وجميلة.",
+   "ex2": "Her grandmother's pearls are precious.",
+   "ex2_ar": "لؤلؤ جدتها غالي جداً.",
+   "rel": "gem, jewel, oyster"
+  },
+  {
+   "w": "lobster",
+   "ipa": "/ˈlɒbstə/",
+   "pron": "لوبستَر",
+   "pos": "n.",
+   "ar": "استاكوزا / جراد البحر",
+   "ex": "Lobster is expensive in restaurants.",
+   "ex_ar": "الاستاكوزا غالية في المطاعم.",
+   "use": "قشري بحري بكلابات كبيرة؛ بيتحمر لما يتسلق.",
+   "ex2": "The lobster pinched his finger.",
+   "ex2_ar": "الاستاكوزا عضت صوابعه بكلابتها.",
+   "rel": "crab, shrimp, shellfish"
+  },
+  {
+   "w": "crab",
+   "ipa": "/kræb/",
+   "pron": "كراب",
+   "pos": "n.",
+   "ar": "سلطعون / كابوريا",
+   "ex": "A crab walked sideways on the sand.",
+   "ex_ar": "كابوريا ماشية بالجنب على الرمل.",
+   "use": "قشري بيمشي بالعرض؛ crab meat = لحم الكابوريا.",
+   "ex2": "We bought fresh crabs from the market.",
+   "ex2_ar": "اشترينا كابوريا طازة من السوق.",
+   "rel": "lobster, shellfish, claw"
+  },
+  {
+   "w": "shrimp",
+   "ipa": "/ʃrɪmp/",
+   "pron": "شريمب",
+   "pos": "n.",
+   "ar": "جمبري صغير",
+   "ex": "The paella is full of shrimp.",
+   "ex_ar": "البايلا مليانة جمبري.",
+   "use": "قشري صغير بينطبخ؛ في أمريكا shrimp وفي بريطانيا prawn.",
+   "ex2": "He peeled the shrimp carefully.",
+   "ex2_ar": "قشر الجمبري بحرص.",
+   "rel": "prawn, shellfish, lobster"
+  },
+  {
+   "w": "salmon",
+   "ipa": "/ˈsæmən/",
+   "pron": "سامُن",
+   "pos": "n.",
+   "ar": "سلمون",
+   "ex": "Salmon swim upstream to lay eggs.",
+   "ex_ar": "السلمون بيعوم عكس التيار عشان يبيض.",
+   "use": "سمكة مشهورة لونها وردي؛ حرف l ساكن في النطق!",
+   "ex2": "Grilled salmon is her favorite dish.",
+   "ex2_ar": "السلمون المشوي أكلة هنا المفضلة.",
+   "rel": "fish, trout, tuna"
+  },
+  {
+   "w": "tuna",
+   "ipa": "/ˈtjuːnə/",
+   "pron": "تيونَة",
+   "pos": "n.",
+   "ar": "تونة",
+   "ex": "Tuna cans fill the shelf.",
+   "ex_ar": "علب التونة ماليين الرف.",
+   "use": "سمكة كبيرة سريعة؛ بتاكل معلبة أو طازجة.",
+   "ex2": "Sushi uses raw tuna.",
+   "ex2_ar": "السوشي بيستخدم تونة نية.",
+   "rel": "fish, salmon, sardine"
+  },
+  {
+   "w": "urchin",
+   "ipa": "/ˈɜːtʃɪn/",
+   "pron": "أرتشِن",
+   "pos": "n.",
+   "ar": "قنفذ بحر",
+   "ex": "He stepped on a sea urchin.",
+   "ex_ar": "داس على قنفذ بحر.",
+   "use": "كائن كروي شوكي في قاع البحر؛ sea urchin.",
+   "ex2": "Urchins hide between the rocks.",
+   "ex2_ar": "قنافذ البحر مستخبية بين الصخور.",
+   "rel": "sea creature, spine, echinoderm"
+  }
+ ],
+ "grammar": {
+  "title": "The moment / the minute + clause",
+  "ar": "The moment و the minute و the instant بتيجي بدون when وتعني 'فوراً لما': The moment the tide turned, the boat left = أول ما المد غير اتجاهه، المركب تحركت. بتتبعها جملة عادية من غير فاصل زمني تاني. The moment I saw the shark, I swam back = أول ما شفت القرش، عومت راجع. أقوى وأسرع في الإحساس من when العادية.",
+  "examples": [
+   [
+    "The moment the tide turned, the boat left.",
+    "أول ما المد غير اتجاهه، المركب تحركت."
+   ],
+   [
+    "The minute I saw the shark, I swam back.",
+    "أول ما شفت القرش، عومت راجع."
+   ],
+   [
+    "The instant the whale surfaced, everyone gasped.",
+    "لحظة ما الحوت طلع على السطح، الكل اتفاجئ."
+   ],
+   [
+    "Call me the moment you reach the island.",
+    "كلمني أول ما توصل الجزيرة."
+   ]
+  ],
+  "note": "متحطش when بعدها: The moment when ❌. وللمستقبل بنستخدم مضارع: The moment you arrive (مش will arrive)."
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "When did you see the dolphins?",
+   "ar": "شفت الدلافين إمتى؟"
+  },
+  {
+   "spk": "B",
+   "text": "The moment we left the harbour.",
+   "ar": "أول ما سيبنا المينا."
+  },
+  {
+   "spk": "A",
+   "text": "And the whale?",
+   "ar": "والحوت؟"
+  },
+  {
+   "spk": "B",
+   "text": "The instant it surfaced, everyone gasped.",
+   "ar": "لحظة ما طلع على السطح، الكل اتفاجئ."
+  },
+  {
+   "spk": "A",
+   "text": "Did you try the oysters?",
+   "ar": "جربت المحار؟"
+  },
+  {
+   "spk": "B",
+   "text": "The minute they arrived, we ordered more.",
+   "ar": "أول ما وصل، طلبنا زيادة."
+  },
+  {
+   "spk": "A",
+   "text": "Was the tide high?",
+   "ar": "المد كان عالي؟"
+  },
+  {
+   "spk": "B",
+   "text": "The moment it turned, we sailed home.",
+   "ar": "أول ما غير اتجاهه، أبحرنا للبيت."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The moment the tide turned, the boat ___.",
+   "options": [
+    "left",
+    "leaves",
+    "had left",
+    "was leaving"
+   ],
+   "answer": 0,
+   "why": "جملة عادية بعد the moment، زمن ماضي بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "Call me the moment you ___ the island.",
+   "options": [
+    "reach",
+    "will reach",
+    "reached",
+    "reaching"
+   ],
+   "answer": 0,
+   "why": "للمستقبل بنستخدم مضارع بعد the moment."
+  },
+  {
+   "type": "mcq",
+   "q": "A sea creature with eight arms is an ___.",
+   "options": [
+    "octopus",
+    "jellyfish",
+    "squid",
+    "urchin"
+   ],
+   "answer": 0,
+   "why": "octopus = أخطبوط بتمن أذرع."
+  },
+  {
+   "type": "mcq",
+   "q": "Pearls form inside an ___.",
+   "options": [
+    "oyster",
+    "crab",
+    "lobster",
+    "tuna"
+   ],
+   "answer": 0,
+   "why": "oyster = محار."
+  },
+  {
+   "type": "mcq",
+   "q": "A bird that cannot fly and lives in Antarctica is a ___.",
+   "options": [
+    "penguin",
+    "seagull",
+    "seal",
+    "walrus"
+   ],
+   "answer": 0,
+   "why": "penguin = بطريق."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"dolphin\" mean?",
+   "options": [
+    "قنديل بحر",
+    "دولفين",
+    "أخطبوط",
+    "قرش"
+   ],
+   "answer": 1,
+   "why": "dolphin = دولفين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"penguin\" mean?",
+   "options": [
+    "فقمة (حيوان) / يختم",
+    "فظ بحري (والروس)",
+    "محار",
+    "بطريق"
+   ],
+   "answer": 3,
+   "why": "penguin = بطريق"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ comes in twice a day.",
+   "answers": [
+    "tide"
+   ],
+   "why": "الكلمة المناسبة هنا: tide (مد وجزر)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ changed color to hide.",
+   "answers": [
+    "octopus"
+   ],
+   "why": "الكلمة المناسبة هنا: octopus (أخطبوط)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ balanced a ball on its nose.",
+   "answers": [
+    "seal"
+   ],
+   "why": "الكلمة المناسبة هنا: seal (فقمة (حيوان) / يختم)"
+  },
+  {
+   "type": "fill",
+   "q": "The paella is full of ___.",
+   "answers": [
+    "shrimp"
+   ],
+   "why": "الكلمة المناسبة هنا: shrimp (جمبري صغير)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"dolphin\" mean?",
+   "options": [
+    "لؤلؤة",
+    "قنديل بحر",
+    "دولفين",
+    "بطريق"
+   ],
+   "answer": 2,
+   "why": "dolphin = دولفين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"squid\" mean?",
+   "options": [
+    "حبار / سوبيا",
+    "بطريق",
+    "لؤلؤة",
+    "سلمون"
+   ],
+   "answer": 0,
+   "why": "squid = حبار / سوبيا"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"oyster\" mean?",
+   "options": [
+    "محار",
+    "قنفذ بحر",
+    "سلطعون / كابوريا",
+    "قرش"
+   ],
+   "answer": 0,
+   "why": "oyster = محار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"lobster\" mean?",
+   "options": [
+    "سلمون",
+    "قنديل بحر",
+    "حوت",
+    "استاكوزا / جراد البحر"
+   ],
+   "answer": 3,
+   "why": "lobster = استاكوزا / جراد البحر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"urchin\" mean?",
+   "options": [
+    "دولفين",
+    "قنفذ بحر",
+    "حبار / سوبيا",
+    "فقمة (حيوان) / يختم"
+   ],
+   "answer": 1,
+   "why": "urchin = قنفذ بحر"
+  }
+ ]
+}
