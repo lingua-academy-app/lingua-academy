@@ -1,0 +1,571 @@
+{
+ "id": "en-c1-u35-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 35,
+ "unit_title": "People and personality",
+ "order": 1,
+ "title": "Character: would for past habits",
+ "goal": "Describe character traits, and use would for past habits.",
+ "explain_ar": "الدرس ده عن صفات الشخصية: stingy, grumpy, coward, devoted, trustworthy, deceitful, sly, crafty, dim, perceptive, oblivious, skeptical, idealistic, headstrong, willful, compliant, rebellious, defiant, submissive, meek. وفي القواعد: would لعادات الماضي.",
+ "vocab": [
+  {
+   "w": "stingy",
+   "ipa": "/ˈstɪndʒi/",
+   "pron": "ستينجي",
+   "pos": "adj.",
+   "ar": "بخيل",
+   "ex": "He is too stingy to leave a tip.",
+   "ex_ar": "هو بخيل جدا عشان يسيب بقشيش.",
+   "use": "بخيل، مش بيحب يصرف.",
+   "ex2": "Our stingy landlord never fixes anything.",
+   "ex2_ar": "المالك البخيل بتاعنا أبدا مبيصلحش حاجة.",
+   "rel": "miserly, tight-fisted",
+   "ant": "generous"
+  },
+  {
+   "w": "grumpy",
+   "ipa": "/ˈɡrʌmpi/",
+   "pron": "غرامبي",
+   "pos": "adj.",
+   "ar": "مكشر",
+   "ex": "He is grumpy before his morning coffee.",
+   "ex_ar": "بيبقى مكشر قبل قهوة الصبح.",
+   "use": "عصبي ومكشر من غير سبب كبير.",
+   "ex2": "The grumpy neighbour complains about everything.",
+   "ex2_ar": "الجار المكشر بيعيط على كل حاجة.",
+   "rel": "irritable, grouchy",
+   "ant": "cheerful"
+  },
+  {
+   "w": "coward",
+   "ipa": "/ˈkaʊəd/",
+   "pron": "كاورد",
+   "pos": "n.",
+   "ar": "جبان",
+   "ex": "He was too much of a coward to admit it.",
+   "ex_ar": "كان جبان جدا عشان يعترف.",
+   "use": "اللي بيخاف يواجه أي حاجة.",
+   "ex2": "The coward ran away from the fight.",
+   "ex2_ar": "الجبان هرب من المشاجرة.",
+   "rel": "weakling",
+   "ant": "hero"
+  },
+  {
+   "w": "devoted",
+   "ipa": "/dɪˈvəʊtɪd/",
+   "pron": "ديفوتِد",
+   "pos": "adj.",
+   "ar": "مخلص",
+   "ex": "She is devoted to her students.",
+   "ex_ar": "هي مخلصة لطلبتها.",
+   "use": "مخلص ومتحمس لحد أو لحاجة.",
+   "ex2": "He is a devoted father.",
+   "ex2_ar": "أب مخلص.",
+   "rel": "loyal, dedicated",
+   "ant": "disloyal"
+  },
+  {
+   "w": "trustworthy",
+   "ipa": "/ˈtrʌstwɜːði/",
+   "pron": "تراست ويرذي",
+   "pos": "adj.",
+   "ar": "جدير بالثقة",
+   "ex": "Only a trustworthy person gets the keys.",
+   "ex_ar": "بس الشخص الجدير بالثقة بياخد المفاتيح.",
+   "use": "حد تقدر تثق فيه وتعتمد عليه.",
+   "ex2": "A trustworthy friend keeps secrets.",
+   "ex2_ar": "الصديق الجدير بالثقة بيحفظ الأسرار.",
+   "rel": "reliable, dependable",
+   "ant": "unreliable"
+  },
+  {
+   "w": "deceitful",
+   "ipa": "/dɪˈsiːtfl/",
+   "pron": "ديسيت فل",
+   "pos": "adj.",
+   "ar": "مخادع",
+   "ex": "His deceitful smile hid the truth.",
+   "ex_ar": "ابتسامته المخادعة خبت الحقيقة.",
+   "use": "كداب ومخادع بالفطرة.",
+   "ex2": "The deceitful advert tricked thousands.",
+   "ex2_ar": "الإعلان المخادع ضحك على الآلاف.",
+   "rel": "dishonest, sly",
+   "ant": "honest"
+  },
+  {
+   "w": "sly",
+   "ipa": "/slaɪ/",
+   "pron": "سلاي",
+   "pos": "adj.",
+   "ar": "ماكر",
+   "ex": "He gave me a sly look.",
+   "ex_ar": "بص لي بصة ماكر.",
+   "use": "ماكر وبيخبي نواياه.",
+   "ex2": "The sly fox stole the chicken.",
+   "ex2_ar": "الثعلب الماكر سرق الفرخة.",
+   "rel": "cunning, crafty",
+   "ant": "open"
+  },
+  {
+   "w": "crafty",
+   "ipa": "/ˈkrɑːfti/",
+   "pron": "كرافتي",
+   "pos": "adj.",
+   "ar": "محتال",
+   "ex": "A crafty salesman sold me a broken car.",
+   "ex_ar": "بياع محتال باعلي عربية بايظة.",
+   "use": "شاطر في الخداع والحيل.",
+   "ex2": "The crafty lawyer won the case.",
+   "ex2_ar": "المحامي المحتال كسب القضية.",
+   "rel": "cunning, sly",
+   "ant": "naive"
+  },
+  {
+   "w": "dim",
+   "ipa": "/dɪm/",
+   "pron": "ديم",
+   "pos": "adj.",
+   "ar": "بليد",
+   "ex": "He is a bit dim but kind.",
+   "ex_ar": "هو بليد شوية بس طيب.",
+   "use": "بطيء الفهم (غير رسمي).",
+   "ex2": "She is too dim to see the joke.",
+   "ex2_ar": "بليدة جدا عشان تفهم النكتة.",
+   "rel": "slow, dense",
+   "ant": "bright"
+  },
+  {
+   "w": "perceptive",
+   "ipa": "/pəˈseptɪv/",
+   "pron": "بيرسيبتِف",
+   "pos": "adj.",
+   "ar": "ثاقب البصيرة",
+   "ex": "A perceptive teacher notices everything.",
+   "ex_ar": "المدرس ثاقب البصيرة بيلاحظ كل حاجة.",
+   "use": "سريع الملاحظة والفهم.",
+   "ex2": "Her perceptive comment solved the problem.",
+   "ex2_ar": "تعليقها الثاقب حل المشكلة.",
+   "rel": "observant, insightful",
+   "ant": "oblivious"
+  },
+  {
+   "w": "oblivious",
+   "ipa": "/əˈblɪviəs/",
+   "pron": "أبليفيَس",
+   "pos": "adj.",
+   "ar": "غافل",
+   "ex": "He was oblivious to the danger.",
+   "ex_ar": "كان غافل عن الخطر.",
+   "use": "مش واخد باله خالص من اللي حواليه.",
+   "ex2": "She was oblivious to his feelings.",
+   "ex2_ar": "كانت غافلة عن مشاعره.",
+   "rel": "unaware, clueless",
+   "ant": "aware"
+  },
+  {
+   "w": "skeptical",
+   "ipa": "/ˈskeptɪkl/",
+   "pron": "سكيبتيكَل",
+   "pos": "adj.",
+   "ar": "متشكك",
+   "ex": "I am skeptical of his promises.",
+   "ex_ar": "أنا متشكك في وعوده.",
+   "use": "مش بيصدق بسهولة، محتاج دليل.",
+   "ex2": "Skeptical readers checked the sources.",
+   "ex2_ar": "القرا المتشككين راجعوا المصادر.",
+   "rel": "doubtful, dubious",
+   "ant": "convinced"
+  },
+  {
+   "w": "idealistic",
+   "ipa": "/ˌaɪdɪəˈlɪstɪk/",
+   "pron": "آيدياليستيك",
+   "pos": "adj.",
+   "ar": "مثالي",
+   "ex": "Young people are often idealistic.",
+   "ex_ar": "الشباب غالبا بيكونوا مثاليين.",
+   "use": "مؤمن بالمثاليات أكتر من الواقع.",
+   "ex2": "Her idealistic plan ignored the costs.",
+   "ex2_ar": "خطتها المثالية تجاهلت التكاليف.",
+   "rel": "utopian, dreamy",
+   "ant": "realistic"
+  },
+  {
+   "w": "headstrong",
+   "ipa": "/ˈhedstrɒŋ/",
+   "pron": "هيد سترونغ",
+   "pos": "adj.",
+   "ar": "عنيد الراس",
+   "ex": "The headstrong boy refused all advice.",
+   "ex_ar": "الولد عنيد الراس رفض كل نصيحة.",
+   "use": "عنيد ومصمم على رأيه مهما حصل.",
+   "ex2": "Her headstrong nature got her in trouble.",
+   "ex2_ar": "عناد راسها وقعها في مشاكل.",
+   "rel": "stubborn, willful",
+   "ant": "compliant"
+  },
+  {
+   "w": "willful",
+   "ipa": "/ˈwɪlfl/",
+   "pron": "ويلفل",
+   "pos": "adj.",
+   "ar": "معاند",
+   "ex": "His willful disobedience cost him his job.",
+   "ex_ar": "عصيانه المعاند كلفه شغله.",
+   "use": "عامد ومعاند؛ كمان في willful damage قانوني.",
+   "ex2": "The willful child ignored every rule.",
+   "ex2_ar": "الطفل المعاند تجاهل كل قاعدة.",
+   "rel": "deliberate, headstrong",
+   "ant": "obedient"
+  },
+  {
+   "w": "compliant",
+   "ipa": "/kəmˈplaɪənt/",
+   "pron": "كومبلايَنت",
+   "pos": "adj.",
+   "ar": "مطيع",
+   "ex": "The staff are compliant with the new rules.",
+   "ex_ar": "الموظفين مطيعين للقواعد الجديدة.",
+   "use": "بينفذ المطلوب من غير اعتراض.",
+   "ex2": "A compliant child makes teaching easy.",
+   "ex2_ar": "الطفل المطيع بيسهل التعليم.",
+   "rel": "obedient, submissive",
+   "ant": "defiant"
+  },
+  {
+   "w": "rebellious",
+   "ipa": "/rɪˈbeljəs/",
+   "pron": "ريبيليَس",
+   "pos": "adj.",
+   "ar": "متمرد",
+   "ex": "A rebellious teenager dyed her hair green.",
+   "ex_ar": "مراهقة متمردة صبغت شعرها أخضر.",
+   "use": "بيرفض السلطة والقواعد.",
+   "ex2": "The rebellious students walked out.",
+   "ex2_ar": "الطلبة المتمردين انسحبوا.",
+   "rel": "defiant, unruly",
+   "ant": "obedient"
+  },
+  {
+   "w": "defiant",
+   "ipa": "/dɪˈfaɪənt/",
+   "pron": "ديفايَنت",
+   "pos": "adj.",
+   "ar": "متحدي",
+   "ex": "She gave a defiant answer.",
+   "ex_ar": "ردت رد متحدي.",
+   "use": "واقف ضد السلطة بشكل علني.",
+   "ex2": "The defiant workers refused to leave.",
+   "ex2_ar": "العمال المتحدين رفضوا يمشوا.",
+   "rel": "rebellious, resistant",
+   "ant": "submissive"
+  },
+  {
+   "w": "submissive",
+   "ipa": "/səbˈmɪsɪv/",
+   "pron": "سبميسِف",
+   "pos": "adj.",
+   "ar": "خاضع",
+   "ex": "He is too submissive to disagree.",
+   "ex_ar": "هو خاضع جدا عشان يعترض.",
+   "use": "بيطيع من غير أي مقاومة.",
+   "ex2": "The submissive dog rolled over.",
+   "ex2_ar": "الكلب الخاضع اتقلب على ضهره.",
+   "rel": "meek, obedient",
+   "ant": "assertive"
+  },
+  {
+   "w": "meek",
+   "ipa": "/miːk/",
+   "pron": "ميك",
+   "pos": "adj.",
+   "ar": "وديع",
+   "ex": "The meek assistant never complained.",
+   "ex_ar": "المساعد الوديع أبدا ماعيط.",
+   "use": "هادي وخاضع وضعيف الشخصية.",
+   "ex2": "She gave a meek apology.",
+   "ex2_ar": "قدمت اعتذار وديع.",
+   "rel": "humble, submissive",
+   "ant": "bold"
+  }
+ ],
+ "grammar": {
+  "title": "would لعادات الماضي",
+  "ar": "would + مصدر = عادة متكررة في الماضي (مش دلوقتي): My grandfather would tell us stories (جدي كان بيحكي لنا حكايات). زي used to بس للأفعال بس، مش للحالات: مينفعش would be stingy لحالة مستمرة، نقول used to be.",
+  "examples": [
+   [
+    "My grandfather would tell us stories.",
+    "جدي كان بيحكي لنا حكايات."
+   ],
+   [
+    "She would always arrive early.",
+    "كانت دايما توصل بدري."
+   ],
+   [
+    "He would never admit he was wrong.",
+    "كان أبدا ميعترف إنه غلطان."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Was your uncle really that stingy?",
+   "ar": "عمك كان بخيل بالشكل ده؟"
+  },
+  {
+   "spk": "B",
+   "text": "He would never buy a round.",
+   "ar": "كان أبدا ميشتري حساب حد."
+  },
+  {
+   "spk": "A",
+   "text": "People change though.",
+   "ar": "الناس بتتغير برضه."
+  },
+  {
+   "spk": "B",
+   "text": "He would always find an excuse.",
+   "ar": "كان دايما يلاقي حجة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "My grandfather ___ tell us stories every night.",
+   "options": [
+    "would",
+    "will",
+    "would to",
+    "is"
+   ],
+   "answer": 0,
+   "why": "would للعادة في الماضي."
+  },
+  {
+   "type": "mcq",
+   "q": "She ___ always arrive early when she worked here.",
+   "options": [
+    "would",
+    "would to",
+    "use to",
+    "had"
+   ],
+   "answer": 0,
+   "why": "would + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "He ___ be shy as a child, but not any more.",
+   "options": [
+    "used to",
+    "would to",
+    "would being",
+    "is"
+   ],
+   "answer": 0,
+   "why": "used to للحالة المستمرة."
+  },
+  {
+   "type": "mcq",
+   "q": "Someone who never shares is ___.",
+   "options": [
+    "stingy",
+    "devoted",
+    "meek",
+    "poised"
+   ],
+   "answer": 0,
+   "why": "stingy = بخيل."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of perceptive is ___.",
+   "options": [
+    "oblivious",
+    "skeptical",
+    "crafty",
+    "grumpy"
+   ],
+   "answer": 0,
+   "why": "oblivious = غافل."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of defiant is ___.",
+   "options": [
+    "submissive",
+    "rebellious",
+    "headstrong",
+    "willful"
+   ],
+   "answer": 0,
+   "why": "submissive = خاضع."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"coward\" mean?",
+   "options": [
+    "مخادع",
+    "جبان",
+    "جدير بالثقة",
+    "مخلص"
+   ],
+   "answer": 1,
+   "why": "coward = جبان"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"perceptive\" mean?",
+   "options": [
+    "غافل",
+    "متشكك",
+    "مثالي",
+    "ثاقب البصيرة"
+   ],
+   "answer": 3,
+   "why": "perceptive = ثاقب البصيرة"
+  },
+  {
+   "type": "fill",
+   "q": "He is too ___ to leave a tip.",
+   "answers": [
+    "stingy"
+   ],
+   "why": "الكلمة المناسبة هنا: stingy (بخيل)"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ smile hid the truth.",
+   "answers": [
+    "deceitful"
+   ],
+   "why": "الكلمة المناسبة هنا: deceitful (مخادع)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ teacher notices everything.",
+   "answers": [
+    "perceptive"
+   ],
+   "why": "الكلمة المناسبة هنا: perceptive (ثاقب البصيرة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ boy refused all advice.",
+   "answers": [
+    "headstrong"
+   ],
+   "why": "الكلمة المناسبة هنا: headstrong (عنيد الراس)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "us",
+    "would",
+    "grandfather",
+    "My",
+    "stories.",
+    "tell"
+   ],
+   "answer": "My grandfather would tell us stories.",
+   "hint": "جدي كان بيحكي لنا حكايات.",
+   "why": "الجملة الصح: My grandfather would tell us stories."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كانت دايما توصل بدري.",
+   "answers": [
+    "She would always arrive early."
+   ],
+   "why": "الجملة: She would always arrive early."
+  },
+  {
+   "type": "order",
+   "words": [
+    "that",
+    "Was",
+    "your",
+    "stingy?",
+    "uncle",
+    "really"
+   ],
+   "answer": "Was your uncle really that stingy?",
+   "hint": "عمك كان بخيل بالشكل ده؟",
+   "why": "الجملة الصح: Was your uncle really that stingy?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كان أبدا ميشتري حساب حد.",
+   "answers": [
+    "He would never buy a round."
+   ],
+   "why": "الجملة: He would never buy a round."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"grumpy\" mean?",
+   "options": [
+    "مثالي",
+    "بليد",
+    "جدير بالثقة",
+    "مكشر"
+   ],
+   "answer": 3,
+   "why": "grumpy = مكشر"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"trustworthy\" mean?",
+   "options": [
+    "جدير بالثقة",
+    "محتال",
+    "متشكك",
+    "مطيع"
+   ],
+   "answer": 0,
+   "why": "trustworthy = جدير بالثقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"crafty\" mean?",
+   "options": [
+    "محتال",
+    "معاند",
+    "غافل",
+    "خاضع"
+   ],
+   "answer": 0,
+   "why": "crafty = محتال"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"skeptical\" mean?",
+   "options": [
+    "متشكك",
+    "جبان",
+    "معاند",
+    "خاضع"
+   ],
+   "answer": 0,
+   "why": "skeptical = متشكك"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"compliant\" mean?",
+   "options": [
+    "جبان",
+    "مطيع",
+    "ماكر",
+    "خاضع"
+   ],
+   "answer": 1,
+   "why": "compliant = مطيع"
+  }
+ ]
+}
