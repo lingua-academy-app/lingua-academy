@@ -1,0 +1,559 @@
+{
+ "id": "en-c1-u50-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 50,
+ "unit_title": "Relationships, friendship and conflict",
+ "order": 3,
+ "title": "Making peace",
+ "goal": "Talk about apologies, forgiveness and reconciliation, and use apologize, forgive and blame correctly.",
+ "explain_ar": "الدرس ده عن الصلح والمسامحة: reconciliation, mediation, mediator, arbitrator, compromise, concession, truce, ceasefire, amends, atonement, penance, forgiveness, pardon, absolve, exonerate, bury the hatchet, let bygones be bygones, forgive and forget, clear the air, mend fences, extend an olive branch, kiss and make up, turn the other cheek, water under the bridge, amicable, cordial, harmonious, rapprochement, appease, placate. وفي القواعد: apologize و forgive و blame مع for.",
+ "vocab": [
+  {
+   "w": "arbitrator",
+   "ipa": "/ˈɑːbɪtreɪtə/",
+   "pron": "أربيتريتَر",
+   "pos": "n.",
+   "ar": "محكم",
+   "ex": "An arbitrator settled the case.",
+   "ex_ar": "محكم حسم القضية.",
+   "use": "شخص قراره ملزم في نزاع.",
+   "ex2": "They chose an arbitrator.",
+   "ex2_ar": "اختاروا محكم.",
+   "rel": "mediator, judge"
+  },
+  {
+   "w": "amends",
+   "ipa": "/əˈmendz/",
+   "pron": "أميندز",
+   "pos": "n.",
+   "ar": "تعويض إصلاح",
+   "ex": "He made amends for his lies.",
+   "ex_ar": "عوض عن كدبه.",
+   "use": "تصلح اللي غلطت فيه.",
+   "ex2": "She offered amends.",
+   "ex2_ar": "عرضت تعويض.",
+   "rel": "reparation, apology"
+  },
+  {
+   "w": "atonement",
+   "ipa": "/əˈtəʊnmənt/",
+   "pron": "أتونمِنت",
+   "pos": "n.",
+   "ar": "كفارة تكفير",
+   "ex": "He sought atonement for his sins.",
+   "ex_ar": "طلب كفارة لذنوبه.",
+   "use": "تكفير عن خطأ كبير (رسمي وديني).",
+   "ex2": "His charity was atonement.",
+   "ex2_ar": "صدقته كانت كفارة.",
+   "rel": "amends, penance"
+  },
+  {
+   "w": "penance",
+   "ipa": "/ˈpenəns/",
+   "pron": "بينَنس",
+   "pos": "n.",
+   "ar": "توبة كفارة",
+   "ex": "He did penance for the mistake.",
+   "ex_ar": "عمل كفارة للغلطة.",
+   "use": "عمل تتعمله عشان تتوب.",
+   "ex2": "Fasting was her penance.",
+   "ex2_ar": "الصيام كان كفارتها.",
+   "rel": "atonement, punishment"
+  },
+  {
+   "w": "absolve",
+   "ipa": "/əbˈzɒlv/",
+   "pron": "أبزولڤ",
+   "pos": "v.",
+   "ar": "يبرئ يعفي",
+   "ex": "The court absolved him.",
+   "ex_ar": "المحكمة برأته.",
+   "use": "يعفي من الذنب أو المسؤولية (رسمي).",
+   "ex2": "Time absolves no one.",
+   "ex2_ar": "الوقت مش بيعفي حد.",
+   "rel": "exonerate, acquit",
+   "ant": "blame"
+  },
+  {
+   "w": "exonerate",
+   "ipa": "/ɪɡˈzɒnəreɪt/",
+   "pron": "إيجزونَريت",
+   "pos": "v.",
+   "ar": "يبرئ ساحة",
+   "ex": "New evidence exonerated him.",
+   "ex_ar": "دليل جديد برأ ساحته.",
+   "use": "يثبت براءة حد (رسمي).",
+   "ex2": "She was fully exonerated.",
+   "ex2_ar": "اتبرأت ساحتها بالكامل.",
+   "rel": "absolve, clear",
+   "ant": "convict"
+  },
+  {
+   "w": "bury the hatchet",
+   "ipa": "/ˈberi ðə ˈhætʃɪt/",
+   "pron": "بيري ذا هاتشِت",
+   "pos": "phr.",
+   "ar": "يدفن الفأس",
+   "ex": "They finally buried the hatchet.",
+   "ex_ar": "دفنوا الفأس أخيرا.",
+   "use": "يتصالحوا وينسوا الخلاف.",
+   "ex2": "It is time to bury the hatchet.",
+   "ex2_ar": "حان وقت دفن الفأس.",
+   "rel": "make peace"
+  },
+  {
+   "w": "let bygones be bygones",
+   "ipa": "/let ˈbaɪɡɒnz bi ˈbaɪɡɒnz/",
+   "pron": "لِت بايجونز بي بايجونز",
+   "pos": "phr.",
+   "ar": "اللي فات مات",
+   "ex": "Let bygones be bygones.",
+   "ex_ar": "اللي فات مات.",
+   "use": "نسيان الماضي والتصالح.",
+   "ex2": "We agreed to let bygones be bygones.",
+   "ex2_ar": "اتفقنا إن اللي فات مات.",
+   "rel": "forgive and forget"
+  },
+  {
+   "w": "forgive and forget",
+   "ipa": "/fəˈɡɪv ənd fəˈɡet/",
+   "pron": "فورجيڤ أند فورجِت",
+   "pos": "phr.",
+   "ar": "يسامح وينسى",
+   "ex": "Just forgive and forget.",
+   "ex_ar": "بس سامح وانسى.",
+   "use": "مسامحة كاملة من غير ضغينة.",
+   "ex2": "She chose to forgive and forget.",
+   "ex2_ar": "اختارت تسامح وتنسى.",
+   "rel": "let bygones be bygones"
+  },
+  {
+   "w": "clear the air",
+   "ipa": "/klɪər ði eə/",
+   "pron": "كلير ذي إير",
+   "pos": "phr.",
+   "ar": "ينقي الأجواء",
+   "ex": "Let us clear the air first.",
+   "ex_ar": "خلينا ننقي الأجواء الأول.",
+   "use": "يتكلم صراحة عشان يريح العلاقة.",
+   "ex2": "A meeting cleared the air.",
+   "ex2_ar": "اجتماع نقى الأجواء.",
+   "rel": "resolve tension"
+  },
+  {
+   "w": "mend fences",
+   "ipa": "/mend ˈfensɪz/",
+   "pron": "ميند فينسِز",
+   "pos": "phr.",
+   "ar": "يصلح العلاقات",
+   "ex": "He visited to mend fences.",
+   "ex_ar": "زاره عشان يصلح العلاقات.",
+   "use": "يحاول يرجع العلاقة الطيبة.",
+   "ex2": "She is mending fences with her sister.",
+   "ex2_ar": "بتصلح علاقتها بأختها.",
+   "rel": "repair relations"
+  },
+  {
+   "w": "extend an olive branch",
+   "ipa": "/ɪkˈstend ən ˈɒlɪv brɑːntʃ/",
+   "pron": "إكستيند أن أوليڤ برانتش",
+   "pos": "phr.",
+   "ar": "يمد غصن زيتون",
+   "ex": "He extended an olive branch.",
+   "ex_ar": "مد غصن زيتون.",
+   "use": "يبدي رغبة في السلام.",
+   "ex2": "She extended an olive branch first.",
+   "ex2_ar": "هي مدت غصن الزيتون الأول.",
+   "rel": "offer peace"
+  },
+  {
+   "w": "kiss and make up",
+   "ipa": "/kɪs ənd meɪk ʌp/",
+   "pron": "كيس أند ميك أب",
+   "pos": "phr.",
+   "ar": "يتصالحوا",
+   "ex": "Just kiss and make up.",
+   "ex_ar": "بس تصالحوا.",
+   "use": "يتصالحوا بعد خناقة (عامية).",
+   "ex2": "They kissed and made up.",
+   "ex2_ar": "اتصالحوا.",
+   "rel": "reconcile"
+  },
+  {
+   "w": "turn the other cheek",
+   "ipa": "/tɜːn ði ˈʌðə tʃiːk/",
+   "pron": "تيرن ذي أذَر تشيك",
+   "pos": "phr.",
+   "ar": "يقلب الخد التاني",
+   "ex": "He turned the other cheek.",
+   "ex_ar": "قلب الخد التاني.",
+   "use": "ميردش على الإساءة.",
+   "ex2": "She chose to turn the other cheek.",
+   "ex2_ar": "اختارت متردش الإساءة.",
+   "rel": "not retaliate"
+  },
+  {
+   "w": "water under the bridge",
+   "ipa": "/ˈwɔːtər ˈʌndə ðə brɪdʒ/",
+   "pron": "ووتَر أندَر ذا بريدج",
+   "pos": "phr.",
+   "ar": "ميّه تحت الكوبري",
+   "ex": "That fight is water under the bridge.",
+   "ex_ar": "الخناقة دي ميّه تحت الكوبري.",
+   "use": "حاجة قديمة خلصت وانتهى أمرها.",
+   "ex2": "Forget it; it is water under the bridge.",
+   "ex2_ar": "انساه؛ دي ميّه تحت الكوبري.",
+   "rel": "past issue"
+  },
+  {
+   "w": "amicable",
+   "ipa": "/ˈæmɪkəbl/",
+   "pron": "أميكَبَل",
+   "pos": "adj.",
+   "ar": "ودي",
+   "ex": "They reached an amicable agreement.",
+   "ex_ar": "وصلوا لاتفاق ودي.",
+   "use": "خلاف اتحل بسلام.",
+   "ex2": "The divorce was amicable.",
+   "ex2_ar": "الطلاق كان ودي.",
+   "rel": "friendly, peaceful",
+   "ant": "hostile"
+  },
+  {
+   "w": "cordial",
+   "ipa": "/ˈkɔːdiəl/",
+   "pron": "كورديال",
+   "pos": "adj.",
+   "ar": "ودود حار",
+   "ex": "They kept cordial relations.",
+   "ex_ar": "حافظوا على علاقات ودودة.",
+   "use": "محترم ولطيف (رسمي).",
+   "ex2": "A cordial welcome awaited us.",
+   "ex2_ar": "ترحيب حار استنانا.",
+   "rel": "friendly, warm",
+   "ant": "cold"
+  },
+  {
+   "w": "harmonious",
+   "ipa": "/hɑːˈməʊniəs/",
+   "pron": "هارمونياس",
+   "pos": "adj.",
+   "ar": "متناغم سلمي",
+   "ex": "They live in a harmonious way.",
+   "ex_ar": "عايشين بشكل متناغم.",
+   "use": "في سلام وتوافق.",
+   "ex2": "A harmonious meeting ended early.",
+   "ex2_ar": "اجتماع سلمي خلص بدري.",
+   "rel": "peaceful, agreeable",
+   "ant": "discordant"
+  },
+  {
+   "w": "appease",
+   "ipa": "/əˈpiːz/",
+   "pron": "أبيز",
+   "pos": "v.",
+   "ar": "يهدئ يرضي",
+   "ex": "They appeased him with a gift.",
+   "ex_ar": "هدّوه بإهداء.",
+   "use": "يرضي حد غضبان (رسمي).",
+   "ex2": "Nothing could appease her.",
+   "ex2_ar": "مفيش حاجة قدرت ترضيها.",
+   "rel": "pacify, placate",
+   "ant": "provoke"
+  },
+  {
+   "w": "placate",
+   "ipa": "/pləˈkeɪt/",
+   "pron": "بلاكيت",
+   "pos": "v.",
+   "ar": "يهدئ يرضي",
+   "ex": "He placated the angry crowd.",
+   "ex_ar": "هدى الجمهور الغضبان.",
+   "use": "يهدي غضب حد (رسمي).",
+   "ex2": "An apology placated her.",
+   "ex2_ar": "اعتذار هداها.",
+   "rel": "appease, calm",
+   "ant": "anger"
+  }
+ ],
+ "grammar": {
+  "title": "apologize / forgive / blame + التصريف المناسب",
+  "ar": "apologize to + شخص + for + -ing: He apologized to me for lying (اعتذرلي عن الكدب). forgive + شخص + for + -ing: She forgave him for forgetting (سامحته على النسيان). blame + شخص + for + -ing: They blamed me for losing (لوموني على الخسارة).",
+  "examples": [
+   [
+    "He apologized to me for lying.",
+    "اعتذرلي عن الكدب."
+   ],
+   [
+    "She forgave him for forgetting.",
+    "سامحته على النسيان."
+   ],
+   [
+    "They blamed me for losing.",
+    "لوموني على الخسارة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did he apologize for shouting?",
+   "ar": "اعتذر عن الصياح؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and I forgave him for it.",
+   "ar": "أيوه، وسامحته على كده."
+  },
+  {
+   "spk": "A",
+   "text": "Good; clear the air completely.",
+   "ar": "كويس؛ نقي الأجواء تماما."
+  },
+  {
+   "spk": "B",
+   "text": "Let bygones be bygones.",
+   "ar": "اللي فات مات."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "He apologized ___ me for lying.",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "with"
+   ],
+   "answer": 0,
+   "why": "apologize to + شخص."
+  },
+  {
+   "type": "mcq",
+   "q": "She forgave him ___ forgetting her birthday.",
+   "options": [
+    "for",
+    "to",
+    "about",
+    "of"
+   ],
+   "answer": 0,
+   "why": "forgive + for + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "They blamed me ___ the loss.",
+   "options": [
+    "for",
+    "to",
+    "about",
+    "on"
+   ],
+   "answer": 0,
+   "why": "blame + for."
+  },
+  {
+   "type": "mcq",
+   "q": "To end a quarrel and make peace is to bury the ___.",
+   "options": [
+    "hatchet",
+    "sword",
+    "shield",
+    "spear"
+   ],
+   "answer": 0,
+   "why": "bury the hatchet = يتصالحوا."
+  },
+  {
+   "type": "mcq",
+   "q": "A temporary stop to fighting is a ___.",
+   "options": [
+    "truce",
+    "penance",
+    "rift",
+    "feud"
+   ],
+   "answer": 0,
+   "why": "truce = هدنة."
+  },
+  {
+   "type": "mcq",
+   "q": "Something old and finished is water under the ___.",
+   "options": [
+    "bridge",
+    "river",
+    "boat",
+    "sea"
+   ],
+   "answer": 0,
+   "why": "water under the bridge."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"atonement\" mean?",
+   "options": [
+    "يبرئ ساحة",
+    "كفارة تكفير",
+    "يبرئ يعفي",
+    "توبة كفارة"
+   ],
+   "answer": 1,
+   "why": "atonement = كفارة تكفير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"clear the air\" mean?",
+   "options": [
+    "يصلح العلاقات",
+    "يمد غصن زيتون",
+    "يتصالحوا",
+    "ينقي الأجواء"
+   ],
+   "answer": 3,
+   "why": "clear the air = ينقي الأجواء"
+  },
+  {
+   "type": "fill",
+   "q": "An ___ settled the case.",
+   "answers": [
+    "arbitrator"
+   ],
+   "why": "الكلمة المناسبة هنا: arbitrator (محكم)"
+  },
+  {
+   "type": "fill",
+   "q": "Let us ___ first.",
+   "answers": [
+    "clear the air"
+   ],
+   "why": "الكلمة المناسبة هنا: clear the air (ينقي الأجواء)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ him with a gift.",
+   "answers": [
+    "appeased"
+   ],
+   "why": "الكلمة المناسبة هنا: appease (يهدئ يرضي)"
+  },
+  {
+   "type": "fill",
+   "q": "He ___ the angry crowd.",
+   "answers": [
+    "placated"
+   ],
+   "why": "الكلمة المناسبة هنا: placate (يهدئ يرضي)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "for",
+    "to",
+    "apologized",
+    "He",
+    "lying.",
+    "me"
+   ],
+   "answer": "He apologized to me for lying.",
+   "hint": "اعتذرلي عن الكدب.",
+   "why": "الجملة الصح: He apologized to me for lying."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "سامحته على النسيان.",
+   "answers": [
+    "She forgave him for forgetting."
+   ],
+   "why": "الجملة: She forgave him for forgetting."
+  },
+  {
+   "type": "order",
+   "words": [
+    "and",
+    "Yes,",
+    "him",
+    "for",
+    "it.",
+    "I",
+    "forgave"
+   ],
+   "answer": "Yes, and I forgave him for it.",
+   "hint": "أيوه، وسامحته على كده.",
+   "why": "الجملة الصح: Yes, and I forgave him for it."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اعتذر عن الصياح؟",
+   "answers": [
+    "Did he apologize for shouting?"
+   ],
+   "why": "الجملة: Did he apologize for shouting?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"amends\" mean?",
+   "options": [
+    "يتصالحوا",
+    "يسامح وينسى",
+    "يبرئ يعفي",
+    "تعويض إصلاح"
+   ],
+   "answer": 3,
+   "why": "amends = تعويض إصلاح"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"exonerate\" mean?",
+   "options": [
+    "ودود حار",
+    "يتصالحوا",
+    "يسامح وينسى",
+    "يبرئ ساحة"
+   ],
+   "answer": 3,
+   "why": "exonerate = يبرئ ساحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"mend fences\" mean?",
+   "options": [
+    "تعويض إصلاح",
+    "متناغم سلمي",
+    "يصلح العلاقات",
+    "يقلب الخد التاني"
+   ],
+   "answer": 2,
+   "why": "mend fences = يصلح العلاقات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cordial\" mean?",
+   "options": [
+    "ودود حار",
+    "توبة كفارة",
+    "اللي فات مات",
+    "يهدئ يرضي"
+   ],
+   "answer": 0,
+   "why": "cordial = ودود حار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"appease\" mean?",
+   "options": [
+    "تعويض إصلاح",
+    "ينقي الأجواء",
+    "يهدئ يرضي",
+    "يبرئ ساحة"
+   ],
+   "answer": 2,
+   "why": "appease = يهدئ يرضي"
+  }
+ ]
+}
