@@ -1,0 +1,557 @@
+{
+ "id": "en-c1-u39-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 39,
+ "unit_title": "Amount and quality",
+ "order": 2,
+ "title": "Plenty and lack: fewer and less",
+ "goal": "Describe plenty, scarcity and poverty, and use fewer, less, amount and number correctly.",
+ "explain_ar": "الدرس ده عن الوفرة والنقص: abundant, plentiful, ample, scarce, sparse, meager, lavish, thrifty, wasteful, extravagant, sufficient, insufficient, adequate, inadequate, deficient, overflow, shortage, dearth, prosperous, affluent, impoverished, destitute, deprived, needy, flourishing, thriving, broke, penniless. وفي القواعد: fewer و less و amount و number.",
+ "vocab": [
+  {
+   "w": "abundant",
+   "ipa": "/əˈbʌndənt/",
+   "pron": "أباندَنت",
+   "pos": "adj.",
+   "ar": "وافر",
+   "ex": "The region has abundant water.",
+   "ex_ar": "المنطقة فيها ماية وفيرة.",
+   "use": "موجود بكمية كبيرة.",
+   "ex2": "Fish are abundant here.",
+   "ex2_ar": "السمك وافر هنا.",
+   "rel": "plentiful, ample",
+   "ant": "scarce"
+  },
+  {
+   "w": "plentiful",
+   "ipa": "/ˈplentɪfl/",
+   "pron": "بلِنتيفُل",
+   "pos": "adj.",
+   "ar": "غزير",
+   "ex": "Food was plentiful at the feast.",
+   "ex_ar": "الأكل كان غزير في الوليمة.",
+   "use": "كتير ومتاح.",
+   "ex2": "Jobs are plentiful in the city.",
+   "ex2_ar": "الوظايف كتيرة في المدينة.",
+   "rel": "abundant, ample"
+  },
+  {
+   "w": "ample",
+   "ipa": "/ˈæmpl/",
+   "pron": "أمبَل",
+   "pos": "adj.",
+   "ar": "كافي وزيادة",
+   "ex": "There is ample parking.",
+   "ex_ar": "فيه أماكن ركن كافية وزيادة.",
+   "use": "أكتر من الكافي.",
+   "ex2": "She had ample time to prepare.",
+   "ex2_ar": "كان عندها وقت كافي وزيادة للتحضير.",
+   "rel": "plenty of, sufficient"
+  },
+  {
+   "w": "scarce",
+   "ipa": "/skeəs/",
+   "pron": "سكيرس",
+   "pos": "adj.",
+   "ar": "شحيح نادر",
+   "ex": "Water is scarce in the desert.",
+   "ex_ar": "الماية شحيحة في الصحرا.",
+   "use": "قليل وصعب تلاقيه.",
+   "ex2": "Jobs were scarce that year.",
+   "ex2_ar": "الوظايف كانت نادرة السنة دي.",
+   "rel": "rare, scant",
+   "ant": "abundant"
+  },
+  {
+   "w": "sparse",
+   "ipa": "/spɑːs/",
+   "pron": "سبارس",
+   "pos": "adj.",
+   "ar": "متناثر قليل",
+   "ex": "The trees are sparse on the hill.",
+   "ex_ar": "الشجر متناثر وقليل على التل.",
+   "use": "منتشر بفراغات كبيرة.",
+   "ex2": "Sparse crowds watched the match.",
+   "ex2_ar": "جمهور قليل ومتناثر تابع الماتش.",
+   "rel": "thin, scattered"
+  },
+  {
+   "w": "meager",
+   "ipa": "/ˈmiːɡə/",
+   "pron": "ميغَر",
+   "pos": "adj.",
+   "ar": "هزيل ضئيل",
+   "ex": "He earns a meager wage.",
+   "ex_ar": "بيقبض مرتب هزيل.",
+   "use": "كمية قليلة مش كفاية.",
+   "ex2": "They shared a meager meal.",
+   "ex2_ar": "تقاسموا وجبة ضئيلة.",
+   "rel": "scanty, poor"
+  },
+  {
+   "w": "lavish",
+   "ipa": "/ˈlævɪʃ/",
+   "pron": "لافِش",
+   "pos": "adj.",
+   "ar": "باذخ مسرف",
+   "ex": "They held a lavish wedding.",
+   "ex_ar": "عملوا فرح باذخ.",
+   "use": "فاخر وبمصاريف كبيرة.",
+   "ex2": "She gave lavish gifts.",
+   "ex2_ar": "قدمت هدايا فخمة.",
+   "rel": "extravagant, luxurious"
+  },
+  {
+   "w": "thrifty",
+   "ipa": "/ˈθrɪfti/",
+   "pron": "ثريفتي",
+   "pos": "adj.",
+   "ar": "مقتصد مدبر",
+   "ex": "A thrifty shopper compares prices.",
+   "ex_ar": "المشتري المقتصد بيقارن الأسعار.",
+   "use": "بيصرف بحكمة وتدبير.",
+   "ex2": "My grandmother was thrifty.",
+   "ex2_ar": "جدو كانت مدبرة.",
+   "rel": "frugal, economical"
+  },
+  {
+   "w": "wasteful",
+   "ipa": "/ˈweɪstfl/",
+   "pron": "ويستفُل",
+   "pos": "adj.",
+   "ar": "مسرف مبذر",
+   "ex": "Leaving lights on is wasteful.",
+   "ex_ar": "سيب النور واليا مبذر.",
+   "use": "بيهدر فلوس أو موارد.",
+   "ex2": "The plan was wasteful of time.",
+   "ex2_ar": "الخطة كانت مهدرة للوقت.",
+   "rel": "extravagant",
+   "ant": "thrifty"
+  },
+  {
+   "w": "extravagant",
+   "ipa": "/ɪkˈstrævəɡənt/",
+   "pron": "إكسترافاغَنت",
+   "pos": "adj.",
+   "ar": "مسرف مبالغ",
+   "ex": "An extravagant party cost thousands.",
+   "ex_ar": "حفلة مسرفة كلفت آلاف.",
+   "use": "صرف زيادة عن اللزوم.",
+   "ex2": "His extravagant lifestyle ended badly.",
+   "ex2_ar": "حياته المسرفة خلصت وحش.",
+   "rel": "lavish, wasteful"
+  },
+  {
+   "w": "sufficient",
+   "ipa": "/səˈfɪʃnt/",
+   "pron": "سَفيشَنت",
+   "pos": "adj.",
+   "ar": "كافي",
+   "ex": "We have sufficient evidence.",
+   "ex_ar": "عندنا أدلة كافية.",
+   "use": "قد الحاجة (رسمي).",
+   "ex2": "Sufficient rest matters.",
+   "ex2_ar": "الراحة الكافية مهمة.",
+   "rel": "enough, adequate",
+   "ant": "insufficient"
+  },
+  {
+   "w": "insufficient",
+   "ipa": "/ˌɪnsəˈfɪʃnt/",
+   "pron": "إنسَفيشَنت",
+   "pos": "adj.",
+   "ar": "غير كافي",
+   "ex": "The funds were insufficient.",
+   "ex_ar": "الفلوس كانت غير كافية.",
+   "use": "أقل من المطلوب.",
+   "ex2": "His sleep is insufficient.",
+   "ex2_ar": "نومه مش كافي.",
+   "rel": "inadequate, lacking",
+   "ant": "sufficient"
+  },
+  {
+   "w": "adequate",
+   "ipa": "/ˈædɪkwət/",
+   "pron": "أديكوَت",
+   "pos": "adj.",
+   "ar": "كافي مناسب",
+   "ex": "The housing is adequate.",
+   "ex_ar": "السكن كافي ومناسب.",
+   "use": "يكفي الغرض من غير امتياز.",
+   "ex2": "Her salary is adequate.",
+   "ex2_ar": "مرتبها كافي.",
+   "rel": "sufficient, acceptable"
+  },
+  {
+   "w": "inadequate",
+   "ipa": "/ɪnˈædɪkwət/",
+   "pron": "إناديكوَت",
+   "pos": "adj.",
+   "ar": "غير كافي",
+   "ex": "The report was inadequate.",
+   "ex_ar": "التقرير كان غير كافي.",
+   "use": "مش قد المطلوب.",
+   "ex2": "The old bridge is inadequate.",
+   "ex2_ar": "الكوبري القديم مش كافي.",
+   "rel": "insufficient, poor"
+  },
+  {
+   "w": "deficient",
+   "ipa": "/dɪˈfɪʃnt/",
+   "pron": "ديفيشَنت",
+   "pos": "adj.",
+   "ar": "ناقص فيه عجز",
+   "ex": "His diet is deficient in iron.",
+   "ex_ar": "أكله ناقصه حديد.",
+   "use": "فيه نقص في عنصر مهم.",
+   "ex2": "The soil is deficient in nutrients.",
+   "ex2_ar": "الطربة ناقصها عناصر مغذية.",
+   "rel": "lacking, short"
+  },
+  {
+   "w": "overflow",
+   "ipa": "/ˌəʊvəˈfləʊ/",
+   "pron": "أوفَرفلو",
+   "pos": "v.",
+   "ar": "يفيض",
+   "ex": "The river overflowed its banks.",
+   "ex_ar": "النهر فاض على ضفافه.",
+   "use": "يزيد عن السعة.",
+   "ex2": "The bin overflows every week.",
+   "ex2_ar": "الزبالة بتفيض كل أسبوع.",
+   "rel": "spill, flood"
+  },
+  {
+   "w": "shortage",
+   "ipa": "/ˈʃɔːtɪdʒ/",
+   "pron": "شورتِج",
+   "pos": "n.",
+   "ar": "نقص عجز",
+   "ex": "A water shortage hit the town.",
+   "ex_ar": "نقص ماية ضرب البلد.",
+   "use": "قلة في حاجة مطلوبة.",
+   "ex2": "There is a housing shortage.",
+   "ex2_ar": "فيه عجز في السكن.",
+   "rel": "scarcity, lack"
+  },
+  {
+   "w": "dearth",
+   "ipa": "/dɜːθ/",
+   "pron": "ديرث",
+   "pos": "n.",
+   "ar": "قلة شحة",
+   "ex": "There is a dearth of good teachers.",
+   "ex_ar": "فيه قلة في المدرسين الكويسين.",
+   "use": "نقص واضح (رسمي).",
+   "ex2": "A dearth of jobs pushed people away.",
+   "ex2_ar": "شحة الوظايف خلت الناس تسافر.",
+   "rel": "lack, scarcity"
+  },
+  {
+   "w": "prosperous",
+   "ipa": "/ˈprɒspərəs/",
+   "pron": "بروسبَرَس",
+   "pos": "adj.",
+   "ar": "مزدهر غني",
+   "ex": "It is a prosperous town.",
+   "ex_ar": "دي بلدة مزدهرة.",
+   "use": "ناجح وغني ماديا.",
+   "ex2": "The region grew prosperous.",
+   "ex2_ar": "المنطقة بقت مزدهرة.",
+   "rel": "affluent, wealthy"
+  },
+  {
+   "w": "affluent",
+   "ipa": "/ˈæfluənt/",
+   "pron": "أفلوَنت",
+   "pos": "adj.",
+   "ar": "موسر غني",
+   "ex": "Affluent families live there.",
+   "ex_ar": "عائلات موسرة عايشة هناك.",
+   "use": "غني (رسمي).",
+   "ex2": "The affluent suburb is quiet.",
+   "ex2_ar": "الضاحية الغنية هادية.",
+   "rel": "wealthy, rich",
+   "ant": "destitute"
+  }
+ ],
+ "grammar": {
+  "title": "fewer و less و amount و number",
+  "ar": "fewer مع المعدود: fewer students. less مع غير المعدود: less water. the number of + معدود: the number of cars rose. the amount of + غير معدود: the amount of traffic rose. الغلط الشائع less people — الصح fewer people.",
+  "examples": [
+   [
+    "Fewer students passed this year.",
+    "طلبة أقل نجحوا السنة دي."
+   ],
+   [
+    "Less water is available now.",
+    "ماية أقل متاحة دلوقتي."
+   ],
+   [
+    "The number of cars doubled.",
+    "عدد العربيات اتضاعف."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is water still scarce here?",
+   "ar": "الماية لسه شحيحة هنا؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and less rain fell this year.",
+   "ar": "أيوه، ومطر أقل نزل السنة دي."
+  },
+  {
+   "spk": "A",
+   "text": "Did fewer people stay?",
+   "ar": "ناس أقل فضلت؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, the number of families dropped.",
+   "ar": "أيوه، عدد العائلات قل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ students passed this year.",
+   "options": [
+    "Fewer",
+    "Less",
+    "Few",
+    "Little"
+   ],
+   "answer": 0,
+   "why": "fewer مع المعدود."
+  },
+  {
+   "type": "mcq",
+   "q": "___ water is available now.",
+   "options": [
+    "Less",
+    "Fewer",
+    "Few",
+    "Many"
+   ],
+   "answer": 0,
+   "why": "less مع غير المعدود."
+  },
+  {
+   "type": "mcq",
+   "q": "The ___ of cars doubled.",
+   "options": [
+    "number",
+    "amount",
+    "quantity",
+    "much"
+   ],
+   "answer": 0,
+   "why": "the number of + معدود."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of abundant is ___.",
+   "options": [
+    "scarce",
+    "ample",
+    "plentiful",
+    "lavish"
+   ],
+   "answer": 0,
+   "why": "scarce = شحيح."
+  },
+  {
+   "type": "mcq",
+   "q": "A person with no money at all (informal) is ___.",
+   "options": [
+    "broke",
+    "affluent",
+    "thrifty",
+    "adequate"
+   ],
+   "answer": 0,
+   "why": "broke = مفلس."
+  },
+  {
+   "type": "mcq",
+   "q": "A formal word for a clear lack of something is a ___.",
+   "options": [
+    "dearth",
+    "heap",
+    "batch",
+    "bunch"
+   ],
+   "answer": 0,
+   "why": "dearth = قلة شحة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ample\" mean?",
+   "options": [
+    "هزيل ضئيل",
+    "كافي وزيادة",
+    "متناثر قليل",
+    "شحيح نادر"
+   ],
+   "answer": 1,
+   "why": "ample = كافي وزيادة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"extravagant\" mean?",
+   "options": [
+    "كافي",
+    "غير كافي",
+    "كافي مناسب",
+    "مسرف مبالغ"
+   ],
+   "answer": 3,
+   "why": "extravagant = مسرف مبالغ"
+  },
+  {
+   "type": "fill",
+   "q": "The region has ___ water.",
+   "answers": [
+    "abundant"
+   ],
+   "why": "الكلمة المناسبة هنا: abundant (وافر)"
+  },
+  {
+   "type": "fill",
+   "q": "An ___ party cost thousands.",
+   "answers": [
+    "extravagant"
+   ],
+   "why": "الكلمة المناسبة هنا: extravagant (مسرف مبالغ)"
+  },
+  {
+   "type": "fill",
+   "q": "His diet is ___ in iron.",
+   "answers": [
+    "deficient"
+   ],
+   "why": "الكلمة المناسبة هنا: deficient (ناقص فيه عجز)"
+  },
+  {
+   "type": "fill",
+   "q": "___ families live there.",
+   "answers": [
+    "Affluent"
+   ],
+   "why": "الكلمة المناسبة هنا: affluent (موسر غني)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "passed",
+    "students",
+    "Fewer",
+    "year.",
+    "this"
+   ],
+   "answer": "Fewer students passed this year.",
+   "hint": "طلبة أقل نجحوا السنة دي.",
+   "why": "الجملة الصح: Fewer students passed this year."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ماية أقل متاحة دلوقتي.",
+   "answers": [
+    "Less water is available now."
+   ],
+   "why": "الجملة: Less water is available now."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Yes,",
+    "year.",
+    "and",
+    "less",
+    "this",
+    "rain",
+    "fell"
+   ],
+   "answer": "Yes, and less rain fell this year.",
+   "hint": "أيوه، ومطر أقل نزل السنة دي.",
+   "why": "الجملة الصح: Yes, and less rain fell this year."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيوه، عدد العائلات قل.",
+   "answers": [
+    "Yes, the number of families dropped."
+   ],
+   "why": "الجملة: Yes, the number of families dropped."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"plentiful\" mean?",
+   "options": [
+    "كافي مناسب",
+    "مسرف مبذر",
+    "متناثر قليل",
+    "غزير"
+   ],
+   "answer": 3,
+   "why": "plentiful = غزير"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"meager\" mean?",
+   "options": [
+    "نقص عجز",
+    "كافي مناسب",
+    "مسرف مبذر",
+    "هزيل ضئيل"
+   ],
+   "answer": 3,
+   "why": "meager = هزيل ضئيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sufficient\" mean?",
+   "options": [
+    "غزير",
+    "قلة شحة",
+    "كافي",
+    "غير كافي"
+   ],
+   "answer": 2,
+   "why": "sufficient = كافي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shortage\" mean?",
+   "options": [
+    "نقص عجز",
+    "شحيح نادر",
+    "مقتصد مدبر",
+    "موسر غني"
+   ],
+   "answer": 0,
+   "why": "shortage = نقص عجز"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"prosperous\" mean?",
+   "options": [
+    "غزير",
+    "مسرف مبالغ",
+    "مزدهر غني",
+    "هزيل ضئيل"
+   ],
+   "answer": 2,
+   "why": "prosperous = مزدهر غني"
+  }
+ ]
+}

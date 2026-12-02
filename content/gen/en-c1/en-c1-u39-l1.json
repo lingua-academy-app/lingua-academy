@@ -1,0 +1,555 @@
+{
+ "id": "en-c1-u39-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 39,
+ "unit_title": "Amount and quality",
+ "order": 1,
+ "title": "Size and amount: almost, nearly, practically",
+ "goal": "Describe size and amount precisely, and use almost, nearly, practically and virtually.",
+ "explain_ar": "الدرس ده عن وصف الحجم والكمية: immense, vast, negligible, substantial, considerable, insignificant, marginal, moderate, excessive, extreme, utter, sheer, absolute, partial, fraction, segment, proportion, ratio, bulk, heap, pile, stack, batch, bunch, cluster, bundle. وفي القواعد: almost و nearly و practically و virtually.",
+ "vocab": [
+  {
+   "w": "immense",
+   "ipa": "/ɪˈmens/",
+   "pron": "إيمِنس",
+   "pos": "adj.",
+   "ar": "هائل",
+   "ex": "The project was an immense success.",
+   "ex_ar": "المشروع كان نجاح هائل.",
+   "use": "ضخم جدا في الحجم أو الدرجة.",
+   "ex2": "She felt immense relief.",
+   "ex2_ar": "حست براحة هائلة.",
+   "rel": "huge, vast",
+   "ant": "tiny"
+  },
+  {
+   "w": "vast",
+   "ipa": "/vɑːst/",
+   "pron": "فاست",
+   "pos": "adj.",
+   "ar": "شاسع",
+   "ex": "The desert is vast.",
+   "ex_ar": "الصحرا شاسعة.",
+   "use": "واسع جدا.",
+   "ex2": "A vast crowd gathered.",
+   "ex2_ar": "جمع غفير اتجمع.",
+   "rel": "immense, huge"
+  },
+  {
+   "w": "substantial",
+   "ipa": "/səbˈstænʃl/",
+   "pron": "سَبستانشَل",
+   "pos": "adj.",
+   "ar": "كبير جوهري",
+   "ex": "They made a substantial profit.",
+   "ex_ar": "عملوا ربح كبير.",
+   "use": "كبير وملموس.",
+   "ex2": "A substantial meal followed.",
+   "ex2_ar": "وجبة دسمة تبعت.",
+   "rel": "considerable, sizable"
+  },
+  {
+   "w": "considerable",
+   "ipa": "/kənˈsɪdərəbl/",
+   "pron": "كونسيدَرَبَل",
+   "pos": "adj.",
+   "ar": "معتبر",
+   "ex": "It took considerable effort.",
+   "ex_ar": "استغرق مجهود معتبر.",
+   "use": "كمية ملحوظة.",
+   "ex2": "She has considerable experience.",
+   "ex2_ar": "عندها خبرة معتبرة.",
+   "rel": "significant, sizable"
+  },
+  {
+   "w": "insignificant",
+   "ipa": "/ˌɪnsɪɡˈnɪfɪkənt/",
+   "pron": "إنسيغنيفيكَنت",
+   "pos": "adj.",
+   "ar": "تافه غير مهم",
+   "ex": "The difference is insignificant.",
+   "ex_ar": "الفرق تافه مش مهم.",
+   "use": "صغير وبلا أهمية.",
+   "ex2": "He felt insignificant.",
+   "ex2_ar": "حاسس إنه بلا قيمة.",
+   "rel": "trivial, minor",
+   "ant": "significant"
+  },
+  {
+   "w": "marginal",
+   "ipa": "/ˈmɑːdʒɪnl/",
+   "pron": "مارجِنَل",
+   "pos": "adj.",
+   "ar": "هامشي",
+   "ex": "There was a marginal improvement.",
+   "ex_ar": "كان في تحسن هامشي.",
+   "use": "فرق صغير جدا؛ وكمان على الهامش.",
+   "ex2": "A marginal seat decides elections.",
+   "ex2_ar": "مقعد هامشي بيحسم الانتخابات.",
+   "rel": "slight, minor"
+  },
+  {
+   "w": "moderate",
+   "ipa": "/ˈmɒdərət/",
+   "pron": "مودَرَت",
+   "pos": "adj.",
+   "ar": "معتدل",
+   "ex": "Prices are moderate here.",
+   "ex_ar": "الأسعار معتدلة هنا.",
+   "use": "وسط مش كتير ومش قليل.",
+   "ex2": "He has moderate views.",
+   "ex2_ar": "عنده آراء معتدلة.",
+   "rel": "reasonable, average",
+   "ant": "extreme"
+  },
+  {
+   "w": "excessive",
+   "ipa": "/ɪkˈsesɪv/",
+   "pron": "إكسيسيف",
+   "pos": "adj.",
+   "ar": "مفرط زيادة عن اللزوم",
+   "ex": "Excessive speed causes accidents.",
+   "ex_ar": "السرعة المفرطة بتعمل حوادث.",
+   "use": "أكتر من اللازم بكتير.",
+   "ex2": "Excessive drinking harms the liver.",
+   "ex2_ar": "الشرب المفرط بيضر الكبد.",
+   "rel": "extreme, undue"
+  },
+  {
+   "w": "extreme",
+   "ipa": "/ɪkˈstriːm/",
+   "pron": "إكستريم",
+   "pos": "adj.",
+   "ar": "شديد متطرف",
+   "ex": "They survived extreme cold.",
+   "ex_ar": "نجوا من البرد الشديد.",
+   "use": "أقصى درجة.",
+   "ex2": "Extreme views worry many.",
+   "ex2_ar": "الآراء المتطرفة بتقلق ناس كتير.",
+   "rel": "severe, intense",
+   "ant": "moderate"
+  },
+  {
+   "w": "utter",
+   "ipa": "/ˈʌtə/",
+   "pron": "آتَر",
+   "pos": "adj.",
+   "ar": "تام مطلق",
+   "ex": "It was utter chaos.",
+   "ex_ar": "كانت فوضى تامة.",
+   "use": "كامل خالص (مع صفات سلبية غالبا).",
+   "ex2": "He felt utter despair.",
+   "ex2_ar": "حس بيأس تام.",
+   "rel": "complete, sheer"
+  },
+  {
+   "w": "sheer",
+   "ipa": "/ʃɪə/",
+   "pron": "شير",
+   "pos": "adj.",
+   "ar": "محض خالص",
+   "ex": "It was sheer luck.",
+   "ex_ar": "كان حظ محض.",
+   "use": "خالص للتأكيد؛ وكمان منحدر حاد.",
+   "ex2": "The sheer size amazed us.",
+   "ex2_ar": "الحجم الخالص بهرنا.",
+   "rel": "utter, pure"
+  },
+  {
+   "w": "absolute",
+   "ipa": "/ˈæbsəluːt/",
+   "pron": "أبسولوت",
+   "pos": "adj.",
+   "ar": "مطلق",
+   "ex": "I have absolute trust in her.",
+   "ex_ar": "عندي ثقة مطلقة فيها.",
+   "use": "كامل ومش نسبي.",
+   "ex2": "He is an absolute beginner.",
+   "ex2_ar": "مبتدئ تماما خالص.",
+   "rel": "total, complete"
+  },
+  {
+   "w": "partial",
+   "ipa": "/ˈpɑːʃl/",
+   "pron": "بارشَل",
+   "pos": "adj.",
+   "ar": "جزئي",
+   "ex": "It was a partial success.",
+   "ex_ar": "كان نجاح جزئي.",
+   "use": "مش كامل؛ وكمان متحيز.",
+   "ex2": "The payment was partial.",
+   "ex2_ar": "الدفع كان جزئي.",
+   "rel": "incomplete",
+   "ant": "complete"
+  },
+  {
+   "w": "fraction",
+   "ipa": "/ˈfrækʃn/",
+   "pron": "فراكشَن",
+   "pos": "n.",
+   "ar": "جزء ضئيل / كسر",
+   "ex": "Only a fraction attended.",
+   "ex_ar": "جزء ضئيل بس اللي حضر.",
+   "use": "جزء صغير جدا؛ وكسر في الرياضيات.",
+   "ex2": "It costs a fraction of the price.",
+   "ex2_ar": "بتكلف جزء ضئيل من السعر.",
+   "rel": "small part"
+  },
+  {
+   "w": "segment",
+   "ipa": "/ˈseɡmənt/",
+   "pron": "سِغمِنت",
+   "pos": "n.",
+   "ar": "قطعة / شريحة",
+   "ex": "Orange segments are sweet.",
+   "ex_ar": "قطع البرتقال حلوة.",
+   "use": "جزء مقطوع؛ وشريحة من السوق.",
+   "ex2": "They target the youth segment.",
+   "ex2_ar": "بيهدفوا شريحة الشباب.",
+   "rel": "section, part"
+  },
+  {
+   "w": "proportion",
+   "ipa": "/prəˈpɔːʃn/",
+   "pron": "بروبورشَن",
+   "pos": "n.",
+   "ar": "نسبة",
+   "ex": "A large proportion are students.",
+   "ex_ar": "نسبة كبيرة طلبة.",
+   "use": "جزء بالنسبة للكل.",
+   "ex2": "The proportion of women rose.",
+   "ex2_ar": "نسبة الستات زادت.",
+   "rel": "share, ratio"
+  },
+  {
+   "w": "ratio",
+   "ipa": "/ˈreɪʃiəʊ/",
+   "pron": "ريشيو",
+   "pos": "n.",
+   "ar": "نسبة حسابية",
+   "ex": "The ratio of teachers to students fell.",
+   "ex_ar": "نسبة المدرسين للطلبة قلت.",
+   "use": "علاقة رقمية بين كميتين.",
+   "ex2": "Mix in a two-to-one ratio.",
+   "ex2_ar": "اخلط بنسبة اتنين لواحد.",
+   "rel": "proportion"
+  },
+  {
+   "w": "bulk",
+   "ipa": "/bʌlk/",
+   "pron": "بالك",
+   "pos": "n.",
+   "ar": "الجزء الأكبر",
+   "ex": "The bulk of the work is done.",
+   "ex_ar": "الجزء الأكبر من الشغل خلص.",
+   "use": "معظم حاجة؛ وشراء بالجملة: buy in bulk.",
+   "ex2": "We buy rice in bulk.",
+   "ex2_ar": "بنشتري الرز بالجملة.",
+   "rel": "majority, mass"
+  },
+  {
+   "w": "heap",
+   "ipa": "/hiːp/",
+   "pron": "هيب",
+   "pos": "n.",
+   "ar": "كومة",
+   "ex": "A heap of clothes lay on the floor.",
+   "ex_ar": "كومة هدوم على الأرض.",
+   "use": "كومة غير مرتبة.",
+   "ex2": "Heaps of people came.",
+   "ex2_ar": "ناس كتير جدا جت (عامية).",
+   "rel": "pile, mound"
+  },
+  {
+   "w": "pile",
+   "ipa": "/paɪl/",
+   "pron": "بايل",
+   "pos": "n.",
+   "ar": "كومة مرتبة",
+   "ex": "A pile of books sat on the desk.",
+   "ex_ar": "كومة كتب على المكتب.",
+   "use": "حاجات فوق بعضها.",
+   "ex2": "She has piles of homework.",
+   "ex2_ar": "عندها كتير من الواجب.",
+   "rel": "heap, stack"
+  }
+ ],
+ "grammar": {
+  "title": "almost و nearly و practically و virtually",
+  "ar": "almost و nearly = تقريبا: almost finished. practically و virtually = فعليا/عمليا: practically impossible. practically و virtually أقوى من almost شوية وبتجي مع الصفات والأفعال: It is virtually certain.",
+  "examples": [
+   [
+    "I have almost finished the report.",
+    "خلاص خلصت التقرير تقريبا."
+   ],
+   [
+    "It is practically impossible.",
+    "ده مستحيل فعليا."
+   ],
+   [
+    "Virtually everyone agreed.",
+    "فعليا كل الناس وافقت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is the work done?",
+   "ar": "الشغل خلص؟"
+  },
+  {
+   "spk": "B",
+   "text": "The bulk of it, almost.",
+   "ar": "الجزء الأكبر منه، تقريبا."
+  },
+  {
+   "spk": "A",
+   "text": "Is it hard to finish?",
+   "ar": "صعب يخلص؟"
+  },
+  {
+   "spk": "B",
+   "text": "No, it is practically done.",
+   "ar": "لا، فعليا خلص."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I have ___ finished the report.",
+   "options": [
+    "almost",
+    "utter",
+    "sheer",
+    "marginal"
+   ],
+   "answer": 0,
+   "why": "almost = تقريبا."
+  },
+  {
+   "type": "mcq",
+   "q": "It is ___ impossible to do today.",
+   "options": [
+    "practically",
+    "partially",
+    "moderately",
+    "slightly"
+   ],
+   "answer": 0,
+   "why": "practically = فعليا."
+  },
+  {
+   "type": "mcq",
+   "q": "Virtually everyone means ___.",
+   "options": [
+    "nearly everyone",
+    "no one",
+    "half the people",
+    "only adults"
+   ],
+   "answer": 0,
+   "why": "virtually = فعليا كل."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of immense is ___.",
+   "options": [
+    "negligible",
+    "vast",
+    "substantial",
+    "considerable"
+   ],
+   "answer": 0,
+   "why": "negligible = ضئيل."
+  },
+  {
+   "type": "mcq",
+   "q": "The largest part of something is the ___.",
+   "options": [
+    "bulk",
+    "fraction",
+    "ratio",
+    "segment"
+   ],
+   "answer": 0,
+   "why": "bulk = الجزء الأكبر."
+  },
+  {
+   "type": "mcq",
+   "q": "A very small part of the price is a ___ of it.",
+   "options": [
+    "fraction",
+    "batch",
+    "cluster",
+    "bundle"
+   ],
+   "answer": 0,
+   "why": "fraction = جزء ضئيل."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"substantial\" mean?",
+   "options": [
+    "هامشي",
+    "كبير جوهري",
+    "تافه غير مهم",
+    "معتبر"
+   ],
+   "answer": 1,
+   "why": "substantial = كبير جوهري"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"utter\" mean?",
+   "options": [
+    "محض خالص",
+    "مطلق",
+    "جزئي",
+    "تام مطلق"
+   ],
+   "answer": 3,
+   "why": "utter = تام مطلق"
+  },
+  {
+   "type": "fill",
+   "q": "The project was an ___ success.",
+   "answers": [
+    "immense"
+   ],
+   "why": "الكلمة المناسبة هنا: immense (هائل)"
+  },
+  {
+   "type": "fill",
+   "q": "It was ___ chaos.",
+   "answers": [
+    "utter"
+   ],
+   "why": "الكلمة المناسبة هنا: utter (تام مطلق)"
+  },
+  {
+   "type": "fill",
+   "q": "Orange ___ are sweet.",
+   "answers": [
+    "segments"
+   ],
+   "why": "الكلمة المناسبة هنا: segment (قطعة / شريحة)"
+  },
+  {
+   "type": "fill",
+   "q": "A ___ of books sat on the desk.",
+   "answers": [
+    "pile"
+   ],
+   "why": "الكلمة المناسبة هنا: pile (كومة مرتبة)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "the",
+    "almost",
+    "have",
+    "I",
+    "report.",
+    "finished"
+   ],
+   "answer": "I have almost finished the report.",
+   "hint": "خلاص خلصت التقرير تقريبا.",
+   "why": "الجملة الصح: I have almost finished the report."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "ده مستحيل فعليا.",
+   "answers": [
+    "It is practically impossible."
+   ],
+   "why": "الجملة: It is practically impossible."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "almost.",
+    "bulk",
+    "of",
+    "it,"
+   ],
+   "answer": "The bulk of it, almost.",
+   "hint": "الجزء الأكبر منه، تقريبا.",
+   "why": "الجملة الصح: The bulk of it, almost."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "صعب يخلص؟",
+   "answers": [
+    "Is it hard to finish?"
+   ],
+   "why": "الجملة: Is it hard to finish?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"vast\" mean?",
+   "options": [
+    "جزئي",
+    "شديد متطرف",
+    "تافه غير مهم",
+    "شاسع"
+   ],
+   "answer": 3,
+   "why": "vast = شاسع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"marginal\" mean?",
+   "options": [
+    "نسبة حسابية",
+    "جزئي",
+    "شديد متطرف",
+    "هامشي"
+   ],
+   "answer": 3,
+   "why": "marginal = هامشي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"sheer\" mean?",
+   "options": [
+    "شاسع",
+    "الجزء الأكبر",
+    "محض خالص",
+    "جزء ضئيل / كسر"
+   ],
+   "answer": 2,
+   "why": "sheer = محض خالص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"ratio\" mean?",
+   "options": [
+    "نسبة حسابية",
+    "معتبر",
+    "مفرط زيادة عن اللزوم",
+    "كومة مرتبة"
+   ],
+   "answer": 0,
+   "why": "ratio = نسبة حسابية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"heap\" mean?",
+   "options": [
+    "شاسع",
+    "تام مطلق",
+    "كومة",
+    "هامشي"
+   ],
+   "answer": 2,
+   "why": "heap = كومة"
+  }
+ ]
+}
