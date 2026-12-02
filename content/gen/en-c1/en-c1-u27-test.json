@@ -1,0 +1,444 @@
+{
+ "id": "en-c1-u27-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 27,
+ "unit_title": "City transport and driving",
+ "order": 4,
+ "title": "Unit 25 review test: City transport and driving",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 27: كلمات العربية والمواصلات والزحمة، وقواعد الوحدة (used to و so/such و it’s time + ماضي). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "pedal",
+   "ipa": "/ˈpedl/",
+   "pron": "بِدال",
+   "pos": "n./v.",
+   "ar": "بدال / يدوّس",
+   "ex": "One pedal was broken.",
+   "ex_ar": "بدال واحد كان مكسور.",
+   "use": "الجزء اللي بتدوس عليه برجلك في العجلة أو العربية.",
+   "ex2": "She pedalled up the hill.",
+   "ex2_ar": "دوّست طالعة المنحدر.",
+   "rel": "cycle, footrest"
+  },
+  {
+   "w": "rush hour",
+   "ipa": "/ˈrʌʃ aʊə/",
+   "pron": "راش أوَر",
+   "pos": "n.",
+   "ar": "ساعة الذروة",
+   "ex": "Avoid driving in the rush hour.",
+   "ex_ar": "متسوقش في ساعة الذروة.",
+   "use": "وقت الزحمة الصبح والآخر اليوم لما الكل بيروح ويرجع من الشغل.",
+   "ex2": "The roads are packed at rush hour.",
+   "ex2_ar": "الطرق زحمة في ساعة الذروة.",
+   "rel": "peak time, traffic"
+  },
+  {
+   "w": "gearbox",
+   "ipa": "/ˈɡɪəbɒks/",
+   "pron": "جيربوكس",
+   "pos": "n.",
+   "ar": "علبة السرعات / الفتيس",
+   "ex": "The gearbox makes a strange noise.",
+   "ex_ar": "الفتيس بيطلع صوت غريب.",
+   "use": "الجزء اللي بينقل السرعات في العربية.",
+   "ex2": "He replaced the old gearbox.",
+   "ex2_ar": "غيّر الفتيس القديم.",
+   "rel": "transmission, gears"
+  },
+  {
+   "w": "roadworks",
+   "ipa": "/ˈrəʊdwɜːks/",
+   "pron": "رودويركس",
+   "pos": "n.",
+   "ar": "أشغال طريق",
+   "ex": "Roadworks are slowing the traffic.",
+   "ex_ar": "أشغال الطريق بتبطئ الحركة.",
+   "use": "شغل صيانة أو حفر في الطريق بيقفل حارات.",
+   "ex2": "The roadworks will finish next month.",
+   "ex2_ar": "أشغال الطريق هتخلص الشهر الجاي.",
+   "rel": "construction, repairs"
+  },
+  {
+   "w": "underpass",
+   "ipa": "/ˈʌndəpɑːs/",
+   "pron": "أندَرباس",
+   "pos": "n.",
+   "ar": "نفق مشاة / تحت الكوبري",
+   "ex": "Use the underpass to cross safely.",
+   "ex_ar": "استخدم النفق عشان تعدي بأمان.",
+   "use": "ممر تحت الأرض للمشاة أو العربيات تحت طريق أو سكة.",
+   "ex2": "The underpass floods when it rains.",
+   "ex2_ar": "النفق بيغرق لما بتمطر.",
+   "rel": "tunnel, subway"
+  },
+  {
+   "w": "road rage",
+   "ipa": "/ˈrəʊd reɪdʒ/",
+   "pron": "رود رايج",
+   "pos": "n.",
+   "ar": "عصبية الطريق",
+   "ex": "Road rage makes drivers dangerous.",
+   "ex_ar": "عصبية الطريق بتخلي السواقين خطرين.",
+   "use": "الغضب والعدوانية بين السواقين بسبب الزحمة.",
+   "ex2": "He was a victim of road rage.",
+   "ex2_ar": "كان ضحية عصبية طريق.",
+   "rel": "anger, aggression"
+  },
+  {
+   "w": "petrol station",
+   "ipa": "/ˈpetrəl ˈsteɪʃn/",
+   "pron": "بِترول ستايشِن",
+   "pos": "n.",
+   "ar": "محطة بنزين",
+   "ex": "There is a petrol station on the corner.",
+   "ex_ar": "فيه محطة بنزين على الناصية.",
+   "use": "المكان اللي بتفوّل منه بنزين (بريطاني؛ الأمريكي gas station).",
+   "ex2": "Stop at the next petrol station.",
+   "ex2_ar": "قف عند أول محطة بنزين جاية.",
+   "rel": "gas station, fuel"
+  },
+  {
+   "w": "speed limit",
+   "ipa": "/ˈspiːd ˈlɪmɪt/",
+   "pron": "سبيد ليمِت",
+   "pos": "n.",
+   "ar": "السرعة القصوى المسموحة",
+   "ex": "The speed limit here is sixty.",
+   "ex_ar": "السرعة القصوى هنا ستين.",
+   "use": "أقصى سرعة قانونية على الطريق.",
+   "ex2": "He was fined for breaking the speed limit.",
+   "ex2_ar": "اتغرّم لأنه عدّى السرعة المسموحة.",
+   "rel": "limit, speeding (عكس)"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 27 review",
+  "ar": "مراجعة: used to للماضي المعتاد، و be/get used to + -ing للتعود، و so + صفة و such + اسم، و it's time + ماضي بسيط للحاجة المتأخرة.",
+  "examples": [
+   [
+    "I am used to driving in the city.",
+    "أنا متعود على السواقة في المدينة."
+   ],
+   [
+    "The traffic was so bad that we missed the exit.",
+    "الزحمة كانت وحشة لدرجة إننا فوّتنا المخرج."
+   ],
+   [
+    "It's time we left for the station.",
+    "خلاص بقى، لازم نمشي للمحطة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Is your car manual or automatic?",
+   "ar": "عربيتك مانوال ولا أوتوماتيك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Manual. I am used to it now.",
+   "ar": "مانوال. أنا متعود عليها دلوقتي."
+  },
+  {
+   "spk": "A",
+   "text": "Why are you late?",
+   "ar": "ليه متأخر؟"
+  },
+  {
+   "spk": "B",
+   "text": "The traffic was so bad that I missed the exit.",
+   "ar": "الزحمة كانت وحشة لدرجة إني فوّت المخرج."
+  },
+  {
+   "spk": "A",
+   "text": "Will we make the meeting?",
+   "ar": "هنلحق الاجتماع؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's time we left; let us take a rickshaw.",
+   "ar": "خلاص بقى لازم نمشي، خدنا توك توك."
+  },
+  {
+   "spk": "A",
+   "text": "Is it far to the office?",
+   "ar": "المكتب بعيد؟"
+  },
+  {
+   "spk": "B",
+   "text": "Ten minutes by shuttle.",
+   "ar": "عشر دقايق بالمكوكي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I ___ drive a manual car, but now I have an automatic.",
+   "options": [
+    "used to",
+    "am used to",
+    "get used to",
+    "use to"
+   ],
+   "answer": 0,
+   "why": "used to = عادة في الماضي وبطلت."
+  },
+  {
+   "type": "mcq",
+   "q": "The traffic was ___ bad that we missed the exit.",
+   "options": [
+    "so",
+    "such",
+    "very",
+    "too"
+   ],
+   "answer": 0,
+   "why": "so + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "It's time we ___ for the station.",
+   "options": [
+    "left",
+    "leave",
+    "will leave",
+    "are leaving"
+   ],
+   "answer": 0,
+   "why": "it's time + ماضي بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "The engine cover at the front of a British car is the ___.",
+   "options": [
+    "bonnet",
+    "boot",
+    "clutch",
+    "exhaust"
+   ],
+   "answer": 0,
+   "why": "bonnet = كبوت."
+  },
+  {
+   "type": "mcq",
+   "q": "A bridge carrying one road over another is a ___.",
+   "options": [
+    "flyover",
+    "cul-de-sac",
+    "layby",
+    "slip road"
+   ],
+   "answer": 0,
+   "why": "flyover = كوبري."
+  },
+  {
+   "type": "mcq",
+   "q": "A ticket for unlimited travel for a month is a ___.",
+   "options": [
+    "season ticket",
+    "single ticket",
+    "return ticket",
+    "free ticket"
+   ],
+   "answer": 0,
+   "why": "season ticket = اشتراك."
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "traffic",
+    "was",
+    "so",
+    "bad",
+    "that",
+    "we",
+    "missed",
+    "the",
+    "exit"
+   ],
+   "answer": "The traffic was so bad that we missed the exit",
+   "hint": "الزحمة كانت وحشة لدرجة إننا فوّتنا المخرج",
+   "why": "الجملة الصح: The traffic was so bad that we missed the exit"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "خلاص بقى، لازم نمشي للمحطة.",
+   "answers": [
+    "It's time we left for the station"
+   ],
+   "why": "الجملة: It's time we left for the station"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pedal\" mean?",
+   "options": [
+    "دبرياج",
+    "عجلة القيادة / الدركسيون",
+    "رخصة قيادة",
+    "بدال / يدوّس"
+   ],
+   "answer": 3,
+   "why": "pedal = بدال / يدوّس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rush hour\" mean?",
+   "options": [
+    "ساعة الذروة",
+    "فرامل",
+    "بدال البنزين",
+    "فرامل اليد"
+   ],
+   "answer": 0,
+   "why": "rush hour = ساعة الذروة"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ makes a strange noise.",
+   "answers": [
+    "gearbox"
+   ],
+   "why": "الكلمة المناسبة هنا: gearbox (علبة السرعات / الفتيس)"
+  },
+  {
+   "type": "fill",
+   "q": "___ are slowing the traffic.",
+   "answers": [
+    "Roadworks"
+   ],
+   "why": "الكلمة المناسبة هنا: roadworks (أشغال طريق)"
+  },
+  {
+   "type": "fill",
+   "q": "Use the ___ to cross safely.",
+   "answers": [
+    "underpass"
+   ],
+   "why": "الكلمة المناسبة هنا: underpass (نفق مشاة / تحت الكوبري)"
+  },
+  {
+   "type": "fill",
+   "q": "___ makes drivers dangerous.",
+   "answers": [
+    "Road rage"
+   ],
+   "why": "الكلمة المناسبة هنا: road rage (عصبية الطريق)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"petrol station\" mean?",
+   "options": [
+    "كونتاكت",
+    "محطة بنزين",
+    "شنطة العربية",
+    "كبوت"
+   ],
+   "answer": 1,
+   "why": "petrol station = محطة بنزين"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"speed limit\" mean?",
+   "options": [
+    "نور العربية الأمامي",
+    "عادم / شكمان",
+    "مساحة زجاج",
+    "السرعة القصوى المسموحة"
+   ],
+   "answer": 3,
+   "why": "speed limit = السرعة القصوى المسموحة"
+  },
+  {
+   "type": "fill",
+   "q": "One ___ was broken.",
+   "answers": [
+    "pedal"
+   ],
+   "why": "الكلمة المناسبة هنا: pedal (بدال / يدوّس)"
+  },
+  {
+   "type": "fill",
+   "q": "Avoid driving in the ___.",
+   "answers": [
+    "rush hour"
+   ],
+   "why": "الكلمة المناسبة هنا: rush hour (ساعة الذروة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ makes a strange noise.",
+   "answers": [
+    "gearbox"
+   ],
+   "why": "الكلمة المناسبة هنا: gearbox (علبة السرعات / الفتيس)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"pedal\" mean?",
+   "options": [
+    "بدال / يدوّس",
+    "نور العربية الأمامي",
+    "مساحة زجاج",
+    "عادم / شكمان"
+   ],
+   "answer": 0,
+   "why": "pedal = بدال / يدوّس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rush hour\" mean?",
+   "options": [
+    "سولار / ديزل",
+    "ساعة الذروة",
+    "عداد الكيلومترات",
+    "كاوتش مفرود / بنشر"
+   ],
+   "answer": 1,
+   "why": "rush hour = ساعة الذروة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"gearbox\" mean?",
+   "options": [
+    "لوحة الأرقام",
+    "بنزين خالي من الرصاص",
+    "علبة السرعات / الفتيس",
+    "طلمبة بنزين"
+   ],
+   "answer": 2,
+   "why": "gearbox = علبة السرعات / الفتيس"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"roadworks\" mean?",
+   "options": [
+    "أشغال طريق",
+    "موظف مخالفات الركن",
+    "ونش إنقاذ",
+    "مخالفة ركن"
+   ],
+   "answer": 0,
+   "why": "roadworks = أشغال طريق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"underpass\" mean?",
+   "options": [
+    "نفق مشاة / تحت الكوبري",
+    "تقاطع حرف T",
+    "شارع مسدود",
+    "تقاطع"
+   ],
+   "answer": 0,
+   "why": "underpass = نفق مشاة / تحت الكوبري"
+  }
+ ]
+}

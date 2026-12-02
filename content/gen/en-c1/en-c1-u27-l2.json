@@ -1,0 +1,543 @@
+{
+ "id": "en-c1-u27-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 27,
+ "unit_title": "City transport and driving",
+ "order": 2,
+ "title": "On the road: so / such",
+ "goal": "Talk about roads and traffic problems, and use so and such.",
+ "explain_ar": "الدرس ده عن الطريق والزحمة: rush hour, roadworks, speed limit, parking fine, traffic warden, tow truck, intersection, T-junction, cul-de-sac, flyover, underpass, bypass, motorway, dual carriageway, slip road, hard shoulder, layby, gridlock, pile-up, road rage. وفي القواعد: so و such.",
+ "vocab": [
+  {
+   "w": "rush hour",
+   "ipa": "/ˈrʌʃ aʊə/",
+   "pron": "راش أوَر",
+   "pos": "n.",
+   "ar": "ساعة الذروة",
+   "ex": "Avoid driving in the rush hour.",
+   "ex_ar": "متسوقش في ساعة الذروة.",
+   "use": "وقت الزحمة الصبح والآخر اليوم لما الكل بيروح ويرجع من الشغل.",
+   "ex2": "The roads are packed at rush hour.",
+   "ex2_ar": "الطرق زحمة في ساعة الذروة.",
+   "rel": "peak time, traffic"
+  },
+  {
+   "w": "roadworks",
+   "ipa": "/ˈrəʊdwɜːks/",
+   "pron": "رودويركس",
+   "pos": "n.",
+   "ar": "أشغال طريق",
+   "ex": "Roadworks are slowing the traffic.",
+   "ex_ar": "أشغال الطريق بتبطئ الحركة.",
+   "use": "شغل صيانة أو حفر في الطريق بيقفل حارات.",
+   "ex2": "The roadworks will finish next month.",
+   "ex2_ar": "أشغال الطريق هتخلص الشهر الجاي.",
+   "rel": "construction, repairs"
+  },
+  {
+   "w": "speed limit",
+   "ipa": "/ˈspiːd ˈlɪmɪt/",
+   "pron": "سبيد ليمِت",
+   "pos": "n.",
+   "ar": "السرعة القصوى المسموحة",
+   "ex": "The speed limit here is sixty.",
+   "ex_ar": "السرعة القصوى هنا ستين.",
+   "use": "أقصى سرعة قانونية على الطريق.",
+   "ex2": "He was fined for breaking the speed limit.",
+   "ex2_ar": "اتغرّم لأنه عدّى السرعة المسموحة.",
+   "rel": "limit, speeding (عكس)"
+  },
+  {
+   "w": "parking fine",
+   "ipa": "/ˈpɑːkɪŋ faɪn/",
+   "pron": "باركينج فاين",
+   "pos": "n.",
+   "ar": "مخالفة ركن",
+   "ex": "He got a parking fine outside the bank.",
+   "ex_ar": "اتعملتله مخالفة ركن قدام البنك.",
+   "use": "فلوس بتدفعها عقوبة للركن في مكان غلط.",
+   "ex2": "She paid the parking fine online.",
+   "ex2_ar": "دفعت مخالفة الركن أونلاين.",
+   "rel": "ticket, penalty"
+  },
+  {
+   "w": "traffic warden",
+   "ipa": "/ˈtræfɪk ˈwɔːdn/",
+   "pron": "ترافيك ووردِن",
+   "pos": "n.",
+   "ar": "موظف مخالفات الركن",
+   "ex": "The traffic warden wrote a ticket.",
+   "ex_ar": "موظف المخالفات كتب مخالفة.",
+   "use": "موظف بيلف الشوارع ويدّي مخالفات للعربيات الغلط (بريطاني).",
+   "ex2": "Move the car before the traffic warden comes.",
+   "ex2_ar": "حرّك العربية قبل ما موظف المخالفات ييجي.",
+   "rel": "warden, officer"
+  },
+  {
+   "w": "tow truck",
+   "ipa": "/ˈtəʊ trʌk/",
+   "pron": "تو تراك",
+   "pos": "n.",
+   "ar": "ونش إنقاذ",
+   "ex": "A tow truck took the broken car away.",
+   "ex_ar": "ونش إنقاذ شال العربية البايطة.",
+   "use": "عربية كبيرة بتشد أو تشيل العربيات المعطلة أو المركونة غلط.",
+   "ex2": "Call a tow truck; the engine died.",
+   "ex2_ar": "كلم ونش، الموتور بايظ.",
+   "rel": "breakdown truck, rescue"
+  },
+  {
+   "w": "intersection",
+   "ipa": "/ˌɪntəˈsekʃn/",
+   "pron": "إنترسيكشِن",
+   "pos": "n.",
+   "ar": "تقاطع",
+   "ex": "Turn left at the next intersection.",
+   "ex_ar": "خد شمال عند التقاطع الجاي.",
+   "use": "مكان تلاقي طريقين أو أكتر (أمريكي) = junction (بريطاني).",
+   "ex2": "The accident happened at the intersection.",
+   "ex2_ar": "الحادثة حصلت عند التقاطع.",
+   "rel": "junction, crossroads"
+  },
+  {
+   "w": "T-junction",
+   "ipa": "/ˈtiː ˈdʒʌŋkʃn/",
+   "pron": "تي جانكشِن",
+   "pos": "n.",
+   "ar": "تقاطع حرف T",
+   "ex": "Turn right at the T-junction.",
+   "ex_ar": "خد يمين عند تقاطع التي.",
+   "use": "نهاية طريق بيقابل طريق تاني على شكل حرف T.",
+   "ex2": "The school is near the T-junction.",
+   "ex2_ar": "المدرسة قريبة من تقاطع التي.",
+   "rel": "junction, intersection"
+  },
+  {
+   "w": "cul-de-sac",
+   "ipa": "/ˈkʌl də sæk/",
+   "pron": "كال دي ساك",
+   "pos": "n.",
+   "ar": "شارع مسدود",
+   "ex": "They live in a quiet cul-de-sac.",
+   "ex_ar": "ساكنين في شارع مسدود هادي.",
+   "use": "شارع ليه مدخل واحد بس وآخره مسدود (كلمة فرنسية).",
+   "ex2": "The kids play safely in the cul-de-sac.",
+   "ex2_ar": "الأولاد بيلعبوا بأمان في الشارع المسدود.",
+   "rel": "dead end, close"
+  },
+  {
+   "w": "flyover",
+   "ipa": "/ˈflaɪəʊvə/",
+   "pron": "فلاي أوڤَر",
+   "pos": "n.",
+   "ar": "كوبري",
+   "ex": "Take the flyover to avoid the junction.",
+   "ex_ar": "اطلع الكوبري عشان تتفادى التقاطع.",
+   "use": "كوبري بيعدّي طريق فوق طريق تاني (بريطاني).",
+   "ex2": "The new flyover opened last week.",
+   "ex2_ar": "الكوبري الجديد اتفتح الأسبوع اللي فات.",
+   "rel": "overpass, bridge"
+  },
+  {
+   "w": "underpass",
+   "ipa": "/ˈʌndəpɑːs/",
+   "pron": "أندَرباس",
+   "pos": "n.",
+   "ar": "نفق مشاة / تحت الكوبري",
+   "ex": "Use the underpass to cross safely.",
+   "ex_ar": "استخدم النفق عشان تعدي بأمان.",
+   "use": "ممر تحت الأرض للمشاة أو العربيات تحت طريق أو سكة.",
+   "ex2": "The underpass floods when it rains.",
+   "ex2_ar": "النفق بيغرق لما بتمطر.",
+   "rel": "tunnel, subway"
+  },
+  {
+   "w": "bypass",
+   "ipa": "/ˈbaɪpɑːs/",
+   "pron": "باي باس",
+   "pos": "n./v.",
+   "ar": "طريق دائري / يتفادى",
+   "ex": "The bypass keeps trucks out of town.",
+   "ex_ar": "الطريق الدائري بيبعد التريلا عن المدينة.",
+   "use": "طريق بيلف حوالين المدينة بدل ما يدخل جواها.",
+   "ex2": "We bypassed the city centre.",
+   "ex2_ar": "لففنا حوالين وسط المدينة.",
+   "rel": "ring road, detour"
+  },
+  {
+   "w": "motorway",
+   "ipa": "/ˈməʊtəweɪ/",
+   "pron": "موتَرواي",
+   "pos": "n.",
+   "ar": "طريق سريع",
+   "ex": "The motorway was clear this morning.",
+   "ex_ar": "الطريق السريع كان فاضي الصبح.",
+   "use": "أكبر وأسرع طريق بين المدن في بريطانيا = highway (أمريكي).",
+   "ex2": "Join the motorway at junction five.",
+   "ex2_ar": "ادخل الطريق السريع من مخرج خمسة.",
+   "rel": "highway, freeway"
+  },
+  {
+   "w": "dual carriageway",
+   "ipa": "/ˌdjuːəl ˈkærɪdʒweɪ/",
+   "pron": "ديُوَال كارِجواي",
+   "pos": "n.",
+   "ar": "طريق مزدوج باتجاهين مفصولين",
+   "ex": "The dual carriageway has two lanes each way.",
+   "ex_ar": "الطريق المزدوج فيه حارتين لكل اتجاه.",
+   "use": "طريق فيه حاجز بيفصل الاتجاهين عن بعض (بريطاني).",
+   "ex2": "Overtaking is easier on a dual carriageway.",
+   "ex2_ar": "التخطي أسهل على الطريق المزدوج.",
+   "rel": "divided highway, motorway"
+  },
+  {
+   "w": "slip road",
+   "ipa": "/ˈslɪp rəʊd/",
+   "pron": "سليب رود",
+   "pos": "n.",
+   "ar": "مدخل/مخرج الطريق السريع",
+   "ex": "Take the next slip road to exit.",
+   "ex_ar": "خد المخرج الجاي عشان تنزل.",
+   "use": "طريق قصير بيوصّلك للطريق السريع أو ينزلك منه (بريطاني).",
+   "ex2": "He missed the slip road.",
+   "ex2_ar": "فوّت المخرج.",
+   "rel": "ramp, exit"
+  },
+  {
+   "w": "hard shoulder",
+   "ipa": "/ˌhɑːd ˈʃəʊldə/",
+   "pron": "هارد شولدَر",
+   "pos": "n.",
+   "ar": "كتف الطريق",
+   "ex": "Stop on the hard shoulder if the car breaks down.",
+   "ex_ar": "قف على كتف الطريق لو العربية عطلت.",
+   "use": "الحارة الجانبية في الطريق السريع للطوارئ بس (بريطاني).",
+   "ex2": "The hard shoulder is for emergencies only.",
+   "ex2_ar": "كتف الطريق للطوارئ بس.",
+   "rel": "shoulder, emergency lane"
+  },
+  {
+   "w": "layby",
+   "ipa": "/ˈleɪbaɪ/",
+   "pron": "لاي باي",
+   "pos": "n.",
+   "ar": "موقف جانبي للراحة",
+   "ex": "We stopped at a layby for a rest.",
+   "ex_ar": "وقفنا في موقف جانبي نستريح.",
+   "use": "مكان جانبي على الطريق للوقوف المؤقت (بريطاني).",
+   "ex2": "The lorry parked in a layby.",
+   "ex2_ar": "اللوري ركن في الموقف الجانبي.",
+   "rel": "rest stop, pull-in"
+  },
+  {
+   "w": "gridlock",
+   "ipa": "/ˈɡrɪdlɒk/",
+   "pron": "جريدلوك",
+   "pos": "n.",
+   "ar": "شلل مروري كامل",
+   "ex": "The city centre was in gridlock.",
+   "ex_ar": "وسط المدينة كان مشلول تماماً.",
+   "use": "زحمة كاملة مفيش فيها أي حركة خالص.",
+   "ex2": "The strike caused gridlock downtown.",
+   "ex2_ar": "الإضراب سبب شلل مروري في وسط البلد.",
+   "rel": "standstill, jam"
+  },
+  {
+   "w": "pile-up",
+   "ipa": "/ˈpaɪl ʌp/",
+   "pron": "بايل أب",
+   "pos": "n.",
+   "ar": "حادثة تصادم جماعي",
+   "ex": "Ten cars were involved in the pile-up.",
+   "ex_ar": "عشر عربيات اتورطوا في التصادم الجماعي.",
+   "use": "حادثة فيها عربيات كتير بتخبط في بعض ورا بعض.",
+   "ex2": "Fog caused a huge pile-up on the motorway.",
+   "ex2_ar": "الضباب سبب تصادم جماعي كبير على الطريق السريع.",
+   "rel": "crash, collision"
+  },
+  {
+   "w": "road rage",
+   "ipa": "/ˈrəʊd reɪdʒ/",
+   "pron": "رود رايج",
+   "pos": "n.",
+   "ar": "عصبية الطريق",
+   "ex": "Road rage makes drivers dangerous.",
+   "ex_ar": "عصبية الطريق بتخلي السواقين خطرين.",
+   "use": "الغضب والعدوانية بين السواقين بسبب الزحمة.",
+   "ex2": "He was a victim of road rage.",
+   "ex2_ar": "كان ضحية عصبية طريق.",
+   "rel": "anger, aggression"
+  }
+ ],
+ "grammar": {
+  "title": "so / such",
+  "ar": "so + صفة/ظرف: The traffic was so bad. (الزحمة كانت وحشة جداً). such + (a/an) + صفة + اسم: It was such a long journey. (كانت رحلة طويلة جداً). والنتيجة بـ that: The traffic was so bad that we missed the exit. such a jam that we turned back. فكر: so وراها صفة، such وراها اسم.",
+  "examples": [
+   [
+    "The traffic was so bad that we missed the exit.",
+    "الزحمة كانت وحشة لدرجة إننا فوّتنا المخرج."
+   ],
+   [
+    "It was such a long jam that we turned back.",
+    "كانت زحمة طويلة لدرجة إننا رجعنا."
+   ],
+   [
+    "He drove so fast that I got scared.",
+    "كان بيسوق بسرعة لدرجة إني خفت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Why are you late?",
+   "ar": "ليه متأخر؟"
+  },
+  {
+   "spk": "B",
+   "text": "The traffic was so bad that I missed the exit.",
+   "ar": "الزحمة كانت وحشة لدرجة إني فوّت المخرج."
+  },
+  {
+   "spk": "A",
+   "text": "Was it the roadworks?",
+   "ar": "بسبب أشغال الطريق؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and such a long queue at the flyover.",
+   "ar": "أيوه، وطابور طويل جداً عند الكوبري."
+  },
+  {
+   "spk": "A",
+   "text": "Take the bypass next time.",
+   "ar": "خد الطريق الدائري المرة الجاية."
+  },
+  {
+   "spk": "B",
+   "text": "It is so much faster at this time.",
+   "ar": "فعلاً أسرع بكتير في الوقت ده."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The traffic was ___ bad that we missed the exit.",
+   "options": [
+    "so",
+    "such",
+    "very",
+    "too"
+   ],
+   "answer": 0,
+   "why": "so + صفة."
+  },
+  {
+   "type": "mcq",
+   "q": "It was ___ a long jam that we turned back.",
+   "options": [
+    "such",
+    "so",
+    "very",
+    "much"
+   ],
+   "answer": 0,
+   "why": "such + a + صفة + اسم."
+  },
+  {
+   "type": "mcq",
+   "q": "A bridge carrying one road over another is a ___.",
+   "options": [
+    "flyover",
+    "cul-de-sac",
+    "layby",
+    "slip road"
+   ],
+   "answer": 0,
+   "why": "flyover = كوبري."
+  },
+  {
+   "type": "mcq",
+   "q": "A street with only one way in and out is a ___.",
+   "options": [
+    "cul-de-sac",
+    "bypass",
+    "motorway",
+    "dual carriageway"
+   ],
+   "answer": 0,
+   "why": "cul-de-sac = شارع مسدود."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"speed limit\" mean?",
+   "options": [
+    "ونش إنقاذ",
+    "السرعة القصوى المسموحة",
+    "موظف مخالفات الركن",
+    "مخالفة ركن"
+   ],
+   "answer": 1,
+   "why": "speed limit = السرعة القصوى المسموحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flyover\" mean?",
+   "options": [
+    "نفق مشاة / تحت الكوبري",
+    "طريق دائري / يتفادى",
+    "طريق سريع",
+    "كوبري"
+   ],
+   "answer": 3,
+   "why": "flyover = كوبري"
+  },
+  {
+   "type": "fill",
+   "q": "___ are slowing the traffic.",
+   "answers": [
+    "Roadworks"
+   ],
+   "why": "الكلمة المناسبة هنا: roadworks (أشغال طريق)"
+  },
+  {
+   "type": "fill",
+   "q": "Turn left at the next ___.",
+   "answers": [
+    "intersection"
+   ],
+   "why": "الكلمة المناسبة هنا: intersection (تقاطع)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ was clear this morning.",
+   "answers": [
+    "motorway"
+   ],
+   "why": "الكلمة المناسبة هنا: motorway (طريق سريع)"
+  },
+  {
+   "type": "fill",
+   "q": "The city centre was in ___.",
+   "answers": [
+    "gridlock"
+   ],
+   "why": "الكلمة المناسبة هنا: gridlock (شلل مروري كامل)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "traffic",
+    "was",
+    "so",
+    "bad",
+    "that",
+    "we",
+    "missed",
+    "the",
+    "exit."
+   ],
+   "answer": "The traffic was so bad that we missed the exit.",
+   "hint": "الزحمة كانت وحشة لدرجة إننا فوّتنا المخرج.",
+   "why": "الجملة الصح: The traffic was so bad that we missed the exit."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كانت زحمة طويلة لدرجة إننا رجعنا.",
+   "answers": [
+    "It was such a long jam that we turned back."
+   ],
+   "why": "الجملة: It was such a long jam that we turned back."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "so",
+    "much",
+    "faster",
+    "at",
+    "this",
+    "time."
+   ],
+   "answer": "It is so much faster at this time.",
+   "hint": "فعلاً أسرع بكتير في الوقت ده.",
+   "why": "الجملة الصح: It is so much faster at this time."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيوه، وطابور طويل جداً عند الكوبري.",
+   "answers": [
+    "Yes, and such a long queue at the flyover."
+   ],
+   "why": "الجملة: Yes, and such a long queue at the flyover."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"speed limit\" mean?",
+   "options": [
+    "طريق مزدوج باتجاهين مفصولين",
+    "ونش إنقاذ",
+    "السرعة القصوى المسموحة",
+    "كوبري"
+   ],
+   "answer": 2,
+   "why": "speed limit = السرعة القصوى المسموحة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"intersection\" mean?",
+   "options": [
+    "تقاطع",
+    "كوبري",
+    "طريق مزدوج باتجاهين مفصولين",
+    "شلل مروري كامل"
+   ],
+   "answer": 0,
+   "why": "intersection = تقاطع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"motorway\" mean?",
+   "options": [
+    "طريق سريع",
+    "عصبية الطريق",
+    "كتف الطريق",
+    "مخالفة ركن"
+   ],
+   "answer": 0,
+   "why": "motorway = طريق سريع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"slip road\" mean?",
+   "options": [
+    "شلل مروري كامل",
+    "ونش إنقاذ",
+    "أشغال طريق",
+    "مدخل/مخرج الطريق السريع"
+   ],
+   "answer": 3,
+   "why": "slip road = مدخل/مخرج الطريق السريع"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"road rage\" mean?",
+   "options": [
+    "السرعة القصوى المسموحة",
+    "عصبية الطريق",
+    "تقاطع",
+    "نفق مشاة / تحت الكوبري"
+   ],
+   "answer": 1,
+   "why": "road rage = عصبية الطريق"
+  }
+ ]
+}

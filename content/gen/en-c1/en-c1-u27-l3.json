@@ -1,0 +1,538 @@
+{
+ "id": "en-c1-u27-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 27,
+ "unit_title": "City transport and driving",
+ "order": 3,
+ "title": "Public transport in town: it's time + past",
+ "goal": "Talk about public transport and getting around town, and use it's time + past.",
+ "explain_ar": "الدرس ده عن المواصلات: commuter, underground, bus lane, ticket office, season ticket, delayed, cancelled, stranded, departure board, arrivals, lost property, shuttle, minibus, double-decker, rickshaw, cable car, moped, scooter, saddle, pedal. وفي القواعد: it's time + ماضي.",
+ "vocab": [
+  {
+   "w": "commuter",
+   "ipa": "/kəˈmjuːtə/",
+   "pron": "كوميوتَر",
+   "pos": "n.",
+   "ar": "رايح شغل يومي",
+   "ex": "The train was full of commuters.",
+   "ex_ar": "القطار كان مليان ناس رايحة شغلها.",
+   "use": "شخص بيسافر يومياً بين البيت والشغل.",
+   "ex2": "Commuters crowd the platform at eight.",
+   "ex2_ar": "الناس بتزحم الرصيف الساعة تمنية.",
+   "rel": "traveller, passenger"
+  },
+  {
+   "w": "underground",
+   "ipa": "/ˈʌndəɡraʊnd/",
+   "pron": "أندَرجراوند",
+   "pos": "n./adj.",
+   "ar": "مترو",
+   "ex": "The underground is the fastest way across London.",
+   "ex_ar": "المترو أسرع طريقة تقطع بيها لندن.",
+   "use": "قطار تحت الأرض في المدينة (بريطاني) = subway (أمريكي) = the Tube في لندن.",
+   "ex2": "Take the underground to the airport.",
+   "ex2_ar": "خد المترو للمطار.",
+   "rel": "subway, metro"
+  },
+  {
+   "w": "bus lane",
+   "ipa": "/ˈbʌs leɪn/",
+   "pron": "باس لاين",
+   "pos": "n.",
+   "ar": "حارة الأتوبيسات",
+   "ex": "Cars are not allowed in the bus lane.",
+   "ex_ar": "العربيات ممنوعة من حارة الأتوبيسات.",
+   "use": "حارة مخصوصة للأتوبيسات بس عشان تعدي الزحمة.",
+   "ex2": "He was fined for using the bus lane.",
+   "ex2_ar": "اتغرّم لأنه ماشي في حارة الأتوبيسات.",
+   "rel": "lane, priority"
+  },
+  {
+   "w": "ticket office",
+   "ipa": "/ˈtɪkɪt ˈɒfɪs/",
+   "pron": "تيكِت أوفِس",
+   "pos": "n.",
+   "ar": "شباك التذاكر",
+   "ex": "The ticket office closes at nine.",
+   "ex_ar": "شباك التذاكر بيقفل الساعة تسعة.",
+   "use": "المكان اللي بتشتري منه التذاكر في المحطة.",
+   "ex2": "Queue at the ticket office.",
+   "ex2_ar": "اقف في طابور شباك التذاكر.",
+   "rel": "booking office, counter"
+  },
+  {
+   "w": "season ticket",
+   "ipa": "/ˈsiːzn ˈtɪkɪt/",
+   "pron": "سيزِن تيكِت",
+   "pos": "n.",
+   "ar": "اشتراك مواصلات",
+   "ex": "A season ticket saves me money.",
+   "ex_ar": "اشتراك المواصلات بيوفّرلي فلوس.",
+   "use": "تذكرة بتخليك تركب بلا حدود لفترة: أسبوع أو شهر أو سنة.",
+   "ex2": "He buys a monthly season ticket.",
+   "ex2_ar": "بيشتري اشتراك شهري.",
+   "rel": "pass, subscription"
+  },
+  {
+   "w": "delayed",
+   "ipa": "/dɪˈleɪd/",
+   "pron": "ديلايد",
+   "pos": "adj./v.",
+   "ar": "متأخر",
+   "ex": "The train is delayed by twenty minutes.",
+   "ex_ar": "القطار متأخر عشرين دقيقة.",
+   "use": "حاجة جهت بعد ميعادها؛ عكس on time.",
+   "ex2": "All trains are delayed today.",
+   "ex2_ar": "كل القطرات متأخرة النهارده.",
+   "rel": "late, held up (عكس on time)"
+  },
+  {
+   "w": "cancelled",
+   "ipa": "/ˈkænsld/",
+   "pron": "كانسِلد",
+   "pos": "adj./v.",
+   "ar": "متلغي",
+   "ex": "Our train was cancelled because of the storm.",
+   "ex_ar": "قطرنا اتلغى بسبب العاصفة.",
+   "use": "حاجة كان مفروض تحصل واتلغت خالص.",
+   "ex2": "The last bus was cancelled.",
+   "ex2_ar": "آخر أتوبيس اتلغى.",
+   "rel": "called off, axed"
+  },
+  {
+   "w": "stranded",
+   "ipa": "/ˈstrændɪd/",
+   "pron": "ستراندِد",
+   "pos": "adj.",
+   "ar": "عالق / محشور",
+   "ex": "Hundreds of passengers were stranded at the station.",
+   "ex_ar": "مئات الركاب اتعلقوا في المحطة.",
+   "use": "مش قادر تتحرك أو تسيب المكان لأن مفيش مواصلات.",
+   "ex2": "We were stranded overnight.",
+   "ex2_ar": "اتعلقنا طول الليل.",
+   "rel": "stuck, trapped"
+  },
+  {
+   "w": "departure board",
+   "ipa": "/dɪˈpɑːtʃə bɔːd/",
+   "pron": "ديبارتشَر بورد",
+   "pos": "n.",
+   "ar": "شاشة المغادرة",
+   "ex": "Check the departure board for your platform.",
+   "ex_ar": "بص على شاشة المغادرة عشان تعرف رصيفك.",
+   "use": "الشاشة الكبيرة اللي بتعرض مواعيد وأرصفة القطرات.",
+   "ex2": "The departure board showed a delay.",
+   "ex2_ar": "شاشة المغادرة بينت تأخير.",
+   "rel": "board, timetable"
+  },
+  {
+   "w": "arrivals",
+   "ipa": "/əˈraɪvlz/",
+   "pron": "أرايڤَلس",
+   "pos": "n.",
+   "ar": "صالة الوصول",
+   "ex": "I waited for her at arrivals.",
+   "ex_ar": "استنيتها في صالة الوصول.",
+   "use": "الجزء بتاع الركاب القادمين في المطار أو المحطة؛ عكس departures.",
+   "ex2": "The arrivals hall was crowded.",
+   "ex2_ar": "صالة الوصول كانت زحمة.",
+   "rel": "arrival, departures (عكس)"
+  },
+  {
+   "w": "lost property",
+   "ipa": "/ˌlɒst ˈprɒpəti/",
+   "pron": "لوست بروبَرتي",
+   "pos": "n.",
+   "ar": "مكتب المفقودات",
+   "ex": "Take the umbrella to lost property.",
+   "ex_ar": "ودّي الشمسية لمكتب المفقودات.",
+   "use": "المكتب اللي بيتسلم الحاجات الضايعة في المحطات والمطارات (بريطاني) = lost and found.",
+   "ex2": "I found my bag at the lost property office.",
+   "ex2_ar": "لقيت شنطتي في مكتب المفقودات.",
+   "rel": "lost and found, office"
+  },
+  {
+   "w": "shuttle",
+   "ipa": "/ˈʃʌtl/",
+   "pron": "شاتِل",
+   "pos": "n./v.",
+   "ar": "أتوبيس مكوكي",
+   "ex": "A shuttle runs between the terminals.",
+   "ex_ar": "أتوبيس مكوكي شغال بين الصالات.",
+   "use": "مواصلة بتلف رايح جاي بين نقطتين بس طول اليوم.",
+   "ex2": "They shuttled workers to the site.",
+   "ex2_ar": "كانوا بيودوا العمال للموقع رايح جاي.",
+   "rel": "shuttle bus, transfer"
+  },
+  {
+   "w": "minibus",
+   "ipa": "/ˈmɪnibʌs/",
+   "pron": "ميني باص",
+   "pos": "n.",
+   "ar": "ميني باص / ميكروباص",
+   "ex": "The school hires a minibus for trips.",
+   "ex_ar": "المدرسة بتأجّر ميكروباص للرحلات.",
+   "use": "أتوبيس صغير بياخد حوالي عشرة لخمستاشر راكب.",
+   "ex2": "Twelve of us squeezed into the minibus.",
+   "ex2_ar": "احنا الاتناشر اتزنقنا في الميكروباص.",
+   "rel": "van, bus"
+  },
+  {
+   "w": "double-decker",
+   "ipa": "/ˌdʌbl ˈdekə/",
+   "pron": "دَبِل ديكَر",
+   "pos": "n./adj.",
+   "ar": "أتوبيس دورين",
+   "ex": "We sat upstairs on the double-decker.",
+   "ex_ar": "قعدنا فوق في الأتوبيس الدورين.",
+   "use": "أتوبيس ليه دورين للركاب، مشهور في لندن.",
+   "ex2": "The double-decker was packed.",
+   "ex2_ar": "الأتوبيس الدورين كان زحمة.",
+   "rel": "bus, deck"
+  },
+  {
+   "w": "rickshaw",
+   "ipa": "/ˈrɪkʃɔː/",
+   "pron": "ريكشو",
+   "pos": "n.",
+   "ar": "توك توك / ريكشة",
+   "ex": "We took a rickshaw through the old town.",
+   "ex_ar": "خدنا توك توك في المدينة القديمة.",
+   "use": "عربية صغيرة بتلات عجل أو بتتشد، مشهورة في آسيا ومصر.",
+   "ex2": "The rickshaw driver knew every alley.",
+   "ex2_ar": "سواق التوك توك عارف كل حارة.",
+   "rel": "tuk-tuk, cart"
+  },
+  {
+   "w": "cable car",
+   "ipa": "/ˈkeɪbl kɑː/",
+   "pron": "كيبل كار",
+   "pos": "n.",
+   "ar": "تلفريك",
+   "ex": "The cable car goes up the mountain.",
+   "ex_ar": "التلفريك بيطلع الجبل.",
+   "use": "عربية معلقة بتلعب على سلك في الهوا فوق الجبال أو المدينة.",
+   "ex2": "We rode the cable car at sunset.",
+   "ex2_ar": "ركبنا التلفريك وقت الغروب.",
+   "rel": "gondola, ropeway"
+  },
+  {
+   "w": "moped",
+   "ipa": "/ˈməʊped/",
+   "pron": "موبِد",
+   "pos": "n.",
+   "ar": "موتوسيكل صغير",
+   "ex": "He rides a moped to college.",
+   "ex_ar": "بيركب موتوسيكل صغير للكلية.",
+   "use": "موتوسيكل صغير خفيف بموتور ضعيف.",
+   "ex2": "Mopeds are cheap to run.",
+   "ex2_ar": "الموتوسيكلات الصغيرة رخيصة التشغيل.",
+   "rel": "scooter, motorbike"
+  },
+  {
+   "w": "scooter",
+   "ipa": "/ˈskuːtə/",
+   "pron": "سكوتَر",
+   "pos": "n.",
+   "ar": "سكوتر / فيسبا",
+   "ex": "She bought an electric scooter.",
+   "ex_ar": "اشترت سكوتر كهربا.",
+   "use": "موتوسيكل صغير برجلية مسطحة، أو سكوتر رجل للأطفال.",
+   "ex2": "He parks his scooter anywhere.",
+   "ex2_ar": "بيركن السكوتر في أي حتة.",
+   "rel": "moped, vespa"
+  },
+  {
+   "w": "saddle",
+   "ipa": "/ˈsædl/",
+   "pron": "سادِل",
+   "pos": "n.",
+   "ar": "كرسي العجلة / السرج",
+   "ex": "The saddle was too high for me.",
+   "ex_ar": "كرسي العجلة كان عالي عليا.",
+   "use": "الكرسي اللي بتقعد عليه على العجلة أو الحصان.",
+   "ex2": "Adjust the saddle before you ride.",
+   "ex2_ar": "ظبط الكرسي قبل ما تركب.",
+   "rel": "seat, bicycle"
+  },
+  {
+   "w": "pedal",
+   "ipa": "/ˈpedl/",
+   "pron": "بِدال",
+   "pos": "n./v.",
+   "ar": "بدال / يدوّس",
+   "ex": "One pedal was broken.",
+   "ex_ar": "بدال واحد كان مكسور.",
+   "use": "الجزء اللي بتدوس عليه برجلك في العجلة أو العربية.",
+   "ex2": "She pedalled up the hill.",
+   "ex2_ar": "دوّست طالعة المنحدر.",
+   "rel": "cycle, footrest"
+  }
+ ],
+ "grammar": {
+  "title": "it's time + past",
+  "ar": "it's time + ماضي بسيط = خلاص بقى، لازم نعملها دلوقتي: It's time we left. (خلاص بقى، لازم نمشي). It's time the train arrived. (كان المفروض القطر يوصل بقى). الماضي هنا مش عن الماضي، ده عن حاجة متأخرة لازم تتحصل. وممكن it's time to + مصدر للمعنى العادي: It's time to go.",
+  "examples": [
+   [
+    "It's time we left for the station.",
+    "خلاص بقى، لازم نمشي للمحطة."
+   ],
+   [
+    "It's time the bus arrived.",
+    "كان المفروض الأتوبيس يوصل بقى."
+   ],
+   [
+    "It's time to buy a season ticket.",
+    "حان وقت نشتري اشتراك."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The train is delayed again.",
+   "ar": "القطر متأخر تاني."
+  },
+  {
+   "spk": "B",
+   "text": "It's time they fixed this line.",
+   "ar": "كان المفروض يصلحوا الخط ده بقى."
+  },
+  {
+   "spk": "A",
+   "text": "Will we make the meeting?",
+   "ar": "هنلحق الاجتماع؟"
+  },
+  {
+   "spk": "B",
+   "text": "It's time we left; let us take a rickshaw.",
+   "ar": "خلاص بقى لازم نمشي، خدنا توك توك."
+  },
+  {
+   "spk": "A",
+   "text": "Is it far to the office?",
+   "ar": "المكتب بعيد؟"
+  },
+  {
+   "spk": "B",
+   "text": "Ten minutes by shuttle.",
+   "ar": "عشر دقايق بالمكوكي."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "It's time we ___ for the station.",
+   "options": [
+    "left",
+    "leave",
+    "will leave",
+    "are leaving"
+   ],
+   "answer": 0,
+   "why": "it's time + ماضي بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "'It's time the bus arrived' means ___.",
+   "options": [
+    "the bus is late and should be here",
+    "the bus arrived on time",
+    "the bus will arrive soon",
+    "the bus arrived early"
+   ],
+   "answer": 0,
+   "why": "الجملة معناها الحاجة متأخرة."
+  },
+  {
+   "type": "mcq",
+   "q": "A ticket for unlimited travel for a month is a ___.",
+   "options": [
+    "season ticket",
+    "single ticket",
+    "return ticket",
+    "free ticket"
+   ],
+   "answer": 0,
+   "why": "season ticket = اشتراك."
+  },
+  {
+   "type": "mcq",
+   "q": "A bus with two floors is a ___.",
+   "options": [
+    "double-decker",
+    "minibus",
+    "shuttle",
+    "coach"
+   ],
+   "answer": 0,
+   "why": "double-decker = أتوبيس دورين."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bus lane\" mean?",
+   "options": [
+    "متأخر",
+    "حارة الأتوبيسات",
+    "اشتراك مواصلات",
+    "شباك التذاكر"
+   ],
+   "answer": 1,
+   "why": "bus lane = حارة الأتوبيسات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"arrivals\" mean?",
+   "options": [
+    "مكتب المفقودات",
+    "أتوبيس مكوكي",
+    "ميني باص / ميكروباص",
+    "صالة الوصول"
+   ],
+   "answer": 3,
+   "why": "arrivals = صالة الوصول"
+  },
+  {
+   "type": "fill",
+   "q": "The train was full of ___.",
+   "answers": [
+    "commuters"
+   ],
+   "why": "الكلمة المناسبة هنا: commuter (رايح شغل يومي)"
+  },
+  {
+   "type": "fill",
+   "q": "The train is ___ by twenty minutes.",
+   "answers": [
+    "delayed"
+   ],
+   "why": "الكلمة المناسبة هنا: delayed (متأخر)"
+  },
+  {
+   "type": "fill",
+   "q": "Take the umbrella to ___.",
+   "answers": [
+    "lost property"
+   ],
+   "why": "الكلمة المناسبة هنا: lost property (مكتب المفقودات)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ goes up the mountain.",
+   "answers": [
+    "cable car"
+   ],
+   "why": "الكلمة المناسبة هنا: cable car (تلفريك)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "It's",
+    "time",
+    "we",
+    "left",
+    "for",
+    "the",
+    "station."
+   ],
+   "answer": "It's time we left for the station.",
+   "hint": "خلاص بقى، لازم نمشي للمحطة.",
+   "why": "الجملة الصح: It's time we left for the station."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كان المفروض الأتوبيس يوصل بقى.",
+   "answers": [
+    "It's time the bus arrived."
+   ],
+   "why": "الجملة: It's time the bus arrived."
+  },
+  {
+   "type": "order",
+   "words": [
+    "It's",
+    "time",
+    "they",
+    "fixed",
+    "this",
+    "line."
+   ],
+   "answer": "It's time they fixed this line.",
+   "hint": "كان المفروض يصلحوا الخط ده بقى.",
+   "why": "الجملة الصح: It's time they fixed this line."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "المكتب بعيد؟",
+   "answers": [
+    "Is it far to the office?"
+   ],
+   "why": "الجملة: Is it far to the office?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"bus lane\" mean?",
+   "options": [
+    "أتوبيس دورين",
+    "متأخر",
+    "حارة الأتوبيسات",
+    "صالة الوصول"
+   ],
+   "answer": 2,
+   "why": "bus lane = حارة الأتوبيسات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"cancelled\" mean?",
+   "options": [
+    "متلغي",
+    "صالة الوصول",
+    "أتوبيس دورين",
+    "سكوتر / فيسبا"
+   ],
+   "answer": 0,
+   "why": "cancelled = متلغي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"minibus\" mean?",
+   "options": [
+    "ميني باص / ميكروباص",
+    "بدال / يدوّس",
+    "تلفريك",
+    "شباك التذاكر"
+   ],
+   "answer": 0,
+   "why": "minibus = ميني باص / ميكروباص"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"rickshaw\" mean?",
+   "options": [
+    "سكوتر / فيسبا",
+    "متأخر",
+    "مترو",
+    "توك توك / ريكشة"
+   ],
+   "answer": 3,
+   "why": "rickshaw = توك توك / ريكشة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"pedal\" mean?",
+   "options": [
+    "حارة الأتوبيسات",
+    "بدال / يدوّس",
+    "متلغي",
+    "مكتب المفقودات"
+   ],
+   "answer": 1,
+   "why": "pedal = بدال / يدوّس"
+  }
+ ]
+}
