@@ -1,0 +1,562 @@
+{
+ "id": "en-c1-u49-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 49,
+ "unit_title": "Character, reputation and manners",
+ "order": 1,
+ "title": "Fame and reputation",
+ "goal": "Talk about fame, reputation and respect, and use be known as, be known for and be known to.",
+ "explain_ar": "الدرس ده عن الشهرة والسمعة: reputation, renowned, eminent, prominent, distinguished, prestigious, acclaimed, celebrated, infamous, notorious, stature, esteem, esteemed, respectable, disreputable, reputable, household name, make a name for yourself, illustrious, venerable, revere, idolize, look up to, look down on, put on a pedestal, a good name, mudslinging, smear, defame, tarnish. وفي القواعد: be known as و be known for و be known to.",
+ "vocab": [
+  {
+   "w": "reputation",
+   "ipa": "/ˌrepjuˈteɪʃn/",
+   "pron": "ريبيوتيشن",
+   "pos": "n.",
+   "ar": "سمعة",
+   "ex": "His reputation grew fast.",
+   "ex_ar": "سمعته كبرت بسرعة.",
+   "use": "رأي الناس فيك.",
+   "ex2": "She has a good reputation.",
+   "ex2_ar": "عندها سمعة كويسة.",
+   "rel": "name, standing"
+  },
+  {
+   "w": "renowned",
+   "ipa": "/rɪˈnaʊnd/",
+   "pron": "ريناوند",
+   "pos": "adj.",
+   "ar": "مشهور ذائع الصيت",
+   "ex": "She is a renowned surgeon.",
+   "ex_ar": "هي جراحة مشهورة.",
+   "use": "مشهور بسبب التميز.",
+   "ex2": "The city is renowned for food.",
+   "ex2_ar": "المدينة مشهورة بالأكل.",
+   "rel": "famous, celebrated",
+   "ant": "unknown"
+  },
+  {
+   "w": "eminent",
+   "ipa": "/ˈemɪnənt/",
+   "pron": "إيمينِنت",
+   "pos": "adj.",
+   "ar": "بارز مرموق",
+   "ex": "An eminent professor visited.",
+   "ex_ar": "أستاذ بارز زارنا.",
+   "use": "مشهور ومحترم في مجاله.",
+   "ex2": "Eminent scholars attended.",
+   "ex2_ar": "علماء بارزين حضروا.",
+   "rel": "distinguished, prominent",
+   "ant": "obscure"
+  },
+  {
+   "w": "prominent",
+   "ipa": "/ˈprɒmɪnənt/",
+   "pron": "برومينِنت",
+   "pos": "adj.",
+   "ar": "بارز مهم",
+   "ex": "He is a prominent figure.",
+   "ex_ar": "هو شخصية بارزة.",
+   "use": "مهم وملحوظ.",
+   "ex2": "She played a prominent role.",
+   "ex2_ar": "لعبت دور بارز.",
+   "rel": "eminent, leading",
+   "ant": "insignificant"
+  },
+  {
+   "w": "distinguished",
+   "ipa": "/dɪˈstɪŋɡwɪʃt/",
+   "pron": "ديستينجويشت",
+   "pos": "adj.",
+   "ar": "متميز مرموق",
+   "ex": "A distinguished guest arrived.",
+   "ex_ar": "ضيف مرموق وصل.",
+   "use": "محترم بسبب إنجازاته.",
+   "ex2": "He had a distinguished career.",
+   "ex2_ar": "كان عنده مشوار متميز.",
+   "rel": "eminent, eminent",
+   "ant": "ordinary"
+  },
+  {
+   "w": "prestigious",
+   "ipa": "/preˈstɪdʒəs/",
+   "pron": "بريستيجَس",
+   "pos": "adj.",
+   "ar": "مرموق عريق",
+   "ex": "She won a prestigious award.",
+   "ex_ar": "كسبت جايزة مرموقة.",
+   "use": "ليه مكانة عالية.",
+   "ex2": "It is a prestigious university.",
+   "ex2_ar": "دي جامعة مرموقة.",
+   "rel": "respected, esteemed"
+  },
+  {
+   "w": "acclaimed",
+   "ipa": "/əˈkleɪmd/",
+   "pron": "أكلايمد",
+   "pos": "adj.",
+   "ar": "مشهود له",
+   "ex": "The film was acclaimed.",
+   "ex_ar": "الفيلم اتشهد له.",
+   "use": "الناس والنقاد مدحوه بقوة.",
+   "ex2": "An acclaimed author spoke.",
+   "ex2_ar": "كاتب مشهود له اتكلم.",
+   "rel": "celebrated, praised"
+  },
+  {
+   "w": "celebrated",
+   "ipa": "/ˈselɪbreɪtɪd/",
+   "pron": "سيليبريتد",
+   "pos": "adj.",
+   "ar": "شهير محتفى به",
+   "ex": "He is a celebrated chef.",
+   "ex_ar": "هو شيف شهير.",
+   "use": "مشهور ومحبوب.",
+   "ex2": "A celebrated singer performed.",
+   "ex2_ar": "مطرب شهير غنى.",
+   "rel": "famous, acclaimed",
+   "ant": "unknown"
+  },
+  {
+   "w": "infamous",
+   "ipa": "/ˈɪnfəməs/",
+   "pron": "إينفَمَس",
+   "pos": "adj.",
+   "ar": "سيئ السمعة",
+   "ex": "He is infamous for lying.",
+   "ex_ar": "هو سيئ السمعة بسبب الكدب.",
+   "use": "مشهور بسبب حاجة وحشة.",
+   "ex2": "The infamous storm destroyed homes.",
+   "ex2_ar": "العاصفة سيئة السمعة دمرت بيوت.",
+   "rel": "notorious, disreputable",
+   "ant": "renowned"
+  },
+  {
+   "w": "notorious",
+   "ipa": "/nəʊˈtɔːriəs/",
+   "pron": "نوتورياس",
+   "pos": "adj.",
+   "ar": "مشهور بالسوء",
+   "ex": "The area is notorious for theft.",
+   "ex_ar": "المنطقة مشهورة بالسرقة.",
+   "use": "سمعته وحشة.",
+   "ex2": "He is a notorious liar.",
+   "ex2_ar": "هو كداب مشهور.",
+   "rel": "infamous, disreputable",
+   "ant": "respectable"
+  },
+  {
+   "w": "stature",
+   "ipa": "/ˈstætʃə/",
+   "pron": "ستاتشر",
+   "pos": "n.",
+   "ar": "مكانة قامة",
+   "ex": "She grew in stature.",
+   "ex_ar": "مكانتها كبرت.",
+   "use": "مكانة مهمة؛ وكمان طول الجسم.",
+   "ex2": "He is a man of stature.",
+   "ex2_ar": "هو رجل مكانة.",
+   "rel": "standing, status"
+  },
+  {
+   "w": "esteem",
+   "ipa": "/ɪˈstiːm/",
+   "pron": "إيستيم",
+   "pos": "n.",
+   "ar": "تقدير احترام",
+   "ex": "I hold him in high esteem.",
+   "ex_ar": "بقدره واحترمه جدا.",
+   "use": "احترام وتقدير عميق.",
+   "ex2": "Her esteem rose after the win.",
+   "ex2_ar": "تقديرها زاد بعد الفوز.",
+   "rel": "respect, regard",
+   "ant": "contempt"
+  },
+  {
+   "w": "esteemed",
+   "ipa": "/ɪˈstiːmd/",
+   "pron": "إيستيمد",
+   "pos": "adj.",
+   "ar": "محترم مقدر",
+   "ex": "Our esteemed guests, welcome.",
+   "ex_ar": "ضيوفنا المحترمين، أهلا بيكم.",
+   "use": "محترم (كلمة رسمية في المخاطبة).",
+   "ex2": "He is an esteemed colleague.",
+   "ex2_ar": "هو زميل محترم.",
+   "rel": "respected, honoured"
+  },
+  {
+   "w": "respectable",
+   "ipa": "/rɪˈspektəbl/",
+   "pron": "ريسبيكتَبَل",
+   "pos": "adj.",
+   "ar": "محترم معقول",
+   "ex": "He comes from a respectable family.",
+   "ex_ar": "هو من عيلة محترمة.",
+   "use": "محترم؛ وكمية معقولة.",
+   "ex2": "She earned a respectable score.",
+   "ex2_ar": "جابت نتيجة معقولة.",
+   "rel": "decent, reputable",
+   "ant": "disreputable"
+  },
+  {
+   "w": "disreputable",
+   "ipa": "/dɪsˈrepjətəbl/",
+   "pron": "ديسريبيوتَبَل",
+   "pos": "adj.",
+   "ar": "مشبوه سيئ السمعة",
+   "ex": "Avoid disreputable dealers.",
+   "ex_ar": "بعد عن التجار المشبوهين.",
+   "use": "سمعته وحشة ومش موثوق.",
+   "ex2": "It is a disreputable bar.",
+   "ex2_ar": "ده مكان مشبوه.",
+   "rel": "dodgy, shady",
+   "ant": "respectable"
+  },
+  {
+   "w": "reputable",
+   "ipa": "/ˈrepjətəbl/",
+   "pron": "ريبيوتَبَل",
+   "pos": "adj.",
+   "ar": "موثوق ذو سمعة",
+   "ex": "Buy from reputable sellers.",
+   "ex_ar": "اشتري من بائعين موثوقين.",
+   "use": "سمعته كويسة.",
+   "ex2": "A reputable company guarantees work.",
+   "ex2_ar": "الشركة الموثوقة بتضمن الشغل.",
+   "rel": "trustworthy, respected",
+   "ant": "disreputable"
+  },
+  {
+   "w": "household name",
+   "ipa": "/ˈhaʊshəʊld neɪm/",
+   "pron": "هاوسهولد نيم",
+   "pos": "phr.",
+   "ar": "اسم معروف للكل",
+   "ex": "She became a household name.",
+   "ex_ar": "بقت اسم معروف للكل.",
+   "use": "مشهور لدرجة إن كل بيت يعرفه.",
+   "ex2": "The brand is a household name.",
+   "ex2_ar": "العلامة دي اسم معروف للكل.",
+   "rel": "very famous"
+  },
+  {
+   "w": "make a name for yourself",
+   "ipa": "/meɪk ə neɪm fə jɔːˈself/",
+   "pron": "ميك أ نيم فور يورسيلف",
+   "pos": "phr.",
+   "ar": "يعمل اسم وسمعة",
+   "ex": "You can make a name for yourself.",
+   "ex_ar": "تقدر تعمل اسم وسمعة لنفسك.",
+   "use": "تبقى مشهور بشغلك.",
+   "ex2": "She made a name for herself in law.",
+   "ex2_ar": "عملت اسم في القانون.",
+   "rel": "become renowned"
+  },
+  {
+   "w": "illustrious",
+   "ipa": "/ɪˈlʌstriəs/",
+   "pron": "إيلاسترياس",
+   "pos": "adj.",
+   "ar": "لامع مجيد",
+   "ex": "He had an illustrious career.",
+   "ex_ar": "كان عنده مشوار لامع.",
+   "use": "مشهور بإنجازات عظيمة (رسمي).",
+   "ex2": "The club has an illustrious past.",
+   "ex2_ar": "النادي ليه ماضي مجيد.",
+   "rel": "distinguished, glorious"
+  },
+  {
+   "w": "venerable",
+   "ipa": "/ˈvenərəbl/",
+   "pron": "ڤينَرَبَل",
+   "pos": "adj.",
+   "ar": "جليل محترم",
+   "ex": "The venerable professor retired.",
+   "ex_ar": "الأستاذ الجليل اتقاعد.",
+   "use": "محترم بسبب السن والخبرة.",
+   "ex2": "It is a venerable institution.",
+   "ex2_ar": "دي مؤسسة جليلة.",
+   "rel": "respected, revered"
+  }
+ ],
+ "grammar": {
+  "title": "be known as / be known for / be known to",
+  "ar": "be known for + سبب الشهرة: Egypt is known for its history (مصر معروفة بتاريخها). be known as + الاسم أو الصفة: He is known as a fair judge (معروف إنه قاضي عادل). be known to + شخص أو فعل: His work is known to experts (شغله معروف عند الخبراء).",
+  "examples": [
+   [
+    "Egypt is known for its history.",
+    "مصر معروفة بتاريخها."
+   ],
+   [
+    "He is known as a fair judge.",
+    "معروف إنه قاضي عادل."
+   ],
+   [
+    "His work is known to experts.",
+    "شغله معروف عند الخبراء."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What is this city known for?",
+   "ar": "المدينة دي معروفة بإيه؟"
+  },
+  {
+   "spk": "B",
+   "text": "It is known for its food.",
+   "ar": "معروفة بأكلها."
+  },
+  {
+   "spk": "A",
+   "text": "The chef is a household name.",
+   "ar": "الشيف ده اسم معروف للكل."
+  },
+  {
+   "spk": "B",
+   "text": "He is known as a fair boss too.",
+   "ar": "وهو معروف كمان إنه مدير عادل."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "Egypt is known ___ its pyramids.",
+   "options": [
+    "for",
+    "as",
+    "to",
+    "by"
+   ],
+   "answer": 0,
+   "why": "be known for + السبب."
+  },
+  {
+   "type": "mcq",
+   "q": "He is known ___ a fair judge.",
+   "options": [
+    "as",
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": 0,
+   "why": "be known as + الصفة."
+  },
+  {
+   "type": "mcq",
+   "q": "His work is known ___ experts everywhere.",
+   "options": [
+    "to",
+    "for",
+    "as",
+    "at"
+   ],
+   "answer": 0,
+   "why": "be known to + الناس."
+  },
+  {
+   "type": "mcq",
+   "q": "Someone famous for something bad is ___.",
+   "options": [
+    "notorious",
+    "renowned",
+    "esteemed",
+    "illustrious"
+   ],
+   "answer": 0,
+   "why": "notorious = مشهور بالسوء."
+  },
+  {
+   "type": "mcq",
+   "q": "To damage a reputation is to ___ it.",
+   "options": [
+    "tarnish",
+    "revere",
+    "esteem",
+    "streamline"
+   ],
+   "answer": 0,
+   "why": "tarnish = يلطخ السمعة."
+  },
+  {
+   "type": "mcq",
+   "q": "To respect and want to be like someone is to look ___ to them.",
+   "options": [
+    "up",
+    "down",
+    "over",
+    "after"
+   ],
+   "answer": 0,
+   "why": "look up to = يقتدي بـ."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"eminent\" mean?",
+   "options": [
+    "مرموق عريق",
+    "بارز مرموق",
+    "متميز مرموق",
+    "بارز مهم"
+   ],
+   "answer": 1,
+   "why": "eminent = بارز مرموق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"notorious\" mean?",
+   "options": [
+    "مكانة قامة",
+    "تقدير احترام",
+    "محترم مقدر",
+    "مشهور بالسوء"
+   ],
+   "answer": 3,
+   "why": "notorious = مشهور بالسوء"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ grew fast.",
+   "answers": [
+    "reputation"
+   ],
+   "why": "الكلمة المناسبة هنا: reputation (سمعة)"
+  },
+  {
+   "type": "fill",
+   "q": "The area is ___ for theft.",
+   "answers": [
+    "notorious"
+   ],
+   "why": "الكلمة المناسبة هنا: notorious (مشهور بالسوء)"
+  },
+  {
+   "type": "fill",
+   "q": "He had an ___ career.",
+   "answers": [
+    "illustrious"
+   ],
+   "why": "الكلمة المناسبة هنا: illustrious (لامع مجيد)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ professor retired.",
+   "answers": [
+    "venerable"
+   ],
+   "why": "الكلمة المناسبة هنا: venerable (جليل محترم)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "its",
+    "known",
+    "is",
+    "Egypt",
+    "history.",
+    "for"
+   ],
+   "answer": "Egypt is known for its history.",
+   "hint": "مصر معروفة بتاريخها.",
+   "why": "الجملة الصح: Egypt is known for its history."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "معروف إنه قاضي عادل.",
+   "answers": [
+    "He is known as a fair judge."
+   ],
+   "why": "الجملة: He is known as a fair judge."
+  },
+  {
+   "type": "order",
+   "words": [
+    "known",
+    "What",
+    "is",
+    "for?",
+    "this",
+    "city"
+   ],
+   "answer": "What is this city known for?",
+   "hint": "المدينة دي معروفة بإيه؟",
+   "why": "الجملة الصح: What is this city known for?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "معروفة بأكلها.",
+   "answers": [
+    "It is known for its food."
+   ],
+   "why": "الجملة: It is known for its food."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"renowned\" mean?",
+   "options": [
+    "محترم مقدر",
+    "سيئ السمعة",
+    "متميز مرموق",
+    "مشهور ذائع الصيت"
+   ],
+   "answer": 3,
+   "why": "renowned = مشهور ذائع الصيت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"prestigious\" mean?",
+   "options": [
+    "اسم معروف للكل",
+    "محترم مقدر",
+    "سيئ السمعة",
+    "مرموق عريق"
+   ],
+   "answer": 3,
+   "why": "prestigious = مرموق عريق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"stature\" mean?",
+   "options": [
+    "مشهور ذائع الصيت",
+    "يعمل اسم وسمعة",
+    "مكانة قامة",
+    "محترم معقول"
+   ],
+   "answer": 2,
+   "why": "stature = مكانة قامة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"household name\" mean?",
+   "options": [
+    "اسم معروف للكل",
+    "بارز مهم",
+    "شهير محتفى به",
+    "جليل محترم"
+   ],
+   "answer": 0,
+   "why": "household name = اسم معروف للكل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"illustrious\" mean?",
+   "options": [
+    "مشهور ذائع الصيت",
+    "مشهور بالسوء",
+    "لامع مجيد",
+    "مرموق عريق"
+   ],
+   "answer": 2,
+   "why": "illustrious = لامع مجيد"
+  }
+ ]
+}
