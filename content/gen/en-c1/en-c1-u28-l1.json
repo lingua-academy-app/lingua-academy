@@ -1,0 +1,542 @@
+{
+ "id": "en-c1-u28-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 28,
+ "unit_title": "Home, furniture and housework",
+ "order": 1,
+ "title": "The house and its parts: the more ... the more",
+ "goal": "Describe houses and rooms, and use the more ... the more.",
+ "explain_ar": "الدرس ده عن البيت وأجزاؤه: estate agent, semi-detached, detached, terraced, landing, hedge, shed, driveway, utility room, loft, conservatory, study, spare room, en suite, downstairs, upstairs, banister, windowsill, shutters, double glazing. وفي القواعد: the more ... the more.",
+ "vocab": [
+  {
+   "w": "estate agent",
+   "ipa": "/ɪˈsteɪt ˌeɪdʒənt/",
+   "pron": "إستايت إيجَنت",
+   "pos": "n.",
+   "ar": "سمسار عقارات",
+   "ex": "The estate agent showed us three flats.",
+   "ex_ar": "السمسار ورّانا تلات شقق.",
+   "use": "الشخص اللي شغلته بيع وإيجار البيوت (بريطاني) = realtor (أمريكي).",
+   "ex2": "We called the estate agent about the house.",
+   "ex2_ar": "كلمنا السمسار عن البيت.",
+   "rel": "realtor, agency"
+  },
+  {
+   "w": "semi-detached",
+   "ipa": "/ˌsemi dɪˈtætʃt/",
+   "pron": "سيمي ديتاتشت",
+   "pos": "adj.",
+   "ar": "بيت ملزوق في بيت تاني",
+   "ex": "They live in a semi-detached house.",
+   "ex_ar": "ساكنين في بيت ملزوق في جارهم.",
+   "use": "بيت مبني ملزوق في بيت واحد تاني من ناحية واحدة (بريطاني).",
+   "ex2": "A semi-detached has one shared wall.",
+   "ex2_ar": "البيت السيمي ليه حيطة واحدة مشتركة.",
+   "rel": "detached (عكس), terraced"
+  },
+  {
+   "w": "detached",
+   "ipa": "/dɪˈtætʃt/",
+   "pron": "ديتاتشت",
+   "pos": "adj.",
+   "ar": "بيت منفصل",
+   "ex": "A detached house has no shared walls.",
+   "ex_ar": "البيت المنفصل مالوش حيطان مشتركة.",
+   "use": "بيت واقف لوحده من غير ما يلزق في جيران.",
+   "ex2": "They bought a detached house with a garden.",
+   "ex2_ar": "اشتروا بيت منفصل بجنان.",
+   "rel": "semi-detached (عكس), separate"
+  },
+  {
+   "w": "terraced",
+   "ipa": "/ˈterəst/",
+   "pron": "تيراست",
+   "pos": "adj.",
+   "ar": "بيت في صف متلزق",
+   "ex": "Terraced houses line the whole street.",
+   "ex_ar": "بيوت متلزقة في صف على طول الشارع.",
+   "use": "بيت في صف بيوت كلها ملزقة في بعض من الجنبين (بريطاني).",
+   "ex2": "She grew up in a terraced street.",
+   "ex2_ar": "كبرت في شارع بيوت متلزقة.",
+   "rel": "row house, semi-detached"
+  },
+  {
+   "w": "landing",
+   "ipa": "/ˈlændɪŋ/",
+   "pron": "لاندينج",
+   "pos": "n.",
+   "ar": "طرقة السلم",
+   "ex": "The bathroom is on the landing.",
+   "ex_ar": "الحمام على طرقة السلم.",
+   "use": "المساحة المسطحة فوق السلم بين الأدوار.",
+   "ex2": "She waited on the landing.",
+   "ex2_ar": "استنت في طرقة السلم.",
+   "rel": "hallway, stairs"
+  },
+  {
+   "w": "hedge",
+   "ipa": "/hedʒ/",
+   "pron": "هيدج",
+   "pos": "n.",
+   "ar": "سور نباتات",
+   "ex": "They trimmed the front hedge.",
+   "ex_ar": "قلّموا سور النباتات الأمامي.",
+   "use": "سور من شجيرات مزروعة في صف حوالين الجنينة.",
+   "ex2": "The hedge separates the two gardens.",
+   "ex2_ar": "السور النباتي بيفصل الجنينتين.",
+   "rel": "bush, fence"
+  },
+  {
+   "w": "shed",
+   "ipa": "/ʃed/",
+   "pron": "شيد",
+   "pos": "n.",
+   "ar": "خشيبة / مخزن جنينة",
+   "ex": "The tools are in the garden shed.",
+   "ex_ar": "العدّة في خشيبة الجنينة.",
+   "use": "مبنى صغير خشب في الجنينة للعدة والكراكيب.",
+   "ex2": "He keeps his bike in the shed.",
+   "ex2_ar": "بيسيب العجلة في الخشيبة.",
+   "rel": "hut, store"
+  },
+  {
+   "w": "driveway",
+   "ipa": "/ˈdraɪvweɪ/",
+   "pron": "درايفواي",
+   "pos": "n.",
+   "ar": "ممر العربية للبيت",
+   "ex": "Two cars were parked on the driveway.",
+   "ex_ar": "عربيتين مركونين في ممر البيت.",
+   "use": "الطريق الخاص اللي بيوصل من الشارع لجراج البيت.",
+   "ex2": "The driveway needs new paving.",
+   "ex2_ar": "الممر محتاج بلاط جديد.",
+   "rel": "drive, garage"
+  },
+  {
+   "w": "utility room",
+   "ipa": "/juːˈtɪləti ruːm/",
+   "pron": "يوتيليتي روم",
+   "pos": "n.",
+   "ar": "أوضة الغسيل والخدمات",
+   "ex": "The washing machine is in the utility room.",
+   "ex_ar": "الغسالة في أوضة الغسيل.",
+   "use": "أوضة صغيرة للغسالة والعدة والحاجات العملية في البيت.",
+   "ex2": "She keeps the cleaning things in the utility room.",
+   "ex2_ar": "بتحافظ على أدوات النضافة في أوضة الخدمات.",
+   "rel": "laundry room, storage"
+  },
+  {
+   "w": "loft",
+   "ipa": "/lɒft/",
+   "pron": "لوفت",
+   "pos": "n.",
+   "ar": "سندرة / علية",
+   "ex": "Old furniture is stored in the loft.",
+   "ex_ar": "الأثاث القديم متخزن في السندرة.",
+   "use": "المساحة تحت السطح مباشرة للتخزين أو أوضة زيادة (بريطاني).",
+   "ex2": "They converted the loft into a bedroom.",
+   "ex2_ar": "حوّلوا السندرة لأوضة نوم.",
+   "rel": "attic, roof space"
+  },
+  {
+   "w": "conservatory",
+   "ipa": "/kənˈsɜːvətri/",
+   "pron": "كونسيرڤَتري",
+   "pos": "n.",
+   "ar": "أوضة زجاج ملحقة",
+   "ex": "We had tea in the conservatory.",
+   "ex_ar": "شربنا شاي في الأوضة الزجاج.",
+   "use": "أوضة حيطانها وسقفها زجاج ملزوقة في البيت للقعود والزرع (بريطاني).",
+   "ex2": "The conservatory is warm in winter.",
+   "ex2_ar": "الأوضة الزجاج دافية في الشتا.",
+   "rel": "sunroom, glasshouse"
+  },
+  {
+   "w": "study",
+   "ipa": "/ˈstʌdi/",
+   "pron": "ستادي",
+   "pos": "n.",
+   "ar": "أوضة مكتب / مذاكرة",
+   "ex": "He works in his study all day.",
+   "ex_ar": "بيشتغل في أوضة مكتبه طول اليوم.",
+   "use": "أوضة مخصوصة للشغل والمذاكرة فيها مكتب وكتب.",
+   "ex2": "The study is full of books.",
+   "ex2_ar": "أوضة المكتب مليانة كتب.",
+   "rel": "office, library"
+  },
+  {
+   "w": "spare room",
+   "ipa": "/ˈspeə ruːm/",
+   "pron": "سبير روم",
+   "pos": "n.",
+   "ar": "أوضة الضيوف / أوضة فاضية",
+   "ex": "You can sleep in the spare room.",
+   "ex_ar": "ممكن تنام في أوضة الضيوف.",
+   "use": "أوضة زيادة مش مستخدمة، بتتجهز للضيوف.",
+   "ex2": "They turned the spare room into an office.",
+   "ex2_ar": "حوّلوا الأوضة الفاضية لمكتب.",
+   "rel": "guest room, extra room"
+  },
+  {
+   "w": "en suite",
+   "ipa": "/ˌɒn ˈswiːt/",
+   "pron": "أون سويت",
+   "pos": "adj./n.",
+   "ar": "حمام داخلي",
+   "ex": "The bedroom has an en suite bathroom.",
+   "ex_ar": "الأوضة ليها حمام داخلي.",
+   "use": "حمام داخل أوضة النوم على طول (كلمة فرنسية).",
+   "ex2": "All rooms are en suite in this hotel.",
+   "ex2_ar": "كل الأوض في الفندق ده بحمام داخلي.",
+   "rel": "private bathroom, attached"
+  },
+  {
+   "w": "downstairs",
+   "ipa": "/ˌdaʊnˈsteəz/",
+   "pron": "داونستيرز",
+   "pos": "adv./adj./n.",
+   "ar": "الدور اللي تحت",
+   "ex": "The kitchen is downstairs.",
+   "ex_ar": "المطبخ في الدور اللي تحت.",
+   "use": "تحت في البيت؛ عكس upstairs.",
+   "ex2": "Come downstairs for dinner.",
+   "ex2_ar": "انزل تحت للعشا.",
+   "rel": "upstairs (عكس), ground floor"
+  },
+  {
+   "w": "upstairs",
+   "ipa": "/ˌʌpˈsteəz/",
+   "pron": "أبستيرز",
+   "pos": "adv./adj./n.",
+   "ar": "الدور اللي فوق",
+   "ex": "The bedrooms are upstairs.",
+   "ex_ar": "أوض النوم في الدور اللي فوق.",
+   "use": "فوق في البيت؛ عكس downstairs.",
+   "ex2": "She ran upstairs to her room.",
+   "ex2_ar": "جرت فوق لأوضتها.",
+   "rel": "downstairs (عكس), first floor"
+  },
+  {
+   "w": "banister",
+   "ipa": "/ˈbænɪstə/",
+   "pron": "بانِستَر",
+   "pos": "n.",
+   "ar": "درابزين السلم",
+   "ex": "Hold the banister on the stairs.",
+   "ex_ar": "امسك الدرابزين وانت على السلم.",
+   "use": "السور اللي على جنب السلم بتمسك فيه.",
+   "ex2": "The child slid down the banister.",
+   "ex2_ar": "الطفل اتزحلق على الدرابزين.",
+   "rel": "handrail, railing"
+  },
+  {
+   "w": "windowsill",
+   "ipa": "/ˈwɪndəʊsɪl/",
+   "pron": "ويندووسِل",
+   "pos": "n.",
+   "ar": "عتبة الشباك",
+   "ex": "Plants sat on the windowsill.",
+   "ex_ar": "الزرع قاعد على عتبة الشباك.",
+   "use": "الحرف المسطح تحت الشباك من جوه.",
+   "ex2": "She left the keys on the windowsill.",
+   "ex2_ar": "سابت المفاتيح على عتبة الشباك.",
+   "rel": "sill, window ledge"
+  },
+  {
+   "w": "shutters",
+   "ipa": "/ˈʃʌtəz/",
+   "pron": "شاتَرز",
+   "pos": "n.",
+   "ar": "شيش الشباك / ضلف",
+   "ex": "Close the shutters before the storm.",
+   "ex_ar": "اقفل الشيش قبل العاصفة.",
+   "use": "ضلف خشب أو معدن بتتقفل على الشباك من بره.",
+   "ex2": "The shutters kept the house cool.",
+   "ex2_ar": "الشيش خلّى البيت بارد.",
+   "rel": "blinds, window covers"
+  },
+  {
+   "w": "double glazing",
+   "ipa": "/ˌdʌbl ˈɡleɪzɪŋ/",
+   "pron": "دَبِل جلايزينج",
+   "pos": "n.",
+   "ar": "زجاج مزدوج",
+   "ex": "Double glazing keeps the heat in.",
+   "ex_ar": "الزجاج المزدوج بيحافظ على الدفا.",
+   "use": "شباك بطبقتين زجاج بينهم فراغ للعزل الحراري والصوتي.",
+   "ex2": "They installed double glazing.",
+   "ex2_ar": "ركّبوا زجاج مزدوج.",
+   "rel": "insulated glass, windows"
+  }
+ ],
+ "grammar": {
+  "title": "the more ... the more",
+  "ar": "the + مقارنة ... the + مقارنة = كل ما زاد... زاد: The more rooms a house has, the higher the price. (كل ما البيت زادت أوضه، السعر بيعلى). The bigger the garden, the happier the kids. ممكن تحذف الفعل في التانية لو واضح: The more space, the better.",
+  "examples": [
+   [
+    "The more rooms a house has, the higher the price.",
+    "كل ما زادت أوض البيت، سعره بيعلى."
+   ],
+   [
+    "The bigger the garden, the happier the kids.",
+    "كل ما كبرت الجنينة، الأولاد بيبسطوا أكتر."
+   ],
+   [
+    "The more space, the better.",
+    "كل ما المساحة تزيد، أحسن."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What kind of house do you want?",
+   "ar": "عايز بيت إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Detached, with a big garden.",
+   "ar": "منفصل وبجنينة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "And the price?",
+   "ar": "والسعر؟"
+  },
+  {
+   "spk": "B",
+   "text": "The more rooms a house has, the higher the price.",
+   "ar": "كل ما زادت أوض البيت، سعره بيعلى."
+  },
+  {
+   "spk": "A",
+   "text": "Do you need a spare room?",
+   "ar": "محتاج أوضة ضيوف؟"
+  },
+  {
+   "spk": "B",
+   "text": "The more space, the better.",
+   "ar": "كل ما المساحة تزيد، أحسن."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ more rooms a house has, ___ higher the price.",
+   "options": [
+    "The ... the",
+    "More ... more",
+    "A ... a",
+    "As ... as"
+   ],
+   "answer": 0,
+   "why": "the + مقارنة ... the + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "'The more space, the better' means ___.",
+   "options": [
+    "more space is always better",
+    "space is better now",
+    "the space is the best",
+    "more space than before"
+   ],
+   "answer": 0,
+   "why": "كل ما زادت المساحة كان أحسن."
+  },
+  {
+   "type": "mcq",
+   "q": "A house standing alone with no shared walls is ___.",
+   "options": [
+    "detached",
+    "terraced",
+    "semi-detached",
+    "en suite"
+   ],
+   "answer": 0,
+   "why": "detached = منفصل."
+  },
+  {
+   "type": "mcq",
+   "q": "A glass room attached to a house is a ___.",
+   "options": [
+    "conservatory",
+    "utility room",
+    "loft",
+    "study"
+   ],
+   "answer": 0,
+   "why": "conservatory = أوضة زجاج."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"detached\" mean?",
+   "options": [
+    "سور نباتات",
+    "بيت منفصل",
+    "طرقة السلم",
+    "بيت في صف متلزق"
+   ],
+   "answer": 1,
+   "why": "detached = بيت منفصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"loft\" mean?",
+   "options": [
+    "أوضة زجاج ملحقة",
+    "أوضة مكتب / مذاكرة",
+    "أوضة الضيوف / أوضة فاضية",
+    "سندرة / علية"
+   ],
+   "answer": 3,
+   "why": "loft = سندرة / علية"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ showed us three flats.",
+   "answers": [
+    "estate agent"
+   ],
+   "why": "الكلمة المناسبة هنا: estate agent (سمسار عقارات)"
+  },
+  {
+   "type": "fill",
+   "q": "They trimmed the front ___.",
+   "answers": [
+    "hedge"
+   ],
+   "why": "الكلمة المناسبة هنا: hedge (سور نباتات)"
+  },
+  {
+   "type": "fill",
+   "q": "We had tea in the ___.",
+   "answers": [
+    "conservatory"
+   ],
+   "why": "الكلمة المناسبة هنا: conservatory (أوضة زجاج ملحقة)"
+  },
+  {
+   "type": "fill",
+   "q": "The bedrooms are ___.",
+   "answers": [
+    "upstairs"
+   ],
+   "why": "الكلمة المناسبة هنا: upstairs (الدور اللي فوق)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "The",
+    "more",
+    "rooms",
+    "a",
+    "house",
+    "has,",
+    "the",
+    "higher",
+    "the",
+    "price."
+   ],
+   "answer": "The more rooms a house has, the higher the price.",
+   "hint": "كل ما زادت أوض البيت، سعره بيعلى.",
+   "why": "الجملة الصح: The more rooms a house has, the higher the price."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "كل ما كبرت الجنينة، الأولاد بيبسطوا أكتر.",
+   "answers": [
+    "The bigger the garden, the happier the kids."
+   ],
+   "why": "الجملة: The bigger the garden, the happier the kids."
+  },
+  {
+   "type": "order",
+   "words": [
+    "What",
+    "kind",
+    "of",
+    "house",
+    "do",
+    "you",
+    "want?"
+   ],
+   "answer": "What kind of house do you want?",
+   "hint": "عايز بيت إزاي؟",
+   "why": "الجملة الصح: What kind of house do you want?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "محتاج أوضة ضيوف؟",
+   "answers": [
+    "Do you need a spare room?"
+   ],
+   "why": "الجملة: Do you need a spare room?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"detached\" mean?",
+   "options": [
+    "حمام داخلي",
+    "سور نباتات",
+    "بيت منفصل",
+    "سندرة / علية"
+   ],
+   "answer": 2,
+   "why": "detached = بيت منفصل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"shed\" mean?",
+   "options": [
+    "خشيبة / مخزن جنينة",
+    "سندرة / علية",
+    "حمام داخلي",
+    "عتبة الشباك"
+   ],
+   "answer": 0,
+   "why": "shed = خشيبة / مخزن جنينة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"spare room\" mean?",
+   "options": [
+    "أوضة الضيوف / أوضة فاضية",
+    "زجاج مزدوج",
+    "الدور اللي فوق",
+    "بيت في صف متلزق"
+   ],
+   "answer": 0,
+   "why": "spare room = أوضة الضيوف / أوضة فاضية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"downstairs\" mean?",
+   "options": [
+    "عتبة الشباك",
+    "سور نباتات",
+    "بيت ملزوق في بيت تاني",
+    "الدور اللي تحت"
+   ],
+   "answer": 3,
+   "why": "downstairs = الدور اللي تحت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"double glazing\" mean?",
+   "options": [
+    "بيت منفصل",
+    "زجاج مزدوج",
+    "خشيبة / مخزن جنينة",
+    "أوضة زجاج ملحقة"
+   ],
+   "answer": 1,
+   "why": "double glazing = زجاج مزدوج"
+  }
+ ]
+}

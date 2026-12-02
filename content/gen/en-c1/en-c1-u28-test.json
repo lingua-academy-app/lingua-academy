@@ -1,0 +1,443 @@
+{
+ "id": "en-c1-u28-test",
+ "lang": "en",
+ "level": "C1",
+ "unit": 28,
+ "unit_title": "Home, furniture and housework",
+ "order": 4,
+ "title": "Unit 25 review test: Home, furniture and housework",
+ "goal": "Check the unit: vocabulary, grammar and a real conversation.",
+ "explain_ar": "اختبار الوحدة 28: كلمات البيت والأثاث وشغل البيت، وقواعد الوحدة (the more ... the more و even if/even though و as if). لازم تنجح عشان تكمل.",
+ "vocab": [
+  {
+   "w": "spare room",
+   "ipa": "/ˈspeə ruːm/",
+   "pron": "سبير روم",
+   "pos": "n.",
+   "ar": "أوضة الضيوف / أوضة فاضية",
+   "ex": "You can sleep in the spare room.",
+   "ex_ar": "ممكن تنام في أوضة الضيوف.",
+   "use": "أوضة زيادة مش مستخدمة، بتتجهز للضيوف.",
+   "ex2": "They turned the spare room into an office.",
+   "ex2_ar": "حوّلوا الأوضة الفاضية لمكتب.",
+   "rel": "guest room, extra room"
+  },
+  {
+   "w": "landing",
+   "ipa": "/ˈlændɪŋ/",
+   "pron": "لاندينج",
+   "pos": "n.",
+   "ar": "طرقة السلم",
+   "ex": "The bathroom is on the landing.",
+   "ex_ar": "الحمام على طرقة السلم.",
+   "use": "المساحة المسطحة فوق السلم بين الأدوار.",
+   "ex2": "She waited on the landing.",
+   "ex2_ar": "استنت في طرقة السلم.",
+   "rel": "hallway, stairs"
+  },
+  {
+   "w": "bleach",
+   "ipa": "/bliːtʃ/",
+   "pron": "بليتش",
+   "pos": "n./v.",
+   "ar": "كلور / مبيّض",
+   "ex": "Bleach removes tough stains.",
+   "ex_ar": "الكلور بيشيل البقع الصعبة.",
+   "use": "سائل تنضيف وتبييض قوي.",
+   "ex2": "Never mix bleach with other cleaners.",
+   "ex2_ar": "متخلطش الكلور مع منضفات تانية أبداً.",
+   "rel": "whitener, disinfectant"
+  },
+  {
+   "w": "bookcase",
+   "ipa": "/ˈbʊkkeɪs/",
+   "pron": "بوككيس",
+   "pos": "n.",
+   "ar": "مكتبة كتب",
+   "ex": "The bookcase reaches the ceiling.",
+   "ex_ar": "المكتبة واصلة للسقف.",
+   "use": "قطعة أثاث فيها رفوف كتير للكتب.",
+   "ex2": "He built the bookcase himself.",
+   "ex2_ar": "ركّب المكتبة بنفسه.",
+   "rel": "bookshelf, library unit"
+  },
+  {
+   "w": "upstairs",
+   "ipa": "/ˌʌpˈsteəz/",
+   "pron": "أبستيرز",
+   "pos": "adv./adj./n.",
+   "ar": "الدور اللي فوق",
+   "ex": "The bedrooms are upstairs.",
+   "ex_ar": "أوض النوم في الدور اللي فوق.",
+   "use": "فوق في البيت؛ عكس downstairs.",
+   "ex2": "She ran upstairs to her room.",
+   "ex2_ar": "جرت فوق لأوضتها.",
+   "rel": "downstairs (عكس), first floor"
+  },
+  {
+   "w": "downstairs",
+   "ipa": "/ˌdaʊnˈsteəz/",
+   "pron": "داونستيرز",
+   "pos": "adv./adj./n.",
+   "ar": "الدور اللي تحت",
+   "ex": "The kitchen is downstairs.",
+   "ex_ar": "المطبخ في الدور اللي تحت.",
+   "use": "تحت في البيت؛ عكس upstairs.",
+   "ex2": "Come downstairs for dinner.",
+   "ex2_ar": "انزل تحت للعشا.",
+   "rel": "upstairs (عكس), ground floor"
+  },
+  {
+   "w": "bin",
+   "ipa": "/bɪn/",
+   "pron": "بين",
+   "pos": "n.",
+   "ar": "زبالة / سلة مهملات",
+   "ex": "Throw it in the bin.",
+   "ex_ar": "ارميه في الزبالة.",
+   "use": "سلة المهملات في البيت أو الشارع (بريطاني).",
+   "ex2": "The bin is full; take it out.",
+   "ex2_ar": "الزبالة مليانة، طلّعها.",
+   "rel": "dustbin, rubbish bin"
+  },
+  {
+   "w": "vacuum cleaner",
+   "ipa": "/ˈvækjuːm ˈkliːnə/",
+   "pron": "فاكيوم كلينَر",
+   "pos": "n.",
+   "ar": "مكنسة كهربائية",
+   "ex": "The vacuum cleaner lost suction.",
+   "ex_ar": "المكنسة الكهربا بطلت تشفط.",
+   "use": "الجهاز اللي بيشفط التراب من الأرض والسجاد.",
+   "ex2": "She emptied the vacuum cleaner.",
+   "ex2_ar": "فضّت المكنسة الكهربا.",
+   "rel": "hoover, vacuum"
+  }
+ ],
+ "grammar": {
+  "title": "Unit 28 review",
+  "ar": "مراجعة: the more ... the more، و even if للاحتمال و even though للحقيقة، و as if / as though + ماضي بسيط للكلام الغير حقيقي.",
+  "examples": [
+   [
+    "The more rooms a house has, the higher the price.",
+    "كل ما زادت أوض البيت، سعره بيعلى."
+   ],
+   [
+    "Even though the flat is small, it feels cosy.",
+    "بالرغم إن الشقة صغيرة، حسّها دافي."
+   ],
+   [
+    "She treats the house as if it were a hotel.",
+    "بتعامل البيت كأنه فندق."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "What kind of house do you want?",
+   "ar": "عايز بيت إزاي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Detached, with a big garden.",
+   "ar": "منفصل وبجنينة كبيرة."
+  },
+  {
+   "spk": "A",
+   "text": "And the price?",
+   "ar": "والسعر؟"
+  },
+  {
+   "spk": "B",
+   "text": "The more rooms, the higher the price.",
+   "ar": "كل ما زادت الأوض، السعر بيعلى."
+  },
+  {
+   "spk": "A",
+   "text": "Is the flat big enough?",
+   "ar": "الشقة واسعة كفاية؟"
+  },
+  {
+   "spk": "B",
+   "text": "Even though it is small, it feels cosy.",
+   "ar": "بالرغم إنها صغيرة، حسّها دافي."
+  },
+  {
+   "spk": "A",
+   "text": "Your flat looks amazing.",
+   "ar": "شقتك شكلها جامد."
+  },
+  {
+   "spk": "B",
+   "text": "I keep it as if it were a hotel.",
+   "ar": "بخليها كأنها فندق."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ more rooms a house has, ___ higher the price.",
+   "options": [
+    "The ... the",
+    "More ... more",
+    "A ... a",
+    "As ... as"
+   ],
+   "answer": 0,
+   "why": "the + مقارنة ... the + مقارنة."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the flat is small, it feels cosy.",
+   "options": [
+    "Even though",
+    "Even if",
+    "Even so",
+    "Even"
+   ],
+   "answer": 0,
+   "why": "even though + حقيقة."
+  },
+  {
+   "type": "mcq",
+   "q": "She treats the house as if it ___ a hotel.",
+   "options": [
+    "were",
+    "is",
+    "was been",
+    "be"
+   ],
+   "answer": 0,
+   "why": "as if + ماضي بسيط."
+  },
+  {
+   "type": "mcq",
+   "q": "A house standing alone with no shared walls is ___.",
+   "options": [
+    "detached",
+    "terraced",
+    "semi-detached",
+    "en suite"
+   ],
+   "answer": 0,
+   "why": "detached = منفصل."
+  },
+  {
+   "type": "mcq",
+   "q": "A small table next to the bed is a ___.",
+   "options": [
+    "bedside table",
+    "coffee table",
+    "dressing table",
+    "dining table"
+   ],
+   "answer": 0,
+   "why": "bedside table = كومودينو."
+  },
+  {
+   "type": "mcq",
+   "q": "Plastic bottles go in the ___.",
+   "options": [
+    "recycling bin",
+    "rubbish bin",
+    "toolbox",
+    "bucket"
+   ],
+   "answer": 0,
+   "why": "recycling bin = سلة التدوير."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Even",
+    "though",
+    "the",
+    "flat",
+    "is",
+    "small,",
+    "it",
+    "feels",
+    "cosy"
+   ],
+   "answer": "Even though the flat is small, it feels cosy",
+   "hint": "بالرغم إن الشقة صغيرة، حسّها دافي",
+   "why": "الجملة الصح: Even though the flat is small, it feels cosy"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "بتعامل البيت كأنه فندق.",
+   "answers": [
+    "She treats the house as if it were a hotel"
+   ],
+   "why": "الجملة: She treats the house as if it were a hotel"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"spare room\" mean?",
+   "options": [
+    "بيت منفصل",
+    "بيت ملزوق في بيت تاني",
+    "سمسار عقارات",
+    "أوضة الضيوف / أوضة فاضية"
+   ],
+   "answer": 3,
+   "why": "spare room = أوضة الضيوف / أوضة فاضية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"landing\" mean?",
+   "options": [
+    "طرقة السلم",
+    "بيت في صف متلزق",
+    "سور نباتات",
+    "خشيبة / مخزن جنينة"
+   ],
+   "answer": 0,
+   "why": "landing = طرقة السلم"
+  },
+  {
+   "type": "fill",
+   "q": "___ removes tough stains.",
+   "answers": [
+    "Bleach"
+   ],
+   "why": "الكلمة المناسبة هنا: bleach (كلور / مبيّض)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ reaches the ceiling.",
+   "answers": [
+    "bookcase"
+   ],
+   "why": "الكلمة المناسبة هنا: bookcase (مكتبة كتب)"
+  },
+  {
+   "type": "fill",
+   "q": "The bedrooms are ___.",
+   "answers": [
+    "upstairs"
+   ],
+   "why": "الكلمة المناسبة هنا: upstairs (الدور اللي فوق)"
+  },
+  {
+   "type": "fill",
+   "q": "The kitchen is ___.",
+   "answers": [
+    "downstairs"
+   ],
+   "why": "الكلمة المناسبة هنا: downstairs (الدور اللي تحت)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bin\" mean?",
+   "options": [
+    "ممر العربية للبيت",
+    "زبالة / سلة مهملات",
+    "سندرة / علية",
+    "أوضة الغسيل والخدمات"
+   ],
+   "answer": 1,
+   "why": "bin = زبالة / سلة مهملات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"vacuum cleaner\" mean?",
+   "options": [
+    "أوضة مكتب / مذاكرة",
+    "حمام داخلي",
+    "أوضة زجاج ملحقة",
+    "مكنسة كهربائية"
+   ],
+   "answer": 3,
+   "why": "vacuum cleaner = مكنسة كهربائية"
+  },
+  {
+   "type": "fill",
+   "q": "You can sleep in the ___.",
+   "answers": [
+    "spare room"
+   ],
+   "why": "الكلمة المناسبة هنا: spare room (أوضة الضيوف / أوضة فاضية)"
+  },
+  {
+   "type": "fill",
+   "q": "The bathroom is on the ___.",
+   "answers": [
+    "landing"
+   ],
+   "why": "الكلمة المناسبة هنا: landing (طرقة السلم)"
+  },
+  {
+   "type": "fill",
+   "q": "___ removes tough stains.",
+   "answers": [
+    "Bleach"
+   ],
+   "why": "الكلمة المناسبة هنا: bleach (كلور / مبيّض)"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"spare room\" mean?",
+   "options": [
+    "أوضة الضيوف / أوضة فاضية",
+    "أوضة مكتب / مذاكرة",
+    "أوضة زجاج ملحقة",
+    "حمام داخلي"
+   ],
+   "answer": 0,
+   "why": "spare room = أوضة الضيوف / أوضة فاضية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"landing\" mean?",
+   "options": [
+    "شيش الشباك / ضلف",
+    "طرقة السلم",
+    "عتبة الشباك",
+    "درابزين السلم"
+   ],
+   "answer": 1,
+   "why": "landing = طرقة السلم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bleach\" mean?",
+   "options": [
+    "بوتاجاز",
+    "زجاج مزدوج",
+    "كلور / مبيّض",
+    "غسالة"
+   ],
+   "answer": 2,
+   "why": "bleach = كلور / مبيّض"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"bookcase\" mean?",
+   "options": [
+    "مكتبة كتب",
+    "مجفف هدوم",
+    "ماكينة خياطة",
+    "مكنسة كهربا / ينضّف بالمكنسة"
+   ],
+   "answer": 0,
+   "why": "bookcase = مكتبة كتب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"upstairs\" mean?",
+   "options": [
+    "الدور اللي فوق",
+    "رف كتب",
+    "أدراج",
+    "كنبة"
+   ],
+   "answer": 0,
+   "why": "upstairs = الدور اللي فوق"
+  }
+ ]
+}
