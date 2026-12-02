@@ -1,0 +1,553 @@
+{
+ "id": "en-c1-u34-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 34,
+ "unit_title": "The media: press, TV and film production",
+ "order": 1,
+ "title": "Press and print: all and whole",
+ "goal": "Name press and print terms, and use all and whole.",
+ "explain_ar": "الدرس ده عن الصحافة والطبع: newsflash, newsroom, obituary, broadsheet, newsstand, caption, horoscope, crossword, press-release, flyer, brochure, leaflet, banner, paperback, hardcover, reprint, proofreader, typesetter, ghostwriter, paywall. وفي القواعد: all و whole.",
+ "vocab": [
+  {
+   "w": "newsflash",
+   "ipa": "/ˈnjuːzflæʃ/",
+   "pron": "نيوز فلاش",
+   "pos": "n.",
+   "ar": "خبر عاجل",
+   "ex": "We interrupt this programme for a newsflash.",
+   "ex_ar": "بنقطع البرنامج لخبر عاجل.",
+   "use": "خبر عاجل بيقطع البث العادي.",
+   "ex2": "A newsflash announced the results.",
+   "ex2_ar": "خبر عاجل أعلن النتائج.",
+   "rel": "bulletin, breaking news"
+  },
+  {
+   "w": "newsroom",
+   "ipa": "/ˈnjuːzruːm/",
+   "pron": "نيوز روم",
+   "pos": "n.",
+   "ar": "غرفة الأخبار",
+   "ex": "The newsroom was buzzing all night.",
+   "ex_ar": "غرفة الأخبار كانت وليعة طول الليل.",
+   "use": "مكتب الصحفيين في الجورنال أو القناة.",
+   "ex2": "She works in a busy newsroom.",
+   "ex2_ar": "بتشتغل في غرفة أخبار زحمة.",
+   "rel": "editorial office, press room"
+  },
+  {
+   "w": "obituary",
+   "ipa": "/əˈbɪtʃuəri/",
+   "pron": "أوبيتشوَري",
+   "pos": "n.",
+   "ar": "نعي",
+   "ex": "The paper printed his obituary.",
+   "ex_ar": "الجورنال طبع النعي بتاعه.",
+   "use": "مقال عن حياة شخص مات حديثا.",
+   "ex2": "She writes obituaries for the Times.",
+   "ex2_ar": "بتكتب النعي لجورنال التايمز.",
+   "rel": "death notice"
+  },
+  {
+   "w": "broadsheet",
+   "ipa": "/ˈbrɔːdʃiːt/",
+   "pron": "برود شيت",
+   "pos": "n.",
+   "ar": "جورنال كبير",
+   "ex": "The broadsheets took the story seriously.",
+   "ex_ar": "الجرايد الكبيرة اهتمت بالقصة.",
+   "use": "جورنال كبير جاد، عكس التابلويد.",
+   "ex2": "He reads a broadsheet every Sunday.",
+   "ex2_ar": "بيقرا برودشيت كل حد.",
+   "rel": "quality paper",
+   "ant": "tabloid"
+  },
+  {
+   "w": "newsstand",
+   "ipa": "/ˈnjuːzstænd/",
+   "pron": "نيوز ستاند",
+   "pos": "n.",
+   "ar": "كشك جرايد",
+   "ex": "He bought a paper at the newsstand.",
+   "ex_ar": "اشترى جورنال من كشك الجرايد.",
+   "use": "كشك بيبيع جرايد ومجلات.",
+   "ex2": "The newsstand opens at six.",
+   "ex2_ar": "كشك الجرايد بيفتح الساعة ستة.",
+   "rel": "kiosk"
+  },
+  {
+   "w": "caption",
+   "ipa": "/ˈkæpʃn/",
+   "pron": "كابشن",
+   "pos": "n.",
+   "ar": "تعليق أسفل الصورة",
+   "ex": "The caption under the photo was wrong.",
+   "ex_ar": "الكابشن تحت الصورة كان غلط.",
+   "use": "السطر اللي تحت الصورة بيشرحها.",
+   "ex2": "Read the caption before the article.",
+   "ex2_ar": "اقرا الكابشن قبل المقال.",
+   "rel": "subtitle, legend"
+  },
+  {
+   "w": "horoscope",
+   "ipa": "/ˈhɒrəskəʊp/",
+   "pron": "هوروسكوب",
+   "pos": "n.",
+   "ar": "الأبراج",
+   "ex": "She reads her horoscope every morning.",
+   "ex_ar": "بتقرا الأبراج كل صبح.",
+   "use": "توقعات الأبراج في الجورنال.",
+   "ex2": "His horoscope predicted good news.",
+   "ex2_ar": "الأبراج توقعت له أخبار حلوة.",
+   "rel": "star signs, zodiac"
+  },
+  {
+   "w": "crossword",
+   "ipa": "/ˈkrɒswɜːd/",
+   "pron": "كروس ويرد",
+   "pos": "n.",
+   "ar": "كلمات متقاطعة",
+   "ex": "He finished the crossword in ten minutes.",
+   "ex_ar": "خلص الكلمات المتقاطعة في عشر دقايق.",
+   "use": "لغز الكلمات المتقاطعة في الجورنال.",
+   "ex2": "The Sunday crossword is the hardest.",
+   "ex2_ar": "كلمات متقاطعة الحد أصعب حاجة.",
+   "rel": "puzzle"
+  },
+  {
+   "w": "press-release",
+   "ipa": "/ˈpres rɪliːs/",
+   "pron": "بريس ريليز",
+   "pos": "n.",
+   "ar": "بيان صحفي",
+   "ex": "The company issued a press release.",
+   "ex_ar": "الشركة أصدرت بيان صحفي.",
+   "use": "بيان رسمي بيتبعت للصحافة.",
+   "ex2": "The press release denied the rumours.",
+   "ex2_ar": "البيان الصحفي نفى الشائعات.",
+   "rel": "statement, announcement"
+  },
+  {
+   "w": "flyer",
+   "ipa": "/ˈflaɪə/",
+   "pron": "فلاير",
+   "pos": "n.",
+   "ar": "منشور إعلاني",
+   "ex": "They handed out flyers in the street.",
+   "ex_ar": "وزعوا فلايرز في الشارع.",
+   "use": "ورقة إعلانية بتتوزع للناس.",
+   "ex2": "A flyer advertised the concert.",
+   "ex2_ar": "فلاير أعلن عن الحفلة.",
+   "rel": "leaflet, handout"
+  },
+  {
+   "w": "brochure",
+   "ipa": "/ˈbrəʊʃə/",
+   "pron": "بروشور",
+   "pos": "n.",
+   "ar": "كتيب إعلاني",
+   "ex": "The hotel sent us a brochure.",
+   "ex_ar": "الفندق بعت لنا بروشور.",
+   "use": "كتيب صغير بيعرف بمنتج أو مكان.",
+   "ex2": "The brochure lists all the courses.",
+   "ex2_ar": "البروشور فيه كل الكورسات.",
+   "rel": "booklet, pamphlet"
+  },
+  {
+   "w": "leaflet",
+   "ipa": "/ˈliːflət/",
+   "pron": "ليفلِت",
+   "pos": "n.",
+   "ar": "منشور صغير",
+   "ex": "Volunteers gave out leaflets about recycling.",
+   "ex_ar": "المتطوعين وزعوا منشورات عن إعادة التدوير.",
+   "use": "ورقة أو ورقتين مطوية فيها معلومات.",
+   "ex2": "I picked up a leaflet at the clinic.",
+   "ex2_ar": "خدت ليفلت من العيادة.",
+   "rel": "flyer, pamphlet"
+  },
+  {
+   "w": "banner",
+   "ipa": "/ˈbænə/",
+   "pron": "بانر",
+   "pos": "n.",
+   "ar": "لافتة",
+   "ex": "A huge banner hung over the street.",
+   "ex_ar": "لافتة كبيرة كانت متعلقة فوق الشارع.",
+   "use": "لافتة كبيرة للإعلان أو التظاهر.",
+   "ex2": "Fans held a banner at the match.",
+   "ex2_ar": "الجمهور رفع لافتة في الماتش.",
+   "rel": "sign, placard"
+  },
+  {
+   "w": "paperback",
+   "ipa": "/ˈpeɪpəbæk/",
+   "pron": "بيبر باك",
+   "pos": "n.",
+   "ar": "كتاب بغلاف ورقي",
+   "ex": "The paperback costs half the price.",
+   "ex_ar": "الكتاب الورقي بيكلف نص السعر.",
+   "use": "كتاب بغلاف ورقي رخيص.",
+   "ex2": "I bought the paperback at the airport.",
+   "ex2_ar": "اشتريت النسخة الورقية من المطار.",
+   "rel": "softcover",
+   "ant": "hardcover"
+  },
+  {
+   "w": "hardcover",
+   "ipa": "/ˈhɑːdkʌvə/",
+   "pron": "هارد كفر",
+   "pos": "n.",
+   "ar": "كتاب بغلاف مقوى",
+   "ex": "The hardcover edition is beautiful.",
+   "ex_ar": "النسخة المقوية شكلها جميل.",
+   "use": "كتاب بغلاف مقوى غالي.",
+   "ex2": "The hardcover came out first.",
+   "ex2_ar": "الهاردكفر نزل الأول.",
+   "rel": "hardback",
+   "ant": "paperback"
+  },
+  {
+   "w": "reprint",
+   "ipa": "/ˈriːprɪnt/",
+   "pron": "ري برنت",
+   "pos": "n.",
+   "ar": "إعادة طبع",
+   "ex": "The book is in its fifth reprint.",
+   "ex_ar": "الكتاب في إعادة الطبع الخامسة.",
+   "use": "طبعة جديدة زي القديمة من نفس الكتاب.",
+   "ex2": "The reprint sold out in a week.",
+   "ex2_ar": "إعادة الطبع خلصت في أسبوع.",
+   "rel": "new printing"
+  },
+  {
+   "w": "proofreader",
+   "ipa": "/ˈpruːfriːdə/",
+   "pron": "بروف ريدر",
+   "pos": "n.",
+   "ar": "مدقق لغوي",
+   "ex": "The proofreader caught fifty mistakes.",
+   "ex_ar": "المدقق اللغوي مسك خمسين غلطة.",
+   "use": "اللي بيراجع النص قبل الطبع.",
+   "ex2": "She works as a proofreader.",
+   "ex2_ar": "بتشتغل مدققة لغوية.",
+   "rel": "copy editor"
+  },
+  {
+   "w": "typesetter",
+   "ipa": "/ˈtaɪpsetə/",
+   "pron": "تايب سيتَر",
+   "pos": "n.",
+   "ar": "منضد الحروف",
+   "ex": "The typesetter arranged the pages.",
+   "ex_ar": "منضد الحروف رتب الصفحات.",
+   "use": "اللي بيرتب الحروف والصفحات للطبع.",
+   "ex2": "Typesetters once worked by hand.",
+   "ex2_ar": "منضدو الحروف كانوا بيشتغلوا بإيدهم.",
+   "rel": "compositor"
+  },
+  {
+   "w": "ghostwriter",
+   "ipa": "/ˈɡəʊstraɪtə/",
+   "pron": "غوست رايتَر",
+   "pos": "n.",
+   "ar": "كاتب شبح",
+   "ex": "A ghostwriter wrote his memoirs.",
+   "ex_ar": "كاتب شبح كتب مذكراته.",
+   "use": "يكتب باسم شخص تاني من غير ما يتذكر اسمه.",
+   "ex2": "She is the ghostwriter behind the bestseller.",
+   "ex2_ar": "هي الكاتبة الشبح ورا الكتاب الأكثر مبيعا.",
+   "rel": "co-writer"
+  },
+  {
+   "w": "paywall",
+   "ipa": "/ˈpeɪwɔːl/",
+   "pron": "بي وول",
+   "pos": "n.",
+   "ar": "حاجز الاشتراك",
+   "ex": "The article is behind a paywall.",
+   "ex_ar": "المقال ورا حاجز الاشتراك.",
+   "use": "حاجز بيمنع القراية غير للمشتركين.",
+   "ex2": "The site removed its paywall.",
+   "ex2_ar": "الموقع شال حاجز الاشتراك.",
+   "rel": "subscription wall"
+  }
+ ],
+ "grammar": {
+  "title": "all و whole",
+  "ar": "all (of) + الجمع أو المفرد اللي ميتعدش: all (of) the papers. و whole = كامل وبيتعشق بعد the: the whole newspaper (الجورنال كله). whole متمشيش مع الجمع: نقول all the papers مش the whole papers.",
+  "examples": [
+   [
+    "All the newsstands were closed.",
+    "كل أكشاك الجرايد كانت مقفولة."
+   ],
+   [
+    "I read the whole newspaper.",
+    "قريت الجورنال كله."
+   ],
+   [
+    "All of the magazines sold out.",
+    "كل المجلات خلصت."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Did you read the paper today?",
+   "ar": "قريت الجورنال النهارده؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes. I read the whole newspaper.",
+   "ar": "أيوه. قريت الجورنال كله."
+  },
+  {
+   "spk": "A",
+   "text": "All the newsstands were sold out.",
+   "ar": "كل أكشاك الجرايد خلصت منها."
+  },
+  {
+   "spk": "B",
+   "text": "The story is everywhere.",
+   "ar": "القصة في كل حتة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "___ the newspapers covered the story.",
+   "options": [
+    "All",
+    "Whole",
+    "Every",
+    "Each"
+   ],
+   "answer": 0,
+   "why": "all + جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "I read the ___ newspaper in one morning.",
+   "options": [
+    "whole",
+    "all",
+    "every",
+    "each"
+   ],
+   "answer": 0,
+   "why": "the whole + مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "___ of the magazines sold out.",
+   "options": [
+    "All",
+    "Whole",
+    "Every",
+    "Each one"
+   ],
+   "answer": 0,
+   "why": "all of + جمع."
+  },
+  {
+   "type": "mcq",
+   "q": "A cheap book with a soft cover is a ___.",
+   "options": [
+    "paperback",
+    "hardcover",
+    "reprint",
+    "masthead"
+   ],
+   "answer": 0,
+   "why": "paperback = غلاف ورقي."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of a tabloid is a ___.",
+   "options": [
+    "broadsheet",
+    "flyer",
+    "leaflet",
+    "caption"
+   ],
+   "answer": 0,
+   "why": "broadsheet = جورنال كبير جاد."
+  },
+  {
+   "type": "mcq",
+   "q": "The writer who works uncredited is a ___.",
+   "options": [
+    "ghostwriter",
+    "proofreader",
+    "typesetter",
+    "columnist"
+   ],
+   "answer": 0,
+   "why": "ghostwriter = كاتب شبح."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"obituary\" mean?",
+   "options": [
+    "تعليق أسفل الصورة",
+    "نعي",
+    "كشك جرايد",
+    "جورنال كبير"
+   ],
+   "answer": 1,
+   "why": "obituary = نعي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"flyer\" mean?",
+   "options": [
+    "كتيب إعلاني",
+    "منشور صغير",
+    "لافتة",
+    "منشور إعلاني"
+   ],
+   "answer": 3,
+   "why": "flyer = منشور إعلاني"
+  },
+  {
+   "type": "fill",
+   "q": "We interrupt this programme for a ___.",
+   "answers": [
+    "newsflash"
+   ],
+   "why": "الكلمة المناسبة هنا: newsflash (خبر عاجل)"
+  },
+  {
+   "type": "fill",
+   "q": "She reads her ___ every morning.",
+   "answers": [
+    "horoscope"
+   ],
+   "why": "الكلمة المناسبة هنا: horoscope (الأبراج)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ costs half the price.",
+   "answers": [
+    "paperback"
+   ],
+   "why": "الكلمة المناسبة هنا: paperback (كتاب بغلاف ورقي)"
+  },
+  {
+   "type": "fill",
+   "q": "The article is behind a ___.",
+   "answers": [
+    "paywall"
+   ],
+   "why": "الكلمة المناسبة هنا: paywall (حاجز الاشتراك)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "newsstands",
+    "the",
+    "All",
+    "closed.",
+    "were"
+   ],
+   "answer": "All the newsstands were closed.",
+   "hint": "كل أكشاك الجرايد كانت مقفولة.",
+   "why": "الجملة الصح: All the newsstands were closed."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "قريت الجورنال كله.",
+   "answers": [
+    "I read the whole newspaper."
+   ],
+   "why": "الجملة: I read the whole newspaper."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Did",
+    "read",
+    "you",
+    "today?",
+    "the",
+    "paper"
+   ],
+   "answer": "Did you read the paper today?",
+   "hint": "قريت الجورنال النهارده؟",
+   "why": "الجملة الصح: Did you read the paper today?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيوه. قريت الجورنال كله.",
+   "answers": [
+    "Yes. I read the whole newspaper."
+   ],
+   "why": "الجملة: Yes. I read the whole newspaper."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"newsroom\" mean?",
+   "options": [
+    "لافتة",
+    "بيان صحفي",
+    "كشك جرايد",
+    "غرفة الأخبار"
+   ],
+   "answer": 3,
+   "why": "newsroom = غرفة الأخبار"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"newsstand\" mean?",
+   "options": [
+    "كشك جرايد",
+    "كلمات متقاطعة",
+    "منشور صغير",
+    "إعادة طبع"
+   ],
+   "answer": 0,
+   "why": "newsstand = كشك جرايد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"crossword\" mean?",
+   "options": [
+    "كلمات متقاطعة",
+    "كتاب بغلاف مقوى",
+    "كتيب إعلاني",
+    "كاتب شبح"
+   ],
+   "answer": 0,
+   "why": "crossword = كلمات متقاطعة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"brochure\" mean?",
+   "options": [
+    "غرفة الأخبار",
+    "منضد الحروف",
+    "كتيب إعلاني",
+    "كتاب بغلاف ورقي"
+   ],
+   "answer": 2,
+   "why": "brochure = كتيب إعلاني"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"proofreader\" mean?",
+   "options": [
+    "مدقق لغوي",
+    "جورنال كبير",
+    "كلمات متقاطعة",
+    "حاجز الاشتراك"
+   ],
+   "answer": 0,
+   "why": "proofreader = مدقق لغوي"
+  }
+ ]
+}

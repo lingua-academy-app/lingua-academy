@@ -1,0 +1,556 @@
+{
+ "id": "en-c1-u34-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 34,
+ "unit_title": "The media: press, TV and film production",
+ "order": 3,
+ "title": "Film production: one and ones",
+ "goal": "Name film production terms, and use one and ones.",
+ "explain_ar": "الدرس ده عن إنتاج الأفلام: spoiler, twist, voiceover, extra, casting, cinematography, clapperboard, green-screen, teleprompter, blooper, outtake, close-up, foley, body-double, stunt-double, walk-on, bit-part, supporting-role, showrunner, flashback. وفي القواعد: one و ones.",
+ "vocab": [
+  {
+   "w": "spoiler",
+   "ipa": "/ˈspɔɪlə/",
+   "pron": "سبويلر",
+   "pos": "n.",
+   "ar": "حرق للقصة",
+   "ex": "Do not read the comments; they are full of spoilers.",
+   "ex_ar": "متقريش التعليقات؛ مليانة حرق للقصة.",
+   "use": "معلومة بتحرق نهاية الفيلم أو المسلسل.",
+   "ex2": "He posted a spoiler without warning.",
+   "ex2_ar": "نزل سبويلر من غير تحذير.",
+   "rel": "plot leak"
+  },
+  {
+   "w": "twist",
+   "ipa": "/twɪst/",
+   "pron": "تويست",
+   "pos": "n.",
+   "ar": "تطور مفاجئ",
+   "ex": "The twist at the end shocked everyone.",
+   "ex_ar": "التويست في الآخر صدم الكل.",
+   "use": "تطور مفاجئ بيقلب القصة.",
+   "ex2": "Nobody saw the twist coming.",
+   "ex2_ar": "محدش توقع التطور المفاجئ.",
+   "rel": "plot twist, surprise"
+  },
+  {
+   "w": "voiceover",
+   "ipa": "/ˈvɔɪsəʊvə/",
+   "pron": "فويس أوفر",
+   "pos": "n.",
+   "ar": "تعليق صوتي",
+   "ex": "The voiceover explained the story.",
+   "ex_ar": "التعليق الصوتي شرح القصة.",
+   "use": "صوت راوي فوق الصورة من غير ما يظهر.",
+   "ex2": "She recorded the voiceover in one take.",
+   "ex2_ar": "سجلت الفويس أوفر من أول مرة.",
+   "rel": "narration"
+  },
+  {
+   "w": "extra",
+   "ipa": "/ˈekstrə/",
+   "pron": "إكسترا",
+   "pos": "n.",
+   "ar": "كومبارس",
+   "ex": "He worked as an extra in the crowd scene.",
+   "ex_ar": "اشتغل كومبارس في مشهد الزحمة.",
+   "use": "ممثل بسيط في الخلفية من غير كلام.",
+   "ex2": "The film hired two hundred extras.",
+   "ex2_ar": "الفيلم استأجر ميتين كومبارس.",
+   "rel": "background actor"
+  },
+  {
+   "w": "casting",
+   "ipa": "/ˈkɑːstɪŋ/",
+   "pron": "كاستِنغ",
+   "pos": "n.",
+   "ar": "اختيار الممثلين",
+   "ex": "The casting took three months.",
+   "ex_ar": "اختيار الممثلين خد تلات شهور.",
+   "use": "عملية اختيار الممثلين للأدوار.",
+   "ex2": "The casting was perfect for the film.",
+   "ex2_ar": "الكاستينغ كان مثالي للفيلم.",
+   "rel": "auditions, selection"
+  },
+  {
+   "w": "cinematography",
+   "ipa": "/ˌsɪnəməˈtɒɡrəfi/",
+   "pron": "سينماتوغرافي",
+   "pos": "n.",
+   "ar": "التصوير السينمائي",
+   "ex": "The cinematography won an award.",
+   "ex_ar": "التصوير السينمائي كسب جايزة.",
+   "use": "فن تصوير الفيلم: الكادرات والإضاءة والحركة.",
+   "ex2": "The desert cinematography was stunning.",
+   "ex2_ar": "تصوير الصحرا كان مذهل.",
+   "rel": "camera work"
+  },
+  {
+   "w": "clapperboard",
+   "ipa": "/ˈklæpəbɔːd/",
+   "pron": "كلابر بورد",
+   "pos": "n.",
+   "ar": "الكلاكيت",
+   "ex": "The clapperboard snapped and filming began.",
+   "ex_ar": "الكلاكيت اتقفل والتصوير بدأ.",
+   "use": "اللوح اللي بيتقفل قبل كل لقطة.",
+   "ex2": "The assistant held the clapperboard.",
+   "ex2_ar": "المساعد مسك الكلاكيت.",
+   "rel": "clapper, slate"
+  },
+  {
+   "w": "green-screen",
+   "ipa": "/ˈɡriːn skriːn/",
+   "pron": "غرين سكرين",
+   "pos": "n.",
+   "ar": "الشاشة الخضرا",
+   "ex": "The actors worked in front of a green screen.",
+   "ex_ar": "الممثلين اشتغلوا قدام الشاشة الخضرا.",
+   "use": "خلفية خضرا بتتبدل بالمؤثرات.",
+   "ex2": "The storm scene used a green screen.",
+   "ex2_ar": "مشهد العاصفة اتعمل بشاشة خضرا.",
+   "rel": "chroma key"
+  },
+  {
+   "w": "teleprompter",
+   "ipa": "/ˌteliˈprɒmptə/",
+   "pron": "تيلي برومبتَر",
+   "pos": "n.",
+   "ar": "شاشة التلقين",
+   "ex": "The presenter read from the teleprompter.",
+   "ex_ar": "المقدم قرا من شاشة التلقين.",
+   "use": "شاشة بتعرض النص للمقدم وهو بيقرا.",
+   "ex2": "The teleprompter froze mid-sentence.",
+   "ex2_ar": "شاشة التلقين علقت في نص الجملة.",
+   "rel": "autocue"
+  },
+  {
+   "w": "blooper",
+   "ipa": "/ˈbluːpə/",
+   "pron": "بلوبَر",
+   "pos": "n.",
+   "ar": "لقطة غلط",
+   "ex": "The bloopers were funnier than the film.",
+   "ex_ar": "اللقطات الغلط كانت أضحك من الفيلم.",
+   "use": "غلطة مضحكة في التصوير بتتجمع في الآخر.",
+   "ex2": "Stay for the bloopers after the credits.",
+   "ex2_ar": "استنى البلوبرز بعد التتر.",
+   "rel": "outtake, gag reel"
+  },
+  {
+   "w": "outtake",
+   "ipa": "/ˈaʊtteɪk/",
+   "pron": "أوت تيك",
+   "pos": "n.",
+   "ar": "لقطة محذوفة",
+   "ex": "The outtakes show the actors laughing.",
+   "ex_ar": "اللقطات المحذوفة بتوري الممثلين وهما بيضحكوا.",
+   "use": "لقطة اتصورت وماتستخدمتش.",
+   "ex2": "The DVD includes deleted outtakes.",
+   "ex2_ar": "الدي في دي فيه لقطات محذوفة.",
+   "rel": "deleted scene, blooper"
+  },
+  {
+   "w": "close-up",
+   "ipa": "/ˈkləʊs ʌp/",
+   "pron": "كلوز أب",
+   "pos": "n.",
+   "ar": "لقطة قريبة",
+   "ex": "A close-up showed her tears.",
+   "ex_ar": "لقطة قريبة ورّت دموعها.",
+   "use": "كادر قريب على الوش أو التفصيلة.",
+   "ex2": "The director asked for a close-up.",
+   "ex2_ar": "المخرج طلب لقطة قريبة.",
+   "rel": "tight shot",
+   "ant": "wide shot"
+  },
+  {
+   "w": "foley",
+   "ipa": "/ˈfəʊli/",
+   "pron": "فولي",
+   "pos": "n.",
+   "ar": "مؤثرات صوتية يدوية",
+   "ex": "The foley team made the footsteps.",
+   "ex_ar": "فريق الفولي عمل صوت الخطوات.",
+   "use": "صناعة المؤثرات الصوتية يدويا في الاستوديو.",
+   "ex2": "Foley artists use shoes and coconut shells.",
+   "ex2_ar": "فناني الفولي بيستخدموا جزم وجوز الهند.",
+   "rel": "sound effects"
+  },
+  {
+   "w": "body-double",
+   "ipa": "/ˈbɒdi dʌbl/",
+   "pron": "بودي دابل",
+   "pos": "n.",
+   "ar": "بديل الجسم",
+   "ex": "A body double filmed the dance scene.",
+   "ex_ar": "بديل الجسم صور مشهد الرقص.",
+   "use": "ممثل بديل شكله زي البطل في لقطات معينة.",
+   "ex2": "The star used a body double for the stunts.",
+   "ex2_ar": "النجم استخدم بديل جسم للحركات الخطيرة.",
+   "rel": "stand-in, double"
+  },
+  {
+   "w": "stunt-double",
+   "ipa": "/ˈstʌnt dʌbl/",
+   "pron": "ستانت دابل",
+   "pos": "n.",
+   "ar": "بديل المخاطر",
+   "ex": "The stunt double jumped off the roof.",
+   "ex_ar": "بديل المخاطر نط من على السطح.",
+   "use": "ممثل مخاطر بيعمل المشاهد الخطيرة بدل النجم.",
+   "ex2": "The stunt double was injured twice.",
+   "ex2_ar": "بديل المخاطر اتصاب مرتين.",
+   "rel": "stunt performer"
+  },
+  {
+   "w": "walk-on",
+   "ipa": "/ˈwɔːk ɒn/",
+   "pron": "ووك أون",
+   "pos": "n.",
+   "ar": "دور عابر",
+   "ex": "He had a walk-on part in the series.",
+   "ex_ar": "كان له دور عابر في المسلسل.",
+   "use": "دور صغير جدا بجملة أو اتنين.",
+   "ex2": "Her walk-on role became famous.",
+   "ex2_ar": "دورها العابر بقى مشهور.",
+   "rel": "cameo, small part"
+  },
+  {
+   "w": "bit-part",
+   "ipa": "/ˈbɪt pɑːt/",
+   "pron": "بيت بارت",
+   "pos": "n.",
+   "ar": "دور صغير",
+   "ex": "He played a bit-part as a waiter.",
+   "ex_ar": "لعب دور صغير كجرسون.",
+   "use": "دور ثانوي صغير في الفيلم.",
+   "ex2": "She started with bit-parts.",
+   "ex2_ar": "بدأت بأدوار صغيرة.",
+   "rel": "minor role"
+  },
+  {
+   "w": "supporting-role",
+   "ipa": "/səˈpɔːtɪŋ rəʊl/",
+   "pron": "سابورتِنغ رول",
+   "pos": "n.",
+   "ar": "دور مساعد",
+   "ex": "She won an award for her supporting role.",
+   "ex_ar": "كسبت جايزة عن دورها المساعد.",
+   "use": "دور تاني في الأهمية بعد البطولة.",
+   "ex2": "The supporting role stole the show.",
+   "ex2_ar": "الدور المساعد خطف الأضواء.",
+   "rel": "secondary role",
+   "ant": "lead role"
+  },
+  {
+   "w": "showrunner",
+   "ipa": "/ˈʃəʊrʌnə/",
+   "pron": "شو رانَر",
+   "pos": "n.",
+   "ar": "المشرف العام على المسلسل",
+   "ex": "The showrunner wrote the finale himself.",
+   "ex_ar": "الشو رانر كتب النهاية بنفسه.",
+   "use": "اللي بيدير المسلسل كله: الكتابة والإنتاج.",
+   "ex2": "The showrunner answered fan questions.",
+   "ex2_ar": "الشو رانر رد على أسئلة الجمهور.",
+   "rel": "head producer"
+  },
+  {
+   "w": "flashback",
+   "ipa": "/ˈflæʃbæk/",
+   "pron": "فلاش باك",
+   "pos": "n.",
+   "ar": "فلاش باك",
+   "ex": "The flashback explained his childhood.",
+   "ex_ar": "الفلاش باك شرح طفولته.",
+   "use": "مشهد بيرجع لأحداث قديمة في القصة.",
+   "ex2": "The film opens with a flashback.",
+   "ex2_ar": "الفيلم بيبدأ بفلاش باك.",
+   "rel": "memory scene"
+  }
+ ],
+ "grammar": {
+  "title": "one و ones",
+  "ar": "one بتقف مكان اسم مفرد اتكرر: I like the old film, but the new one is better (واحد). ones للجمع: I prefer the old ones. منقدرش نقول a one؛ ونقول the one / this one / which one.",
+  "examples": [
+   [
+    "I prefer the old film to the new one.",
+    "بفضل الفيلم القديم عن الجديد."
+   ],
+   [
+    "The wide shots are better than the close ones.",
+    "اللقطات الواسعة أحسن من القريبة."
+   ],
+   [
+    "Which one did you watch?",
+    "أنهم واحد اتفرجت عليه؟"
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Have you seen the original film?",
+   "ar": "شفت الفيلم الأصلي؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, and the remake is a good one.",
+   "ar": "أيوه، وإعادة الإنتاج حلوة."
+  },
+  {
+   "spk": "A",
+   "text": "The old effects look cheap.",
+   "ar": "المؤثرات القديمة شكلها رخيص."
+  },
+  {
+   "spk": "B",
+   "text": "I still prefer the old ones.",
+   "ar": "برضه بفضل القديمة."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "The new version is better than the old ___.",
+   "options": [
+    "one",
+    "ones",
+    "it",
+    "that one of"
+   ],
+   "answer": 0,
+   "why": "one للمفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "The early episodes are weaker than the later ___.",
+   "options": [
+    "ones",
+    "one",
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "why": "ones للجمع."
+  },
+  {
+   "type": "mcq",
+   "q": "Which ___ did you watch, the remake or the original?",
+   "options": [
+    "one",
+    "ones",
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "why": "which one."
+  },
+  {
+   "type": "mcq",
+   "q": "The board that snaps before each take is the ___.",
+   "options": [
+    "clapperboard",
+    "teleprompter",
+    "green-screen",
+    "boom-mic"
+   ],
+   "answer": 0,
+   "why": "clapperboard = الكلاكيت."
+  },
+  {
+   "type": "mcq",
+   "q": "The opposite of a close-up is a ___.",
+   "options": [
+    "wide-shot",
+    "cutaway",
+    "outtake",
+    "blooper"
+   ],
+   "answer": 0,
+   "why": "wide-shot = لقطة واسعة."
+  },
+  {
+   "type": "mcq",
+   "q": "A false clue in a mystery is a ___.",
+   "options": [
+    "red-herring",
+    "twist",
+    "flashback",
+    "spoiler"
+   ],
+   "answer": 0,
+   "why": "red-herring = معلومة مضللة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"voiceover\" mean?",
+   "options": [
+    "التصوير السينمائي",
+    "تعليق صوتي",
+    "اختيار الممثلين",
+    "كومبارس"
+   ],
+   "answer": 1,
+   "why": "voiceover = تعليق صوتي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"blooper\" mean?",
+   "options": [
+    "لقطة محذوفة",
+    "لقطة قريبة",
+    "مؤثرات صوتية يدوية",
+    "لقطة غلط"
+   ],
+   "answer": 3,
+   "why": "blooper = لقطة غلط"
+  },
+  {
+   "type": "fill",
+   "q": "Do not read the comments; they are full of ___.",
+   "answers": [
+    "spoilers"
+   ],
+   "why": "الكلمة المناسبة هنا: spoiler (حرق للقصة)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ won an award.",
+   "answers": [
+    "cinematography"
+   ],
+   "why": "الكلمة المناسبة هنا: cinematography (التصوير السينمائي)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ were funnier than the film.",
+   "answers": [
+    "bloopers"
+   ],
+   "why": "الكلمة المناسبة هنا: blooper (لقطة غلط)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ explained his childhood.",
+   "answers": [
+    "flashback"
+   ],
+   "why": "الكلمة المناسبة هنا: flashback (فلاش باك)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "new",
+    "to",
+    "prefer",
+    "old",
+    "film",
+    "the",
+    "I",
+    "one.",
+    "the"
+   ],
+   "answer": "I prefer the old film to the new one.",
+   "hint": "بفضل الفيلم القديم عن الجديد.",
+   "why": "الجملة الصح: I prefer the old film to the new one."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "اللقطات الواسعة أحسن من القريبة.",
+   "answers": [
+    "The wide shots are better than the close ones."
+   ],
+   "why": "الجملة: The wide shots are better than the close ones."
+  },
+  {
+   "type": "order",
+   "words": [
+    "film?",
+    "Have",
+    "original",
+    "you",
+    "seen",
+    "the"
+   ],
+   "answer": "Have you seen the original film?",
+   "hint": "شفت الفيلم الأصلي؟",
+   "why": "الجملة الصح: Have you seen the original film?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "أيوه، وإعادة الإنتاج حلوة.",
+   "answers": [
+    "Yes, and the remake is a good one."
+   ],
+   "why": "الجملة: Yes, and the remake is a good one."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"twist\" mean?",
+   "options": [
+    "مؤثرات صوتية يدوية",
+    "شاشة التلقين",
+    "اختيار الممثلين",
+    "تطور مفاجئ"
+   ],
+   "answer": 3,
+   "why": "twist = تطور مفاجئ"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"clapperboard\" mean?",
+   "options": [
+    "الكلاكيت",
+    "لقطة غلط",
+    "بديل الجسم",
+    "دور مساعد"
+   ],
+   "answer": 0,
+   "why": "clapperboard = الكلاكيت"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"outtake\" mean?",
+   "options": [
+    "تطور مفاجئ",
+    "دور مساعد",
+    "لقطة محذوفة",
+    "بديل الجسم"
+   ],
+   "answer": 2,
+   "why": "outtake = لقطة محذوفة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"body-double\" mean?",
+   "options": [
+    "حرق للقصة",
+    "اختيار الممثلين",
+    "بديل الجسم",
+    "دور صغير"
+   ],
+   "answer": 2,
+   "why": "body-double = بديل الجسم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"showrunner\" mean?",
+   "options": [
+    "تطور مفاجئ",
+    "لقطة غلط",
+    "المشرف العام على المسلسل",
+    "التصوير السينمائي"
+   ],
+   "answer": 2,
+   "why": "showrunner = المشرف العام على المسلسل"
+  }
+ ]
+}
