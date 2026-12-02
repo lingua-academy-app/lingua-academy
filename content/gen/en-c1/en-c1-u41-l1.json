@@ -1,0 +1,567 @@
+{
+ "id": "en-c1-u41-l1",
+ "lang": "en",
+ "level": "C1",
+ "unit": 41,
+ "unit_title": "Society and social issues",
+ "order": 1,
+ "title": "Social problems: the way + clause",
+ "goal": "Talk about social problems, and use the way with a clause.",
+ "explain_ar": "الدرس ده عن المشاكل الاجتماعية: homelessness, overcrowding, contamination, famine, eviction, illiteracy, addiction, exploitation, segregation, neglect, exclusion, marginalisation, vulnerability, instability, turmoil, unrest, hardship, nepotism, riot, looting. وفي القواعد: the way + جملة.",
+ "vocab": [
+  {
+   "w": "homelessness",
+   "ipa": "/ˈhəʊmləsnəs/",
+   "pron": "هوملِسنِس",
+   "pos": "n.",
+   "ar": "تشرد",
+   "ex": "Homelessness rose during the crisis.",
+   "ex_ar": "التشرد زاد وقت الأزمة.",
+   "use": "حالة الناس اللي مالهمش سكن.",
+   "ex2": "The charity fights homelessness.",
+   "ex2_ar": "الجمعية بتحارب التشرد.",
+   "rel": "destitution",
+   "ant": "housing"
+  },
+  {
+   "w": "overcrowding",
+   "ipa": "/ˌəʊvəˈkraʊdɪŋ/",
+   "pron": "أوڤَركراودينج",
+   "pos": "n.",
+   "ar": "تكدس ازدحام",
+   "ex": "Overcrowding strains the hospitals.",
+   "ex_ar": "التكدس بيضغط على المستشفيات.",
+   "use": "عدد ناس أكتر من المكان يستحمل.",
+   "ex2": "Prison overcrowding is severe.",
+   "ex2_ar": "تكدس السجون شديد.",
+   "rel": "congestion"
+  },
+  {
+   "w": "contamination",
+   "ipa": "/kənˌtæmɪˈneɪʃn/",
+   "pron": "كونتامينيشن",
+   "pos": "n.",
+   "ar": "تلوث تلوث المواد",
+   "ex": "Contamination of the water spread disease.",
+   "ex_ar": "تلوث الميه نشر المرض.",
+   "use": "دخول مواد ضارة.",
+   "ex2": "Food contamination caused the outbreak.",
+   "ex2_ar": "تلوث الأكل سبب التفشي.",
+   "rel": "pollution",
+   "ant": "purity"
+  },
+  {
+   "w": "famine",
+   "ipa": "/ˈfæmɪn/",
+   "pron": "فامين",
+   "pos": "n.",
+   "ar": "مجاعة",
+   "ex": "The famine killed thousands.",
+   "ex_ar": "المجاعة قتلت الآلاف.",
+   "use": "نقص أكل حاد ومنتشر.",
+   "ex2": "Drought led to famine.",
+   "ex2_ar": "الجفاف أدى لمجاعة.",
+   "rel": "starvation",
+   "ant": "plenty"
+  },
+  {
+   "w": "eviction",
+   "ipa": "/ɪˈvɪkʃn/",
+   "pron": "إيڤيكشَن",
+   "pos": "n.",
+   "ar": "إخلاء طرد من سكن",
+   "ex": "The family faced eviction in winter.",
+   "ex_ar": "العيلة واجهت الإخلاء في الشتا.",
+   "use": "طرد قانوني من السكن.",
+   "ex2": "He fought his eviction in court.",
+   "ex2_ar": "حارب الإخلاء في المحكمة.",
+   "rel": "expulsion"
+  },
+  {
+   "w": "illiteracy",
+   "ipa": "/ɪˈlɪtərəsi/",
+   "pron": "إيليتَراسي",
+   "pos": "n.",
+   "ar": "أمية",
+   "ex": "Illiteracy limits job chances.",
+   "ex_ar": "الأمية بتحد فرص الشغل.",
+   "use": "عدم القدرة على القراءة والكتابة.",
+   "ex2": "Adult illiteracy is falling.",
+   "ex2_ar": "أمية الكبار بتقل.",
+   "rel": "ignorance",
+   "ant": "literacy"
+  },
+  {
+   "w": "addiction",
+   "ipa": "/əˈdɪkʃn/",
+   "pron": "أديكشَن",
+   "pos": "n.",
+   "ar": "إدمان",
+   "ex": "Addiction destroys families.",
+   "ex_ar": "الإدمان بيدمر العيلات.",
+   "use": "تعلق مرضي بمادة أو عادة.",
+   "ex2": "He is fighting his addiction.",
+   "ex2_ar": "بيحارب إدمانه.",
+   "rel": "dependence"
+  },
+  {
+   "w": "exploitation",
+   "ipa": "/ˌeksplɔɪˈteɪʃn/",
+   "pron": "إكسبلويتيشن",
+   "pos": "n.",
+   "ar": "استغلال",
+   "ex": "Child labour is exploitation.",
+   "ex_ar": "عمالة الأطفال استغلال.",
+   "use": "استغلال الناس بشكل غير عادل.",
+   "ex2": "The film exposed worker exploitation.",
+   "ex2_ar": "الفيلم كشف استغلال العمال.",
+   "rel": "abuse, misuse"
+  },
+  {
+   "w": "segregation",
+   "ipa": "/ˌseɡrɪˈɡeɪʃn/",
+   "pron": "سِجرِجيشن",
+   "pos": "n.",
+   "ar": "فصل عنصري",
+   "ex": "Segregation divided the city.",
+   "ex_ar": "الفصل العنصري قسم المدينة.",
+   "use": "عزل مجموعة عن مجموعة.",
+   "ex2": "The law ended school segregation.",
+   "ex2_ar": "القانون أنهى الفصل في المدارس.",
+   "rel": "separation",
+   "ant": "integration"
+  },
+  {
+   "w": "neglect",
+   "ipa": "/nɪˈɡlekt/",
+   "pron": "نِجلِكت",
+   "pos": "n.",
+   "ar": "إهمال",
+   "ex": "Child neglect is a crime.",
+   "ex_ar": "إهمال الأطفال جريمة.",
+   "use": "تجاهل واجب الرعاية.",
+   "ex2": "Years of neglect ruined the house.",
+   "ex2_ar": "سنين الإهمال خربت البيت.",
+   "rel": "negligence",
+   "ant": "care"
+  },
+  {
+   "w": "exclusion",
+   "ipa": "/ɪkˈskluːʒn/",
+   "pron": "إكسكلوژَن",
+   "pos": "n.",
+   "ar": "إقصاء استبعاد",
+   "ex": "Their exclusion from the club was unfair.",
+   "ex_ar": "استبعادهم من النادي كان ظلم.",
+   "use": "منع حد من المشاركة.",
+   "ex2": "Social exclusion breeds anger.",
+   "ex2_ar": "الإقصاء الاجتماعي بيولد الغضب.",
+   "rel": "rejection",
+   "ant": "inclusion"
+  },
+  {
+   "w": "marginalisation",
+   "ipa": "/ˌmɑːdʒɪnəlaɪˈzeɪʃn/",
+   "pron": "مارجينالايزيشن",
+   "pos": "n.",
+   "ar": "تهميش",
+   "ex": "The marginalisation of minorities continued.",
+   "ex_ar": "تهميش الأقليات استمر.",
+   "use": "دفع فئة لأطراف المجتمع.",
+   "ex2": "Education fights marginalisation.",
+   "ex2_ar": "التعليم بيحارب التهميش.",
+   "rel": "exclusion"
+  },
+  {
+   "w": "vulnerability",
+   "ipa": "/ˌvʌlnərəˈbɪləti/",
+   "pron": "ڤالنَرابيليتي",
+   "pos": "n.",
+   "ar": "هشاشة ضعف",
+   "ex": "Poverty increases vulnerability to crime.",
+   "ex_ar": "الفقر بيزود الهشاشة قدام الجريمة.",
+   "use": "قابلية سهلة للأذى.",
+   "ex2": "The storm exposed the town's vulnerability.",
+   "ex2_ar": "العاصفة كشفت ضعف البلد.",
+   "rel": "weakness",
+   "ant": "resilience"
+  },
+  {
+   "w": "instability",
+   "ipa": "/ˌɪnstəˈbɪləti/",
+   "pron": "إينستابيليتي",
+   "pos": "n.",
+   "ar": "عدم استقرار",
+   "ex": "Political instability scared investors.",
+   "ex_ar": "عدم الاستقرار السياسي خوف المستثمرين.",
+   "use": "غياب الثبات.",
+   "ex2": "Economic instability spread.",
+   "ex2_ar": "عدم الاستقرار الاقتصادي انتشر.",
+   "rel": "uncertainty",
+   "ant": "stability"
+  },
+  {
+   "w": "turmoil",
+   "ipa": "/ˈtɜːmɔɪl/",
+   "pron": "تيرمويل",
+   "pos": "n.",
+   "ar": "اضطراب",
+   "ex": "The country was in turmoil.",
+   "ex_ar": "البلد كانت في اضطراب.",
+   "use": "حالة فوضى وقلق شديد.",
+   "ex2": "The markets are in turmoil.",
+   "ex2_ar": "الأسواق في اضطراب.",
+   "rel": "chaos, upheaval",
+   "ant": "calm"
+  },
+  {
+   "w": "unrest",
+   "ipa": "/ʌnˈrest/",
+   "pron": "أنرِست",
+   "pos": "n.",
+   "ar": "قلاقل اضطرابات",
+   "ex": "Unrest spread across the region.",
+   "ex_ar": "القلاقل انتشرت في المنطقة.",
+   "use": "احتجاج وتوتر شعبي.",
+   "ex2": "Food prices caused unrest.",
+   "ex2_ar": "أسعار الأكل سببت اضطرابات.",
+   "rel": "disturbance",
+   "ant": "peace"
+  },
+  {
+   "w": "hardship",
+   "ipa": "/ˈhɑːdʃɪp/",
+   "pron": "هاردشيب",
+   "pos": "n.",
+   "ar": "معاناة مشقة",
+   "ex": "The war brought great hardship.",
+   "ex_ar": "الحرب جابت معاناة كبيرة.",
+   "use": "ظروف صعبة وقاسية.",
+   "ex2": "They endured years of hardship.",
+   "ex2_ar": "اتحملوا سنين من المشقة.",
+   "rel": "suffering",
+   "ant": "comfort"
+  },
+  {
+   "w": "nepotism",
+   "ipa": "/ˈnepətɪzəm/",
+   "pron": "نِبَتيزم",
+   "pos": "n.",
+   "ar": "محسوبية واسطة",
+   "ex": "Nepotism filled the office with relatives.",
+   "ex_ar": "المحسوبية ملت المكتب بالقرايب.",
+   "use": "توظيف الأهل والمعارف بظلم.",
+   "ex2": "He got the job through nepotism.",
+   "ex2_ar": "خد الشغل بالواسطة.",
+   "rel": "favouritism",
+   "ant": "meritocracy"
+  },
+  {
+   "w": "riot",
+   "ipa": "/ˈraɪət/",
+   "pron": "رايَت",
+   "pos": "n.",
+   "ar": "شغب",
+   "ex": "The riot lasted two hours.",
+   "ex_ar": "الشغب استمر ساعتين.",
+   "use": "عنف شارع جماعي.",
+   "ex2": "Police stopped the riot.",
+   "ex2_ar": "الشرطة وقفت الشغب.",
+   "rel": "uprising, disorder"
+  },
+  {
+   "w": "looting",
+   "ipa": "/ˈluːtɪŋ/",
+   "pron": "لوتينج",
+   "pos": "n.",
+   "ar": "نهب",
+   "ex": "Looting broke out after the storm.",
+   "ex_ar": "النهب انتشر بعد العاصفة.",
+   "use": "سرقة وقت الفوضى.",
+   "ex2": "Shops closed fearing looting.",
+   "ex2_ar": "المحلات قفلت خوفا من النهب.",
+   "rel": "plundering"
+  }
+ ],
+ "grammar": {
+  "title": "the way + جملة",
+  "ar": "the way + جملة معناها \"الطريقة اللي\": The way he talks annoys me (طريقة كلامه بتعصبني). ممكن نحط that أو in which بعدها بس الأشهر نسيبها فاضية: The way (that) she explained it. منقولش the how أبدا.",
+  "examples": [
+   [
+    "The way the government handled the crisis was wrong.",
+    "طريقة تعامل الحكومة مع الأزمة كانت غلط."
+   ],
+   [
+    "I don't like the way he talks to people.",
+    "مبحبش طريقة كلامه مع الناس."
+   ],
+   [
+    "The way the city has grown is amazing.",
+    "طريقة نمو المدينة مذهلة."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "The neighbourhood has changed a lot.",
+   "ar": "الحي اتغير كتير."
+  },
+  {
+   "spk": "B",
+   "text": "Yes, overcrowding is getting worse.",
+   "ar": "أيوه، والتكدس بيزيد."
+  },
+  {
+   "spk": "A",
+   "text": "I saw protests downtown yesterday.",
+   "ar": "شفت مظاهرات وسط البلد إمبارح."
+  },
+  {
+   "spk": "B",
+   "text": "People are angry about the evictions.",
+   "ar": "الناس زعلانة بسبب الإخلاءات."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "I don't like ___ he talks to people.",
+   "options": [
+    "the way",
+    "the how",
+    "how that",
+    "the manner that"
+   ],
+   "answer": 0,
+   "why": "the way + جملة؛ the how غلط."
+  },
+  {
+   "type": "mcq",
+   "q": "___ the city has grown is amazing.",
+   "options": [
+    "The way",
+    "The how",
+    "How way",
+    "Way that is"
+   ],
+   "answer": 0,
+   "why": "The way + جملة في أول الجملة."
+  },
+  {
+   "type": "mcq",
+   "q": "The way she explained it ___ very clear.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "why": "الفاعل The way مفرد."
+  },
+  {
+   "type": "mcq",
+   "q": "Being forced out of your home is an ___.",
+   "options": [
+    "eviction",
+    "unrest",
+    "famine",
+    "turmoil"
+   ],
+   "answer": 0,
+   "why": "eviction = إخلاء/طرد من سكن."
+  },
+  {
+   "type": "mcq",
+   "q": "When people cannot read or write, it is called ___.",
+   "options": [
+    "illiteracy",
+    "addiction",
+    "neglect",
+    "exclusion"
+   ],
+   "answer": 0,
+   "why": "illiteracy = أمية."
+  },
+  {
+   "type": "mcq",
+   "q": "A sudden violent protest in the streets is a ___.",
+   "options": [
+    "riot",
+    "famine",
+    "hardship",
+    "refuge"
+   ],
+   "answer": 0,
+   "why": "riot = شغب."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"contamination\" mean?",
+   "options": [
+    "أمية",
+    "تلوث تلوث المواد",
+    "إخلاء طرد من سكن",
+    "مجاعة"
+   ],
+   "answer": 1,
+   "why": "contamination = تلوث تلوث المواد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"neglect\" mean?",
+   "options": [
+    "إقصاء استبعاد",
+    "تهميش",
+    "هشاشة ضعف",
+    "إهمال"
+   ],
+   "answer": 3,
+   "why": "neglect = إهمال"
+  },
+  {
+   "type": "fill",
+   "q": "___ rose during the crisis.",
+   "answers": [
+    "Homelessness"
+   ],
+   "why": "الكلمة المناسبة هنا: homelessness (تشرد)"
+  },
+  {
+   "type": "fill",
+   "q": "Child ___ is a crime.",
+   "answers": [
+    "neglect"
+   ],
+   "why": "الكلمة المناسبة هنا: neglect (إهمال)"
+  },
+  {
+   "type": "fill",
+   "q": "The ___ lasted two hours.",
+   "answers": [
+    "riot"
+   ],
+   "why": "الكلمة المناسبة هنا: riot (شغب)"
+  },
+  {
+   "type": "fill",
+   "q": "___ broke out after the storm.",
+   "answers": [
+    "Looting"
+   ],
+   "why": "الكلمة المناسبة هنا: looting (نهب)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "was",
+    "the",
+    "way",
+    "government",
+    "handled",
+    "the",
+    "The",
+    "wrong.",
+    "crisis"
+   ],
+   "answer": "The way the government handled the crisis was wrong.",
+   "hint": "طريقة تعامل الحكومة مع الأزمة كانت غلط.",
+   "why": "الجملة الصح: The way the government handled the crisis was wrong."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "مبحبش طريقة كلامه مع الناس.",
+   "answers": [
+    "I don't like the way he talks to people."
+   ],
+   "why": "الجملة: I don't like the way he talks to people."
+  },
+  {
+   "type": "order",
+   "words": [
+    "lot.",
+    "The",
+    "a",
+    "neighbourhood",
+    "has",
+    "changed"
+   ],
+   "answer": "The neighbourhood has changed a lot.",
+   "hint": "الحي اتغير كتير.",
+   "why": "الجملة الصح: The neighbourhood has changed a lot."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الناس زعلانة بسبب الإخلاءات.",
+   "answers": [
+    "People are angry about the evictions."
+   ],
+   "why": "الجملة: People are angry about the evictions."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"overcrowding\" mean?",
+   "options": [
+    "هشاشة ضعف",
+    "فصل عنصري",
+    "إخلاء طرد من سكن",
+    "تكدس ازدحام"
+   ],
+   "answer": 3,
+   "why": "overcrowding = تكدس ازدحام"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"illiteracy\" mean?",
+   "options": [
+    "معاناة مشقة",
+    "هشاشة ضعف",
+    "فصل عنصري",
+    "أمية"
+   ],
+   "answer": 3,
+   "why": "illiteracy = أمية"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"exclusion\" mean?",
+   "options": [
+    "تكدس ازدحام",
+    "محسوبية واسطة",
+    "إقصاء استبعاد",
+    "عدم استقرار"
+   ],
+   "answer": 2,
+   "why": "exclusion = إقصاء استبعاد"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"hardship\" mean?",
+   "options": [
+    "معاناة مشقة",
+    "مجاعة",
+    "استغلال",
+    "نهب"
+   ],
+   "answer": 0,
+   "why": "hardship = معاناة مشقة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"riot\" mean?",
+   "options": [
+    "تكدس ازدحام",
+    "إهمال",
+    "شغب",
+    "أمية"
+   ],
+   "answer": 2,
+   "why": "riot = شغب"
+  }
+ ]
+}
