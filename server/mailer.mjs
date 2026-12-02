@@ -1,7 +1,23 @@
-// Minimal SMTP sender (no dependencies). Configure with SMTP_HOST, SMTP_PORT (465 = TLS, 587/25 = STARTTLS when offered), SMTP_USER, SMTP_PASS, SMTP_FROM.
-// Without SMTP_HOST nothing is sent and the caller logs the message instead.
+// Minimal mail sender (no dependencies). Two transports:
+// 1) Mailjet HTTPS API (port 443) when MAILJET_API_KEY + MAILJET_API_SECRET are set - works on hosts that block SMTP ports.
+// 2) Plain SMTP: SMTP_HOST, SMTP_PORT (465 = TLS, 587/25 = STARTTLS when offered), SMTP_USER, SMTP_PASS, SMTP_FROM.
+// Without either, nothing is sent and the caller logs the message instead.
 import net from 'node:net'; import tls from 'node:tls';
-export const smtpConfigured = env => !!env.SMTP_HOST;
+export const smtpConfigured = env => !!(env.MAILJET_API_KEY || env.SMTP_HOST);
+async function sendViaMailjet(env, { to, subject, text, attachments = [] }) {
+  const from = (/<([^>]+)>/.exec(env.SMTP_FROM || '') || [, env.SMTP_FROM || 'no-reply@localhost'])[1];
+  const msg = { From: { Email: from }, To: [{ Email: to }], Subject: clean(subject), TextPart: String(text) };
+  if (attachments.length) msg.Attachments = attachments.map(a => ({ ContentType: a.type || 'application/octet-stream', Filename: clean(a.filename), Base64Content: Buffer.from(a.content).toString('base64') }));
+  const auth = Buffer.from(`${env.MAILJET_API_KEY}:${env.MAILJET_API_SECRET || ''}`).toString('base64');
+  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(new Error('mailjet timeout')), 20000);
+  try {
+    const r = await fetch('https://api.mailjet.com/v3.1/send', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Basic ${auth}` }, body: JSON.stringify({ Messages: [msg] }), signal: ctrl.signal });
+    if (!r.ok) throw new Error(`mailjet ${r.status} ${(await r.text().catch(() => '')).slice(0, 120)}`);
+    const out = await r.json().catch(() => ({})); const st = out.Messages?.[0]?.Status;
+    if (st && st !== 'success') throw new Error(`mailjet status ${st}`);
+    return true;
+  } finally { clearTimeout(timer); }
+}
 const clean = s => String(s).replace(/[\r\n]+/g, ' ').trim();
 export function buildMessage({ from, to, subject, text, attachments = [] }) {
   const head = [`From: ${clean(from)}`, `To: ${clean(to)}`, `Subject: =?UTF-8?B?${Buffer.from(clean(subject)).toString('base64')}?=`, 'MIME-Version: 1.0', `Date: ${new Date().toUTCString()}`];
@@ -16,6 +32,7 @@ export function buildMessage({ from, to, subject, text, attachments = [] }) {
 export function sendMail(env, { to, subject, text, attachments }) {
   const host = env.SMTP_HOST, port = +env.SMTP_PORT || 587, from = env.SMTP_FROM || env.SMTP_USER || 'no-reply@localhost';
   if (!/^[^\s@<>]+@[^\s@<>]+$/.test(to)) return Promise.reject(new Error('bad recipient'));
+  if (env.MAILJET_API_KEY) return sendViaMailjet(env, { to, subject, text, attachments });
   return new Promise((resolve, reject) => {
     let sock = port === 465 ? tls.connect({ host, port, servername: host }) : net.connect({ host, port }); let buf = '', step = 0, started = false, done = false; const timer = setTimeout(() => fail(new Error('smtp timeout')), 20000);
     const fail = e => { if (done) return; done = true; clearTimeout(timer); sock.destroy(); reject(e); }; const ok = () => { if (done) return; done = true; clearTimeout(timer); sock.end(); resolve(true); };
