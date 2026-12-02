@@ -1,0 +1,552 @@
+{
+ "id": "en-c1-u51-l2",
+ "lang": "en",
+ "level": "C1",
+ "unit": 51,
+ "unit_title": "Ambition, plans and the future",
+ "order": 2,
+ "title": "Plans and the future",
+ "goal": "Talk about plans, timelines and the future, and use plan on, aim to and count on.",
+ "explain_ar": "الدرس ده عن الخطط والمستقبل: tactic, maneuver, roadmap, timeline, milestone-like step, imminent, impending, upcoming, prospective, unavoidable, destined, anticipate, contingency, fallback, contingent, provisionally, tentative, postpone, defer, adjourn, fast-track, prioritize, map out, pave the way, set the stage, in the pipeline, on the horizon, down the line, for the time being. وفي القواعد: plan on و aim to و count on.",
+ "vocab": [
+  {
+   "w": "tactic",
+   "ipa": "/ˈtæktɪk/",
+   "pron": "تاكتيك",
+   "pos": "n.",
+   "ar": "تكتيك حيلة",
+   "ex": "His tactic worked well.",
+   "ex_ar": "تكتيكه نفع كويس.",
+   "use": "طريقة محددة لتحقيق هدف قصير.",
+   "ex2": "Delaying was a smart tactic.",
+   "ex2_ar": "التأخير كان تكتيك ذكي.",
+   "rel": "strategy, maneuver"
+  },
+  {
+   "w": "maneuver",
+   "ipa": "/məˈnuːvə/",
+   "pron": "مانيوڤَر",
+   "pos": "n.",
+   "ar": "مناورة",
+   "ex": "It was a clever maneuver.",
+   "ex_ar": "كانت مناورة ذكية.",
+   "use": "حركة محسوبة للوصول لهدف.",
+   "ex2": "The deal needed one maneuver.",
+   "ex2_ar": "الصفقة احتاجت مناورة واحدة.",
+   "rel": "tactic, move"
+  },
+  {
+   "w": "roadmap",
+   "ipa": "/ˈrəʊdmæp/",
+   "pron": "رودماب",
+   "pos": "n.",
+   "ar": "خارطة طريق",
+   "ex": "The roadmap shows our steps.",
+   "ex_ar": "خارطة الطريق بتوضح خطواتنا.",
+   "use": "خطة مراحل واضحة.",
+   "ex2": "They published a roadmap.",
+   "ex2_ar": "نشروا خارطة طريق.",
+   "rel": "plan, guide"
+  },
+  {
+   "w": "timeline",
+   "ipa": "/ˈtaɪmlaɪn/",
+   "pron": "تايملاين",
+   "pos": "n.",
+   "ar": "جدول زمني",
+   "ex": "The timeline is tight.",
+   "ex_ar": "الجدول الزمني ضيق.",
+   "use": "ترتيب الأحداث بالوقت.",
+   "ex2": "We updated the timeline.",
+   "ex2_ar": "حدثنا الجدول الزمني.",
+   "rel": "schedule, timetable"
+  },
+  {
+   "w": "milestone-like step",
+   "ipa": "/ˈmaɪlstəʊn laɪk step/",
+   "pron": "مايلستون لايك ستيب",
+   "pos": "phr.",
+   "ar": "خطوة فارقة",
+   "ex": "Graduation was a milestone-like step.",
+   "ex_ar": "التخرج كان خطوة فارقة.",
+   "use": "خطوة مهمة في مشوار.",
+   "ex2": "Finishing it is a milestone-like step.",
+   "ex2_ar": "خلاصه خطوة فارقة.",
+   "rel": "key step"
+  },
+  {
+   "w": "imminent",
+   "ipa": "/ˈɪmɪnənt/",
+   "pron": "إيمينِنت",
+   "pos": "adj.",
+   "ar": "وشيك قادم",
+   "ex": "A storm is imminent.",
+   "ex_ar": "عاصفة وشيكة الحدوث.",
+   "use": "قريب جدا وهيحصل.",
+   "ex2": "His arrival is imminent.",
+   "ex2_ar": "وصوله وشيك.",
+   "rel": "impending, near",
+   "ant": "distant"
+  },
+  {
+   "w": "impending",
+   "ipa": "/ɪmˈpendɪŋ/",
+   "pron": "إيمبيندينج",
+   "pos": "adj.",
+   "ar": "وشيك مقبل",
+   "ex": "They feared the impending exam.",
+   "ex_ar": "خافوا من الامتحان المقبل.",
+   "use": "قادم قريب (غالبا حاجة مزعجة).",
+   "ex2": "The impending deadline worried us.",
+   "ex2_ar": "الموعد الوشيك قلقنا.",
+   "rel": "imminent, approaching"
+  },
+  {
+   "w": "upcoming",
+   "ipa": "/ˈʌpkʌmɪŋ/",
+   "pron": "أبكَمينج",
+   "pos": "adj.",
+   "ar": "قادم قريب",
+   "ex": "The upcoming match is crucial.",
+   "ex_ar": "الماتش القادم حاسم.",
+   "use": "اللي هيحصل قريب.",
+   "ex2": "Save for the upcoming trip.",
+   "ex2_ar": "وفر للرحلة القادمة.",
+   "rel": "coming, forthcoming"
+  },
+  {
+   "w": "prospective",
+   "ipa": "/prəˈspektɪv/",
+   "pron": "بروسبيكتيڤ",
+   "pos": "adj.",
+   "ar": "محتمل مستقبلي",
+   "ex": "Prospective students visited.",
+   "ex_ar": "طلاب محتملين زاروا.",
+   "use": "ممكن يحصل أو يبقى في المستقبل.",
+   "ex2": "A prospective buyer called.",
+   "ex2_ar": "مشتري محتمل كلم.",
+   "rel": "potential, future"
+  },
+  {
+   "w": "unavoidable",
+   "ipa": "/ˌʌnəˈvɔɪdəbl/",
+   "pron": "أنَڤويدَبَل",
+   "pos": "adj.",
+   "ar": "لا مفر منه",
+   "ex": "Delays were unavoidable.",
+   "ex_ar": "التأخيرات كانت لا مفر منها.",
+   "use": "مش ممكن يتجنب.",
+   "ex2": "Change is unavoidable.",
+   "ex2_ar": "التغيير لا مفر منه.",
+   "rel": "inevitable, certain",
+   "ant": "avoidable"
+  },
+  {
+   "w": "destined",
+   "ipa": "/ˈdestɪnd/",
+   "pron": "ديستيند",
+   "pos": "adj.",
+   "ar": "مقدر مكتوب",
+   "ex": "He was destined to lead.",
+   "ex_ar": "كان مقدر له يقود.",
+   "use": "القدر اختاره لحاجة.",
+   "ex2": "They were destined to meet.",
+   "ex2_ar": "كانوا مقدر لهم يتقابلوا.",
+   "rel": "fated, meant"
+  },
+  {
+   "w": "anticipate",
+   "ipa": "/ænˈtɪsɪpeɪt/",
+   "pron": "أنتيسيبيت",
+   "pos": "v.",
+   "ar": "يتوقع يستبق",
+   "ex": "We anticipate problems.",
+   "ex_ar": "بنتوقع مشاكل.",
+   "use": "يتوقع ويستعد؛ وكمان ينتظر بشوق.",
+   "ex2": "I anticipate good news.",
+   "ex2_ar": "منتظر أخبار حلوة بشوق.",
+   "rel": "expect, foresee"
+  },
+  {
+   "w": "contingency",
+   "ipa": "/kənˈtɪndʒənsi/",
+   "pron": "كونتينجِنسي",
+   "pos": "n.",
+   "ar": "طارئ احتمال",
+   "ex": "We have a contingency plan.",
+   "ex_ar": "عندنا خطة طوارئ.",
+   "use": "حاجة ممكن تحصل فجأة.",
+   "ex2": "Prepare for every contingency.",
+   "ex2_ar": "استعد لكل طارئ.",
+   "rel": "emergency, possibility"
+  },
+  {
+   "w": "fallback",
+   "ipa": "/ˈfɔːlbæk/",
+   "pron": "فولباك",
+   "pos": "n.",
+   "ar": "خطة بديلة",
+   "ex": "Keep a fallback ready.",
+   "ex_ar": "خلي خطة بديلة جاهزة.",
+   "use": "حل احتياطي لو الأساسي فشل.",
+   "ex2": "Plan B is our fallback.",
+   "ex2_ar": "الخطة ب هي البديل.",
+   "rel": "backup, alternative"
+  },
+  {
+   "w": "contingent",
+   "ipa": "/kənˈtɪndʒənt/",
+   "pron": "كونتينجِنت",
+   "pos": "adj.",
+   "ar": "مشروط بـ",
+   "ex": "The offer is contingent on approval.",
+   "ex_ar": "العرض مشروط بالموافقة.",
+   "use": "معتمد على حاجة تانية.",
+   "ex2": "Payment is contingent on delivery.",
+   "ex2_ar": "الدفع مشروط بالتسليم.",
+   "rel": "conditional, dependent"
+  },
+  {
+   "w": "provisionally",
+   "ipa": "/prəˈvɪʒənəli/",
+   "pron": "بروڤيجَنَلي",
+   "pos": "adv.",
+   "ar": "مؤقتا",
+   "ex": "The date is provisionally set.",
+   "ex_ar": "الميعاد محدد مؤقتا.",
+   "use": "بشكل مؤقت لحد التأكيد.",
+   "ex2": "They provisionally agreed.",
+   "ex2_ar": "اتفقوا مؤقتا.",
+   "rel": "tentatively, temporarily"
+  },
+  {
+   "w": "defer",
+   "ipa": "/dɪˈfɜː/",
+   "pron": "ديفير",
+   "pos": "v.",
+   "ar": "يؤجل يحيل",
+   "ex": "He deferred his studies.",
+   "ex_ar": "أجل دراسته.",
+   "use": "يأجل رسميا؛ وكمان يحترم رأي حد أكبر.",
+   "ex2": "I defer to your expertise.",
+   "ex2_ar": "بحترم خبرتك.",
+   "rel": "postpone, delay"
+  },
+  {
+   "w": "adjourn",
+   "ipa": "/əˈdʒɜːn/",
+   "pron": "أدجيرن",
+   "pos": "v.",
+   "ar": "يرفع الجلسة",
+   "ex": "The judge adjourned the case.",
+   "ex_ar": "القاضي رفع الجلسة.",
+   "use": "يأجل اجتماع أو جلسة لوقت تاني (رسمي).",
+   "ex2": "They adjourned until Monday.",
+   "ex2_ar": "أجلوا لحد الاتنين.",
+   "rel": "postpone, suspend"
+  },
+  {
+   "w": "fast-track",
+   "ipa": "/ˈfɑːst træk/",
+   "pron": "فاست تراك",
+   "pos": "v.",
+   "ar": "يسرع المسار",
+   "ex": "They fast-tracked his visa.",
+   "ex_ar": "سرعوا مسار فيزيته.",
+   "use": "يخلي حاجة تمشي أسرع من المعتاد.",
+   "ex2": "Fast-track the application.",
+   "ex2_ar": "سرع مسار الطلب.",
+   "rel": "accelerate, expedite"
+  },
+  {
+   "w": "prioritize",
+   "ipa": "/praɪˈɒrətaɪz/",
+   "pron": "برايورِتايز",
+   "pos": "v.",
+   "ar": "يرتب أولويات",
+   "ex": "Prioritize your tasks.",
+   "ex_ar": "رتب أولويات مهامك.",
+   "use": "يحدد الأهم الأول.",
+   "ex2": "Health should be prioritized.",
+   "ex2_ar": "الصحة لازم تتقدم.",
+   "rel": "rank, order"
+  }
+ ],
+ "grammar": {
+  "title": "plan on / aim to / count on",
+  "ar": "plan on + -ing = ناوي: We plan on traveling (ناوين نسافر). aim to + مصدر = هدفي: I aim to finish early (هدفي أخلص بدري). count on + شخص/حاجة = يعتمد على: You can count on me (تقدر تعتمد عليا).",
+  "examples": [
+   [
+    "We plan on traveling soon.",
+    "ناوين نسافر قريب."
+   ],
+   [
+    "I aim to finish early.",
+    "هدفي أخلص بدري."
+   ],
+   [
+    "You can count on me.",
+    "تقدر تعتمد عليا."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "When is the upcoming launch?",
+   "ar": "إمتى الإطلاق القادم؟"
+  },
+  {
+   "spk": "B",
+   "text": "The date is still tentative.",
+   "ar": "الميعاد لسه مبدئي."
+  },
+  {
+   "spk": "A",
+   "text": "Do you plan on attending?",
+   "ar": "ناوي تحضر؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes; you can count on me.",
+   "ar": "أيوه؛ تقدر تعتمد عليا."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "We plan ___ traveling next month.",
+   "options": [
+    "on",
+    "to",
+    "for",
+    "at"
+   ],
+   "answer": 0,
+   "why": "plan on + -ing."
+  },
+  {
+   "type": "mcq",
+   "q": "I aim ___ early.",
+   "options": [
+    "to finish",
+    "finishing",
+    "finish",
+    "finished"
+   ],
+   "answer": 0,
+   "why": "aim to + مصدر."
+  },
+  {
+   "type": "mcq",
+   "q": "You can count ___ me.",
+   "options": [
+    "on",
+    "at",
+    "with",
+    "for"
+   ],
+   "answer": 0,
+   "why": "count on = يعتمد على."
+  },
+  {
+   "type": "mcq",
+   "q": "Something about to happen very soon is ___.",
+   "options": [
+    "imminent",
+    "tentative",
+    "contingent",
+    "prospective"
+   ],
+   "answer": 0,
+   "why": "imminent = وشيك."
+  },
+  {
+   "type": "mcq",
+   "q": "A backup plan you keep ready is a ___.",
+   "options": [
+    "fallback",
+    "roadmap",
+    "timeline",
+    "tactic"
+   ],
+   "answer": 0,
+   "why": "fallback = خطة بديلة."
+  },
+  {
+   "type": "mcq",
+   "q": "Something being prepared for the future is in the ___.",
+   "options": [
+    "pipeline",
+    "horizon",
+    "stage",
+    "track"
+   ],
+   "answer": 0,
+   "why": "in the pipeline = قيد التجهيز."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"roadmap\" mean?",
+   "options": [
+    "وشيك قادم",
+    "خارطة طريق",
+    "خطوة فارقة",
+    "جدول زمني"
+   ],
+   "answer": 1,
+   "why": "roadmap = خارطة طريق"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"unavoidable\" mean?",
+   "options": [
+    "مقدر مكتوب",
+    "يتوقع يستبق",
+    "طارئ احتمال",
+    "لا مفر منه"
+   ],
+   "answer": 3,
+   "why": "unavoidable = لا مفر منه"
+  },
+  {
+   "type": "fill",
+   "q": "His ___ worked well.",
+   "answers": [
+    "tactic"
+   ],
+   "why": "الكلمة المناسبة هنا: tactic (تكتيك حيلة)"
+  },
+  {
+   "type": "fill",
+   "q": "Delays were ___.",
+   "answers": [
+    "unavoidable"
+   ],
+   "why": "الكلمة المناسبة هنا: unavoidable (لا مفر منه)"
+  },
+  {
+   "type": "fill",
+   "q": "They ___ his visa.",
+   "answers": [
+    "fast-tracked"
+   ],
+   "why": "الكلمة المناسبة هنا: fast-track (يسرع المسار)"
+  },
+  {
+   "type": "fill",
+   "q": "___ your tasks.",
+   "answers": [
+    "Prioritize"
+   ],
+   "why": "الكلمة المناسبة هنا: prioritize (يرتب أولويات)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "on",
+    "plan",
+    "We",
+    "soon.",
+    "traveling"
+   ],
+   "answer": "We plan on traveling soon.",
+   "hint": "ناوين نسافر قريب.",
+   "why": "الجملة الصح: We plan on traveling soon."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "هدفي أخلص بدري.",
+   "answers": [
+    "I aim to finish early."
+   ],
+   "why": "الجملة: I aim to finish early."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Yes;",
+    "can",
+    "you",
+    "me.",
+    "count",
+    "on"
+   ],
+   "answer": "Yes; you can count on me.",
+   "hint": "أيوه؛ تقدر تعتمد عليا.",
+   "why": "الجملة الصح: Yes; you can count on me."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "إمتى الإطلاق القادم؟",
+   "answers": [
+    "When is the upcoming launch?"
+   ],
+   "why": "الجملة: When is the upcoming launch?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"maneuver\" mean?",
+   "options": [
+    "طارئ احتمال",
+    "محتمل مستقبلي",
+    "خطوة فارقة",
+    "مناورة"
+   ],
+   "answer": 3,
+   "why": "maneuver = مناورة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"imminent\" mean?",
+   "options": [
+    "يؤجل يحيل",
+    "طارئ احتمال",
+    "محتمل مستقبلي",
+    "وشيك قادم"
+   ],
+   "answer": 3,
+   "why": "imminent = وشيك قادم"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"destined\" mean?",
+   "options": [
+    "مناورة",
+    "يرفع الجلسة",
+    "مقدر مكتوب",
+    "خطة بديلة"
+   ],
+   "answer": 2,
+   "why": "destined = مقدر مكتوب"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"defer\" mean?",
+   "options": [
+    "يؤجل يحيل",
+    "جدول زمني",
+    "قادم قريب",
+    "يرتب أولويات"
+   ],
+   "answer": 0,
+   "why": "defer = يؤجل يحيل"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"fast-track\" mean?",
+   "options": [
+    "مناورة",
+    "لا مفر منه",
+    "يسرع المسار",
+    "وشيك قادم"
+   ],
+   "answer": 2,
+   "why": "fast-track = يسرع المسار"
+  }
+ ]
+}
