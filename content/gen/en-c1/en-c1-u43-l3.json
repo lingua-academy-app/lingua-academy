@@ -1,0 +1,551 @@
+{
+ "id": "en-c1-u43-l3",
+ "lang": "en",
+ "level": "C1",
+ "unit": 43,
+ "unit_title": "Time, senses and memory",
+ "order": 3,
+ "title": "Memory: ring a bell and other idioms",
+ "goal": "Talk about memory, and use idioms like ring a bell and jog your memory.",
+ "explain_ar": "الدرس ده عن الذاكرة: recollection, reminiscence, amnesia, memento, keepsake, remembrance, oblivion, foresight, premonition, inkling, retention, forgetfulness, absentmindedness, vividness, deja vu, memorabilia, commemoration, memorial, tribute, anecdote, scrapbook, suspicion. وفي القواعد: تعبيرات الذاكرة زي ring a bell و jog your memory.",
+ "vocab": [
+  {
+   "w": "recollection",
+   "ipa": "/ˌrekəˈlekʃn/",
+   "pron": "ريكولِكشَن",
+   "pos": "n.",
+   "ar": "تذكر ذكرى",
+   "ex": "I have no recollection of that day.",
+   "ex_ar": "مفيش عندي تذكر لليوم ده.",
+   "use": "قدرة تفتكر أو الذكرى نفسها.",
+   "ex2": "His recollection was unclear.",
+   "ex2_ar": "تذكره كان مش واضح.",
+   "rel": "memory, recall"
+  },
+  {
+   "w": "reminiscence",
+   "ipa": "/ˌremɪˈnɪsns/",
+   "pron": "ريمينيسِنس",
+   "pos": "n.",
+   "ar": "استرجاع ذكريات",
+   "ex": "The evening was full of reminiscence.",
+   "ex_ar": "الليلة كانت مليانة استرجاع ذكريات.",
+   "use": "حكي عن الماضي بحنين.",
+   "ex2": "Her reminiscences lasted for hours.",
+   "ex2_ar": "استرجاعها للذكريات استمر ساعات.",
+   "rel": "recollection, nostalgia"
+  },
+  {
+   "w": "amnesia",
+   "ipa": "/æmˈniːziə/",
+   "pron": "أمنيزيا",
+   "pos": "n.",
+   "ar": "فقدان ذاكرة",
+   "ex": "The accident caused amnesia.",
+   "ex_ar": "الحادثة سببت فقدان ذاكرة.",
+   "use": "فقدان الذكريات طبيا.",
+   "ex2": "He suffered partial amnesia.",
+   "ex2_ar": "عانى من فقدان ذاكرة جزئي.",
+   "rel": "memory loss"
+  },
+  {
+   "w": "memento",
+   "ipa": "/məˈmentəʊ/",
+   "pron": "مِمِنتو",
+   "pos": "n.",
+   "ar": "تذكار",
+   "ex": "She kept the ticket as a memento.",
+   "ex_ar": "حتفظت بالتذكرة كتذكار.",
+   "use": "حاجة صغيرة بتفكرك بحدث.",
+   "ex2": "The photo is a memento of Cairo.",
+   "ex2_ar": "الصورة تذكار من القاهرة.",
+   "rel": "keepsake, souvenir"
+  },
+  {
+   "w": "keepsake",
+   "ipa": "/ˈkiːpseɪk/",
+   "pron": "كيبسيك",
+   "pos": "n.",
+   "ar": "تذكار عزيز",
+   "ex": "The ring is a family keepsake.",
+   "ex_ar": "الخاتم تذكار عائلي.",
+   "use": "حاجة عزيزة محفوظة للذكرى.",
+   "ex2": "He gave her a keepsake before leaving.",
+   "ex2_ar": "اداها تذكار قبل ما يسافر.",
+   "rel": "memento, token"
+  },
+  {
+   "w": "remembrance",
+   "ipa": "/rɪˈmembrəns/",
+   "pron": "ريمِمبرانس",
+   "pos": "n.",
+   "ar": "إحياء ذكرى",
+   "ex": "A minute of silence in remembrance.",
+   "ex_ar": "دقيقة صمت إحياء للذكرى.",
+   "use": "تكريم رسمي لذكرى حد.",
+   "ex2": "The service is in remembrance of the dead.",
+   "ex2_ar": "الاحتفال إحياء لذكرى الموتى.",
+   "rel": "commemoration"
+  },
+  {
+   "w": "oblivion",
+   "ipa": "/əˈblɪviən/",
+   "pron": "أبليڤيون",
+   "pos": "n.",
+   "ar": "نسيان",
+   "ex": "The old songs fell into oblivion.",
+   "ex_ar": "الأغاني القديمة وقعت في النسيان.",
+   "use": "حالة إن حاجة اتنسيت تماما.",
+   "ex2": "He drank to forget, into oblivion.",
+   "ex2_ar": "شرب للنسيان.",
+   "rel": "forgetfulness, obscurity"
+  },
+  {
+   "w": "foresight",
+   "ipa": "/ˈfɔːsaɪt/",
+   "pron": "فورسايت",
+   "pos": "n.",
+   "ar": "بصيرة استشراف",
+   "ex": "Her foresight saved the company.",
+   "ex_ar": "بصيرتها أنقذت الشركة.",
+   "use": "قدرة تشوف المستقبل وتستعد.",
+   "ex2": "He had the foresight to save money.",
+   "ex2_ar": "كان عنده البصيرة يوفر فلوس.",
+   "rel": "forethought, vision",
+   "ant": "hindsight"
+  },
+  {
+   "w": "premonition",
+   "ipa": "/ˌpreməˈnɪʃn/",
+   "pron": "بريمونيشَن",
+   "pos": "n.",
+   "ar": "إحساس مسبق",
+   "ex": "She had a premonition of trouble.",
+   "ex_ar": "كان عندها إحساس مسبق بمشكلة.",
+   "use": "شعور إن حاجة هتحصل قبل ما تحصل.",
+   "ex2": "His premonition came true.",
+   "ex2_ar": "إحساسه المسبق اتحقق.",
+   "rel": "foreboding, hunch"
+  },
+  {
+   "w": "inkling",
+   "ipa": "/ˈɪŋklɪŋ/",
+   "pron": "إينكلينج",
+   "pos": "n.",
+   "ar": "فكرة غامضة",
+   "ex": "I had an inkling of the truth.",
+   "ex_ar": "كان عندي فكرة غامضة عن الحقيقة.",
+   "use": "شك أو معرفة بسيطة غير مؤكدة.",
+   "ex2": "She had no inkling of the plan.",
+   "ex2_ar": "مكانش عندها أي فكرة عن الخطة.",
+   "rel": "hint, suspicion"
+  },
+  {
+   "w": "retention",
+   "ipa": "/rɪˈtenʃn/",
+   "pron": "ريتِنشَن",
+   "pos": "n.",
+   "ar": "احتفاظ استبقاء",
+   "ex": "Memory retention improves with sleep.",
+   "ex_ar": "الاحتفاظ بالذاكرة بيتحسن بالنوم.",
+   "use": "قدرة تحتفظ بمعلومة أو حاجة.",
+   "ex2": "Employee retention is a goal.",
+   "ex2_ar": "الاحتفاظ بالموظفين هدف.",
+   "rel": "preservation"
+  },
+  {
+   "w": "forgetfulness",
+   "ipa": "/fəˈɡetfəlnəs/",
+   "pron": "فورجِتفُلنِس",
+   "pos": "n.",
+   "ar": "نسيان (عادة)",
+   "ex": "His forgetfulness caused problems.",
+   "ex_ar": "نسيانه سبب مشاكل.",
+   "use": "عادة النسيان المتكرر.",
+   "ex2": "Age brought forgetfulness.",
+   "ex2_ar": "السن جاب النسيان.",
+   "rel": "absentmindedness"
+  },
+  {
+   "w": "absentmindedness",
+   "ipa": "/ˌæbsəntˈmaɪndɪdnəs/",
+   "pron": "أبسينت-مايندِدنِس",
+   "pos": "n.",
+   "ar": "شرود ذهني",
+   "ex": "Her absentmindedness lost the keys.",
+   "ex_ar": "شرودها ضيع المفاتيح.",
+   "use": "نسيان بسبب انشغال الذهن.",
+   "ex2": "He laughed at his absentmindedness.",
+   "ex2_ar": "ضحك على شروده.",
+   "rel": "distraction"
+  },
+  {
+   "w": "vividness",
+   "ipa": "/ˈvɪvɪdnəs/",
+   "pron": "ڤيڤيدنِس",
+   "pos": "n.",
+   "ar": "حيوية وضوح",
+   "ex": "The vividness of the dream scared her.",
+   "ex_ar": "وضوح الحلم خوفها.",
+   "use": "إن الذكرى أو الصورة حية وواضحة.",
+   "ex2": "I remember its vividness still.",
+   "ex2_ar": "لسه فاكر وضوحه.",
+   "rel": "clarity, brightness"
+  },
+  {
+   "w": "deja vu",
+   "ipa": "/ˌdeɪʒɑː ˈvuː/",
+   "pron": "ديجا ڤو",
+   "pos": "n.",
+   "ar": "ديجا ڤو",
+   "ex": "A strange sense of deja vu hit me.",
+   "ex_ar": "إحساس غريب بالديجا ڤو ضربني.",
+   "use": "شعور إنك عشت الموقف ده قبل كده.",
+   "ex2": "Walking in, I felt deja vu.",
+   "ex2_ar": "وداخِل، حسيت ديجا ڤو.",
+   "rel": "feeling of repetition"
+  },
+  {
+   "w": "memorabilia",
+   "ipa": "/ˌmemərəˈbɪliə/",
+   "pron": "مِمَرابيليا",
+   "pos": "n.",
+   "ar": "مقتنيات تذكارية",
+   "ex": "He collects football memorabilia.",
+   "ex_ar": "بيجمع مقتنيات كورة تذكارية.",
+   "use": "حاجات محفوظة مرتبطة بحدث أو شخص.",
+   "ex2": "The museum shows war memorabilia.",
+   "ex2_ar": "المتحف بيعرض مقتنيات الحرب.",
+   "rel": "collectibles, souvenirs"
+  },
+  {
+   "w": "commemoration",
+   "ipa": "/kəˌmeməˈreɪʃn/",
+   "pron": "كومِمَريشن",
+   "pos": "n.",
+   "ar": "إحياء ذكرى رسمي",
+   "ex": "The statue is a commemoration of the hero.",
+   "ex_ar": "التمثال إحياء لذكرى البطل.",
+   "use": "احتفال رسمي بذكرى حدث.",
+   "ex2": "A stamp was issued in commemoration.",
+   "ex2_ar": "طابع اتطبع إحياء للذكرى.",
+   "rel": "remembrance, tribute"
+  },
+  {
+   "w": "memorial",
+   "ipa": "/məˈmɔːriəl/",
+   "pron": "ميموريال",
+   "pos": "n.",
+   "ar": "نصب تذكاري",
+   "ex": "The memorial honours the victims.",
+   "ex_ar": "النصب التذكاري بيكرم الضحايا.",
+   "use": "حاجة متبنية للذكرى.",
+   "ex2": "They visited the memorial.",
+   "ex2_ar": "زاوا النصب التذكاري.",
+   "rel": "monument, tribute"
+  },
+  {
+   "w": "tribute",
+   "ipa": "/ˈtrɪbjuːt/",
+   "pron": "تريبيوت",
+   "pos": "n.",
+   "ar": "تكريم إشادة",
+   "ex": "They paid tribute to the victims.",
+   "ex_ar": "كرموا الضحايا.",
+   "use": "قول أو فعل احترام لحد.",
+   "ex2": "Her speech was a tribute to her teacher.",
+   "ex2_ar": "كلامها كان تكريم لمدرستها.",
+   "rel": "homage, honour"
+  },
+  {
+   "w": "anecdote",
+   "ipa": "/ˈænɪkdəʊt/",
+   "pron": "أنيكدوت",
+   "pos": "n.",
+   "ar": "طرائف حادثة قصيرة",
+   "ex": "He told a funny anecdote.",
+   "ex_ar": "حكى حادثة قصيرة مضحكة.",
+   "use": "قصة قصيرة حقيقية ممتعة.",
+   "ex2": "The book is full of anecdotes.",
+   "ex2_ar": "الكتاب مليان طرائف.",
+   "rel": "story, tale"
+  }
+ ],
+ "grammar": {
+  "title": "تعبيرات الذاكرة: ring a bell, jog your memory, slip my mind, on the tip of my tongue",
+  "ar": "ring a bell = يفكرك بحاجة: That name rings a bell (الاسم ده مألوف ليا). jog someone's memory = ينشط الذاكرة: This photo jogs my memory (الصورة بتنشط ذاكرتي). slip my mind = يفوتني: His birthday slipped my mind (عيد ميلاده فاتني). on the tip of my tongue = على طرف لساني: His name is on the tip of my tongue (اسمه على طرف لساني).",
+  "examples": [
+   [
+    "That name rings a bell.",
+    "الاسم ده مألوف ليا."
+   ],
+   [
+    "This photo jogs my memory.",
+    "الصورة بتنشط ذاكرتي."
+   ],
+   [
+    "His name is on the tip of my tongue.",
+    "اسمه على طرف لساني."
+   ]
+  ]
+ },
+ "dialogue": [
+  {
+   "spk": "A",
+   "text": "Does that name ring a bell?",
+   "ar": "الاسم ده مألوف ليك؟"
+  },
+  {
+   "spk": "B",
+   "text": "Yes, it is on the tip of my tongue.",
+   "ar": "أيوه، على طرف لساني."
+  },
+  {
+   "spk": "A",
+   "text": "This photo might jog your memory.",
+   "ar": "الصورة ممكن تنشط ذاكرتك."
+  },
+  {
+   "spk": "B",
+   "text": "Now I remember everything clearly.",
+   "ar": "دلوقتي فاكر كل حاجة بوضوح."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "mcq",
+   "q": "That name ___ a bell.",
+   "options": [
+    "rings",
+    "ring",
+    "ringing",
+    "ringed"
+   ],
+   "answer": 0,
+   "why": "rings a bell = مألوف."
+  },
+  {
+   "type": "mcq",
+   "q": "This photo ___ my memory.",
+   "options": [
+    "jogs",
+    "jog",
+    "jogged to",
+    "jogging"
+   ],
+   "answer": 0,
+   "why": "jogs my memory = بتنشط ذاكرتي."
+  },
+  {
+   "type": "mcq",
+   "q": "His name is on the ___ of my tongue.",
+   "options": [
+    "tip",
+    "top",
+    "edge",
+    "end"
+   ],
+   "answer": 0,
+   "why": "on the tip of my tongue."
+  },
+  {
+   "type": "mcq",
+   "q": "A small object kept to remember an event is a ___.",
+   "options": [
+    "memento",
+    "premonition",
+    "inkling",
+    "oblivion"
+   ],
+   "answer": 0,
+   "why": "memento = تذكار."
+  },
+  {
+   "type": "mcq",
+   "q": "The ability to see the future and prepare is ___.",
+   "options": [
+    "foresight",
+    "hindsight",
+    "retention",
+    "vividness"
+   ],
+   "answer": 0,
+   "why": "foresight = بصيرة."
+  },
+  {
+   "type": "mcq",
+   "q": "A short, true, entertaining story is an ___.",
+   "options": [
+    "anecdote",
+    "amnesia",
+    "oblivion",
+    "memorial"
+   ],
+   "answer": 0,
+   "why": "anecdote = حادثة قصيرة."
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"amnesia\" mean?",
+   "options": [
+    "إحياء ذكرى",
+    "فقدان ذاكرة",
+    "تذكار عزيز",
+    "تذكار"
+   ],
+   "answer": 1,
+   "why": "amnesia = فقدان ذاكرة"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"inkling\" mean?",
+   "options": [
+    "احتفاظ استبقاء",
+    "نسيان (عادة)",
+    "شرود ذهني",
+    "فكرة غامضة"
+   ],
+   "answer": 3,
+   "why": "inkling = فكرة غامضة"
+  },
+  {
+   "type": "fill",
+   "q": "I have no ___ of that day.",
+   "answers": [
+    "recollection"
+   ],
+   "why": "الكلمة المناسبة هنا: recollection (تذكر ذكرى)"
+  },
+  {
+   "type": "fill",
+   "q": "I had an ___ of the truth.",
+   "answers": [
+    "inkling"
+   ],
+   "why": "الكلمة المناسبة هنا: inkling (فكرة غامضة)"
+  },
+  {
+   "type": "fill",
+   "q": "They paid ___ to the victims.",
+   "answers": [
+    "tribute"
+   ],
+   "why": "الكلمة المناسبة هنا: tribute (تكريم إشادة)"
+  },
+  {
+   "type": "fill",
+   "q": "He told a funny ___.",
+   "answers": [
+    "anecdote"
+   ],
+   "why": "الكلمة المناسبة هنا: anecdote (طرائف حادثة قصيرة)"
+  },
+  {
+   "type": "order",
+   "words": [
+    "rings",
+    "name",
+    "That",
+    "bell.",
+    "a"
+   ],
+   "answer": "That name rings a bell.",
+   "hint": "الاسم ده مألوف ليا.",
+   "why": "الجملة الصح: That name rings a bell."
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الصورة بتنشط ذاكرتي.",
+   "answers": [
+    "This photo jogs my memory."
+   ],
+   "why": "الجملة: This photo jogs my memory."
+  },
+  {
+   "type": "order",
+   "words": [
+    "Does",
+    "name",
+    "that",
+    "bell?",
+    "ring",
+    "a"
+   ],
+   "answer": "Does that name ring a bell?",
+   "hint": "الاسم ده مألوف ليك؟",
+   "why": "الجملة الصح: Does that name ring a bell?"
+  },
+  {
+   "type": "translate",
+   "dir": "ar2t",
+   "prompt": "الصورة ممكن تنشط ذاكرتك.",
+   "answers": [
+    "This photo might jog your memory."
+   ],
+   "why": "الجملة: This photo might jog your memory."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "What does \"reminiscence\" mean?",
+   "options": [
+    "شرود ذهني",
+    "إحساس مسبق",
+    "تذكار عزيز",
+    "استرجاع ذكريات"
+   ],
+   "answer": 3,
+   "why": "reminiscence = استرجاع ذكريات"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"remembrance\" mean?",
+   "options": [
+    "إحياء ذكرى رسمي",
+    "شرود ذهني",
+    "إحساس مسبق",
+    "إحياء ذكرى"
+   ],
+   "answer": 3,
+   "why": "remembrance = إحياء ذكرى"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"retention\" mean?",
+   "options": [
+    "استرجاع ذكريات",
+    "نصب تذكاري",
+    "احتفاظ استبقاء",
+    "حيوية وضوح"
+   ],
+   "answer": 2,
+   "why": "retention = احتفاظ استبقاء"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"commemoration\" mean?",
+   "options": [
+    "إحياء ذكرى رسمي",
+    "تذكار",
+    "بصيرة استشراف",
+    "طرائف حادثة قصيرة"
+   ],
+   "answer": 0,
+   "why": "commemoration = إحياء ذكرى رسمي"
+  },
+  {
+   "type": "mcq",
+   "q": "What does \"tribute\" mean?",
+   "options": [
+    "استرجاع ذكريات",
+    "فكرة غامضة",
+    "تكريم إشادة",
+    "إحياء ذكرى"
+   ],
+   "answer": 2,
+   "why": "tribute = تكريم إشادة"
+  }
+ ]
+}
