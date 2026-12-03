@@ -103,7 +103,9 @@ export function mountOwner(ctx) {
     get('Living City');
     for (const r of rows) {
       const m = /^\[([^\]]+)\]\s*(.*)$/s.exec(r.title || ''); const A = get(m ? m[1] : 'Other'); const title = m ? m[2] : r.title; const kind = r.kind.slice(4);
-      const um = /^user: (.*)$/m.exec(r.body || ''); const user = um ? um[1].trim() : ''; const rest = String(r.body || '').replace(/^user: .*\n?/m, '').trim();
+      const um = /^user: (.*)$/m.exec(r.body || ''); const rest0 = String(r.body || '').replace(/^user: .*\n?/m, '').trim();
+      let device = '', rest = rest0; try { const j = JSON.parse(rest0); if (j && typeof j === 'object' && !Array.isArray(j)) { device = String(j.device || ''); rest = Object.entries(j).filter(([k]) => k !== 'device').map(([k, v]) => k + ': ' + (typeof v === 'object' ? JSON.stringify(v) : v)).join(' · '); } } catch { }
+      const user = um ? um[1].trim() : device ? 'device ' + device : '';
       A.events++; if (kind === 'signup') A.signups++;
       if (user) { let u = A.users.get(user); if (!u) A.users.set(user, u = { user, events: 0, first: r.at, last: 0, lastKind: '', lastTitle: '', signedUp: 0 }); u.events++; u.first = Math.min(u.first, r.at); if (r.at >= u.last) { u.last = r.at; u.lastKind = kind; u.lastTitle = title; } if (kind === 'signup' && !u.signedUp) u.signedUp = r.at; }
       A.recent.push({ at: r.at, when: fmt(r.at), kind, title, user, body: rest });
