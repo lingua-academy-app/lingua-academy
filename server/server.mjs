@@ -245,7 +245,7 @@ function stats(uid, lang) {
   const frozen = db.prepare('SELECT day FROM streak_freezes WHERE user_id=? AND lang=?').all(uid, lang).map(r => r.day);
   const days = [...new Set([...lessonDays, ...frozen])].sort().reverse();
   let streak = 0; let d = new Date(); if (days[0] !== dayStr()) d = new Date(Date.now() - 86400000);
-  for (;;) { const s = dayStr(d.getTime()); if (days.includes(s)) { streak++; d = new Date(d.getTime() - 86400000); } else break; }
+  for (;;) { const s = dayStr(d.getTime()); if (days.includes(s)) { if (lessonDays.includes(s)) streak++; d = new Date(d.getTime() - 86400000); } else break; }
   const streakFreezes = (db.prepare('SELECT freezes f FROM streak_state WHERE user_id=? AND lang=?').get(uid, lang) || { f: 1 }).f;
   const done = db.prepare('SELECT COUNT(*) c, COALESCE(AVG(best_score),0) a FROM progress p JOIN lessons l ON l.id=p.lesson_id WHERE p.user_id=? AND l.lang=?').get(uid, lang);
   const total = db.prepare('SELECT COUNT(*) c FROM lessons WHERE lang=? AND published=1').get(lang).c;
