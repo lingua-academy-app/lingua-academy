@@ -95,6 +95,21 @@ export function mountOwner(ctx) {
     json(res, 200, { ok: true, stored, duplicate });
   });
 
+  // External apps (e.g. Living City): summary built from the events stored by POST /api/owner/ingest (owner_notifs rows with kind ext_*, title "[App] ...", body "user: ...").
+  function externalSummary() {
+    const rows = db.prepare("SELECT at,kind,title,body FROM owner_notifs WHERE kind LIKE 'ext\\_%' ESCAPE '\\' ORDER BY at ASC, id ASC").all();
+    const apps = new Map(); const now = Date.now(), d7 = now - 7 * DAY, dayStart = cairoStart(dayOf(now));
+    const get = a => { if (!apps.has(a)) apps.set(a, { app: a, users: new Map(), signups: 0, events: 0, recent: [] }); return apps.get(a); };
+    get('Living City');
+    for (const r of rows) {
+      const m = /^\[([^\]]+)\]\s*(.*)$/s.exec(r.title || ''); const A = get(m ? m[1] : 'Other'); const title = m ? m[2] : r.title; const kind = r.kind.slice(4);
+      const um = /^user: (.*)$/m.exec(r.body || ''); const user = um ? um[1].trim() : ''; const rest = String(r.body || '').replace(/^user: .*\n?/m, '').trim();
+      A.events++; if (kind === 'signup') A.signups++;
+      if (user) { let u = A.users.get(user); if (!u) A.users.set(user, u = { user, events: 0, first: r.at, last: 0, lastKind: '', lastTitle: '', signedUp: 0 }); u.events++; u.first = Math.min(u.first, r.at); if (r.at >= u.last) { u.last = r.at; u.lastKind = kind; u.lastTitle = title; } if (kind === 'signup' && !u.signedUp) u.signedUp = r.at; }
+      A.recent.push({ at: r.at, when: fmt(r.at), kind, title, user, body: rest });
+    }
+    return [...apps.values()].map(A => { const us = [...A.users.values()].sort((a, b) => b.last - a.last); return { app: A.app, accounts: us.length, signups: A.signups, events: A.events, activeToday: us.filter(u => u.last >= dayStart).length, active7: us.filter(u => u.last >= d7).length, learners: us.slice(0, 200).map(u => ({ ...u, firstWhen: fmt(u.first), lastWhen: fmt(u.last), signedUpWhen: u.signedUp ? fmt(u.signedUp) : '' })), recent: A.recent.slice(-60).reverse() }; });
+  }
   // ---------- owner auth ----------
   function ownerAuth(req) {
     const t = (req.headers.authorization || '').replace(/^Bearer /, ''); if (!t) throw new HttpErr(401, 'Not signed in');
@@ -104,6 +119,7 @@ export function mountOwner(ctx) {
     return { id: s.owner_id, email: s.email, tokenHash: s.token_hash };
   }
   const O = (m, p, h) => R(m, '/api/owner' + p, async (req, res, q, pr) => h(ownerAuth(req), req, res, q, pr));
+  O('GET', '/external', async (o, req, res) => { json(res, 200, { apps: externalSummary() }); });
   const fails = new Map(); const failN = k => (fails.get(k) || []).filter(t => Date.now() - t < 900e3).length; const failAdd = k => fails.set(k, [...(fails.get(k) || []).filter(t => Date.now() - t < 900e3), Date.now()]);
   R('POST', '/api/owner/login', async (req, res) => {
     const b = await body(req); const email = String(b.email || '').trim().toLowerCase(), ip = req.socket.remoteAddress;
