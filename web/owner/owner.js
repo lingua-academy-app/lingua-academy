@@ -218,3 +218,6 @@ async function route() {
 async function start() { applyLook(); shell(); connect(); await route(); }
 window.addEventListener('hashchange', route);
 (async () => { if (!tok) return loginView(); try { const r = await api('/me'); me = r.owner; setUnread(r.unread); if (localStorage.getItem('owner_sound') == null && r.settings.soundDefault) sound = true; start(); } catch { /* signedOut already shown */ } })();
+
+// Auto-update: when the app comes back to the foreground (or every 5 min), reload if owner.js changed on the server.
+(() => { let etag = null; const chk = async () => { try { const r = await fetch('/owner/owner.js', { method: 'HEAD', cache: 'no-cache' }); const e = r.headers.get('etag'); if (!e) return; if (etag === null) etag = e; else if (e !== etag) location.reload(); } catch { } }; chk(); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') chk(); }); setInterval(chk, 300000); })();

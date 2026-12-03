@@ -53,10 +53,25 @@ export function mountOwner(ctx) {
   const clients = new Set();
   const emit = (ev, data) => { const m = `event: ${ev}\ndata: ${JSON.stringify(data)}\n\n`; for (const c of clients) { try { c.write(m); } catch { clients.delete(c); } } };
   const unread = () => db.prepare('SELECT COUNT(*) c FROM owner_notifs WHERE read=0').get().c;
+  // Readable Arabic text for events from external apps (stored raw as "[App] title" + "user: x" + JSON details).
+  const EXT_AR = { 'app opened': 'تم فتح التطبيق', 'opened a lesson': 'تم فتح درس', 'lesson complete': 'تم إكمال درس', 'lesson completed': 'تم إكمال درس', 'new signup': 'تسجيل حساب جديد', 'signup': 'تسجيل حساب جديد', 'login': 'تسجيل دخول', 'control_probe': 'رسالة اختبار اتصال' };
+  const EXT_KEY = { lesson: 'الدرس', note: 'ملاحظة', probe: 'رمز الاختبار', score: 'النتيجة', level: 'المستوى', device: 'الجهاز' };
+  function prettyExt(n) {
+    if (!n || !String(n.kind || '').startsWith('ext_')) return n;
+    const m = /^\[([^\]]+)\]\s*(.*)$/s.exec(n.title || ''); const app = m ? m[1] : '', raw = m ? m[2] : n.title || ''; const kind = n.kind.slice(4);
+    const um = /^user: (.*)$/m.exec(n.body || ''); const rest = String(n.body || '').replace(/^user: .*\n?/m, '').trim();
+    let obj = null; try { const j = JSON.parse(rest); if (j && typeof j === 'object' && !Array.isArray(j)) obj = j; } catch { }
+    const lesson = obj && obj.lesson ? String(obj.lesson) : '';
+    let ar = EXT_AR[raw.trim().toLowerCase()] || EXT_AR[kind]; if (ar && lesson && /درس$/.test(ar)) ar += ' ' + lesson;
+    const title = ar || raw; const who = um ? um[1].trim() : obj && obj.device ? 'جهاز ' + obj.device : '';
+    const lines = []; if (who) lines.push('المتعلم: ' + who);
+    if (obj) { for (const [k, v] of Object.entries(obj)) { if (k === 'device' || (k === 'lesson' && ar && lesson)) continue; lines.push((EXT_KEY[k] || k) + ': ' + (typeof v === 'object' ? JSON.stringify(v) : v)); } } else if (rest) lines.push(rest);
+    return { ...n, title: app ? `[${app}] ${title}` : title, body: lines.join('\n'), _title: title, _who: who, _detail: lines.filter(l => !l.startsWith('المتعلم: ')).join(' · ') };
+  }
   function notify(kind, title, bodyText, userId, dedupe, { silent = false, read = 0, at = Date.now() } = {}) {
     const r = db.prepare('INSERT OR IGNORE INTO owner_notifs(at,kind,title,body,user_id,read,dedupe) VALUES(?,?,?,?,?,?,?)').run(at, kind, title, bodyText || '', userId ?? null, read, dedupe || null);
     if (!r.changes) return null; const n = { id: +r.lastInsertRowid, at, kind, title, body: bodyText || '', userId: userId ?? null, read: !!read };
-    if (!silent) emit('notif', { notif: n, unread: unread() }); return n;
+    if (!silent) emit('notif', { notif: prettyExt(n), unread: unread() }); return n;
   }
   // New registered users: one notification per user id (unique key), covers guest upgrades and rows created by any other path.
   function scanSignups(initial = false) {
@@ -108,7 +123,7 @@ export function mountOwner(ctx) {
       const user = um ? um[1].trim() : device ? 'device ' + device : '';
       A.events++; if (kind === 'signup') A.signups++;
       if (user) { let u = A.users.get(user); if (!u) A.users.set(user, u = { user, events: 0, first: r.at, last: 0, lastKind: '', lastTitle: '', signedUp: 0 }); u.events++; u.first = Math.min(u.first, r.at); if (r.at >= u.last) { u.last = r.at; u.lastKind = kind; u.lastTitle = title; } if (kind === 'signup' && !u.signedUp) u.signedUp = r.at; }
-      A.recent.push({ at: r.at, when: fmt(r.at), kind, title, user, body: rest });
+      { const P = prettyExt({ kind: r.kind, title: r.title, body: r.body }); A.recent.push({ at: r.at, when: fmt(r.at), kind, title: P._title, user, body: P._detail }); }
     }
     return [...apps.values()].map(A => { const us = [...A.users.values()].sort((a, b) => b.last - a.last); return { app: A.app, accounts: us.length, signups: A.signups, events: A.events, activeToday: us.filter(u => u.last >= dayStart).length, active7: us.filter(u => u.last >= d7).length, learners: us.slice(0, 200).map(u => ({ ...u, firstWhen: fmt(u.first), lastWhen: fmt(u.last), signedUpWhen: u.signedUp ? fmt(u.signedUp) : '' })), recent: A.recent.slice(-60).reverse() }; });
   }
@@ -302,7 +317,7 @@ export function mountOwner(ctx) {
   O('GET', '/notifications', async (o, req, res, q) => {
     const w = [], p = []; const s = (q.get('q') || '').trim().toLowerCase(); if (s) { w.push('(LOWER(title) LIKE ? OR LOWER(body) LIKE ?)'); p.push('%' + s + '%', '%' + s + '%'); }
     if (q.get('unread') === '1') w.push('read=0'); if (q.get('kind')) { w.push('kind=?'); p.push(q.get('kind')); } const wh = w.length ? ' WHERE ' + w.join(' AND ') : ''; const size = Math.min(100, +q.get('size') || 30), page = Math.max(1, +q.get('page') || 1);
-    const total = db.prepare('SELECT COUNT(*) c FROM owner_notifs' + wh).get(...p).c; json(res, 200, { total, page, size, unread: unread(), items: db.prepare('SELECT id,at,kind,title,body,user_id,read FROM owner_notifs' + wh + ' ORDER BY at DESC, id DESC LIMIT ? OFFSET ?').all(...p, size, (page - 1) * size).map(n => ({ ...n, read: !!n.read, when: fmt(n.at) })) });
+    const total = db.prepare('SELECT COUNT(*) c FROM owner_notifs' + wh).get(...p).c; json(res, 200, { total, page, size, unread: unread(), items: db.prepare('SELECT id,at,kind,title,body,user_id,read FROM owner_notifs' + wh + ' ORDER BY at DESC, id DESC LIMIT ? OFFSET ?').all(...p, size, (page - 1) * size).map(n => { const p = prettyExt(n); return { id: n.id, at: n.at, kind: n.kind, title: p.title, body: p.body, user_id: n.user_id, read: !!n.read, when: fmt(n.at) }; }) });
   });
   O('POST', '/notifications/read', async (o, req, res) => { const b = await body(req); const val = b.read === false ? 0 : 1; if (b.all) db.prepare('UPDATE owner_notifs SET read=?').run(val); else { const ids = (Array.isArray(b.ids) ? b.ids : []).map(Number).filter(Number.isInteger).slice(0, 500); for (const i of ids) db.prepare('UPDATE owner_notifs SET read=? WHERE id=?').run(val, i); } emit('unread', { unread: unread() }); json(res, 200, { unread: unread() }); });
   O('GET', '/audit', async (o, req, res, q) => {
