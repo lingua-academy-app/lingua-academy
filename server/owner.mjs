@@ -121,7 +121,8 @@ export function mountOwner(ctx) {
     return { id: s.owner_id, email: s.email, tokenHash: s.token_hash };
   }
   const O = (m, p, h) => R(m, '/api/owner' + p, async (req, res, q, pr) => h(ownerAuth(req), req, res, q, pr));
-  O('GET', '/external', async (o, req, res) => { json(res, 200, { apps: externalSummary() }); });
+  let extCache = { at: 0, v: null };
+  O('GET', '/external', async (o, req, res) => { if (!extCache.v || Date.now() - extCache.at > 10000) extCache = { at: Date.now(), v: externalSummary() }; json(res, 200, { apps: extCache.v }); });
   const fails = new Map(); const failN = k => (fails.get(k) || []).filter(t => Date.now() - t < 900e3).length; const failAdd = k => fails.set(k, [...(fails.get(k) || []).filter(t => Date.now() - t < 900e3), Date.now()]);
   R('POST', '/api/owner/login', async (req, res) => {
     const b = await body(req); const email = String(b.email || '').trim().toLowerCase(), ip = req.socket.remoteAddress;
