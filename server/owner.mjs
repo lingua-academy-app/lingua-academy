@@ -74,6 +74,27 @@ export function mountOwner(ctx) {
   ctx.hooks.onSignup = () => setImmediate(() => { try { scanSignups(); } catch (e) { console.error(e.message); } });
   ctx.hooks.notify = (kind, title, text, dedupe) => notify(kind, title, text, null, dedupe);
 
+  // ---------- external-app activity ingest (e.g. Living City) ----------
+  // POST /api/owner/ingest, header x-ingest-key = INGEST_KEY (env, min 24 chars). Body: {app, user, kind, title, body, at, dedupe}.
+  // Events land in the same owner notifications feed as the academy's own activity. dedupe makes retries safe (same app+dedupe = stored once).
+  R('POST', '/api/owner/ingest', async (req, res) => {
+    const key = String(env.INGEST_KEY || ''), got = String(req.headers['x-ingest-key'] || '');
+    if (limited('ingest' + req.socket.remoteAddress, 1200, 3600e3)) throw new HttpErr(429, 'Too many requests');
+    const a = Buffer.from(got), b2 = Buffer.from(key);
+    if (key.length < 24 || a.length !== b2.length || !crypto.timingSafeEqual(a, b2)) throw new HttpErr(401, 'Unauthorized');
+    const b = await body(req); const list = Array.isArray(b.events) ? b.events.slice(0, 100) : [b]; let stored = 0, duplicate = 0;
+    const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+    for (const e of list) {
+      const app = clean(e.app, 40), user = clean(e.user, 120), kind = clean(e.kind, 30).toLowerCase().replace(/[^a-z0-9_]/g, '_'), dedupe = clean(e.dedupe, 120);
+      if (!app || !kind || !dedupe) throw new HttpErr(400, 'app, kind and dedupe are required');
+      const t = Number.isFinite(+e.at) && +e.at > 0 ? +e.at : Date.parse(e.at); const at = Number.isFinite(t) && t > 0 && t <= Date.now() + 3600e3 ? t : Date.now();
+      const title = clean(e.title, 160) || `${app}: ${user || kind}`;
+      const n = notify('ext_' + kind, `[${app}] ${title}`, [user && 'user: ' + user, clean(e.body, 1000)].filter(Boolean).join('\n'), null, 'ext:' + app + ':' + dedupe, { at });
+      if (n) stored++; else duplicate++;
+    }
+    json(res, 200, { ok: true, stored, duplicate });
+  });
+
   // ---------- owner auth ----------
   function ownerAuth(req) {
     const t = (req.headers.authorization || '').replace(/^Bearer /, ''); if (!t) throw new HttpErr(401, 'Not signed in');
