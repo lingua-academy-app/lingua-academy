@@ -42704,5 +42704,1872 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 24,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Wohnen und Hausarbeit",
+  "id": "de-b2-u24-l1",
+  "order": 1,
+  "title": "Häuser und Möbel: lassen mit Infinitiv",
+  "goal": "تستخدم lassen + Infinitiv عشان تقول إن حد تاني بيعمل حاجة، أو إن الحاجة ممكن تتعمل.",
+  "explain_ar": "lassen فعل مساعد: Ich lasse die Küche renovieren (بخلي حد يجددها). وكمان بيجي بمعنى الإمكانية: Das lässt sich reparieren (ده ممكن يتصلح). بنشوف كمان sich lassen وlassen في الماضي.",
+  "vocab": [
+   {
+    "w": "das Haus",
+    "ipa": "/das haʊ̯s/",
+    "ar": "البيت",
+    "pron": "داس هاوس",
+    "pos": "Nomen",
+    "ex": "Wir lassen das Haus streichen.",
+    "ex_ar": "إحنا خلّينا البيت يتدهن.",
+    "rel": "die Häuser",
+    "use": "الجمع: die Häuser."
+   },
+   {
+    "w": "die Wohnung",
+    "ipa": "/diː ˈvoːnʊŋ/",
+    "ar": "الشقة",
+    "pron": "دي ڤونونج",
+    "pos": "Nomen",
+    "ex": "Sie lässt die Wohnung neu einrichten.",
+    "ex_ar": "هي بتخلي الشقة تتأثث من جديد.",
+    "rel": "die Wohnungen",
+    "use": "الجمع: die Wohnungen."
+   },
+   {
+    "w": "das Wohnzimmer",
+    "ipa": "/das ˈvoːnt͡sɪmɐ/",
+    "ar": "الصالة",
+    "pron": "داس ڤونتسيمر",
+    "pos": "Nomen",
+    "ex": "Im Wohnzimmer lassen wir einen Schrank bauen.",
+    "ex_ar": "في الصالة خلّينا حد يعمل دولاب.",
+    "rel": "die Wohnzimmer",
+    "use": "الجمع: die Wohnzimmer."
+   },
+   {
+    "w": "das Schlafzimmer",
+    "ipa": "/das ˈʃlaːft͡sɪmɐ/",
+    "ar": "غرفة النوم",
+    "pron": "داس شلافتسيمر",
+    "pos": "Nomen",
+    "ex": "Das Schlafzimmer lässt sich gut verdunkeln.",
+    "ex_ar": "غرفة النوم ممكن تتعتم كويس.",
+    "rel": "die Schlafzimmer",
+    "use": "الجمع: die Schlafzimmer."
+   },
+   {
+    "w": "die Küche",
+    "ipa": "/diː ˈkʏçə/",
+    "ar": "المطبخ",
+    "pron": "دي كيشه",
+    "pos": "Nomen",
+    "ex": "Wir lassen die Küche modernisieren.",
+    "ex_ar": "إحنا بنخلي المطبخ يتجدد.",
+    "rel": "die Küchen",
+    "use": "الجمع: die Küchen."
+   },
+   {
+    "w": "das Bad",
+    "ipa": "/das baːt/",
+    "ar": "الحمام",
+    "pron": "داس باد",
+    "pos": "Nomen",
+    "ex": "Das Bad muss renoviert werden.",
+    "ex_ar": "الحمام لازم يتجدد.",
+    "rel": "die Bäder",
+    "use": "الجمع: die Bäder."
+   },
+   {
+    "w": "der Balkon",
+    "ipa": "/deːɐ̯ balˈkɔŋ/",
+    "ar": "البلكونة",
+    "pron": "دير بالكونج",
+    "pos": "Nomen",
+    "ex": "Auf dem Balkon lassen wir Blumen pflanzen.",
+    "ex_ar": "في البلكونة خلّينا نزرع ورد.",
+    "rel": "die Balkone",
+    "use": "الجمع: die Balkone."
+   },
+   {
+    "w": "der Keller",
+    "ipa": "/deːɐ̯ ˈkɛlɐ/",
+    "ar": "القبو",
+    "pron": "دير كيلر",
+    "pos": "Nomen",
+    "ex": "Im Keller lässt sich viel verstauen.",
+    "ex_ar": "في القبو ممكن تخزّن حاجات كتير.",
+    "rel": "die Keller",
+    "use": "الجمع: die Keller."
+   },
+   {
+    "w": "der Flur",
+    "ipa": "/deːɐ̯ fluːɐ̯/",
+    "ar": "الصالة الداخلية",
+    "pron": "دير فلور",
+    "pos": "Nomen",
+    "ex": "Im Flur lassen wir einen Spiegel aufhängen.",
+    "ex_ar": "في الصالة خلّينا نعلّق مراية.",
+    "rel": "die Flure",
+    "use": "الجمع: die Flure."
+   },
+   {
+    "w": "der Schrank",
+    "ipa": "/deːɐ̯ ʃʁaŋk/",
+    "ar": "الدولاب",
+    "pron": "دير شرانك",
+    "pos": "Nomen",
+    "ex": "Ich lasse den Schrank an die Wand montieren.",
+    "ex_ar": "هخلّي الدولاب يتثبت في الحيطة.",
+    "rel": "die Schränke",
+    "use": "الجمع: die Schränke."
+   },
+   {
+    "w": "das Regal",
+    "ipa": "/das ʁeˈɡaːl/",
+    "ar": "الرف",
+    "pron": "داس ريجال",
+    "pos": "Nomen",
+    "ex": "Das Regal lässt sich leicht aufbauen.",
+    "ex_ar": "الرف ممكن يتركب بسهولة.",
+    "rel": "die Regale",
+    "use": "الجمع: die Regale."
+   },
+   {
+    "w": "das Sofa",
+    "ipa": "/das ˈzoːfa/",
+    "ar": "الكنبة",
+    "pron": "داس زوڤا",
+    "pos": "Nomen",
+    "ex": "Wir haben das Sofa neu beziehen lassen.",
+    "ex_ar": "خلّينا الكنبة تتكسى من جديد.",
+    "rel": "die Sofas",
+    "use": "الجمع: die Sofas."
+   },
+   {
+    "w": "der Tisch",
+    "ipa": "/deːɐ̯ tɪʃ/",
+    "ar": "الترابيزة",
+    "pron": "دير تيش",
+    "pos": "Nomen",
+    "ex": "Lass den Tisch bitte reparieren.",
+    "ex_ar": "خلي الترابيزة تتصلح لو سمحت.",
+    "rel": "die Tische",
+    "use": "الجمع: die Tische."
+   },
+   {
+    "w": "der Stuhl",
+    "ipa": "/deːɐ̯ ʃtuːl/",
+    "ar": "الكرسي",
+    "pron": "دير شتول",
+    "pos": "Nomen",
+    "ex": "Der Stuhl lässt sich zusammenklappen.",
+    "ex_ar": "الكرسي ممكن يتطبق.",
+    "rel": "die Stühle",
+    "use": "الجمع: die Stühle."
+   },
+   {
+    "w": "das Bett",
+    "ipa": "/das bɛt/",
+    "ar": "السرير",
+    "pron": "داس بيت",
+    "pos": "Nomen",
+    "ex": "Wir lassen ein neues Bett liefern.",
+    "ex_ar": "هنخلي سرير جديد يتوصّل.",
+    "rel": "die Betten",
+    "use": "الجمع: die Betten."
+   },
+   {
+    "w": "die Lampe",
+    "ipa": "/diː ˈlampə/",
+    "ar": "اللمبة/النجفة",
+    "pron": "دي لامبه",
+    "pos": "Nomen",
+    "ex": "Ich lasse die Lampe im Wohnzimmer anbringen.",
+    "ex_ar": "هخلّي النجفة تتركب في الصالة.",
+    "rel": "die Lampen",
+    "use": "الجمع: die Lampen."
+   },
+   {
+    "w": "der Teppich",
+    "ipa": "/deːɐ̯ ˈtɛpɪç/",
+    "ar": "السجادة",
+    "pron": "دير تيبish",
+    "pos": "Nomen",
+    "ex": "Der Teppich lässt sich gut reinigen.",
+    "ex_ar": "السجادة ممكن تتنضف كويس.",
+    "rel": "die Teppiche",
+    "use": "الجمع: die Teppiche."
+   },
+   {
+    "w": "der Vorhang",
+    "ipa": "/deːɐ̯ ˈfoːɐ̯haŋ/",
+    "ar": "الستارة",
+    "pron": "دير فور هانج",
+    "pos": "Nomen",
+    "ex": "Lass die Vorhänge bitte kürzen.",
+    "ex_ar": "خلي الستاير تتقصّر لو سمحت.",
+    "rel": "die Vorhänge",
+    "use": "الجمع: die Vorhänge."
+   },
+   {
+    "w": "die Heizung",
+    "ipa": "/diː ˈhaɪ̯t͡sʊŋ/",
+    "ar": "التدفئة",
+    "pron": "دي هايتسونج",
+    "pos": "Nomen",
+    "ex": "Die Heizung lässt sich nicht mehr regeln.",
+    "ex_ar": "التدفئة مش ممكن تتحكم فيها تاني.",
+    "rel": "heizen",
+    "use": "فعل: heizen."
+   },
+   {
+    "w": "die Miete",
+    "ipa": "/diː ˈmiːtə/",
+    "ar": "الإيجار",
+    "pron": "دي ميته",
+    "pos": "Nomen",
+    "ex": "Die Miete lässt sich kaum senken.",
+    "ex_ar": "الإيجار صعب يتقلل.",
+    "rel": "mieten",
+    "use": "فعل: mieten."
+   }
+  ],
+  "grammar": {
+   "title": "lassen + Infinitiv",
+   "ar": "(1) lassen + Infinitiv = بخلي حد تاني يعمل حاجة: Ich lasse die Küche renovieren. (2) المفعول به اللي بيعمل الفعل بيجي في النصب لو موجود: Ich lasse den Handwerker kommen. (3) sich lassen + Infinitiv = ممكن/بيحصل من نفسه: Das lässt sich reparieren. (4) sich etwas machen lassen = أعمل حاجة عند حد: Ich lasse mir die Haare schneiden. (5) الماضي: ich ließ، habe … lassen (مش gelassen مع الفعل التاني): Ich habe das Haus streichen lassen. (6) في الجمل الثانوية: …, weil ich das Haus streichen lasse.",
+   "examples": [
+    [
+     "Ich lasse die Küche renovieren.",
+     "هخلّي المطبخ يتجدد."
+    ],
+    [
+     "Das lässt sich leicht reparieren.",
+     "ده ممكن يتصلح بسهولة."
+    ],
+    [
+     "Ich habe mir die Haare schneiden lassen.",
+     "قصّيت شعري عند الحلاق."
+    ],
+    [
+     "Lass die Vorhänge bitte kürzen.",
+     "خلي الستاير تتقصّر لو سمحت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie wollt ihr die Wohnung einrichten?",
+    "ar": "هتأثثوا الشقة إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Wir lassen die Küche komplett erneuern.",
+    "ar": "هنخلي المطبخ يتجدد بالكامل."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Möbel?",
+    "ar": "والأثاث؟"
+   },
+   {
+    "spk": "B",
+    "text": "Den Schrank lassen wir an die Wand montieren.",
+    "ar": "الدولاب هنخليه يتثبت في الحيطة."
+   },
+   {
+    "spk": "A",
+    "text": "Kann man das alte Sofa noch retten?",
+    "ar": "الكنبة القديمة ممكن تتصلح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, das lässt sich neu beziehen.",
+    "ar": "أيوه، ممكن تتكسى من جديد."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ die Küche renovieren.",
+    "options": [
+     "lasse",
+     "lass",
+     "lässt",
+     "lassen"
+    ],
+    "answer": 0,
+    "why": "ich + lassen ← lasse."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Fenster ___ sich leicht öffnen.",
+    "options": [
+     "lässt",
+     "lasse",
+     "lassen",
+     "ließ"
+    ],
+    "answer": 0,
+    "why": "sich lassen في المضارع مع das ← lässt."
+   },
+   {
+    "type": "mcq",
+    "q": "Er ___ sich die Haare schneiden.",
+    "options": [
+     "lässt",
+     "lasse",
+     "lassen",
+     "gelassen"
+    ],
+    "answer": 0,
+    "why": "er + lassen ← lässt."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben das Haus streichen ___.",
+    "options": [
+     "lassen",
+     "gelassen",
+     "lasst",
+     "ließ"
+    ],
+    "answer": 0,
+    "why": "الماضي: habe + Infinitiv + lassen."
+   },
+   {
+    "type": "mcq",
+    "q": "___ den Tisch bitte reparieren!",
+    "options": [
+     "Lass",
+     "Lässt",
+     "Lassen",
+     "Ließ"
+    ],
+    "answer": 0,
+    "why": "أمر مع du ← Lass."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich ___ den Handwerker morgen kommen.",
+    "options": [
+     "lasse",
+     "lässt",
+     "lassen",
+     "ließ"
+    ],
+    "answer": 0,
+    "why": "ich + lasse."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Heizung lässt sich nicht mehr ___.",
+    "options": [
+     "regeln",
+     "regelt",
+     "geregelt",
+     "regeln lassen"
+    ],
+    "answer": 0,
+    "why": "sich lassen + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie hat sich ein neues Regal ___ lassen.",
+    "options": [
+     "bauen",
+     "gebaut",
+     "baut",
+     "bauen lassen"
+    ],
+    "answer": 0,
+    "why": "lassen + Infinitiv، والـ Partizip مش مستخدم."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Miete lässt sich kaum ___.",
+    "options": [
+     "senken",
+     "senkt",
+     "gesenkt",
+     "zu senken"
+    ],
+    "answer": 0,
+    "why": "sich lassen + Infinitiv من غير zu."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir lassen die Vorhänge ___.",
+    "options": [
+     "kürzen",
+     "kürzt",
+     "gekürzt",
+     "zu kürzen"
+    ],
+    "answer": 0,
+    "why": "lassen + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Sofa ___ sich neu beziehen.",
+    "options": [
+     "lässt",
+     "lasse",
+     "lassen",
+     "ließ"
+    ],
+    "answer": 0,
+    "why": "das Sofa ← lässt."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe mir die Wohnung ___ zeigen lassen.",
+    "options": [
+     "zeigen",
+     "gezeigt",
+     "zeigt",
+     "zu zeigen"
+    ],
+    "answer": 0,
+    "why": "lassen + Infinitiv، مش Partizip."
+   },
+   {
+    "type": "mcq",
+    "q": "___ du dir das Bad renovieren?",
+    "options": [
+     "Lässt",
+     "Lass",
+     "Lassen",
+     "Ließ"
+    ],
+    "answer": 0,
+    "why": "du + lassen ← lässt."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Schrank = ?",
+    "options": [
+     "الدولاب",
+     "الرف",
+     "السرير",
+     "الكرسي"
+    ],
+    "answer": 0,
+    "why": "der Schrank = الدولاب."
+   },
+   {
+    "type": "mcq",
+    "q": "der Vorhang = ?",
+    "options": [
+     "الستارة",
+     "السجادة",
+     "البلكونة",
+     "التدفئة"
+    ],
+    "answer": 0,
+    "why": "der Vorhang = الستارة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Miete = ?",
+    "options": [
+     "الإيجار",
+     "التدفئة",
+     "المطبخ",
+     "القبو"
+    ],
+    "answer": 0,
+    "why": "die Miete = الإيجار."
+   },
+   {
+    "type": "mcq",
+    "q": "der Flur = ?",
+    "options": [
+     "الصالة الداخلية",
+     "الحمام",
+     "غرفة النوم",
+     "القبو"
+    ],
+    "answer": 0,
+    "why": "der Flur = الصالة الداخلية."
+   },
+   {
+    "type": "mcq",
+    "q": "das Regal = ?",
+    "options": [
+     "الرف",
+     "الدولاب",
+     "الكنبة",
+     "الترابيزة"
+    ],
+    "answer": 0,
+    "why": "das Regal = الرف."
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 24,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Wohnen und Hausarbeit",
+  "id": "de-b2-u24-l2",
+  "order": 2,
+  "title": "Hausarbeit und Geräte: gewohnt sein und sich gewöhnen",
+  "goal": "تفرّق بين gewohnt sein (متعوّد على حاجة) وsich gewöhnen an (بيتعوّد دلوقتي).",
+  "explain_ar": "Ich bin es gewohnt, früh aufzustehen = أنا متعوّد أصحى بدري. وIch gewöhne mich an den Lärm = أنا بتعوّد على الدوشة. الأول وصف حالة ثابتة، والتاني عملية بتتغير.",
+  "vocab": [
+   {
+    "w": "die Hausarbeit",
+    "ipa": "/diː ˈhaʊ̯sʔaʁbaɪ̯t/",
+    "ar": "شغل البيت",
+    "pron": "دي هاوسأربايت",
+    "pos": "Nomen",
+    "ex": "Ich bin es gewohnt, die Hausarbeit allein zu machen.",
+    "ex_ar": "أنا متعوّد أعمل شغل البيت لوحدي.",
+    "rel": "die Hausarbeiten",
+    "use": "الجمع: die Hausarbeiten."
+   },
+   {
+    "w": "der Haushalt",
+    "ipa": "/deːɐ̯ ˈhaʊ̯shalt/",
+    "ar": "البيت/شؤون المنزل",
+    "pron": "دير هاوسهالت",
+    "pos": "Nomen",
+    "ex": "Wir teilen uns den Haushalt.",
+    "ex_ar": "إحنا بنتقسم شغل البيت.",
+    "rel": "die Haushalte",
+    "use": "الجمع: die Haushalte."
+   },
+   {
+    "w": "das Geschirr",
+    "ipa": "/das ɡəˈʃɪʁ/",
+    "ar": "المواعين",
+    "pron": "داس جشير",
+    "pos": "Nomen",
+    "ex": "Das Geschirr muss noch gespült werden.",
+    "ex_ar": "المواعين لسه محتاجة تتغسل.",
+    "rel": "—",
+    "use": "بيتستخدم من غير جمع."
+   },
+   {
+    "w": "die Wäsche",
+    "ipa": "/diː ˈvɛʃə/",
+    "ar": "الغسيل",
+    "pron": "دي ڤيشه",
+    "pos": "Nomen",
+    "ex": "Ich habe die Wäsche aufgehängt.",
+    "ex_ar": "علّقت الغسيل.",
+    "rel": "waschen",
+    "use": "فعل: waschen."
+   },
+   {
+    "w": "der Staub",
+    "ipa": "/deːɐ̯ ʃtaʊ̯p/",
+    "ar": "التراب",
+    "pron": "دير شتاوب",
+    "pos": "Nomen",
+    "ex": "Der Staub liegt überall.",
+    "ex_ar": "التراب في كل حتة.",
+    "rel": "staubig",
+    "use": "صفة: staubig."
+   },
+   {
+    "w": "der Staubsauger",
+    "ipa": "/deːɐ̯ ˈʃtaʊ̯pzaʊ̯ɡɐ/",
+    "ar": "المكنسة الكهربائية",
+    "pron": "دير شتاوبزاوجر",
+    "pos": "Nomen",
+    "ex": "Der Staubsauger ist schon wieder kaputt.",
+    "ex_ar": "المكنسة باظت تاني.",
+    "rel": "staubsaugen",
+    "use": "فعل: staubsaugen."
+   },
+   {
+    "w": "die Waschmaschine",
+    "ipa": "/diː ˈvaʃmaʃiːnə/",
+    "ar": "الغسالة",
+    "pron": "دي ڤاشماشينه",
+    "pos": "Nomen",
+    "ex": "Die Waschmaschine läuft seit einer Stunde.",
+    "ex_ar": "الغسالة شغالة من ساعة.",
+    "rel": "—",
+    "use": "الجمع: die Waschmaschinen."
+   },
+   {
+    "w": "der Geschirrspüler",
+    "ipa": "/deːɐ̯ ɡəˈʃɪʁʃpyːlɐ/",
+    "ar": "غسالة المواعين",
+    "pron": "دير جشيرشبيلر",
+    "pos": "Nomen",
+    "ex": "Den Geschirrspüler benutzen wir jeden Tag.",
+    "ex_ar": "بنستخدم غسالة المواعين كل يوم.",
+    "rel": "spülen",
+    "use": "فعل: spülen."
+   },
+   {
+    "w": "der Kühlschrank",
+    "ipa": "/deːɐ̯ ˈkyːlʃʁaŋk/",
+    "ar": "التلاجة",
+    "pron": "دير كيلشرانك",
+    "pos": "Nomen",
+    "ex": "Der Kühlschrank ist fast leer.",
+    "ex_ar": "التلاجة فاضية تقريبًا.",
+    "rel": "kühl",
+    "use": "صفة: kühl."
+   },
+   {
+    "w": "der Herd",
+    "ipa": "/deːɐ̯ heːɐ̯t/",
+    "ar": "البوتاجاز",
+    "pron": "دير هيرد",
+    "pos": "Nomen",
+    "ex": "Der Herd ist noch heiß.",
+    "ex_ar": "البوتاجاز لسه سخن.",
+    "rel": "—",
+    "use": "الجمع: die Herde."
+   },
+   {
+    "w": "der Backofen",
+    "ipa": "/deːɐ̯ ˈbakʔoːfn̩/",
+    "ar": "الفرن",
+    "pron": "دير باكأوفن",
+    "pos": "Nomen",
+    "ex": "Ich bin es nicht gewohnt, mit Gas zu kochen.",
+    "ex_ar": "أنا مش متعوّد أطبخ بالغاز.",
+    "rel": "backen",
+    "use": "فعل: backen."
+   },
+   {
+    "w": "die Mikrowelle",
+    "ipa": "/diː ˈmiːkʁoˌvɛlə/",
+    "ar": "الميكروويف",
+    "pron": "دي ميكروڤيله",
+    "pos": "Nomen",
+    "ex": "Die Mikrowelle lässt sich schnell reinigen.",
+    "ex_ar": "الميكروويف ممكن يتنضف بسرعة.",
+    "rel": "—",
+    "use": "الجمع: die Mikrowellen."
+   },
+   {
+    "w": "der Wasserkocher",
+    "ipa": "/deːɐ̯ ˈvasɐkɔxɐ/",
+    "ar": "الكاتيل",
+    "pron": "دير ڤاسركوخر",
+    "pos": "Nomen",
+    "ex": "Der Wasserkocher kocht in zwei Minuten.",
+    "ex_ar": "الكاتيل بيغلي في دقيقتين.",
+    "rel": "kochen",
+    "use": "فعل: kochen."
+   },
+   {
+    "w": "der Besen",
+    "ipa": "/deːɐ̯ ˈbeːzn̩/",
+    "ar": "المقشة",
+    "pron": "دير بيزن",
+    "pos": "Nomen",
+    "ex": "Nimm den Besen für den Flur.",
+    "ex_ar": "خد المقشة للصالة.",
+    "rel": "kehren",
+    "use": "فعل: kehren."
+   },
+   {
+    "w": "der Lappen",
+    "ipa": "/deːɐ̯ ˈlapn̩/",
+    "ar": "قطعة القماش للتنضيف",
+    "pron": "دير لابن",
+    "pos": "Nomen",
+    "ex": "Der Lappen ist zu nass.",
+    "ex_ar": "القماشة مبلولة أوي.",
+    "rel": "—",
+    "use": "الجمع: die Lappen."
+   },
+   {
+    "w": "das Bügeleisen",
+    "ipa": "/das ˈbyːɡl̩ʔaɪ̯zn̩/",
+    "ar": "المكواة",
+    "pron": "داس بيجلآيزن",
+    "pos": "Nomen",
+    "ex": "Ich bin es gewohnt, alles zu bügeln.",
+    "ex_ar": "أنا متعوّد أكوي كل حاجة.",
+    "rel": "bügeln",
+    "use": "فعل: bügeln."
+   },
+   {
+    "w": "der Müll",
+    "ipa": "/deːɐ̯ mʏl/",
+    "ar": "الزبالة",
+    "pron": "دير ميل",
+    "pos": "Nomen",
+    "ex": "Bring bitte den Müll runter.",
+    "ex_ar": "نزّل الزبالة لو سمحت.",
+    "rel": "—",
+    "use": "من غير جمع."
+   },
+   {
+    "w": "die Spüle",
+    "ipa": "/diː ˈʃpyːlə/",
+    "ar": "حوض المطبخ",
+    "pron": "دي شبيوله",
+    "pos": "Nomen",
+    "ex": "Die Spüle ist verstopft.",
+    "ex_ar": "حوض المطبخ مسدود.",
+    "rel": "spülen",
+    "use": "فعل: spülen."
+   },
+   {
+    "w": "das Waschbecken",
+    "ipa": "/das ˈvaʃbɛkn̩/",
+    "ar": "حوض الغسيل",
+    "pron": "داس ڤاشبكن",
+    "pos": "Nomen",
+    "ex": "Im Bad gewöhne ich mich an das kalte Wasser.",
+    "ex_ar": "في الحمام بتعوّد على المية الباردة.",
+    "rel": "waschen",
+    "use": "فعل: waschen."
+   },
+   {
+    "w": "die Steckdose",
+    "ipa": "/diː ˈʃtɛkdoːzə/",
+    "ar": "الفيشة/المقبس",
+    "pron": "دي شتيكدوزه",
+    "pos": "Nomen",
+    "ex": "Die Steckdose ist defekt.",
+    "ex_ar": "المقبس باظ.",
+    "rel": "—",
+    "use": "الجمع: die Steckdosen."
+   }
+  ],
+  "grammar": {
+   "title": "gewohnt sein vs. sich gewöhnen",
+   "ar": "(1) gewohnt sein = متعوّد على حاجة (حالة ثابتة): Ich bin es gewohnt, früh aufzustehen. الضمير es لازم مع جملة zu. (2) sich gewöhnen an + Akkusativ = بيتعوّد على حاجة (عملية): Ich gewöhne mich langsam an den Lärm. (3) الماضي: Ich habe mich daran gewöhnt. (4) الفرق: Ich bin daran gewöhnt = خلاص اتعوّدت / Ich gewöhne mich daran = لسه بتعوّد. (5) gewohnt sein + اسم: Ich bin schwere Arbeit gewohnt. (6) sich an etwas gewöhnen لازم حرف جر: an + Akkusativ، ولو جملة بنستخدم daran.",
+   "examples": [
+    [
+     "Ich bin es gewohnt, früh aufzustehen.",
+     "أنا متعوّد أصحى بدري."
+    ],
+    [
+     "Ich gewöhne mich an den Lärm.",
+     "أنا بتعوّد على الدوشة."
+    ],
+    [
+     "Sie hat sich daran gewöhnt.",
+     "هي اتعوّدت على ده."
+    ],
+    [
+     "Er ist schwere Arbeit gewohnt.",
+     "هو متعوّد على الشغل التقيل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie kommst du mit dem neuen Haushalt zurecht?",
+    "ar": "ماشي إزاي مع شغل البيت الجديد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich gewöhne mich langsam an die viele Arbeit.",
+    "ar": "بتعوّد بالراحة على الشغل الكتير."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Lärm von der Straße?",
+    "ar": "ودوشة الشارع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Daran habe ich mich schon gewöhnt.",
+    "ar": "عليها اتعوّدت خلاص."
+   },
+   {
+    "spk": "A",
+    "text": "Ist die Waschmaschine bei euch neu?",
+    "ar": "الغسالة عندكم جديدة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, aber ich bin es noch nicht gewohnt, sie zu bedienen.",
+    "ar": "أيوه، بس لسه متعوّدش أستخدمها."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich bin es gewohnt, früh ___.",
+    "options": [
+     "aufzustehen",
+     "aufstehen",
+     "aufgestanden",
+     "dass aufstehe"
+    ],
+    "answer": 0,
+    "why": "gewohnt sein + es + zu + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich ___ mich langsam an das Wetter.",
+    "options": [
+     "gewöhne",
+     "gewohne",
+     "gewöhnt",
+     "gewöhnte"
+    ],
+    "answer": 0,
+    "why": "sich gewöhnen: ich gewöhne mich."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie hat sich daran ___.",
+    "options": [
+     "gewöhnt",
+     "gewohnt",
+     "gewöhnen",
+     "gewohnen"
+    ],
+    "answer": 0,
+    "why": "الماضي: hat sich gewöhnt."
+   },
+   {
+    "type": "mcq",
+    "q": "Er ist schwere Arbeit ___.",
+    "options": [
+     "gewohnt",
+     "gewöhnt",
+     "gewohnen",
+     "gewöhnend"
+    ],
+    "answer": 0,
+    "why": "gewohnt sein + اسم بدون حرف جر."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich gewöhne mich ___ das frühe Aufstehen.",
+    "options": [
+     "an",
+     "auf",
+     "für",
+     "mit"
+    ],
+    "answer": 0,
+    "why": "sich gewöhnen + an + Akkusativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Kind ___ sich nur schwer an die neue Schule.",
+    "options": [
+     "gewöhnt",
+     "gewohnt",
+     "gewöhne",
+     "gewöhnen"
+    ],
+    "answer": 0,
+    "why": "das Kind ← gewöhnt sich."
+   },
+   {
+    "type": "mcq",
+    "q": "Bist du es ___, so früh zu arbeiten?",
+    "options": [
+     "gewohnt",
+     "gewöhnt",
+     "gewohnen",
+     "gewöhnend"
+    ],
+    "answer": 0,
+    "why": "gewohnt sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben uns an das kalte Wasser ___.",
+    "options": [
+     "gewöhnt",
+     "gewohnt",
+     "gewöhnen",
+     "gewöhnend"
+    ],
+    "answer": 0,
+    "why": "الماضي: haben … gewöhnt."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Spüle ist ___.",
+    "options": [
+     "verstopft",
+     "verstopfen",
+     "verstopfte",
+     "verstopfend"
+    ],
+    "answer": 0,
+    "why": "الصفة verstopft."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich muss mich erst ___ den neuen Herd gewöhnen.",
+    "options": [
+     "an",
+     "auf",
+     "bei",
+     "von"
+    ],
+    "answer": 0,
+    "why": "an + Akkusativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie ist den Umgang mit dem Geschirrspüler nicht ___.",
+    "options": [
+     "gewohnt",
+     "gewöhnt",
+     "gewöhnen",
+     "gewohnen"
+    ],
+    "answer": 0,
+    "why": "gewohnt sein مع اسم."
+   },
+   {
+    "type": "mcq",
+    "q": "Man ___ sich schnell an die Mikrowelle.",
+    "options": [
+     "gewöhnt",
+     "gewohnt",
+     "gewöhne",
+     "gewöhnen"
+    ],
+    "answer": 0,
+    "why": "man + gewöhnt sich."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich bin es ___, den Müll jeden Abend rauszubringen.",
+    "options": [
+     "gewohnt",
+     "gewöhnt",
+     "gewohnen",
+     "gewöhnend"
+    ],
+    "answer": 0,
+    "why": "gewohnt sein + zu + Infinitiv."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Haushalt = ?",
+    "options": [
+     "شؤون المنزل",
+     "شغل البيت",
+     "الغسيل",
+     "المواعين"
+    ],
+    "answer": 0,
+    "why": "der Haushalt = شؤون المنزل."
+   },
+   {
+    "type": "mcq",
+    "q": "der Staubsauger = ?",
+    "options": [
+     "المكنسة الكهربائية",
+     "الغسالة",
+     "الكاتيل",
+     "المكواة"
+    ],
+    "answer": 0,
+    "why": "der Staubsauger = المكنسة الكهربائية."
+   },
+   {
+    "type": "mcq",
+    "q": "der Müll = ?",
+    "options": [
+     "الزبالة",
+     "التراب",
+     "الغسيل",
+     "المقشة"
+    ],
+    "answer": 0,
+    "why": "der Müll = الزبالة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Steckdose = ?",
+    "options": [
+     "المقبس",
+     "الحوض",
+     "الفرن",
+     "الميكروويف"
+    ],
+    "answer": 0,
+    "why": "die Steckdose = المقبس."
+   },
+   {
+    "type": "mcq",
+    "q": "das Bügeleisen = ?",
+    "options": [
+     "المكواة",
+     "الكاتيل",
+     "المقشة",
+     "الفرن"
+    ],
+    "answer": 0,
+    "why": "das Bügeleisen = المكواة."
+   }
+  ]
+ },
+ {
+  "id": "de-b2-u24-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 24,
+  "unit_title": "Wohnen und Hausarbeit",
+  "order": 3,
+  "rev": 2026120812,
+  "reviewed": true,
+  "title": "Heimwerken und Reparaturen: irreale Bedingungen",
+  "goal": "تتكلم عن شروط غير حقيقية أو مستحيلة في الصيانة والإصلاح بـ Konjunktiv II.",
+  "explain_ar": "لو الموقف مش حقيقي أو مستحيل بنستخدم Konjunktiv II: Wenn ich einen Bohrer hätte, würde ich das Regal selbst aufhängen. ولو الكلام عن الماضي: Wenn ich das früher gewusst hätte, hätte ich es repariert.",
+  "vocab": [
+   {
+    "w": "das Werkzeug",
+    "ipa": "/das ˈvɛʁkt͡sɔɪ̯k/",
+    "ar": "العدة",
+    "pron": "داس ڤيركتسويك",
+    "pos": "Nomen",
+    "ex": "Ohne Werkzeug könnte ich das nicht reparieren.",
+    "ex_ar": "من غير العدة مكنتش هقدر أصلحه.",
+    "rel": "die Werkzeuge",
+    "use": "الجمع: die Werkzeuge."
+   },
+   {
+    "w": "der Hammer",
+    "ipa": "/deːɐ̯ ˈhamɐ/",
+    "ar": "الشاكوش",
+    "pron": "دير هامر",
+    "pos": "Nomen",
+    "ex": "Wenn ich einen Hammer hätte, wäre es leichter.",
+    "ex_ar": "لو كان عندي شاكوش كان أسهل.",
+    "rel": "die Hämmer",
+    "use": "الجمع: die Hämmer."
+   },
+   {
+    "w": "der Nagel",
+    "ipa": "/deːɐ̯ ˈnaːɡl̩/",
+    "ar": "المسمار",
+    "pron": "دير ناجل",
+    "pos": "Nomen",
+    "ex": "Der Nagel steckt zu tief in der Wand.",
+    "ex_ar": "المسمار داخل في الحيطة أوي.",
+    "rel": "die Nägel",
+    "use": "الجمع: die Nägel."
+   },
+   {
+    "w": "die Schraube",
+    "ipa": "/diː ˈʃʁaʊ̯bə/",
+    "ar": "البرغي",
+    "pron": "دي شراوبه",
+    "pos": "Nomen",
+    "ex": "Diese Schraube müsste kürzer sein.",
+    "ex_ar": "البرغي ده لازم يكون أقصر.",
+    "rel": "schrauben",
+    "use": "فعل: schrauben."
+   },
+   {
+    "w": "der Schraubenzieher",
+    "ipa": "/deːɐ̯ ˈʃʁaʊ̯bənt͡siːɐ/",
+    "ar": "المفك",
+    "pron": "دير شراوبنتسير",
+    "pos": "Nomen",
+    "ex": "Hättest du einen Schraubenzieher, wäre das schnell erledigt.",
+    "ex_ar": "لو كان معاك مفك كان خلص بسرعة.",
+    "rel": "die Schraubenzieher",
+    "use": "الجمع: die Schraubenzieher."
+   },
+   {
+    "w": "der Bohrer",
+    "ipa": "/deːɐ̯ ˈboːʁɐ/",
+    "ar": "الدريل",
+    "pron": "دير بورر",
+    "pos": "Nomen",
+    "ex": "Wenn ich einen Bohrer hätte, würde ich selbst bohren.",
+    "ex_ar": "لو كان عندي دريل كنت خرمت بنفسي.",
+    "rel": "bohren",
+    "use": "فعل: bohren."
+   },
+   {
+    "w": "die Säge",
+    "ipa": "/diː ˈzɛːɡə/",
+    "ar": "المنشار",
+    "pron": "دي زيجه",
+    "pos": "Nomen",
+    "ex": "Mit einer Säge wäre das Brett schnell gekürzt.",
+    "ex_ar": "بالمنشار كان اللوح اتقصّر بسرعة.",
+    "rel": "sägen",
+    "use": "فعل: sägen."
+   },
+   {
+    "w": "der Pinsel",
+    "ipa": "/deːɐ̯ ˈpɪnzl̩/",
+    "ar": "الفرشاة",
+    "pron": "دير بينزل",
+    "pos": "Nomen",
+    "ex": "Der Pinsel ist schon hart geworden.",
+    "ex_ar": "الفرشاة نشفت خلاص.",
+    "rel": "die Pinsel",
+    "use": "الجمع: die Pinsel."
+   },
+   {
+    "w": "die Farbe",
+    "ipa": "/diː ˈfaʁbə/",
+    "ar": "الدهان/اللون",
+    "pron": "دي فاربه",
+    "pos": "Nomen",
+    "ex": "Wenn wir mehr Farbe hätten, könnten wir fertig streichen.",
+    "ex_ar": "لو كان عندنا دهان أكتر كنا خلصنا الدهان.",
+    "rel": "streichen",
+    "use": "فعل: streichen."
+   },
+   {
+    "w": "das Klebeband",
+    "ipa": "/das ˈkleːbəbant/",
+    "ar": "الشريط اللاصق",
+    "pron": "داس كليبباند",
+    "pos": "Nomen",
+    "ex": "Ohne Klebeband hätte ich das nicht befestigt.",
+    "ex_ar": "من غير الشريط اللاصق مكانش هيثبت.",
+    "rel": "die Klebebänder",
+    "use": "الجمع: die Klebebänder."
+   },
+   {
+    "w": "das Rohr",
+    "ipa": "/das ʁoːɐ̯/",
+    "ar": "الماسورة",
+    "pron": "داس رور",
+    "pos": "Nomen",
+    "ex": "Das Rohr müsste ausgetauscht werden.",
+    "ex_ar": "الماسورة لازم تتغير.",
+    "rel": "die Rohre",
+    "use": "الجمع: die Rohre."
+   },
+   {
+    "w": "der Wasserhahn",
+    "ipa": "/deːɐ̯ ˈvasɐhaːn/",
+    "ar": "الحنفية",
+    "pron": "دير ڤاسر هان",
+    "pos": "Nomen",
+    "ex": "Der Wasserhahn tropft seit gestern.",
+    "ex_ar": "الحنفية بتنقط من امبارح.",
+    "rel": "die Wasserhähne",
+    "use": "الجمع: die Wasserhähne."
+   },
+   {
+    "w": "das Kabel",
+    "ipa": "/das ˈkaːbl̩/",
+    "ar": "السلك",
+    "pron": "داس كابل",
+    "pos": "Nomen",
+    "ex": "Das Kabel darf man nicht selbst verlegen.",
+    "ex_ar": "السلك مينفعش يتمدد بنفسك.",
+    "rel": "die Kabel",
+    "use": "الجمع: die Kabel."
+   },
+   {
+    "w": "die Sicherung",
+    "ipa": "/diː ˈzɪçəʁʊŋ/",
+    "ar": "الفيوز",
+    "pron": "دي زيشرونج",
+    "pos": "Nomen",
+    "ex": "Wenn die Sicherung rausfliegt, hilft nur ein Fachmann.",
+    "ex_ar": "لو الفيوز طار مفيش غير الفني.",
+    "rel": "die Sicherungen",
+    "use": "الجمع: die Sicherungen."
+   },
+   {
+    "w": "der Schlüssel",
+    "ipa": "/deːɐ̯ ˈʃlʏsl̩/",
+    "ar": "المفتاح",
+    "pron": "دير شليسيل",
+    "pos": "Nomen",
+    "ex": "Hätte ich den Schlüssel, wäre ich längst drin.",
+    "ex_ar": "لو كان معايا المفتاح كنت دخلت من زمان.",
+    "rel": "die Schlüssel",
+    "use": "الجمع: die Schlüssel."
+   },
+   {
+    "w": "das Schloss",
+    "ipa": "/das ʃlɔs/",
+    "ar": "القفل",
+    "pron": "داس شلوس",
+    "pos": "Nomen",
+    "ex": "Das Schloss müsste ersetzt werden.",
+    "ex_ar": "القفل لازم يتغير.",
+    "rel": "die Schlösser",
+    "use": "الجمع: die Schlösser."
+   },
+   {
+    "w": "die Leiter",
+    "ipa": "/diː ˈlaɪ̯tɐ/",
+    "ar": "السلم",
+    "pron": "دي لايتر",
+    "pos": "Nomen",
+    "ex": "Auf der Leiter wäre es gefährlich gewesen.",
+    "ex_ar": "على السلم كان هيبقى خطر.",
+    "rel": "die Leitern",
+    "use": "الجمع: die Leitern."
+   },
+   {
+    "w": "der Eimer",
+    "ipa": "/deːɐ̯ ˈaɪ̯mɐ/",
+    "ar": "الجردل",
+    "pron": "دير آيمر",
+    "pos": "Nomen",
+    "ex": "Ohne Eimer können wir nicht streichen.",
+    "ex_ar": "من غير جردل مش هنعرف ندهن.",
+    "rel": "die Eimer",
+    "use": "الجمع: die Eimer."
+   },
+   {
+    "w": "das Maßband",
+    "ipa": "/das ˈmaːsbant/",
+    "ar": "شريط القياس",
+    "pron": "داس ماس باند",
+    "pos": "Nomen",
+    "ex": "Wenn ich das Maßband dabei hätte, würde ich genau messen.",
+    "ex_ar": "لو كان معايا شريط القياس كنت قست بدقة.",
+    "rel": "die Maßbänder",
+    "use": "الجمع: die Maßbänder."
+   },
+   {
+    "w": "das Ersatzteil",
+    "ipa": "/das ɛɐ̯ˈzat͡staɪ̯l/",
+    "ar": "قطعة الغيار",
+    "pron": "داس إيرزاتستايل",
+    "pos": "Nomen",
+    "ex": "Ohne Ersatzteil hätte man den Hahn nicht repariert.",
+    "ex_ar": "من غير قطعة غيار مكانوش صلحوا الحنفية.",
+    "rel": "die Ersatzteile",
+    "use": "الجمع: die Ersatzteile."
+   }
+  ],
+  "grammar": {
+   "title": "Irreale Bedingungen",
+   "ar": "(1) الشرط غير الحقيقي: Wenn ich einen Bohrer hätte, würde ich selbst bohren. (2) لو الشرط والنتيجة في الماضي: Wenn ich das früher gewusst hätte, hätte ich es repariert. (3) ممكن نحذف wenn ونقدم الفعل: Hätte ich den Schlüssel, wäre ich längst drin. (4) الأفعال المساعدة في Konjunktiv II: hätte، wäre، würde، könnte، müsste. (5) wenn فقط بيدي الأسف: Wenn ich doch nur einen Hammer hätte! (6) الشرط الحقيقي مشروع وممكن: Wenn ich Zeit habe, repariere ich das (مضارع عادي). (7) النتيجة بتبدأ بـ würde + Infinitiv أو بفعل مساعد في Konjunktiv II.",
+   "examples": [
+    [
+     "Wenn ich einen Bohrer hätte, würde ich das Regal selbst aufhängen.",
+     "لو كان عندي دريل كنت علّقت الرف بنفسي."
+    ],
+    [
+     "Wenn ich das früher gewusst hätte, hätte ich es repariert.",
+     "لو كنت عرفت ده بدري كنت صلحته."
+    ],
+    [
+     "Hätte ich den Schlüssel, wäre ich längst drin.",
+     "لو كان معايا المفتاح كنت دخلت من زمان."
+    ],
+    [
+     "Wenn wir mehr Farbe hätten, könnten wir fertig streichen.",
+     "لو كان عندنا دهان أكتر كنا قدرنا نخلص الدهان."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Der Wasserhahn tropft immer noch.",
+    "ar": "الحنفية لسه بتنقط."
+   },
+   {
+    "spk": "B",
+    "text": "Wenn ich das richtige Ersatzteil hätte, wäre das schnell erledigt.",
+    "ar": "لو كانت معايا قطعة الغيار الصح كان خلص بسرعة."
+   },
+   {
+    "spk": "A",
+    "text": "Hättest du denn Werkzeug da?",
+    "ar": "هو معاك عدة هنا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nur einen Schraubenzieher, keinen Bohrer.",
+    "ar": "مفك بس، مفيش دريل."
+   },
+   {
+    "spk": "A",
+    "text": "Dann ruf lieber einen Fachmann.",
+    "ar": "يبقى كلم فني أحسن."
+   },
+   {
+    "spk": "B",
+    "text": "Wahrscheinlich wäre das sowieso sicherer gewesen.",
+    "ar": "غالبًا ده كان هيبقى أأمن على أي حال."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Wenn ich einen Hammer ___, würde ich es selbst machen.",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "شرط غير حقيقي ← hätte."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn ich das früher gewusst ___, hätte ich es repariert.",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "würde"
+    ],
+    "answer": 0,
+    "why": "الماضي: hätte gewusst."
+   },
+   {
+    "type": "mcq",
+    "q": "___ ich den Schlüssel, wäre ich längst drin.",
+    "options": [
+     "Hätte",
+     "Habe",
+     "Hat",
+     "Haben"
+    ],
+    "answer": 0,
+    "why": "حذف wenn وتقديم الفعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Mit einer Säge ___ das Brett schnell gekürzt worden.",
+    "options": [
+     "wäre",
+     "ist",
+     "war",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "الماضي في المبني للمجهول مع Konjunktiv II ← wäre … worden."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn wir mehr Farbe hätten, ___ wir fertig streichen.",
+    "options": [
+     "könnten",
+     "können",
+     "konnten",
+     "könnte"
+    ],
+    "answer": 0,
+    "why": "wir ← könnten."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn ich doch nur einen Bohrer ___!",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "wenn doch nur + Konjunktiv II."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn die Sicherung rausfliegt, ___ ich einen Fachmann. (حقيقي)",
+    "options": [
+     "rufe",
+     "riefe",
+     "würde gerufen haben",
+     "hätte gerufen"
+    ],
+    "answer": 0,
+    "why": "شرط حقيقي ← مضارع عادي."
+   },
+   {
+    "type": "mcq",
+    "q": "An deiner Stelle ___ ich das Rohr austauschen lassen.",
+    "options": [
+     "würde",
+     "werde",
+     "wurde",
+     "bin"
+    ],
+    "answer": 0,
+    "why": "An deiner Stelle + würde."
+   },
+   {
+    "type": "mcq",
+    "q": "Das ___ gefährlich gewesen, auf der Leiter zu arbeiten.",
+    "options": [
+     "wäre",
+     "ist",
+     "war",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "wäre … gewesen."
+   },
+   {
+    "type": "mcq",
+    "q": "Ohne Ersatzteil ___ man den Hahn nicht repariert.",
+    "options": [
+     "hätte",
+     "hat",
+     "hatte",
+     "würde"
+    ],
+    "answer": 0,
+    "why": "hätte … repariert."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn er Werkzeug dabei ___, müsste er nicht warten.",
+    "options": [
+     "hätte",
+     "hat",
+     "hatte",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "hätte."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich ___ das lieber selbst gemacht, wenn ich Zeit gehabt hätte.",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "würde"
+    ],
+    "answer": 0,
+    "why": "hätte … gemacht."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn du mir geholfen ___, wären wir schneller fertig.",
+    "options": [
+     "hättest",
+     "hast",
+     "hattest",
+     "würdest"
+    ],
+    "answer": 0,
+    "why": "du ← hättest."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "das Werkzeug = ?",
+    "options": [
+     "العدة",
+     "البرغي",
+     "الدهان",
+     "السلك"
+    ],
+    "answer": 0,
+    "why": "das Werkzeug = العدة."
+   },
+   {
+    "type": "mcq",
+    "q": "der Wasserhahn = ?",
+    "options": [
+     "الحنفية",
+     "الماسورة",
+     "القفل",
+     "الفيوز"
+    ],
+    "answer": 0,
+    "why": "der Wasserhahn = الحنفية."
+   },
+   {
+    "type": "mcq",
+    "q": "die Sicherung = ?",
+    "options": [
+     "الفيوز",
+     "المفتاح",
+     "السلم",
+     "الجردل"
+    ],
+    "answer": 0,
+    "why": "die Sicherung = الفيوز."
+   },
+   {
+    "type": "mcq",
+    "q": "das Ersatzteil = ?",
+    "options": [
+     "قطعة الغيار",
+     "شريط القياس",
+     "المنشار",
+     "الفرشاة"
+    ],
+    "answer": 0,
+    "why": "das Ersatzteil = قطعة الغيار."
+   },
+   {
+    "type": "mcq",
+    "q": "die Leiter = ?",
+    "options": [
+     "السلم",
+     "الجردل",
+     "القفل",
+     "المسمار"
+    ],
+    "answer": 0,
+    "why": "die Leiter = السلم."
+   }
+  ]
+ },
+ {
+  "id": "de-b2-u24-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 24,
+  "unit_title": "Wohnen und Hausarbeit",
+  "order": 4,
+  "title": "Wiederholungstest Unit 24: Häuser und Möbel: lassen mit Infinitiv · Hausarbeit und Geräte: gewohnt sein und sich gewöhnen · Heimwerken und Reparaturen: irreale Bedingungen",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 24 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 24. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Häuser und Möbel: lassen mit Infinitiv / Hausarbeit und Geräte: gewohnt sein und sich gewöhnen / Heimwerken und Reparaturen: irreale Bedingungen). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "das Schlafzimmer",
+    "ipa": "/das ˈʃlaːft͡sɪmɐ/",
+    "ar": "غرفة النوم",
+    "pron": "داس شلافتسيمر",
+    "pos": "Nomen",
+    "ex": "Das Schlafzimmer lässt sich gut verdunkeln.",
+    "ex_ar": "غرفة النوم ممكن تتعتم كويس.",
+    "rel": "die Schlafzimmer",
+    "use": "الجمع: die Schlafzimmer."
+   },
+   {
+    "w": "die Waschmaschine",
+    "ipa": "/diː ˈvaʃmaʃiːnə/",
+    "ar": "الغسالة",
+    "pron": "دي ڤاشماشينه",
+    "pos": "Nomen",
+    "ex": "Die Waschmaschine läuft seit einer Stunde.",
+    "ex_ar": "الغسالة شغالة من ساعة.",
+    "rel": "—",
+    "use": "الجمع: die Waschmaschinen."
+   },
+   {
+    "w": "der Haushalt",
+    "ipa": "/deːɐ̯ ˈhaʊ̯shalt/",
+    "ar": "البيت/شؤون المنزل",
+    "pron": "دير هاوسهالت",
+    "pos": "Nomen",
+    "ex": "Wir teilen uns den Haushalt.",
+    "ex_ar": "إحنا بنتقسم شغل البيت.",
+    "rel": "die Haushalte",
+    "use": "الجمع: die Haushalte."
+   },
+   {
+    "w": "das Sofa",
+    "ipa": "/das ˈzoːfa/",
+    "ar": "الكنبة",
+    "pron": "داس زوڤا",
+    "pos": "Nomen",
+    "ex": "Wir haben das Sofa neu beziehen lassen.",
+    "ex_ar": "خلّينا الكنبة تتكسى من جديد.",
+    "rel": "die Sofas",
+    "use": "الجمع: die Sofas."
+   },
+   {
+    "w": "der Hammer",
+    "ipa": "/deːɐ̯ ˈhamɐ/",
+    "ar": "الشاكوش",
+    "pron": "دير هامر",
+    "pos": "Nomen",
+    "ex": "Wenn ich einen Hammer hätte, wäre es leichter.",
+    "ex_ar": "لو كان عندي شاكوش كان أسهل.",
+    "rel": "die Hämmer",
+    "use": "الجمع: die Hämmer."
+   },
+   {
+    "w": "die Säge",
+    "ipa": "/diː ˈzɛːɡə/",
+    "ar": "المنشار",
+    "pron": "دي زيجه",
+    "pos": "Nomen",
+    "ex": "Mit einer Säge wäre das Brett schnell gekürzt.",
+    "ex_ar": "بالمنشار كان اللوح اتقصّر بسرعة.",
+    "rel": "sägen",
+    "use": "فعل: sägen."
+   },
+   {
+    "w": "der Wasserkocher",
+    "ipa": "/deːɐ̯ ˈvasɐkɔxɐ/",
+    "ar": "الكاتيل",
+    "pron": "دير ڤاسركوخر",
+    "pos": "Nomen",
+    "ex": "Der Wasserkocher kocht in zwei Minuten.",
+    "ex_ar": "الكاتيل بيغلي في دقيقتين.",
+    "rel": "kochen",
+    "use": "فعل: kochen."
+   },
+   {
+    "w": "der Flur",
+    "ipa": "/deːɐ̯ fluːɐ̯/",
+    "ar": "الصالة الداخلية",
+    "pron": "دير فلور",
+    "pos": "Nomen",
+    "ex": "Im Flur lassen wir einen Spiegel aufhängen.",
+    "ex_ar": "في الصالة خلّينا نعلّق مراية.",
+    "rel": "die Flure",
+    "use": "الجمع: die Flure."
+   }
+  ],
+  "grammar": {
+   "title": "lassen + Infinitiv",
+   "ar": "(1) lassen + Infinitiv = بخلي حد تاني يعمل حاجة: Ich lasse die Küche renovieren. (2) المفعول به اللي بيعمل الفعل بيجي في النصب لو موجود: Ich lasse den Handwerker kommen. (3) sich lassen + Infinitiv = ممكن/بيحصل من نفسه: Das lässt sich reparieren. (4) sich etwas machen lassen = أعمل حاجة عند حد: Ich lasse mir die Haare schneiden. (5) الماضي: ich ließ، habe … lassen (مش gelassen مع الفعل التاني): Ich habe das Haus streichen lassen. (6) في الجمل الثانوية: …, weil ich das Haus streichen lasse.",
+   "examples": [
+    [
+     "Ich lasse die Küche renovieren.",
+     "هخلّي المطبخ يتجدد."
+    ],
+    [
+     "Das lässt sich leicht reparieren.",
+     "ده ممكن يتصلح بسهولة."
+    ],
+    [
+     "Ich habe mir die Haare schneiden lassen.",
+     "قصّيت شعري عند الحلاق."
+    ],
+    [
+     "Lass die Vorhänge bitte kürzen.",
+     "خلي الستاير تتقصّر لو سمحت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie wollt ihr die Wohnung einrichten?",
+    "ar": "هتأثثوا الشقة إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Wir lassen die Küche komplett erneuern.",
+    "ar": "هنخلي المطبخ يتجدد بالكامل."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Möbel?",
+    "ar": "والأثاث؟"
+   },
+   {
+    "spk": "B",
+    "text": "Den Schrank lassen wir an die Wand montieren.",
+    "ar": "الدولاب هنخليه يتثبت في الحيطة."
+   },
+   {
+    "spk": "A",
+    "text": "Kann man das alte Sofa noch retten?",
+    "ar": "الكنبة القديمة ممكن تتصلح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, das lässt sich neu beziehen.",
+    "ar": "أيوه، ممكن تتكسى من جديد."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Schlafzimmer\" auf Arabisch?",
+    "options": [
+     "الترابيزة",
+     "القبو",
+     "غرفة النوم",
+     "الستارة"
+    ],
+    "answer": 2,
+    "why": "das Schlafzimmer = غرفة النوم"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Waschmaschine\" auf Arabisch?",
+    "options": [
+     "الغسالة",
+     "البيت",
+     "الشريط اللاصق",
+     "حوض المطبخ"
+    ],
+    "answer": 0,
+    "why": "die Waschmaschine = الغسالة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Haushalt\" auf Arabisch?",
+    "options": [
+     "التراب",
+     "القفل",
+     "الدريل",
+     "البيت/شؤون المنزل"
+    ],
+    "answer": 3,
+    "why": "der Haushalt = البيت/شؤون المنزل"
+   },
+   {
+    "type": "fill",
+    "q": "Wir haben ___ neu beziehen lassen.",
+    "answers": [
+     "das Sofa"
+    ],
+    "why": "الكلمة المناسبة هنا: das Sofa (الكنبة)"
+   },
+   {
+    "type": "fill",
+    "q": "Wenn ich einen ___ hätte, wäre es leichter.",
+    "answers": [
+     "Hammer"
+    ],
+    "why": "الكلمة المناسبة هنا: der Hammer (الشاكوش)"
+   },
+   {
+    "type": "fill",
+    "q": "Mit einer ___ wäre das Brett schnell gekürzt.",
+    "answers": [
+     "Säge"
+    ],
+    "why": "الكلمة المناسبة هنا: die Säge (المنشار)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "Wasserkocher",
+     "kocht",
+     "Der",
+     "Minuten",
+     "zwei"
+    ],
+    "answer": "Der Wasserkocher kocht in zwei Minuten",
+    "hint": "الكاتيل"
+   },
+   {
+    "type": "order",
+    "words": [
+     "lassen",
+     "einen",
+     "wir",
+     "aufhängen",
+     "Im",
+     "Spiegel",
+     "Flur"
+    ],
+    "answer": "Im Flur lassen wir einen Spiegel aufhängen",
+    "hint": "الصالة الداخلية"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "غرفة النوم ممكن تتعتم كويس.",
+    "answers": [
+     "Das Schlafzimmer lässt sich gut verdunkeln."
+    ],
+    "why": "غرفة النوم ممكن تتعتم كويس. = Das Schlafzimmer lässt sich gut verdunkeln."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الغسالة شغالة من ساعة.",
+    "answers": [
+     "Die Waschmaschine läuft seit einer Stunde."
+    ],
+    "why": "الغسالة شغالة من ساعة. = Die Waschmaschine läuft seit einer Stunde."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wir teilen uns den Haushalt.",
+    "answers": [
+     "إحنا بنتقسم شغل البيت."
+    ],
+    "why": "Wir teilen uns den Haushalt. = إحنا بنتقسم شغل البيت."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wir haben das Sofa neu beziehen lassen.",
+    "answers": [
+     "خلّينا الكنبة تتكسى من جديد."
+    ],
+    "why": "Wir haben das Sofa neu beziehen lassen. = خلّينا الكنبة تتكسى من جديد."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Hammer\"?",
+    "options": [
+     "الفرن",
+     "الميكروويف",
+     "المقشة",
+     "الشاكوش"
+    ],
+    "answer": 3,
+    "why": "der Hammer = الشاكوش"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Säge\"?",
+    "options": [
+     "حوض الغسيل",
+     "المنشار",
+     "المكنسة الكهربائية",
+     "الجردل"
+    ],
+    "answer": 1,
+    "why": "die Säge = المنشار"
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "Der",
+     "kocht",
+     "zwei",
+     "Minuten",
+     "Wasserkocher"
+    ],
+    "answer": "Der Wasserkocher kocht in zwei Minuten",
+    "hint": "الكاتيل"
+   },
+   {
+    "type": "order",
+    "words": [
+     "lassen",
+     "Flur",
+     "Spiegel",
+     "einen",
+     "wir",
+     "aufhängen",
+     "Im"
+    ],
+    "answer": "Im Flur lassen wir einen Spiegel aufhängen",
+    "hint": "الصالة الداخلية"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
