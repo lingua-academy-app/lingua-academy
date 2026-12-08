@@ -16681,5 +16681,1847 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u10-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Recht, Kriminalität und Justiz",
+  "order": 1,
+  "title": "Gerichte und Prozesse: aufhören, erinnern, bedauern",
+  "goal": "Über Gerichtsverfahren berichten und Verben mit festen Präpositionen korrekt verwenden.",
+  "explain_ar": "الدرس ده عن المحاكم والقضايا. هتتعلم أفعال مهمة بحروف جر ثابتة: sich erinnern an + Akkusativ (يتذكر)، jemanden an etwas erinnern (يذكّر حد بحاجة)، aufhören mit + Dativ (يتوقف عن)، bedauern + Akkusativ (يأسف على)، verurteilen zu + Dativ (يحكم عليه بـ)، klagen gegen + Akkusativ (يرفع دعوى ضد). وكلمات: das Gericht (المحكمة)، das Urteil (الحكم)، der Angeklagte (المتهم)، freisprechen (يبرئ)، die Strafe (العقوبة)، der Zeuge (الشاهد)، die Aussage (الإفادة)، gestehen (يعترف).",
+  "vocab": [
+   {
+    "w": "das Gericht",
+    "ipa": "/das ɡəˈʁɪçt/",
+    "ar": "المحكمة",
+    "pron": "داس جِريشت",
+    "pos": "Nomen",
+    "ex": "Das Gericht hat den Fall vertagt.",
+    "ex_ar": "المحكمة أجّلت القضية.",
+    "rel": "der Richter",
+    "use": "الجمع: die Gerichte. vor Gericht = أمام المحكمة."
+   },
+   {
+    "w": "der Prozess",
+    "ipa": "/deːɐ̯ pʁoˈtsɛs/",
+    "ar": "القضية / المحاكمة",
+    "pron": "دير پروتسيس",
+    "pos": "Nomen",
+    "ex": "Der Prozess dauerte drei Wochen.",
+    "ex_ar": "المحاكمة خدت تلات أسابيع.",
+    "rel": "die Verhandlung",
+    "use": "الجمع: die Prozesse. einen Prozess führen = يخوض قضية."
+   },
+   {
+    "w": "der Richter",
+    "ipa": "/deːɐ̯ ˈʁɪçtɐ/",
+    "ar": "القاضي",
+    "pron": "دير ريشتِر",
+    "pos": "Nomen",
+    "ex": "Der Richter hörte alle Zeugen an.",
+    "ex_ar": "القاضي سمع كل الشهود.",
+    "rel": "das Gericht",
+    "use": "الجمع: die Richter."
+   },
+   {
+    "w": "der Anwalt",
+    "ipa": "/deːɐ̯ ˈanvalt/",
+    "ar": "المحامي",
+    "pron": "دير أنڤالت",
+    "pos": "Nomen",
+    "ex": "Der Anwalt forderte ein neues Gutachten.",
+    "ex_ar": "المحامي طلب تقرير خبرة جديد.",
+    "rel": "die Anwältin",
+    "use": "الجمع: die Anwälte."
+   },
+   {
+    "w": "der Angeklagte",
+    "ipa": "/deːɐ̯ ˈanɡə klaːktə/",
+    "ar": "المتهم",
+    "pron": "دير أنجِكلاكِتِه",
+    "pos": "Nomen",
+    "ex": "Der Angeklagte schwieg während der Verhandlung.",
+    "ex_ar": "المتهم سكت خلال الجلسة.",
+    "rel": "anklagen",
+    "use": "بيتصرف كصفة: ein Angeklagter, der Angeklagte."
+   },
+   {
+    "w": "das Urteil",
+    "ipa": "/das ˈʊʁtaɪ̯l/",
+    "ar": "الحكم",
+    "pron": "داس أورتايل",
+    "pos": "Nomen",
+    "ex": "Das Urteil wird nächste Woche verkündet.",
+    "ex_ar": "الحكم هيتعلن الأسبوع الجاي.",
+    "rel": "urteilen",
+    "use": "الجمع: die Urteile. ein Urteil fällen = يصدر حكمًا."
+   },
+   {
+    "w": "verurteilen",
+    "ipa": "/fɛɐ̯ˈʔʊʁtaɪ̯lən/",
+    "ar": "يحكم على (بالإدانة)",
+    "pron": "فِيرأورتايلن",
+    "pos": "Verb",
+    "ex": "Er wurde zu zwei Jahren Haft verurteilt.",
+    "ex_ar": "هو اتحكم عليه بسنتين سجن.",
+    "rel": "freisprechen",
+    "use": "verurteilen zu + Dativ. Partizip: verurteilt."
+   },
+   {
+    "w": "freisprechen",
+    "ipa": "/ˈfʁaɪ̯ʃpʁɛçn̩/",
+    "ar": "يبرئ",
+    "pron": "فرايشپريشن",
+    "pos": "Verb",
+    "ex": "Die Angeklagte wurde freigesprochen.",
+    "ex_ar": "المتهمة اتبرت.",
+    "rel": "verurteilen",
+    "use": "فعل منفصل. Partizip: freigesprochen."
+   },
+   {
+    "w": "die Strafe",
+    "ipa": "/diː ˈʃtʁaːfə/",
+    "ar": "العقوبة",
+    "pron": "دي شترافِه",
+    "pos": "Nomen",
+    "ex": "Die Strafe fiel mild aus.",
+    "ex_ar": "العقوبة كانت خفيفة.",
+    "rel": "bestrafen",
+    "use": "الجمع: die Strafen. eine Strafe zahlen = يدفع غرامة."
+   },
+   {
+    "w": "die Klage",
+    "ipa": "/diː ˈklaːɡə/",
+    "ar": "الدعوى",
+    "pron": "دي كلاجِه",
+    "pos": "Nomen",
+    "ex": "Die Klage wurde abgewiesen.",
+    "ex_ar": "الدعوى اترفضت.",
+    "rel": "klagen",
+    "use": "الجمع: die Klagen. Klage einreichen = يرفع دعوى."
+   },
+   {
+    "w": "der Zeuge",
+    "ipa": "/deːɐ̯ ˈtsɔɪ̯ɡə/",
+    "ar": "الشاهد",
+    "pron": "دير تسويجِه",
+    "pos": "Nomen",
+    "ex": "Der Zeuge sagte die Wahrheit.",
+    "ex_ar": "الشاهد قال الحقيقة.",
+    "rel": "die Aussage",
+    "use": "الجمع: die Zeugen. n-Deklination: den Zeugen."
+   },
+   {
+    "w": "die Aussage",
+    "ipa": "/diː ˈaʊ̯szaːɡə/",
+    "ar": "الإفادة / الشهادة",
+    "pron": "دي أوسزاجِه",
+    "pos": "Nomen",
+    "ex": "Seine Aussage widersprach den Beweisen.",
+    "ex_ar": "إفادته ناقضت الأدلة.",
+    "rel": "aussagen",
+    "use": "الجمع: die Aussagen."
+   },
+   {
+    "w": "aussagen",
+    "ipa": "/ˈaʊ̯szaːɡn̩/",
+    "ar": "يشهد / يفيد",
+    "pron": "أوسزاجن",
+    "pos": "Verb",
+    "ex": "Sie hat vor Gericht ausgesagt.",
+    "ex_ar": "هي شهدت أمام المحكمة.",
+    "rel": "die Aussage",
+    "use": "فعل منفصل. Partizip: ausgesagt."
+   },
+   {
+    "w": "aufhören",
+    "ipa": "/ˈaʊ̯fˌhøːʁən/",
+    "ar": "يتوقف",
+    "pron": "أوفهورِن",
+    "pos": "Verb",
+    "ex": "Er hat aufgehört, über den Fall zu sprechen.",
+    "ex_ar": "هو وقف يتكلم عن القضية.",
+    "rel": "anfangen",
+    "use": "aufhören mit + Dativ أو aufhören, ... zu + مصدر."
+   },
+   {
+    "w": "sich erinnern an",
+    "ipa": "/zɪç ɛɐ̯ˈɪnɐn an/",
+    "ar": "يتذكر",
+    "pron": "زيش إيرينِرن أن",
+    "pos": "Verb",
+    "ex": "Ich erinnere mich an den Termin nicht.",
+    "ex_ar": "أنا مش متذكر الموعد.",
+    "rel": "das Gedächtnis",
+    "use": "sich erinnern an + Akkusativ."
+   },
+   {
+    "w": "erinnern an",
+    "ipa": "/ɛɐ̯ˈɪnɐn an/",
+    "ar": "يذكّر بـ",
+    "pron": "إيرينِرن أن",
+    "pos": "Verb",
+    "ex": "Der Anwalt erinnerte den Zeugen an seine Pflicht.",
+    "ex_ar": "المحامي ذكّر الشاهد بواجبه.",
+    "rel": "sich erinnern an",
+    "use": "jemanden an etwas erinnern: الشخص أكوزاتيف والحاجة أكوزاتيف."
+   },
+   {
+    "w": "bedauern",
+    "ipa": "/bəˈdaʊ̯ɐn/",
+    "ar": "يأسف",
+    "pron": "بِداوِرن",
+    "pos": "Verb",
+    "ex": "Der Richter bedauerte die Verzögerung.",
+    "ex_ar": "القاضي أسف على التأخير.",
+    "rel": "das Bedauern",
+    "use": "bedauern + Akkusativ أو bedauern, dass ..."
+   },
+   {
+    "w": "die Verhandlung",
+    "ipa": "/diː fɛɐ̯ˈhandlʊŋ/",
+    "ar": "الجلسة",
+    "pron": "دي فِيرهاندلونج",
+    "pos": "Nomen",
+    "ex": "Die Verhandlung wurde unterbrochen.",
+    "ex_ar": "الجلسة اتوقفت.",
+    "rel": "verhandeln",
+    "use": "الجمع: die Verhandlungen."
+   },
+   {
+    "w": "die Akte",
+    "ipa": "/diː ˈaktə/",
+    "ar": "الملف",
+    "pron": "دي أكتِه",
+    "pos": "Nomen",
+    "ex": "Die Akte umfasst dreihundert Seiten.",
+    "ex_ar": "الملف فيه تلاتمية صفحة.",
+    "rel": "der Fall",
+    "use": "الجمع: die Akten. في القضاء: ملف القضية."
+   },
+   {
+    "w": "gestehen",
+    "ipa": "/ɡəˈʃteːən/",
+    "ar": "يعترف",
+    "pron": "جِشتيِن",
+    "pos": "Verb",
+    "ex": "Der Angeklagte gestand die Tat.",
+    "ex_ar": "المتهم اعترف بالجريمة.",
+    "rel": "das Geständnis",
+    "use": "Partizip: gestanden. gestehen + Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Verben mit festen Präpositionen",
+   "ar": "(1) فيه أفعال لازمها حرف جر ثابت وحالة ثابتة: sich erinnern an + Akkusativ، jemanden an etwas erinnern (أكوزاتيف + أكوزاتيف)، aufhören mit + Dativ، verurteilen zu + Dativ، klagen gegen + Akkusativ، bedauern + Akkusativ. (2) لو الحاجة جملة، بنستخدم حرف جر + dass أو حرف جر + zu + مصدر: Er hat aufgehört, über den Fall zu sprechen. / Ich erinnere mich daran, dass er dort war. (3) الضمير الظرفي (Pronominaladverb): daran، darauf، womit، woran — Ich erinnere mich daran. / Woran erinnerst du dich? (4) bedauern مع dass: Ich bedauere, dass ... (5) خد بالك: sich erinnern (يتذكر) مقابل erinnern (يذكّر) — الفرق في الانعكاسي.",
+   "examples": [
+    [
+     "Ich erinnere mich an den Termin nicht.",
+     "أنا مش متذكر الموعد."
+    ],
+    [
+     "Der Anwalt erinnerte den Zeugen an seine Pflicht.",
+     "المحامي ذكّر الشاهد بواجبه."
+    ],
+    [
+     "Er hat aufgehört, über den Fall zu sprechen.",
+     "هو وقف يتكلم عن القضية."
+    ],
+    [
+     "Er wurde zu zwei Jahren Haft verurteilt.",
+     "هو اتحكم عليه بسنتين سجن."
+    ],
+    [
+     "Der Richter bedauerte die Verzögerung.",
+     "القاضي أسف على التأخير."
+    ],
+    [
+     "Sie hat vor Gericht ausgesagt.",
+     "هي شهدت أمام المحكمة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Erinnerst du dich an den Prozess im letzten Jahr?",
+    "ar": "متذكر المحاكمة السنة اللي فاتت؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kaum. Ich erinnere mich nur an das Urteil.",
+    "ar": "بالعافية. أنا فاكر الحكم بس."
+   },
+   {
+    "spk": "A",
+    "text": "Der Angeklagte wurde freigesprochen, oder?",
+    "ar": "المتهم اتبرأ، صح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, weil der Zeuge seine Aussage geändert hatte.",
+    "ar": "أيوه، لأن الشاهد غيّر إفادته."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Anwalt?",
+    "ar": "والمحامي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er hat aufgehört, Fragen zu stellen, und schwieg.",
+    "ar": "وقف يسأل وسكت."
+   },
+   {
+    "spk": "A",
+    "text": "Hat das Gericht das bedauert?",
+    "ar": "المحكمة أسفت على ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Richter sagte, er bedauere die Unklarheiten in der Akte.",
+    "ar": "القاضي قال إنه آسف على الغموض في الملف."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich erinnere mich ___ den Termin nicht.",
+    "options": [
+     "an",
+     "auf",
+     "über",
+     "von"
+    ],
+    "answer": 0,
+    "why": "sich erinnern an + Akkusativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Er hat aufgehört, über den Fall zu ___.",
+    "options": [
+     "sprechen",
+     "spricht",
+     "gesprochen",
+     "sprechend"
+    ],
+    "answer": 0,
+    "why": "aufhören, ... zu + مصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "Er wurde zu zwei Jahren Haft ___.",
+    "options": [
+     "verurteilt",
+     "verurteilen",
+     "urteilt",
+     "verurteilte"
+    ],
+    "answer": 0,
+    "why": "Partizip II في المبني للمجهول: verurteilt."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Angeklagte wurde ___.",
+    "options": [
+     "freigesprochen",
+     "freisprechen",
+     "gesprochen frei",
+     "freigesprochen worden"
+    ],
+    "answer": 0,
+    "why": "freisprechen، Partizip: freigesprochen."
+   },
+   {
+    "type": "fill",
+    "q": "Der Zeuge hat vor Gericht ___.",
+    "answers": [
+     "ausgesagt"
+    ],
+    "why": "aussagen، Partizip: ausgesagt."
+   },
+   {
+    "type": "fill",
+    "q": "Die Klage wurde ___.",
+    "answers": [
+     "abgewiesen"
+    ],
+    "why": "abweisen = يرفض، Partizip: abgewiesen."
+   },
+   {
+    "type": "fill",
+    "q": "Der Angeklagte ___ die Tat.",
+    "answers": [
+     "gestand"
+    ],
+    "why": "gestehen = يعترف، الماضي: gestand."
+   },
+   {
+    "type": "order",
+    "words": [
+     "dauerte",
+     "Prozess",
+     "Der",
+     "Wochen",
+     "drei"
+    ],
+    "answer": "Der Prozess dauerte drei Wochen",
+    "hint": "المحاكمة خدت تلات أسابيع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wurde",
+     "Verhandlung",
+     "Die",
+     "unterbrochen"
+    ],
+    "answer": "Die Verhandlung wurde unterbrochen",
+    "hint": "الجلسة اتوقفت."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „sich erinnern“ steht die Präposition „an“ mit dem Akkusativ.",
+    "answer": true,
+    "why": "sich erinnern an + Akkusativ."
+   },
+   {
+    "type": "tf",
+    "q": "„erinnern“ und „sich erinnern“ bedeuten immer dasselbe.",
+    "answer": false,
+    "why": "sich erinnern = يتذكر؛ erinnern = يذكّر حد."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو وقف يتكلم عن القضية.",
+    "answers": [
+     "Er hat aufgehört, über den Fall zu sprechen",
+     "Er hat aufgehört über den Fall zu sprechen."
+    ],
+    "why": "aufhören, ... zu + مصدر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Richter bedauerte die Verzögerung.",
+    "answers": [
+     "القاضي أسف على التأخير",
+     "القاضي أسف على التأخير."
+    ],
+    "why": "bedauern = يأسف على."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "das Urteil = ?",
+    "options": [
+     "الحكم",
+     "الدعوى",
+     "الشاهد",
+     "الملف"
+    ],
+    "answer": 0,
+    "why": "das Urteil = الحكم."
+   },
+   {
+    "type": "mcq",
+    "q": "gestehen = ?",
+    "options": [
+     "ينكر",
+     "يعترف",
+     "يشهد",
+     "يبرئ"
+    ],
+    "answer": 1,
+    "why": "gestehen = يعترف."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Der Anwalt erinnerte den Zeugen ___ seine Pflicht.“",
+    "options": [
+     "an",
+     "auf",
+     "über",
+     "für"
+    ],
+    "answer": 0,
+    "why": "jemanden an etwas erinnern."
+   },
+   {
+    "type": "order",
+    "words": [
+     "fiel",
+     "Strafe",
+     "Die",
+     "mild",
+     "aus"
+    ],
+    "answer": "Die Strafe fiel mild aus",
+    "hint": "العقوبة كانت خفيفة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "dreihundert",
+     "Akte",
+     "Die",
+     "Seiten",
+     "umfasst"
+    ],
+    "answer": "Die Akte umfasst dreihundert Seiten",
+    "hint": "الملف فيه تلاتمية صفحة."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u10-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Recht, Kriminalität und Justiz",
+  "order": 2,
+  "title": "Polizeiarbeit und Ermittlung: muss gewesen sein, könnte gewesen sein",
+  "goal": "Vermutungen über die Vergangenheit ausdrücken und über Polizeiarbeit berichten.",
+  "explain_ar": "الدرس ده عن عمل البوليس، وعن التخمين في الماضي: Das muss so gewesen sein (لازم كان كده)، Das könnte der Täter gewesen sein (ممكن يكون هو الجاني)، Er wird es gewusst haben (على الأغلب كان عارف). القاعدة: Modalverb + Partizip II + sein/haben في الآخر: muss gewesen sein / könnte gemacht haben. وكلمات: die Ermittlung (التحقيق)، ermitteln (يحقق)، der Verdacht (الشك)، der Tatort (مسرح الجريمة)، die Spur (الأثر)، festnehmen (يقبض)، verhören (يستجوب)، beschlagnahmen (يصادر)، das Alibi (الأليباي)، das Motiv (الدافع).",
+  "vocab": [
+   {
+    "w": "die Polizei",
+    "ipa": "/diː poliˈtsaɪ̯/",
+    "ar": "الشرطة",
+    "pron": "دي بوليتساي",
+    "pos": "Nomen",
+    "ex": "Die Polizei ermittelt seit gestern.",
+    "ex_ar": "الشرطة بتحقق من إمبارح.",
+    "rel": "der Polizist",
+    "use": "بدون جمع في المعنى العام. bei der Polizei = في الشرطة."
+   },
+   {
+    "w": "die Ermittlung",
+    "ipa": "/diː ɛɐ̯ˈmɪtlʊŋ/",
+    "ar": "التحقيق",
+    "pron": "دي إيرميتلونج",
+    "pos": "Nomen",
+    "ex": "Die Ermittlungen dauern noch an.",
+    "ex_ar": "التحقيقات لسه مستمرة.",
+    "rel": "ermitteln",
+    "use": "غالبًا جمع: die Ermittlungen."
+   },
+   {
+    "w": "ermitteln",
+    "ipa": "/ɛɐ̯ˈmɪtl̩n/",
+    "ar": "يحقق",
+    "pron": "إيرميتلن",
+    "pos": "Verb",
+    "ex": "Die Beamten ermittelten gegen zwei Personen.",
+    "ex_ar": "الضباط حققوا مع شخصين.",
+    "rel": "die Ermittlung",
+    "use": "ermitteln gegen + Akkusativ."
+   },
+   {
+    "w": "der Verdacht",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈdaxt/",
+    "ar": "الشك",
+    "pron": "دير فِيرداخت",
+    "pos": "Nomen",
+    "ex": "Der Verdacht bestätigte sich nicht.",
+    "ex_ar": "الشك ماتأكدش.",
+    "rel": "verdächtig",
+    "use": "الجمع: die Verdächtigungen؛ der Verdacht غالبًا بدون جمع."
+   },
+   {
+    "w": "verdächtig",
+    "ipa": "/fɛɐ̯ˈdɛçtɪç/",
+    "ar": "مشبوه",
+    "pron": "فِيرديشتيش",
+    "pos": "Adjektiv",
+    "ex": "Das Verhalten des Zeugen war verdächtig.",
+    "ex_ar": "تصرف الشاهد كان مشبوه.",
+    "rel": "der Verdacht",
+    "use": "verdächtig wirken = يبان مشبوه."
+   },
+   {
+    "w": "der Tatort",
+    "ipa": "/deːɐ̯ ˈtaːtʔɔʁt/",
+    "ar": "مسرح الجريمة",
+    "pron": "دير تاتأورت",
+    "pos": "Nomen",
+    "ex": "Der Tatort wurde abgesperrt.",
+    "ex_ar": "مسرح الجريمة اتقفل.",
+    "rel": "die Tat",
+    "use": "الجمع: die Tatorte."
+   },
+   {
+    "w": "die Spur",
+    "ipa": "/diː ʃpuːɐ̯/",
+    "ar": "الأثر",
+    "pron": "دي شپور",
+    "pos": "Nomen",
+    "ex": "Die Polizei fand eine Spur am Tatort.",
+    "ex_ar": "الشرطة لقيت أثر في مسرح الجريمة.",
+    "rel": "verfolgen",
+    "use": "الجمع: die Spuren. einer Spur folgen = يتبع أثر."
+   },
+   {
+    "w": "der Täter",
+    "ipa": "/deːɐ̯ ˈtɛːtɐ/",
+    "ar": "الجاني",
+    "pron": "دير تيتِر",
+    "pos": "Nomen",
+    "ex": "Der Täter konnte fliehen.",
+    "ex_ar": "الجاني قدر يهرب.",
+    "rel": "die Tat",
+    "use": "الجمع: die Täter."
+   },
+   {
+    "w": "die Tat",
+    "ipa": "/diː taːt/",
+    "ar": "الجريمة / الفعل",
+    "pron": "دي تات",
+    "pos": "Nomen",
+    "ex": "Die Tat geschah am frühen Morgen.",
+    "ex_ar": "الجريمة حصلت الصبح بدري.",
+    "rel": "der Täter",
+    "use": "الجمع: die Taten."
+   },
+   {
+    "w": "festnehmen",
+    "ipa": "/ˈfɛstneːmən/",
+    "ar": "يقبض على",
+    "pron": "فيستنيمِن",
+    "pos": "Verb",
+    "ex": "Die Polizei nahm zwei Verdächtige fest.",
+    "ex_ar": "الشرطة قبضت على مشتبهين.",
+    "rel": "die Festnahme",
+    "use": "فعل منفصل. Partizip: festgenommen."
+   },
+   {
+    "w": "verhören",
+    "ipa": "/fɛɐ̯ˈhøːʁən/",
+    "ar": "يستجوب",
+    "pron": "فِيرهورِن",
+    "pos": "Verb",
+    "ex": "Der Zeuge wurde drei Stunden verhört.",
+    "ex_ar": "الشاهد اتحقق معاه تلات ساعات.",
+    "rel": "das Verhör",
+    "use": "Partizip: verhört. غير منفصل."
+   },
+   {
+    "w": "die Durchsuchung",
+    "ipa": "/diː dʊʁçˈzuːxʊŋ/",
+    "ar": "التفتيش",
+    "pron": "دي دورشزوخونج",
+    "pos": "Nomen",
+    "ex": "Die Durchsuchung der Wohnung war rechtmäßig.",
+    "ex_ar": "تفتيش الشقة كان قانوني.",
+    "rel": "durchsuchen",
+    "use": "الجمع: die Durchsuchungen."
+   },
+   {
+    "w": "beschlagnahmen",
+    "ipa": "/bəˈʃlaːknaːmən/",
+    "ar": "يصادر",
+    "pron": "بِشلاكنامِن",
+    "pos": "Verb",
+    "ex": "Die Beamten beschlagnahmten das Handy.",
+    "ex_ar": "الضباط صادروا الموبايل.",
+    "rel": "die Beschlagnahme",
+    "use": "Partizip: beschlagnahmt."
+   },
+   {
+    "w": "die Zeugenaussage",
+    "ipa": "/diː ˈtsɔɪ̯ɡənʔaʊ̯szaːɡə/",
+    "ar": "شهادة الشاهد",
+    "pron": "دي تسويجِنأوسزاجِه",
+    "pos": "Nomen",
+    "ex": "Die Zeugenaussage half bei der Aufklärung.",
+    "ex_ar": "شهادة الشاهد ساعدت في كشف الحقيقة.",
+    "rel": "der Zeuge",
+    "use": "الجمع: die Zeugenaussagen."
+   },
+   {
+    "w": "das Alibi",
+    "ipa": "/das ˈaːlibi/",
+    "ar": "الأليباي",
+    "pron": "داس أليبي",
+    "pos": "Nomen",
+    "ex": "Sein Alibi konnte überprüft werden.",
+    "ex_ar": "الأليباي بتاعه قدر يتحقق منه.",
+    "rel": "der Nachweis",
+    "use": "الجمع: die Alibis."
+   },
+   {
+    "w": "die Überwachung",
+    "ipa": "/diː yːbɐˈvaxʊŋ/",
+    "ar": "المراقبة",
+    "pron": "دي أوبِرڤاخونج",
+    "pos": "Nomen",
+    "ex": "Die Überwachung der Straße wurde verstärkt.",
+    "ex_ar": "مراقبة الشارع اتزودت.",
+    "rel": "überwachen",
+    "use": "الجمع: die Überwachungen."
+   },
+   {
+    "w": "das Motiv",
+    "ipa": "/das moˈtiːf/",
+    "ar": "الدافع",
+    "pron": "داس موتيڤ",
+    "pos": "Nomen",
+    "ex": "Das Motiv des Täters ist noch unklar.",
+    "ex_ar": "دافع الجاني لسه مش واضح.",
+    "rel": "die Absicht",
+    "use": "الجمع: die Motive."
+   },
+   {
+    "w": "der Notruf",
+    "ipa": "/deːɐ̯ ˈnoːtʁuːf/",
+    "ar": "الاتصال بالطوارئ",
+    "pron": "دير نوتروف",
+    "pos": "Nomen",
+    "ex": "Ein Nachbar setzte den Notruf ab.",
+    "ex_ar": "جار اتصل بالطوارئ.",
+    "rel": "die Notrufnummer",
+    "use": "الجمع: die Notrufe. den Notruf wählen = يتصل بالطوارئ."
+   },
+   {
+    "w": "melden",
+    "ipa": "/ˈmɛldn̩/",
+    "ar": "يبلّغ",
+    "pron": "ميلدن",
+    "pos": "Verb",
+    "ex": "Der Zeuge meldete sich bei der Polizei.",
+    "ex_ar": "الشاهد بلّغ الشرطة.",
+    "rel": "die Meldung",
+    "use": "sich bei der Polizei melden = يبلّغ الشرطة."
+   },
+   {
+    "w": "die Wache",
+    "ipa": "/diː ˈvaxə/",
+    "ar": "قسم الشرطة",
+    "pron": "دي ڤاخِه",
+    "pos": "Nomen",
+    "ex": "Er wurde zur Wache gebracht.",
+    "ex_ar": "هو اتاخد القسم.",
+    "rel": "die Polizei",
+    "use": "الجمع: die Wachen."
+   }
+  ],
+  "grammar": {
+   "title": "Vermutungen über die Vergangenheit",
+   "ar": "(1) للتخمين في الماضي: Modalverb + Partizip II + sein/haben: Das muss so gewesen sein (لازم كان كده) / Er könnte es gewusst haben (ممكن كان عارف) / Das dürfte ein Fehler gewesen sein (غالبًا كان غلطة). (2) درجة التأكيد: muss (شبه مؤكد) > dürfte (غالبًا) > könnte (ممكن) > mag (يمكن). (3) للتخمين في الحاضر: Er muss zu Hause sein / Er könnte krank sein. (4) في المبني للمجهول: Die Tür muss geschlossen worden sein (لازم كانت اتقفلت). (5) خد بالك: sein مع gewesen، وhaben مع الأفعال اللي بتاخد haben. (6) التركيب ده شائع في تقارير الشرطة والتحقيقات والمناقشات المنطقية.",
+   "examples": [
+    [
+     "Das muss so gewesen sein.",
+     "لازم كان كده."
+    ],
+    [
+     "Er könnte der Täter gewesen sein.",
+     "ممكن يكون هو الجاني."
+    ],
+    [
+     "Sie dürfte den Tatort früher verlassen haben.",
+     "غالبًا هي سابت مسرح الجريمة بدري."
+    ],
+    [
+     "Die Polizei nahm zwei Verdächtige fest.",
+     "الشرطة قبضت على مشتبهين."
+    ],
+    [
+     "Sein Alibi konnte überprüft werden.",
+     "الأليباي بتاعه قدر يتحقق منه."
+    ],
+    [
+     "Das Motiv des Täters ist noch unklar.",
+     "دافع الجاني لسه مش واضح."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Gibt es schon eine Spur?",
+    "ar": "فيه أثر خلاص؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Polizei ermittelt noch, aber es gibt eine Zeugenaussage.",
+    "ar": "الشرطة لسه بتحقق، بس فيه شهادة شاهد."
+   },
+   {
+    "spk": "A",
+    "text": "Und wer könnte es gewesen sein?",
+    "ar": "ومين ممكن يكون عملها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Nachbar muss es gewesen sein, sein Alibi stimmt nicht.",
+    "ar": "لازم يكون الجار، الأليباي بتاعه مش مظبوط."
+   },
+   {
+    "spk": "A",
+    "text": "Wurde die Wohnung durchsucht?",
+    "ar": "الشقة اتفتشت؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, das Handy wurde beschlagnahmt.",
+    "ar": "أيوه، والموبايل اتصادر."
+   },
+   {
+    "spk": "A",
+    "text": "Hatte er ein Motiv?",
+    "ar": "كان عنده دافع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das dürfte ein Streit über Geld gewesen sein.",
+    "ar": "غالبًا كان خلاف على فلوس."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Das ___ so gewesen sein.",
+    "options": [
+     "muss",
+     "müsste sein",
+     "muss sein",
+     "musste"
+    ],
+    "answer": 0,
+    "why": "Modalverb + gewesen sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Er ___ der Täter gewesen sein.",
+    "options": [
+     "könnte",
+     "kann",
+     "konnte",
+     "könnte sein"
+    ],
+    "answer": 0,
+    "why": "könnte + Partizip II + sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie dürfte den Tatort früher ___ haben.",
+    "options": [
+     "verlassen",
+     "verlässt",
+     "verließ",
+     "verlassen sein"
+    ],
+    "answer": 0,
+    "why": "Modalverb + Partizip II + haben."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Polizei nahm zwei Verdächtige ___.",
+    "options": [
+     "fest",
+     "auf",
+     "an",
+     "mit"
+    ],
+    "answer": 0,
+    "why": "festnehmen فعل منفصل: nahm ... fest."
+   },
+   {
+    "type": "fill",
+    "q": "Die Beamten ___ das Handy.",
+    "answers": [
+     "beschlagnahmten"
+    ],
+    "why": "beschlagnahmen في الماضي: beschlagnahmten."
+   },
+   {
+    "type": "fill",
+    "q": "Der Zeuge wurde drei Stunden ___.",
+    "answers": [
+     "verhört"
+    ],
+    "why": "verhören، Partizip: verhört."
+   },
+   {
+    "type": "fill",
+    "q": "Die Polizei ___ seit gestern.",
+    "answers": [
+     "ermittelt"
+    ],
+    "why": "ermitteln = يحقق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "abgesperrt",
+     "Tatort",
+     "Der",
+     "wurde"
+    ],
+    "answer": "Der Tatort wurde abgesperrt",
+    "hint": "مسرح الجريمة اتقفل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "noch",
+     "Motiv",
+     "Das",
+     "unklar",
+     "ist"
+    ],
+    "answer": "Das Motiv ist noch unklar",
+    "hint": "الدافع لسه مش واضح."
+   },
+   {
+    "type": "tf",
+    "q": "„muss gewesen sein“ drückt eine hohe Sicherheit über die Vergangenheit aus.",
+    "answer": true,
+    "why": "muss = شبه مؤكد."
+   },
+   {
+    "type": "tf",
+    "q": "„könnte“ ist stärker als „muss“.",
+    "answer": false,
+    "why": "könnte = ممكن، أضعف من muss."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ممكن يكون هو الجاني.",
+    "answers": [
+     "Er könnte der Täter gewesen sein",
+     "Er könnte der Täter gewesen sein."
+    ],
+    "why": "könnte + Partizip II + sein."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Sein Alibi konnte überprüft werden.",
+    "answers": [
+     "الأليباي بتاعه قدر يتحقق منه",
+     "الأليباي بتاعه اتحقق منه."
+    ],
+    "why": "das Alibi = الأليباي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Tatort = ?",
+    "options": [
+     "الجاني",
+     "مسرح الجريمة",
+     "الأثر",
+     "الدافع"
+    ],
+    "answer": 1,
+    "why": "der Tatort = مسرح الجريمة."
+   },
+   {
+    "type": "mcq",
+    "q": "festnehmen = ?",
+    "options": [
+     "يستجوب",
+     "يقبض على",
+     "يصادر",
+     "يبلّغ"
+    ],
+    "answer": 1,
+    "why": "festnehmen = يقبض على."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Er ___ es gewusst haben.“",
+    "options": [
+     "könnte",
+     "kann",
+     "konnte",
+     "könnte sein"
+    ],
+    "answer": 0,
+    "why": "könnte + Partizip II + haben."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Verdacht",
+     "Der",
+     "nicht",
+     "bestätigte"
+    ],
+    "answer": "Der Verdacht bestätigte sich nicht",
+    "hint": "الشك ماتأكدش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zur",
+     "wurde",
+     "Wache",
+     "Er",
+     "gebracht"
+    ],
+    "answer": "Er wurde zur Wache gebracht",
+    "hint": "هو اتاخد القسم."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u10-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Recht, Kriminalität und Justiz",
+  "order": 3,
+  "title": "Gerechtigkeit, Rechte und Strafe: wünschen und hätte machen sollen",
+  "goal": "Über Gerechtigkeit und Strafen diskutieren und Bedauern über die Vergangenheit ausdrücken.",
+  "explain_ar": "الدرس ده عن العدالة والعقوبات، وعن التعبير عن الندم: Ich hätte früher reagieren sollen (كان لازم أرد بدري)، Das hätte man anders machen können (كان ممكن تتعمل غير كده)، Er hätte es nicht tun dürfen (مكانش مسموحله يعملها). القاعدة: hätte/wäre + ... + Infinitiv + Modalverb في الآخر. وكلمات: die Gerechtigkeit (العدالة)، gerecht (عادل)، die Schuld (الذنب)، schuldig (مذنب)، die Verantwortung (المسؤولية)، wiedergutmachen (يعوض)، die Geldstrafe (الغرامة)، die Bewährung (وقف التنفيذ)، das Opfer (الضحية)، der Schaden (الضرر)، entschädigen (يعوّض)، verstoßen gegen (يخالف).",
+  "vocab": [
+   {
+    "w": "die Gerechtigkeit",
+    "ipa": "/diː ɡəˈʁɛçtɪçkaɪ̯t/",
+    "ar": "العدالة",
+    "pron": "دي جِريشتيشكايت",
+    "pos": "Nomen",
+    "ex": "Gerechtigkeit ist nicht immer einfach zu erreichen.",
+    "ex_ar": "العدالة مش دايمًا سهلة الوصول.",
+    "rel": "gerecht",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "gerecht",
+    "ipa": "/ɡəˈʁɛçt/",
+    "ar": "عادل",
+    "pron": "جِريشت",
+    "pos": "Adjektiv",
+    "ex": "Das Urteil erschien mir gerecht.",
+    "ex_ar": "الحكم بانلي عادل.",
+    "rel": "die Gerechtigkeit",
+    "use": "gerecht zu jemandem sein = يكون عادل مع حد."
+   },
+   {
+    "w": "ungerecht",
+    "ipa": "/ˈʊnɡəʁɛçt/",
+    "ar": "غير عادل",
+    "pron": "أونجِريشت",
+    "pos": "Adjektiv",
+    "ex": "Die Strafe war ungerecht hoch.",
+    "ex_ar": "العقوبة كانت عالية بشكل غير عادل.",
+    "rel": "gerecht",
+    "use": "عكس gerecht."
+   },
+   {
+    "w": "das Recht",
+    "ipa": "/das ʁɛçt/",
+    "ar": "الحق / القانون",
+    "pron": "داس ريشت",
+    "pos": "Nomen",
+    "ex": "Jeder hat das Recht auf einen Anwalt.",
+    "ex_ar": "كل واحد من حقه يكون معاه محامي.",
+    "rel": "das Gesetz",
+    "use": "الجمع: die Rechte. Recht haben = عنده حق."
+   },
+   {
+    "w": "die Pflicht",
+    "ipa": "/diː pflɪçt/",
+    "ar": "الواجب",
+    "pron": "دي پفليشت",
+    "pos": "Nomen",
+    "ex": "Es ist die Pflicht des Gerichts, unparteiisch zu sein.",
+    "ex_ar": "من واجب المحكمة تكون محايدة.",
+    "rel": "die Verantwortung",
+    "use": "الجمع: die Pflichten. die Pflicht haben, ... zu + مصدر."
+   },
+   {
+    "w": "die Schuld",
+    "ipa": "/diː ʃʊlt/",
+    "ar": "الذنب",
+    "pron": "دي شولت",
+    "pos": "Nomen",
+    "ex": "Das Gericht prüfte die Schuld des Angeklagten.",
+    "ex_ar": "المحكمة راجعت ذنب المتهم.",
+    "rel": "schuldig",
+    "use": "غالبًا بدون جمع. Schuld haben = عليه ذنب."
+   },
+   {
+    "w": "schuldig",
+    "ipa": "/ˈʃʊldɪç/",
+    "ar": "مذنب",
+    "pron": "شولديش",
+    "pos": "Adjektiv",
+    "ex": "Der Angeklagte wurde für schuldig befunden.",
+    "ex_ar": "المتهم اتلقى مذنب.",
+    "rel": "unschuldig",
+    "use": "für schuldig befinden = يحكم بالإدانة."
+   },
+   {
+    "w": "unschuldig",
+    "ipa": "/ˈʊnʃʊldɪç/",
+    "ar": "بريء",
+    "pron": "أونشولديش",
+    "pos": "Adjektiv",
+    "ex": "Er war unschuldig, das stellte sich später heraus.",
+    "ex_ar": "هو كان بريء، وده اتضح بعدين.",
+    "rel": "schuldig",
+    "use": "عكس schuldig."
+   },
+   {
+    "w": "die Verantwortung",
+    "ipa": "/diː fɛɐ̯ˈʔantvɔʁtʊŋ/",
+    "ar": "المسؤولية",
+    "pron": "دي فِيرأنتڤورتونج",
+    "pos": "Nomen",
+    "ex": "Wer trägt die Verantwortung für den Schaden?",
+    "ex_ar": "مين المسؤول عن الضرر؟",
+    "rel": "verantwortlich",
+    "use": "die Verantwortung tragen/übernehmen."
+   },
+   {
+    "w": "verantwortlich",
+    "ipa": "/fɛɐ̯ˈʔantvɔʁtlɪç/",
+    "ar": "مسؤول",
+    "pron": "فِيرأنتڤورتليش",
+    "pos": "Adjektiv",
+    "ex": "Niemand wollte verantwortlich sein.",
+    "ex_ar": "محدش عايز يبقى مسؤول.",
+    "rel": "die Verantwortung",
+    "use": "verantwortlich für + Akkusativ."
+   },
+   {
+    "w": "die Wiedergutmachung",
+    "ipa": "/diː ˈviːdɐɡuːtmaxʊŋ/",
+    "ar": "التعويض",
+    "pron": "دي ڤيدِرچوتماخونج",
+    "pos": "Nomen",
+    "ex": "Das Opfer forderte eine Wiedergutmachung.",
+    "ex_ar": "الضحية طالب بتعويض.",
+    "rel": "wiedergutmachen",
+    "use": "الجمع: die Wiedergutmachungen."
+   },
+   {
+    "w": "wiedergutmachen",
+    "ipa": "/ˈviːdɐɡuːtmaxn̩/",
+    "ar": "يعوّض عن",
+    "pron": "ڤيدِرچوتماخن",
+    "pos": "Verb",
+    "ex": "Er versuchte, den Schaden wiedergutzumachen.",
+    "ex_ar": "هو حاول يعوّض الضرر.",
+    "rel": "die Wiedergutmachung",
+    "use": "فعل منفصل. Partizip: wiedergutgemacht."
+   },
+   {
+    "w": "die Geldstrafe",
+    "ipa": "/diː ˈɡɛltʃtʁaːfə/",
+    "ar": "الغرامة",
+    "pron": "دي جيلتشترافِه",
+    "pos": "Nomen",
+    "ex": "Er musste eine Geldstrafe zahlen.",
+    "ex_ar": "هو اضطر يدفع غرامة.",
+    "rel": "die Freiheitsstrafe",
+    "use": "الجمع: die Geldstrafen."
+   },
+   {
+    "w": "die Bewährung",
+    "ipa": "/diː bəˈvɛːʁʊŋ/",
+    "ar": "وقف التنفيذ",
+    "pron": "دي بِڤيرونج",
+    "pos": "Nomen",
+    "ex": "Die Strafe wurde zur Bewährung ausgesetzt.",
+    "ex_ar": "العقوبة اتعلقت بوقف التنفيذ.",
+    "rel": "bewähren",
+    "use": "غالبًا بدون جمع. zur Bewährung = بوقف التنفيذ."
+   },
+   {
+    "w": "die Resozialisierung",
+    "ipa": "/diː ʁezotsi̯aliˈziːʁʊŋ/",
+    "ar": "إعادة التأهيل",
+    "pron": "دي ريزوتسياليزيرونج",
+    "pos": "Nomen",
+    "ex": "Das Gefängnis soll die Resozialisierung fördern.",
+    "ex_ar": "السجن المفروض يدعم إعادة التأهيل.",
+    "rel": "sozial",
+    "use": "غالبًا بدون جمع. مصطلح قانوني."
+   },
+   {
+    "w": "das Opfer",
+    "ipa": "/das ˈɔpfɐ/",
+    "ar": "الضحية",
+    "pron": "داس أوپفِر",
+    "pos": "Nomen",
+    "ex": "Das Opfer erhielt eine Entschädigung.",
+    "ex_ar": "الضحية خدت تعويض.",
+    "rel": "entschädigen",
+    "use": "الجمع: die Opfer."
+   },
+   {
+    "w": "der Schaden",
+    "ipa": "/deːɐ̯ ˈʃaːdn̩/",
+    "ar": "الضرر",
+    "pron": "دير شادِن",
+    "pos": "Nomen",
+    "ex": "Der Schaden wird auf zehntausend Euro geschätzt.",
+    "ex_ar": "الضرر متقدر بعشرة آلاف يورو.",
+    "rel": "beschädigen",
+    "use": "الجمع: die Schäden. einen Schaden verursachen."
+   },
+   {
+    "w": "entschädigen",
+    "ipa": "/ɛntˈʃɛːdɪɡn̩/",
+    "ar": "يعوّض",
+    "pron": "إنتشيديغن",
+    "pos": "Verb",
+    "ex": "Die Firma entschädigte die Kunden.",
+    "ex_ar": "الشركة عوّضت العملاء.",
+    "rel": "die Entschädigung",
+    "use": "jemanden für etwas entschädigen."
+   },
+   {
+    "w": "das Gesetz",
+    "ipa": "/das ɡəˈzɛts/",
+    "ar": "القانون",
+    "pron": "داس جِزيتس",
+    "pos": "Nomen",
+    "ex": "Das Gesetz gilt für alle.",
+    "ex_ar": "القانون ساري على الكل.",
+    "rel": "die Vorschrift",
+    "use": "الجمع: die Gesetze. ein Gesetz verabschieden = يقر قانون."
+   },
+   {
+    "w": "verstoßen gegen",
+    "ipa": "/fɛɐ̯ˈʃtoːsn̩ ɡeːɡn̩/",
+    "ar": "يخالف",
+    "pron": "فِيرشتوسِن جيجِن",
+    "pos": "Verb",
+    "ex": "Er hat gegen das Gesetz verstoßen.",
+    "ex_ar": "هو خالف القانون.",
+    "rel": "verletzen",
+    "use": "verstoßen gegen + Akkusativ. Partizip: verstoßen."
+   }
+  ],
+  "grammar": {
+   "title": "Bedauern: hätte machen sollen",
+   "ar": "(1) للندم أو النصيحة في الماضي: hätte/wäre + ... + Infinitiv + Modalverb: Ich hätte früher reagieren sollen. / Er hätte es nicht tun dürfen. / Das wäre besser gewesen. (2) الترتيب: hätte في المركز التاني، والفعل الأساسي مصدر، والـ Modalverb في الآخر. (3) في الجملة التابعة: ..., weil ich früher hätte reagieren sollen. (4) للتعبير عن التمني: Ich wünschte, ich hätte anders entschieden. (5) مع müssen: Das hätte man machen müssen = كان لازم يتعمل. (6) الفرق عن المضارع: Ich sollte mehr lernen (نصيحة للحاضر) مقابل Ich hätte mehr lernen sollen (ندم على الماضي).",
+   "examples": [
+    [
+     "Ich hätte früher reagieren sollen.",
+     "كان لازم أرد بدري."
+    ],
+    [
+     "Er hätte es nicht tun dürfen.",
+     "مكانش مسموحله يعملها."
+    ],
+    [
+     "Das hätte man anders machen können.",
+     "كان ممكن تتعمل غير كده."
+    ],
+    [
+     "Die Strafe wurde zur Bewährung ausgesetzt.",
+     "العقوبة اتعلقت بوقف التنفيذ."
+    ],
+    [
+     "Das Opfer erhielt eine Entschädigung.",
+     "الضحية خدت تعويض."
+    ],
+    [
+     "Er hat gegen das Gesetz verstoßen.",
+     "هو خالف القانون."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Findest du das Urteil gerecht?",
+    "ar": "شايف الحكم عادل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nicht wirklich. Er hätte eine Geldstrafe bekommen sollen.",
+    "ar": "مش أوي. كان لازم ياخد غرامة."
+   },
+   {
+    "spk": "A",
+    "text": "Aber er hat gegen das Gesetz verstoßen.",
+    "ar": "بس هو خالف القانون."
+   },
+   {
+    "spk": "B",
+    "text": "Schon, aber er hätte den Schaden wiedergutmachen können.",
+    "ar": "صحيح، بس كان يقدر يعوّض الضرر."
+   },
+   {
+    "spk": "A",
+    "text": "Und das Opfer?",
+    "ar": "والضحية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das Opfer hätte mehr Unterstützung bekommen müssen.",
+    "ar": "الضحية كان لازم تاخد دعم أكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du, die Strafe war zu mild?",
+    "ar": "شايف العقوبة كانت خفيفة أوي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich hätte eine höhere Strafe verhängt.",
+    "ar": "أيوه، كنت هحكم بعقوبة أعلى."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ früher reagieren sollen.",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "الندم: hätte + Infinitiv + sollen."
+   },
+   {
+    "type": "mcq",
+    "q": "Er hätte es nicht tun ___.",
+    "options": [
+     "dürfen",
+     "gedurft",
+     "darf",
+     "durfte"
+    ],
+    "answer": 0,
+    "why": "Modalverb في الآخر كمصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Strafe wurde zur ___ ausgesetzt.",
+    "options": [
+     "Bewährung",
+     "Geldstrafe",
+     "Resozialisierung",
+     "Schuld"
+    ],
+    "answer": 0,
+    "why": "zur Bewährung aussetzen = يوقف التنفيذ."
+   },
+   {
+    "type": "mcq",
+    "q": "Er hat gegen das Gesetz ___.",
+    "options": [
+     "verstoßen",
+     "verstoßt",
+     "verstieß",
+     "verstoßen gegen"
+    ],
+    "answer": 0,
+    "why": "verstoßen gegen + Akkusativ."
+   },
+   {
+    "type": "fill",
+    "q": "Das Opfer erhielt eine ___.",
+    "answers": [
+     "Entschädigung",
+     "Wiedergutmachung"
+    ],
+    "why": "die Entschädigung = التعويض."
+   },
+   {
+    "type": "fill",
+    "q": "Wer trägt die ___ für den Schaden?",
+    "answers": [
+     "Verantwortung"
+    ],
+    "why": "die Verantwortung tragen = يتحمل المسؤولية."
+   },
+   {
+    "type": "fill",
+    "q": "Die Firma ___ die Kunden.",
+    "answers": [
+     "entschädigte"
+    ],
+    "why": "entschädigen في الماضي: entschädigte."
+   },
+   {
+    "type": "order",
+    "words": [
+     "alle",
+     "Gesetz",
+     "Das",
+     "für",
+     "gilt"
+    ],
+    "answer": "Das Gesetz gilt für alle",
+    "hint": "القانون ساري على الكل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ungerecht",
+     "Strafe",
+     "Die",
+     "hoch",
+     "war"
+    ],
+    "answer": "Die Strafe war ungerecht hoch",
+    "hint": "العقوبة كانت عالية بشكل غير عادل."
+   },
+   {
+    "type": "tf",
+    "q": "„hätte machen sollen“ drückt Bedauern über die Vergangenheit aus.",
+    "answer": true,
+    "why": "ندم على حاجة كان لازم تتعمل."
+   },
+   {
+    "type": "tf",
+    "q": "„zur Bewährung ausgesetzt“ bedeutet, dass die Strafe sofort vollstreckt wird.",
+    "answer": false,
+    "why": "العكس: التنفيذ معلق."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كان لازم أرد بدري.",
+    "answers": [
+     "Ich hätte früher reagieren sollen",
+     "Ich hätte früher reagieren sollen."
+    ],
+    "why": "hätte + Infinitiv + sollen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Angeklagte wurde für schuldig befunden.",
+    "answers": [
+     "المتهم اتلقى مذنب",
+     "المتهم اتحكم عليه بالإدانة."
+    ],
+    "why": "für schuldig befinden = يحكم بالإدانة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Bewährung = ?",
+    "options": [
+     "الغرامة",
+     "وقف التنفيذ",
+     "الذنب",
+     "التعويض"
+    ],
+    "answer": 1,
+    "why": "die Bewährung = وقف التنفيذ."
+   },
+   {
+    "type": "mcq",
+    "q": "unschuldig = ?",
+    "options": [
+     "مذنب",
+     "بريء",
+     "مسؤول",
+     "عادل"
+    ],
+    "answer": 1,
+    "why": "unschuldig = بريء."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Das ___ man anders machen können.“",
+    "options": [
+     "hätte",
+     "hatte",
+     "habe",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "hätte + Infinitiv + können."
+   },
+   {
+    "type": "order",
+    "words": [
+     "auf",
+     "Recht",
+     "Anwalt",
+     "Jeder",
+     "einen",
+     "hat",
+     "das"
+    ],
+    "answer": "Jeder hat das Recht auf einen Anwalt",
+    "hint": "كل واحد من حقه محامي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Schaden",
+     "Der",
+     "geschätzt",
+     "wird",
+     "hoch"
+    ],
+    "answer": "Der Schaden wird hoch geschätzt",
+    "hint": "الضرر متقدر بشكل عالي."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u10-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 10,
+  "unit_title": "Recht, Kriminalität und Justiz",
+  "order": 4,
+  "title": "Wiederholungstest Unit 10: Gerichte und Prozesse: aufhören, erinnern, bedauern · Polizeiarbeit und Ermittlung: muss gewesen sein, könnte gewesen sein · Gerechtigkeit, Rechte und Strafe: wünschen und hätte machen sollen",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 10 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 10. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Gerichte und Prozesse: aufhören, erinnern, bedauern / Polizeiarbeit und Ermittlung: muss gewesen sein, könnte gewesen sein / Gerechtigkeit, Rechte und Strafe: wünschen und hätte machen sollen). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "schuldig",
+    "ipa": "/ˈʃʊldɪç/",
+    "ar": "مذنب",
+    "pron": "شولديش",
+    "pos": "Adjektiv",
+    "ex": "Der Angeklagte wurde für schuldig befunden.",
+    "ex_ar": "المتهم اتلقى مذنب.",
+    "rel": "unschuldig",
+    "use": "für schuldig befinden = يحكم بالإدانة."
+   },
+   {
+    "w": "die Geldstrafe",
+    "ipa": "/diː ˈɡɛltʃtʁaːfə/",
+    "ar": "الغرامة",
+    "pron": "دي جيلتشترافِه",
+    "pos": "Nomen",
+    "ex": "Er musste eine Geldstrafe zahlen.",
+    "ex_ar": "هو اضطر يدفع غرامة.",
+    "rel": "die Freiheitsstrafe",
+    "use": "الجمع: die Geldstrafen."
+   },
+   {
+    "w": "die Klage",
+    "ipa": "/diː ˈklaːɡə/",
+    "ar": "الدعوى",
+    "pron": "دي كلاجِه",
+    "pos": "Nomen",
+    "ex": "Die Klage wurde abgewiesen.",
+    "ex_ar": "الدعوى اترفضت.",
+    "rel": "klagen",
+    "use": "الجمع: die Klagen. Klage einreichen = يرفع دعوى."
+   },
+   {
+    "w": "der Angeklagte",
+    "ipa": "/deːɐ̯ ˈanɡə klaːktə/",
+    "ar": "المتهم",
+    "pron": "دير أنجِكلاكِتِه",
+    "pos": "Nomen",
+    "ex": "Der Angeklagte schwieg während der Verhandlung.",
+    "ex_ar": "المتهم سكت خلال الجلسة.",
+    "rel": "anklagen",
+    "use": "بيتصرف كصفة: ein Angeklagter, der Angeklagte."
+   },
+   {
+    "w": "die Schuld",
+    "ipa": "/diː ʃʊlt/",
+    "ar": "الذنب",
+    "pron": "دي شولت",
+    "pos": "Nomen",
+    "ex": "Das Gericht prüfte die Schuld des Angeklagten.",
+    "ex_ar": "المحكمة راجعت ذنب المتهم.",
+    "rel": "schuldig",
+    "use": "غالبًا بدون جمع. Schuld haben = عليه ذنب."
+   },
+   {
+    "w": "die Wiedergutmachung",
+    "ipa": "/diː ˈviːdɐɡuːtmaxʊŋ/",
+    "ar": "التعويض",
+    "pron": "دي ڤيدِرچوتماخونج",
+    "pos": "Nomen",
+    "ex": "Das Opfer forderte eine Wiedergutmachung.",
+    "ex_ar": "الضحية طالب بتعويض.",
+    "rel": "wiedergutmachen",
+    "use": "الجمع: die Wiedergutmachungen."
+   },
+   {
+    "w": "die Durchsuchung",
+    "ipa": "/diː dʊʁçˈzuːxʊŋ/",
+    "ar": "التفتيش",
+    "pron": "دي دورشزوخونج",
+    "pos": "Nomen",
+    "ex": "Die Durchsuchung der Wohnung war rechtmäßig.",
+    "ex_ar": "تفتيش الشقة كان قانوني.",
+    "rel": "durchsuchen",
+    "use": "الجمع: die Durchsuchungen."
+   },
+   {
+    "w": "das Gesetz",
+    "ipa": "/das ɡəˈzɛts/",
+    "ar": "القانون",
+    "pron": "داس جِزيتس",
+    "pos": "Nomen",
+    "ex": "Das Gesetz gilt für alle.",
+    "ex_ar": "القانون ساري على الكل.",
+    "rel": "die Vorschrift",
+    "use": "الجمع: die Gesetze. ein Gesetz verabschieden = يقر قانون."
+   }
+  ],
+  "grammar": {
+   "title": "Verben mit festen Präpositionen",
+   "ar": "(1) فيه أفعال لازمها حرف جر ثابت وحالة ثابتة: sich erinnern an + Akkusativ، jemanden an etwas erinnern (أكوزاتيف + أكوزاتيف)، aufhören mit + Dativ، verurteilen zu + Dativ، klagen gegen + Akkusativ، bedauern + Akkusativ. (2) لو الحاجة جملة، بنستخدم حرف جر + dass أو حرف جر + zu + مصدر: Er hat aufgehört, über den Fall zu sprechen. / Ich erinnere mich daran, dass er dort war. (3) الضمير الظرفي (Pronominaladverb): daran، darauf، womit، woran — Ich erinnere mich daran. / Woran erinnerst du dich? (4) bedauern مع dass: Ich bedauere, dass ... (5) خد بالك: sich erinnern (يتذكر) مقابل erinnern (يذكّر) — الفرق في الانعكاسي.",
+   "examples": [
+    [
+     "Ich erinnere mich an den Termin nicht.",
+     "أنا مش متذكر الموعد."
+    ],
+    [
+     "Der Anwalt erinnerte den Zeugen an seine Pflicht.",
+     "المحامي ذكّر الشاهد بواجبه."
+    ],
+    [
+     "Er hat aufgehört, über den Fall zu sprechen.",
+     "هو وقف يتكلم عن القضية."
+    ],
+    [
+     "Er wurde zu zwei Jahren Haft verurteilt.",
+     "هو اتحكم عليه بسنتين سجن."
+    ],
+    [
+     "Der Richter bedauerte die Verzögerung.",
+     "القاضي أسف على التأخير."
+    ],
+    [
+     "Sie hat vor Gericht ausgesagt.",
+     "هي شهدت أمام المحكمة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Erinnerst du dich an den Prozess im letzten Jahr?",
+    "ar": "متذكر المحاكمة السنة اللي فاتت؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kaum. Ich erinnere mich nur an das Urteil.",
+    "ar": "بالعافية. أنا فاكر الحكم بس."
+   },
+   {
+    "spk": "A",
+    "text": "Der Angeklagte wurde freigesprochen, oder?",
+    "ar": "المتهم اتبرأ، صح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, weil der Zeuge seine Aussage geändert hatte.",
+    "ar": "أيوه، لأن الشاهد غيّر إفادته."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Anwalt?",
+    "ar": "والمحامي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er hat aufgehört, Fragen zu stellen, und schwieg.",
+    "ar": "وقف يسأل وسكت."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"schuldig\" auf Arabisch?",
+    "options": [
+     "مذنب",
+     "الواجب",
+     "المسؤولية",
+     "الجلسة"
+    ],
+    "answer": 0,
+    "why": "schuldig = مذنب"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Geldstrafe\" auf Arabisch?",
+    "options": [
+     "الغرامة",
+     "الحق / القانون",
+     "التحقيق",
+     "قسم الشرطة"
+    ],
+    "answer": 0,
+    "why": "die Geldstrafe = الغرامة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Klage\" auf Arabisch?",
+    "options": [
+     "يعترف",
+     "الدعوى",
+     "يحقق",
+     "العقوبة"
+    ],
+    "answer": 1,
+    "why": "die Klage = الدعوى"
+   },
+   {
+    "type": "fill",
+    "q": "___ schwieg während der Verhandlung.",
+    "answers": [
+     "Der Angeklagte"
+    ],
+    "why": "الكلمة المناسبة هنا: der Angeklagte (المتهم)"
+   },
+   {
+    "type": "fill",
+    "q": "Das Gericht prüfte ___ des Angeklagten.",
+    "answers": [
+     "die Schuld"
+    ],
+    "why": "الكلمة المناسبة هنا: die Schuld (الذنب)"
+   },
+   {
+    "type": "fill",
+    "q": "Das Opfer forderte eine ___.",
+    "answers": [
+     "Wiedergutmachung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Wiedergutmachung (التعويض)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Wohnung",
+     "Durchsuchung",
+     "rechtmäßig",
+     "Die",
+     "war",
+     "der"
+    ],
+    "answer": "Die Durchsuchung der Wohnung war rechtmäßig",
+    "hint": "التفتيش"
+   },
+   {
+    "type": "order",
+    "words": [
+     "alle",
+     "Das",
+     "gilt",
+     "für",
+     "Gesetz"
+    ],
+    "answer": "Das Gesetz gilt für alle",
+    "hint": "القانون"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المتهم اتلقى مذنب.",
+    "answers": [
+     "Der Angeklagte wurde für schuldig befunden."
+    ],
+    "why": "المتهم اتلقى مذنب. = Der Angeklagte wurde für schuldig befunden."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو اضطر يدفع غرامة.",
+    "answers": [
+     "Er musste eine Geldstrafe zahlen."
+    ],
+    "why": "هو اضطر يدفع غرامة. = Er musste eine Geldstrafe zahlen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Klage wurde abgewiesen.",
+    "answers": [
+     "الدعوى اترفضت."
+    ],
+    "why": "Die Klage wurde abgewiesen. = الدعوى اترفضت."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Angeklagte schwieg während der Verhandlung.",
+    "answers": [
+     "المتهم سكت خلال الجلسة."
+    ],
+    "why": "Der Angeklagte schwieg während der Verhandlung. = المتهم سكت خلال الجلسة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Schuld\"?",
+    "options": [
+     "الذنب",
+     "مسرح الجريمة",
+     "الاتصال بالطوارئ",
+     "المسؤولية"
+    ],
+    "answer": 0,
+    "why": "die Schuld = الذنب"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Wiedergutmachung\"?",
+    "options": [
+     "الشاهد",
+     "القاضي",
+     "يعترف",
+     "التعويض"
+    ],
+    "answer": 3,
+    "why": "die Wiedergutmachung = التعويض"
+   },
+   {
+    "type": "order",
+    "words": [
+     "rechtmäßig",
+     "Die",
+     "Wohnung",
+     "der",
+     "war",
+     "Durchsuchung"
+    ],
+    "answer": "Die Durchsuchung der Wohnung war rechtmäßig",
+    "hint": "التفتيش"
+   },
+   {
+    "type": "order",
+    "words": [
+     "für",
+     "Das",
+     "alle",
+     "gilt",
+     "Gesetz"
+    ],
+    "answer": "Das Gesetz gilt für alle",
+    "hint": "القانون"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
