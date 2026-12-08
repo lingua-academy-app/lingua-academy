@@ -3780,266 +3780,496 @@
   "unit_title": "Abstrakte Themen",
   "order": 1,
   "title": "Irreale Wünsche und Bedingungen mit hätte und wäre",
-  "goal": "Express hypothetical wishes and conditions using Konjunktiv II (hätte/wäre + Infinitiv/Partizip II).",
-  "explain_ar": "أهلاً بيكم في درس النهاردة! هنتكلم عن الـ Konjunktiv II، وتحديداً الأفعال hätte و wäre لما نحب نعبر عن أمنيات خيالية أو مواقف مش حقيقية في الوقت الحالي أو الماضي. يعني مثلاً لو عايز تقول: \"لو كان معايا فلوس كتير، كنت اشتريت عربية جديدة\" (Wenn ich viel Geld hätte, würde ich ein neues Auto kaufen). أو لو بتقول: \"يا ريتني كنت في الشاطئ دلوقتي!\" (Wäre ich jetzt doch am Strand!). بنستخدم hätte مع الأفعال اللي بتعبر عن الملكية أو المساعد، و wäre مع أفعالsein و sein في الجمل الخبرية. التركيبة دي بتدي كلامك طابع أدبي وراقي جداً في المستوى الـ B2 وبيستخدموها كتير في النقاشات الافتراضية.",
+  "goal": "Über unwirkliche Situationen sprechen: Bedingungen im Irrealis bilden, Wünsche äußern und Folgen abwägen.",
+  "explain_ar": "الدرس ده عن الكلام عن حاجات مش حقيقية: لو حصل كذا كان هيحصل كذا. هتتعلم تصيغ الشرط غير الواقعي بـ wenn + hätte/wäre، والنتيجة بـ würde + مصدر، وكمان تتمنى بـ Ich wünschte, ich hätte ... وIch wäre lieber ... . أمثلة: Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen. / Wenn ich reich wäre, hätte ich ein Haus am Meer. وخد بالك من الفرق بين hätte (ملك/كان عنده) وwäre (كان/يكون) وwürde (كان سيعمل). وكلمات مهمة: der Wunsch (الرغبة)، wünschen (يتمنى)، die Bedingung (الشرط)، irreal (غير واقعي)، angenommen (بافتراض أن)، falls (لو)، sonst (وإلا)، die Vorstellung (التصور)، sich vorstellen (يتصور)، bedauern (يأسف)، der Traum (الحلم)، träumen von (يحلم بـ)، verwirklichen (يحقق)، die Möglichkeit (الإمكانية)، ermöglichen (يتيح)، die Folge (النتيجة)، kaum (بالكاد).",
   "vocab": [
    {
-    "w": "die Bedingung",
-    "ar": "شرط",
-    "pron": "دي بَدينغُنج",
-    "pos": "Nomen",
-    "ex": "Diese Bedingung ist für mich nicht akzeptabel.",
-    "ex_ar": "الشرط ده مش مقبول بالنسبة لي."
-   },
-   {
     "w": "der Wunsch",
-    "ar": "أمنية",
+    "ipa": "/deːɐ̯ vʊnʃ/",
+    "ar": "الرغبة",
     "pron": "دير ڤونش",
     "pos": "Nomen",
-    "ex": "Ich habe den Wunsch, nach Japan zu reisen.",
-    "ex_ar": "عندي أمنية أسافر اليابان."
+    "ex": "Es war schon immer mein Wunsch, im Ausland zu leben.",
+    "ex_ar": "من زمان كانت رغبتي إني أعيش بره.",
+    "rel": "wünschen (يتمنى) · der Traum (الحلم)",
+    "use": "الجمع: die Wünsche. der Wunsch nach + Dativ."
    },
    {
-    "w": "irreales",
-    "ar": "غير حقيقي / افتراضي",
-    "pron": "إيررياليس",
-    "pos": "Adjektiv",
-    "ex": "Das ist ein ganz irreales Szenario.",
-    "ex_ar": "ده سيناريو افتراضي تماماً."
-   },
-   {
-    "w": "vorstellen",
-    "ar": "يتخيل",
-    "pron": "فُورشْتيلين",
+    "w": "wünschen",
+    "ipa": "/ˈvʏnʃn̩/",
+    "ar": "يتمنى",
+    "pron": "ڤونشن",
     "pos": "Verb",
-    "ex": "Kannst du dir das vorstellen?",
-    "ex_ar": "تقدر تتخيل ده؟"
+    "ex": "Ich wünschte, ich hätte mehr Zeit für die Familie.",
+    "ex_ar": "كنت أتمنى يكون عندي وقت أكتر للعيلة.",
+    "rel": "der Wunsch (الرغبة) · sich etwas wünschen",
+    "use": "wünschte في صيغة الشرط بتعبّر عن رغبة في حاضر مش واقعي."
+   },
+   {
+    "w": "die Bedingung",
+    "ipa": "/diː bəˈdɪŋʊŋ/",
+    "ar": "الشرط",
+    "pron": "دي بيدينجونج",
+    "pos": "Nomen",
+    "ex": "Unter einer Bedingung komme ich mit.",
+    "ex_ar": "بشرط واحد هاجي معاك.",
+    "rel": "bedingt (مشروط) · die Voraussetzung (المتطلب)",
+    "use": "unter der Bedingung, dass ... = بشرط إن. الجمع: die Bedingungen."
+   },
+   {
+    "w": "irreal",
+    "ipa": "/ɪʁeˈaːl/",
+    "ar": "غير واقعي",
+    "pron": "إيريآل",
+    "pos": "Adjektiv",
+    "ex": "Der Satz beschreibt eine irreale Situation.",
+    "ex_ar": "الجملة بتوصف موقف غير واقعي.",
+    "rel": "die Realität (الواقع) · unrealistisch",
+    "use": "مصطلح نحوي: irreale Bedingung = شرط غير واقعي."
    },
    {
     "w": "hätte",
-    "ar": "لو كان لدي",
-    "pron": "هيتِّه",
+    "ipa": "/ˈhɛtə/",
+    "ar": "كان عنده (في الشرط)",
+    "pron": "هيتِه",
     "pos": "Verb",
-    "ex": "Hätte ich nur mehr Zeit!",
-    "ex_ar": "يا ريت كان عندي وقت أكتر!"
+    "ex": "Wenn ich Zeit hätte, würde ich mehr lesen.",
+    "ex_ar": "لو كان عندي وقت كنت قرأت أكتر.",
+    "rel": "haben (يملك) · wäre (كان يكون)",
+    "use": "Konjunktiv II من haben. في الشرط غير الواقعي والحاضر."
    },
    {
     "w": "wäre",
-    "ar": "لو كنت / لو كان",
-    "pron": "فِيرَه",
+    "ipa": "/ˈvɛːʁə/",
+    "ar": "كان (يكون) في الشرط",
+    "pron": "ڤيرِه",
     "pos": "Verb",
-    "ex": "Wäre ich du, würde ich das nicht machen.",
-    "ex_ar": "لو كنت مكانك، ما كنتش هعمل كده."
+    "ex": "Wenn ich reich wäre, hätte ich ein Haus am Meer.",
+    "ex_ar": "لو كنت غني كان عندي بيت على البحر.",
+    "rel": "sein (يكون) · hätte (كان عنده)",
+    "use": "Konjunktiv II من sein. أساسي في الشروط والرغبات غير الواقعية."
    },
    {
-    "w": "die Alternative",
-    "ar": "بديل",
-    "pron": "دي التيرناتيڤه",
+    "w": "würde",
+    "ipa": "/ˈvʏʁdə/",
+    "ar": "كان سـ / سوف (في الشرط)",
+    "pron": "ڤيردِه",
+    "pos": "Verb",
+    "ex": "Ohne deine Hilfe würde ich das nicht schaffen.",
+    "ex_ar": "من غير مساعدتك مكنتش هعمل ده.",
+    "rel": "werden (يصبح) · würde + Infinitiv",
+    "use": "würde + مصدر في آخر الجملة = النتيجة في الشرط غير الواقعي."
+   },
+   {
+    "w": "angenommen",
+    "ipa": "/ˈanɡəˌnɔmən/",
+    "ar": "بافتراض أن",
+    "pron": "أنجِنومِن",
+    "pos": "Konjunktion",
+    "ex": "Angenommen, du hättest gewonnen, was dann?",
+    "ex_ar": "بافتراض إنك كسبت، إيه بعد كده؟",
+    "rel": "annehmen (يفترض) · falls (لو)",
+    "use": "بتبدأ جملة افتراض: Angenommen, ... وبيجي بعدها الشرط مباشرة."
+   },
+   {
+    "w": "falls",
+    "ipa": "/fals/",
+    "ar": "لو / في حالة",
+    "pron": "فالس",
+    "pos": "Konjunktion",
+    "ex": "Falls ich zu spät komme, fangt ohne mich an.",
+    "ex_ar": "لو جيت متأخر ابدأوا من غيري.",
+    "rel": "wenn (لو) · im Fall (في حالة)",
+    "use": "بتدي احتمال حقيقي مش غير واقعي، والفعل بعدها في آخر الجملة."
+   },
+   {
+    "w": "sonst",
+    "ipa": "/zɔnst/",
+    "ar": "وإلا",
+    "pron": "زونست",
+    "pos": "Adverb",
+    "ex": "Beeil dich, sonst verpassen wir den Zug.",
+    "ex_ar": "استعجل، وإلا هنفوت القطر.",
+    "rel": "andernfalls (وإلا) · ansonsten",
+    "use": "بتربط تحذير بالنتيجة. بتيجي في أول الجملة التانية."
+   },
+   {
+    "w": "die Vorstellung",
+    "ipa": "/diː ˈfoːɐ̯ʃtɛlʊŋ/",
+    "ar": "التصور",
+    "pron": "دي فورشتيليونج",
     "pos": "Nomen",
-    "ex": "Gibt es dazu keine Alternative?",
-    "ex_ar": "مافيش بديل لده؟"
+    "ex": "Die Vorstellung, allein zu leben, gefällt mir nicht.",
+    "ex_ar": "فكرة إني أعيش لوحدي مش عاجباني.",
+    "rel": "sich vorstellen (يتصور) · die Idee (الفكرة)",
+    "use": "von einer Vorstellung = تصور عن حاجة. الجمع: die Vorstellungen."
+   },
+   {
+    "w": "sich vorstellen",
+    "ipa": "/zɪç ˈfoːɐ̯ʃtɛlən/",
+    "ar": "يتصور",
+    "pron": "زيش فورشتيليون",
+    "pos": "Verb",
+    "ex": "Ich kann mir das kaum vorstellen.",
+    "ex_ar": "أنا بالعافية أقدر أتخيل ده.",
+    "rel": "die Vorstellung (التصور)",
+    "use": "sich (Dativ) etwas vorstellen: Ich stelle mir das schwer vor."
+   },
+   {
+    "w": "bedauern",
+    "ipa": "/bəˈdaʊ̯ɐn/",
+    "ar": "يأسف",
+    "pron": "بِداوِرن",
+    "pos": "Verb",
+    "ex": "Ich bedauere, dass ich nicht kommen konnte.",
+    "ex_ar": "أنا آسف إني معرفتش أجي.",
+    "rel": "das Bedauern (الأسف) · leider (للأسف)",
+    "use": "أسلوب رسمي في الإيميلات: Wir bedauern, dass ..."
+   },
+   {
+    "w": "der Traum",
+    "ipa": "/deːɐ̯ tʁaʊ̯m/",
+    "ar": "الحلم",
+    "pron": "دير تراوم",
+    "pos": "Nomen",
+    "ex": "Mein Traum ist ein eigenes kleines Café.",
+    "ex_ar": "حلمي كافيه صغير بتاعي.",
+    "rel": "träumen (يحلم) · der Wunsch (الرغبة)",
+    "use": "الجمع: die Träume. Traum von + Dativ."
+   },
+   {
+    "w": "träumen von",
+    "ipa": "/ˈtʁɔɪ̯mən/",
+    "ar": "يحلم بـ",
+    "pron": "ترويمِن فون",
+    "pos": "Verb",
+    "ex": "Sie träumt von einem Studium in Berlin.",
+    "ex_ar": "هي بتحلم بالدراسة في برلين.",
+    "rel": "der Traum (الحلم)",
+    "use": "träumen von + Dativ، وبتيجي كمان بمعنى الحلم أثناء النوم."
+   },
+   {
+    "w": "verwirklichen",
+    "ipa": "/fɛɐ̯ˈvɪʁklɪçn̩/",
+    "ar": "يحقق",
+    "pron": "فِيرڤيركليشن",
+    "pos": "Verb",
+    "ex": "Er hat seinen Plan endlich verwirklicht.",
+    "ex_ar": "أخيرًا حقق خطته.",
+    "rel": "wirklich (فعلاً) · realisieren",
+    "use": "بيتقال عن الأحلام والخطط: einen Traum verwirklichen."
    },
    {
     "w": "die Möglichkeit",
-    "ar": "إمكانية",
-    "pron": "دي موغليش‌كايت",
+    "ipa": "/diː ˈmøːklɪçkaɪ̯t/",
+    "ar": "الإمكانية",
+    "pron": "دي موكليشكايت",
     "pos": "Nomen",
-    "ex": "Das wäre eine tolle Möglichkeit.",
-    "ex_ar": "دي كانت هتبقى إمكانية عظيمة."
+    "ex": "Es gäbe die Möglichkeit, später zu starten.",
+    "ex_ar": "كانت هتكون فيه إمكانية نبدأ بعدين.",
+    "rel": "möglich (ممكن) · ermöglichen (يتيح)",
+    "use": "die Möglichkeit haben, ... zu + مصدر. الجمع: die Möglichkeiten."
+   },
+   {
+    "w": "ermöglichen",
+    "ipa": "/ɛɐ̯ˈmøːklɪçn̩/",
+    "ar": "يتيح",
+    "pron": "إيرموكليشن",
+    "pos": "Verb",
+    "ex": "Das Stipendium ermöglichte ihr das Studium.",
+    "ex_ar": "المنحة أتاحت لها الدراسة.",
+    "rel": "die Möglichkeit (الإمكانية)",
+    "use": "jemandem etwas ermöglichen: الشخص في الداتيف والحاجة في الأكوزاتيف."
+   },
+   {
+    "w": "die Folge",
+    "ipa": "/diː ˈfɔlɡə/",
+    "ar": "النتيجة",
+    "pron": "دي فولجِه",
+    "pos": "Nomen",
+    "ex": "Die Folgen wären schwer abzuschätzen.",
+    "ex_ar": "النتائج كان صعب تقديرها.",
+    "rel": "folgen (يتبع) · zur Folge haben",
+    "use": "في الجمع غالبًا: die Folgen. etwas zur Folge haben = يترتب عليه."
+   },
+   {
+    "w": "kaum",
+    "ipa": "/kaʊ̯m/",
+    "ar": "بالكاد",
+    "pron": "كاوم",
+    "pos": "Adverb",
+    "ex": "Ich hätte es kaum geglaubt.",
+    "ex_ar": "مكنتش هصدقه بالعافية.",
+    "rel": "fast nicht (تقريبًا لا)",
+    "use": "بتخفف المعنى: kaum möglich = بالكاد ممكن."
    }
   ],
   "grammar": {
-   "title": "Konjunktiv II mit hätte und wäre",
-   "ar": "بنستخدم Konjunktiv II عشان نعبر عن افتراضات وأمنيات مش حقيقية في الحاضر أو الماضي. للتعبير عن الملكية في الماضي أو الحاضر بنستخدم hätte، وللتعبير عن الحالة بنستخدم wäre. في الجمل الشرطية (Wenn-Sätze)، بنحط الفعل في الآخر، وفي جملة الجواب بنستخدم wäre/hätte أو würde + المصدر.",
+   "title": "Irreale Bedingungen und Wünsche: hätte, wäre, würde",
+   "ar": "الشروط غير الواقعية بتتكلم عن حاجة مش حقيقية أو مش ممكنة دلوقتي. القاعدة: (1) wenn + hätte/wäre + فاعل + ... ، بعدها النتيجة بـ würde + مصدر: Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen. (2) لو الفعل في النتيجة هو sein أو haben بنستخدم wäre/hätte بدل würde: Wenn ich reich wäre, hätte ich ein Haus am Meer. (3) الرغبات: Ich wünschte, ich hätte mehr Zeit. / Ich wäre lieber zu Hause. (4) الافتراض: Angenommen, du hättest gewonnen, was dann? (5) في الماضي غير الواقعي: hätte/wäre + Partizip II — Wenn ich das gewusst hätte, wäre ich gekommen. (6) خد بالك: في الشرط غير الواقعي بنستخدم waren مع كل الضمائر تقريبًا: Wenn ich du wäre ... — وبرضه wenn ich ... hätte مش hatte.",
    "examples": [
     [
-     "Wenn ich mehr Geld hätte, würde ich ein Haus kaufen.",
-     "لو كان معي مال أكثر، لكنت اشتريت منزلاً."
+     "Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen.",
+     "لو كان عندي وقت أكتر كنت قرأت كل يوم."
     ],
     [
-     "Wäre ich gestern pünktlich gewesen, hätte ich den Zug nicht verpasst.",
-     "لو كنت قد حضرت في الموعد أمس، لما فاتني القطار."
+     "Wenn ich reich wäre, hätte ich ein Haus am Meer.",
+     "لو كنت غني كان عندي بيت على البحر."
     ],
     [
-     "An deiner Stelle würde ich früher aufstehen.",
-     "لو كنت مكانك، لكنت استيقظت مبكراً."
+     "Ich wünschte, ich könnte besser Deutsch sprechen.",
+     "كنت أتمنى أقدر أتكلم ألماني أحسن."
     ],
     [
-     "Hättest du Zeit für mich?",
-     "هل لديك وقت لي؟"
+     "Angenommen, du hättest gewonnen, was dann?",
+     "بافتراض إنك كسبت، إيه بعد كده؟"
+    ],
+    [
+     "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "لو كنت عرفت ده كنت جيت."
+    ],
+    [
+     "Ohne deine Hilfe würde ich das nicht schaffen.",
+     "من غير مساعدتك مكنتش هعمل ده."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Was würdest du machen, wenn du im Lotto gewinnen würdest?",
-    "ar": "كنت هتفعل إيه لو كسبت في اليوتو؟"
+    "text": "Wenn du eine Sache ändern könntest, was wäre das?",
+    "ar": "لو تقدر تغير حاجة واحدة، هتكون إيه؟"
    },
    {
     "spk": "B",
-    "text": "Oh, wenn ich viel Geld hätte, würde ich sofort eine Weltreise machen.",
-    "ar": "أوoh، لو كان عندي فلوس كتير، كنت هعمل رحلة حول العالم فوراً."
+    "text": "Ich wünschte, ich hätte mehr Zeit für meine Familie.",
+    "ar": "كنت أتمنى يكون عندي وقت أكتر لعيلي."
    },
    {
     "spk": "A",
-    "text": "Und wärst du dann nicht traurig, deine Familie zu vermissen?",
-    "ar": "وما كنتش هتزعل إنك فاقد أهلك ساعتها؟"
+    "text": "Und wenn du mehr Zeit hättest, was würdest du machen?",
+    "ar": "ولو كان عندك وقت أكتر كنت هتعمل إيه؟"
    },
    {
     "spk": "B",
-    "text": "Nein, sie könnten mich ja begleiten, wenn sie Zeit hätten.",
-    "ar": "لا، ما هما كان ممكن يرافقوني لو كان عندهم وقت."
+    "text": "Ich würde jeden Tag lesen und endlich meinen Traum verwirklichen.",
+    "ar": "كنت هقرأ كل يوم وأخيرًا أحقق حلمي."
    },
    {
     "spk": "A",
-    "text": "Das klingt fantastisch. Aber leider ist das nur ein Wunsch.",
-    "ar": "ده بيكلم عن خيال رائع. بس للأسف دي مجرد أمنية."
+    "text": "Angenommen, du hättest das Geld dafür, würdest du kündigen?",
+    "ar": "بافتراض إن معاك الفلوس، كنت هتسيب الشغل؟"
    },
    {
     "spk": "B",
-    "text": "Ja, träumen darf man aber immer!",
-    "ar": "أيوه، بس الواحد مسموح له يحلم دايماً!"
+    "text": "Nein, sonst hätte ich Angst um meine Zukunft.",
+    "ar": "لأ، وإلا كنت هخاف على مستقبلي."
+   },
+   {
+    "spk": "A",
+    "text": "Falls du es dir anders überlegst, sag Bescheid.",
+    "ar": "لو غيرت رأيك، قولي."
+   },
+   {
+    "spk": "B",
+    "text": "Ich kann mir das kaum vorstellen, aber ich bedauere nichts.",
+    "ar": "بالعافية أتخيل ده، بس مش نادم على حاجة."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Wenn ich Zeit ___, würde ich dir helfen.",
+    "q": "Wenn ich mehr Zeit ___, würde ich mehr lesen.",
     "options": [
      "hätte",
-     "hätte gehabt",
+     "hatte",
      "habe",
-     "hatte"
+     "werde"
     ],
     "answer": 0,
-    "why": "نستخدم hätte للتعبير عن الافتراض في الحاضر."
+    "why": "الشرط غير الواقعي بياخد hätte."
    },
    {
-    "type": "tf",
-    "q": "في الجملة 'Wäre ich reich' الفعل wäre مستخدم للتعبير عن افتراض يتعلق بالحالة في المضارع.",
-    "answer": true,
-    "why": "صحيح، wäre فعل مساعد يعبر عن الحالة الافتراضية."
+    "type": "mcq",
+    "q": "Wenn ich reich ___, würde ich ein Haus kaufen.",
+    "options": [
+     "wäre",
+     "war",
+     "bin",
+     "werde"
+    ],
+    "answer": 0,
+    "why": "sein في الشرط غير الواقعي = wäre."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich wünschte, ich ___ besser Deutsch sprechen.",
+    "options": [
+     "könnte",
+     "kann",
+     "konnte",
+     "können"
+    ],
+    "answer": 0,
+    "why": "können في الشرط = könnte."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "Wenn ich das wusste hätte, bin ich gekommen.",
+     "Wenn ich das hätte gewusst, ich wäre gekommen.",
+     "Wenn ich das gewusst wäre, hätte ich gekommen."
+    ],
+    "answer": 0,
+    "why": "الماضي غير الواقعي: hätte + Partizip II في الشرط، وwäre + Partizip II في النتيجة."
    },
    {
     "type": "fill",
-    "q": "Wenn ich du ___, würde ich das sofort tun.",
+    "q": "Beeil dich, ___ verpassen wir den Zug.",
     "answers": [
-     "wäre"
+     "sonst"
     ],
-    "why": "التعبير الثابت An deiner Stelle بنستخدم فيه wäre مع ضمير الفاعل."
+    "why": "sonst = وإلا."
+   },
+   {
+    "type": "fill",
+    "q": "___ ich zu spät komme, fangt ohne mich an.",
+    "answers": [
+     "Falls"
+    ],
+    "why": "falls = لو، والفعل في آخر الجملة."
+   },
+   {
+    "type": "fill",
+    "q": "Sie ___ von einem Studium in Berlin.",
+    "answers": [
+     "träumt"
+    ],
+    "why": "träumen von + Dativ، والفاعل sie مفرد."
    },
    {
     "type": "order",
     "words": [
      "hätte",
-     "ich",
-     "Zeit",
-     "mehr",
      "Wenn",
-     "würde",
+     "Zeit",
      "ich",
-     "kommen"
+     "mehr"
     ],
-    "answer": "Wenn ich mehr Zeit hätte würde ich kommen",
-    "hint": "رتب جملة شرطية افتراضية يبدأ بـ Wenn."
+    "answer": "Wenn ich mehr Zeit hätte",
+    "hint": "لو كان عندي وقت أكتر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "verwirklichen",
+     "seinen",
+     "Er",
+     "wollte",
+     "Traum"
+    ],
+    "answer": "Er wollte seinen Traum verwirklichen",
+    "hint": "كان عايز يحقق حلمه."
+   },
+   {
+    "type": "tf",
+    "q": "„Angenommen“ leitet eine hypothetische Situation ein.",
+    "answer": true,
+    "why": "angenommen = بافتراض أن."
+   },
+   {
+    "type": "tf",
+    "q": "Im irreale Bedingungssatz benutzt man immer „würde“ in beiden Teilen.",
+    "answer": false,
+    "why": "لو النتيجة فيها sein أو haben بنستخدم wäre/hätte، مش würde."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "لو كان عندي عربية، كنت سافرت إلى الإسكندرية.",
+    "prompt": "لو كنت غني كنت سافرت حوالين العالم.",
     "answers": [
-     "Wenn ich ein Auto hätte, würde ich nach Alexandria reisen.",
-     "Wenn ich ein Auto hätte, reiste ich nach Alexandria."
+     "Wenn ich reich wäre, würde ich um die Welt reisen",
+     "Wenn ich reich wäre, würde ich um die Welt reisen."
     ],
-    "why": "ترجمة صحيحة باستخدام Wenn و hätte و würde مع المصدر."
+    "why": "wäre في الشرط وwürde + مصدر في النتيجة."
    },
    {
-    "type": "mcq",
-    "q": "Welcher Satz drückt eine vergangene Bedingung aus?",
-    "options": [
-     "Wenn ich Zeit hätte, würde ich kommen.",
-     "Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
-     "Wenn ich Zeit haben werde, komme ich.",
-     "Wenn ich Zeit habe, komme ich."
-    ],
-    "answer": 1,
-    "why": "الماضي الافتراضي بيتكون من hätte/wäre + Partizip II."
-   },
-   {
-    "type": "tf",
-    "q": "يمكن استخدام würde مع كل الأفعال في جملة جواب الشرط للتعبير عن الافتراض.",
-    "answer": true,
-    "why": "صحيح، بدلاً من تصريف Konjunktiv II الصعب للأفعال العادية، نستخدم würde + Infinitiv."
-   },
-   {
-    "type": "fill",
-    "q": "Hättest du gestern Zeit ___, wären wir ins Kino gegangen.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ich bedauere, dass ich nicht kommen konnte.",
     "answers": [
-     "gehabt"
+     "أنا آسف إني معرفتش أجي",
+     "أنا آسف إني معرفتش أجي."
     ],
-    "why": "لتكوين الماضي مع hätten في جملة الشرط بنستخدم الفعل في التصريف الثالث gehabt."
+    "why": "bedauern = يأسف، والجملة التابعة بـ dass."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Wenn sie fleißiger ___, hätte sie die Prüfung bestanden.",
+    "q": "die Bedingung = ?",
     "options": [
-     "ist",
-     "wäre",
-     "sei",
-     "wird"
+     "النتيجة",
+     "الشرط",
+     "الرغبة",
+     "التصور"
     ],
     "answer": 1,
-    "why": "نستخدم wäre للتعبير عن صفة افتراضية في الماضي مع الفعل sein."
+    "why": "die Bedingung = الشرط."
+   },
+   {
+    "type": "mcq",
+    "q": "verwirklichen = ?",
+    "options": [
+     "يتيح",
+     "يأسف",
+     "يحقق",
+     "يحلم"
+    ],
+    "answer": 2,
+    "why": "verwirklichen = يحقق."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Ohne deine Hilfe ___ ich das nicht schaffen.“",
+    "options": [
+     "würde",
+     "werde",
+     "wurde",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "النتيجة غير الواقعية: würde + مصدر."
    },
    {
     "type": "order",
     "words": [
-     "wäre",
+     "hätte",
+     "Ich",
      "ich",
-     "gern",
-     "Jetzt",
-     "Strand",
-     "am"
+     "mehr",
+     "wünschte"
     ],
-    "answer": "Jetzt wäre ich gern am Strand",
-    "hint": "ابدأ بكلمة Jetzt للتعبير عن أمنية حالية."
+    "answer": "Ich wünschte ich hätte mehr",
+    "hint": "كنت أتمنى يكون عندي أكتر."
    },
    {
-    "type": "mcq",
-    "q": "Was ist die richtige Form von 'haben' in Konjunktiv II für 'wir'?",
-    "options": [
-     "hätten",
-     "hatten",
-     "haben",
-     "hättet"
+    "type": "order",
+    "words": [
+     "kaum",
+     "vorstellen",
+     "Ich",
+     "mir",
+     "kann",
+     "das"
     ],
-    "answer": 0,
-    "why": "صيغة Konjunktiv II لـ haben مع wir هي hätten."
-   },
-   {
-    "type": "mcq",
-    "q": "Welcher Satz ist grammatikalisch absolut korrekt?",
-    "options": [
-     "An deiner Stelle würde ich das machen.",
-     "Würde ich an deiner Stelle das machen.",
-     "Ich würde machen das an deiner Stelle.",
-     "An deiner Stelle ich würde das machen."
-    ],
-    "answer": 0,
-    "why": "بعد الظرف أو الجار والمجرور في بداية الجملة يأتي الفعل المساعد ثانياً (Verb an Position 2)."
+    "answer": "Ich kann mir das kaum vorstellen",
+    "hint": "بالعافية أقدر أتخيل ده."
    }
   ],
-  "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [
-    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
-   ],
-   "at": "2026-11-30",
-   "humanReviewed": false
-  },
+  "reviewed": true,
   "rev": 2026120812
  },
  {
@@ -4050,280 +4280,1336 @@
   "unit_title": "Abstrakte Themen",
   "order": 2,
   "title": "Konnektoren: Gegensatz, Einräumung, Folge",
-  "goal": "Lerne erweiterte Konnektoren für Gegensatz (während, hingegen), Einräumung (obwohl, trotzdem) und Folge (folglich, demzufolge) zu nutzen.",
-  "explain_ar": "أهلاً بيك في الدرس التاني من الوحدة التالتة. النهاردة هنتعلم روابط متقدمة في الألمانية بتعبر عن التناقض زي (während - بينما)، والتسليم بحاجة أو الإقرار زي (obwohl - على الرغم من أن) و(trotzdem - مع ذلك)، وكمان النتيجة زي (folglich - ونتيجة لذلك) و(demzufolge - بناءً على ذلك). الروابط دي بتخلي كلامك والكتابة في مستوى B2 تبقوا احترافيين ومترابطين جداً. مثلاً لما تحب تقول: \"الجو كان برد، Trotzdem gingen wir spazieren (ومع ذلك خرجنا نتمشى)\". التركيز على الموقع بتاع الفعل في الجملة مهم جداً!",
+  "goal": "Gedanken logisch verbinden: Gegensätze, Einräumungen und Folgen mit den passenden Konnektoren ausdrücken.",
+  "explain_ar": "الدرس ده عن أدوات الربط اللي بتخلي كلامك مترابط: (1) التناقض: aber، jedoch، allerdings، sondern، im Gegensatz zu. (2) التسليم والاعتراض: zwar ... aber، obwohl، trotzdem، dennoch، einerseits ... andererseits. (3) النتيجة: deshalb، daher، folglich، infolgedessen، somit. (4) السبب: denn. وأهم حاجة ترتيب الكلام: obwohl وwährend بيعملوا جملة تابعة والفعل في الآخر، لكن trotzdem وdeshalb وdennoch بتيجي في أول الجملة والفعل تاني (Verb an Position 2). أما aber وdenn فمش بيغيروا الترتيب. وكلمات: der Gegensatz (التناقض)، die Konsequenz (العاقبة)، trotz (رغم) + Genitiv، die Einräumung (الإقرار).",
   "vocab": [
    {
-    "w": "während",
-    "ar": "بينما / في حين",
-    "pron": "ڤايريند",
-    "pos": "Konjunktion",
-    "ex": "Während er lernt, hört sie Musik.",
-    "ex_ar": "بينما هو يذاكر، هي تستمع إلى الموسيقى."
-   },
-   {
-    "w": "hingegen",
-    "ar": "على الجانب الآخر / بالمقابل",
-    "pron": "هينجيجن",
+    "w": "jedoch",
+    "ipa": "/jeˈdɔx/",
+    "ar": "لكن / مع ذلك",
+    "pron": "يِدوخ",
     "pos": "Adverb",
-    "ex": "Berlin ist groß, München hingegen ist kleiner.",
-    "ex_ar": "برلين كبيرة، أما ميونخ بالمقابل فأصغر."
+    "ex": "Das Projekt ist teuer, jedoch notwendig.",
+    "ex_ar": "المشروع غالي، لكنه ضروري.",
+    "rel": "aber (لكن) · dennoch (رغم ذلك)",
+    "use": "أكثر رسمية من aber، وبتيجي بعد الفاصلة أو في أول الجملة."
    },
    {
-    "w": "obwohl",
-    "ar": "على الرغم من أن",
-    "pron": "أوبڤول",
-    "pos": "Konjunktion",
-    "ex": "Obwohl es regnete, gingen wir spazieren.",
-    "ex_ar": "على الرغم من أنها كانت تمطر، خرجنا نتمشى."
+    "w": "dennoch",
+    "ipa": "/dɛˈnɔx/",
+    "ar": "رغم ذلك",
+    "pron": "دِنوخ",
+    "pos": "Adverb",
+    "ex": "Es regnete stark, dennoch gingen wir spazieren.",
+    "ex_ar": "كانت بتمطر جامد، رغم كده خرجنا نتمشى.",
+    "rel": "trotzdem (رغم كده) · obwohl (رغم أن)",
+    "use": "بتربط نتيجة عكس المتوقع، والفعل بعدها تاني في الجملة."
    },
    {
     "w": "trotzdem",
-    "ar": "على الرغم من ذلك / مع ذلك",
+    "ipa": "/ˈtʁɔtsdeːm/",
+    "ar": "رغم كده",
     "pron": "تروتسديم",
     "pos": "Adverb",
-    "ex": "Er hatte Kopfschmerzen, trotzdem arbeitete er weiter.",
-    "ex_ar": "كان يعاني من صداع، ومع ذلك استمر في العمل."
+    "ex": "Ich war müde, trotzdem habe ich weitergearbeitet.",
+    "ex_ar": "كنت تعبان، رغم كده كمّلت شغل.",
+    "rel": "dennoch · trotz (رغم)",
+    "use": "لو جت في الأول: Trotzdem habe ich ... — الفعل تاني."
+   },
+   {
+    "w": "obwohl",
+    "ipa": "/ɔpˈvoːl/",
+    "ar": "رغم أن",
+    "pron": "أوپڤول",
+    "pos": "Konjunktion",
+    "ex": "Obwohl er wenig Zeit hatte, half er uns.",
+    "ex_ar": "رغم إن وقته كان قليل، ساعدنا.",
+    "rel": "trotzdem · obgleich",
+    "use": "جملة تابعة: الفعل في آخر الجملة."
+   },
+   {
+    "w": "zwar",
+    "ipa": "/tsfaːɐ̯/",
+    "ar": "صحيح أن",
+    "pron": "تسفار",
+    "pos": "Adverb",
+    "ex": "Zwar ist die Wohnung klein, aber sie ist günstig.",
+    "ex_ar": "صحيح إن الشقة صغيرة، بس رخيصة.",
+    "rel": "zwar ... aber · einerseits",
+    "use": "زوج ثابت: zwar ... aber. بتيجي في أول الجملة والفعل بعدها."
+   },
+   {
+    "w": "einerseits",
+    "ipa": "/ˈaɪ̯nɐzaɪ̯ts/",
+    "ar": "من ناحية",
+    "pron": "أينِرزايتس",
+    "pos": "Adverb",
+    "ex": "Einerseits ist der Job sicher, andererseits langweilig.",
+    "ex_ar": "من ناحية الشغل مضمون، ومن ناحية تانية ممل.",
+    "rel": "andererseits",
+    "use": "زوج: einerseits ... andererseits. الفعل بعدها تاني."
+   },
+   {
+    "w": "andererseits",
+    "ipa": "/ˈandɐɐzaɪ̯ts/",
+    "ar": "من ناحية تانية",
+    "pron": "أندِررايتس",
+    "pos": "Adverb",
+    "ex": "Andererseits kostet das viel Zeit.",
+    "ex_ar": "من ناحية تانية ده بيكلف وقت كتير.",
+    "rel": "einerseits",
+    "use": "بتكمل المقارنة اللي بدأت بـ einerseits."
+   },
+   {
+    "w": "im Gegensatz zu",
+    "ipa": "/ɪm ˈɡeːɡn̩zats tsuː/",
+    "ar": "على عكس",
+    "pron": "إم جيجِنزاتس تسو",
+    "pos": "Präposition",
+    "ex": "Im Gegensatz zu seinem Bruder lernt er schnell.",
+    "ex_ar": "على عكس أخوه، هو بيتعلم بسرعة.",
+    "rel": "der Gegensatz (التناقض) · anders als",
+    "use": "+ Dativ: im Gegensatz zu seinem Bruder."
+   },
+   {
+    "w": "während",
+    "ipa": "/ˈvɛːʁənt/",
+    "ar": "بينما",
+    "pron": "ڤيرِنت",
+    "pos": "Konjunktion",
+    "ex": "Während ich koche, hört sie Musik.",
+    "ex_ar": "بينما أنا بطخ، هي بتسمع مزيكا.",
+    "rel": "als (لما) · im Gegensatz zu",
+    "use": "جملة تابعة (الفعل آخر). وكمان حرف جر + Genitiv بمعنى خلال."
+   },
+   {
+    "w": "allerdings",
+    "ipa": "/ˈalɐdɪŋs/",
+    "ar": "بس / لكن",
+    "pron": "ألِردينجس",
+    "pos": "Adverb",
+    "ex": "Die Idee ist gut, allerdings teuer.",
+    "ex_ar": "الفكرة حلوة، بس غالية.",
+    "rel": "jedoch · aber",
+    "use": "بتخفف الحكم: بتيجي في وسط الجملة بعد الفعل."
+   },
+   {
+    "w": "deshalb",
+    "ipa": "/ˈdɛsʃalp/",
+    "ar": "لذلك",
+    "pron": "دِسشالپ",
+    "pos": "Adverb",
+    "ex": "Ich hatte keine Zeit, deshalb habe ich abgesagt.",
+    "ex_ar": "مكنش عندي وقت، لذلك اعتذرت.",
+    "rel": "daher · deshalb/deswegen",
+    "use": "في الأول: Deshalb habe ich ... — الفعل تاني."
+   },
+   {
+    "w": "daher",
+    "ipa": "/daˈheːɐ̯/",
+    "ar": "من هنا / لذلك",
+    "pron": "دا هير",
+    "pos": "Adverb",
+    "ex": "Der Zug fiel aus, daher kam ich zu spät.",
+    "ex_ar": "القطر اتلغى، لذلك جيت متأخر.",
+    "rel": "deshalb · folglich",
+    "use": "أكثر رسمية من deshalb، شائعة في الكتابة."
    },
    {
     "w": "folglich",
-    "ar": "وبالتالي / ونتيجة لذلك",
-    "pron": "فولجليش",
+    "ipa": "/ˈfɔlkˌlɪç/",
+    "ar": "وبالتالي",
+    "pron": "فولكليش",
     "pos": "Adverb",
-    "ex": "Sie hat viel gelernt, folglich hat sie die Prüfung bestanden.",
-    "ex_ar": "لقد درست كثيراً، ونتيجة لذلك نجحت في الامتحان."
+    "ex": "Die Kosten stiegen, folglich sank der Gewinn.",
+    "ex_ar": "التكاليف زادت، وبالتالي الربح قل.",
+    "rel": "infolgedessen · daher",
+    "use": "رسمية، في النصوص التحليلية والتقارير."
    },
    {
-    "w": "demzufolge",
-    "ar": "بناءً على ذلك / تبعاً لذلك",
-    "pron": "ديمتسوفولج",
+    "w": "infolgedessen",
+    "ipa": "/ɪnˈfɔlɡəˌdɛsn̩/",
+    "ar": "نتيجة لذلك",
+    "pron": "إنفولجِديسِن",
     "pos": "Adverb",
-    "ex": "Der Zug hat Verspätung, demzufolge kommen wir zu spät.",
-    "ex_ar": "القطار متأخر، وبناءً على ذلك سنصل متأخرين."
+    "ex": "Er war krank, infolgedessen verschob sich der Termin.",
+    "ex_ar": "كان مريض، ونتيجة لذلك الموعد اتأجل.",
+    "rel": "folglich · daher",
+    "use": "رسمية جدًا. بتربط نتيجة مباشرة."
    },
    {
-    "w": "zwar … aber",
-    "ar": "صحيح أن … لكن",
-    "pron": "تسڤار … آبر",
-    "pos": "Konjunktion",
-    "ex": "Das Auto ist zwar alt, aber es funktioniert noch.",
-    "ex_ar": "السيارة قديمة صحيح، لكنها لا تزال تعمل."
+    "w": "somit",
+    "ipa": "/zɔˈmɪt/",
+    "ar": "وبذلك",
+    "pron": "زوميت",
+    "pos": "Adverb",
+    "ex": "Somit ist die Frage geklärt.",
+    "ex_ar": "وبذلك السؤال اتحل.",
+    "rel": "also · folglich",
+    "use": "بتختم الاستنتاج، أكتر في الكتابة الرسمية."
    },
    {
-    "w": "einerseits … andererseits",
-    "ar": "من ناحية … ومن ناحية أخرى",
-    "pron": "آينرسايتس … أندررسايتس",
+    "w": "der Gegensatz",
+    "ipa": "/deːɐ̯ ˈɡeːɡn̩zats/",
+    "ar": "التناقض / العكس",
+    "pron": "دير جيجِنزاتس",
+    "pos": "Nomen",
+    "ex": "Zwischen den beiden Meinungen gibt es einen klaren Gegensatz.",
+    "ex_ar": "بين الرأيين فيه تناقض واضح.",
+    "rel": "im Gegensatz zu · gegensätzlich",
+    "use": "الجمع: die Gegensätze. im Gegensatz zu + Dativ."
+   },
+   {
+    "w": "die Konsequenz",
+    "ipa": "/diː kɔnzeˈkvɛnts/",
+    "ar": "العاقبة / النتيجة",
+    "pron": "دي كونزيكڤينتس",
+    "pos": "Nomen",
+    "ex": "Diese Entscheidung hat ernste Konsequenzen.",
+    "ex_ar": "القرار ده له عواقب جدية.",
+    "rel": "die Folge (النتيجة) · konsequent",
+    "use": "غالبًا جمع. Konsequenzen ziehen = يتحمل العواقب."
+   },
+   {
+    "w": "trotz",
+    "ipa": "/tʁɔts/",
+    "ar": "رغم",
+    "pron": "تروتس",
+    "pos": "Präposition",
+    "ex": "Trotz des Regens gingen wir raus.",
+    "ex_ar": "رغم المطر خرجنا.",
+    "rel": "obwohl · trotzdem",
+    "use": "+ Genitiv: trotz des Regens. لو جت لوحدها مش جملة تابعة."
+   },
+   {
+    "w": "sondern",
+    "ipa": "/ˈzɔndɐn/",
+    "ar": "بل",
+    "pron": "زوندِرن",
     "pos": "Konjunktion",
-    "ex": "Einerseits ist die Arbeit schwer, andererseits macht sie Spaß.",
-    "ex_ar": "من ناحية العمل شاق، ومن ناحية أخرى فهو ممتع."
+    "ex": "Er ist nicht faul, sondern müde.",
+    "ex_ar": "هو مش كسول، بل تعبان.",
+    "rel": "aber (لكن)",
+    "use": "بتيجي بعد نفي فقط: nicht ... sondern. مش بتغير ترتيب الكلام."
+   },
+   {
+    "w": "denn",
+    "ipa": "/dɛn/",
+    "ar": "لأن",
+    "pron": "دين",
+    "pos": "Konjunktion",
+    "ex": "Ich bleibe zu Hause, denn ich bin krank.",
+    "ex_ar": "هفضل في البيت، لأني مريض.",
+    "rel": "weil (لأن) · nämlich",
+    "use": "بتيجي في الترتيب الصفري: بعدها فاعل ثم فعل عادي."
    }
   ],
   "grammar": {
-   "title": "Erweiterte Konnektoren",
-   "ar": "تنقسم الروابط في المستوى B2 حسب المعنى إلى: 1) Gegensatz (التناقض): während (ترمي الفعل لآخر الجملة لأنها رابط ثانوي)، hingegen (حال ظرفي يأتي بعد الفعل أو في أول الجملة). 2) Einräumung (الإقرار أو التنازل): obwohl (ترمي الفعل لآخر الجملة)، trotzdem (حال يشغل الموضع الأول والفعل ييجي بعده مباشرة). 3) Folge (النتيجة): folglich و demzufolge (حال يأتي في الموضع الأول أو بعد الفعل ويبين النتيجة).",
+   "title": "Konnektoren und Wortstellung",
+   "ar": "كل رابط بيفرض ترتيب مختلف: (1) روابط الجملة التابعة: obwohl، während، weil، dass — الفعل المصرّف بيروح آخر الجملة: Obwohl er wenig Zeit hatte, half er uns. (2) ظروف الربط في أول الجملة: deshalb، daher، trotzdem، dennoch، folglich، infolgedessen، somit، zwar، einerseits — بتحتل المركز الأول والفعل بعدها فورًا: Ich war müde, trotzdem habe ich weitergearbeitet. (3) روابط الترتيب الصفري: aber، denn، sondern، und — مش بتغير الترتيب: Ich bleibe zu Hause, denn ich bin krank. (4) allerdings بتيجي في وسط الجملة بعد الفعل: Die Idee ist gut, allerdings teuer. (5) حروف الجر: trotz وim Gegensatz zu + Genitiv/Dativ. (6) خد بالك: sondern بعد نفي فقط، وzwar دايمًا معاها aber.",
    "examples": [
     [
-     "Obwohl das Wetter schlecht war, machten wir eine Wanderung.",
-     "على الرغم من أن الطقس كان سيئاً، قمنا برحلة سير."
+     "Obwohl er wenig Zeit hatte, half er uns.",
+     "رغم إن وقته كان قليل، ساعدنا."
     ],
     [
-     "Er hat hart gearbeitet; folglich hat er eine Gehaltserhöhung bekommen.",
-     "لقد عمل بجد؛ وبالتالي حصل على زيادة في الراتب."
+     "Ich war müde, trotzdem habe ich weitergearbeitet.",
+     "كنت تعبان، رغم كده كمّلت شغل."
     ],
     [
-     "Während Anna Tee trinkt, bevorzugt Tom Kaffee.",
-     "بينما تشرب آنا الشاي، يفضل توم القهوة."
+     "Zwar ist die Wohnung klein, aber sie ist günstig.",
+     "صحيح إن الشقة صغيرة، بس رخيصة."
     ],
     [
-     "Das Projekt ist schwierig, trotzdem schaffen wir es.",
-     "المشروع صعب، ومع ذلك سننجزه."
+     "Der Zug fiel aus, daher kam ich zu spät.",
+     "القطر اتلغى، لذلك جيت متأخر."
+    ],
+    [
+     "Er ist nicht faul, sondern müde.",
+     "هو مش كسول، بل تعبان."
+    ],
+    [
+     "Trotz des Regens gingen wir raus.",
+     "رغم المطر خرجنا."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Ich finde es toll, dass du trotz des Regens joggen warst.",
-    "ar": "أنا أجد أنه أمر رائع أنك ذهبت للجري رغم المطر."
+    "text": "Willst du den Job in Kairo annehmen?",
+    "ar": "هتقبل الشغل في القاهرة؟"
    },
    {
     "spk": "B",
-    "text": "Ja, obwohl ich eigentlich müde war, wollte ich frische Luft.",
-    "ar": "نعم، على الرغم من أنني كنت متعباً في الحقيقة، إلا أنني أردت هواءً نقياً."
+    "text": "Einerseits ist das Gehalt gut, andererseits wäre ich weit von meiner Familie.",
+    "ar": "من ناحية المرتب حلو، ومن ناحية تانية هكون بعيد عن عيلتي."
    },
    {
     "spk": "A",
-    "text": "Verständlich. Einerseits braucht der Körper Ruhe, andererseits tut Bewegung gut.",
-    "ar": "مفهوم. من ناحية الجسم يحتاج للراحة، ومن ناحية أخرى الحركة مفيدة."
+    "text": "Aber du hast doch lange davon geträumt.",
+    "ar": "بس إنت كنت بتحلم بيه من زمان."
    },
    {
     "spk": "B",
-    "text": "Genau. Mein Bruder hasst Sport, hingegen liebt meine Schwester Fitness.",
-    "ar": "بالضبط. أخي يكره الرياضة، بالمقابل أختي تحب اللياقة البدنية."
+    "text": "Zwar stimmt das, allerdings hat sich mein Leben geändert.",
+    "ar": "صحيح الكلام ده، بس حياتي اتغيرت."
    },
    {
     "spk": "A",
-    "text": "Er hat sich wenig bewegt, folglich hat er Rückenschmerzen bekommen.",
-    "ar": "لقد تحرك قليلاً، ونتيجة لذلك أصيب بألم في الظهر."
+    "text": "Obwohl die Stelle anstrengend ist, kannst du viel lernen.",
+    "ar": "رغم إن الوظيفة مرهقة، تقدر تتعلم كتير."
    },
    {
     "spk": "B",
-    "text": "Demzufolge sollte er jetzt unbedingt anfangen zu trainieren.",
-    "ar": "بناءً على ذلك يجب عليه الآن بالتأكيد أن يبدأ في التمرن."
+    "text": "Das stimmt, deshalb überlege ich es mir noch.",
+    "ar": "صح، لذلك لسه بفكر فيها."
+   },
+   {
+    "spk": "A",
+    "text": "Während du überlegst, läuft die Frist ab.",
+    "ar": "بينما إنت بتفكر، المهلة بتخلص."
+   },
+   {
+    "spk": "B",
+    "text": "Trotzdem entscheide ich nichts, was ich später bedauere.",
+    "ar": "رغم كده مش هقرر حاجة أندم عليها بعدين."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "___ es regnete, gingen wir ohne Schirm nach draußen.",
+    "q": "___ er wenig Zeit hatte, half er uns.",
     "options": [
-     "Folglich",
+     "Obwohl",
      "Trotzdem",
-     "Hingegen",
-     "Obwohl"
+     "Deshalb",
+     "Jedoch"
     ],
-    "answer": 3,
-    "why": "نحتاج إلى رابط يفيد التنازل ويأتي في بداية جملة ثانوية يرمي الفعل لآخرها، وهو obwohl."
+    "answer": 0,
+    "why": "obwohl جملة تابعة والفعل في الآخر."
    },
    {
-    "type": "tf",
-    "q": "Das Wort 'trotzdem' ist ein Adverb, das im Hauptsatz das Verb auf Position 2 stehen lässt (wenn es auf Position 1 steht).",
-    "answer": true,
-    "why": "صحيح، trotzdem بيشغل الموضع الأول (Position 1) والفعل بيجي بعده مباشرة في الموضع التاني."
+    "type": "mcq",
+    "q": "Ich war müde, ___ habe ich weitergearbeitet.",
+    "options": [
+     "trotzdem",
+     "obwohl",
+     "weil",
+     "denn"
+    ],
+    "answer": 0,
+    "why": "trotzdem في الأول والفعل بعدها تاني."
+   },
+   {
+    "type": "mcq",
+    "q": "Er ist nicht faul, ___ müde.",
+    "options": [
+     "sondern",
+     "aber",
+     "denn",
+     "deshalb"
+    ],
+    "answer": 0,
+    "why": "بعد النفي بنستخدم sondern."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Deshalb habe ich abgesagt.",
+     "Deshalb ich habe abgesagt.",
+     "Deshalb abgesagt habe ich.",
+     "Deshalb habe abgesagt ich."
+    ],
+    "answer": 0,
+    "why": "الظرف في المركز الأول والفعل تاني."
    },
    {
     "type": "fill",
-    "q": "Er hatte viel Stress, ___ blieb er ruhig.",
+    "q": "___ des Regens gingen wir raus.",
     "answers": [
-     "trotzdem",
-     "Trotzdem"
+     "Trotz"
     ],
-    "why": "نعبر عن المعاكسة بعد ذكر سبب قوي بكلمة trotzdem بمعنى (مع ذلك)."
+    "why": "trotz + Genitiv."
+   },
+   {
+    "type": "fill",
+    "q": "Ich bleibe zu Hause, ___ ich bin krank.",
+    "answers": [
+     "denn"
+    ],
+    "why": "denn مش بتغير الترتيب."
+   },
+   {
+    "type": "fill",
+    "q": "Die Kosten stiegen, ___ sank der Gewinn.",
+    "answers": [
+     "folglich"
+    ],
+    "why": "folglich = وبالتالي."
    },
    {
     "type": "order",
     "words": [
-     "hat",
-     "gelernt",
-     "sie",
-     "viel",
-     "folglich",
-     "bestanden",
-     "hat",
-     "die",
-     "Prüfung",
-     "sie"
+     "klein",
+     "Zwar",
+     "ist",
+     "Wohnung",
+     "die"
     ],
-    "answer": "sie hat viel gelernt folglich hat sie die Prüfung bestanden",
-    "hint": "رتب الجملة بحيث تبدأ بالفاعل وتستخدم folglich كأداة ربط بين الجملتين."
+    "answer": "Zwar ist die Wohnung klein",
+    "hint": "صحيح إن الشقة صغيرة."
    },
    {
-    "type": "mcq",
-    "q": "Berlin ist eine Metropole, München ___ ist viel ruhiger.",
-    "options": [
-     "während",
-     "obwohl",
-     "hingegen",
-     "demzufolge"
+    "type": "order",
+    "words": [
+     "spazieren",
+     "gingen",
+     "wir",
+     "Dennoch"
     ],
-    "answer": 2,
-    "why": "كلمة hingegen تستخدم للمقارنة وإظهار التباين وتأتي غالباً داخل أو بعد الجملة الثانية."
+    "answer": "Dennoch gingen wir spazieren",
+    "hint": "رغم كده خرجنا نتمشى."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „obwohl“ steht das konjugierte Verb am Ende des Nebensatzes.",
+    "answer": true,
+    "why": "obwohl جملة تابعة والفعل في الآخر."
+   },
+   {
+    "type": "tf",
+    "q": "„sondern“ kann auch nach einem positiven Satz stehen.",
+    "answer": false,
+    "why": "sondern بعد نفي فقط."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "على الرغم من أن الامتحان كان صعباً، إلا أنه نجح.",
+    "prompt": "صحيح إن الفكرة حلوة، بس غالية.",
     "answers": [
-     "Obwohl die Prüfung schwer war, hat er bestanden.",
-     "Obwohl die Prüfung schwer war, hat er die Prüfung bestanden."
+     "Zwar ist die Idee gut, aber sie ist teuer",
+     "Zwar ist die Idee gut, aber sie ist teuer."
     ],
-    "why": "نستخدم obwohl وبعدها الفعل في الآخر، ثم في الجملة الرئيسية يبدأ الفعل بالموضع الأول."
+    "why": "zwar ... aber، والفعل تاني بعد zwar."
    },
    {
-    "type": "fill",
-    "q": "Der Chef war krank, ___ fiel die Sitzung aus.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Im Gegensatz zu seinem Bruder lernt er schnell.",
     "answers": [
-     "folglich",
-     "Folglich",
-     "demzufolge",
-     "Demzufolge"
+     "على عكس أخوه هو بيتعلم بسرعة",
+     "على عكس أخوه، هو بيتعلم بسرعة."
     ],
-    "why": "تعبر عن النتيجة المترتبة على مرض المدير."
-   },
-   {
-    "type": "tf",
-    "q": "Die Konjunktion 'während' drückt immer eine kausale (Ursache) Beziehung aus.",
-    "answer": false,
-    "why": "خطأ، während تعبر عن التزامن (Zeit) أو التناقض (Gegensatz)، وليست سببية."
-   },
-   {
-    "type": "mcq",
-    "q": "Welcher Konnektor passt? \"Er hat kein Auto, ___ benutzt er immer den Bus.\"",
-    "options": [
-     "während",
-     "hingegen",
-     "obwohl",
-     "demzufolge"
-    ],
-    "answer": 3,
-    "why": "عدم امتلاك سيارة يترتب عليه استخدام الحافلة، إذن demzufolge (بناءً على ذلك) هي الأنسب."
+    "why": "im Gegensatz zu + Dativ."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Wähle den richtigen Satz mit \"obwohl\":",
+    "q": "der Gegensatz = ?",
     "options": [
-     "Obwohl er keine Zeit hat, er kommt trotzdem.",
-     "Obwohl er keine Zeit kommt, hat er.",
-     "Obwohl er keine Zeit hat, kommt er.",
-     "Obwohl hat er keine Zeit, kommt er."
+     "النتيجة",
+     "التناقض",
+     "العاقبة",
+     "الرغبة"
+    ],
+    "answer": 1,
+    "why": "der Gegensatz = التناقض."
+   },
+   {
+    "type": "mcq",
+    "q": "infolgedessen = ?",
+    "options": [
+     "رغم ذلك",
+     "من ناحية",
+     "نتيجة لذلك",
+     "بالكاد"
     ],
     "answer": 2,
-    "why": "في جملة obwohl الفعل المتصرف يذهب إلى نهاية الجملة الثانوية، وفي الجملة الرئيسية يبدأ الفعل بالموضع الأول."
+    "why": "infolgedessen = نتيجة لذلك."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ ich koche, hört sie Musik.“",
+    "options": [
+     "Während",
+     "Trotzdem",
+     "Deshalb",
+     "Denn"
+    ],
+    "answer": 0,
+    "why": "während جملة تابعة بمعنى بينما."
    },
    {
     "type": "order",
     "words": [
-     "regnete",
-     "es",
-     "Obwohl",
-     "spazieren",
-     "gingen",
-     "wir"
+     "müde",
+     "Er",
+     "sondern",
+     "ist",
+     "nicht"
     ],
-    "answer": "Obwohl es regnete gingen wir spazieren",
-    "hint": "ابدأ بـ Obwohl ثم فاعل وفعل لآخر الجملة الأولى."
+    "answer": "Er ist nicht müde sondern",
+    "hint": "هو مش تعبان بل..."
+   },
+   {
+    "type": "order",
+    "words": [
+     "geklärt",
+     "ist",
+     "Somit",
+     "Frage",
+     "die"
+    ],
+    "answer": "Somit ist die Frage geklärt",
+    "hint": "وبذلك السؤال اتحل."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u3-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 3,
+  "unit_title": "Abstrakte Themen",
+  "order": 3,
+  "title": "Zeit und Wandel beschreiben",
+  "goal": "Veränderungen über die Zeit beschreiben: Entwicklungen, Trends und allmähliche Verschiebungen sprachlich präzise darstellen.",
+  "explain_ar": "الدرس ده عن وصف التغيير عبر الزمن. هتتعلم تتكلم عن الاتجاهات: zunehmen / abnehmen، steigen / sinken، sich verändern / sich wandeln، sich entwickeln. وتحدد السرعة: allmählich، nach und nach، zunehmend، plötzlich. وتحدد الفترة: im Laufe der Zeit، damals، heutzutage، künftig. وكمان هتتعلم الأسلوب الاسمي (Nominalstil) اللي شائع في التقارير: die Entwicklung der Preise، der Wandel der Gesellschaft. وكلمات: der Trend (الاتجاه)، die Tendenz (الميل)، sich verschärfen (يتفاقم)، die Veränderung (التغيير).",
+  "vocab": [
+   {
+    "w": "der Wandel",
+    "ipa": "/deːɐ̯ ˈvandl̩/",
+    "ar": "التحول",
+    "pron": "دير ڤاندل",
+    "pos": "Nomen",
+    "ex": "Der Wandel der Arbeitswelt ist deutlich zu spüren.",
+    "ex_ar": "تحول عالم الشغل محسوس بشكل واضح.",
+    "rel": "sich wandeln · die Veränderung",
+    "use": "بدون جمع غالبًا. der Wandel von + Dativ."
+   },
+   {
+    "w": "sich wandeln",
+    "ipa": "/zɪç ˈvandl̩n/",
+    "ar": "يتحول",
+    "pron": "زيش ڤاندلن",
+    "pos": "Verb",
+    "ex": "Die Stadt hat sich stark gewandelt.",
+    "ex_ar": "المدينة اتحولت بشكل كبير.",
+    "rel": "der Wandel · sich verändern",
+    "use": "أقوى من sich verändern، بيدل على تحول جوهري."
+   },
+   {
+    "w": "sich verändern",
+    "ipa": "/zɪç fɛɐ̯ˈʔɛndɐn/",
+    "ar": "يتغير",
+    "pron": "زيش فِيرإندِرن",
+    "pos": "Verb",
+    "ex": "Die Preise verändern sich jeden Monat.",
+    "ex_ar": "الأسعار بتتغير كل شهر.",
+    "rel": "die Veränderung · anders werden",
+    "use": "للتغير العام. ohne „sich“ = يغير حاجة (بمفعول)."
+   },
+   {
+    "w": "die Veränderung",
+    "ipa": "/diː fɛɐ̯ˈʔɛndəʁʊŋ/",
+    "ar": "التغيير",
+    "pron": "دي فِيرإندِرونج",
+    "pos": "Nomen",
+    "ex": "Die Veränderungen im Klima sind messbar.",
+    "ex_ar": "التغيرات في المناخ قابلة للقياس.",
+    "rel": "sich verändern",
+    "use": "الجمع: die Veränderungen."
+   },
+   {
+    "w": "sich entwickeln",
+    "ipa": "/zɪç ɛntˈvɪkl̩n/",
+    "ar": "يتطور",
+    "pron": "زيش إنتڤيكلن",
+    "pos": "Verb",
+    "ex": "Die Technik entwickelt sich sehr schnell.",
+    "ex_ar": "التكنولوجيا بتتطور بسرعة كبيرة.",
+    "rel": "die Entwicklung",
+    "use": "sich entwickeln zu + Dativ = يتحول لـ."
+   },
+   {
+    "w": "die Entwicklung",
+    "ipa": "/diː ɛntˈvɪklʊŋ/",
+    "ar": "التطور",
+    "pron": "دي إنتڤيكلونج",
+    "pos": "Nomen",
+    "ex": "Die Entwicklung der Mieten bereitet vielen Sorgen.",
+    "ex_ar": "تطور الإيجارات بيدّي ناس كتير قلق.",
+    "rel": "sich entwickeln",
+    "use": "في التقارير: die Entwicklung + Genitiv."
+   },
+   {
+    "w": "zunehmen",
+    "ipa": "/ˈtsuːneːmən/",
+    "ar": "يزيد",
+    "pron": "تسونيمِن",
+    "pos": "Verb",
+    "ex": "Die Zahl der Studierenden nimmt zu.",
+    "ex_ar": "عدد الطلبة بيزيد.",
+    "rel": "abnehmen · steigen",
+    "use": "فعل منفصل: nimmt ... zu. Partizip: zugenommen."
+   },
+   {
+    "w": "abnehmen",
+    "ipa": "/ˈapneːmən/",
+    "ar": "يقل",
+    "pron": "أپنيمِن",
+    "pos": "Verb",
+    "ex": "Die Nachfrage nimmt langsam ab.",
+    "ex_ar": "الطلب بيقل بالراحة.",
+    "rel": "zunehmen · sinken",
+    "use": "فعل منفصل: nimmt ... ab. وكمان بمعنى ينقص وزنه."
+   },
+   {
+    "w": "steigen",
+    "ipa": "/ˈʃtaɪ̯ɡn̩/",
+    "ar": "يرتفع",
+    "pron": "شتيجِن",
+    "pos": "Verb",
+    "ex": "Die Mieten steigen jedes Jahr.",
+    "ex_ar": "الإيجارات بتزيد كل سنة.",
+    "rel": "sinken · zunehmen",
+    "use": "stieg, ist gestiegen. بيتقال عن أرقام وأسعار."
+   },
+   {
+    "w": "sinken",
+    "ipa": "/ˈzɪŋkn̩/",
+    "ar": "ينخفض",
+    "pron": "زينكن",
+    "pos": "Verb",
+    "ex": "Die Arbeitslosigkeit ist leicht gesunken.",
+    "ex_ar": "البطالة قلت شوية.",
+    "rel": "steigen · abnehmen",
+    "use": "sank, ist gesunken. غالي في التقارير الإحصائية."
+   },
+   {
+    "w": "allmählich",
+    "ipa": "/alˈmɛːlɪç/",
+    "ar": "تدريجيًا",
+    "pron": "ألميليش",
+    "pos": "Adverb",
+    "ex": "Die Lage verbessert sich allmählich.",
+    "ex_ar": "الوضع بيتحسن تدريجيًا.",
+    "rel": "nach und nach · langsam",
+    "use": "بتوصف تغير بطيء مستمر."
+   },
+   {
+    "w": "nach und nach",
+    "ipa": "/naːx ʊnt naːx/",
+    "ar": "شيئًا فشيئًا",
+    "pron": "ناخ أوند ناخ",
+    "pos": "Adverb",
+    "ex": "Nach und nach verschwanden die kleinen Läden.",
+    "ex_ar": "شيئًا فشيئًا اختفت المحلات الصغيرة.",
+    "rel": "allmählich",
+    "use": "تعبير ثابت، بيتحرك بحرية في الجملة."
+   },
+   {
+    "w": "zunehmend",
+    "ipa": "/ˈtsuːneːmənt/",
+    "ar": "بشكل متزايد",
+    "pron": "تسونيمِنت",
+    "pos": "Adverb",
+    "ex": "Zunehmend arbeiten Menschen von zu Hause.",
+    "ex_ar": "بشكل متزايد الناس بتشتغل من البيت.",
+    "rel": "zunehmen",
+    "use": "في أول الجملة أو قبل الصفة."
+   },
+   {
+    "w": "im Laufe der Zeit",
+    "ipa": "/ɪm ˈlaʊ̯fə deːɐ̯ tsaɪ̯t/",
+    "ar": "بمرور الوقت",
+    "pron": "إم لاوفِه دير تسايت",
+    "pos": "Adverb",
+    "ex": "Im Laufe der Zeit hat sich viel verändert.",
+    "ex_ar": "بمرور الوقت حاجات كتير اتغيرت.",
+    "rel": "mit der Zeit",
+    "use": "تعبير ثابت + Genitiv في وسطه: im Laufe der Zeit."
+   },
+   {
+    "w": "heutzutage",
+    "ipa": "/ˈhɔɪ̯tstsuˌtaːɡə/",
+    "ar": "في أيامنا",
+    "pron": "هويتستسوتاجِه",
+    "pos": "Adverb",
+    "ex": "Heutzutage ist fast alles digital.",
+    "ex_ar": "في أيامنا كل حاجة تقريبًا ديجيتال.",
+    "rel": "früher · damals",
+    "use": "بتقارن الحاضر بالماضي."
+   },
+   {
+    "w": "damals",
+    "ipa": "/ˈdaːmaːls/",
+    "ar": "ساعتها / في وقتها",
+    "pron": "دامالس",
+    "pos": "Adverb",
+    "ex": "Damals gab es noch keine Handys.",
+    "ex_ar": "ساعتها مكانش فيه موبايلات.",
+    "rel": "früher · heutzutage",
+    "use": "بتشير لماضي معروف من السياق."
+   },
+   {
+    "w": "künftig",
+    "ipa": "/ˈkʏnftɪç/",
+    "ar": "في المستقبل",
+    "pron": "كونفتيش",
+    "pos": "Adverb",
+    "ex": "Künftig zahlen wir die Rechnungen online.",
+    "ex_ar": "في المستقبل هنسدد الفواتير أونلاين.",
+    "rel": "in Zukunft · zukünftig",
+    "use": "رسمية، شائعة في القرارات والإعلانات."
+   },
+   {
+    "w": "der Trend",
+    "ipa": "/deːɐ̯ tʁɛnt/",
+    "ar": "الاتجاه",
+    "pron": "دير تريند",
+    "pos": "Nomen",
+    "ex": "Der Trend geht zu kleineren Wohnungen.",
+    "ex_ar": "الاتجاه رايح ناحية شقق أصغر.",
+    "rel": "die Tendenz",
+    "use": "الجمع: die Trends. der Trend zu + Dativ."
+   },
+   {
+    "w": "die Tendenz",
+    "ipa": "/diː tɛnˈdɛnts/",
+    "ar": "الميل / الاتجاه",
+    "pron": "دي تيندينتس",
+    "pos": "Nomen",
+    "ex": "Es gibt eine Tendenz zu späteren Ehen.",
+    "ex_ar": "فيه اتجاه للجواز المتأخر.",
+    "rel": "der Trend",
+    "use": "أكثر رسمية وتحليلية من der Trend."
+   },
+   {
+    "w": "sich verschärfen",
+    "ipa": "/zɪç fɛɐ̯ˈʃɛʁfn̩/",
+    "ar": "يتفاقم",
+    "pron": "زيش فِيرشِرفن",
+    "pos": "Verb",
+    "ex": "Der Wettbewerb hat sich deutlich verschärft.",
+    "ex_ar": "المنافسة اتفاقمت بشكل واضح.",
+    "rel": "schärfer werden · verschärfen",
+    "use": "بيتقال عن مشاكل ومنافسة وأوضاع."
+   }
+  ],
+  "grammar": {
+   "title": "Veränderungen präzise beschreiben",
+   "ar": "عشان توصف تغيير بدقة محتاج تلات حاجات: (1) نوع التغيير: zunehmen/abnehmen، steigen/sinken، sich verändern، sich wandeln، sich entwickeln — وكل فعل وليه حرف جر أو تركيبة: sich entwickeln zu، der Trend zu. (2) سرعة التغيير: allmählich، nach und nach، langsam مقابل plötzlich، abrupt. (3) الفترة الزمنية: damals (الماضي)، heutzutage (الحاضر)، künftig (المستقبل)، im Laufe der Zeit (على المدى الطويل). وفي التقارير بنستخدم الأسلوب الاسمي: Die Entwicklung der Preise statt Die Preise entwickeln sich. وخد بالك من الأفعال المنفصلة: Die Zahl nimmt zu — zu في الآخر.",
+   "examples": [
+    [
+     "Die Zahl der Studierenden nimmt ständig zu.",
+     "عدد الطلبة بيزيد باستمرار."
+    ],
+    [
+     "Die Mieten sind im letzten Jahr stark gestiegen.",
+     "الإيجارات ارتفعت بشكل كبير السنة اللي فاتت."
+    ],
+    [
+     "Im Laufe der Zeit hat sich das Stadtbild verändert.",
+     "بمرور الوقت شكل المدينة اتغير."
+    ],
+    [
+     "Damals gab es noch keine Handys, heutzutage hat jeder eins.",
+     "ساعتها مكانش فيه موبايلات، وفي أيامنا كل واحد معاه واحد."
+    ],
+    [
+     "Der Trend geht eindeutig zu nachhaltigen Produkten.",
+     "الاتجاه واضح ناحية المنتجات المستدامة."
+    ],
+    [
+     "Der Wettbewerb hat sich deutlich verschärft.",
+     "المنافسة اتفاعلت بشكل واضح."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie hat sich die Stadt in den letzten zwanzig Jahren verändert?",
+    "ar": "المدينة اتغيرت إزاي في العشرين سنة اللي فاتوا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Im Laufe der Zeit sind viele kleine Läden verschwunden.",
+    "ar": "بمرور الوقت محلات صغيرة كتير اختفت."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Mieten?",
+    "ar": "والإيجارات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die steigen zunehmend, besonders im Zentrum.",
+    "ar": "بتزيد بشكل متزايد، خاصة في الوسط."
+   },
+   {
+    "spk": "A",
+    "text": "Damals war das Zentrum noch ruhig, oder?",
+    "ar": "ساعتها الوسط كان لسه هادي، صح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, aber heutzutage ist dort fast alles Büro.",
+    "ar": "أيوه، بس في أيامنا كل حاجة هناك تقريبًا مكاتب."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du, der Trend wird sich künftig ändern?",
+    "ar": "شايف إن الاتجاه هيتغير في المستقبل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Allmählich vielleicht, nach und nach ziehen wieder Familien hin.",
+    "ar": "تدريجيًا يمكن، شيئًا فشيئًا عيالت بترجع تاني."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Zahl der Studierenden ___ ständig zu.",
+    "options": [
+     "nimmt",
+     "nimmst",
+     "nehmt",
+     "zunehmen"
+    ],
+    "answer": 0,
+    "why": "zunehmen فعل منفصل: die Zahl nimmt zu."
    },
    {
     "type": "mcq",
-    "q": "Welches Wort drückt eine Konsequenz (Folge) aus?",
+    "q": "Die Mieten sind im letzten Jahr stark ___.",
     "options": [
-     "obwohl",
-     "folglich",
-     "während",
-     "hingegen"
+     "gestiegen",
+     "gesteigt",
+     "gestiegenen",
+     "steigen"
+    ],
+    "answer": 0,
+    "why": "Partizip II من steigen = gestiegen."
+   },
+   {
+    "type": "mcq",
+    "q": "___ gab es noch keine Handys.",
+    "options": [
+     "Damals",
+     "Künftig",
+     "Heutzutage",
+     "Zunehmend"
+    ],
+    "answer": 0,
+    "why": "damals بتشير للماضي."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Im Laufe der Zeit hat sich viel verändert.",
+     "Im Laufe der Zeit viel hat sich verändert.",
+     "Im Laufe der Zeit hat viel sich verändert.",
+     "Im Laufe der Zeit sich hat viel verändert."
+    ],
+    "answer": 0,
+    "why": "الفعل تاني بعد الظرف في المركز الأول."
+   },
+   {
+    "type": "fill",
+    "q": "Der ___ geht eindeutig zu nachhaltigen Produkten.",
+    "answers": [
+     "Trend"
+    ],
+    "why": "der Trend = الاتجاه."
+   },
+   {
+    "type": "fill",
+    "q": "Die Nachfrage nimmt langsam ___.",
+    "answers": [
+     "ab"
+    ],
+    "why": "abnehmen فعل منفصل، وab في الآخر."
+   },
+   {
+    "type": "fill",
+    "q": "Der Wettbewerb hat sich deutlich ___.",
+    "answers": [
+     "verschärft"
+    ],
+    "why": "sich verschärfen = يتفاقم، Partizip: verschärft."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Stadt",
+     "hat",
+     "Die",
+     "gewandelt"
+    ],
+    "answer": "Die Stadt hat sich gewandelt",
+    "hint": "المدينة اتحولت."
+   },
+   {
+    "type": "order",
+    "words": [
+     "verbessert",
+     "Lage",
+     "allmählich",
+     "Die",
+     "sich"
+    ],
+    "answer": "Die Lage verbessert sich allmählich",
+    "hint": "الوضع بيتحسن تدريجيًا."
+   },
+   {
+    "type": "tf",
+    "q": "„Zunehmend“ beschreibt eine abnehmende Entwicklung.",
+    "answer": false,
+    "why": "zunehmend = بشكل متزايد، يعني زيادة مش نقص."
+   },
+   {
+    "type": "tf",
+    "q": "„Sinken“ ist das Gegenteil von „steigen“.",
+    "answer": true,
+    "why": "sinken = ينخفض، وsteigen = يرتفع."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بمرور الوقت شكل المدينة اتغير.",
+    "answers": [
+     "Im Laufe der Zeit hat sich das Stadtbild verändert",
+     "Im Laufe der Zeit hat sich das Stadtbild verändert."
+    ],
+    "why": "im Laufe der Zeit + sich verändern في الماضي."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Entwicklung der Mieten bereitet vielen Sorgen.",
+    "answers": [
+     "تطور الإيجارات بيدّي ناس كتير قلق",
+     "تطور الإيجارات بيدّي ناس كتير قلق."
+    ],
+    "why": "die Entwicklung + Genitiv في الأسلوب الاسمي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Wandel = ?",
+    "options": [
+     "التطور",
+     "التحول",
+     "الاتجاه",
+     "التغيير البسيط"
     ],
     "answer": 1,
-    "why": "folglich تعني (وبالتالي/ونتيجة لذلك) وهي تفيد النتيجة."
+    "why": "der Wandel = التحول."
    },
    {
     "type": "mcq",
-    "q": "Er ist sehr erfahren, ___ macht er manchmal Fehler.",
+    "q": "sich verschärfen = ?",
     "options": [
-     "folglich",
-     "während",
-     "trotzdem",
-     "demzufolge"
+     "يتحسن",
+     "يتفاقم",
+     "يقل",
+     "يتحول"
     ],
-    "answer": 2,
-    "why": "الخبرة الكبيرة عادة تمنع الأخطاء، فوجود خطأ رغم الخبرة يستدعي استخدام trotzdem (مع ذلك)."
+    "answer": 1,
+    "why": "sich verschärfen = يتفاقم."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ arbeiten Menschen von zu Hause.“",
+    "options": [
+     "Zunehmend",
+     "Damals",
+     "Allmählich",
+     "Künftig"
+    ],
+    "answer": 0,
+    "why": "zunehmend = بشكل متزايد، مناسب للحاضر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ab",
+     "Nachfrage",
+     "nimmt",
+     "Die",
+     "langsam"
+    ],
+    "answer": "Die Nachfrage nimmt langsam ab",
+    "hint": "الطلب بيقل بالراحة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Tendenz",
+     "Es",
+     "eine",
+     "gibt"
+    ],
+    "answer": "Es gibt eine Tendenz",
+    "hint": "فيه اتجاه."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u3-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 3,
+  "unit_title": "Abstrakte Themen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 3: Irreale Wünsche und Bedingungen mit hätte und wäre · Konnektoren: Gegensatz, Einräumung, Folge · Zeit und Wandel beschreiben",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 3 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 3. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Irreale Wünsche und Bedingungen mit hätte und wäre / Konnektoren: Gegensatz, Einräumung, Folge / Zeit und Wandel beschreiben). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "kaum",
+    "ipa": "/kaʊ̯m/",
+    "ar": "بالكاد",
+    "pron": "كاوم",
+    "pos": "Adverb",
+    "ex": "Ich hätte es kaum geglaubt.",
+    "ex_ar": "مكنتش هصدقه بالعافية.",
+    "rel": "fast nicht (تقريبًا لا)",
+    "use": "بتخفف المعنى: kaum möglich = بالكاد ممكن."
+   },
+   {
+    "w": "irreal",
+    "ipa": "/ɪʁeˈaːl/",
+    "ar": "غير واقعي",
+    "pron": "إيريآل",
+    "pos": "Adjektiv",
+    "ex": "Der Satz beschreibt eine irreale Situation.",
+    "ex_ar": "الجملة بتوصف موقف غير واقعي.",
+    "rel": "die Realität (الواقع) · unrealistisch",
+    "use": "مصطلح نحوي: irreale Bedingung = شرط غير واقعي."
+   },
+   {
+    "w": "steigen",
+    "ipa": "/ˈʃtaɪ̯ɡn̩/",
+    "ar": "يرتفع",
+    "pron": "شتيجِن",
+    "pos": "Verb",
+    "ex": "Die Mieten steigen jedes Jahr.",
+    "ex_ar": "الإيجارات بتزيد كل سنة.",
+    "rel": "sinken · zunehmen",
+    "use": "stieg, ist gestiegen. بيتقال عن أرقام وأسعار."
+   },
+   {
+    "w": "der Wandel",
+    "ipa": "/deːɐ̯ ˈvandl̩/",
+    "ar": "التحول",
+    "pron": "دير ڤاندل",
+    "pos": "Nomen",
+    "ex": "Der Wandel der Arbeitswelt ist deutlich zu spüren.",
+    "ex_ar": "تحول عالم الشغل محسوس بشكل واضح.",
+    "rel": "sich wandeln · die Veränderung",
+    "use": "بدون جمع غالبًا. der Wandel von + Dativ."
+   },
+   {
+    "w": "zunehmend",
+    "ipa": "/ˈtsuːneːmənt/",
+    "ar": "بشكل متزايد",
+    "pron": "تسونيمِنت",
+    "pos": "Adverb",
+    "ex": "Zunehmend arbeiten Menschen von zu Hause.",
+    "ex_ar": "بشكل متزايد الناس بتشتغل من البيت.",
+    "rel": "zunehmen",
+    "use": "في أول الجملة أو قبل الصفة."
+   },
+   {
+    "w": "die Vorstellung",
+    "ipa": "/diː ˈfoːɐ̯ʃtɛlʊŋ/",
+    "ar": "التصور",
+    "pron": "دي فورشتيليونج",
+    "pos": "Nomen",
+    "ex": "Die Vorstellung, allein zu leben, gefällt mir nicht.",
+    "ex_ar": "فكرة إني أعيش لوحدي مش عاجباني.",
+    "rel": "sich vorstellen (يتصور) · die Idee (الفكرة)",
+    "use": "von einer Vorstellung = تصور عن حاجة. الجمع: die Vorstellungen."
+   },
+   {
+    "w": "sich vorstellen",
+    "ipa": "/zɪç ˈfoːɐ̯ʃtɛlən/",
+    "ar": "يتصور",
+    "pron": "زيش فورشتيليون",
+    "pos": "Verb",
+    "ex": "Ich kann mir das kaum vorstellen.",
+    "ex_ar": "أنا بالعافية أقدر أتخيل ده.",
+    "rel": "die Vorstellung (التصور)",
+    "use": "sich (Dativ) etwas vorstellen: Ich stelle mir das schwer vor."
+   },
+   {
+    "w": "der Trend",
+    "ipa": "/deːɐ̯ tʁɛnt/",
+    "ar": "الاتجاه",
+    "pron": "دير تريند",
+    "pos": "Nomen",
+    "ex": "Der Trend geht zu kleineren Wohnungen.",
+    "ex_ar": "الاتجاه رايح ناحية شقق أصغر.",
+    "rel": "die Tendenz",
+    "use": "الجمع: die Trends. der Trend zu + Dativ."
+   }
+  ],
+  "grammar": {
+   "title": "Irreale Bedingungen und Wünsche: hätte, wäre, würde",
+   "ar": "الشروط غير الواقعية بتتكلم عن حاجة مش حقيقية أو مش ممكنة دلوقتي. القاعدة: (1) wenn + hätte/wäre + فاعل + ... ، بعدها النتيجة بـ würde + مصدر: Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen. (2) لو الفعل في النتيجة هو sein أو haben بنستخدم wäre/hätte بدل würde: Wenn ich reich wäre, hätte ich ein Haus am Meer. (3) الرغبات: Ich wünschte, ich hätte mehr Zeit. / Ich wäre lieber zu Hause. (4) الافتراض: Angenommen, du hättest gewonnen, was dann? (5) في الماضي غير الواقعي: hätte/wäre + Partizip II — Wenn ich das gewusst hätte, wäre ich gekommen. (6) خد بالك: في الشرط غير الواقعي بنستخدم waren مع كل الضمائر تقريبًا: Wenn ich du wäre ... — وبرضه wenn ich ... hätte مش hatte.",
+   "examples": [
+    [
+     "Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen.",
+     "لو كان عندي وقت أكتر كنت قرأت كل يوم."
+    ],
+    [
+     "Wenn ich reich wäre, hätte ich ein Haus am Meer.",
+     "لو كنت غني كان عندي بيت على البحر."
+    ],
+    [
+     "Ich wünschte, ich könnte besser Deutsch sprechen.",
+     "كنت أتمنى أقدر أتكلم ألماني أحسن."
+    ],
+    [
+     "Angenommen, du hättest gewonnen, was dann?",
+     "بافتراض إنك كسبت، إيه بعد كده؟"
+    ],
+    [
+     "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "لو كنت عرفت ده كنت جيت."
+    ],
+    [
+     "Ohne deine Hilfe würde ich das nicht schaffen.",
+     "من غير مساعدتك مكنتش هعمل ده."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wenn du eine Sache ändern könntest, was wäre das?",
+    "ar": "لو تقدر تغير حاجة واحدة، هتكون إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich wünschte, ich hätte mehr Zeit für meine Familie.",
+    "ar": "كنت أتمنى يكون عندي وقت أكتر لعيلي."
+   },
+   {
+    "spk": "A",
+    "text": "Und wenn du mehr Zeit hättest, was würdest du machen?",
+    "ar": "ولو كان عندك وقت أكتر كنت هتعمل إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich würde jeden Tag lesen und endlich meinen Traum verwirklichen.",
+    "ar": "كنت هقرأ كل يوم وأخيرًا أحقق حلمي."
+   },
+   {
+    "spk": "A",
+    "text": "Angenommen, du hättest das Geld dafür, würdest du kündigen?",
+    "ar": "بافتراض إن معاك الفلوس، كنت هتسيب الشغل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nein, sonst hätte ich Angst um meine Zukunft.",
+    "ar": "لأ، وإلا كنت هخاف على مستقبلي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"kaum\" auf Arabisch?",
+    "options": [
+     "من ناحية تانية",
+     "بل",
+     "من هنا / لذلك",
+     "بالكاد"
+    ],
+    "answer": 3,
+    "why": "kaum = بالكاد"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"irreal\" auf Arabisch?",
+    "options": [
+     "رغم",
+     "يتطور",
+     "يحقق",
+     "غير واقعي"
+    ],
+    "answer": 3,
+    "why": "irreal = غير واقعي"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"steigen\" auf Arabisch?",
+    "options": [
+     "يرتفع",
+     "التناقض / العكس",
+     "رغم ذلك",
+     "يزيد"
+    ],
+    "answer": 0,
+    "why": "steigen = يرتفع"
+   },
+   {
+    "type": "fill",
+    "q": "___ der Arbeitswelt ist deutlich zu spüren.",
+    "answers": [
+     "Der Wandel"
+    ],
+    "why": "الكلمة المناسبة هنا: der Wandel (التحول)"
+   },
+   {
+    "type": "fill",
+    "q": "___ arbeiten Menschen von zu Hause.",
+    "answers": [
+     "Zunehmend"
+    ],
+    "why": "الكلمة المناسبة هنا: zunehmend (بشكل متزايد)"
+   },
+   {
+    "type": "fill",
+    "q": "___, allein zu leben, gefällt mir nicht.",
+    "answers": [
+     "Die Vorstellung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Vorstellung (التصور)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "mir",
+     "kann",
+     "das",
+     "Ich",
+     "vorstellen",
+     "kaum"
+    ],
+    "answer": "Ich kann mir das kaum vorstellen",
+    "hint": "يتصور"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Trend",
+     "zu",
+     "kleineren",
+     "Der",
+     "geht",
+     "Wohnungen"
+    ],
+    "answer": "Der Trend geht zu kleineren Wohnungen",
+    "hint": "الاتجاه"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مكنتش هصدقه بالعافية.",
+    "answers": [
+     "Ich hätte es kaum geglaubt."
+    ],
+    "why": "مكنتش هصدقه بالعافية. = Ich hätte es kaum geglaubt."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الجملة بتوصف موقف غير واقعي.",
+    "answers": [
+     "Der Satz beschreibt eine irreale Situation."
+    ],
+    "why": "الجملة بتوصف موقف غير واقعي. = Der Satz beschreibt eine irreale Situation."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Mieten steigen jedes Jahr.",
+    "answers": [
+     "الإيجارات بتزيد كل سنة."
+    ],
+    "why": "Die Mieten steigen jedes Jahr. = الإيجارات بتزيد كل سنة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Wandel der Arbeitswelt ist deutlich zu spüren.",
+    "answers": [
+     "تحول عالم الشغل محسوس بشكل واضح."
+    ],
+    "why": "Der Wandel der Arbeitswelt ist deutlich zu spüren. = تحول عالم الشغل محسوس بشكل واضح."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"zunehmend\"?",
+    "options": [
+     "بشكل متزايد",
+     "كان سـ / سوف (في الشرط)",
+     "العاقبة / النتيجة",
+     "يقل"
+    ],
+    "answer": 0,
+    "why": "zunehmend = بشكل متزايد"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Vorstellung\"?",
+    "options": [
+     "العاقبة / النتيجة",
+     "التطور",
+     "لذلك",
+     "التصور"
+    ],
+    "answer": 3,
+    "why": "die Vorstellung = التصور"
+   },
+   {
+    "type": "order",
+    "words": [
+     "kann",
+     "Ich",
+     "mir",
+     "vorstellen",
+     "das",
+     "kaum"
+    ],
+    "answer": "Ich kann mir das kaum vorstellen",
+    "hint": "يتصور"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Wohnungen",
+     "geht",
+     "Trend",
+     "Der",
+     "kleineren",
+     "zu"
+    ],
+    "answer": "Der Trend geht zu kleineren Wohnungen",
+    "hint": "الاتجاه"
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
+   "by": "built-from-validated-unit-lessons",
    "changes": [],
-   "at": "2026-11-30",
+   "at": "2026-12-08",
    "humanReviewed": false
   },
   "rev": 2026120812
