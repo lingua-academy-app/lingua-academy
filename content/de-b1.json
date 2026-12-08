@@ -26703,5 +26703,1811 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u16-l1",
+  "lang": "de",
+  "level": "B1",
+  "unit": 16,
+  "unit_title": "Probleme, Dinge und Vergleiche",
+  "order": 1,
+  "title": "Fehler und Reue: Konjunktiv II der Vergangenheit",
+  "goal": "Über Fehler und verpasste Chancen sprechen: hätte/wäre + Partizip II, hätte ... sollen, und Entschuldigungen.",
+  "explain_ar": "الدرس ده عن الكلام عن أخطاء حصلت في الماضي وعن الندم: كنت المفروض أعمل كذا، لو كنت عرفت كنت جيت. الشكل الأساسي هو Konjunktiv II der Vergangenheit: hätte أو wäre + Partizip II. أمثلة: Ich hätte mehr lernen sollen (كان المفروض أذاكر أكتر)، Wenn ich das gewusst hätte, wäre ich gekommen (لو كنت عرفت كنت جيت). مع الأفعال الشرطية (sollen, müssen, können, dürfen) بنستخدم المصدر في الآخر: hätte ... müssen، مش gemusst. والكلمات المهمة: der Fehler (الغلط)، bereuen (يندم على)، die Reue (الندم)، sich entschuldigen (يعتذر)، verzeihen (يسامح)، verpassen (يفوّت)، der Schaden (الضرر)، die Schuld (الذنب).",
+  "vocab": [
+   {
+    "w": "der Fehler",
+    "ipa": "/deːɐ̯ ˈfeːlɐ/",
+    "ar": "الغلط",
+    "pron": "دير فيلر",
+    "pos": "Nomen",
+    "ex": "Das war ein großer Fehler.",
+    "ex_ar": "ده كان غلط كبير.",
+    "rel": "falsch (غلط) · das Versehen (السهو)",
+    "use": "einen Fehler machen = يعمل غلط. الجمع die Fehler."
+   },
+   {
+    "w": "bereuen",
+    "ipa": "/bəˈʁɔɪ̯ən/",
+    "ar": "يندم على",
+    "pron": "برويِن",
+    "pos": "Verb",
+    "ex": "Ich bereue meine Entscheidung.",
+    "ex_ar": "أنا نادم على قراري.",
+    "rel": "die Reue (الندم) · leidtun (يوجع القلب)",
+    "use": "bereuen + Akkusativ. غير منفصل: bereute، hat bereut."
+   },
+   {
+    "w": "die Reue",
+    "ipa": "/diː ˈʁɔɪ̯ə/",
+    "ar": "الندم",
+    "pron": "دي رويِه",
+    "pos": "Nomen",
+    "ex": "Er zeigte keine Reue.",
+    "ex_ar": "هو مابيّنش أي ندم.",
+    "rel": "bereuen (يندم) · reuig (نادم)",
+    "use": "عادةً بدون جمع. بتستخدم في الكلام الرسمي والأدبي."
+   },
+   {
+    "w": "leider",
+    "ipa": "/ˈlaɪ̯dɐ/",
+    "ar": "للأسف",
+    "pron": "لايدر",
+    "pos": "Adverb",
+    "ex": "Leider habe ich den Termin verpasst.",
+    "ex_ar": "للأسف فوّتت الميعاد.",
+    "rel": "schade (يا خسارة) · bedauerlicherweise (للأسف الشديد)",
+    "use": "بتيجي في أول الجملة وبعدها الفعل مباشرة: Leider habe ich ..."
+   },
+   {
+    "w": "schade",
+    "ipa": "/ˈʃaːdə/",
+    "ar": "يا خسارة",
+    "pron": "شاده",
+    "pos": "Adjektiv",
+    "ex": "Schade, dass du nicht kommen kannst.",
+    "ex_ar": "يا خسارة إنك مش هتقدر تيجي.",
+    "rel": "leider (للأسف) · schädlich (ضار)",
+    "use": "تعبير ثابت: Schade! أو Schade, dass ... وخد بالك: schade (خسارة) مش schädlich (ضار)."
+   },
+   {
+    "w": "sich entschuldigen",
+    "ipa": "/zɪç ɛntˈʃʊldɪɡn̩/",
+    "ar": "يعتذر",
+    "pron": "زيش إنتشولديجن",
+    "pos": "Verb",
+    "ex": "Ich möchte mich für den Fehler entschuldigen.",
+    "ex_ar": "عايز أعتذر عن الغلط.",
+    "rel": "die Entschuldigung (الاعتذار) · verzeihen (يسامح)",
+    "use": "sich entschuldigen bei + Dativ (للشخص) für + Akkusativ (عن الحاجة)."
+   },
+   {
+    "w": "verzeihen",
+    "ipa": "/fɛɐ̯ˈt͡saɪ̯ən/",
+    "ar": "يسامح",
+    "pron": "فيرتساين",
+    "pos": "Verb",
+    "ex": "Kannst du mir verzeihen?",
+    "ex_ar": "تقدر تسامحني؟",
+    "rel": "vergeben (يغفر) · die Verzeihung (المسامحة)",
+    "use": "غير منتظم: verzieh، hat verziehen. verzeihen + Dativ للشخص."
+   },
+   {
+    "w": "verpassen",
+    "ipa": "/fɛɐ̯ˈpasn̩/",
+    "ar": "يفوّت",
+    "pron": "فيرپاسن",
+    "pos": "Verb",
+    "ex": "Ich habe den Zug verpasst.",
+    "ex_ar": "فوّتت القطر.",
+    "rel": "versäumen (يفوّت) · verpassen (يلبّس حد حاجة)",
+    "use": "يفوّت ميعاد أو فرصة. وكمان معناها يلبّس حد حاجة: Er hat mir einen neuen Haarschnitt verpasst."
+   },
+   {
+    "w": "vergessen",
+    "ipa": "/fɛɐ̯ˈɡɛsn̩/",
+    "ar": "ينسى",
+    "pron": "فيرجيسن",
+    "pos": "Verb",
+    "ex": "Ich habe die Hausaufgaben vergessen.",
+    "ex_ar": "نسيت الواجب.",
+    "rel": "sich erinnern (يفتكر) · vergesslich (كثير النسيان)",
+    "use": "غير منتظم: vergaß، hat vergessen. vergessen + Akkusativ."
+   },
+   {
+    "w": "aufpassen",
+    "ipa": "/ˈaʊ̯fpasn̩/",
+    "ar": "ياخد باله",
+    "pron": "أوفپاسن",
+    "pos": "Verb",
+    "ex": "Pass bitte besser auf!",
+    "ex_ar": "خد بالك أحسن لو سمحت!",
+    "rel": "beobachten (يراقب) · aufmerksam (منتبه)",
+    "use": "فعل منفصل: passt auf، hat aufgepasst. aufpassen auf + Akkusativ = ياخد باله من."
+   },
+   {
+    "w": "verlieren",
+    "ipa": "/fɛɐ̯ˈliːʁən/",
+    "ar": "يخسر / يضيّع",
+    "pron": "فيرليرن",
+    "pos": "Verb",
+    "ex": "Ich habe meinen Schlüssel verloren.",
+    "ex_ar": "ضيّعت المفتاح بتاعي.",
+    "rel": "der Verlust (الخسارة) · finden (يلاقي)",
+    "use": "غير منتظم: verlor، hat verloren. بتستخدم للخسارة والضياع."
+   },
+   {
+    "w": "der Schaden",
+    "ipa": "/deːɐ̯ ˈʃaːdn̩/",
+    "ar": "الضرر",
+    "pron": "دير شادن",
+    "pos": "Nomen",
+    "ex": "Der Schaden ist zum Glück klein.",
+    "ex_ar": "الضرر صغير لحسن الحظ.",
+    "rel": "schaden (يضر) · kaputt (خربان)",
+    "use": "الجمع die Schäden. Schaden machen = يعمل ضرر."
+   },
+   {
+    "w": "die Schuld",
+    "ipa": "/diː ʃʊlt/",
+    "ar": "الذنب",
+    "pron": "دي شولت",
+    "pos": "Nomen",
+    "ex": "Es war nicht meine Schuld.",
+    "ex_ar": "مكانش ذنبي.",
+    "rel": "schuldig (مذنب) · verantwortlich (مسؤول)",
+    "use": "Schuld haben = يبقى عليه ذنب. meistens ohne Plural."
+   },
+   {
+    "w": "wiederholen",
+    "ipa": "/viːdɐˈhoːlən/",
+    "ar": "يكرر",
+    "pron": "ڤيدرهولن",
+    "pos": "Verb",
+    "ex": "Kannst du die Frage bitte wiederholen?",
+    "ex_ar": "تقدر تكرر السؤال لو سمحت؟",
+    "rel": "die Wiederholung (التكرار) · noch einmal (تاني)",
+    "use": "غير منفصل في المعنى ده: wiederholte، hat wiederholt. لو النطق اتغير (Wiederholen = يجيب تاني) بيبقى منفصل."
+   },
+   {
+    "w": "das Versprechen",
+    "ipa": "/das fɛɐ̯ˈʃpʁɛçn̩/",
+    "ar": "الوعد",
+    "pron": "داس فيرشپريشن",
+    "pos": "Nomen",
+    "ex": "Er hat sein Versprechen nicht gehalten.",
+    "ex_ar": "هو ماحافظش على وعده.",
+    "rel": "versprechen (يوعد) · die Zusage (الموافقة)",
+    "use": "ein Versprechen halten = يوفي بوعده. الجمع die Versprechen."
+   },
+   {
+    "w": "es tut mir leid",
+    "ipa": "/ɛs tuːt miːɐ̯ laɪ̯t/",
+    "ar": "أنا آسف",
+    "pron": "إس توت مير لايت",
+    "pos": "Phrase",
+    "ex": "Es tut mir leid, dass ich zu spät komme.",
+    "ex_ar": "أنا آسف إني جيت متأخر.",
+    "rel": "Entschuldigung (آسف/معذرة) · leidtun (يسبب أسف)",
+    "use": "اعتذار عن غلط حقيقي. Entschuldigung أقصر وبتستخدم كمان للفت الانتباه."
+   },
+   {
+    "w": "kaum zu glauben",
+    "ipa": "/kaʊ̯m t͡suː ˈɡlaʊ̯bn̩/",
+    "ar": "صعب يتصدق",
+    "pron": "كاوم تسو جلاوبن",
+    "pos": "Phrase",
+    "ex": "Kaum zu glauben, dass er das vergessen hat.",
+    "ex_ar": "صعب يتصدق إنه نسي ده.",
+    "rel": "unglaublich (لا يُصدق) · glauben (يصدّق)",
+    "use": "تعبير للتعبير عن الاستغراب."
+   },
+   {
+    "w": "der Termin",
+    "ipa": "/deːɐ̯ tɛʁˈmiːn/",
+    "ar": "الميعاد",
+    "pron": "دير تيرمين",
+    "pos": "Nomen",
+    "ex": "Ich habe den Termin leider verpasst.",
+    "ex_ar": "للأسف فوّتت الميعاد.",
+    "rel": "die Verabredung (الاتفاق على ميعاد) · die Frist (المدة)",
+    "use": "ميعاد رسمي (دكتور، شغل). الجمع die Termine."
+   }
+  ],
+  "grammar": {
+   "title": "Konjunktiv II der Vergangenheit: hätte/wäre + Partizip II",
+   "ar": "عشان نتكلم عن حاجة كان ممكن تحصل في الماضي ومحصلتش، أو نعبّر عن الندم، بنستخدم hätte أو wäre + Partizip II: Ich hätte mehr lernen sollen (كان المفروض أذاكر أكتر)، Wir wären früher gekommen (كنا جينا بدري). مع الأفعال الشرطية (müssen, sollen, können, dürfen, wollen) بنستخدم المصدر في آخر الجملة، مش Partizip II: hätte ... müssen، hätte ... sollen. ولو الجملة شرطية بـ wenn، الفعل الشرطي بيروح آخر الجملة الأولى: Wenn ich das gewusst hätte, wäre ich gekommen. وممكن نحذف wenn ونبدأ بـ Hätte ich das gewusst, ...",
+   "examples": [
+    [
+     "Ich hätte mehr lernen sollen.",
+     "كان المفروض أذاكر أكتر."
+    ],
+    [
+     "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+     "لو كنت عرفت ده، كنت جيت بدري."
+    ],
+    [
+     "Du hättest mich anrufen können.",
+     "كان ممكن تتصل بيّا."
+    ],
+    [
+     "Er hätte den Fehler nicht gemacht.",
+     "هو ماكانش هيعمل الغلط ده."
+    ],
+    [
+     "Wir wären lieber zu Hause geblieben.",
+     "كنا فضّلنا نقعد في البيت."
+    ],
+    [
+     "Es tut mir leid, ich habe den Termin verpasst.",
+     "أنا آسف، فوّتت الميعاد."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich hätte mehr lernen gemusst.",
+     "Ich hätte mehr lernen müssen.",
+     "مع الأفعال الشرطية بنستخدم المصدر: hätte ... müssen."
+    ],
+    [
+     "Wenn ich das wusste, wäre ich gekommen.",
+     "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "الشرط غير الحقيقي في الماضي: hätte + Partizip II."
+    ],
+    [
+     "Ich habe die Fehler bereut gehabt.",
+     "Ich habe die Fehler bereut.",
+     "الماضي التام من bereuen هو habe bereut، مش bereut gehabt."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Du siehst müde aus. Was ist los?",
+    "ar": "شكلك تعبان. فيه إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich habe den Termin beim Arzt verpasst.",
+    "ar": "فوّتت ميعاد الدكتور."
+   },
+   {
+    "spk": "A",
+    "text": "Oh, schade. Du hättest mich anrufen können, ich hätte dich erinnert.",
+    "ar": "آه، يا خسارة. كان ممكن تتصل بيّا، كنت هفكّرك."
+   },
+   {
+    "spk": "B",
+    "text": "Ich weiß. Wenn ich früher aufgestanden wäre, hätte ich es geschafft.",
+    "ar": "عارف. لو كنت قمت بدري، كنت لحقت."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du einen neuen Termin gemacht?",
+    "ar": "عملت ميعاد جديد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, und diesmal schreibe ich alles auf. Ich bereue den Fehler wirklich.",
+    "ar": "أيوه، والمرة دي هكتب كل حاجة. أنا نادم على الغلط فعلًا."
+   },
+   {
+    "spk": "A",
+    "text": "Das passiert jedem mal. Beim nächsten Mal passt du besser auf.",
+    "ar": "ده بيحصل لأي حد. المرة الجاية خد بالك أحسن."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ mehr lernen sollen.",
+    "options": [
+     "hätte",
+     "wäre",
+     "habe",
+     "würde"
+    ],
+    "answer": 0,
+    "why": "مع sollen بنستخدم hätte: hätte ... sollen."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn ich das gewusst ___, wäre ich gekommen.",
+    "options": [
+     "hätte",
+     "wäre",
+     "hatte",
+     "würde"
+    ],
+    "answer": 0,
+    "why": "الشرط الماضي: hätte + Partizip II (gewusst)."
+   },
+   {
+    "type": "mcq",
+    "q": "Du ___ mich anrufen können.",
+    "options": [
+     "hättest",
+     "wärst",
+     "hast",
+     "würdest"
+    ],
+    "answer": 0,
+    "why": "hättest + مصدر + können = كان ممكن."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir ___ lieber zu Hause geblieben.",
+    "options": [
+     "wären",
+     "hätten",
+     "waren",
+     "sind"
+    ],
+    "answer": 0,
+    "why": "مع أفعال الحركة (bleiben هنا بمعنى البقاء) بنستخدم wären + Partizip II."
+   },
+   {
+    "type": "tf",
+    "q": "Mit Modalverben steht im Konjunktiv II der Vergangenheit der Infinitiv am Ende.",
+    "answer": true,
+    "why": "hätte ... müssen / sollen / können: المصدر في الآخر."
+   },
+   {
+    "type": "fill",
+    "q": "Ich habe den Zug ___.",
+    "answers": [
+     "verpasst"
+    ],
+    "why": "verpassen = يفوت، والماضي التام habe verpasst."
+   },
+   {
+    "type": "fill",
+    "q": "Es tut mir ___, dass ich zu spät komme.",
+    "answers": [
+     "leid"
+    ],
+    "why": "التعبير الثابت: Es tut mir leid."
+   },
+   {
+    "type": "fill",
+    "q": "Ich möchte mich für den Fehler ___.",
+    "answers": [
+     "entschuldigen"
+    ],
+    "why": "sich entschuldigen für + Akkusativ."
+   },
+   {
+    "type": "order",
+    "words": [
+     "hätte",
+     "Ich",
+     "sollen",
+     "mehr",
+     "lernen"
+    ],
+    "answer": "Ich hätte mehr lernen sollen",
+    "hint": "كان المفروض أذاكر أكتر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "gewusst",
+     "Wenn",
+     "hätte",
+     "das",
+     "ich",
+     "wäre",
+     "gekommen",
+     "ich"
+    ],
+    "answer": "Wenn ich das gewusst hätte wäre ich gekommen",
+    "hint": "لو كنت عرفت ده كنت جيت."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "للأسف فوّتت الميعاد.",
+    "answers": [
+     "Leider habe ich den Termin verpasst",
+     "Leider habe ich den Termin verpasst.",
+     "Ich habe den Termin leider verpasst."
+    ],
+    "why": "leider + الفعل: Leider habe ich ... verpasst."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Du hättest mich anrufen können.",
+    "answers": [
+     "كان ممكن تتصل بيّا.",
+     "كان ممكن تتصل بيا",
+     "كان بإمكانك تتصل بيّا."
+    ],
+    "why": "hättest ... können = كان ممكن."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "bereuen = ?",
+    "options": [
+     "ينسى",
+     "يندم على",
+     "يسامح",
+     "يفوّت"
+    ],
+    "answer": 1,
+    "why": "bereuen = يندم على."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich ___ den Schlüssel verloren.",
+    "options": [
+     "habe",
+     "bin",
+     "hätte",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "verlieren بياخد haben: habe verloren."
+   },
+   {
+    "type": "order",
+    "words": [
+     "verpasst",
+     "Ich",
+     "Termin",
+     "habe",
+     "den"
+    ],
+    "answer": "Ich habe den Termin verpasst",
+    "hint": "فوّتت الميعاد."
+   },
+   {
+    "type": "mcq",
+    "q": "Schade, ___ du nicht kommen kannst.",
+    "options": [
+     "dass",
+     "weil",
+     "ob",
+     "wenn"
+    ],
+    "answer": 0,
+    "why": "Schade, dass ... = يا خسارة إن."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u16-l2",
+  "lang": "de",
+  "level": "B1",
+  "unit": 16,
+  "unit_title": "Probleme, Dinge und Vergleiche",
+  "order": 2,
+  "title": "Gegenstände und Werkzeuge: Reflexivpronomen",
+  "goal": "Über Gegenstände und Werkzeuge sprechen und reflexive Verben mit dem richtigen Pronomen benutzen (mich/mir, dich/dir, sich).",
+  "explain_ar": "الدرس ده عن الأدوات والحاجات اللي بنستخدمها كل يوم، وعن الأفعال الانعكاسية (reflexive Verben) اللي محتاجة ضمير بيرجع على الفاعل. الضمير الانعكاسي في الأكوزاتيف: mich, dich, sich, uns, euch, sich، وفي الداتيف: mir, dir, sich, uns, euch, sich. بنستخدم الداتيف لما يكون فيه مفعول تاني في الجملة: Ich wasche mir die Hände (بغسل إيديا). والأفعال الانعكاسية الشائعة: sich beeilen (يستعجل)، sich freuen auf (يفرح بحاجة جاية)، sich ärgern über (يتضايق من)، sich erinnern an (يفتكر)، sich kümmern um (يهتم بـ)، sich interessieren für (يهتم بـ). وخد بالك من الترتيب: الضمير الانعكاسي بييجي بعد الفعل المصرّف على طول: Ich beeile mich.",
+  "vocab": [
+   {
+    "w": "der Gegenstand",
+    "ipa": "/deːɐ̯ ˈɡeːɡn̩ʃtant/",
+    "ar": "الشيء / الجسم",
+    "pron": "دير جيجنشتاند",
+    "pos": "Nomen",
+    "ex": "Auf dem Tisch liegen viele Gegenstände.",
+    "ex_ar": "على الترابيزة فيه حاجات كتير.",
+    "rel": "das Ding (الحاجة) · der Gegenstand (الموضوع)",
+    "use": "الجمع die Gegenstände. بتستخدم للأشياء المادية وللموضوع في الكلام الرسمي."
+   },
+   {
+    "w": "das Gerät",
+    "ipa": "/das ɡəˈʁɛːt/",
+    "ar": "الجهاز",
+    "pron": "داس جريت",
+    "pos": "Nomen",
+    "ex": "Dieses Gerät braucht keinen Strom.",
+    "ex_ar": "الجهاز ده مش محتاج كهرباء.",
+    "rel": "das Werkzeug (العدة) · die Maschine (الماكينة)",
+    "use": "الجمع die Geräte. أي جهاز تقني أو منزلي."
+   },
+   {
+    "w": "der Griff",
+    "ipa": "/deːɐ̯ ɡʁɪf/",
+    "ar": "المقبض / اليد",
+    "pron": "دير جريف",
+    "pos": "Nomen",
+    "ex": "Der Griff ist kaputt, die Tür geht nicht auf.",
+    "ex_ar": "المقبض خربان، الباب مش بيفتح.",
+    "rel": "greifen (يمسك) · die Klinke (مقبض الباب)",
+    "use": "الجمع die Griffe. وكمان معناها قبضة الإيد."
+   },
+   {
+    "w": "die Schraube",
+    "ipa": "/diː ˈʃʁaʊ̯bə/",
+    "ar": "المسمار اللولبي",
+    "pron": "دي شراوبه",
+    "pos": "Nomen",
+    "ex": "Eine Schraube fehlt hier.",
+    "ex_ar": "فيه مسمار لولبي ناقص هنا.",
+    "rel": "schrauben (يربط بمسمار) · der Nagel (المسمار العادي)",
+    "use": "الجمع die Schrauben. بتربط بحركة لف، عكس المسمار العادي."
+   },
+   {
+    "w": "der Schlüssel",
+    "ipa": "/deːɐ̯ ˈʃlʏsl̩/",
+    "ar": "المفتاح",
+    "pron": "دير شلوسل",
+    "pos": "Nomen",
+    "ex": "Ich habe meinen Schlüssel verloren.",
+    "ex_ar": "ضيّعت المفتاح بتاعي.",
+    "rel": "aufschließen (يفتح بالمفتاح) · das Schloss (القفل)",
+    "use": "الجمع die Schlüssel. بيتقال كمان على الحل للمشكلة: der Schlüssel zum Erfolg."
+   },
+   {
+    "w": "das Kabel",
+    "ipa": "/das ˈkaːbl̩/",
+    "ar": "السلك",
+    "pron": "داس كابل",
+    "pos": "Nomen",
+    "ex": "Das Kabel ist zu kurz.",
+    "ex_ar": "السلك قصير أوي.",
+    "rel": "verbinden (يوصل) · der Stecker (الفيشة)",
+    "use": "الجمع die Kabel. der Stecker = الفيشة اللي بتتحط في الكهرباء."
+   },
+   {
+    "w": "die Batterie",
+    "ipa": "/diː batəˈʁiː/",
+    "ar": "البطارية (الصغيرة)",
+    "pron": "دي باتيري",
+    "pos": "Nomen",
+    "ex": "Die Batterie im Radio ist leer.",
+    "ex_ar": "البطارية في الراديو فاضية.",
+    "rel": "der Akku (البطارية القابلة للشحن) · laden (يشحن)",
+    "use": "الجمع die Batterien. der Akku = بطارية بتتشحن، زي الموبايل."
+   },
+   {
+    "w": "der Behälter",
+    "ipa": "/deːɐ̯ bəˈhɛltɐ/",
+    "ar": "العلبة / الحاوية",
+    "pron": "دير بحيلتر",
+    "pos": "Nomen",
+    "ex": "Der Behälter ist dicht, oder?",
+    "ex_ar": "العلبة محكمة، صح؟",
+    "rel": "enthalten (يحتوي) · die Dose (العلبة المعدن)",
+    "use": "الجمع die Behälter. أي حاجة بتحتوي حاجة تانية."
+   },
+   {
+    "w": "die Kiste",
+    "ipa": "/diː ˈkɪstə/",
+    "ar": "الصندوق",
+    "pron": "دي كيسته",
+    "pos": "Nomen",
+    "ex": "Die Kiste steht im Keller.",
+    "ex_ar": "الصندوق في البدروم.",
+    "rel": "der Karton (الكرتونة) · der Kasten (الصندوق المربع)",
+    "use": "الجمع die Kisten. صندوق خشب أو بلاستيك."
+   },
+   {
+    "w": "der Deckel",
+    "ipa": "/deːɐ̯ ˈdɛkl̩/",
+    "ar": "الغطا",
+    "pron": "دير ديكل",
+    "pos": "Nomen",
+    "ex": "Wo ist der Deckel von der Dose?",
+    "ex_ar": "فين غطا العلبة؟",
+    "rel": "zudecken (يغطي) · der Verschluss (السدادة)",
+    "use": "الجمع die Deckel. غطا أي حاجة."
+   },
+   {
+    "w": "der Riemen",
+    "ipa": "/deːɐ̯ ˈʁiːmən/",
+    "ar": "الحزام / السير",
+    "pron": "دير ريمن",
+    "pos": "Nomen",
+    "ex": "Der Riemen der Tasche ist gerissen.",
+    "ex_ar": "حزام الشنطة اتقطع.",
+    "rel": "der Gürtel (الحزام بتاع البنطلون) · der Gurt (حزام الأمان)",
+    "use": "الجمع die Riemen. حزام جلد أو سير ماكينة."
+   },
+   {
+    "w": "benutzen",
+    "ipa": "/bəˈnʊt͡sn̩/",
+    "ar": "يستخدم",
+    "pron": "بنوتسن",
+    "pos": "Verb",
+    "ex": "Ich benutze dieses Werkzeug jeden Tag.",
+    "ex_ar": "بستخدم العدة دي كل يوم.",
+    "rel": "verwenden (يستخدم) · gebrauchen (يستعمل)",
+    "use": "benutzen + Akkusativ. verwenden أكتر رسمية."
+   },
+   {
+    "w": "reparieren",
+    "ipa": "/ʁepaˈʁiːʁən/",
+    "ar": "يصلّح",
+    "pron": "ريباريِرن",
+    "pos": "Verb",
+    "ex": "Kannst du das Gerät reparieren?",
+    "ex_ar": "تقدر تصلّح الجهاز؟",
+    "rel": "die Reparatur (التصليح) · kaputt machen (يخرب)",
+    "use": "غير منفصل: reparierte، hat repariert. المفعول هو الحاجة اللي بتتصلح."
+   },
+   {
+    "w": "sich beeilen",
+    "ipa": "/zɪç bəˈʔaɪ̯lən/",
+    "ar": "يستعجل",
+    "pron": "زيش بعايلن",
+    "pos": "Verb",
+    "ex": "Ich muss mich beeilen, der Bus kommt gleich.",
+    "ex_ar": "لازم أستعجل، الأتوبيس جاي حالًا.",
+    "rel": "die Eile (العجلة) · eilig (مستعجل)",
+    "use": "فعل انعكاسي دايمًا: Ich beeile mich. مش بنقول Ich beeile."
+   },
+   {
+    "w": "sich kümmern um",
+    "ipa": "/zɪç ˈkʏmɐn ʊm/",
+    "ar": "يهتم بـ",
+    "pron": "زيش كوميرن أوم",
+    "pos": "Verb",
+    "ex": "Er kümmert sich um die Reparatur.",
+    "ex_ar": "هو بيهتم بالتصليح.",
+    "rel": "sich sorgen um (يقلق على) · betreuen (يرعى)",
+    "use": "sich kümmern um + Akkusativ. معناها يهتم أو يتولى الحاجة."
+   },
+   {
+    "w": "sich erinnern an",
+    "ipa": "/zɪç ɛɐ̯ˈʔɪnɐn an/",
+    "ar": "يفتكر",
+    "pron": "زيش إرينرن آن",
+    "pos": "Verb",
+    "ex": "Ich erinnere mich nicht an den Namen.",
+    "ex_ar": "مش فاكر الاسم.",
+    "rel": "vergessen (ينسى) · die Erinnerung (الذكرى)",
+    "use": "sich erinnern an + Akkusativ. خد بالك: erinnern لوحدها معناها يفكّر حد تاني."
+   },
+   {
+    "w": "sich freuen auf",
+    "ipa": "/zɪç ˈfʁɔɪ̯ən aʊ̯f/",
+    "ar": "يفرح بحاجة جاية",
+    "pron": "زيش فروين أوف",
+    "pos": "Verb",
+    "ex": "Ich freue mich auf das Wochenende.",
+    "ex_ar": "مستني الويكند بفرحة.",
+    "rel": "sich freuen über (يفرح بحاجة حصلت) · die Freude (الفرح)",
+    "use": "sich freuen auf = حاجة جاية، sich freuen über = حاجة حصلت خلاص."
+   },
+   {
+    "w": "sich ärgern über",
+    "ipa": "/zɪç ˈɛʁɡɐn ˈyːbɐ/",
+    "ar": "يتضايق من",
+    "pron": "زيش إيرجرن إيبر",
+    "pos": "Verb",
+    "ex": "Sie ärgert sich über den Fehler.",
+    "ex_ar": "هي متضايقة من الغلط.",
+    "rel": "der Ärger (الضايق) · wütend (غضبان)",
+    "use": "sich ärgern über + Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Reflexivpronomen im Akkusativ und Dativ",
+   "ar": "الأفعال الانعكاسية بتحتاج ضمير بيرجع على الفاعل: ich beeile mich، du beeilst dich، er/sie/es beeilt sich، wir beeilen uns، ihr beeilt euch، sie beeilen sich. ده الأكوزاتيف. لكن لو الجملة فيها مفعول أكوزاتيف تاني، الضمير الانعكاسي بيبقى داتيف: Ich wasche mir die Hände (إيديا هي المفعول، فالضمير mir). الفرق بس في ich (mich → mir) و du (dich → dir)، والباقي زي ما هو. والترتيب: الضمير الانعكاسي بعد الفعل المصرّف مباشرة، وقبل المفعول: Ich wasche mir die Hände. وبعد حروف الجر: sich kümmern um، sich erinnern an، sich freuen auf، sich ärgern über — كلها + Akkusativ.",
+   "examples": [
+    [
+     "Ich muss mich beeilen, der Bus kommt gleich.",
+     "لازم أستعجل، الأتوبيس جاي حالًا."
+    ],
+    [
+     "Er kümmert sich um die Reparatur.",
+     "هو بيهتم بالتصليح."
+    ],
+    [
+     "Ich wasche mir die Hände.",
+     "بغسل إيديا."
+    ],
+    [
+     "Ich erinnere mich nicht an den Namen.",
+     "مش فاكر الاسم."
+    ],
+    [
+     "Ich freue mich auf das Wochenende.",
+     "مستني الويكند بفرحة."
+    ],
+    [
+     "Sie ärgert sich über den Fehler.",
+     "هي متضايقة من الغلط."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich beeile schnell.",
+     "Ich beeile mich schnell.",
+     "sich beeilen لازم يكون معاها الضمير الانعكاسي."
+    ],
+    [
+     "Ich wasche mich die Hände.",
+     "Ich wasche mir die Hände.",
+     "لو فيه مفعول أكوزاتيف تاني (die Hände) الضمير بيبقى داتيف: mir."
+    ],
+    [
+     "Ich erinnere an den Namen.",
+     "Ich erinnere mich an den Namen.",
+     "sich erinnern an = يفتكر؛ erinnern لوحدها = يفكّر حد تاني."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Kannst du mir helfen? Mein Gerät funktioniert nicht.",
+    "ar": "تقدر تساعدني؟ الجهاز بتاعي مش شغال."
+   },
+   {
+    "spk": "B",
+    "text": "Klar. Hast du das Kabel schon überprüft?",
+    "ar": "أكيد. راجعت السلك خلاص؟"
+   },
+   {
+    "spk": "A",
+    "text": "Ja, und ich habe mich um die Batterie gekümmert.",
+    "ar": "أيوه، واهتميت بالبطارية."
+   },
+   {
+    "spk": "B",
+    "text": "Dann brauchst du dich nicht zu beeilen. Ich schaue mir das morgen an.",
+    "ar": "يبقى مش محتاج تستعجل. هبص عليه بكرة."
+   },
+   {
+    "spk": "A",
+    "text": "Danke. Ich freue mich auf deine Hilfe.",
+    "ar": "شكرًا. أنا مستني مساعدتك بفرحة."
+   },
+   {
+    "spk": "B",
+    "text": "Kein Problem. Erinnerst du dich an den Deckel von der Kiste?",
+    "ar": "ولا يهمك. فاكر غطا الصندوق؟"
+   },
+   {
+    "spk": "A",
+    "text": "Ja, der liegt im Regal. Ich hole ihn gleich.",
+    "ar": "أيوه، هو في الرف. هجيبه حالًا."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich muss ___ beeilen.",
+    "options": [
+     "mich",
+     "mir",
+     "sich",
+     "dich"
+    ],
+    "answer": 0,
+    "why": "sich beeilen في الأكوزاتيف: ich beeile mich."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich wasche ___ die Hände.",
+    "options": [
+     "mich",
+     "mir",
+     "sich",
+     "uns"
+    ],
+    "answer": 1,
+    "why": "فيه مفعول أكوزاتيف تاني (die Hände)، فالضمير داتيف: mir."
+   },
+   {
+    "type": "mcq",
+    "q": "Er kümmert ___ um die Reparatur.",
+    "options": [
+     "sich",
+     "ihm",
+     "ihn",
+     "mich"
+    ],
+    "answer": 0,
+    "why": "sich kümmern: er kümmert sich."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich erinnere ___ nicht an den Namen.",
+    "options": [
+     "mich",
+     "mir",
+     "sich",
+     "mich an"
+    ],
+    "answer": 0,
+    "why": "sich erinnern an: ich erinnere mich an."
+   },
+   {
+    "type": "tf",
+    "q": "„sich freuen auf“ bezieht sich auf etwas in der Zukunft.",
+    "answer": true,
+    "why": "sich freuen auf = حاجة جاية؛ sich freuen über = حاجة حصلت."
+   },
+   {
+    "type": "fill",
+    "q": "Sie ärgert ___ über den Fehler.",
+    "answers": [
+     "sich"
+    ],
+    "why": "sich ärgern: sie ärgert sich."
+   },
+   {
+    "type": "fill",
+    "q": "Kannst du das Gerät ___?",
+    "answers": [
+     "reparieren"
+    ],
+    "why": "reparieren = يصلّح."
+   },
+   {
+    "type": "fill",
+    "q": "Wo ist der ___ von der Dose?",
+    "answers": [
+     "Deckel"
+    ],
+    "why": "der Deckel = الغطا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mich",
+     "Ich",
+     "auf",
+     "freue",
+     "Wochenende",
+     "das"
+    ],
+    "answer": "Ich freue mich auf das Wochenende",
+    "hint": "مستني الويكند بفرحة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mir",
+     "Ich",
+     "die",
+     "wasche",
+     "Hände"
+    ],
+    "answer": "Ich wasche mir die Hände",
+    "hint": "بغسل إيديا."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو بيهتم بالتصليح.",
+    "answers": [
+     "Er kümmert sich um die Reparatur",
+     "Er kümmert sich um die Reparatur."
+    ],
+    "why": "sich kümmern um + Akkusativ."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ich benutze dieses Werkzeug jeden Tag.",
+    "answers": [
+     "بستخدم العدة دي كل يوم.",
+     "بستخدم العدة دي كل يوم"
+    ],
+    "why": "benutzen = يستخدم، و dieses Werkzeug = العدة دي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Schraube = ?",
+    "options": [
+     "الغطا",
+     "المسمار اللولبي",
+     "السلك",
+     "المفتاح"
+    ],
+    "answer": 1,
+    "why": "die Schraube = المسمار اللولبي."
+   },
+   {
+    "type": "mcq",
+    "q": "Beeilt ___ bitte!",
+    "options": [
+     "euch",
+     "dich",
+     "sich",
+     "uns"
+    ],
+    "answer": 0,
+    "why": "مع ihr: beeilt euch."
+   },
+   {
+    "type": "order",
+    "words": [
+     "an",
+     "Ich",
+     "mich",
+     "nicht",
+     "erinnere",
+     "den",
+     "Namen"
+    ],
+    "answer": "Ich erinnere mich nicht an den Namen",
+    "hint": "مش فاكر الاسم."
+   },
+   {
+    "type": "mcq",
+    "q": "der Behälter = ?",
+    "options": [
+     "الصندوق",
+     "العلبة/الحاوية",
+     "الحزام",
+     "الجهاز"
+    ],
+    "answer": 1,
+    "why": "der Behälter = الحاوية/العلبة."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u16-l3",
+  "lang": "de",
+  "level": "B1",
+  "unit": 16,
+  "unit_title": "Probleme, Dinge und Vergleiche",
+  "order": 3,
+  "title": "Menschen und Dinge vergleichen: so ... wie",
+  "goal": "المقارنة بين الأشخاص والأشياء باستخدام صيغة التساوي 'so ... wie' وإتقان استخدام الصفات في درجات المقارنة المختلفة بالمستوى المتوسط.",
+  "explain_ar": "أهلاً بيك يا سيدي في درس جديد! النهاردة هنتكلم عن إزاي نقارن بين حاجتين أو شخصين لما يكونوا قد بعض بالظبط، يعني بنسبة تساوی مية في المية. بنستخدم التركيبة السحرية دي: 'so' وبعدها الصفة العادية خالص وبعدين 'wie'. مثلاً لو عايز تقول 'أحمد ذكي زي محمد'، هتقول: 'Ahmed ist so klug wie Mohamed'. ولو الشيء مش قد الثاني، بنحط 'nicht' في الأول، زي: 'Das Auto ist nicht so teuer wie das Haus'. خد بالك إن الصفة بتفضل في شكلها الأساسي من غير أي إضافات، مش زي المقارنة العادية (besser, größer). ركز في الأمثلة وحفظ الكلمات كويس عشان تطبق فوراً.",
+  "vocab": [
+   {
+    "w": "der Vergleich",
+    "ipa": "/fɛɐ̯ˈɡlaɪ̯ç/",
+    "ar": "مقارنة",
+    "pron": "دير فيرگلايش",
+    "pos": "Nomen",
+    "ex": "Der Vergleich zwischen den beiden Handys ist schwer.",
+    "ex_ar": "المقارنة بين الموبايلين صعبة.",
+    "rel": "vergleichen (يقارن)",
+    "use": "تستخدمها لما تحب تتكلم عن مقارنة بين حاجتين أو أكتر في الكلام اليومي."
+   },
+   {
+    "w": "die Eigenschaft",
+    "ipa": "/ˈaɪ̯ɡənschaft/",
+    "ar": "صفة / خصلة",
+    "pron": "دي أيگنشافت",
+    "pos": "Nomen",
+    "ex": "Geduld ist eine wichtige Eigenschaft.",
+    "ex_ar": "الصبر صفة مهمة.",
+    "rel": "das Merkmal (سمة)",
+    "use": "بتتقال لما تعبر عن صفة شخصية أو ميزة في شيء معين."
+   },
+   {
+    "w": "klug",
+    "ipa": "/kluːk/",
+    "ar": "ذكي",
+    "pron": "كلُوك",
+    "pos": "Adjektiv",
+    "ex": "Mein Bruder ist so klug wie ein Fuchs.",
+    "ex_ar": "أخويا ذكي زي الثعلب.",
+    "rel": "dumm (غبي)",
+    "use": "بتوصف بيها شخص بيفكر بعقل وذكاء في المواقف الصعبة."
+   },
+   {
+    "w": "fleißig",
+    "ipa": "/ˈflaɪ̯sɪç/",
+    "ar": "مجتهد / نشيط في الشغل",
+    "pron": "فلايسيج",
+    "pos": "Adjektiv",
+    "ex": "Sie arbeitet so fleißig wie ihre Kollegin.",
+    "ex_ar": "هي بتشتغل باجتهاد زي زميلتها.",
+    "rel": "faul (كسول)",
+    "use": "تستخدمها لمدح حد بيشتغل أو بيذاكر بجد."
+   },
+   {
+    "w": "teuer",
+    "ipa": "/ˈtɔʏɐ/",
+    "ar": "غالي الثمن",
+    "pron": "تويَر",
+    "pos": "Adjektiv",
+    "ex": "Das neue Smartphone ist so teuer wie das alte.",
+    "ex_ar": "الموبايل الجديد غالي زي القديم.",
+    "rel": "billig (رخيص)",
+    "use": "لو بتشتري حاجة ولقيت سعرها عالي، بتوصفها بالكلمة دي."
+   },
+   {
+    "w": "schnell",
+    "ipa": "/ʃnɛl/",
+    "ar": "سريع",
+    "pron": "شينيل",
+    "pos": "Adjektiv",
+    "ex": "Er läuft so schnell wie der Wind.",
+    "ex_ar": "هو بيجري سريع زي الريح.",
+    "rel": "langsam (بطيء)",
+    "use": "بتستخدمها لوصف حركة عربية أو شخص بيتحرك بسرعة."
+   },
+   {
+    "w": "groß",
+    "ipa": "/ɡroːs/",
+    "ar": "كبير / طويل",
+    "pron": "گْروس",
+    "pos": "Adjektiv",
+    "ex": "Mein Haus ist so groß wie deines.",
+    "ex_ar": "بيتي كبير زي بيتك.",
+    "rel": "klein (صغير)",
+    "use": "تنفع توصف بيها حجم مكان أو طول شخص."
+   },
+   {
+    "w": "alt",
+    "ipa": "/alt/",
+    "ar": "قديم / عجوز",
+    "pron": "ألت",
+    "pos": "Adjektiv",
+    "ex": "Das Auto ist so alt wie mein erstes Fahrrad.",
+    "ex_ar": "العربية قديمة زي أول عجلة ركبتها.",
+    "rel": "neu (جديد)",
+    "use": "بتتقال على الأشياء القديمة أو الأشخاص الكبار في السن."
+   },
+   {
+    "w": "schสวย",
+    "ipa": "/ˈʃøːn/",
+    "ar": "جميل",
+    "pron": "شُون",
+    "pos": "Adjektiv",
+    "ex": "Die Blume ist so schön wie eine Rose.",
+    "ex_ar": "الوردة جميلة زي الوردة الجورية.",
+    "rel": "hässlich (قبيح)",
+    "use": "لوصف المناظر الطبيعية، الأشخاص، أو الأشياء اللي شكلها حلو."
+   },
+   {
+    "w": "wichtig",
+    "ipa": "/ˈvɪçtɪç/",
+    "ar": "مهم",
+    "pron": "فيشتيج",
+    "pos": "Adjektiv",
+    "ex": "Diese Aufgabe ist so wichtig wie die andere.",
+    "ex_ar": "المهمة دي مهمة زي التانية.",
+    "rel": "unwichtig (غير مهم)",
+    "use": "عشان تبين إن حاجة ليها قيمة وأولوية كبيرة."
+   },
+   {
+    "w": "genauso",
+    "ipa": "/ɡənaʊ̯ˈzoː/",
+    "ar": "بالتمام والكمال / هكذا تماماً",
+    "pron": "گِناوزُو",
+    "pos": "Adverb",
+    "ex": "Er ist genauso alt wie ich.",
+    "ex_ar": "هو قدّي في السن بالظبط.",
+    "rel": "genau (بالضبط)",
+    "use": "بتعزز بيها التساوي، وغالباً بتيجي بدل so لوحدها."
+   },
+   {
+    "w": "als",
+    "ipa": "/als/",
+    "ar": "من (للمقارنة)",
+    "pron": "ألز",
+    "pos": "Präposition",
+    "ex": "Er ist größer als sein Bruder.",
+    "ex_ar": "هو أطول من أخوه.",
+    "rel": "wie (مثل)",
+    "use": "فخار، خد بالك: 'als' للمقارنة غير المتساوية (أكبر من)، لكن 'wie' للتساوي."
+   },
+   {
+    "w": "unterscheiden",
+    "ipa": "/ʊntɐˈʃaɪ̯dn̩/",
+    "ar": "يُميِّز / يختلف",
+    "pron": "اونترشايدن",
+    "pos": "Verb",
+    "ex": "Die beiden Brüder unterscheiden sich kaum.",
+    "ex_ar": "الأخوين تقريباً مش مختلفين عن بعض خالص.",
+    "rel": "der Unterschied (فرق)",
+    "use": "بتستخدمها لما تحب توضح الاختلافات بين شخصين أو شيئين."
+   },
+   {
+    "w": "die Eigenschaft",
+    "ipa": "/ˈaɪ̯ɡənschaft/",
+    "ar": "ميزة",
+    "pron": "دي أيگنشافت",
+    "pos": "Nomen",
+    "ex": "Das ist eine positive Eigenschaft von ihm.",
+    "ex_ar": "دي ميزة إيجابية فيه.",
+    "rel": "der Vorteil (ميزة)",
+    "use": "تستخدم عند التحدث عن خصائص طباع الأفراد."
+   },
+   {
+    "w": "bekannt",
+    "ipa": "/bəˈkant/",
+    "ar": "مشهور / معروف",
+    "pron": "بِكانت",
+    "pos": "Adjektiv",
+    "ex": "Der Sänger ist so bekannt wie ein Popstar.",
+    "ex_ar": "المغني مشهور زي نجوم البوب.",
+    "rel": "unbekannt (مجهول)",
+    "use": "بتوصف بيها مكان أو شخص الناس كلها عارفاه."
+   },
+   {
+    "w": "gefährlich",
+    "ipa": "/ɡəˈfɛːɐ̯lɪç/",
+    "ar": "خطير",
+    "pron": "گِفِيرليش",
+    "pos": "Adjektiv",
+    "ex": "Der Sport ist nicht so gefährlich wie Boxen.",
+    "ex_ar": "الرياضة دي مش خطيرة زي الملاكمة.",
+    "rel": "sicher (آمن)",
+    "use": "لما تحذر حد من حاجة ممكن تسبب أذى."
+   },
+   {
+    "w": "gesوند",
+    "ipa": "/ɡəˈzʊnt/",
+    "ar": "صحي / سليم",
+    "pron": "گِزُونت",
+    "pos": "Adjektiv",
+    "ex": "Äpfel sind so gesund wie Orangen.",
+    "ex_ar": "التفاح صحي زي البرتقال.",
+    "rel": "krank (مريض)",
+    "use": "بتتقال على الأكل المفيد أو جسم الإنسان السليم."
+   },
+   {
+    "w": "interessant",
+    "ipa": "/ɪntəʁɛˈsant/",
+    "ar": "مهم / ممتع",
+    "pron": "إنتريسانت",
+    "pos": "Adjektiv",
+    "ex": "Das Buch ist so interessant wie der Film.",
+    "ex_ar": "الكتاب ممتع زي الفيلم.",
+    "rel": "langweilig (ممل)",
+    "use": "لوصف حاجة بتشد انتباهك وبتستمتع بيها."
+   }
+  ],
+  "grammar": {
+   "title": "Gleichheit ausdrücken: so ... wie",
+   "ar": "عشان نقارن بين حاجة والتانية ونقول إنهم قد بعض في صفة معينة، بنستخدم صيغة التساوي: so + الصفة في شكلها الأساسي + wie. الصفة مش بتتغير خالص مهما كان الفاعل مفرد أو جمع، مذكر أو مؤنث. ولو الشيئين مش قد بعض، بنحط 'nicht' في الأول قبل so. ولو عايز تؤكد التساوي أكتر، ممكن تستخدم 'genauso ... wie'. ركز إننا بنستخدم 'wie' مع التساوي، لكن بنستخدم 'als' مع المقارنة العادية (أكبر من / أصغر من).",
+   "examples": [
+    [
+     "Mein Auto ist so schnell wie dein Auto.",
+     "عربيتي سريعة زي عربيتك."
+    ],
+    [
+     "Anna ist so groß wie ihre Schwester.",
+     "آنا طويلة زي أختها."
+    ],
+    [
+     "Dieses Buch ist nicht so teuer wie jenes.",
+     "الكتاب ده مش غالي زي دهك."
+    ],
+    [
+     "Er arbeitet genauso fleißig wie sein Kollege.",
+     "هو بيشتغل باجتهاد قد زميله بالضبط."
+    ],
+    [
+     "Die Übung ist so einfach wie die letzte.",
+     "التمرين ده سهل زي الأخير."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Er ist so größer als ich.",
+     "Er ist so groß wie ich.",
+     "غلط تستخدم مقارنة (größer) مع so، الصيغة بتاخد الصفة الأصلية (groß)."
+    ],
+    [
+     "Sie ist so klug wie mich.",
+     "Sie ist so klug wie ich.",
+     "في المقارنة بـ wie، الضمير بياخد نفس حالة الفاعل (Nominativ)، يعني 'ich' مش 'mich'."
+    ],
+    [
+     "Das Haus ist nicht so teuer als das Auto.",
+     "Das Haus ist nicht so teuer wie das Auto.",
+     "مع التساوي ونفيها بنستخدم 'wie' مش 'als'."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Sag mal, welches Smartphone möchtei du kaufen? Das neue Modell ist toll.",
+    "ar": "قولي، ناوي تشتري أنهي موبايل؟ الموديل الجديد تحفة."
+   },
+   {
+    "spk": "B",
+    "text": "Ja, aber es ist so teuer wie ein Kleinwagen!",
+    "ar": "أيوه، بس ده غالي زي عربية صغيرة!"
+   },
+   {
+    "spk": "A",
+    "text": "Das stimmt. Aber ist die Kamera wirklich so gut wie beim alten Modell?",
+    "ar": "معاك حق. بس هل الكاميرا بجد كويسة زي الموديل القديم؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nein, sie ist sogar noch besser. Aber mein altes Handy ist nicht so langsam wie dieses hier.",
+    "ar": "لا، دي أحسن بكتير كمان. بس موبايلي القديم مش بطيء زي ده."
+   },
+   {
+    "spk": "A",
+    "text": "Wirklich? Ich dachte, alle neuen Handys sind gleich schnell.",
+    "ar": "بجد؟ كنت فاكر إن كل الموبايلات الجديدة بنفس السرعة."
+   },
+   {
+    "spk": "B",
+    "text": "Keineswegs! Mein Bruder sagt, sein Gerät ist genauso schnell wie ein Computer.",
+    "ar": "مش للدرجادي! أخويا بيقول إن جهازه سريع زي الكمبيوتر بالظبط."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Wählen Sie die richtige Form: Maria ist ___ klug wie ihre Schwester.",
+    "options": [
+     "als",
+     "so",
+     "wie",
+     "mehr"
+    ],
+    "answer": 1,
+    "why": "عشان نعمل مقارنة تساوي، بنستخدم القاعدة 'so ... wie'، فهنا ناقص كلمة 'so'."
+   },
+   {
+    "type": "tf",
+    "q": "In der Struktur 'so ... wie' verändert sich die Adjektivform je nach Subjekt (z.B. -er, -e).",
+    "answer": false,
+    "why": "غلط، الصفة بتفضل في شكلها الأساسي تماماً من غير أي إضافات مقارنة."
+   },
+   {
+    "type": "fill",
+    "q": "Mein Kaffee ist heiß ___ der Tee.",
+    "answers": [
+     "wie"
+    ],
+    "why": "بنستخدم 'wie' بعد الصفة في جمل التساوي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "so",
+     "alt",
+     "wie",
+     "Mein",
+     "Freund",
+     "ich"
+    ],
+    "answer": "Mein Freund ist so alt wie ich",
+    "hint": "رتب الجملة لتكون مقارنة عمر صحيحة."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هذا الكتاب مفيد مثل ذاك الكتاب.",
+    "answers": [
+     "Dieses Buch ist so nützlich wie jenes.",
+     "Dieses Buch ist so interessant wie jenes."
+    ],
+    "why": "الترجمة الصحيحة تستخدم 'so ... wie' مع صفة nützlich أو interessant."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist grammatikalisch korrekt?",
+    "options": [
+     "Er läuft wie so schnell ich.",
+     "Er läuft so schneller wie ich.",
+     "Er läuft so schnell wie ich.",
+     "Er läuft so schnell als ich."
+    ],
+    "answer": 2,
+    "why": "التصميم الصحيح للتساوي هو 'so schnell wie ich'."
+   },
+   {
+    "type": "tf",
+    "q": "Man kann 'genauso' benutzen, um die Gleichheit noch mehr zu betonen.",
+    "answer": true,
+    "why": "صح، 'genauso' بتؤكد التساوي التام بنسبة 100%."
+   },
+   {
+    "type": "fill",
+    "q": "Das Wetter heute ist nicht ___ schön wie gestern.",
+    "answers": [
+     "so",
+     "genauso"
+    ],
+    "why": "في حالة النفي بنستخدم 'nicht so ... wie'."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "nicht",
+     "so",
+     "teuer",
+     "Das",
+     "Auto",
+     "wie",
+     "deines"
+    ],
+    "answer": "Das Auto ist nicht so teuer wie deines",
+    "hint": "رتب جملة نفي التساوي للثمن."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Sie arbeitet genauso fleißig wie ihre Kollegin.",
+    "answers": [
+     "هي تعمل باجتهاد مثل زميلتها.",
+     "هي بتشتغل باجتهاد زي زميلتها."
+    ],
+    "why": "ترجمة جملة التساوي المؤكدة بـ genauso."
+   },
+   {
+    "type": "mcq",
+    "q": "Was passt hier? 'Er ist größer ___ sein Bruder.'",
+    "options": [
+     "wie",
+     "als",
+     "so",
+     "denn"
+    ],
+    "answer": 1,
+    "why": "عشان دي مقارنة غير متساوية فيها صفة تفضيل (größer)، بنستخدم 'als' مش 'wie'."
+   },
+   {
+    "type": "tf",
+    "q": "Nach 'wie' in einer Vergleichssatzstruktur steht das Pronomen im Akkusativ.",
+    "answer": false,
+    "why": "غلط، الضمير بياخد حالة الفاعل Nominativ (زي: wie ich مش wie mich) لأن المقارنة بتكون للفاعل."
+   },
+   {
+    "type": "fill",
+    "q": "Er spricht Deutsch ___ gut wie ein Muttersprachler.",
+    "answers": [
+     "so"
+    ],
+    "why": "بنكمل تركيبة التساوي بكلمة 'so'."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Wählen Sie die richtige Option: 'Dieses Zimmer ist nicht ___ groß wie jenes.'",
+    "options": [
+     "als",
+     "wie",
+     "so",
+     "mehr"
+    ],
+    "answer": 2,
+    "why": "في حالة النفي مع التساوي، بنستخدم 'nicht so'."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "so",
+     "wichtig",
+     "wie",
+     "Die",
+     "Arbeit",
+     "die",
+     "Freizeit"
+    ],
+    "answer": "Die Arbeit ist so wichtig wie die Freizeit",
+    "hint": "رتب جملة عن أهمية العمل والوقت الحر."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz zeigt eine korrekte Verwendung von 'als'?",
+    "options": [
+     "Er ist so klug wie als sein Bruder.",
+     "Er ist klug als sein Bruder.",
+     "Er ist so klug als sein Bruder.",
+     "Er ist kluger als sein Bruder."
+    ],
+    "answer": 3,
+    "why": "'als' تيجي مع صفة المقارنة (klüger) وليس مع صيغة التساوي 'so'."
+   },
+   {
+    "type": "order",
+    "words": [
+     "genauso",
+     "gut",
+     "schmeckt",
+     "wie",
+     "Das",
+     "Essen",
+     "letzte",
+     "Woche",
+     "das",
+     "von"
+    ],
+    "answer": "Das Essen schmeckt genauso gut wie das von letzte Woche",
+    "hint": "رتب جملة مقارنة طعم الأكل."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-first-pass-only",
+   "changes": [
+    "reviewer failed: vocab<18 (17)"
+   ],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u16-test",
+  "lang": "de",
+  "level": "B1",
+  "unit": 16,
+  "unit_title": "Probleme, Dinge und Vergleiche",
+  "order": 4,
+  "title": "Wiederholungstest Unit 16: Fehler und Reue: Konjunktiv II der Vergangenheit · Gegenstände und Werkzeuge: Reflexivpronomen · Menschen und Dinge vergleichen: so ... wie",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 16 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 16. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Fehler und Reue: Konjunktiv II der Vergangenheit / Gegenstände und Werkzeuge: Reflexivpronomen / Menschen und Dinge vergleichen: so ... wie). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "verpassen",
+    "ipa": "/fɛɐ̯ˈpasn̩/",
+    "ar": "يفوّت",
+    "pron": "فيرپاسن",
+    "pos": "Verb",
+    "ex": "Ich habe den Zug verpasst.",
+    "ex_ar": "فوّتت القطر.",
+    "rel": "versäumen (يفوّت) · verpassen (يلبّس حد حاجة)",
+    "use": "يفوّت ميعاد أو فرصة. وكمان معناها يلبّس حد حاجة: Er hat mir einen neuen Haarschnitt verpasst."
+   },
+   {
+    "w": "verlieren",
+    "ipa": "/fɛɐ̯ˈliːʁən/",
+    "ar": "يخسر / يضيّع",
+    "pron": "فيرليرن",
+    "pos": "Verb",
+    "ex": "Ich habe meinen Schlüssel verloren.",
+    "ex_ar": "ضيّعت المفتاح بتاعي.",
+    "rel": "der Verlust (الخسارة) · finden (يلاقي)",
+    "use": "غير منتظم: verlor، hat verloren. بتستخدم للخسارة والضياع."
+   },
+   {
+    "w": "das Kabel",
+    "ipa": "/das ˈkaːbl̩/",
+    "ar": "السلك",
+    "pron": "داس كابل",
+    "pos": "Nomen",
+    "ex": "Das Kabel ist zu kurz.",
+    "ex_ar": "السلك قصير أوي.",
+    "rel": "verbinden (يوصل) · der Stecker (الفيشة)",
+    "use": "الجمع die Kabel. der Stecker = الفيشة اللي بتتحط في الكهرباء."
+   },
+   {
+    "w": "der Riemen",
+    "ipa": "/deːɐ̯ ˈʁiːmən/",
+    "ar": "الحزام / السير",
+    "pron": "دير ريمن",
+    "pos": "Nomen",
+    "ex": "Der Riemen der Tasche ist gerissen.",
+    "ex_ar": "حزام الشنطة اتقطع.",
+    "rel": "der Gürtel (الحزام بتاع البنطلون) · der Gurt (حزام الأمان)",
+    "use": "الجمع die Riemen. حزام جلد أو سير ماكينة."
+   },
+   {
+    "w": "die Kiste",
+    "ipa": "/diː ˈkɪstə/",
+    "ar": "الصندوق",
+    "pron": "دي كيسته",
+    "pos": "Nomen",
+    "ex": "Die Kiste steht im Keller.",
+    "ex_ar": "الصندوق في البدروم.",
+    "rel": "der Karton (الكرتونة) · der Kasten (الصندوق المربع)",
+    "use": "الجمع die Kisten. صندوق خشب أو بلاستيك."
+   },
+   {
+    "w": "kaum zu glauben",
+    "ipa": "/kaʊ̯m t͡suː ˈɡlaʊ̯bn̩/",
+    "ar": "صعب يتصدق",
+    "pron": "كاوم تسو جلاوبن",
+    "pos": "Phrase",
+    "ex": "Kaum zu glauben, dass er das vergessen hat.",
+    "ex_ar": "صعب يتصدق إنه نسي ده.",
+    "rel": "unglaublich (لا يُصدق) · glauben (يصدّق)",
+    "use": "تعبير للتعبير عن الاستغراب."
+   },
+   {
+    "w": "sich erinnern an",
+    "ipa": "/zɪç ɛɐ̯ˈʔɪnɐn an/",
+    "ar": "يفتكر",
+    "pron": "زيش إرينرن آن",
+    "pos": "Verb",
+    "ex": "Ich erinnere mich nicht an den Namen.",
+    "ex_ar": "مش فاكر الاسم.",
+    "rel": "vergessen (ينسى) · die Erinnerung (الذكرى)",
+    "use": "sich erinnern an + Akkusativ. خد بالك: erinnern لوحدها معناها يفكّر حد تاني."
+   },
+   {
+    "w": "reparieren",
+    "ipa": "/ʁepaˈʁiːʁən/",
+    "ar": "يصلّح",
+    "pron": "ريباريِرن",
+    "pos": "Verb",
+    "ex": "Kannst du das Gerät reparieren?",
+    "ex_ar": "تقدر تصلّح الجهاز؟",
+    "rel": "die Reparatur (التصليح) · kaputt machen (يخرب)",
+    "use": "غير منفصل: reparierte، hat repariert. المفعول هو الحاجة اللي بتتصلح."
+   }
+  ],
+  "grammar": {
+   "title": "Konjunktiv II der Vergangenheit: hätte/wäre + Partizip II",
+   "ar": "عشان نتكلم عن حاجة كان ممكن تحصل في الماضي ومحصلتش، أو نعبّر عن الندم، بنستخدم hätte أو wäre + Partizip II: Ich hätte mehr lernen sollen (كان المفروض أذاكر أكتر)، Wir wären früher gekommen (كنا جينا بدري). مع الأفعال الشرطية (müssen, sollen, können, dürfen, wollen) بنستخدم المصدر في آخر الجملة، مش Partizip II: hätte ... müssen، hätte ... sollen. ولو الجملة شرطية بـ wenn، الفعل الشرطي بيروح آخر الجملة الأولى: Wenn ich das gewusst hätte, wäre ich gekommen. وممكن نحذف wenn ونبدأ بـ Hätte ich das gewusst, ...",
+   "examples": [
+    [
+     "Ich hätte mehr lernen sollen.",
+     "كان المفروض أذاكر أكتر."
+    ],
+    [
+     "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+     "لو كنت عرفت ده، كنت جيت بدري."
+    ],
+    [
+     "Du hättest mich anrufen können.",
+     "كان ممكن تتصل بيّا."
+    ],
+    [
+     "Er hätte den Fehler nicht gemacht.",
+     "هو ماكانش هيعمل الغلط ده."
+    ],
+    [
+     "Wir wären lieber zu Hause geblieben.",
+     "كنا فضّلنا نقعد في البيت."
+    ],
+    [
+     "Es tut mir leid, ich habe den Termin verpasst.",
+     "أنا آسف، فوّتت الميعاد."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich hätte mehr lernen gemusst.",
+     "Ich hätte mehr lernen müssen.",
+     "مع الأفعال الشرطية بنستخدم المصدر: hätte ... müssen."
+    ],
+    [
+     "Wenn ich das wusste, wäre ich gekommen.",
+     "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "الشرط غير الحقيقي في الماضي: hätte + Partizip II."
+    ],
+    [
+     "Ich habe die Fehler bereut gehabt.",
+     "Ich habe die Fehler bereut.",
+     "الماضي التام من bereuen هو habe bereut، مش bereut gehabt."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Du siehst müde aus. Was ist los?",
+    "ar": "شكلك تعبان. فيه إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich habe den Termin beim Arzt verpasst.",
+    "ar": "فوّتت ميعاد الدكتور."
+   },
+   {
+    "spk": "A",
+    "text": "Oh, schade. Du hättest mich anrufen können, ich hätte dich erinnert.",
+    "ar": "آه، يا خسارة. كان ممكن تتصل بيّا، كنت هفكّرك."
+   },
+   {
+    "spk": "B",
+    "text": "Ich weiß. Wenn ich früher aufgestanden wäre, hätte ich es geschafft.",
+    "ar": "عارف. لو كنت قمت بدري، كنت لحقت."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du einen neuen Termin gemacht?",
+    "ar": "عملت ميعاد جديد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, und diesmal schreibe ich alles auf. Ich bereue den Fehler wirklich.",
+    "ar": "أيوه، والمرة دي هكتب كل حاجة. أنا نادم على الغلط فعلًا."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"verpassen\" auf Arabisch?",
+    "options": [
+     "الميعاد",
+     "يفوّت",
+     "أنا آسف",
+     "يهتم بـ"
+    ],
+    "answer": 1,
+    "why": "verpassen = يفوّت"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"verlieren\" auf Arabisch?",
+    "options": [
+     "يسامح",
+     "غالي الثمن",
+     "مجتهد / نشيط في الشغل",
+     "يخسر / يضيّع"
+    ],
+    "answer": 3,
+    "why": "verlieren = يخسر / يضيّع"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Kabel\" auf Arabisch?",
+    "options": [
+     "السلك",
+     "ينسى",
+     "مهم",
+     "كبير / طويل"
+    ],
+    "answer": 0,
+    "why": "das Kabel = السلك"
+   },
+   {
+    "type": "fill",
+    "q": "___ der Tasche ist gerissen.",
+    "answers": [
+     "Der Riemen"
+    ],
+    "why": "الكلمة المناسبة هنا: der Riemen (الحزام / السير)"
+   },
+   {
+    "type": "fill",
+    "q": "___ steht im Keller.",
+    "answers": [
+     "Die Kiste"
+    ],
+    "why": "الكلمة المناسبة هنا: die Kiste (الصندوق)"
+   },
+   {
+    "type": "fill",
+    "q": "___, dass er das vergessen hat.",
+    "answers": [
+     "Kaum zu glauben"
+    ],
+    "why": "الكلمة المناسبة هنا: kaum zu glauben (صعب يتصدق)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "an",
+     "erinnere",
+     "den",
+     "Ich",
+     "mich",
+     "Namen",
+     "nicht"
+    ],
+    "answer": "Ich erinnere mich nicht an den Namen",
+    "hint": "يفتكر"
+   },
+   {
+    "type": "order",
+    "words": [
+     "das",
+     "du",
+     "reparieren",
+     "Gerät",
+     "Kannst"
+    ],
+    "answer": "Kannst du das Gerät reparieren",
+    "hint": "يصلّح"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "فوّتت القطر.",
+    "answers": [
+     "Ich habe den Zug verpasst."
+    ],
+    "why": "فوّتت القطر. = Ich habe den Zug verpasst."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ضيّعت المفتاح بتاعي.",
+    "answers": [
+     "Ich habe meinen Schlüssel verloren."
+    ],
+    "why": "ضيّعت المفتاح بتاعي. = Ich habe meinen Schlüssel verloren."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das Kabel ist zu kurz.",
+    "answers": [
+     "السلك قصير أوي."
+    ],
+    "why": "Das Kabel ist zu kurz. = السلك قصير أوي."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Riemen der Tasche ist gerissen.",
+    "answers": [
+     "حزام الشنطة اتقطع."
+    ],
+    "why": "Der Riemen der Tasche ist gerissen. = حزام الشنطة اتقطع."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Kiste\"?",
+    "options": [
+     "البطارية (الصغيرة)",
+     "يفرح بحاجة جاية",
+     "الصندوق",
+     "المفتاح"
+    ],
+    "answer": 2,
+    "why": "die Kiste = الصندوق"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"kaum zu glauben\"?",
+    "options": [
+     "يستعجل",
+     "من (للمقارنة)",
+     "صعب يتصدق",
+     "المسمار اللولبي"
+    ],
+    "answer": 2,
+    "why": "kaum zu glauben = صعب يتصدق"
+   },
+   {
+    "type": "order",
+    "words": [
+     "den",
+     "Namen",
+     "an",
+     "mich",
+     "nicht",
+     "Ich",
+     "erinnere"
+    ],
+    "answer": "Ich erinnere mich nicht an den Namen",
+    "hint": "يفتكر"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Gerät",
+     "du",
+     "das",
+     "Kannst",
+     "reparieren"
+    ],
+    "answer": "Kannst du das Gerät reparieren",
+    "hint": "يصلّح"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
