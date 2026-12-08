@@ -11135,5 +11135,1850 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u7-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 7,
+  "unit_title": "Geld und Wirtschaft",
+  "order": 1,
+  "title": "Preise, Kredite und Budgets: Modalverben im Perfekt",
+  "goal": "Über Geld und Kredite sprechen und Modalverben in der Vergangenheit korrekt bilden.",
+  "explain_ar": "الدرس ده عن الفلوس والقروض، وكمان قاعدة المودال في الماضي. الشكل: haben + ... + Infinitiv + Modalverb في الآخر: Ich habe nicht kommen können. / Er hat den Kredit abbezahlen müssen. / Wir haben das nicht machen dürfen. وخد بالك: مفيش ge- في الـ Partizip مع المودال في التركيب ده، والفعل الأساسي بيبقى مصدر قبل المودال مباشرة. وكلمات: der Kredit (القرض)، die Zinsen (الفوائد)، die Rate (القسط)، tilgen (يسدد)، die Schulden (الديون)، das Einkommen (الدخل)، die Mahnung (إنذار الدفع)، die Kaution (التأمين)، sich leisten (يقدر يتحمل التكلفة).",
+  "vocab": [
+   {
+    "w": "der Preis",
+    "ipa": "/deːɐ̯ pʁaɪ̯s/",
+    "ar": "السعر",
+    "pron": "دير پرايس",
+    "pos": "Nomen",
+    "ex": "Die Preise sind in diesem Jahr stark gestiegen.",
+    "ex_ar": "الأسعار زادت كتير السنة دي.",
+    "rel": "kosten · günstig",
+    "use": "الجمع: die Preise. zu einem guten Preis = بسعر كويس."
+   },
+   {
+    "w": "der Kredit",
+    "ipa": "/deːɐ̯ kʁeˈdiːt/",
+    "ar": "القرض",
+    "pron": "دير كريديت",
+    "pos": "Nomen",
+    "ex": "Sie hat einen Kredit für die Wohnung aufgenommen.",
+    "ex_ar": "هي خدت قرض للشقة.",
+    "rel": "das Darlehen",
+    "use": "الجمع: die Kredite. einen Kredit aufnehmen = ياخد قرض."
+   },
+   {
+    "w": "das Darlehen",
+    "ipa": "/das ˈdaːɐ̯leːən/",
+    "ar": "القرض (رسمي)",
+    "pron": "داس دارليِن",
+    "pos": "Nomen",
+    "ex": "Das Darlehen läuft über zehn Jahre.",
+    "ex_ar": "القرض على عشر سنين.",
+    "rel": "der Kredit",
+    "use": "الجمع: die Darlehen. مصطلح بنكي رسمي."
+   },
+   {
+    "w": "die Zinsen",
+    "ipa": "/diː ˈtsɪnzn̩/",
+    "ar": "الفوائد",
+    "pron": "دي تسينزن",
+    "pos": "Nomen",
+    "ex": "Die Zinsen für den Kredit sind hoch.",
+    "ex_ar": "فوائد القرض عالية.",
+    "rel": "zinsenlos",
+    "use": "دايمًا جمع في هذا المعنى. der Zins = معدل الفائدة."
+   },
+   {
+    "w": "die Rate",
+    "ipa": "/diː ˈʁaːtə/",
+    "ar": "القسط",
+    "pron": "دي راتِه",
+    "pos": "Nomen",
+    "ex": "Die monatliche Rate beträgt dreihundert Euro.",
+    "ex_ar": "القسط الشهري تلاتمية يورو.",
+    "rel": "die Ratenzahlung",
+    "use": "الجمع: die Raten. in Raten zahlen = يدفع بالتقسيط."
+   },
+   {
+    "w": "tilgen",
+    "ipa": "/ˈtɪlɡn̩/",
+    "ar": "يسدد (القرض)",
+    "pron": "تيلجن",
+    "pos": "Verb",
+    "ex": "Er konnte den Kredit schneller tilgen.",
+    "ex_ar": "هو قدر يسدد القرض أسرع.",
+    "rel": "zurückzahlen",
+    "use": "رسمية. Partizip: getilgt."
+   },
+   {
+    "w": "die Schulden",
+    "ipa": "/diː ˈʃʊldn̩/",
+    "ar": "الديون",
+    "pron": "دي شولدن",
+    "pos": "Nomen",
+    "ex": "Er hat wegen des Kredits hohe Schulden.",
+    "ex_ar": "عنده ديون كبيرة بسبب القرض.",
+    "rel": "schulden",
+    "use": "دايمًا جمع. Schulden machen = يستدين."
+   },
+   {
+    "w": "das Einkommen",
+    "ipa": "/das ˈaɪ̯nkɔmən/",
+    "ar": "الدخل",
+    "pron": "داس أينكومِن",
+    "pos": "Nomen",
+    "ex": "Das Einkommen reicht kaum für die Miete.",
+    "ex_ar": "الدخل بالعافية يكفي الإيجار.",
+    "rel": "verdienen",
+    "use": "الجمع: die Einkommen. غالبًا بدون جمع."
+   },
+   {
+    "w": "die Ersparnisse",
+    "ipa": "/diː ɛɐ̯ˈʃpaːɐ̯nɪsə/",
+    "ar": "المدخرات",
+    "pron": "دي إيرشپارنيسِه",
+    "pos": "Nomen",
+    "ex": "Sie hat ihre Ersparnisse für das Studium verwendet.",
+    "ex_ar": "هي استخدمت مدخراتها للدراسة.",
+    "rel": "sparen",
+    "use": "غالبًا جمع. der Singular die Ersparnis نادر."
+   },
+   {
+    "w": "die Rechnung",
+    "ipa": "/diː ˈʁɛçnʊŋ/",
+    "ar": "الفاتورة",
+    "pron": "دي ريشنونج",
+    "pos": "Nomen",
+    "ex": "Die Rechnung muss bis Freitag bezahlt werden.",
+    "ex_ar": "الفاتورة لازم تتدفع قبل الجمعة.",
+    "rel": "berechnen",
+    "use": "الجمع: die Rechnungen. eine Rechnung begleichen = يسدد فاتورة."
+   },
+   {
+    "w": "die Mahnung",
+    "ipa": "/diː ˈmaːnʊŋ/",
+    "ar": "إنذار الدفع",
+    "pron": "دي ماهنونج",
+    "pos": "Nomen",
+    "ex": "Nach zwei Wochen kam die erste Mahnung.",
+    "ex_ar": "بعد أسبوعين جه أول إنذار دفع.",
+    "rel": "mahnen",
+    "use": "الجمع: die Mahnungen. بتيجي بعد ما الفاتورة تتأخر."
+   },
+   {
+    "w": "die Kaution",
+    "ipa": "/diː kaʊ̯ˈtsi̯oːn/",
+    "ar": "التأمين / الضمان",
+    "pron": "دي كاوتسيون",
+    "pos": "Nomen",
+    "ex": "Die Kaution beträgt drei Monatsmieten.",
+    "ex_ar": "التأمين بيساوي تلات شهور إيجار.",
+    "rel": "die Sicherheit",
+    "use": "الجمع: die Kautionen. شائعة في الإيجار."
+   },
+   {
+    "w": "der Rabatt",
+    "ipa": "/deːɐ̯ ʁaˈbat/",
+    "ar": "الخصم",
+    "pron": "دير رابات",
+    "pos": "Nomen",
+    "ex": "Auf den Preis gibt es zehn Prozent Rabatt.",
+    "ex_ar": "على السعر فيه عشرة في المية خصم.",
+    "rel": "der Nachlass",
+    "use": "الجمع: die Rabatte. Rabatt geben = يدي خصم."
+   },
+   {
+    "w": "der Betrag",
+    "ipa": "/deːɐ̯ bəˈtʁaːk/",
+    "ar": "المبلغ",
+    "pron": "دير بِتراك",
+    "pos": "Nomen",
+    "ex": "Der Betrag wurde gestern überwiesen.",
+    "ex_ar": "المبلغ اتحول إمبارح.",
+    "rel": "die Summe",
+    "use": "الجمع: die Beträge."
+   },
+   {
+    "w": "überweisen",
+    "ipa": "/yːbɐˈvaɪ̯zn̩/",
+    "ar": "يحوّل (ماليًا)",
+    "pron": "أوبِرڤايزن",
+    "pos": "Verb",
+    "ex": "Ich habe den Betrag nicht überweisen können.",
+    "ex_ar": "معرفتش أحوّل المبلغ.",
+    "rel": "die Überweisung",
+    "use": "غير منفصل. Partizip: überwiesen."
+   },
+   {
+    "w": "die Gebühr",
+    "ipa": "/diː ɡəˈbyːɐ̯/",
+    "ar": "الرسوم",
+    "pron": "دي جِبير",
+    "pos": "Nomen",
+    "ex": "Für die Überweisung fällt eine Gebühr an.",
+    "ex_ar": "على التحويل فيه رسوم.",
+    "rel": "die Kosten",
+    "use": "الجمع: die Gebühren. eine Gebühr erheben = يفرض رسوم."
+   },
+   {
+    "w": "günstig",
+    "ipa": "/ˈɡʏnstɪç/",
+    "ar": "رخيص / مناسب",
+    "pron": "جونستيش",
+    "pos": "Adjektiv",
+    "ex": "Der Kredit ist günstiger als erwartet.",
+    "ex_ar": "القرض أرخص من المتوقع.",
+    "rel": "billig",
+    "use": "أكثر لباقة من billig، وبتعني كمان «مناسب/مفيد»."
+   },
+   {
+    "w": "die Laufzeit",
+    "ipa": "/diː ˈlaʊ̯ftsaɪ̯t/",
+    "ar": "مدة السريان",
+    "pron": "دي لاوفتسايت",
+    "pos": "Nomen",
+    "ex": "Die Laufzeit des Vertrags beträgt zwei Jahre.",
+    "ex_ar": "مدة العقد سنتين.",
+    "rel": "laufen",
+    "use": "الجمع: die Laufzeiten. شائعة في العقود والقروض."
+   },
+   {
+    "w": "die Ratenzahlung",
+    "ipa": "/diː ˈʁaːtn̩tsaːlʊŋ/",
+    "ar": "الدفع بالتقسيط",
+    "pron": "دي راتِنتسالونج",
+    "pos": "Nomen",
+    "ex": "Ist eine Ratenzahlung möglich?",
+    "ex_ar": "الدفع بالتقسيط ممكن؟",
+    "rel": "die Rate",
+    "use": "غالبًا بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "sich leisten",
+    "ipa": "/zɪç ˈlaɪ̯stn̩/",
+    "ar": "يقدر يتحمل تكلفة",
+    "pron": "زيش لايستن",
+    "pos": "Verb",
+    "ex": "Wir haben uns die Wohnung nicht leisten können.",
+    "ex_ar": "معرفناش نتحمل تكلفة الشقة.",
+    "rel": "bezahlen können",
+    "use": "sich (Dativ) etwas leisten."
+   }
+  ],
+  "grammar": {
+   "title": "Modalverben im Perfekt",
+   "ar": "(1) المودال في الماضي بياخد شكل خاص: haben + ... + Infinitiv + Modalverb في آخر الجملة. Ich habe nicht kommen können (مش gekonnt). / Er hat den Kredit abbezahlen müssen. / Wir haben das nicht machen dürfen. (2) مفيش ge- في Partizip المودال في التركيب ده، والفعل الأساسي بيفضل مصدر. (3) لو المودال لوحده (من غير فعل تاني) بنستخدم الشكل العادي: Ich habe das nicht gekonnt / gemusst / gewollt. (4) في الجملة التابعة: ..., weil ich nicht kommen konnte (بترجع للماضي البسيط بدل التركيب التقيل). (5) الترتيب في الجملة الرئيسية: haben في المركز التاني، والفعلين في الآخر — الفعل الأساسي الأول وبعده المودال.",
+   "examples": [
+    [
+     "Ich habe den Betrag nicht überweisen können.",
+     "معرفتش أحوّل المبلغ."
+    ],
+    [
+     "Er hat den Kredit schneller abbezahlen müssen.",
+     "هو اضطر يسدد القرض أسرع."
+    ],
+    [
+     "Wir haben uns die Wohnung nicht leisten können.",
+     "معرفناش نتحمل تكلفة الشقة."
+    ],
+    [
+     "Sie hat das Geld nicht abheben dürfen.",
+     "هي مسموحلهاش تسحب الفلوس."
+    ],
+    [
+     "Ich habe das nicht gekonnt.",
+     "أنا معرفتش أعمل ده (المودال لوحده)."
+    ],
+    [
+     "Die Rechnung muss bis Freitag bezahlt werden.",
+     "الفاتورة لازم تتدفع قبل الجمعة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Konntest du die Rate diesen Monat zahlen?",
+    "ar": "قدرت تدفع القسط الشهر ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nein, ich habe sie nicht überweisen können.",
+    "ar": "لأ، معرفتش أحوّلها."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du schon eine Mahnung bekommen?",
+    "ar": "وصلك إنذار دفع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, und ich habe die Gebühr auch bezahlen müssen.",
+    "ar": "أيوه، واضطريت أدفع الرسوم كمان."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du mit der Bank gesprochen?",
+    "ar": "كلمت البنك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich habe anrufen wollen, aber niemand hat abgenommen.",
+    "ar": "كنت عايز أكلم، بس محدش رد."
+   },
+   {
+    "spk": "A",
+    "text": "Vielleicht kannst du die Laufzeit verlängern lassen.",
+    "ar": "يمكن تقدر تخلي مدة القرض أطول."
+   },
+   {
+    "spk": "B",
+    "text": "Das hätte ich früher machen sollen.",
+    "ar": "كان لازم أعمل ده بدري."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich habe den Betrag nicht überweisen ___.",
+    "options": [
+     "können",
+     "gekonnt",
+     "könnte",
+     "kann"
+    ],
+    "answer": 0,
+    "why": "المودال في الآخر كمصدر: können."
+   },
+   {
+    "type": "mcq",
+    "q": "Er hat den Kredit abbezahlen ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "muss",
+     "musste"
+    ],
+    "answer": 0,
+    "why": "müssen في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Wir haben uns das nicht leisten können.",
+     "Wir haben uns das nicht gekonnt leisten.",
+     "Wir haben nicht können uns das leisten.",
+     "Wir haben uns das nicht leisten gekonnt."
+    ],
+    "answer": 0,
+    "why": "Infinitiv + Modalverb في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Die ___ für den Kredit sind hoch.",
+    "options": [
+     "Zinsen",
+     "Zins",
+     "Zinse",
+     "Verzinsung"
+    ],
+    "answer": 0,
+    "why": "die Zinsen دايمًا جمع في هذا المعنى."
+   },
+   {
+    "type": "fill",
+    "q": "Die monatliche ___ beträgt dreihundert Euro.",
+    "answers": [
+     "Rate"
+    ],
+    "why": "die Rate = القسط."
+   },
+   {
+    "type": "fill",
+    "q": "Nach zwei Wochen kam die erste ___.",
+    "answers": [
+     "Mahnung"
+    ],
+    "why": "die Mahnung = إنذار الدفع."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ beträgt drei Monatsmieten.",
+    "answers": [
+     "Kaution"
+    ],
+    "why": "die Kaution = التأمين."
+   },
+   {
+    "type": "order",
+    "words": [
+     "einen",
+     "Sie",
+     "aufgenommen",
+     "hat",
+     "Kredit"
+    ],
+    "answer": "Sie hat einen Kredit aufgenommen",
+    "hint": "هي خدت قرض."
+   },
+   {
+    "type": "order",
+    "words": [
+     "reicht",
+     "Einkommen",
+     "Das",
+     "für",
+     "kaum",
+     "die",
+     "Miete"
+    ],
+    "answer": "Das Einkommen reicht kaum für die Miete",
+    "hint": "الدخل بالعافية يكفي الإيجار."
+   },
+   {
+    "type": "tf",
+    "q": "Im Perfekt mit Modalverb steht das Partizip II des Modalverbs am Satzende.",
+    "answer": false,
+    "why": "بيجي مصدر (können) مش Partizip (gekonnt)."
+   },
+   {
+    "type": "tf",
+    "q": "„sich etwas leisten“ bedeutet, dass man es bezahlen kann.",
+    "answer": true,
+    "why": "sich leisten = يقدر يتحمل تكلفته."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "معرفتش أحوّل المبلغ.",
+    "answers": [
+     "Ich habe den Betrag nicht überweisen können",
+     "Ich habe den Betrag nicht überweisen können."
+    ],
+    "why": "haben + Infinitiv + können."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ist eine Ratenzahlung möglich?",
+    "answers": [
+     "الدفع بالتقسيط ممكن؟",
+     "هل الدفع بالتقسيط ممكن؟"
+    ],
+    "why": "die Ratenzahlung = الدفع بالتقسيط."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Schulden = ?",
+    "options": [
+     "المدخرات",
+     "الديون",
+     "الفوائد",
+     "الرسوم"
+    ],
+    "answer": 1,
+    "why": "die Schulden = الديون."
+   },
+   {
+    "type": "mcq",
+    "q": "günstig = ?",
+    "options": [
+     "غالي",
+     "رخيص",
+     "مضمون",
+     "شحيح"
+    ],
+    "answer": 1,
+    "why": "günstig = رخيص/مناسب."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Ich habe nicht kommen ___.“",
+    "options": [
+     "können",
+     "gekonnt",
+     "konnte",
+     "kann"
+    ],
+    "answer": 0,
+    "why": "Infinitiv في الآخر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Betrag",
+     "Der",
+     "überwiesen",
+     "wurde",
+     "gestern"
+    ],
+    "answer": "Der Betrag wurde gestern überwiesen",
+    "hint": "المبلغ اتحول إمبارح."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Laufzeit",
+     "Die",
+     "zwei",
+     "beträgt",
+     "Jahre"
+    ],
+    "answer": "Die Laufzeit beträgt zwei Jahre",
+    "hint": "مدة السريان سنتين."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u7-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 7,
+  "unit_title": "Geld und Wirtschaft",
+  "order": 2,
+  "title": "Banken und Zahlungen: wünschen und wenn nur",
+  "goal": "Bankgeschäfte auf Deutsch erledigen und Wünsche mit „wenn nur“ ausdrücken.",
+  "explain_ar": "الدرس ده عن البنك والمدفوعات، وعن التمني بـ wenn nur. لو عايز تقول «يا ريت»: Wenn ich nur mehr Zeit hätte! / Wenn er doch nur zugehört hätte! — بتيجي wenn + nur/doch nur + الفعل في الآخر، والفعل في صيغة Konjunktiv II. وكلمات البنك: das Konto (الحساب)، die Überweisung (التحويل)، abheben (يسحب)، einzahlen (يودع)، der Geldautomat (ماكينة الصراف)، der Kontoauszug (كشف الحساب)، die Lastschrift (خصم مباشر)، der Dauerauftrag (أمر دفع دائم)، das Guthaben (الرصيد)، gebührenfrei (بدون رسوم)، bargeldlos (بدون كاش).",
+  "vocab": [
+   {
+    "w": "die Bank",
+    "ipa": "/diː baŋk/",
+    "ar": "البنك",
+    "pron": "دي بانك",
+    "pos": "Nomen",
+    "ex": "Die Bank hat die Gebühren erhöht.",
+    "ex_ar": "البنك زوّد الرسوم.",
+    "rel": "die Filiale",
+    "use": "الجمع: die Banken. auf der Bank = في البنك."
+   },
+   {
+    "w": "das Konto",
+    "ipa": "/das ˈkɔnto/",
+    "ar": "الحساب البنكي",
+    "pron": "داس كونتو",
+    "pos": "Nomen",
+    "ex": "Ich möchte ein Konto eröffnen.",
+    "ex_ar": "عايز أفتح حساب.",
+    "rel": "die Kontonummer",
+    "use": "الجمع: die Konten. ein Konto eröffnen = يفتح حساب."
+   },
+   {
+    "w": "die Überweisung",
+    "ipa": "/diː yːbɐˈvaɪ̯zʊŋ/",
+    "ar": "التحويل البنكي",
+    "pron": "دي أوبِرڤايزونج",
+    "pos": "Nomen",
+    "ex": "Die Überweisung dauert einen Werktag.",
+    "ex_ar": "التحويل بياخد يوم عمل.",
+    "rel": "überweisen",
+    "use": "الجمع: die Überweisungen."
+   },
+   {
+    "w": "die Abbuchung",
+    "ipa": "/diː ˈapbʊxʊŋ/",
+    "ar": "الخصم من الحساب",
+    "pron": "دي أپبوخونج",
+    "pos": "Nomen",
+    "ex": "Die Abbuchung erfolgt monatlich.",
+    "ex_ar": "الخصم بيحصل شهريًا.",
+    "rel": "abbuchen",
+    "use": "الجمع: die Abbuchungen."
+   },
+   {
+    "w": "abheben",
+    "ipa": "/ˈaphеːbn̩/",
+    "ar": "يسحب (فلوس)",
+    "pron": "أپهيبِن",
+    "pos": "Verb",
+    "ex": "Ich habe kein Geld abheben können.",
+    "ex_ar": "معرفتش أسحب فلوس.",
+    "rel": "einzahlen",
+    "use": "فعل منفصل: hebt ... ab. Partizip: abgehoben."
+   },
+   {
+    "w": "einzahlen",
+    "ipa": "/ˈaɪ̯ntsaːlən/",
+    "ar": "يودع",
+    "pron": "أينتسالن",
+    "pos": "Verb",
+    "ex": "Sie hat den Betrag gestern eingezahlt.",
+    "ex_ar": "هي أودعت المبلغ إمبارح.",
+    "rel": "abheben",
+    "use": "فعل منفصل. Partizip: eingezahlt."
+   },
+   {
+    "w": "der Geldautomat",
+    "ipa": "/deːɐ̯ ˈɡɛltʔaʊ̯toˌmaːt/",
+    "ar": "ماكينة الصراف الآلي",
+    "pron": "دير جيلتأوتومات",
+    "pos": "Nomen",
+    "ex": "Der Geldautomat ist außer Betrieb.",
+    "ex_ar": "ماكينة الصراف مش شغالة.",
+    "rel": "abheben",
+    "use": "الجمع: die Geldautomaten."
+   },
+   {
+    "w": "der Kontoauszug",
+    "ipa": "/deːɐ̯ ˈkɔntoʔaʊ̯sˌtsuːk/",
+    "ar": "كشف الحساب",
+    "pron": "دير كونتوأوستسوك",
+    "pos": "Nomen",
+    "ex": "Bitte prüfen Sie den Kontoauszug.",
+    "ex_ar": "برجاء راجعوا كشف الحساب.",
+    "rel": "das Konto",
+    "use": "الجمع: die Kontoauszüge."
+   },
+   {
+    "w": "die Filiale",
+    "ipa": "/diː fiˈli̯aːlə/",
+    "ar": "الفرع",
+    "pron": "دي فيليالِه",
+    "pos": "Nomen",
+    "ex": "Die Filiale schließt um vier Uhr.",
+    "ex_ar": "الفرع بيقفل الساعة أربعة.",
+    "rel": "die Bank",
+    "use": "الجمع: die Filialen."
+   },
+   {
+    "w": "der Dauerauftrag",
+    "ipa": "/deːɐ̯ ˈdaʊ̯ɐʔaʊ̯fˌtʁaːk/",
+    "ar": "أمر دفع دائم",
+    "pron": "دير داورأوفتراك",
+    "pos": "Nomen",
+    "ex": "Die Miete zahle ich per Dauerauftrag.",
+    "ex_ar": "الإيجار بدفعه بأمر دفع دائم.",
+    "rel": "die Lastschrift",
+    "use": "الجمع: die Daueraufträge."
+   },
+   {
+    "w": "die Lastschrift",
+    "ipa": "/diː ˈlastʃʁɪft/",
+    "ar": "الخصم المباشر",
+    "pron": "دي لاستشريفت",
+    "pos": "Nomen",
+    "ex": "Die Lastschrift wurde zurückgebucht.",
+    "ex_ar": "الخصم المباشر اترجع.",
+    "rel": "der Dauerauftrag",
+    "use": "الجمع: die Lastschriften."
+   },
+   {
+    "w": "gebührenfrei",
+    "ipa": "/ɡəˈbyːʁənfʁaɪ̯/",
+    "ar": "بدون رسوم",
+    "pron": "جِبيرِنفراي",
+    "pos": "Adjektiv",
+    "ex": "Das Konto ist für Studierende gebührenfrei.",
+    "ex_ar": "الحساب مجاني للطلبة.",
+    "rel": "die Gebühr",
+    "use": "gebührenfrei sein = بدون رسوم."
+   },
+   {
+    "w": "das Guthaben",
+    "ipa": "/das ˈɡuːthaːbn̩/",
+    "ar": "الرصيد",
+    "pron": "داس جوتهابِن",
+    "pos": "Nomen",
+    "ex": "Das Guthaben reicht nicht für die Miete.",
+    "ex_ar": "الرصيد مش كفاية للإيجار.",
+    "rel": "der Kontostand",
+    "use": "غالبًا بدون جمع."
+   },
+   {
+    "w": "die Währung",
+    "ipa": "/diː ˈvɛːʁʊŋ/",
+    "ar": "العملة",
+    "pron": "دي ڤيرونج",
+    "pos": "Nomen",
+    "ex": "In Ägypten gilt eine andere Währung.",
+    "ex_ar": "في مصر فيه عملة تانية.",
+    "rel": "der Wechselkurs",
+    "use": "الجمع: die Währungen."
+   },
+   {
+    "w": "der Wechselkurs",
+    "ipa": "/deːɐ̯ ˈvɛksl̩ˌkʊʁs/",
+    "ar": "سعر الصرف",
+    "pron": "دير ڤيكسل كورس",
+    "pos": "Nomen",
+    "ex": "Der Wechselkurs hat sich stark verändert.",
+    "ex_ar": "سعر الصرف اتغير كتير.",
+    "rel": "die Währung",
+    "use": "الجمع: die Wechselkurse."
+   },
+   {
+    "w": "sperren",
+    "ipa": "/ˈʃpɛʁən/",
+    "ar": "يوقف / يقفل",
+    "pron": "شپيرن",
+    "pos": "Verb",
+    "ex": "Die Bank hat die Karte gesperrt.",
+    "ex_ar": "البنك قفل الكارت.",
+    "rel": "die Sperrung",
+    "use": "Partizip: gesperrt. شائع مع الكروت والحسابات."
+   },
+   {
+    "w": "bargeldlos",
+    "ipa": "/ˈbaːɐ̯ɡɛltloːs/",
+    "ar": "بدون كاش",
+    "pron": "بارجيلتلوس",
+    "pos": "Adjektiv",
+    "ex": "In Skandinavien zahlt man fast überall bargeldlos.",
+    "ex_ar": "في إسكندنافيا بتدفع تقريبًا في كل حتة بدون كاش.",
+    "rel": "das Bargeld",
+    "use": "bargeldlos bezahlen = يدفع بدون كاش."
+   },
+   {
+    "w": "die Sicherheit",
+    "ipa": "/diː ˈzɪçɐhaɪ̯t/",
+    "ar": "الأمان",
+    "pron": "دي زيشرهايت",
+    "pos": "Nomen",
+    "ex": "Die Sicherheit Ihrer Daten ist wichtig.",
+    "ex_ar": "أمان بياناتكم مهم.",
+    "rel": "sicher",
+    "use": "غالبًا بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "die Karte",
+    "ipa": "/diː ˈkaʁtə/",
+    "ar": "الكارت",
+    "pron": "دي كارتِه",
+    "pos": "Nomen",
+    "ex": "Die Karte ist abgelaufen.",
+    "ex_ar": "الكارت انتهت صلاحيته.",
+    "rel": "die Geheimzahl",
+    "use": "الجمع: die Karten."
+   },
+   {
+    "w": "die Geheimzahl",
+    "ipa": "/diː ɡəˈhaɪ̯mtsaːl/",
+    "ar": "الرقم السري",
+    "pron": "دي جِهايمتسال",
+    "pos": "Nomen",
+    "ex": "Geben Sie niemals Ihre Geheimzahl weiter.",
+    "ex_ar": "عمرك ما تدّي رقمك السري لحد.",
+    "rel": "die Karte",
+    "use": "الجمع: die Geheimzahlen. شائعة أكتر من PIN في النصوص الرسمية."
+   }
+  ],
+  "grammar": {
+   "title": "Wünsche mit „wenn nur“",
+   "ar": "(1) wenn nur / wenn doch nur + Konjunktiv II في آخر الجملة = «يا ريت»: Wenn ich nur mehr Zeit hätte! / Wenn er doch nur zugehört hätte! (2) الفعل في الآخر دايمًا، لأن wenn بتعمل جملة تابعة. (3) في الماضي غير الواقعي: hätte/wäre + Partizip II: Wenn ich nur früher angefangen hätte! (4) الفرق عن الشرط العادي: wenn ich Zeit hätte (شرط ممكن نكمل عليه) مقابل wenn ich nur Zeit hätte! (تمني ملهوف). (5) بدائل: Ich wünschte, ... / Hätte ich doch nur ...! (6) في الكلام الرسمي التمني بيبان أقل حدة: Es wäre schön, wenn ...",
+   "examples": [
+    [
+     "Wenn ich nur mehr Zeit hätte!",
+     "يا ريت كان عندي وقت أكتر!"
+    ],
+    [
+     "Wenn er doch nur zugehört hätte!",
+     "يا ريته كان سمع!"
+    ],
+    [
+     "Wenn ich nur früher angefangen hätte!",
+     "يا ريتني بدأت بدري!"
+    ],
+    [
+     "Ich möchte ein Konto eröffnen.",
+     "عايز أفتح حساب."
+    ],
+    [
+     "Die Bank hat die Karte gesperrt.",
+     "البنك قفل الكارت."
+    ],
+    [
+     "Die Überweisung dauert einen Werktag.",
+     "التحويل بياخد يوم عمل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Kannst du mir helfen? Die Bank hat meine Karte gesperrt.",
+    "ar": "تقدر تساعدني؟ البنك قفل الكارت بتاعي."
+   },
+   {
+    "spk": "B",
+    "text": "Wenn du nur früher angerufen hättest!",
+    "ar": "يا ريتك كنت اتصلت بدري!"
+   },
+   {
+    "spk": "A",
+    "text": "Ich habe es versucht, aber niemand hat abgenommen.",
+    "ar": "حاولت، بس محدش رد."
+   },
+   {
+    "spk": "B",
+    "text": "Hast du die Geheimzahl dreimal falsch eingegeben?",
+    "ar": "دخلت الرقم السري غلط تلات مرات؟"
+   },
+   {
+    "spk": "A",
+    "text": "Ja. Wenn ich nur besser aufgepasst hätte!",
+    "ar": "أيوه. يا ريتني كنت مركز أحسن!"
+   },
+   {
+    "spk": "B",
+    "text": "Du musst in die Filiale gehen und die Karte freischalten lassen.",
+    "ar": "لازم تروح الفرع وتخليهم يفكوا قفل الكارت."
+   },
+   {
+    "spk": "A",
+    "text": "Und wie zahle ich bis dahin?",
+    "ar": "وأدفع إزاي لحد ساعتها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Bargeldlos geht nicht, aber du kannst Geld am Automaten abheben.",
+    "ar": "بدون كاش مش هينفع، بس تقدر تسحب من الماكينة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Wenn ich nur mehr Zeit ___!",
+    "options": [
+     "hätte",
+     "habe",
+     "hatte",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "التمني بـ wenn nur + Konjunktiv II."
+   },
+   {
+    "type": "mcq",
+    "q": "Wenn er doch nur zugehört ___!",
+    "options": [
+     "hätte",
+     "hat",
+     "hatte",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "الماضي غير الواقعي: hätte + Partizip II."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich möchte ein Konto ___.",
+    "options": [
+     "eröffnen",
+     "öffnen",
+     "aufmachen lassen",
+     "eröffne"
+    ],
+    "answer": 0,
+    "why": "ein Konto eröffnen تعبير ثابت."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Bank hat die Karte ___.",
+    "options": [
+     "gesperrt",
+     "sperren",
+     "gesperren",
+     "sperrte"
+    ],
+    "answer": 0,
+    "why": "sperren، Partizip: gesperrt."
+   },
+   {
+    "type": "fill",
+    "q": "Ich habe kein Geld ___ können.",
+    "answers": [
+     "abheben"
+    ],
+    "why": "abheben = يسحب، والفعل الأساسي مصدر."
+   },
+   {
+    "type": "fill",
+    "q": "Die Miete zahle ich per ___.",
+    "answers": [
+     "Dauerauftrag"
+    ],
+    "why": "der Dauerauftrag = أمر دفع دائم."
+   },
+   {
+    "type": "fill",
+    "q": "Das ___ reicht nicht für die Miete.",
+    "answers": [
+     "Guthaben"
+    ],
+    "why": "das Guthaben = الرصيد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Karte",
+     "Die",
+     "abgelaufen",
+     "ist"
+    ],
+    "answer": "Die Karte ist abgelaufen",
+    "hint": "الكارت انتهت صلاحيته."
+   },
+   {
+    "type": "order",
+    "words": [
+     "dauert",
+     "Die",
+     "einen",
+     "Überweisung",
+     "Werktag"
+    ],
+    "answer": "Die Überweisung dauert einen Werktag",
+    "hint": "التحويل بياخد يوم عمل."
+   },
+   {
+    "type": "tf",
+    "q": "„Wenn nur“ drückt einen Wunsch aus, der oft nicht erfüllbar ist.",
+    "answer": true,
+    "why": "تمني غير واقعي."
+   },
+   {
+    "type": "tf",
+    "q": "„bargeldlos“ bedeutet, dass man mit Karte oder Überweisung zahlt.",
+    "answer": true,
+    "why": "بدون كاش."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "يا ريت كان عندي وقت أكتر!",
+    "answers": [
+     "Wenn ich nur mehr Zeit hätte",
+     "Wenn ich nur mehr Zeit hätte!"
+    ],
+    "why": "wenn nur + hätte في الآخر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Geben Sie niemals Ihre Geheimzahl weiter.",
+    "answers": [
+     "عمرك ما تدّي رقمك السري لحد",
+     "متديش رقمك السري لحد أبدًا."
+    ],
+    "why": "die Geheimzahl = الرقم السري."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Kontoauszug = ?",
+    "options": [
+     "كشف الحساب",
+     "الرصيد",
+     "التحويل",
+     "الفرع"
+    ],
+    "answer": 0,
+    "why": "der Kontoauszug = كشف الحساب."
+   },
+   {
+    "type": "mcq",
+    "q": "einzahlen = ?",
+    "options": [
+     "يسحب",
+     "يودع",
+     "يحوّل",
+     "يقفل"
+    ],
+    "answer": 1,
+    "why": "einzahlen = يودع."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ ich nur besser aufgepasst hätte!“",
+    "options": [
+     "Wenn",
+     "Als",
+     "Ob",
+     "Dass"
+    ],
+    "answer": 0,
+    "why": "Wenn ... nur ... = تمني."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Wechselkurs",
+     "Der",
+     "hat",
+     "verändert",
+     "stark"
+    ],
+    "answer": "Der Wechselkurs hat sich stark verändert",
+    "hint": "سعر الصرف اتغير كتير."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "für",
+     "Das",
+     "gebührenfrei",
+     "Studierende",
+     "Konto"
+    ],
+    "answer": "Das Konto ist für Studierende gebührenfrei",
+    "hint": "الحساب مجاني للطلبة."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u7-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 7,
+  "unit_title": "Geld und Wirtschaft",
+  "order": 3,
+  "title": "Arbeit, Lohn und Verträge: doppelter Komparativ",
+  "goal": "Über Arbeitsverträge und Gehalt sprechen und Vergleiche mit „immer“ und „je … desto“ bilden.",
+  "explain_ar": "الدرس ده عن الشغل والعقود، وعن المقارنة المزدوجة: (1) immer + Komparativ = «بيزيد على طول»: Die Mieten werden immer teurer. (2) je + Komparativ, desto/umso + Komparativ = «كل ما ... كل ما ...»: Je mehr ich arbeite, desto müder werde ich. وخد بالك: je بتيجي في الأول والفعل في الآخر، وdesto بعدها الفعل تاني. وكلمات الشغل: der Vertrag (العقد)، die Kündigung (إنهاء العقد)، kündigen (يستقيل/ينهي)، die Probezeit (فترة التجربة)، die Überstunden (الساعات الإضافية)، befristet (محدد المدة)، unbefristet (غير محدد)، sich bewerben (يتقدم)، die Gehaltserhöhung (زيادة الراتب).",
+  "vocab": [
+   {
+    "w": "der Lohn",
+    "ipa": "/deːɐ̯ loːn/",
+    "ar": "الأجر (للعمل اليدوي)",
+    "pron": "دير لون",
+    "pos": "Nomen",
+    "ex": "Der Lohn wird jede Woche ausgezahlt.",
+    "ex_ar": "الأجر بيتدفع كل أسبوع.",
+    "rel": "das Gehalt",
+    "use": "الجمع: die Löhne. بيتقال أكتر عن العمال."
+   },
+   {
+    "w": "das Gehalt",
+    "ipa": "/das ɡəˈhalt/",
+    "ar": "الراتب (الشهري)",
+    "pron": "داس جِهالت",
+    "pos": "Nomen",
+    "ex": "Das Gehalt wird am Monatsende überwiesen.",
+    "ex_ar": "الراتب بيتحول آخر الشهر.",
+    "rel": "der Lohn",
+    "use": "الجمع: die Gehälter. للموظفين."
+   },
+   {
+    "w": "der Vertrag",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈtʁaːk/",
+    "ar": "العقد",
+    "pron": "دير فِيرتراك",
+    "pos": "Nomen",
+    "ex": "Der Vertrag läuft über zwei Jahre.",
+    "ex_ar": "العقد لمدة سنتين.",
+    "rel": "vertraglich",
+    "use": "الجمع: die Verträge. einen Vertrag unterschreiben."
+   },
+   {
+    "w": "die Kündigung",
+    "ipa": "/diː ˈkʏndɪɡʊŋ/",
+    "ar": "إنهاء العقد / الاستقالة",
+    "pron": "دي كونديجونج",
+    "pos": "Nomen",
+    "ex": "Die Kündigung muss schriftlich erfolgen.",
+    "ex_ar": "إنهاء العقد لازم يكون مكتوب.",
+    "rel": "kündigen",
+    "use": "الجمع: die Kündigungen."
+   },
+   {
+    "w": "kündigen",
+    "ipa": "/ˈkʏndɪɡn̩/",
+    "ar": "ينهي العقد / يستقيل",
+    "pron": "كونديجن",
+    "pos": "Verb",
+    "ex": "Er hat den Vertrag fristgerecht gekündigt.",
+    "ex_ar": "هو أنهى العقد في الميعاد.",
+    "rel": "die Kündigung",
+    "use": "kündigen عند صاحب العمل = يفصل، وعند العامل = يستقيل."
+   },
+   {
+    "w": "die Probezeit",
+    "ipa": "/diː ˈpʁoːbətsaɪ̯t/",
+    "ar": "فترة التجربة",
+    "pron": "دي پروبِتسايت",
+    "pos": "Nomen",
+    "ex": "Die Probezeit beträgt sechs Monate.",
+    "ex_ar": "فترة التجربة ست شهور.",
+    "rel": "die Kündigungsfrist",
+    "use": "فيها الإنهاء أسهل عادة."
+   },
+   {
+    "w": "die Arbeitszeit",
+    "ipa": "/diː ˈaʁbaɪ̯tstsaɪ̯t/",
+    "ar": "ساعات العمل",
+    "pron": "دي أربايتستسايت",
+    "pos": "Nomen",
+    "ex": "Die Arbeitszeit wurde auf vierzig Stunden erhöht.",
+    "ex_ar": "ساعات العمل اتزودت لأربعين ساعة.",
+    "rel": "die Überstunden",
+    "use": "الجمع: die Arbeitszeiten."
+   },
+   {
+    "w": "die Überstunden",
+    "ipa": "/diː ˈyːbɐʃtʊndn̩/",
+    "ar": "الساعات الإضافية",
+    "pron": "دي أوبِرشتوندن",
+    "pos": "Nomen",
+    "ex": "Die Überstunden werden nicht bezahlt.",
+    "ex_ar": "الساعات الإضافية مش بتتدفع.",
+    "rel": "die Arbeitszeit",
+    "use": "دايمًا جمع. Überstunden machen = يعمل ساعات إضافية."
+   },
+   {
+    "w": "der Urlaub",
+    "ipa": "/deːɐ̯ ˈuːɐ̯laʊ̯p/",
+    "ar": "الأجازة",
+    "pron": "دير أورلاوب",
+    "pos": "Nomen",
+    "ex": "Sie hat noch zwanzig Tage Urlaub.",
+    "ex_ar": "لسه عندها عشرين يوم أجازة.",
+    "rel": "die Ferien",
+    "use": "غالبًا بدون جمع في هذا المعنى. Urlaub nehmen = ياخد أجازة."
+   },
+   {
+    "w": "die Kündigungsfrist",
+    "ipa": "/diː ˈkʏndɪɡʊŋsfʁɪst/",
+    "ar": "مدة الإخطار قبل الإنهاء",
+    "pron": "دي كونديجونجسفريست",
+    "pos": "Nomen",
+    "ex": "Die Kündigungsfrist beträgt drei Monate.",
+    "ex_ar": "مدة الإخطار تلات شهور.",
+    "rel": "fristgerecht",
+    "use": "الجمع: die Kündigungsfristen."
+   },
+   {
+    "w": "befristet",
+    "ipa": "/bəˈfʁɪstət/",
+    "ar": "محدد المدة",
+    "pron": "بِفريستِت",
+    "pos": "Adjektiv",
+    "ex": "Die Stelle ist auf ein Jahr befristet.",
+    "ex_ar": "الوظيفة محددة المدة بسنة.",
+    "rel": "unbefristet",
+    "use": "befristeter Vertrag = عقد محدد المدة."
+   },
+   {
+    "w": "unbefristet",
+    "ipa": "/ˈʊnbəfʁɪstət/",
+    "ar": "غير محدد المدة",
+    "pron": "أونبِفريستِت",
+    "pos": "Adjektiv",
+    "ex": "Nach zwei Jahren bekam er einen unbefristeten Vertrag.",
+    "ex_ar": "بعد سنتين خد عقد غير محدد المدة.",
+    "rel": "befristet",
+    "use": "الهدف الغالب في عقود العمل."
+   },
+   {
+    "w": "die Stelle",
+    "ipa": "/diː ˈʃtɛlə/",
+    "ar": "الوظيفة",
+    "pron": "دي شتيلِه",
+    "pos": "Nomen",
+    "ex": "Die Stelle wurde neu ausgeschrieben.",
+    "ex_ar": "الوظيفة اتعرضت من جديد.",
+    "rel": "der Job",
+    "use": "الجمع: die Stellen. eine Stelle suchen."
+   },
+   {
+    "w": "sich bewerben",
+    "ipa": "/zɪç bəˈvɛʁbn̩/",
+    "ar": "يتقدم لوظيفة",
+    "pron": "زيش بِڤيربن",
+    "pos": "Verb",
+    "ex": "Ich habe mich um die Stelle beworben.",
+    "ex_ar": "أنا قدمت على الوظيفة.",
+    "rel": "die Bewerbung",
+    "use": "sich bewerben um + Akkusativ. Partizip: beworben."
+   },
+   {
+    "w": "die Bewerbung",
+    "ipa": "/diː bəˈvɛʁbʊŋ/",
+    "ar": "طلب التقديم",
+    "pron": "دي بِڤيربونج",
+    "pos": "Nomen",
+    "ex": "Die Bewerbung muss bis Freitag eingehen.",
+    "ex_ar": "طلب التقديم لازم يوصل قبل الجمعة.",
+    "rel": "sich bewerben",
+    "use": "الجمع: die Bewerbungen."
+   },
+   {
+    "w": "der Arbeitgeber",
+    "ipa": "/deːɐ̯ ˈaʁbaɪ̯tɡeːbɐ/",
+    "ar": "صاحب العمل",
+    "pron": "دير أربايتجيبِر",
+    "pos": "Nomen",
+    "ex": "Der Arbeitgeber zahlt die Hälfte der Versicherung.",
+    "ex_ar": "صاحب العمل بيدفع نص التأمين.",
+    "rel": "der Arbeitnehmer",
+    "use": "الجمع: die Arbeitgeber."
+   },
+   {
+    "w": "der Arbeitnehmer",
+    "ipa": "/deːɐ̯ ˈaʁbaɪ̯tneːmɐ/",
+    "ar": "العامل / الموظف",
+    "pron": "دير أربايتنيمِر",
+    "pos": "Nomen",
+    "ex": "Die Arbeitnehmer fordern höhere Löhne.",
+    "ex_ar": "العمال بيطالبوا بأجور أعلى.",
+    "rel": "der Arbeitgeber",
+    "use": "الجمع: die Arbeitnehmer."
+   },
+   {
+    "w": "verhandeln",
+    "ipa": "/fɛɐ̯ˈhandl̩n/",
+    "ar": "يتفاوض",
+    "pron": "فِيرهاندلن",
+    "pos": "Verb",
+    "ex": "Sie haben über das Gehalt verhandelt.",
+    "ex_ar": "هما تفاوضوا على الراتب.",
+    "rel": "die Verhandlung",
+    "use": "verhandeln über + Akkusativ."
+   },
+   {
+    "w": "die Gehaltserhöhung",
+    "ipa": "/diː ɡəˈhaltsʔɛɐ̯ˌhøːʊŋ/",
+    "ar": "زيادة الراتب",
+    "pron": "دي جِهالتسإيرهويونج",
+    "pos": "Nomen",
+    "ex": "Er hat um eine Gehaltserhöhung gebeten.",
+    "ex_ar": "هو طلب زيادة راتب.",
+    "rel": "erhöhen",
+    "use": "الجمع: die Gehaltserhöhungen."
+   },
+   {
+    "w": "befördern",
+    "ipa": "/bəˈfœʁdɐn/",
+    "ar": "يرقّي",
+    "pron": "بِفوردِرن",
+    "pos": "Verb",
+    "ex": "Sie wurde nach zwei Jahren befördert.",
+    "ex_ar": "هي اترقت بعد سنتين.",
+    "rel": "die Beförderung",
+    "use": "Partizip: befördert. معناها كمان «ينقل»."
+   }
+  ],
+  "grammar": {
+   "title": "Doppelter Komparativ: immer und je … desto",
+   "ar": "(1) immer + Komparativ = تزايد مستمر: Die Mieten werden immer teurer. / Die Arbeit wird immer schwieriger. (2) je + Komparativ, desto/umso + Komparativ = «كل ما ... كل ما ...»: Je mehr ich arbeite, desto müder werde ich. / Je länger die Probezeit, desto sicherer ist der Arbeitgeber. وخد بالك: je في الأول والفعل في الآخر، وdesto بعدها الفعل تاني (desto müder werde ich). (3) ممكن نستخدم umso بدل desto بدون تغيير في المعنى. (4) الكومباراتيف الشاذ: viel → mehr، gern → lieber، hoch → höher، nah → näher. (5) التركيب ده شائع في التقارير الاقتصادية والمقارنات.",
+   "examples": [
+    [
+     "Die Mieten werden immer teurer.",
+     "الإيجارات بتغلى على طول."
+    ],
+    [
+     "Je mehr ich arbeite, desto müder werde ich.",
+     "كل ما أشتغل أكتر، كل ما أتعب أكتر."
+    ],
+    [
+     "Je länger die Probezeit, desto sicherer ist der Arbeitgeber.",
+     "كل ما فترة التجربة تطول، كل ما صاحب العمل يبقى أضمن."
+    ],
+    [
+     "Die Arbeitszeit wird immer flexibler.",
+     "ساعات العمل بتبقى مرنة على طول."
+    ],
+    [
+     "Umso früher wir anfangen, desto besser.",
+     "كل ما نبدأ بدري، كل ما يبقى أحسن."
+    ],
+    [
+     "Er hat um eine Gehaltserhöhung gebeten.",
+     "هو طلب زيادة راتب."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie war das Gespräch über deinen Vertrag?",
+    "ar": "كانت المقابلة عن عقدك إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Gut. Je länger ich dort arbeite, desto mehr Verantwortung bekomme ich.",
+    "ar": "حلو. كل ما أشتغل هناك أكتر، كل ما المسؤولية تزيد."
+   },
+   {
+    "spk": "A",
+    "text": "Und das Gehalt?",
+    "ar": "والراتب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Überstunden werden immer schlechter bezahlt.",
+    "ar": "الساعات الإضافية بتتدفع أقل على طول."
+   },
+   {
+    "spk": "A",
+    "text": "Ist der Vertrag befristet?",
+    "ar": "العقد محدد المدة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Noch ja, aber je früher ich verhandle, desto besser.",
+    "ar": "لسه أيوه، بس كل ما أفاوض بدري كل ما يبقى أحسن."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Kündigungsfrist?",
+    "ar": "ومدة الإخطار؟"
+   },
+   {
+    "spk": "B",
+    "text": "Drei Monate. Je länger die Frist, desto mehr Zeit habe ich.",
+    "ar": "تلات شهور. كل ما المدة تطول، كل ما الوقت يبقى أكتر عندي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Mieten werden ___ teurer.",
+    "options": [
+     "immer",
+     "sehr",
+     "viel",
+     "mehr"
+    ],
+    "answer": 0,
+    "why": "immer + Komparativ = تزايد مستمر."
+   },
+   {
+    "type": "mcq",
+    "q": "Je mehr ich arbeite, ___ müder werde ich.",
+    "options": [
+     "desto",
+     "dass",
+     "weil",
+     "um"
+    ],
+    "answer": 0,
+    "why": "je ... desto ..."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Je länger die Probezeit, desto sicherer ist der Arbeitgeber.",
+     "Je länger die Probezeit, desto der Arbeitgeber ist sicherer.",
+     "Je die Probezeit länger, desto sicherer ist der Arbeitgeber.",
+     "Desto länger die Probezeit, je sicherer ist der Arbeitgeber."
+    ],
+    "answer": 0,
+    "why": "je + Komparativ في الأول، الفعل في الآخر؛ desto + Komparativ والفعل تاني."
+   },
+   {
+    "type": "mcq",
+    "q": "Die ___ muss schriftlich erfolgen.",
+    "options": [
+     "Kündigung",
+     "Kündigungen",
+     "gekündigt",
+     "kündigen"
+    ],
+    "answer": 0,
+    "why": "die Kündigung = إنهاء العقد (اسم)."
+   },
+   {
+    "type": "fill",
+    "q": "Die Stelle ist auf ein Jahr ___.",
+    "answers": [
+     "befristet"
+    ],
+    "why": "befristet = محدد المدة."
+   },
+   {
+    "type": "fill",
+    "q": "Sie wurde nach zwei Jahren ___.",
+    "answers": [
+     "befördert"
+    ],
+    "why": "befördern، Partizip: befördert."
+   },
+   {
+    "type": "fill",
+    "q": "Ich habe mich um die Stelle ___.",
+    "answers": [
+     "beworben"
+    ],
+    "why": "sich bewerben، Partizip: beworben."
+   },
+   {
+    "type": "order",
+    "words": [
+     "beträgt",
+     "Probezeit",
+     "Die",
+     "Monate",
+     "sechs"
+    ],
+    "answer": "Die Probezeit beträgt sechs Monate",
+    "hint": "فترة التجربة ست شهور."
+   },
+   {
+    "type": "order",
+    "words": [
+     "werden",
+     "Überstunden",
+     "Die",
+     "bezahlt",
+     "nicht"
+    ],
+    "answer": "Die Überstunden werden nicht bezahlt",
+    "hint": "الساعات الإضافية مش بتتدفع."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „je“ steht das konjugierte Verb am Ende des ersten Teils.",
+    "answer": true,
+    "why": "je + Komparativ ... , الفعل في الآخر."
+   },
+   {
+    "type": "tf",
+    "q": "„umso“ kann man statt „desto“ benutzen.",
+    "answer": true,
+    "why": "umso = desto في المعنى."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "كل ما أشتغل أكتر، كل ما أتعب أكتر.",
+    "answers": [
+     "Je mehr ich arbeite, desto müder werde ich",
+     "Je mehr ich arbeite, desto müder werde ich."
+    ],
+    "why": "je ... desto + Komparativ."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Er hat um eine Gehaltserhöhung gebeten.",
+    "answers": [
+     "هو طلب زيادة راتب",
+     "هو طلب زيادة في الراتب."
+    ],
+    "why": "bitten um = يطلب."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Kündigungsfrist = ?",
+    "options": [
+     "فترة التجربة",
+     "مدة الإخطار",
+     "الساعات الإضافية",
+     "زيادة الراتب"
+    ],
+    "answer": 1,
+    "why": "die Kündigungsfrist = مدة الإخطار."
+   },
+   {
+    "type": "mcq",
+    "q": "unbefristet = ?",
+    "options": [
+     "محدد المدة",
+     "غير محدد المدة",
+     "مرن",
+     "مؤقت"
+    ],
+    "answer": 1,
+    "why": "unbefristet = غير محدد المدة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ mehr ich lerne, desto besser verstehe ich es.“",
+    "options": [
+     "Je",
+     "Desto",
+     "Umso",
+     "Immer"
+    ],
+    "answer": 0,
+    "why": "je في أول الجزء الأول."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Gehalt",
+     "Das",
+     "überwiesen",
+     "wird",
+     "monatlich"
+    ],
+    "answer": "Das Gehalt wird monatlich überwiesen",
+    "hint": "الراتب بيتحول شهريًا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "über",
+     "Gehalt",
+     "verhandelt",
+     "Sie",
+     "haben",
+     "das"
+    ],
+    "answer": "Sie haben über das Gehalt verhandelt",
+    "hint": "هما تفاوضوا على الراتب."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u7-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 7,
+  "unit_title": "Geld und Wirtschaft",
+  "order": 4,
+  "title": "Wiederholungstest Unit 7: Preise, Kredite und Budgets: Modalverben im Perfekt · Banken und Zahlungen: wünschen und wenn nur · Arbeit, Lohn und Verträge: doppelter Komparativ",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 7 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 7. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Preise, Kredite und Budgets: Modalverben im Perfekt / Banken und Zahlungen: wünschen und wenn nur / Arbeit, Lohn und Verträge: doppelter Komparativ). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "der Vertrag",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈtʁaːk/",
+    "ar": "العقد",
+    "pron": "دير فِيرتراك",
+    "pos": "Nomen",
+    "ex": "Der Vertrag läuft über zwei Jahre.",
+    "ex_ar": "العقد لمدة سنتين.",
+    "rel": "vertraglich",
+    "use": "الجمع: die Verträge. einen Vertrag unterschreiben."
+   },
+   {
+    "w": "die Ersparnisse",
+    "ipa": "/diː ɛɐ̯ˈʃpaːɐ̯nɪsə/",
+    "ar": "المدخرات",
+    "pron": "دي إيرشپارنيسِه",
+    "pos": "Nomen",
+    "ex": "Sie hat ihre Ersparnisse für das Studium verwendet.",
+    "ex_ar": "هي استخدمت مدخراتها للدراسة.",
+    "rel": "sparen",
+    "use": "غالبًا جمع. der Singular die Ersparnis نادر."
+   },
+   {
+    "w": "der Arbeitnehmer",
+    "ipa": "/deːɐ̯ ˈaʁbaɪ̯tneːmɐ/",
+    "ar": "العامل / الموظف",
+    "pron": "دير أربايتنيمِر",
+    "pos": "Nomen",
+    "ex": "Die Arbeitnehmer fordern höhere Löhne.",
+    "ex_ar": "العمال بيطالبوا بأجور أعلى.",
+    "rel": "der Arbeitgeber",
+    "use": "الجمع: die Arbeitnehmer."
+   },
+   {
+    "w": "gebührenfrei",
+    "ipa": "/ɡəˈbyːʁənfʁaɪ̯/",
+    "ar": "بدون رسوم",
+    "pron": "جِبيرِنفراي",
+    "pos": "Adjektiv",
+    "ex": "Das Konto ist für Studierende gebührenfrei.",
+    "ex_ar": "الحساب مجاني للطلبة.",
+    "rel": "die Gebühr",
+    "use": "gebührenfrei sein = بدون رسوم."
+   },
+   {
+    "w": "die Ratenzahlung",
+    "ipa": "/diː ˈʁaːtn̩tsaːlʊŋ/",
+    "ar": "الدفع بالتقسيط",
+    "pron": "دي راتِنتسالونج",
+    "pos": "Nomen",
+    "ex": "Ist eine Ratenzahlung möglich?",
+    "ex_ar": "الدفع بالتقسيط ممكن؟",
+    "rel": "die Rate",
+    "use": "غالبًا بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "die Gehaltserhöhung",
+    "ipa": "/diː ɡəˈhaltsʔɛɐ̯ˌhøːʊŋ/",
+    "ar": "زيادة الراتب",
+    "pron": "دي جِهالتسإيرهويونج",
+    "pos": "Nomen",
+    "ex": "Er hat um eine Gehaltserhöhung gebeten.",
+    "ex_ar": "هو طلب زيادة راتب.",
+    "rel": "erhöhen",
+    "use": "الجمع: die Gehaltserhöhungen."
+   },
+   {
+    "w": "das Konto",
+    "ipa": "/das ˈkɔnto/",
+    "ar": "الحساب البنكي",
+    "pron": "داس كونتو",
+    "pos": "Nomen",
+    "ex": "Ich möchte ein Konto eröffnen.",
+    "ex_ar": "عايز أفتح حساب.",
+    "rel": "die Kontonummer",
+    "use": "الجمع: die Konten. ein Konto eröffnen = يفتح حساب."
+   },
+   {
+    "w": "einzahlen",
+    "ipa": "/ˈaɪ̯ntsaːlən/",
+    "ar": "يودع",
+    "pron": "أينتسالن",
+    "pos": "Verb",
+    "ex": "Sie hat den Betrag gestern eingezahlt.",
+    "ex_ar": "هي أودعت المبلغ إمبارح.",
+    "rel": "abheben",
+    "use": "فعل منفصل. Partizip: eingezahlt."
+   }
+  ],
+  "grammar": {
+   "title": "Modalverben im Perfekt",
+   "ar": "(1) المودال في الماضي بياخد شكل خاص: haben + ... + Infinitiv + Modalverb في آخر الجملة. Ich habe nicht kommen können (مش gekonnt). / Er hat den Kredit abbezahlen müssen. / Wir haben das nicht machen dürfen. (2) مفيش ge- في Partizip المودال في التركيب ده، والفعل الأساسي بيفضل مصدر. (3) لو المودال لوحده (من غير فعل تاني) بنستخدم الشكل العادي: Ich habe das nicht gekonnt / gemusst / gewollt. (4) في الجملة التابعة: ..., weil ich nicht kommen konnte (بترجع للماضي البسيط بدل التركيب التقيل). (5) الترتيب في الجملة الرئيسية: haben في المركز التاني، والفعلين في الآخر — الفعل الأساسي الأول وبعده المودال.",
+   "examples": [
+    [
+     "Ich habe den Betrag nicht überweisen können.",
+     "معرفتش أحوّل المبلغ."
+    ],
+    [
+     "Er hat den Kredit schneller abbezahlen müssen.",
+     "هو اضطر يسدد القرض أسرع."
+    ],
+    [
+     "Wir haben uns die Wohnung nicht leisten können.",
+     "معرفناش نتحمل تكلفة الشقة."
+    ],
+    [
+     "Sie hat das Geld nicht abheben dürfen.",
+     "هي مسموحلهاش تسحب الفلوس."
+    ],
+    [
+     "Ich habe das nicht gekonnt.",
+     "أنا معرفتش أعمل ده (المودال لوحده)."
+    ],
+    [
+     "Die Rechnung muss bis Freitag bezahlt werden.",
+     "الفاتورة لازم تتدفع قبل الجمعة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Konntest du die Rate diesen Monat zahlen?",
+    "ar": "قدرت تدفع القسط الشهر ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nein, ich habe sie nicht überweisen können.",
+    "ar": "لأ، معرفتش أحوّلها."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du schon eine Mahnung bekommen?",
+    "ar": "وصلك إنذار دفع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, und ich habe die Gebühr auch bezahlen müssen.",
+    "ar": "أيوه، واضطريت أدفع الرسوم كمان."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du mit der Bank gesprochen?",
+    "ar": "كلمت البنك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich habe anrufen wollen, aber niemand hat abgenommen.",
+    "ar": "كنت عايز أكلم، بس محدش رد."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Vertrag\" auf Arabisch?",
+    "options": [
+     "الأجازة",
+     "الخصم",
+     "القرض (رسمي)",
+     "العقد"
+    ],
+    "answer": 3,
+    "why": "der Vertrag = العقد"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Ersparnisse\" auf Arabisch?",
+    "options": [
+     "القرض (رسمي)",
+     "المدخرات",
+     "يقدر يتحمل تكلفة",
+     "الأجازة"
+    ],
+    "answer": 1,
+    "why": "die Ersparnisse = المدخرات"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Arbeitnehmer\" auf Arabisch?",
+    "options": [
+     "الوظيفة",
+     "الدخل",
+     "كشف الحساب",
+     "العامل / الموظف"
+    ],
+    "answer": 3,
+    "why": "der Arbeitnehmer = العامل / الموظف"
+   },
+   {
+    "type": "fill",
+    "q": "Das Konto ist für Studierende ___.",
+    "answers": [
+     "gebührenfrei"
+    ],
+    "why": "الكلمة المناسبة هنا: gebührenfrei (بدون رسوم)"
+   },
+   {
+    "type": "fill",
+    "q": "Ist eine ___ möglich?",
+    "answers": [
+     "Ratenzahlung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Ratenzahlung (الدفع بالتقسيط)"
+   },
+   {
+    "type": "fill",
+    "q": "Er hat um eine ___ gebeten.",
+    "answers": [
+     "Gehaltserhöhung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Gehaltserhöhung (زيادة الراتب)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ich",
+     "ein",
+     "eröffnen",
+     "möchte",
+     "Konto"
+    ],
+    "answer": "Ich möchte ein Konto eröffnen",
+    "hint": "الحساب البنكي"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Sie",
+     "eingezahlt",
+     "Betrag",
+     "gestern",
+     "den",
+     "hat"
+    ],
+    "answer": "Sie hat den Betrag gestern eingezahlt",
+    "hint": "يودع"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "العقد لمدة سنتين.",
+    "answers": [
+     "Der Vertrag läuft über zwei Jahre."
+    ],
+    "why": "العقد لمدة سنتين. = Der Vertrag läuft über zwei Jahre."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هي استخدمت مدخراتها للدراسة.",
+    "answers": [
+     "Sie hat ihre Ersparnisse für das Studium verwendet."
+    ],
+    "why": "هي استخدمت مدخراتها للدراسة. = Sie hat ihre Ersparnisse für das Studium verwendet."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Arbeitnehmer fordern höhere Löhne.",
+    "answers": [
+     "العمال بيطالبوا بأجور أعلى."
+    ],
+    "why": "Die Arbeitnehmer fordern höhere Löhne. = العمال بيطالبوا بأجور أعلى."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das Konto ist für Studierende gebührenfrei.",
+    "answers": [
+     "الحساب مجاني للطلبة."
+    ],
+    "why": "Das Konto ist für Studierende gebührenfrei. = الحساب مجاني للطلبة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Ratenzahlung\"?",
+    "options": [
+     "الأمان",
+     "يحوّل (ماليًا)",
+     "الدفع بالتقسيط",
+     "الفرع"
+    ],
+    "answer": 2,
+    "why": "die Ratenzahlung = الدفع بالتقسيط"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Gehaltserhöhung\"?",
+    "options": [
+     "يتفاوض",
+     "القسط",
+     "يتقدم لوظيفة",
+     "زيادة الراتب"
+    ],
+    "answer": 3,
+    "why": "die Gehaltserhöhung = زيادة الراتب"
+   },
+   {
+    "type": "order",
+    "words": [
+     "möchte",
+     "Ich",
+     "eröffnen",
+     "ein",
+     "Konto"
+    ],
+    "answer": "Ich möchte ein Konto eröffnen",
+    "hint": "الحساب البنكي"
+   },
+   {
+    "type": "order",
+    "words": [
+     "hat",
+     "Sie",
+     "gestern",
+     "Betrag",
+     "eingezahlt",
+     "den"
+    ],
+    "answer": "Sie hat den Betrag gestern eingezahlt",
+    "hint": "يودع"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
