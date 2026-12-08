@@ -35675,5 +35675,1794 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u21-l1",
+  "lang": "de",
+  "level": "B1",
+  "unit": 21,
+  "unit_title": "Nachrichten, Einkaufen und Veröffentlichen",
+  "order": 1,
+  "title": "Nachrichten, Zahlen und Probleme: Komparativ von Adverbien",
+  "goal": "Zahlen und Entwicklungen beschreiben und Adverbien steigern: öfter, mehr, besser, immer schneller.",
+  "explain_ar": "الدرس ده عن الأرقام والإحصائيات في الأخبار، وعن مقارنة الظروف (Adverbien). زي الصفات، الظروف ليها مقارنة: oft → öfter (أكتر تكرارًا)، viel → mehr (أكتر)، gern → lieber، gut → besser، bald → eher، hoch → höher. وبنقدر نستخدم immer + المقارنة عشان نقول «بيفضل يزيد»: Die Preise werden immer höher. وكمان بنقدر نضيف viel أو etwas قبل المقارنة: viel schneller (أسرع بكتير)، etwas besser (أحسن شوية). والكلمات المهمة: die Zahl (الرقم)، die Statistik (الإحصاء)، der Anteil (النسبة)، das Prozent (في المية)، die Hälfte (النص)، das Drittel (التلت)، der Durchschnitt (المتوسط)، ungefähr/etwa (تقريبًا)، mindestens (على الأقل)، höchstens (على الأكثر)، insgesamt (الإجمالي)، die Umfrage (الاستطلاع)، die Grafik (الرسم البياني)، der Anstieg (الارتفاع)، lösen (يحل).",
+  "vocab": [
+   {
+    "w": "die Zahl",
+    "ipa": "/diː t͡saːl/",
+    "ar": "الرقم",
+    "pron": "دي تسال",
+    "pos": "Nomen",
+    "ex": "Die Zahl der Schüler ist gestiegen.",
+    "ex_ar": "عدد الطلبة زاد.",
+    "rel": "zahlen (يدفع) · die Anzahl (العدد)",
+    "use": "الجمع die Zahlen. في الأخبار بتيجي كتير مع steigen/sinken."
+   },
+   {
+    "w": "die Statistik",
+    "ipa": "/diː ʃtaˈtɪstɪk/",
+    "ar": "الإحصاء",
+    "pron": "دي شتاتيستيك",
+    "pos": "Nomen",
+    "ex": "Die Statistik zeigt einen klaren Trend.",
+    "ex_ar": "الإحصاء بيوري اتجاه واضح.",
+    "rel": "statistisch (إحصائي) · die Grafik (الرسم)",
+    "use": "الجمع die Statistiken."
+   },
+   {
+    "w": "der Anteil",
+    "ipa": "/deːɐ̯ ˈantaɪ̯l/",
+    "ar": "النسبة / الحصة",
+    "pron": "دير آنتايل",
+    "pos": "Nomen",
+    "ex": "Der Anteil der Frauen ist gestiegen.",
+    "ex_ar": "نسبة الستات زادت.",
+    "rel": "anteilig (نسبي) · der Teil (الجزء)",
+    "use": "الجمع die Anteile. der Anteil an + Dativ = النسبة من."
+   },
+   {
+    "w": "das Prozent",
+    "ipa": "/das pʁoˈt͡sɛnt/",
+    "ar": "في المية",
+    "pron": "داس پروتسينت",
+    "pos": "Nomen",
+    "ex": "Zwanzig Prozent der Befragten waren dagegen.",
+    "ex_ar": "عشرين في المية من اللي اتسألوا كانوا ضد.",
+    "rel": "prozentual (نسبي) · der Anteil (النسبة)",
+    "use": "بعد Prozent الاسم بيبقى بدون أداة في الجمع: zwanzig Prozent der Leute."
+   },
+   {
+    "w": "die Hälfte",
+    "ipa": "/diː ˈhɛlftə/",
+    "ar": "النص",
+    "pron": "دي هيلفتِه",
+    "pos": "Nomen",
+    "ex": "Die Hälfte der Studenten wohnt allein.",
+    "ex_ar": "نص الطلبة ساكنين لوحدهم.",
+    "rel": "halb (نص) · das Drittel (التلت)",
+    "use": "die Hälfte von + Dativ. الصفة halb: ein halbes Kilo."
+   },
+   {
+    "w": "das Drittel",
+    "ipa": "/das ˈdʁɪtl̩/",
+    "ar": "التلت",
+    "pron": "داس دريتل",
+    "pos": "Nomen",
+    "ex": "Ein Drittel bleibt übrig.",
+    "ex_ar": "التلت فاضل.",
+    "rel": "dritteln (يقسّم لتلاتة) · die Hälfte (النص)",
+    "use": "الجمع die Drittel. ein Drittel von + Dativ."
+   },
+   {
+    "w": "der Durchschnitt",
+    "ipa": "/deːɐ̯ ˈdʊʁçʃnɪt/",
+    "ar": "المتوسط",
+    "pron": "دير دورشنيط",
+    "pos": "Nomen",
+    "ex": "Im Durchschnitt lernen sie zwei Stunden täglich.",
+    "ex_ar": "في المتوسط بيدرسوا ساعتين يوميًا.",
+    "rel": "durchschnittlich (متوسط) · der Mittelwert (القيمة المتوسطة)",
+    "use": "im Durchschnitt = في المتوسط."
+   },
+   {
+    "w": "ungefähr",
+    "ipa": "/ˈʊnɡəfɛːɐ̯/",
+    "ar": "تقريبًا",
+    "pron": "أونجفير",
+    "pos": "Adverb",
+    "ex": "Ungefähr die Hälfte hat geantwortet.",
+    "ex_ar": "تقريبًا النص رد.",
+    "rel": "etwa (تقريبًا) · genau (بالظبط)",
+    "use": "بتيجي قبل الرقم: ungefähr zwanzig."
+   },
+   {
+    "w": "etwa",
+    "ipa": "/ˈɛtva/",
+    "ar": "تقريبًا",
+    "pron": "إتڤا",
+    "pos": "Adverb",
+    "ex": "Das kostet etwa zehn Euro.",
+    "ex_ar": "ده بيكلف حوالي عشرة يورو.",
+    "rel": "ungefähr (تقريبًا) · circa (حوالي)",
+    "use": "زي ungefähr بالظبط. في الكلام الرسمي circa كمان."
+   },
+   {
+    "w": "mindestens",
+    "ipa": "/ˈmɪndəstn̩s/",
+    "ar": "على الأقل",
+    "pron": "مينديستنس",
+    "pos": "Adverb",
+    "ex": "Mindestens drei Leute fehlen.",
+    "ex_ar": "على الأقل تلاتة ناقصين.",
+    "rel": "höchstens (على الأكثر) · wenigstens (على الأقل)",
+    "use": "عكسها höchstens."
+   },
+   {
+    "w": "höchstens",
+    "ipa": "/ˈhøːçstn̩s/",
+    "ar": "على الأكثر",
+    "pron": "هوشستنس",
+    "pos": "Adverb",
+    "ex": "Das dauert höchstens eine Stunde.",
+    "ex_ar": "ده بياخد ساعة على الأكثر.",
+    "rel": "mindestens (على الأقل) · maximal (بحد أقصى)",
+    "use": "بتحدد الحد الأعلى."
+   },
+   {
+    "w": "insgesamt",
+    "ipa": "/ɪnsɡəˈzamt/",
+    "ar": "الإجمالي / في المجموع",
+    "pron": "إنسجزامت",
+    "pos": "Adverb",
+    "ex": "Insgesamt haben 200 Leute teilgenommen.",
+    "ex_ar": "في المجموع ٢٠٠ شخص شاركوا.",
+    "rel": "zusammen (مع بعض) · die Summe (المجموع)",
+    "use": "بتيجي في أول الجملة والفعل بعديها مباشرة."
+   },
+   {
+    "w": "die Grafik",
+    "ipa": "/diː ˈɡʁaːfɪk/",
+    "ar": "الرسم البياني",
+    "pron": "دي جرافيك",
+    "pos": "Nomen",
+    "ex": "Die Grafik zeigt die Entwicklung seit 2020.",
+    "ex_ar": "الرسم بيوري التطور من ٢٠٢٠.",
+    "rel": "grafisch (بياني) · das Diagramm (المخطط)",
+    "use": "الجمع die Grafiken."
+   },
+   {
+    "w": "die Umfrage",
+    "ipa": "/diː ˈʊmfʁaːɡə/",
+    "ar": "الاستطلاع",
+    "pron": "دي أومفراجه",
+    "pos": "Nomen",
+    "ex": "Laut einer Umfrage sind die meisten zufrieden.",
+    "ex_ar": "حسب استطلاع، الأغلبية راضيين.",
+    "rel": "umfragen (يستطلع) · die Befragung (الاستجواب)",
+    "use": "الجمع die Umfragen. laut einer Umfrage = حسب استطلاع."
+   },
+   {
+    "w": "der Anstieg",
+    "ipa": "/deːɐ̯ ˈanʃtiːk/",
+    "ar": "الارتفاع / الزيادة",
+    "pron": "دير آنشتيج",
+    "pos": "Nomen",
+    "ex": "Der Anstieg der Preise ist deutlich.",
+    "ex_ar": "ارتفاع الأسعار واضح.",
+    "rel": "steigen (يزيد) · der Rückgang (التراجع)",
+    "use": "الجمع die Anstiege. عكسها der Rückgang."
+   },
+   {
+    "w": "das Problem",
+    "ipa": "/das pʁoˈbleːm/",
+    "ar": "المشكلة",
+    "pron": "داس پروبليم",
+    "pos": "Nomen",
+    "ex": "Das Problem ist nicht leicht zu lösen.",
+    "ex_ar": "المشكلة مش سهلة الحل.",
+    "rel": "problematisch (مشكل) · die Schwierigkeit (الصعوبة)",
+    "use": "الجمع die Probleme."
+   },
+   {
+    "w": "die Lösung",
+    "ipa": "/diː ˈløːzʊŋ/",
+    "ar": "الحل",
+    "pron": "دي لوزونج",
+    "pos": "Nomen",
+    "ex": "Wir brauchen eine schnelle Lösung.",
+    "ex_ar": "محتاجين حل سريع.",
+    "rel": "lösen (يحل) · die Antwort (الرد)",
+    "use": "الجمع die Lösungen."
+   },
+   {
+    "w": "lösen",
+    "ipa": "/ˈløːzn̩/",
+    "ar": "يحل",
+    "pron": "لوزن",
+    "pos": "Verb",
+    "ex": "Kannst du das Problem lösen?",
+    "ex_ar": "تقدر تحل المشكلة؟",
+    "rel": "die Lösung (الحل) · klären (يوضّح)",
+    "use": "الماضي: hat gelöst. وكمان معناها يفك (تذكرة)."
+   }
+  ],
+  "grammar": {
+   "title": "Komparativ von Adverbien und Zahlen beschreiben",
+   "ar": "الظروف بتتقارن زي الصفات: oft → öfter، viel → mehr، gern → lieber، bald → eher، gut → besser، hoch → höher، schnell → schneller. وبنستخدم immer + المقارنة لتعبير «بيفضل يزيد»: Die Zahl steigt immer schneller. وكمان بنقدر نضيف viel أو etwas قبل المقارنة لتقوية أو تخفيف المعنى: viel öfter (أكتر بكتير)، etwas besser (أحسن شوية). ولما نتكلم عن الأرقام: ungefähr/etwa (تقريبًا)، mindestens (على الأقل)، höchstens (على الأكثر)، insgesamt (الإجمالي)، im Durchschnitt (في المتوسط).",
+   "examples": [
+    [
+     "Die Preise werden immer höher.",
+     "الأسعار بتزيد وبتزيد."
+    ],
+    [
+     "Er kommt jetzt öfter als früher.",
+     "هو بييجي أكتر من زمان."
+    ],
+    [
+     "Ungefähr die Hälfte der Befragten war dagegen.",
+     "تقريبًا نص اللي اتسألوا كانوا ضد."
+    ],
+    [
+     "Mindestens zwanzig Prozent fehlen noch.",
+     "على الأقل عشرين في المية لسه ناقصين."
+    ],
+    [
+     "Insgesamt haben 200 Leute teilgenommen.",
+     "في المجموع ٢٠٠ شخص شاركوا."
+    ],
+    [
+     "Im Durchschnitt lernen sie zwei Stunden täglich.",
+     "في المتوسط بيدرسوا ساعتين يوميًا."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Er kommt mehr oft als früher.",
+     "Er kommt öfter als früher.",
+     "المقارنة من oft هي öfter، مش mehr oft."
+    ],
+    [
+     "Die Zahl steigt mehr und mehr schnell.",
+     "Die Zahl steigt immer schneller.",
+     "التعبير الصح: immer + المقارنة."
+    ],
+    [
+     "Mindestens von zwanzig Prozent fehlen.",
+     "Mindestens zwanzig Prozent fehlen.",
+     "mindestens بييجي قبل الرقم مباشرة بدون von."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du die Statistik gesehen?",
+    "ar": "شفت الإحصاء؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Der Anteil der Leute, die online kaufen, steigt immer schneller.",
+    "ar": "أيوه. نسبة اللي بيشتروا أونلاين بتزيد بسرعة أكتر وأكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Wie viel Prozent genau?",
+    "ar": "كام في المية بالظبط؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ungefähr vierzig Prozent, mindestens aber ein Drittel.",
+    "ar": "تقريبًا أربعين في المية، وعلى الأقل التلت."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Grafik zeigt einen Anstieg seit 2020?",
+    "ar": "والرسم بيوري ارتفاع من ٢٠٢٠؟"
+   },
+   {
+    "spk": "B",
+    "text": "Genau. Insgesamt ist die Entwicklung klar.",
+    "ar": "بالظبط. في المجموع التطور واضح."
+   },
+   {
+    "spk": "A",
+    "text": "Dann haben wir ein Problem weniger zu lösen.",
+    "ar": "يبقى عندنا مشكلة أقل نحلها."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Er kommt jetzt ___ als früher.",
+    "options": [
+     "öfter",
+     "mehr oft",
+     "oft mehr",
+     "öft"
+    ],
+    "answer": 0,
+    "why": "المقارنة من oft هي öfter."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Preise werden immer ___.",
+    "options": [
+     "höher",
+     "hoch mehr",
+     "mehr hoch",
+     "höchst"
+    ],
+    "answer": 0,
+    "why": "immer + المقارنة = بيفضل يزيد."
+   },
+   {
+    "type": "mcq",
+    "q": "___ zwanzig Prozent fehlen noch.",
+    "options": [
+     "Mindestens",
+     "Höchstens",
+     "Etwa",
+     "Insgesamt"
+    ],
+    "answer": 0,
+    "why": "mindestens = على الأقل."
+   },
+   {
+    "type": "mcq",
+    "q": "Das dauert ___ eine Stunde.",
+    "options": [
+     "höchstens",
+     "mindestens",
+     "insgesamt",
+     "ungefähr"
+    ],
+    "answer": 0,
+    "why": "höchstens = على الأكثر."
+   },
+   {
+    "type": "tf",
+    "q": "Die Steigerung von „viel“ ist „mehr“.",
+    "answer": true,
+    "why": "viel – mehr – am meisten."
+   },
+   {
+    "type": "fill",
+    "q": "___ die Hälfte der Studenten wohnt allein.",
+    "answers": [
+     "Ungefähr",
+     "Etwa"
+    ],
+    "why": "ungefähr/etwa = تقريبًا."
+   },
+   {
+    "type": "fill",
+    "q": "Der ___ der Frauen in diesem Beruf ist gestiegen.",
+    "answers": [
+     "Anteil"
+    ],
+    "why": "der Anteil = النسبة."
+   },
+   {
+    "type": "fill",
+    "q": "Kannst du das Problem ___?",
+    "answers": [
+     "lösen"
+    ],
+    "why": "lösen = يحل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "immer",
+     "Die",
+     "höher",
+     "Preise",
+     "werden"
+    ],
+    "answer": "Die Preise werden immer höher",
+    "hint": "الأسعار بتزيد وبتزيد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Durchschnitt",
+     "Im",
+     "zwei",
+     "sie",
+     "lernen",
+     "Stunden"
+    ],
+    "answer": "Im Durchschnitt lernen sie zwei Stunden",
+    "hint": "في المتوسط بيدرسوا ساعتين."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في المجموع ٢٠٠ شخص شاركوا.",
+    "answers": [
+     "Insgesamt haben 200 Leute teilgenommen",
+     "Insgesamt haben 200 Leute teilgenommen."
+    ],
+    "why": "insgesamt + الفعل + الفاعل."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Anstieg der Preise ist deutlich.",
+    "answers": [
+     "ارتفاع الأسعار واضح.",
+     "ارتفاع الأسعار واضح"
+    ],
+    "why": "der Anstieg = الارتفاع، deutlich = واضح."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Umfrage = ?",
+    "options": [
+     "الاستطلاع",
+     "الرسم البياني",
+     "المتوسط",
+     "النسبة"
+    ],
+    "answer": 0,
+    "why": "die Umfrage = الاستطلاع."
+   },
+   {
+    "type": "mcq",
+    "q": "Er lernt jetzt ___ als früher.",
+    "options": [
+     "besser",
+     "gut mehr",
+     "mehr gut",
+     "am besten"
+    ],
+    "answer": 0,
+    "why": "المقارنة من gut هي besser."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Lösung",
+     "Wir",
+     "eine",
+     "brauchen"
+    ],
+    "answer": "Wir brauchen eine Lösung",
+    "hint": "محتاجين حل."
+   },
+   {
+    "type": "mcq",
+    "q": "das Drittel = ?",
+    "options": [
+     "النص",
+     "التلت",
+     "الربع",
+     "المتوسط"
+    ],
+    "answer": 1,
+    "why": "das Drittel = التلت."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u21-l2",
+  "lang": "de",
+  "level": "B1",
+  "unit": 21,
+  "unit_title": "Nachrichten, Einkaufen und Veröffentlichen",
+  "order": 2,
+  "title": "Einkaufen und Mengen: bis und von ... bis",
+  "goal": "Mengen und Zeiten genau angeben: bis, von ... bis, ab, und die Wörter für Mengen beim Einkaufen.",
+  "explain_ar": "الدرس ده عن الشراء والكميات، وعن التعبير عن الوقت والمدى. von ... bis = من ... لـ: Der Laden ist von neun bis acht geöffnet. bis لوحدها = لحد: Ich warte bis Freitag. ab = من (بداية مستمرة): Ab Montag ist der Laden länger offen. وخد بالك من الكميات: بعد أسماء الوزن والكمية الاسم بيبقى جمع بدون أداة: zwei Kilo Äpfel، drei Liter Milch، ein Glas Wasser. والكلمات المهمة: die Menge (الكمية)، das Kilo (الكيلو)، das Gramm (الجرام)، der Liter (اللتر)، das Paket (الباكو)، die Packung (العلبة)، die Flasche (الأزازة)، die Dose (العلبة المعدن)، das Stück (القطعة)، halb (نص)، ein paar (شوية)، mehrere (كذا واحد)، genug (كفاية)، übrig (فاضل)، die Kasse (الكاشير).",
+  "vocab": [
+   {
+    "w": "bis",
+    "ipa": "/bɪs/",
+    "ar": "لحد / إلى",
+    "pron": "بيس",
+    "pos": "Präposition",
+    "ex": "Ich warte bis Freitag.",
+    "ex_ar": "هستنى لحد الجمعة.",
+    "rel": "bis zu (لحد) · von (من)",
+    "use": "بتحدد النهاية. مع الوقت: bis acht Uhr، ومع المكان: bis zur Ecke."
+   },
+   {
+    "w": "von ... bis",
+    "ipa": "/fɔn bɪs/",
+    "ar": "من ... لـ",
+    "pron": "فون بيس",
+    "pos": "Präposition",
+    "ex": "Der Laden ist von neun bis acht geöffnet.",
+    "ex_ar": "المحل فاتح من تسعة لتمانية.",
+    "rel": "ab (من) · zwischen (بين)",
+    "use": "بتحدد البداية والنهاية مع بعض. في الوقت والمكان."
+   },
+   {
+    "w": "ab",
+    "ipa": "/ap/",
+    "ar": "من (بداية)",
+    "pron": "آپ",
+    "pos": "Präposition",
+    "ex": "Ab Montag ist der Laden länger offen.",
+    "ex_ar": "من الاتنين المحل هيفضل فاتح أطول.",
+    "rel": "von ... an (من ... ورايح) · bis (لحد)",
+    "use": "ab + Dativ. بتستخدم للبداية المستمرة، وكمان في الأسعار: ab zehn Euro."
+   },
+   {
+    "w": "die Menge",
+    "ipa": "/diː ˈmɛŋə/",
+    "ar": "الكمية",
+    "pron": "دي مينجه",
+    "pos": "Nomen",
+    "ex": "Die Menge ist für zwei Personen genug.",
+    "ex_ar": "الكمية كفاية لشخصين.",
+    "rel": "mengenmäßig (كمي) · die Anzahl (العدد)",
+    "use": "الجمع die Mengen. eine große Menge = كمية كبيرة."
+   },
+   {
+    "w": "das Kilo",
+    "ipa": "/das ˈkiːlo/",
+    "ar": "الكيلو",
+    "pron": "داس كيلو",
+    "pos": "Nomen",
+    "ex": "Ein Kilo Tomaten, bitte.",
+    "ex_ar": "كيلو طماطم لو سمحت.",
+    "rel": "das Kilogramm (الكيلوجرام) · das Gramm (الجرام)",
+    "use": "الجمع die Kilo. بعدها الاسم جمع بدون أداة."
+   },
+   {
+    "w": "das Gramm",
+    "ipa": "/das ɡʁam/",
+    "ar": "الجرام",
+    "pron": "داس جرام",
+    "pos": "Nomen",
+    "ex": "Ich brauche zweihundert Gramm Käse.",
+    "ex_ar": "محتاج ميتين جرام جبنة.",
+    "rel": "das Kilo (الكيلو) · das Milligramm (الملليجرام)",
+    "use": "الجمع die Gramm (نفس الشكل)."
+   },
+   {
+    "w": "der Liter",
+    "ipa": "/deːɐ̯ ˈliːtɐ/",
+    "ar": "اللتر",
+    "pron": "دير ليتر",
+    "pos": "Nomen",
+    "ex": "Zwei Liter Milch, bitte.",
+    "ex_ar": "لترين لبن لو سمحت.",
+    "rel": "die Flüssigkeit (السائل) · das Milliliter (المللي)",
+    "use": "الجمع die Liter. للسوائل."
+   },
+   {
+    "w": "das Paket",
+    "ipa": "/das paˈkeːt/",
+    "ar": "الباكو / الطرد",
+    "pron": "داس باكيت",
+    "pos": "Nomen",
+    "ex": "Das Paket kommt morgen an.",
+    "ex_ar": "الباكو هيوصل بكرة.",
+    "rel": "packen (يحزم) · die Sendung (الشحنة)",
+    "use": "الجمع die Pakete. باكو كبير أو طرد بريد."
+   },
+   {
+    "w": "die Packung",
+    "ipa": "/diː ˈpakʊŋ/",
+    "ar": "العلبة / الباكيت",
+    "pron": "دي باكونج",
+    "pos": "Nomen",
+    "ex": "Eine Packung Kaffee, bitte.",
+    "ex_ar": "باكيت قهوة لو سمحت.",
+    "rel": "packen (يحزم) · das Paket (الطرد)",
+    "use": "الجمع die Packungen. باكيت صغير مغلف."
+   },
+   {
+    "w": "die Flasche",
+    "ipa": "/diː ˈflaʃə/",
+    "ar": "الأزازة",
+    "pron": "دي فلاشه",
+    "pos": "Nomen",
+    "ex": "Ich nehme eine Flasche Wasser.",
+    "ex_ar": "هاخد أزازة مية.",
+    "rel": "das Glas (الكوب) · die Dose (العلبة)",
+    "use": "الجمع die Flaschen."
+   },
+   {
+    "w": "die Dose",
+    "ipa": "/diː ˈdoːzə/",
+    "ar": "العلبة (معدن)",
+    "pron": "دي دوزه",
+    "pos": "Nomen",
+    "ex": "Zwei Dosen Tomaten, bitte.",
+    "ex_ar": "علبتين طماطم لو سمحت.",
+    "rel": "die Packung (الباكيت) · die Büchse (العلبة)",
+    "use": "الجمع die Dosen. علبة معدن زي التونة أو الطماطم."
+   },
+   {
+    "w": "das Stück",
+    "ipa": "/das ʃtʏk/",
+    "ar": "القطعة",
+    "pron": "داس شتوك",
+    "pos": "Nomen",
+    "ex": "Ich möchte drei Stück Kuchen.",
+    "ex_ar": "عايز تلات قطع كيك.",
+    "rel": "stückweise (بالقطعة) · der Teil (الجزء)",
+    "use": "الجمع die Stücke. في المحلات: drei Stück."
+   },
+   {
+    "w": "halb",
+    "ipa": "/halp/",
+    "ar": "نص",
+    "pron": "هالب",
+    "pos": "Adjektiv",
+    "ex": "Ein halbes Kilo Brot, bitte.",
+    "ex_ar": "نص كيلو عيش لو سمحت.",
+    "rel": "die Hälfte (النص) · ganz (كامل)",
+    "use": "قبل الاسم بيتصرّف: ein halbes Kilo، eine halbe Stunde."
+   },
+   {
+    "w": "ein paar",
+    "ipa": "/aɪ̯n paːɐ̯/",
+    "ar": "شوية",
+    "pron": "أين پار",
+    "pos": "Phrase",
+    "ex": "Ich brauche nur ein paar Äpfel.",
+    "ex_ar": "محتاج شوية تفاح بس.",
+    "rel": "einige (بعض) · ein Paar (جوز)",
+    "use": "ein paar = شوية (بدون تصريف). لكن ein Paar = جوز (فردتين)."
+   },
+   {
+    "w": "mehrere",
+    "ipa": "/ˈmeːʁəʁə/",
+    "ar": "كذا واحد / عدة",
+    "pron": "ميرِره",
+    "pos": "Pronomen",
+    "ex": "Mehrere Kunden haben sich beschwert.",
+    "ex_ar": "كذا عميل اشتكوا.",
+    "rel": "einige (بعض) · viele (كتير)",
+    "use": "أكتر من اتنين، وأقل من viele. بتصرّف زي الصفة."
+   },
+   {
+    "w": "genug",
+    "ipa": "/ɡəˈnuːk/",
+    "ar": "كفاية",
+    "pron": "جنوك",
+    "pos": "Adverb",
+    "ex": "Wir haben genug Milch.",
+    "ex_ar": "عندنا لبن كفاية.",
+    "rel": "ausreichend (كافٍ) · zu wenig (قليل أوي)",
+    "use": "بتيجي بعد الاسم أو قبله: genug Zeit / Zeit genug."
+   },
+   {
+    "w": "übrig",
+    "ipa": "/ˈyːbʁɪç/",
+    "ar": "فاضل",
+    "pron": "إيبريش",
+    "pos": "Adjektiv",
+    "ex": "Es ist noch ein Stück übrig.",
+    "ex_ar": "لسه فيه قطعة فاضلة.",
+    "rel": "übrig bleiben (يفضل) · restlich (متبقي)",
+    "use": "übrig bleiben = يفضل. بتستخدم للمنتجات والفلوس."
+   },
+   {
+    "w": "die Kasse",
+    "ipa": "/diː ˈkasə/",
+    "ar": "الكاشير",
+    "pron": "دي كاسه",
+    "pos": "Nomen",
+    "ex": "Bitte zahlen Sie an der Kasse.",
+    "ex_ar": "ادفع عند الكاشير لو سمحت.",
+    "rel": "kassieren (يحصّل) · bezahlen (يدفع)",
+    "use": "الجمع die Kassen. an der Kasse = عند الكاشير."
+   }
+  ],
+  "grammar": {
+   "title": "bis, von ... bis, ab und Mengenangaben",
+   "ar": "von ... bis بتحدد البداية والنهاية مع بعض: von neun bis acht. bis لوحدها بتحدد النهاية بس: bis Freitag. ab بتحدد بداية مستمرة: ab Montag. ولما نذكر كمية بعد اسم وزن أو مقياس، الاسم اللي بعده بيبقى جمع بدون أداة: zwei Kilo Äpfel، drei Liter Milch، ein Glas Wasser. وخد بالك من halb: بيتصرّف زي الصفة: ein halbes Kilo، eine halbe Stunde. وفيه فرق مهم: ein paar (شوية) مقابل ein Paar (جوز، فردتين).",
+   "examples": [
+    [
+     "Der Laden ist von neun bis acht geöffnet.",
+     "المحل فاتح من تسعة لتمانية."
+    ],
+    [
+     "Ich warte bis Freitag.",
+     "هستنى لحد الجمعة."
+    ],
+    [
+     "Ab Montag ist der Laden länger offen.",
+     "من الاتنين المحل هيفضل فاتح أطول."
+    ],
+    [
+     "Ich brauche zwei Kilo Tomaten.",
+     "محتاج كيلوين طماطم."
+    ],
+    [
+     "Ein halbes Kilo Brot, bitte.",
+     "نص كيلو عيش لو سمحت."
+    ],
+    [
+     "Es ist noch ein Stück übrig.",
+     "لسه فيه قطعة فاضلة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich warte bis zu Freitag.",
+     "Ich warte bis Freitag.",
+     "مع الأيام بنقول bis Freitag بدون zu."
+    ],
+    [
+     "Zwei Kilos Tomaten, bitte.",
+     "Zwei Kilo Tomaten, bitte.",
+     "das Kilo في الجمع بيبقى Kilo، مش Kilos (Kilos عامية)."
+    ],
+    [
+     "Ich brauche ein Paar Äpfel.",
+     "Ich brauche ein paar Äpfel.",
+     "ein paar = شوية؛ ein Paar = جوز."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wann hat der Supermarkt geöffnet?",
+    "ar": "السوبر ماركت فاتح إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Von sieben bis zweiundzwanzig Uhr, auch am Wochenende.",
+    "ar": "من سبعة لعشرين ساعة، وكمان في الويكند."
+   },
+   {
+    "spk": "A",
+    "text": "Gut. Ich brauche zwei Kilo Tomaten und eine Packung Kaffee.",
+    "ar": "كويس. محتاج كيلوين طماطم وباكيت قهوة."
+   },
+   {
+    "spk": "B",
+    "text": "Und Milch? Wir haben nur noch eine halbe Flasche.",
+    "ar": "ولبن؟ عندنا نص أزازة بس."
+   },
+   {
+    "spk": "A",
+    "text": "Dann nehmen wir zwei Liter. Ist noch Geld übrig?",
+    "ar": "يبقى ناخد لترين. فيه فلوس فاضلة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, genug. Aber wir müssen noch an die Kasse.",
+    "ar": "أيوه، كفاية. بس لسه لازم نروح الكاشير."
+   },
+   {
+    "spk": "A",
+    "text": "Ab morgen kaufen wir einmal pro Woche, das spart Zeit.",
+    "ar": "من بكرة هنشتري مرة في الأسبوع، ده بيوفر وقت."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Der Laden ist ___ neun ___ acht geöffnet.",
+    "options": [
+     "von ... bis",
+     "ab ... bis",
+     "bis ... von",
+     "seit ... bis"
+    ],
+    "answer": 0,
+    "why": "von ... bis = من ... لـ."
+   },
+   {
+    "type": "mcq",
+    "q": "___ Montag ist der Laden länger offen.",
+    "options": [
+     "Ab",
+     "Bis",
+     "Von",
+     "Seit"
+    ],
+    "answer": 0,
+    "why": "ab = من (بداية مستمرة)."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich brauche zwei ___ Tomaten.",
+    "options": [
+     "Kilo",
+     "Kilos",
+     "Kilogramm",
+     "Kilo von"
+    ],
+    "answer": 0,
+    "why": "بعد الكمية الاسم جمع بدون أداة: zwei Kilo Tomaten."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich möchte ___ Kilo Brot.",
+    "options": [
+     "ein halbes",
+     "ein halb",
+     "eine halbe",
+     "einen halben"
+    ],
+    "answer": 0,
+    "why": "das Kilo محايد: ein halbes Kilo."
+   },
+   {
+    "type": "tf",
+    "q": "„ein paar“ bedeutet „einige“, „ein Paar“ bedeutet zwei zusammengehörende Dinge.",
+    "answer": true,
+    "why": "ein paar = شوية، ein Paar = جوز."
+   },
+   {
+    "type": "fill",
+    "q": "Bitte zahlen Sie an der ___.",
+    "answers": [
+     "Kasse"
+    ],
+    "why": "an der Kasse = عند الكاشير."
+   },
+   {
+    "type": "fill",
+    "q": "Es ist noch ein Stück ___.",
+    "answers": [
+     "übrig"
+    ],
+    "why": "übrig = فاضل."
+   },
+   {
+    "type": "fill",
+    "q": "Wir haben ___ Milch für alle.",
+    "answers": [
+     "genug"
+    ],
+    "why": "genug = كفاية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bis",
+     "Ich",
+     "Freitag",
+     "warte"
+    ],
+    "answer": "Ich warte bis Freitag",
+    "hint": "هستنى لحد الجمعة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Flasche",
+     "eine",
+     "Ich",
+     "Wasser",
+     "nehme"
+    ],
+    "answer": "Ich nehme eine Flasche Wasser",
+    "hint": "هاخد أزازة مية."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "محتاج كيلوين طماطم.",
+    "answers": [
+     "Ich brauche zwei Kilo Tomaten",
+     "Ich brauche zwei Kilo Tomaten."
+    ],
+    "why": "بعد الكمية الاسم جمع بدون أداة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Es ist noch ein Stück übrig.",
+    "answers": [
+     "لسه فيه قطعة فاضلة.",
+     "لسه فيه قطعة فاضلة"
+    ],
+    "why": "übrig = فاضل، das Stück = القطعة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Packung = ?",
+    "options": [
+     "الباكيت",
+     "الأزازة",
+     "القطعة",
+     "الكاشير"
+    ],
+    "answer": 0,
+    "why": "die Packung = الباكيت/العلبة المغلفة."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben nur noch eine ___ Flasche Milch.",
+    "options": [
+     "halbe",
+     "halb",
+     "halbes",
+     "halber"
+    ],
+    "answer": 0,
+    "why": "die Flasche مؤنث: eine halbe Flasche."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Dosen",
+     "Zwei",
+     "bitte",
+     "Tomaten"
+    ],
+    "answer": "Zwei Dosen Tomaten bitte",
+    "hint": "علبتين طماطم لو سمحت."
+   },
+   {
+    "type": "mcq",
+    "q": "der Liter = ?",
+    "options": [
+     "اللتر",
+     "الجرام",
+     "الكيلو",
+     "القطعة"
+    ],
+    "answer": 0,
+    "why": "der Liter = اللتر."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u21-l3",
+  "lang": "de",
+  "level": "B1",
+  "unit": 21,
+  "unit_title": "Nachrichten, Einkaufen und Veröffentlichen",
+  "order": 3,
+  "title": "Bücher und Veröffentlichen: betontes doch",
+  "goal": "Über Bücher sprechen und die Partikel doch richtig einsetzen: Erinnerung, Überraschung, Ermutigung und Widerspruch.",
+  "explain_ar": "الدرس ده عن الكتب والنشر، وعن كلمة صغيرة بس مهمة جدًا: doch. هي مش بس «لكن»، لكن كمان بتستخدم كأداة تأكيد في الكلام اليومي: (1) للتذكير: Du weißt doch, dass ich früh arbeite. (2) للاستغراب: Das ist doch klar! (3) للتشجيع أو الاقتراح: Komm doch mit! (4) للرد على كلام منفي: Du kommst nicht? – Ich komme doch! وموقعها في الجملة بعد الفعل المصرّف أو بعد الضمير. والكلمات المهمة: das Buch (الكتاب)، der Autor (المؤلف)، der Verlag (دار النشر)، die Auflage (الطبعة)، das Kapitel (الفصل)، die Figur (الشخصية)، der Roman (الرواية)، die Handlung (الأحداث)، die Rezension (المراجعة)، empfehlen (ينصح بـ)، spannend (مشوّق)، langweilig (ممل)، der Bestseller (الأكثر مبيعًا)، die Ausgabe (الإصدار)، die Lesung (قراءة عامة)، der Leser (القارئ).",
+  "vocab": [
+   {
+    "w": "das Buch",
+    "ipa": "/das buːx/",
+    "ar": "الكتاب",
+    "pron": "داس بوخ",
+    "pos": "Nomen",
+    "ex": "Das Buch hat über dreihundert Seiten.",
+    "ex_ar": "الكتاب فيه أكتر من تلت مية صفحة.",
+    "rel": "der Band (المجلد) · der Roman (الرواية)",
+    "use": "الجمع die Bücher."
+   },
+   {
+    "w": "der Autor",
+    "ipa": "/deːɐ̯ ˈaʊ̯toːɐ̯/",
+    "ar": "المؤلف",
+    "pron": "دير أوتور",
+    "pos": "Nomen",
+    "ex": "Der Autor lebt in Berlin.",
+    "ex_ar": "المؤلف عايش في برلين.",
+    "rel": "die Autorin (المؤلفة) · der Schriftsteller (الكاتب)",
+    "use": "الجمع die Autoren. المؤنث die Autorin."
+   },
+   {
+    "w": "der Verlag",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈlaːk/",
+    "ar": "دار النشر",
+    "pron": "دير فيرلاج",
+    "pos": "Nomen",
+    "ex": "Der Verlag hat das Buch gedruckt.",
+    "ex_ar": "دار النشر طبعت الكتاب.",
+    "rel": "verlegen (ينشر) · der Druck (الطبع)",
+    "use": "الجمع die Verlage."
+   },
+   {
+    "w": "die Auflage",
+    "ipa": "/diː ˈaʊ̯flaːɡə/",
+    "ar": "الطبعة",
+    "pron": "دي أوفلاجه",
+    "pos": "Nomen",
+    "ex": "Die erste Auflage war schnell verkauft.",
+    "ex_ar": "الطبعة الأولى اتباعت بسرعة.",
+    "rel": "auflagen (يضع) · die Ausgabe (الإصدار)",
+    "use": "الجمع die Auflagen. الطبعة بمعنى عدد النسخ المطبوعة."
+   },
+   {
+    "w": "das Kapitel",
+    "ipa": "/das kaˈpɪtl̩/",
+    "ar": "الفصل",
+    "pron": "داس كاپيتل",
+    "pos": "Nomen",
+    "ex": "Das dritte Kapitel ist am besten.",
+    "ex_ar": "الفصل التالت هو الأحسن.",
+    "rel": "der Abschnitt (الجزء) · die Seite (الصفحة)",
+    "use": "الجمع die Kapitel."
+   },
+   {
+    "w": "die Figur",
+    "ipa": "/diː fiˈɡuːɐ̯/",
+    "ar": "الشخصية",
+    "pron": "دي فيجور",
+    "pos": "Nomen",
+    "ex": "Die Hauptfigur ist sehr sympathisch.",
+    "ex_ar": "الشخصية الرئيسية محبوبة جدًا.",
+    "rel": "die Person (الشخص) · die Rolle (الدور)",
+    "use": "الجمع die Figuren. die Hauptfigur = الشخصية الرئيسية."
+   },
+   {
+    "w": "der Roman",
+    "ipa": "/deːɐ̯ ʁoˈmaːn/",
+    "ar": "الرواية",
+    "pron": "دير رومان",
+    "pos": "Nomen",
+    "ex": "Der Roman spielt im 19. Jahrhundert.",
+    "ex_ar": "أحداث الرواية في القرن التسعتاشر.",
+    "rel": "die Erzählung (الحكاية) · die Novelle (الأقصوصة)",
+    "use": "الجمع die Romane."
+   },
+   {
+    "w": "die Handlung",
+    "ipa": "/diː ˈhandlʊŋ/",
+    "ar": "الأحداث / الحبكة",
+    "pron": "دي هاندلونج",
+    "pos": "Nomen",
+    "ex": "Die Handlung ist ein bisschen langsam.",
+    "ex_ar": "الأحداث بطيئة شوية.",
+    "rel": "handeln (يتصرف) · die Geschichte (القصة)",
+    "use": "الجمع die Handlungen. في الأدب = أحداث العمل."
+   },
+   {
+    "w": "die Rezension",
+    "ipa": "/diː ʁet͡sɛnˈzi̯oːn/",
+    "ar": "المراجعة النقدية",
+    "pron": "دي ريتسينزيون",
+    "pos": "Nomen",
+    "ex": "Die Rezension war sehr positiv.",
+    "ex_ar": "المراجعة كانت إيجابية جدًا.",
+    "rel": "rezensieren (يراجع) · die Kritik (النقد)",
+    "use": "الجمع die Rezensionen."
+   },
+   {
+    "w": "empfehlen",
+    "ipa": "/ɛmˈpfeːlən/",
+    "ar": "ينصح بـ",
+    "pron": "إمبفيلن",
+    "pos": "Verb",
+    "ex": "Kannst du mir ein Buch empfehlen?",
+    "ex_ar": "تقدر تنصحني بكتاب؟",
+    "rel": "die Empfehlung (التوصية) · raten (ينصح)",
+    "use": "غير منتظم: empfahl، hat empfohlen. empfehlen + Dativ للشخص + Akkusativ للحاجة."
+   },
+   {
+    "w": "spannend",
+    "ipa": "/ˈʃpanənt/",
+    "ar": "مشوّق",
+    "pron": "شپاننت",
+    "pos": "Adjektiv",
+    "ex": "Das Buch ist unglaublich spannend.",
+    "ex_ar": "الكتاب مشوّق بشكل لا يُصدق.",
+    "rel": "die Spannung (التشويق) · interessant (شيّق)",
+    "use": "عكسها langweilig. بتستخدم للأفلام والكتب والقصص."
+   },
+   {
+    "w": "langweilig",
+    "ipa": "/ˈlaŋvaɪ̯lɪç/",
+    "ar": "ممل",
+    "pron": "لانجڤايليش",
+    "pos": "Adjektiv",
+    "ex": "Der Anfang war etwas langweilig.",
+    "ex_ar": "البداية كانت مملة شوية.",
+    "rel": "die Langeweile (الملل) · spannend (مشوّق)",
+    "use": "عكسها spannend."
+   },
+   {
+    "w": "der Bestseller",
+    "ipa": "/deːɐ̯ ˈbɛstˌsɛlɐ/",
+    "ar": "الأكثر مبيعًا",
+    "pron": "دير بيستسيلر",
+    "pos": "Nomen",
+    "ex": "Das Buch wurde ein Bestseller.",
+    "ex_ar": "الكتاب بقى من الأكثر مبيعًا.",
+    "rel": "verkaufen (يبيع) · der Erfolg (النجاح)",
+    "use": "الجمع die Bestseller. كلمة إنجليزية مستخدمة في الألماني."
+   },
+   {
+    "w": "die Ausgabe",
+    "ipa": "/diː ˈaʊ̯sɡaːbə/",
+    "ar": "الإصدار / النسخة",
+    "pron": "دي أوسجابه",
+    "pos": "Nomen",
+    "ex": "Ich habe eine ältere Ausgabe.",
+    "ex_ar": "عندي نسخة أقدم.",
+    "rel": "ausgeben (يصرف) · die Auflage (الطبعة)",
+    "use": "الجمع die Ausgaben. وكمان معناها المصاريف."
+   },
+   {
+    "w": "die Lesung",
+    "ipa": "/diː ˈleːzʊŋ/",
+    "ar": "قراءة عامة (للكتاب)",
+    "pron": "دي ليزونج",
+    "pos": "Nomen",
+    "ex": "Die Lesung findet im Kulturzentrum statt.",
+    "ex_ar": "القراءة العامة بتتعمل في المركز الثقافي.",
+    "rel": "lesen (يقرأ) · der Leser (القارئ)",
+    "use": "الجمع die Lesungen. حدث بيقرأ فيه المؤلف من كتابه."
+   },
+   {
+    "w": "der Leser",
+    "ipa": "/deːɐ̯ ˈleːzɐ/",
+    "ar": "القارئ",
+    "pron": "دير ليزر",
+    "pos": "Nomen",
+    "ex": "Der Leser erfährt erst am Ende die Wahrheit.",
+    "ex_ar": "القارئ بيعرف الحقيقة في الآخر بس.",
+    "rel": "lesen (يقرأ) · die Leserin (القارئة)",
+    "use": "الجمع die Leser."
+   },
+   {
+    "w": "der Druck",
+    "ipa": "/deːɐ̯ dʁʊk/",
+    "ar": "الطبع",
+    "pron": "دير دروك",
+    "pos": "Nomen",
+    "ex": "Das Buch ist im Druck.",
+    "ex_ar": "الكتاب تحت الطبع.",
+    "rel": "drucken (يطبع) · der Drucker (الطابعة)",
+    "use": "im Druck sein = تحت الطبع. وكمان معناها الضغط."
+   },
+   {
+    "w": "die Geschichte",
+    "ipa": "/diː ɡəˈʃɪçtə/",
+    "ar": "القصة / التاريخ",
+    "pron": "دي جشيشتِه",
+    "pos": "Nomen",
+    "ex": "Die Geschichte hat ein offenes Ende.",
+    "ex_ar": "القصة نهايتها مفتوحة.",
+    "rel": "erzählen (يحكي) · die Historie (التاريخ)",
+    "use": "الجمع die Geschichten. وكمان معناها التاريخ كعلم."
+   }
+  ],
+  "grammar": {
+   "title": "Die Partikel doch",
+   "ar": "doch كلمة صغيرة بس بتغيّر نبرة الجملة كلها. استخداماتها: (1) تذكير بحاجة الطرف التاني عارفها: Du weißt doch, dass ich früh arbeite. (2) استغراب أو تأكيد إن الحاجة واضحة: Das ist doch klar! (3) اقتراح أو تشجيع: Komm doch mit! / Lies doch mal dieses Buch! (4) رد على سؤال أو كلام منفي: Du kommst nicht? – Ich komme doch. وخد بالك من الموقع: doch بتيجي في وسط الجملة بعد الفعل المصرّف أو بعد الضمير، مش في آخر الجملة. ولو جت في أول الجملة فهي «لكن»: Doch das ist ein anderes Thema.",
+   "examples": [
+    [
+     "Du weißt doch, dass ich früh arbeite.",
+     "أنت عارف إني بشتغل بدري."
+    ],
+    [
+     "Das ist doch klar!",
+     "ده واضح طبعًا!"
+    ],
+    [
+     "Komm doch mit!",
+     "تعالى معانا!"
+    ],
+    [
+     "Du kommst nicht? – Ich komme doch.",
+     "مش جاي؟ – لأ، جاي."
+    ],
+    [
+     "Lies doch mal dieses Buch, es ist spannend.",
+     "اقرا الكتاب ده، هو مشوّق."
+    ],
+    [
+     "Kannst du mir ein Buch empfehlen?",
+     "تقدر تنصحني بكتاب؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "Das ist klar doch!",
+     "Das ist doch klar!",
+     "doch بتيجي في وسط الجملة، مش في الآخر."
+    ],
+    [
+     "Du kommst nicht? – Ja, ich komme.",
+     "Du kommst nicht? – Doch, ich komme.",
+     "للرد على كلام منفي بالتأكيد بنستخدم doch."
+    ],
+    [
+     "Ich empfehle dir das Buch zu lesen schnell.",
+     "Ich empfehle dir, das Buch schnell zu lesen.",
+     "empfehlen + Dativ + ... zu + مصدر في الآخر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du den neuen Roman schon gelesen?",
+    "ar": "قريت الرواية الجديدة خلاص؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich war begeistert. Die Handlung ist wirklich spannend.",
+    "ar": "أيوه، كنت متحمس. الأحداث مشوقة فعلًا."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Figuren?",
+    "ar": "والشخصيات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Hauptfigur ist toll. Du kennst doch den Autor, oder?",
+    "ar": "الشخصية الرئيسية جميلة. أنت عارف المؤلف، صح؟"
+   },
+   {
+    "spk": "A",
+    "text": "Nein, ich kenne ihn nicht.",
+    "ar": "لأ، مش عارفه."
+   },
+   {
+    "spk": "B",
+    "text": "Dann lies doch mal seine Rezensionen. Das hilft dir sicher.",
+    "ar": "يبقى اقرا مراجعاته. ده هيساعدك أكيد."
+   },
+   {
+    "spk": "A",
+    "text": "Gute Idee. Ich gehe doch am Samstag in die Lesung.",
+    "ar": "فكرة حلوة. أنا هروح القراءة العامة يوم السبت."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Du weißt ___, dass ich früh arbeite.",
+    "options": [
+     "doch",
+     "aber",
+     "sondern",
+     "denn"
+    ],
+    "answer": 0,
+    "why": "doch للتذكير بحاجة الطرف التاني عارفها."
+   },
+   {
+    "type": "mcq",
+    "q": "Du kommst nicht? – ___, ich komme!",
+    "options": [
+     "Doch",
+     "Ja",
+     "Nein",
+     "Genau"
+    ],
+    "answer": 0,
+    "why": "الرد على كلام منفي بالتأكيد بـ doch."
+   },
+   {
+    "type": "mcq",
+    "q": "Kannst du mir ein Buch ___?",
+    "options": [
+     "empfehlen",
+     "empfiehlst",
+     "empfohlen",
+     "empfehle"
+    ],
+    "answer": 0,
+    "why": "مع kannst بييجي المصدر في الآخر: empfehlen."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Handlung war etwas ___.",
+    "options": [
+     "langweilig",
+     "spannend",
+     "langweile",
+     "gelangweilt"
+    ],
+    "answer": 0,
+    "why": "langweilig = ممل، وبتوصف الحاجة نفسها."
+   },
+   {
+    "type": "tf",
+    "q": "Die Partikel „doch“ steht im Mittelfeld des Satzes.",
+    "answer": true,
+    "why": "doch بتيجي في وسط الجملة، مش في الآخر."
+   },
+   {
+    "type": "fill",
+    "q": "Der ___ hat das Buch geschrieben.",
+    "answers": [
+     "Autor"
+    ],
+    "why": "der Autor = المؤلف."
+   },
+   {
+    "type": "fill",
+    "q": "Das dritte ___ ist am besten.",
+    "answers": [
+     "Kapitel"
+    ],
+    "why": "das Kapitel = الفصل."
+   },
+   {
+    "type": "fill",
+    "q": "Die erste ___ war schnell verkauft.",
+    "answers": [
+     "Auflage"
+    ],
+    "why": "die Auflage = الطبعة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "doch",
+     "Das",
+     "klar",
+     "ist"
+    ],
+    "answer": "Das ist doch klar",
+    "hint": "ده واضح طبعًا!"
+   },
+   {
+    "type": "order",
+    "words": [
+     "mir",
+     "Kannst",
+     "Buch",
+     "du",
+     "ein",
+     "empfehlen"
+    ],
+    "answer": "Kannst du mir ein Buch empfehlen",
+    "hint": "تقدر تنصحني بكتاب؟"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "تعالى معانا!",
+    "answers": [
+     "Komm doch mit",
+     "Komm doch mit!",
+     "Komm doch mit."
+    ],
+    "why": "doch للاقتراح والتشجيع: Komm doch mit!"
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Rezension war sehr positiv.",
+    "answers": [
+     "المراجعة كانت إيجابية جدًا.",
+     "المراجعة كانت إيجابية جدا"
+    ],
+    "why": "die Rezension = المراجعة النقدية، positiv = إيجابي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Verlag = ?",
+    "options": [
+     "دار النشر",
+     "المؤلف",
+     "الطبعة",
+     "الفصل"
+    ],
+    "answer": 0,
+    "why": "der Verlag = دار النشر."
+   },
+   {
+    "type": "mcq",
+    "q": "Lies ___ mal dieses Buch!",
+    "options": [
+     "doch",
+     "aber",
+     "denn",
+     "weil"
+    ],
+    "answer": 0,
+    "why": "doch للاقتراح والتشجيع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Bestseller",
+     "Das",
+     "ein",
+     "wurde",
+     "Buch"
+    ],
+    "answer": "Das Buch wurde ein Bestseller",
+    "hint": "الكتاب بقى من الأكثر مبيعًا."
+   },
+   {
+    "type": "mcq",
+    "q": "die Lesung = ?",
+    "options": [
+     "قراءة عامة",
+     "المراجعة",
+     "الشخصية",
+     "الإصدار"
+    ],
+    "answer": 0,
+    "why": "die Lesung = قراءة عامة من كتاب."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u21-test",
+  "lang": "de",
+  "level": "B1",
+  "unit": 21,
+  "unit_title": "Nachrichten, Einkaufen und Veröffentlichen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 21: Nachrichten, Zahlen und Probleme: Komparativ von Adverbien · Einkaufen und Mengen: bis und von ... bis · Bücher und Veröffentlichen: betontes doch",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 21 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 21. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Nachrichten, Zahlen und Probleme: Komparativ von Adverbien / Einkaufen und Mengen: bis und von ... bis / Bücher und Veröffentlichen: betontes doch). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "halb",
+    "ipa": "/halp/",
+    "ar": "نص",
+    "pron": "هالب",
+    "pos": "Adjektiv",
+    "ex": "Ein halbes Kilo Brot, bitte.",
+    "ex_ar": "نص كيلو عيش لو سمحت.",
+    "rel": "die Hälfte (النص) · ganz (كامل)",
+    "use": "قبل الاسم بيتصرّف: ein halbes Kilo، eine halbe Stunde."
+   },
+   {
+    "w": "langweilig",
+    "ipa": "/ˈlaŋvaɪ̯lɪç/",
+    "ar": "ممل",
+    "pron": "لانجڤايليش",
+    "pos": "Adjektiv",
+    "ex": "Der Anfang war etwas langweilig.",
+    "ex_ar": "البداية كانت مملة شوية.",
+    "rel": "die Langeweile (الملل) · spannend (مشوّق)",
+    "use": "عكسها spannend."
+   },
+   {
+    "w": "der Autor",
+    "ipa": "/deːɐ̯ ˈaʊ̯toːɐ̯/",
+    "ar": "المؤلف",
+    "pron": "دير أوتور",
+    "pos": "Nomen",
+    "ex": "Der Autor lebt in Berlin.",
+    "ex_ar": "المؤلف عايش في برلين.",
+    "rel": "die Autorin (المؤلفة) · der Schriftsteller (الكاتب)",
+    "use": "الجمع die Autoren. المؤنث die Autorin."
+   },
+   {
+    "w": "die Statistik",
+    "ipa": "/diː ʃtaˈtɪstɪk/",
+    "ar": "الإحصاء",
+    "pron": "دي شتاتيستيك",
+    "pos": "Nomen",
+    "ex": "Die Statistik zeigt einen klaren Trend.",
+    "ex_ar": "الإحصاء بيوري اتجاه واضح.",
+    "rel": "statistisch (إحصائي) · die Grafik (الرسم)",
+    "use": "الجمع die Statistiken."
+   },
+   {
+    "w": "mehrere",
+    "ipa": "/ˈmeːʁəʁə/",
+    "ar": "كذا واحد / عدة",
+    "pron": "ميرِره",
+    "pos": "Pronomen",
+    "ex": "Mehrere Kunden haben sich beschwert.",
+    "ex_ar": "كذا عميل اشتكوا.",
+    "rel": "einige (بعض) · viele (كتير)",
+    "use": "أكتر من اتنين، وأقل من viele. بتصرّف زي الصفة."
+   },
+   {
+    "w": "das Prozent",
+    "ipa": "/das pʁoˈt͡sɛnt/",
+    "ar": "في المية",
+    "pron": "داس پروتسينت",
+    "pos": "Nomen",
+    "ex": "Zwanzig Prozent der Befragten waren dagegen.",
+    "ex_ar": "عشرين في المية من اللي اتسألوا كانوا ضد.",
+    "rel": "prozentual (نسبي) · der Anteil (النسبة)",
+    "use": "بعد Prozent الاسم بيبقى بدون أداة في الجمع: zwanzig Prozent der Leute."
+   },
+   {
+    "w": "das Problem",
+    "ipa": "/das pʁoˈbleːm/",
+    "ar": "المشكلة",
+    "pron": "داس پروبليم",
+    "pos": "Nomen",
+    "ex": "Das Problem ist nicht leicht zu lösen.",
+    "ex_ar": "المشكلة مش سهلة الحل.",
+    "rel": "problematisch (مشكل) · die Schwierigkeit (الصعوبة)",
+    "use": "الجمع die Probleme."
+   },
+   {
+    "w": "die Dose",
+    "ipa": "/diː ˈdoːzə/",
+    "ar": "العلبة (معدن)",
+    "pron": "دي دوزه",
+    "pos": "Nomen",
+    "ex": "Zwei Dosen Tomaten, bitte.",
+    "ex_ar": "علبتين طماطم لو سمحت.",
+    "rel": "die Packung (الباكيت) · die Büchse (العلبة)",
+    "use": "الجمع die Dosen. علبة معدن زي التونة أو الطماطم."
+   }
+  ],
+  "grammar": {
+   "title": "Komparativ von Adverbien und Zahlen beschreiben",
+   "ar": "الظروف بتتقارن زي الصفات: oft → öfter، viel → mehr، gern → lieber، bald → eher، gut → besser، hoch → höher، schnell → schneller. وبنستخدم immer + المقارنة لتعبير «بيفضل يزيد»: Die Zahl steigt immer schneller. وكمان بنقدر نضيف viel أو etwas قبل المقارنة لتقوية أو تخفيف المعنى: viel öfter (أكتر بكتير)، etwas besser (أحسن شوية). ولما نتكلم عن الأرقام: ungefähr/etwa (تقريبًا)، mindestens (على الأقل)، höchstens (على الأكثر)، insgesamt (الإجمالي)، im Durchschnitt (في المتوسط).",
+   "examples": [
+    [
+     "Die Preise werden immer höher.",
+     "الأسعار بتزيد وبتزيد."
+    ],
+    [
+     "Er kommt jetzt öfter als früher.",
+     "هو بييجي أكتر من زمان."
+    ],
+    [
+     "Ungefähr die Hälfte der Befragten war dagegen.",
+     "تقريبًا نص اللي اتسألوا كانوا ضد."
+    ],
+    [
+     "Mindestens zwanzig Prozent fehlen noch.",
+     "على الأقل عشرين في المية لسه ناقصين."
+    ],
+    [
+     "Insgesamt haben 200 Leute teilgenommen.",
+     "في المجموع ٢٠٠ شخص شاركوا."
+    ],
+    [
+     "Im Durchschnitt lernen sie zwei Stunden täglich.",
+     "في المتوسط بيدرسوا ساعتين يوميًا."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Er kommt mehr oft als früher.",
+     "Er kommt öfter als früher.",
+     "المقارنة من oft هي öfter، مش mehr oft."
+    ],
+    [
+     "Die Zahl steigt mehr und mehr schnell.",
+     "Die Zahl steigt immer schneller.",
+     "التعبير الصح: immer + المقارنة."
+    ],
+    [
+     "Mindestens von zwanzig Prozent fehlen.",
+     "Mindestens zwanzig Prozent fehlen.",
+     "mindestens بييجي قبل الرقم مباشرة بدون von."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du die Statistik gesehen?",
+    "ar": "شفت الإحصاء؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Der Anteil der Leute, die online kaufen, steigt immer schneller.",
+    "ar": "أيوه. نسبة اللي بيشتروا أونلاين بتزيد بسرعة أكتر وأكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Wie viel Prozent genau?",
+    "ar": "كام في المية بالظبط؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ungefähr vierzig Prozent, mindestens aber ein Drittel.",
+    "ar": "تقريبًا أربعين في المية، وعلى الأقل التلت."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Grafik zeigt einen Anstieg seit 2020?",
+    "ar": "والرسم بيوري ارتفاع من ٢٠٢٠؟"
+   },
+   {
+    "spk": "B",
+    "text": "Genau. Insgesamt ist die Entwicklung klar.",
+    "ar": "بالظبط. في المجموع التطور واضح."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"halb\" auf Arabisch?",
+    "options": [
+     "المراجعة النقدية",
+     "نص",
+     "الإجمالي / في المجموع",
+     "الشخصية"
+    ],
+    "answer": 1,
+    "why": "halb = نص"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"langweilig\" auf Arabisch?",
+    "options": [
+     "المتوسط",
+     "لحد / إلى",
+     "الشخصية",
+     "ممل"
+    ],
+    "answer": 3,
+    "why": "langweilig = ممل"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Autor\" auf Arabisch?",
+    "options": [
+     "على الأقل",
+     "الأحداث / الحبكة",
+     "المؤلف",
+     "الشخصية"
+    ],
+    "answer": 2,
+    "why": "der Autor = المؤلف"
+   },
+   {
+    "type": "fill",
+    "q": "___ zeigt einen klaren Trend.",
+    "answers": [
+     "Die Statistik"
+    ],
+    "why": "الكلمة المناسبة هنا: die Statistik (الإحصاء)"
+   },
+   {
+    "type": "fill",
+    "q": "___ Kunden haben sich beschwert.",
+    "answers": [
+     "Mehrere"
+    ],
+    "why": "الكلمة المناسبة هنا: mehrere (كذا واحد / عدة)"
+   },
+   {
+    "type": "fill",
+    "q": "Zwanzig ___ der Befragten waren dagegen.",
+    "answers": [
+     "Prozent"
+    ],
+    "why": "الكلمة المناسبة هنا: das Prozent (في المية)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "lösen",
+     "zu",
+     "Das",
+     "leicht",
+     "Problem",
+     "nicht",
+     "ist"
+    ],
+    "answer": "Das Problem ist nicht leicht zu lösen",
+    "hint": "المشكلة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Dosen",
+     "bitte",
+     "Zwei",
+     "Tomaten"
+    ],
+    "answer": "Zwei Dosen Tomaten, bitte",
+    "hint": "العلبة (معدن)"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "نص كيلو عيش لو سمحت.",
+    "answers": [
+     "Ein halbes Kilo Brot, bitte."
+    ],
+    "why": "نص كيلو عيش لو سمحت. = Ein halbes Kilo Brot, bitte."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "البداية كانت مملة شوية.",
+    "answers": [
+     "Der Anfang war etwas langweilig."
+    ],
+    "why": "البداية كانت مملة شوية. = Der Anfang war etwas langweilig."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Autor lebt in Berlin.",
+    "answers": [
+     "المؤلف عايش في برلين."
+    ],
+    "why": "Der Autor lebt in Berlin. = المؤلف عايش في برلين."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Statistik zeigt einen klaren Trend.",
+    "answers": [
+     "الإحصاء بيوري اتجاه واضح."
+    ],
+    "why": "Die Statistik zeigt einen klaren Trend. = الإحصاء بيوري اتجاه واضح."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"mehrere\"?",
+    "options": [
+     "الرسم البياني",
+     "الإجمالي / في المجموع",
+     "الكيلو",
+     "كذا واحد / عدة"
+    ],
+    "answer": 3,
+    "why": "mehrere = كذا واحد / عدة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Prozent\"?",
+    "options": [
+     "في المية",
+     "ينصح بـ",
+     "على الأكثر",
+     "التلت"
+    ],
+    "answer": 0,
+    "why": "das Prozent = في المية"
+   },
+   {
+    "type": "order",
+    "words": [
+     "lösen",
+     "Das",
+     "leicht",
+     "zu",
+     "nicht",
+     "ist",
+     "Problem"
+    ],
+    "answer": "Das Problem ist nicht leicht zu lösen",
+    "hint": "المشكلة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Tomaten",
+     "Zwei",
+     "bitte",
+     "Dosen"
+    ],
+    "answer": "Zwei Dosen Tomaten, bitte",
+    "hint": "العلبة (معدن)"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
