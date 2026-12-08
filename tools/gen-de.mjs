@@ -43,10 +43,10 @@ const SPEC = `Return ONE JSON object (no markdown fences) with exactly these fie
 "quiz":[4-5 items of type mcq or order]}
 Hard rules: German must be 100% correct, natural and idiomatic at exactly this CEFR level, with correct case endings, articles, verb forms and word order; nouns in vocab carry their article (der/die/das) inside "w"; "ipa" is real German IPA; "pron" is Arabic letters, not Latin; every mcq has exactly one correct option; for "order" the answer must be the words joined by single spaces and words must be a shuffled permutation of the answer; Arabic is Egyptian dialect, not MSA-only; no politics, no real people, nothing offensive.`;
 
-async function gem(system, user, tries = 8) {
+async function gem(system, user, tries = 8, slot = 0) {
   let last;
   for (let t = 0; t < tries; t++) {
-    const model = MODELS[t % MODELS.length];
+    const model = MODELS[(t + slot) % MODELS.length];
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST', signal: AbortSignal.timeout(180000),
@@ -84,7 +84,7 @@ function extra(l, level) {
   return e;
 }
 
-async function one(level, unit, ord, unitTitle, topic) {
+async function one(level, unit, ord, unitTitle, topic, slot = 0) {
   const want = { id: `de-${level.toLowerCase()}-u${unit}-l${ord}`, lang: 'de', level, unit, order: ord };
   const f = path.join(DIR, want.id + '.json');
   if (fs.existsSync(f)) return 'cached ' + want.id;
@@ -92,13 +92,13 @@ async function one(level, unit, ord, unitTitle, topic) {
   const user = `Write lesson ${want.id}: lang "de", level "${level}", unit ${unit} titled "${unitTitle}", order ${ord}, topic "${topic}". Use exactly these id, lang, level, unit, unit_title, order values.`;
   let lesson, errs = ['not generated'];
   for (let a = 0; a < 4 && errs.length; a++) {
-    lesson = await gem(sys, user + (a ? ` The previous attempt had these problems, fix them: ${errs.join('; ')}` : ''));
+    lesson = await gem(sys, user + (a ? ` The previous attempt had these problems, fix them: ${errs.join('; ')}` : ''), 8, slot + a);
     errs = [...validate(lesson, want), ...extra(lesson, level)];
   }
   if (errs.length) return 'FAILED ' + want.id + ': ' + errs.join('; ');
   const rsys = `You are a strict native German teacher and an Egyptian Arabic editor reviewing a CEFR ${level} German lesson for Arabic speakers. Check every German sentence for correctness, naturalness, article/case endings, verb position, and CEFR level fit; check every Arabic translation; check that each mcq has exactly one correct option and the answer index points to it; check fill answers and order permutations. Fix every problem. Return the full corrected lesson as ONE JSON object in the same format, plus a top-level field "review_changes": array of short strings (empty array if none). ${SPEC}`;
   let rev, changes = [];
-  try { rev = await gem(rsys, JSON.stringify(lesson)); changes = rev.review_changes || []; delete rev.review_changes; } catch (e) { rev = null; }
+  try { rev = await gem(rsys, JSON.stringify(lesson), 8, slot + 1); changes = rev.review_changes || []; delete rev.review_changes; } catch (e) { rev = null; }
   const e2 = rev ? [...validate(rev, want), ...extra(rev, level)] : ['no reviewer output'];
   const final = rev && !e2.length ? rev : lesson;
   final.reviewed = { by: rev && !e2.length ? 'gemini-second-pass' : 'gemini-first-pass-only', changes: rev && !e2.length ? changes : ['reviewer failed: ' + e2.join('; ')], at: new Date().toISOString().slice(0, 10), humanReviewed: false };
@@ -110,14 +110,25 @@ async function one(level, unit, ord, unitTitle, topic) {
 }
 
 if (process.argv[2] === '--assemble') {
+  const wantLevel = process.argv[3] ? process.argv[3].toUpperCase() : null;
+  const from = process.argv[4] ? Number(process.argv[4]) : null;
+  const to = process.argv[5] ? Number(process.argv[5]) : null;
   const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => f.endsWith('.json')) : [];
+  const all = files.map(f => JSON.parse(fs.readFileSync(path.join(DIR, f))));
+  // only publish a unit when all three teaching lessons of it exist in the cache
+  const byUnit = {};
+  for (const l of all) { const k = l.level + ':' + l.unit; (byUnit[k] ??= new Set()).add(l.order); }
+  const complete = new Set(Object.entries(byUnit).filter(([, ords]) => [1, 2, 3].every(o => ords.has(o))).map(([k]) => k));
+  const inScope = l => (!wantLevel || l.level === wantLevel) && (from === null || (l.unit >= from && l.unit <= to));
+  const picked = all.filter(l => inScope(l) && complete.has(l.level + ':' + l.unit));
   const by = {};
-  for (const f of files) { const l = JSON.parse(fs.readFileSync(path.join(DIR, f))); (by[l.lang + '-' + l.level.toLowerCase()] ??= []).push(l); }
+  for (const l of picked) (by[l.lang + '-' + l.level.toLowerCase()] ??= []).push(l);
   for (const [k, ls] of Object.entries(by)) {
     const of = path.join(ROOT, 'content', k + '.json');
     const ex = fs.existsSync(of) ? JSON.parse(fs.readFileSync(of)) : [];
     const ids = new Set(ls.map(x => x.id));
-    const merged = [...ls, ...ex.filter(x => !ids.has(x.id))];
+    const keep = ex.filter(x => !ids.has(x.id));
+    const merged = [...ls, ...keep];
     for (const l of merged) l.rev = REV;
     merged.sort((a, b) => a.unit - b.unit || a.order - b.order);
     fs.writeFileSync(of, JSON.stringify(merged, null, 1));
@@ -133,7 +144,7 @@ if (process.argv[2] === '--assemble') {
   PLAN[level].forEach(([ut, topics], ui) => {
     const u = ui + 1;
     if (range && (u < range[0] || u > range[1])) return;
-    topics.forEach((tp, ti) => jobs.push([level, u, ti + 1, ut, tp]));
+    topics.forEach((tp, ti) => jobs.push([level, u, ti + 1, ut, tp, jobs.length]));
   });
   const t0 = Date.now(); const q = [...jobs]; const res = [];
   await Promise.all(Array.from({ length: CONC }, async () => {
