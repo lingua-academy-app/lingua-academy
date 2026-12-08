@@ -1892,263 +1892,504 @@
   "unit_title": "Gesellschaft und Ideen",
   "order": 1,
   "title": "Umwelt und globale Themen",
-  "goal": "Discuss environmental issues and global challenges using appropriate B2 vocabulary and complex sentence structures.",
-  "explain_ar": "أهلاً بيك في درس جديد! النهاردة هنتكلم عن مواضيع عالمية تهم الكل زي البيئة والتغير المناخي. عشان تعبر عن رأيك كويس في المستوي ده، لازم تستخدم كلمات قوية زي Nachhaltigkeit (الاستدامة) و Klimawandel (التغير المناخي). مثلاً نقدر نقول: 'Es ist wichtig, dass wir die Umwelt schützen' (من المهم أن نحمي البيئة). هنتعلم كمان إزاي نربط الجمل ببعضها عشان كلامنا يبيبقى أكتر إقناع وأكثر احترافية.",
+  "goal": "Über Klima und Umwelt sachlich sprechen: Ursachen und Folgen beschreiben, Maßnahmen nennen und sich verpflichten.",
+  "explain_ar": "الدرس ده عن البيئة والمواضيع العالمية. هتتعلم توصف الأسباب والنتائج بأسلوب موضوعي: Der Ausstoß von CO2 führt zu ... / hat zur Folge, dass ...، وتتكلم عن الإجراءات: Emissionen senken، Energie einsparen، den Ausbau erneuerbarer Energien fördern. وكمان هتتعلم تعبّر عن الالتزام: sich verpflichten, ... zu + مصدر. وكلمات مهمة: der Klimawandel (تغير المناخ)، der Treibhauseffekt (ظاهرة الاحتباس الحراري)، die Emission (الانبعاث)، der Ausstoß (الانبعاث/الإخراج)، erneuerbar (متجدد)، nachhaltig (مستدام)، verschmutzen (يلوّث)، die Verschmutzung (التلوث)، die Erderwärmung (ارتفاع حرارة الأرض)، der Meeresspiegel (منسوب البحر)، die Dürre (الجفاف)، die Überschwemmung (الفيضان)، das Artensterben (انقراض الأنواع)، der Artenschutz (حماية الأنواع)، der Ausbau (التوسع)، einsparen (يوفّر)، senken (يخفّض)، sich verpflichten (يلتزم)، das Abkommen (الاتفاقية)، global (عالمي).",
   "vocab": [
    {
     "w": "der Klimawandel",
-    "ar": "التغير المناخي",
-    "pron": "دير كليما-فاندل",
+    "ipa": "/deːɐ̯ ˈkliːmaˌvandl̩/",
+    "ar": "تغير المناخ",
+    "pron": "دير كليماڤاندل",
     "pos": "Nomen",
-    "ex": "Der Klimawandel ist eine große Bedrohung für unseren Planeten.",
-    "ex_ar": "التغير المناخي هو تهديد كبير لكوكبنا."
+    "ex": "Der Klimawandel ist eine der größten Herausforderungen.",
+    "ex_ar": "تغير المناخ من أكبر التحديات.",
+    "rel": "das Klima (المناخ) · die Erderwärmung (ارتفاع الحرارة)",
+    "use": "بدون جمع. بيتكلم عن الظاهرة العامة."
    },
    {
-    "w": "die Nachhaltigkeit",
-    "ar": "الاستدامة",
-    "pron": "دي ناخ-هالتجكايت",
+    "w": "der Treibhauseffekt",
+    "ipa": "/deːɐ̯ ˈtʁaɪ̯phaʊ̯sʔɛˌfɛkt/",
+    "ar": "ظاهرة الاحتباس الحراري",
+    "pron": "دير ترايپهاوسإفيكت",
     "pos": "Nomen",
-    "ex": "Nachhaltigkeit spielt in der modernen Wirtschaft eine wichtige Rolle.",
-    "ex_ar": "تلعب الاستدامة دوراً مهمًا في الاقتصاد الحديث."
+    "ex": "Der Treibhauseffekt verstärkt sich.",
+    "ex_ar": "ظاهرة الاحتباس الحراري بتزيد.",
+    "rel": "das Treibhaus (الصوبة) · die Erwärmung (الارتفاع)",
+    "use": "مصطلح علمي ثابت. ohne Plural."
    },
    {
-    "w": "reduzieren",
-    "ar": "يقلل",
-    "pron": "ريدوتسيرين",
+    "w": "die Emission",
+    "ipa": "/diː emɪˈsi̯oːn/",
+    "ar": "الانبعاث",
+    "pron": "دي إميسيون",
+    "pos": "Nomen",
+    "ex": "Die Emissionen müssen deutlich sinken.",
+    "ex_ar": "الانبعاثات لازم تقل بشكل واضح.",
+    "rel": "der Ausstoß (الانبعاث) · ausstoßen (يبعث)",
+    "use": "غالبًا جمع: die Emissionen. في التقارير الرسمية."
+   },
+   {
+    "w": "der Ausstoß",
+    "ipa": "/deːɐ̯ ˈaʊ̯sʃtoːs/",
+    "ar": "الانبعاث / الإخراج",
+    "pron": "دير أوسشتوس",
+    "pos": "Nomen",
+    "ex": "Der Ausstoß von CO2 ist gestiegen.",
+    "ex_ar": "انبعاث ثاني أكسيد الكربون زاد.",
+    "rel": "die Emission (الانبعاث) · ausstoßen (يبعث)",
+    "use": "غالبًا بدون جمع. der Ausstoß von + Dativ."
+   },
+   {
+    "w": "erneuerbar",
+    "ipa": "/ɛɐ̯ˈnɔɪ̯ɐbaːɐ̯/",
+    "ar": "متجدد",
+    "pron": "إرنويِربار",
+    "pos": "Adjektiv",
+    "ex": "Erneuerbare Energien werden immer wichtiger.",
+    "ex_ar": "الطاقات المتجددة بتبقى أهم يوم عن يوم.",
+    "rel": "die Energie (الطاقة) · nachhaltig (مستدام)",
+    "use": "بتستخدم مع Energien كتعبير ثابت."
+   },
+   {
+    "w": "nachhaltig",
+    "ipa": "/ˈnaːxhaltɪç/",
+    "ar": "مستدام",
+    "pron": "ناخهالتيش",
+    "pos": "Adjektiv",
+    "ex": "Wir brauchen nachhaltige Lösungen.",
+    "ex_ar": "محتاجين حلول مستدامة.",
+    "rel": "die Nachhaltigkeit (الاستدامة) · dauerhaft (دائم)",
+    "use": "في سياق البيئة والاقتصاد. وكمان معناها «بشكل مؤثر»."
+   },
+   {
+    "w": "verschmutzen",
+    "ipa": "/fɛɐ̯ˈʃmʊt͡sn̩/",
+    "ar": "يلوّث",
+    "pron": "فيرشموتسن",
     "pos": "Verb",
-    "ex": "Wir müssen unseren CO2-Ausstoß drastisch reduzieren.",
-    "ex_ar": "يجب علينا تقليل انبعاثات ثاني أكسيد الكربون بشكل جذري."
-   },
-   {
-    "w": "erneuerbare Energien",
-    "ar": "طاقات متجددة",
-    "pron": "إيرنوييرباري إينيرجين",
-    "pos": "Nomen",
-    "ex": "Erneuerbare Energien sind die Zukunft der Stromerzeugung.",
-    "ex_ar": "الطاقات المتجددة هي مستقبل توليد الكهرباء."
+    "ex": "Plastik verschmutzt die Meere.",
+    "ex_ar": "البلاستيك بيلوّث البحار.",
+    "rel": "die Verschmutzung (التلوث) · sauber (نظيف)",
+    "use": "الماضي: hat verschmutzt. + Akkusativ."
    },
    {
     "w": "die Verschmutzung",
+    "ipa": "/diː fɛɐ̯ˈʃmʊt͡sʊŋ/",
     "ar": "التلوث",
-    "pron": "دي فيرشموتسونغ",
+    "pron": "دي فيرشموتسونج",
     "pos": "Nomen",
-    "ex": "Die Verschmutzung der Meere nimmt leider immer weiter zu.",
-    "ex_ar": "تلوث البحار في تزايد للأسف باستمرار."
+    "ex": "Die Verschmutzung der Luft nimmt ab.",
+    "ex_ar": "تلوث الهوا بيقل.",
+    "rel": "verschmutzen (يلوّث) · die Belastung (التحميل)",
+    "use": "الجمع die Verschmutzungen. die Luftverschmutzung = تلوث الهوا."
    },
    {
-    "w": "verantwortlich",
-    "ar": "مسؤول",
-    "pron": "فيرانفورتليش",
-    "pos": "Adjektiv",
-    "ex": "Jeder Einzelne ist für die Zukunft der Umwelt verantwortlich.",
-    "ex_ar": "كل فرد مسؤول عن مستقبل البيئة."
-   },
-   {
-    "w": "das Bewusstsein",
-    "ar": "الوعي",
-    "pron": "داس بي-فوسزباين",
+    "w": "die Erderwärmung",
+    "ipa": "/diː ˈeːɐ̯tʔɛɐ̯ˌvɛʁmʊŋ/",
+    "ar": "ارتفاع حرارة الأرض",
+    "pron": "دي إيرتإرڤيرمونج",
     "pos": "Nomen",
-    "ex": "Wir müssen das Bewusstsein für Umweltschutz schärfen.",
-    "ex_ar": "يجب أن نرفع مستوى الوعي بحماية البيئة."
+    "ex": "Die Erderwärmung hat Folgen für alle.",
+    "ex_ar": "ارتفاع حرارة الأرض ليه نتائج على الكل.",
+    "rel": "die Erde (الأرض) · die Erwärmung (الارتفاع)",
+    "use": "بدون جمع. مصطلح رسمي."
    },
    {
-    "w": "schützen",
-    "ar": "يحمي",
-    "pron": "شوتسين",
+    "w": "der Meeresspiegel",
+    "ipa": "/deːɐ̯ ˈmeːʁəsˌʃpiːɡl̩/",
+    "ar": "منسوب البحر",
+    "pron": "دير ميرِسشپيجل",
+    "pos": "Nomen",
+    "ex": "Der Meeresspiegel steigt jährlich.",
+    "ex_ar": "منسوب البحر بيزيد كل سنة.",
+    "rel": "das Meer (البحر) · der Pegel (المقياس)",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "die Dürre",
+    "ipa": "/diː ˈdʏʁə/",
+    "ar": "الجفاف",
+    "pron": "دي دورِه",
+    "pos": "Nomen",
+    "ex": "Die Dürre hat die Ernte zerstört.",
+    "ex_ar": "الجفاف خرب المحصول.",
+    "rel": "trocken (جاف) · der Regenmangel (نقص المطر)",
+    "use": "الجمع die Dürren."
+   },
+   {
+    "w": "die Überschwemmung",
+    "ipa": "/diː yːbɐˈʃvɛmʊŋ/",
+    "ar": "الفيضان",
+    "pron": "دي إيبرشڤيمونج",
+    "pos": "Nomen",
+    "ex": "Nach dem Regen gab es schwere Überschwemmungen.",
+    "ex_ar": "بعد المطر كان فيه فيضانات قوية.",
+    "rel": "überschwemmen (يغرق) · die Flut (المد)",
+    "use": "الجمع die Überschwemmungen."
+   },
+   {
+    "w": "das Artensterben",
+    "ipa": "/das ˈaːɐ̯tn̩ˌʃtɛʁbn̩/",
+    "ar": "انقراض الأنواع",
+    "pron": "داس آرتنشتيربن",
+    "pos": "Nomen",
+    "ex": "Das Artensterben schreitet schnell voran.",
+    "ex_ar": "انقراض الأنواع بيتقدم بسرعة.",
+    "rel": "die Art (النوع) · der Artenschutz (الحماية)",
+    "use": "بدون جمع. مصطلح بيئي."
+   },
+   {
+    "w": "der Artenschutz",
+    "ipa": "/deːɐ̯ ˈaːɐ̯tn̩ʃʊt͡s/",
+    "ar": "حماية الأنواع",
+    "pron": "دير آرتنشوتس",
+    "pos": "Nomen",
+    "ex": "Der Artenschutz braucht internationale Zusammenarbeit.",
+    "ex_ar": "حماية الأنواع محتاجة تعاون دولي.",
+    "rel": "die Art (النوع) · schützen (يحمي)",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Ausbau",
+    "ipa": "/deːɐ̯ ˈaʊ̯sbaʊ̯/",
+    "ar": "التوسع / التطوير",
+    "pron": "دير أوسباو",
+    "pos": "Nomen",
+    "ex": "Der Ausbau der Windkraft geht voran.",
+    "ex_ar": "التوسع في طاقة الرياح بيتقدم.",
+    "rel": "ausbauen (يوسّع) · der Rückbau (التقليص)",
+    "use": "der Ausbau von + Dativ. بدون جمع غالبًا."
+   },
+   {
+    "w": "einsparen",
+    "ipa": "/ˈaɪ̯nʃpaːʁən/",
+    "ar": "يوفّر",
+    "pron": "أينشپارن",
     "pos": "Verb",
-    "ex": "Es ist unsere Pflicht, die Natur zu schützen.",
-    "ex_ar": "من واجبنا حماية الطبيعة."
+    "ex": "Haushalte können viel Energie einsparen.",
+    "ex_ar": "البيوت تقدر توفر طاقة كتير.",
+    "rel": "die Einsparung (التوفير) · sparen (يوفّر)",
+    "use": "فعل منفصل: spart ein، hat eingespart. + Akkusativ."
+   },
+   {
+    "w": "senken",
+    "ipa": "/ˈzɛŋkn̩/",
+    "ar": "يخفّض",
+    "pron": "زينكن",
+    "pos": "Verb",
+    "ex": "Die Regierung will die Emissionen senken.",
+    "ex_ar": "الحكومة عايزة تخفض الانبعاثات.",
+    "rel": "sinken (يقل) · reduzieren (يقلل)",
+    "use": "senken + Akkusativ = يخفّض حاجة. الفرق: sinken = يقل بنفسه."
+   },
+   {
+    "w": "sich verpflichten",
+    "ipa": "/zɪç fɛɐ̯ˈp͡flɪçtn̩/",
+    "ar": "يلتزم",
+    "pron": "زيش فيرپفليشتن",
+    "pos": "Verb",
+    "ex": "Die Länder verpflichten sich, weniger CO2 auszustoßen.",
+    "ex_ar": "الدول بتلتزم بانبعاث كربون أقل.",
+    "rel": "die Verpflichtung (الالتزام) · zusagen (يوافق)",
+    "use": "sich verpflichten, ... zu + مصدر. انعكاسي."
+   },
+   {
+    "w": "das Abkommen",
+    "ipa": "/das ˈapkɔmən/",
+    "ar": "الاتفاقية",
+    "pron": "داس آپكومن",
+    "pos": "Nomen",
+    "ex": "Das Abkommen wurde von vielen Staaten unterzeichnet.",
+    "ex_ar": "الاتفاقية اتوقعت من دول كتير.",
+    "rel": "der Vertrag (العقد) · die Vereinbarung (الاتفاق)",
+    "use": "الجمع die Abkommen. اتفاقية دولية."
+   },
+   {
+    "w": "global",
+    "ipa": "/ɡloˈbaːl/",
+    "ar": "عالمي",
+    "pron": "جلوبال",
+    "pos": "Adjektiv",
+    "ex": "Das Problem ist global und braucht globale Lösungen.",
+    "ex_ar": "المشكلة عالمية ومحتاجة حلول عالمية.",
+    "rel": "die Globalisierung (العولمة) · weltweit (على مستوى العالم)",
+    "use": "بتستخدم للظواهر اللي بتخص العالم كله."
    }
   ],
   "grammar": {
-   "title": "Kausale Konnektoren (weil, da, deshalb, deswegen)",
-   "ar": "في مستوى B2 هتحتاج تربط الجمل بطريقة أوضح. هنستخدم الروابط السببية عشان نشرح الأسباب والنتائج زي 'weil' و 'da' (بسبب/لأن) و 'deshalb' و 'deswegen' (لهذا السبب). خد بالك من موقع الفعل في الجملة!",
+   "title": "Ursachen und Folgen sachlich beschreiben",
+   "ar": "في المواضيع العالمية بنستخدم أسلوب موضوعي فيه: (1) السبب والنتيجة: Der Ausstoß von CO2 führt zu einer Erwärmung. / Das hat zur Folge, dass ... / Verantwortlich dafür ist ... (2) الإجراءات: Emissionen senken، Energie einsparen، den Ausbau erneuerbarer Energien fördern — لاحظ الأسلوب الاسمي (Nominalstil) الشائع في التقارير. (3) الالتزام: sich verpflichten, ... zu + مصدر: Die Länder verpflichten sich, weniger CO2 auszustoßen. (4) المبني للمجهول: Es wurde beschlossen, dass ... / Die Regeln werden verschärft. وخد بالك إن senken بمعنى يخفّض حاجة (بمفعول)، لكن sinken بمعنى يقل لوحده.",
    "examples": [
     [
-     "Wir müssen handeln, weil die Zeit knapp ist.",
-     "يجب أن نتصرف لأن الوقت قليل."
+     "Der Ausstoß von CO2 führt zu einer Erderwärmung.",
+     "انبعاث ثاني أكسيد الكربون بيؤدي لارتفاع حرارة الأرض."
     ],
     [
-     "Da die Ressourcen begrenzt sind, müssen wir recyceln.",
-     "بما أن الموارد محدودة، فيجب علينا إعادة التدوير."
+     "Das hat zur Folge, dass der Meeresspiegel steigt.",
+     "ده نتيجته إن منسوب البحر بيزيد."
     ],
     [
-     "Das Klima erwärmt sich; deshalb schmelzen die Gletscher.",
-     "المناخ يرتفع حرارته؛ ولهذا تذوب الأنهار الجليدية."
+     "Haushalte können viel Energie einsparen.",
+     "البيوت تقدر توفر طاقة كتير."
+    ],
+    [
+     "Die Länder verpflichten sich, weniger CO2 auszustoßen.",
+     "الدول بتلتزم بانبعاث كربون أقل."
+    ],
+    [
+     "Der Ausbau erneuerbarer Energien geht zu langsam voran.",
+     "التوسع في الطاقات المتجددة بطيء أوي."
+    ],
+    [
+     "Es wurde beschlossen, die Emissionen bis 2030 zu senken.",
+     "اتقرر تخفيض الانبعاثات لحد ٢٠٣٠."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Die Emissionen werden gesunken.",
+     "Die Emissionen werden gesenkt.",
+     "senken (يخفّض) بياخد مفعول؛ sinken (يقل) مابياخدش مفعول: Die Emissionen sinken."
+    ],
+    [
+     "Das führt einer Erwärmung.",
+     "Das führt zu einer Erwärmung.",
+     "führen zu + Dativ."
+    ],
+    [
+     "Die Länder verpflichten, weniger auszustoßen.",
+     "Die Länder verpflichten sich, weniger auszustoßen.",
+     "sich verpflichten انعكاسي."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Hast du den Bericht über den Klimawandel gestern gesehen?",
-    "ar": "هل رأيت التقرير عن التغير المناخي أمبارح؟"
+    "text": "Was steht heute auf der Tagesordnung der Konferenz?",
+    "ar": "إيه في جدول أعمال المؤتمر النهاردة؟"
    },
    {
     "spk": "B",
-    "text": "Ja, er war sehr schockierend. Die Verschmutzung der Meere ist schlimmer als gedacht.",
-    "ar": "أيوه، كان صادم جداً. تلوث البحار أسوأ مما كان متوقعاً."
+    "text": "Vor allem der Klimawandel und der Ausstoß von CO2.",
+    "ar": "قبل كل حاجة تغير المناخ وانبعاث ثاني أكسيد الكربون."
    },
    {
     "spk": "A",
-    "text": "Genau deshalb müssen wir mehr auf Nachhaltigkeit achten und weniger Plastik nutzen.",
-    "ar": "بالضبط عشان كده لازم نركز أكتر على الاستدامة ونستخدم بلاستيك أقل."
+    "text": "Gibt es neue Zahlen zur Erderwärmung?",
+    "ar": "فيه أرقام جديدة عن ارتفاع حرارة الأرض؟"
    },
    {
     "spk": "B",
-    "text": "Da hast du recht. Jedes Unternehmen sollte erneuerbare Energien verwenden.",
-    "ar": "معاك حق. كل شركة المفروض تستخدم طاقات متجددة."
+    "text": "Ja. Die Forschung zeigt, dass die Dürren zunehmen und der Meeresspiegel steigt.",
+    "ar": "أيوه. البحث بيوري إن الجفاف بيزيد ومنسوب البحر بيطلع."
    },
    {
     "spk": "A",
-    "text": "Und wir als Bürger sind auch verantwortlich, unseren CO2-Ausstoß zu reduzieren.",
-    "ar": "وإحنا كمواطنين مسؤولين برضه إننا ن قلل انبعاثات ثاني أكسيد الكربون."
+    "text": "Und welche Maßnahmen werden vorgeschlagen?",
+    "ar": "وإيه الإجراءات اللي بتتقترح؟"
    },
    {
     "spk": "B",
-    "text": "Absolut. Nur gemeinsam können wir die Umwelt effektiv schützen.",
-    "ar": "طبعاً. بس مع بعض نقدر نحمي البيئة بشكل فعال."
+    "text": "Der Ausbau erneuerbarer Energien und mehr Artenschutz.",
+    "ar": "التوسع في الطاقات المتجددة وحماية أكتر للأنواع."
+   },
+   {
+    "spk": "A",
+    "text": "Können die Länder sich auf ein Abkommen verpflichten?",
+    "ar": "الدول تقدر تلتزم باتفاقية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das ist offen. Ohne verbindliche Ziele bleibt es bei Absichtserklärungen.",
+    "ar": "ده لسه مفتوح. من غير أهداف ملزمة، هيفضل كلام نوايا."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Welches Wort passt: 'Wir müssen erneuerbare Energien ___, um das Klima zu retten.'",
+    "q": "Der Ausstoß von CO2 führt ___ einer Erderwärmung.",
     "options": [
-     "verbrauchen",
-     "nutzen",
-     "ignorieren",
-     "vernichten"
+     "zu",
+     "auf",
+     "für",
+     "über"
     ],
-    "answer": 1,
-    "why": "الكلمة المناسبة هي nutzen (نستخدم) لأن الطاقات المتجددة يتم استخدامها لحماية المناخ."
+    "answer": 0,
+    "why": "führen zu + Dativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Emissionen müssen deutlich ___.",
+    "options": [
+     "sinken",
+     "senken",
+     "gesunken",
+     "sinkend"
+    ],
+    "answer": 0,
+    "why": "sinken = يقل بنفسه، وده المناسب هنا لأن الانبعاثات هي الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Regierung will die Emissionen ___.",
+    "options": [
+     "senken",
+     "sinken",
+     "gesenkt",
+     "sinkend"
+    ],
+    "answer": 0,
+    "why": "senken + Akkusativ = يخفّض."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Länder verpflichten ___, weniger CO2 auszustoßen.",
+    "options": [
+     "sich",
+     "ihnen",
+     "sie",
+     "uns"
+    ],
+    "answer": 0,
+    "why": "sich verpflichten انعكاسي."
    },
    {
     "type": "tf",
-    "q": "Das Wort 'Nachhaltigkeit' bedeutet auf Arabisch 'التلوث'.",
-    "answer": false,
-    "why": "خطأ، Nachhaltigkeit تعني الاستدامة، بينما التلوث يعني Verschmutzung."
+    "q": "„nachhaltig“ bedeutet, dass etwas dauerhaft und umweltschonend ist.",
+    "answer": true,
+    "why": "nachhaltig = مستدام."
    },
    {
     "type": "fill",
-    "q": "Wir müssen handeln, ___ die Zeit knapp ist.",
+    "q": "Haushalte können viel Energie ___.",
     "answers": [
-     "weil",
-     "da"
+     "einsparen"
     ],
-    "why": "نستخدم weil أو da للتعبير عن السبب بمعنى لأن."
+    "why": "einsparen = يوفّر."
+   },
+   {
+    "type": "fill",
+    "q": "Der ___ der Windkraft geht voran.",
+    "answers": [
+     "Ausbau"
+    ],
+    "why": "der Ausbau = التوسع."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ hat die Ernte zerstört.",
+    "answers": [
+     "Dürre"
+    ],
+    "why": "die Dürre = الجفاف."
+   },
+   {
+    "type": "fill",
+    "q": "Das ___ wurde von vielen Staaten unterzeichnet.",
+    "answers": [
+     "Abkommen"
+    ],
+    "why": "das Abkommen = الاتفاقية."
    },
    {
     "type": "order",
     "words": [
-     "wichtig",
-     "ist",
-     "Es",
-     "die",
-     "zu",
-     "schützen",
-     "Umwelt"
+     "steigt",
+     "Der",
+     "jährlich",
+     "Meeresspiegel"
     ],
-    "answer": "Es ist wichtig die Umwelt zu schützen",
-    "hint": "رتب الجملة للقول بأن حماية البيئة أمر مهم."
+    "answer": "Der Meeresspiegel steigt jährlich",
+    "hint": "منسوب البحر بيزيد كل سنة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Energien",
+     "Erneuerbare",
+     "wichtiger",
+     "werden",
+     "immer"
+    ],
+    "answer": "Erneuerbare Energien werden immer wichtiger",
+    "hint": "الطاقات المتجددة بتبقى أهم يوم عن يوم."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "يجب علينا تقليل التلوث لحماية كوكبنا.",
+    "prompt": "التوسع في الطاقات المتجددة بطيء أوي.",
     "answers": [
-     "Wir müssen die Verschmutzung reduzieren, um unseren Planeten zu schützen.",
-     "Wir müssen die Verschmutzung reduzieren um unseren Planeten zu schützen."
+     "Der Ausbau erneuerbarer Energien geht zu langsam voran",
+     "Der Ausbau erneuerbarer Energien geht zu langsam voran."
     ],
-    "why": "الترجمة الصحيحة تستخدم الفعل reduzieren والتركيبة um... zu schützen."
+    "why": "der Ausbau + Genitiv، vorangehen = يتقدم."
    },
    {
-    "type": "mcq",
-    "q": "Welche Konjunktion ist kausal?",
-    "options": [
-     "weil",
-     "aber",
-     "und",
-     "obwohl"
-    ],
-    "answer": 0,
-    "why": "weil هي أداة ربط سببية (kausale Konjunktion) تستخدم لبيان السبب."
-   },
-   {
-    "type": "tf",
-    "q": "Das Verb 'schützen' bedeutet auf Arabisch 'يحمي'.",
-    "answer": true,
-    "why": "صحيح، schützen تعني يحمي أو يدافع عن."
-   },
-   {
-    "type": "fill",
-    "q": "Das Klima erwärmt sich; ___ schmelzen die Gletscher.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Plastik verschmutzt die Meere.",
     "answers": [
-     "deshalb",
-     "deswegen"
+     "البلاستيك بيلوّث البحار.",
+     "البلاستيك بيلوث البحار"
     ],
-    "why": "نستخدم deshalb أو deswegen لربط النتيجة بالسبب السابق."
+    "why": "verschmutzen = يلوّث."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Was ist ein Synonym für 'Klimawandel' im Kontext von globalen Themen?",
+    "q": "die Dürre = ?",
     "options": [
-     "Bevölkerungswachstum",
-     "Erderwärmung",
-     "Wirtschaftswachstum",
-     "Technisierung"
+     "الفيضان",
+     "الجفاف",
+     "التلوث",
+     "الانبعاث"
     ],
     "answer": 1,
-    "why": "Erderwärmung (الاحتباس الحراري) مرتبط ارتباطاً وثيقاً بـ Klimawandel."
+    "why": "die Dürre = الجفاف."
+   },
+   {
+    "type": "mcq",
+    "q": "Das hat zur ___, dass der Meeresspiegel steigt.",
+    "options": [
+     "Folge",
+     "Ursache",
+     "Frage",
+     "Form"
+    ],
+    "answer": 0,
+    "why": "zur Folge haben = ينتج عنه."
    },
    {
     "type": "order",
     "words": [
-     "Verantwortung",
-     "trägt",
-     "Jeder",
-     "für",
-     "Zukunft",
-     "die",
-     "der",
-     "Erde"
+     "globales",
+     "Das",
+     "ist",
+     "Problem",
+     "ein"
     ],
-    "answer": "Jeder trägt Verantwortung für die Zukunft der Erde",
-    "hint": "رتب الجملة بمعني: كل شخص يتحمل مسؤولية مستقبل الأرض."
+    "answer": "Das ist ein globales Problem",
+    "hint": "دي مشكلة عالمية."
    },
    {
     "type": "mcq",
-    "q": "Wähle das korrekte Verb: 'Die Regierung will den CO2-Ausstoß ___.'",
+    "q": "erneuerbar = ?",
     "options": [
-     "verكdopeln",
-     "erhöhen",
-     "vergrößern",
-     "reduzieren"
+     "متجدد",
+     "مستدام",
+     "عالمي",
+     "ضار"
     ],
-    "answer": 3,
-    "why": "الهدف البيئي هو تقليل (reduzieren) انبعاثات ثاني أكسيد الكربون."
-   },
-   {
-    "type": "mcq",
-    "q": "Welcher Satz ist grammatikalisch korrekt?",
-    "options": [
-     "Weil es ist teuer, spare Strom.",
-     "Ich spare Strom, weil ist es teuer.",
-     "Ich spare Strom, weil es teuer ist.",
-     "Teuer ist es, weil spare ich Strom."
-    ],
-    "answer": 2,
-    "why": "في جملة weil يأتي الفعل المضارِف أو المُتَصَرِّف في نهاية الجملة الفرعية."
+    "answer": 0,
+    "why": "erneuerbar = متجدد."
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [
-    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
-   ],
-   "at": "2026-11-30",
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
    "humanReviewed": false
   },
   "rev": 2026120812
@@ -2161,260 +2402,1372 @@
   "unit_title": "Gesellschaft und Ideen",
   "order": 2,
   "title": "Passiv und Passiversatzformen",
-  "goal": "المجتمع والأفكار: استخدام صيغة المجهول Passiv والبدائل بتاعتها بطريقة طبيعية في مستويات B2.",
-  "explain_ar": "أهلاً بيك يا صديقي في درس جديد من مستوى B2! النهاردة هنتكلم عن البناء للمجهول (Passiv) والبدائل بتاعتها (Passiversatzformen). في B2 بنحتاج نتخلص من التكرار ونعبر عن الأفكار بطرق أرقى. مثلاً بدل ما نقول Man muss das Problem lösen، ممكن نستخدم البدل بتاعها: Das Problem ist zu lösen أو Das Problem lässt sich lösen. كمان بنستخدم صيغ زي sein + zu + Infinitiv، وsich lassen + Infinitiv، والمصطلحات اللي بتبدأ بـ bar أو lich. ركز في الأمثلة دي عشان تفهم الفرق وتعرف تستخدمهم في النقاشات المجتمعية والعلمية بكل ثقة وسلاسة.",
+  "goal": "Vorgänge sachlich darstellen: Vorgangspassiv, Zustandspassiv und die Ersatzformen mit sein + zu, sich lassen und -bar.",
+  "explain_ar": "الدرس ده عن المبني للمجهول (Passiv) وبدائله. Vorgangspassiv = werden + Partizip II وبيوصف العملية نفسها: Die Regeln werden überprüft. Zustandspassiv = sein + Partizip II وبيوصف النتيجة: Die Regeln sind überprüft. وفيه بدائل مهمة بتستخدم كتير في اللغة الرسمية: sein + zu + مصدر (Die Regeln sind zu überprüfen = لازم تتراجع)، و sich lassen + مصدر (Das lässt sich leicht ändern = ده سهل يتغير)، والصفة بـ -bar (messbar، nachvollziehbar، vermeidbar). وكلمات مهمة: das Passiv (المبني للمجهول)، der Vorgang (العملية)، der Täter (الفاعل الحقيقي)، das Subjekt (المبتدأ)، das Objekt (المفعول)، die Handlung (الفعل)، verzichten auf (يستغنى عن)، die Anweisung (التعليمات)، die Vorschrift (اللائحة)، die Maßnahme (الإجراء)، durchführen (ينفّذ)، überprüfen (يراجع)، feststellen (يثبت/يقرر)، der Zweck (الغرض)، gelten als (يعتبر)، unpersönlich (غير شخصي)، die Ersatzform (البديل)، entfallen (يسقط/يلغي)، zulassen (يسمح بـ).",
   "vocab": [
    {
+    "w": "das Passiv",
+    "ipa": "/das ˈpasiːf/",
+    "ar": "المبني للمجهول",
+    "pron": "داس باسيڤ",
+    "pos": "Nomen",
+    "ex": "Im Passiv steht die Handlung im Mittelpunkt.",
+    "ex_ar": "في المبني للمجهول العملية بتبقى في المركز.",
+    "rel": "aktiv (مبني للمعلوم) · der Vorgang (العملية)",
+    "use": "مصطلح نحوي. بيتستخدم في التقارير والقواعد."
+   },
+   {
+    "w": "der Vorgang",
+    "ipa": "/deːɐ̯ ˈfoːɐ̯ɡaŋ/",
+    "ar": "العملية",
+    "pron": "دير فورج‍انج",
+    "pos": "Nomen",
+    "ex": "Das Vorgangspassiv beschreibt einen Vorgang.",
+    "ex_ar": "المبني للمجهول بيوصف عملية.",
+    "rel": "der Prozess (المسار) · der Ablauf (السير)",
+    "use": "الجمع die Vorgänge. الفرق بينه وبين der Zustand: Vorgang = العملية، Zustand = الحالة."
+   },
+   {
+    "w": "der Täter",
+    "ipa": "/deːɐ̯ ˈtɛːtɐ/",
+    "ar": "الفاعل الحقيقي",
+    "pron": "دير تيتر",
+    "pos": "Nomen",
+    "ex": "Im Passiv kann der Täter weggelassen werden.",
+    "ex_ar": "في المبني للمجهول ممكن نحذف الفاعل.",
+    "rel": "die Tat (الفعل) · die Ursache (السبب)",
+    "use": "الجمع die Täter. في الجرائم = الجاني."
+   },
+   {
+    "w": "das Subjekt",
+    "ipa": "/das ˈzʊpjɛkt/",
+    "ar": "المبتدأ / الفاعل النحوي",
+    "pron": "داس زوبييكت",
+    "pos": "Nomen",
+    "ex": "Im Passiv wird das Objekt zum Subjekt.",
+    "ex_ar": "في المبني للمجهول المفعول بيبقى مبتدأ.",
+    "rel": "das Objekt (المفعول) · der Satz (الجملة)",
+    "use": "الجمع die Subjekte."
+   },
+   {
+    "w": "das Objekt",
+    "ipa": "/das ɔpˈjɛkt/",
+    "ar": "المفعول",
+    "pron": "داس أوبييكت",
+    "pos": "Nomen",
+    "ex": "Das Akkusativobjekt wird zum Subjekt.",
+    "ex_ar": "مفعول الأكوزاتيف بيبقى مبتدأ.",
+    "rel": "das Subjekt (المبتدأ) · der Fall (الحالة الإعرابية)",
+    "use": "الجمع die Objekte."
+   },
+   {
+    "w": "die Handlung",
+    "ipa": "/diː ˈhandlʊŋ/",
+    "ar": "الفعل / العملية",
+    "pron": "دي هاندلونج",
+    "pos": "Nomen",
+    "ex": "Die Handlung steht im Vordergrund.",
+    "ex_ar": "الفعل بيبقى في المقدمة.",
+    "rel": "handeln (يتصرف) · die Tat (الفعل)",
+    "use": "الجمع die Handlungen."
+   },
+   {
+    "w": "verzichten auf",
+    "ipa": "/fɛɐ̯ˈt͡sɪçtn̩ aʊ̯f/",
+    "ar": "يستغنى عن",
+    "pron": "فيرتسيشتن أوف",
+    "pos": "Verb",
+    "ex": "Auf die Nennung des Täters wird verzichtet.",
+    "ex_ar": "بيتستغنى عن ذكر الفاعل.",
+    "rel": "weglassen (يحذف) · ablehnen (يرفض)",
+    "use": "verzichten auf + Akkusativ. شائعة جدًا في الأسلوب الرسمي."
+   },
+   {
+    "w": "sich lassen",
+    "ipa": "/zɪç ˈlasn̩/",
+    "ar": "يمكن (بديل للمجهول)",
+    "pron": "زيش لاسن",
+    "pos": "Verb",
+    "ex": "Das lässt sich leicht ändern.",
+    "ex_ar": "ده سهل يتغير.",
+    "rel": "können (يقدر) · möglich sein (يكون ممكن)",
+    "use": "sich lassen + مصدر = يمكن. بديل مهم للمجهول."
+   },
+   {
+    "w": "die Anweisung",
+    "ipa": "/diː ˈanvaɪ̯zʊŋ/",
+    "ar": "التعليمات",
+    "pron": "دي آنڤايزونج",
+    "pos": "Nomen",
+    "ex": "Die Anweisungen sind genau zu befolgen.",
+    "ex_ar": "التعليمات لازم تتنفذ بالظبط.",
+    "rel": "anweisen (يكلّف) · die Vorschrift (اللائحة)",
+    "use": "الجمع die Anweisungen. تعليمات من مسؤول."
+   },
+   {
+    "w": "die Vorschrift",
+    "ipa": "/diː ˈfoːɐ̯ʃʁɪft/",
+    "ar": "اللائحة / القاعدة الرسمية",
+    "pron": "دي فورشريفت",
+    "pos": "Nomen",
+    "ex": "Die Vorschriften müssen eingehalten werden.",
+    "ex_ar": "اللوائح لازم تتطبق.",
+    "rel": "vorschreiben (يفرض) · die Regel (القاعدة)",
+    "use": "الجمع die Vorschriften. أقوى من Regel، ومصدرها جهة رسمية."
+   },
+   {
     "w": "die Maßnahme",
-    "ar": "إجراء / تدبير",
-    "pron": "دي ماس‌نَامَه",
+    "ipa": "/diː ˈmaːsnaːmə/",
+    "ar": "الإجراء",
+    "pron": "دي ماسناهمِه",
     "pos": "Nomen",
-    "ex": "Es müssen strenge Maßnahmen getroffen werden.",
-    "ex_ar": "يجب اتخاذ تدابير صارمة."
+    "ex": "Die Maßnahmen wurden schnell umgesetzt.",
+    "ex_ar": "الإجراءات اتنفذت بسرعة.",
+    "rel": "umsetzen (ينفّذ) · die Aktion (العملية)",
+    "use": "الجمع die Maßnahmen. في السياسة والإدارة."
    },
    {
-    "w": "die Herausforderung",
-    "ar": "تحدي",
-    "pron": "دي هيرَاس‌فُوردِرونج",
+    "w": "durchführen",
+    "ipa": "/ˈdʊʁçfyːʁən/",
+    "ar": "ينفّذ",
+    "pron": "دورش‌فيرن",
+    "pos": "Verb",
+    "ex": "Die Tests werden nächste Woche durchgeführt.",
+    "ex_ar": "الاختبارات هتتنفذ الأسبوع الجاي.",
+    "rel": "die Durchführung (التنفيذ) · umsetzen (يطبّق)",
+    "use": "فعل منفصل: führt durch، hat durchgeführt. في المجهول: werden durchgeführt."
+   },
+   {
+    "w": "überprüfen",
+    "ipa": "/yːbɐˈpʁyːfn̩/",
+    "ar": "يراجع / يتحقق من",
+    "pron": "إيبربروفن",
+    "pos": "Verb",
+    "ex": "Die Ergebnisse werden regelmäßig überprüft.",
+    "ex_ar": "النتائج بتتراجع بانتظام.",
+    "rel": "die Überprüfung (المراجعة) · prüfen (يفحص)",
+    "use": "غير منفصل. الماضي: hat überprüft."
+   },
+   {
+    "w": "feststellen",
+    "ipa": "/ˈfɛstʃtɛlən/",
+    "ar": "يثبت / يقرر",
+    "pron": "فيستشتيلن",
+    "pos": "Verb",
+    "ex": "Es wurde festgestellt, dass die Werte zu hoch sind.",
+    "ex_ar": "اتضح إن القيم عالية أوي.",
+    "rel": "die Feststellung (الإثبات) · erkennen (يدرك)",
+    "use": "فعل منفصل: stellt fest، hat festgestellt. شائعة في التقارير."
+   },
+   {
+    "w": "der Zweck",
+    "ipa": "/deːɐ̯ t͡svɛk/",
+    "ar": "الغرض",
+    "pron": "دير تسڤيك",
     "pos": "Nomen",
-    "ex": "Diese Aufgabe ist eine große Herausforderung.",
-    "ex_ar": "هذه المهمة تعد تحدياً كبيراً."
+    "ex": "Der Zweck der Maßnahme ist klar.",
+    "ex_ar": "غرض الإجراء واضح.",
+    "rel": "zweckmäßig (ملائم) · das Ziel (الهدف)",
+    "use": "الجمع die Zwecke. zu welchem Zweck = لأي غرض."
    },
    {
-    "w": "lösen",
-    "ar": "يحل (مشكلة)",
-    "pron": "لُوزين",
-    "pos": "Verb",
-    "ex": "Das Problem lässt sich leicht lösen.",
-    "ex_ar": "المشكلة يمكن حلها بسهولة."
+    "w": "gelten als",
+    "ipa": "/ˈɡɛltn̩ als/",
+    "ar": "يعتبر",
+    "pron": "جيلتن آلس",
+    "pos": "Phrase",
+    "ex": "Die Regel gilt als veraltet.",
+    "ex_ar": "القاعدة بتعتبر قديمة.",
+    "rel": "betrachten als (يعتبر) · angesehen werden (يكون معتبر)",
+    "use": "gelten als + Nominativ: Die Regel gilt als veraltet."
    },
    {
-    "w": "verursachen",
-    "ar": "يسبب",
-    "pron": "فِيرأُورزَاخين",
-    "pos": "Verb",
-    "ex": "Schäden wurden durch den Sturm verursacht.",
-    "ex_ar": "تم التسبب في أضرار بسبب العاصفة."
-   },
-   {
-    "w": "machbar",
-    "ar": "قابل للتحقيق / ممكن عمله",
-    "pron": "مَاخ‌بَار",
+    "w": "unpersönlich",
+    "ipa": "/ˈʊnpɛʁzøːnlɪç/",
+    "ar": "غير شخصي",
+    "pron": "أونبيرزونليش",
     "pos": "Adjektiv",
-    "ex": "Das Projekt ist in dieser Zeit machbar.",
-    "ex_ar": "المشروع قابل للتنفيذ في هذا الوقت."
+    "ex": "Das unpersönliche Passiv verwendet „es“.",
+    "ex_ar": "المجهول غير الشخصي بيستخدم es.",
+    "rel": "die Person (الشخص) · sachlich (موضوعي)",
+    "use": "في النحو: Es wird viel gearbeitet."
    },
    {
-    "w": "unvermeidlich",
-    "ar": "لا مفر منه / حتمي",
-    "pron": "أُنفيرمايدليش",
-    "pos": "Adjektiv",
-    "ex": "Ein Kompromiss ist in dieser Situation unvermeidlich.",
-    "ex_ar": "التسوية أمر لا مفر منه في هذا الموقف."
-   },
-   {
-    "w": "die Reform",
-    "ar": "إصلاح",
-    "pron": "دي رِيفُورم",
+    "w": "die Ersatzform",
+    "ipa": "/diː ɛɐ̯ˈzat͡sfɔʁm/",
+    "ar": "البديل",
+    "pron": "دي إرزاتسفورم",
     "pos": "Nomen",
-    "ex": "Bildungsreformen sind dringend notwendig.",
-    "ex_ar": "إصلاحات التعليم ضرورية للغاية."
+    "ex": "Es gibt mehrere Ersatzformen für das Passiv.",
+    "ex_ar": "فيه أكتر من بديل للمبني للمجهول.",
+    "rel": "ersetzen (يستبدل) · die Alternative (البديل)",
+    "use": "الجمع die Ersatzformen."
    },
    {
-    "w": "berücksichtigen",
-    "ar": "يأخذ بعين الاعتبار",
-    "pron": "بِيروكزِيتيجين",
+    "w": "entfallen",
+    "ipa": "/ɛntˈfalən/",
+    "ar": "يسقط / يلغي",
+    "pron": "إنتفالن",
     "pos": "Verb",
-    "ex": "Alle Meinungen müssen berücksichtigt werden.",
-    "ex_ar": "يجب أخذ جميع الآراء بعين الاعتبار."
+    "ex": "Der Zusatz entfällt in der neuen Fassung.",
+    "ex_ar": "الإضافة اتلغت في النسخة الجديدة.",
+    "rel": "wegfallen (يسقط) · streichen (يشطب)",
+    "use": "غير منتظم: entfiel، ist entfallen. في الرسمي: eine Gebühr entfällt = رسم اتلغى."
+   },
+   {
+    "w": "zulassen",
+    "ipa": "/ˈt͡suːlasn̩/",
+    "ar": "يسمح بـ",
+    "pron": "تسولاسن",
+    "pos": "Verb",
+    "ex": "Die Vorschrift lässt keine Ausnahmen zu.",
+    "ex_ar": "اللائحة مابتسمحش باستثناءات.",
+    "rel": "erlauben (يسمح) · genehmigen (يوافق)",
+    "use": "فعل منفصل: lässt zu، hat zugelassen. + Akkusativ."
    }
   ],
   "grammar": {
-   "title": "Passiversatzformen (بدائل المجهول)",
-   "ar": "بدائل المجهول في مستوى B2 بتدي تنوع للغة وبتوضح المعنى بدقة. أهم البدائل هي: 1) sich lassen + Infinitiv (بمعنى الإمكانية، زي Das lässt sich machen). 2) sein + zu + Infinitiv (بمعنى الوجوب أو الإمكانية، زي Die Arbeit ist zu erledigen). 3) الصفات المنتهية بـ -bar أو -lich (زي machbar أو unklar). البدائل دي بتغنينا عن تكرار استخدام werden في كل الجمل.",
+   "title": "Vorgangspassiv, Zustandspassiv und Ersatzformen",
+   "ar": "المبني للمجهول نوعين: Vorgangspassiv = werden + Partizip II، وبيوصف العملية: Die Regeln werden überprüft (القواعد بتتراجع). Zustandspassiv = sein + Partizip II، وبيوصف النتيجة: Die Regeln sind überprüft (القواعد اتراجعت خلاص). ولأن المجهول بيتكرر كتير في اللغة الرسمية، فيه بدائل: (1) sein + zu + مصدر: Die Regeln sind zu überprüfen = لازم تتراجع. (2) sich lassen + مصدر: Das lässt sich ändern = يمكن تغييره. (3) الصفة بـ -bar: vermeidbar، messbar، nachvollziehbar. (4) man: Man überprüft die Regeln. والفاعل الحقيقي (der Täter) ممكن يظهر بـ von + Dativ أو durch + Akkusativ، أو يتشال خالص.",
    "examples": [
     [
-     "Das Problem lässt sich schnell lösen.",
-     "يمكن حل المشكلة بسرعة."
+     "Die Regeln werden jedes Jahr überprüft.",
+     "القواعد بتتراجع كل سنة."
     ],
     [
-     "Diese Frage ist noch zu diskutieren.",
-     "هذا السؤال لا يزال يتعين مناقشته."
+     "Die Regeln sind bereits überprüft.",
+     "القواعد اتراجعت خلاص."
     ],
     [
-     "Das Ziel ist durch harte Arbeit erreichbar.",
-     "الهدف يمكن تحقيقه من خلال العمل الجاد."
+     "Die Anweisungen sind genau zu befolgen.",
+     "التعليمات لازم تتنفذ بالظبط."
     ],
     [
-     "Fehler sind unvermeidlich.",
-     "الأخطاء أمر لا مفر منه."
+     "Das lässt sich leicht ändern.",
+     "ده سهل يتغير."
+    ],
+    [
+     "Es wurde festgestellt, dass die Werte zu hoch sind.",
+     "اتضح إن القيم عالية أوي."
+    ],
+    [
+     "Die Maßnahme gilt als notwendig.",
+     "الإجراء بيتعتبر ضروري."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Die Regeln sind jedes Jahr überprüft.",
+     "Die Regeln werden jedes Jahr überprüft.",
+     "للعملية المتكررة بنستخدم werden (Vorgangspassiv)، مش sein."
+    ],
+    [
+     "Die Anweisungen sind genau zu befolgen werden.",
+     "Die Anweisungen sind genau zu befolgen.",
+     "التركيب sein + zu + مصدر مابياخدش werden."
+    ],
+    [
+     "Das lässt leicht ändern.",
+     "Das lässt sich leicht ändern.",
+     "sich lassen لازم يكون معاه sich."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Glaubst du, dass die neuen Bildungsreformen machbar sind?",
-    "ar": "هل تعتقد أن إصلاحات التعليم الجديدة قابلة للتنفيذ؟"
+    "text": "Werden die neuen Vorschriften eigentlich überprüft?",
+    "ar": "اللوائح الجديدة بتتراجع أصلًا؟"
    },
    {
     "spk": "B",
-    "text": "Ja, aber viele Probleme müssen zuerst gelöst werden.",
-    "ar": "نعم، ولكن يجب حل العديد من المشاكل أولاً."
+    "text": "Ja, sie werden jedes Jahr von der Behörde überprüft.",
+    "ar": "أيوه، بتتراجع كل سنة من المصلحة."
    },
    {
     "spk": "A",
-    "text": "Einige Herausforderungen lassen sich sicherlich durch digitale Tools bewältigen.",
-    "ar": "بعض التحديات يمكن بالتأكيد التغلب عليها من خلال الأدوات الرقمية."
+    "text": "Und was ist mit den alten Regeln?",
+    "ar": "والقواعد القديمة؟"
    },
    {
     "spk": "B",
-    "text": "Genau. Die Digitalisierung ist in den Schulen nicht mehr zu ignorieren.",
-    "ar": "بالضبط. لم يعد من الممكن تجاهل الرقمنة في المدارس."
+    "text": "Die sind schon überprüft und gelten als veraltet.",
+    "ar": "دي اتراجعت خلاص وبتعتبر قديمة."
    },
    {
     "spk": "A",
-    "text": "Und was ist mit der Finanzierung? Ist die gesichert?",
-    "ar": "وماذا عن التمويل؟ هل هو مضمون؟"
+    "text": "Können sie geändert werden?",
+    "ar": "ممكن تتغير؟"
    },
    {
     "spk": "B",
-    "text": "Das ist noch zu klären, aber es gibt gute Aussichten.",
-    "ar": "هذا الأمر لا يزال قيد التوضيح، ولكن هناك آفاق جيدة."
+    "text": "Das lässt sich schnell ändern, es ist nur eine Formsache.",
+    "ar": "ده سهل يتغير، هي مسألة إجراءات بس."
+   },
+   {
+    "spk": "A",
+    "text": "Und welche Maßnahmen sind noch zu treffen?",
+    "ar": "وإيه الإجراءات اللي لسه لازم تتاخد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zwei Punkte sind noch zu klären, dann entfällt die Übergangsfrist.",
+    "ar": "فيه نقطتين لسه لازم يتوضحوا، وبعدها الفترة الانتقالية بتتلغي."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Wählen Sie das passende Passiversatz: 'Das Dokument kann man leicht drucken.'",
+    "q": "Die Regeln ___ jedes Jahr überprüft.",
     "options": [
-     "Das Dokument lässt sich leicht drucken.",
-     "Das Dokument ist leicht zu drucken.",
-     "Das Dokument ist leicht gedruckt.",
-     "Das Dokument wird leicht drucken."
+     "werden",
+     "sind",
+     "haben",
+     "wurden worden"
     ],
     "answer": 0,
-    "why": "البديل الأصح للتعبير عن الإمكانية هنا هو sich lassen + Infinitiv."
+    "why": "عملية متكررة → Vorgangspassiv: werden + Partizip II."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Regeln ___ bereits überprüft.",
+    "options": [
+     "sind",
+     "werden",
+     "haben",
+     "wurden"
+    ],
+    "answer": 0,
+    "why": "النتيجة موجودة → Zustandspassiv: sein + Partizip II."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Anweisungen sind genau ___.",
+    "options": [
+     "zu befolgen",
+     "befolgen",
+     "befolgt werden",
+     "befolgen zu"
+    ],
+    "answer": 0,
+    "why": "sein + zu + مصدر = لازم."
+   },
+   {
+    "type": "mcq",
+    "q": "Das lässt ___ leicht ändern.",
+    "options": [
+     "sich",
+     "mich",
+     "es",
+     "uns"
+    ],
+    "answer": 0,
+    "why": "sich lassen + مصدر."
    },
    {
     "type": "tf",
-    "q": "Die Konstruktion 'sein + zu + Infinitiv' drückt oft eine Notwendigkeit oder Möglichkeit aus.",
+    "q": "„Die Maßnahme gilt als notwendig“ ist eine Passiversatzform.",
     "answer": true,
-    "why": "صح جداً، التركيبة دي بتعبر عن الوجوب أو الإمكانية زيها زي müssen أو können."
+    "why": "gelten als بديل شائع للمجهول."
    },
    {
     "type": "fill",
-    "q": "Das Ziel ist durch harte Arbeit ___ (erreichen).",
+    "q": "Die Tests werden nächste Woche ___.",
     "answers": [
-     "erreichbar"
+     "durchgeführt"
     ],
-    "why": "استخدمنا الصفة المنتهية بـ -bar كبديل للمجهول بمعني قابل للتحقيق."
+    "why": "durchführen: werden durchgeführt."
+   },
+   {
+    "type": "fill",
+    "q": "Es wurde ___, dass die Werte zu hoch sind.",
+    "answers": [
+     "festgestellt"
+    ],
+    "why": "feststellen = يثبت/يقرر."
+   },
+   {
+    "type": "fill",
+    "q": "Auf die Nennung des Täters wird ___.",
+    "answers": [
+     "verzichtet"
+    ],
+    "why": "verzichten auf: wird verzichtet."
+   },
+   {
+    "type": "fill",
+    "q": "Die Vorschrift lässt keine Ausnahmen ___.",
+    "answers": [
+     "zu"
+    ],
+    "why": "zulassen فعل منفصل: lässt ... zu."
    },
    {
     "type": "order",
     "words": [
-     "lässt",
-     "Das",
-     "sich",
-     "Problem",
-     "schnell",
-     "lösen."
+     "überprüft",
+     "Die",
+     "werden",
+     "Regeln"
     ],
-    "answer": "Das Problem lässt sich schnell lösen.",
-    "hint": "رتب الجملة بحيث تبدأ بـ Das وتستخدم sich lassen."
+    "answer": "Die Regeln werden überprüft",
+    "hint": "القواعد بتتراجع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Das",
+     "ändern",
+     "lässt",
+     "leicht"
+    ],
+    "answer": "Das lässt sich leicht ändern",
+    "hint": "ده سهل يتغير."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "هذا السؤال لا يزال يتعين مناقشته.",
+    "prompt": "التعليمات لازم تتنفذ بالظبط.",
     "answers": [
-     "Diese Frage ist noch zu diskutieren."
+     "Die Anweisungen sind genau zu befolgen",
+     "Die Anweisungen sind genau zu befolgen."
     ],
-    "why": "الترجمة الصحيحة بتستخدم sein + zu + Infinitiv للدلالة على الوجوب."
+    "why": "sein + zu + مصدر = لازم."
    },
    {
-    "type": "mcq",
-    "q": "Welche Endung zeigt oft eine Passiversatzform bei Adjektiven?",
-    "options": [
-     "-isch",
-     "-bar",
-     "-lich",
-     "-ig"
-    ],
-    "answer": 1,
-    "why": "اللاحقة -bar بتتحول لصفة تعبر عن الإمكانية بمعنى 'قابل لـ...'"
-   },
-   {
-    "type": "tf",
-    "q": "Man kann 'werden + Partizip II' immer durch 'sich lassen + Infinitiv' ersetzen, egal welcher Kontext.",
-    "answer": false,
-    "why": "خطأ، لأن sich lassen بتشترط وجود إمكانية، مش كل جملة مجهول بينفع معاها البديل ده."
-   },
-   {
-    "type": "fill",
-    "q": "Diese Aufgabe ___ noch zu erledigen.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Maßnahme gilt als notwendig.",
     "answers": [
-     "ist"
+     "الإجراء بيتعتبر ضروري.",
+     "الإجراء يعتبر ضروري."
     ],
-    "why": "الفعل المساعد المناسب مع zu + Infinitiv هو ist للمضارع."
+    "why": "gelten als + Nominativ."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Wählen Sie die richtige Entsprechung für: 'Das Buch muss gelesen werden.'",
+    "q": "der Zweck = ?",
     "options": [
-     "Das Buch wird lesen.",
-     "Das Buch ist zu lesen.",
-     "Das Buch ist gelesen.",
-     "Das Buch hat zu lesen."
+     "الغرض",
+     "الإجراء",
+     "اللائحة",
+     "النتيجة"
+    ],
+    "answer": 0,
+    "why": "der Zweck = الغرض."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Ergebnisse werden regelmäßig ___.",
+    "options": [
+     "überprüft",
+     "überprüfen",
+     "geprüft worden",
+     "überprüfend"
+    ],
+    "answer": 0,
+    "why": "Partizip II: überprüft."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sind",
+     "Die",
+     "überprüft",
+     "Regeln",
+     "schon"
+    ],
+    "answer": "Die Regeln sind schon überprüft",
+    "hint": "القواعد اتراجعت خلاص."
+   },
+   {
+    "type": "mcq",
+    "q": "die Vorschrift = ?",
+    "options": [
+     "اللائحة",
+     "التعليمات",
+     "الغرض",
+     "العملية"
+    ],
+    "answer": 0,
+    "why": "die Vorschrift = اللائحة/القاعدة الرسمية."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u2-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 2,
+  "unit_title": "Gesellschaft und Ideen",
+  "order": 3,
+  "title": "Soziale Ungleichheit und Lösungen",
+  "goal": "Über soziale Unterschiede sachlich sprechen und Lösungen vorschlagen: benachteiligen, fördern, umverteilen, gerecht.",
+  "explain_ar": "الدرس ده عن الفروق الاجتماعية والحلول. هتتعلم توصف المشكلة: Die Kluft zwischen Arm und Reich wächst، وتتكلم عن الأسباب: Wer wenig Bildung hat, hat oft schlechteren Zugang zum Arbeitsmarkt، وتقترح حلول بأدب: Es wäre sinnvoll, ... zu + مصدر. وكلمات مهمة: die Ungleichheit (عدم المساواة)، die Kluft (الفجوة)، das Einkommen (الدخل)، das Vermögen (الثروة/الأصول)، die Armut (الفقر)، arm (فقير)، der Reichtum (الثروة)، reich (غني)، die Chancengleichheit (تكافؤ الفرص)، benachteiligen (يضع في وضع أسوأ)، der Zugang zu (الوصول لـ)، die Bildung (التعليم/التكوين)، die Förderung (الدعم)، fördern (يدعم)، die Umverteilung (إعادة التوزيع)، umverteilen (يعيد التوزيع)، das Sozialsystem (نظام الحماية الاجتماعية)، absichern (يضمن/يحمي)، die Gerechtigkeit (العدالة)، gerecht (عادل).",
+  "vocab": [
+   {
+    "w": "die Ungleichheit",
+    "ipa": "/diː ˈʊnɡlaɪ̯çhaɪ̯t/",
+    "ar": "عدم المساواة",
+    "pron": "دي أونجلايشهايت",
+    "pos": "Nomen",
+    "ex": "Die soziale Ungleichheit ist in vielen Ländern gewachsen.",
+    "ex_ar": "عدم المساواة الاجتماعية زاد في بلاد كتير.",
+    "rel": "ungleich (غير متساوٍ) · die Gleichheit (المساواة)",
+    "use": "الجمع die Ungleichheiten. شائعة في التقارير الاجتماعية."
+   },
+   {
+    "w": "die Kluft",
+    "ipa": "/diː klʊft/",
+    "ar": "الفجوة",
+    "pron": "دي كلوفت",
+    "pos": "Nomen",
+    "ex": "Die Kluft zwischen Arm und Reich wächst.",
+    "ex_ar": "الفجوة بين الغني والفقير بتزيد.",
+    "rel": "der Unterschied (الفرق) · die Spaltung (الانقسام)",
+    "use": "الجمع die Klüfte. meistens في التعبير die Kluft zwischen + Dativ."
+   },
+   {
+    "w": "das Einkommen",
+    "ipa": "/das ˈaɪ̯nkɔmən/",
+    "ar": "الدخل",
+    "pron": "داس أينكومن",
+    "pos": "Nomen",
+    "ex": "Das durchschnittliche Einkommen ist gestiegen.",
+    "ex_ar": "متوسط الدخل زاد.",
+    "rel": "verdienen (يكسب) · das Gehalt (الراتب)",
+    "use": "الجمع die Einkommen. دخل الفرد أو الأسرة."
+   },
+   {
+    "w": "das Vermögen",
+    "ipa": "/das fɛɐ̯ˈmøːɡn̩/",
+    "ar": "الثروة / الأصول",
+    "pron": "داس فيرموجن",
+    "pos": "Nomen",
+    "ex": "Das Vermögen ist sehr ungleich verteilt.",
+    "ex_ar": "الثروة موزعة بشكل غير متساوٍ جدًا.",
+    "rel": "der Reichtum (الغني) · besitzen (يملك)",
+    "use": "الجمع die Vermögen. وكمان معناها «القدرة» في سياق تاني."
+   },
+   {
+    "w": "die Armut",
+    "ipa": "/diː ˈaʁmuːt/",
+    "ar": "الفقر",
+    "pron": "دي أرمورت",
+    "pos": "Nomen",
+    "ex": "Armut betrifft besonders Kinder.",
+    "ex_ar": "الفقر بيأثر على الأطفال بشكل خاص.",
+    "rel": "arm (فقير) · die Not (الحاجة)",
+    "use": "بدون جمع. في الإحصاءات: relative Armut = فقر نسبي."
+   },
+   {
+    "w": "arm",
+    "ipa": "/aʁm/",
+    "ar": "فقير",
+    "pron": "آرم",
+    "pos": "Adjektiv",
+    "ex": "Die Familie lebt in armen Verhältnissen.",
+    "ex_ar": "الأسرة عايشة في ظروف فقيرة.",
+    "rel": "die Armut (الفقر) · reich (غني)",
+    "use": "عكسها reich. وكمان معناها «مسكين»: Der arme Mann!"
+   },
+   {
+    "w": "der Reichtum",
+    "ipa": "/deːɐ̯ ˈʁaɪ̯çtuːm/",
+    "ar": "الثروة / الغنى",
+    "pron": "دير رايشتوم",
+    "pos": "Nomen",
+    "ex": "Der Reichtum konzentriert sich in wenigen Händen.",
+    "ex_ar": "الثروة بتتركز في إيدين قليلة.",
+    "rel": "reich (غني) · das Vermögen (الأصول)",
+    "use": "غالبًا بدون جمع."
+   },
+   {
+    "w": "reich",
+    "ipa": "/ʁaɪ̯ç/",
+    "ar": "غني",
+    "pron": "رايش",
+    "pos": "Adjektiv",
+    "ex": "Nur wenige sind wirklich reich.",
+    "ex_ar": "قليلين بس أغنياء فعلًا.",
+    "rel": "der Reichtum (الثروة) · arm (فقير)",
+    "use": "عكسها arm. وكمان معناها «غني بـ»: reich an + Dativ."
+   },
+   {
+    "w": "die Chancengleichheit",
+    "ipa": "/diː ˈʃansn̩ˌɡlaɪ̯çhaɪ̯t/",
+    "ar": "تكافؤ الفرص",
+    "pron": "دي شانسن‌جلايشهايت",
+    "pos": "Nomen",
+    "ex": "Chancengleichheit beginnt in der Schule.",
+    "ex_ar": "تكافؤ الفرص بيبدأ في المدرسة.",
+    "rel": "die Chance (الفرصة) · die Gleichheit (المساواة)",
+    "use": "بدون جمع. مصطلح سياسي وتربوي."
+   },
+   {
+    "w": "benachteiligen",
+    "ipa": "/bəˈnaːxtaɪ̯lɪɡn̩/",
+    "ar": "يضع في وضع أسوأ",
+    "pron": "بِناختايلِجن",
+    "pos": "Verb",
+    "ex": "Kinder aus armen Familien werden oft benachteiligt.",
+    "ex_ar": "أطفال الأسر الفقيرة بيتحطوا في وضع أسوأ كتير.",
+    "rel": "der Nachteil (العيب) · bevorzugen (يفضّل)",
+    "use": "الماضي: hat benachteiligt. عكسها bevorzugen."
+   },
+   {
+    "w": "der Zugang zu",
+    "ipa": "/deːɐ̯ ˈt͡suːɡaŋ t͡suː/",
+    "ar": "الوصول إلى",
+    "pron": "دير تسوجانج تسو",
+    "pos": "Nomen",
+    "ex": "Der Zugang zu Bildung muss offen sein.",
+    "ex_ar": "الوصول للتعليم لازم يكون متاح.",
+    "rel": "erreichen (يصل) · die Möglichkeit (الإمكانية)",
+    "use": "der Zugang zu + Dativ. الجمع die Zugänge."
+   },
+   {
+    "w": "die Bildung",
+    "ipa": "/diː ˈbɪldʊŋ/",
+    "ar": "التعليم / التكوين",
+    "pron": "دي بيلدونج",
+    "pos": "Nomen",
+    "ex": "Bildung ist der Schlüssel zum Arbeitsmarkt.",
+    "ex_ar": "التعليم هو مفتاح سوق العمل.",
+    "rel": "ausbilden (يدرّب) · die Ausbildung (التدريب المهني)",
+    "use": "بدون جمع. Bildung ≠ Ausbildung: الأولى تعليم عام، التانية تدريب مهني."
+   },
+   {
+    "w": "die Förderung",
+    "ipa": "/diː ˈfœʁdəʁʊŋ/",
+    "ar": "الدعم",
+    "pron": "دي فورديرونج",
+    "pos": "Nomen",
+    "ex": "Die Förderung von Kindern ist zentral.",
+    "ex_ar": "دعم الأطفال حاجة أساسية.",
+    "rel": "fördern (يدعم) · die Unterstützung (المساعدة)",
+    "use": "الجمع die Förderungen. في التعليم والسياسة."
+   },
+   {
+    "w": "fördern",
+    "ipa": "/ˈfœʁdɐn/",
+    "ar": "يدعم",
+    "pron": "فورديرن",
+    "pos": "Verb",
+    "ex": "Das Programm fördert kleine Betriebe.",
+    "ex_ar": "البرنامج بيدعم المشاريع الصغيرة.",
+    "rel": "die Förderung (الدعم) · unterstützen (يساند)",
+    "use": "الماضي: hat gefördert. + Akkusativ."
+   },
+   {
+    "w": "die Umverteilung",
+    "ipa": "/diː ˈʊmfɛɐ̯ˌtaɪ̯lʊŋ/",
+    "ar": "إعادة التوزيع",
+    "pron": "دي أومفيرتايلونج",
+    "pos": "Nomen",
+    "ex": "Eine Umverteilung über Steuern ist umstritten.",
+    "ex_ar": "إعادة التوزيع عن طريق الضرايب عليها خلاف.",
+    "rel": "umverteilen (يعيد التوزيع) · verteilen (يوزّع)",
+    "use": "الجمع die Umverteilungen. مصطلح سياسي."
+   },
+   {
+    "w": "umverteilen",
+    "ipa": "/ˈʊmfɛɐ̯ˌtaɪ̯lən/",
+    "ar": "يعيد التوزيع",
+    "pron": "أومفيرتايلن",
+    "pos": "Verb",
+    "ex": "Der Staat kann Geld umverteilen.",
+    "ex_ar": "الدولة تقدر تعيد توزيع الفلوس.",
+    "rel": "die Umverteilung (إعادة التوزيع) · verteilen (يوزّع)",
+    "use": "فعل منفصل: verteilt um، hat umverteilt."
+   },
+   {
+    "w": "das Sozialsystem",
+    "ipa": "/das zoˈt͡si̯aːlzʏsˌteːm/",
+    "ar": "نظام الحماية الاجتماعية",
+    "pron": "داس زوتسيالزيستيم",
+    "pos": "Nomen",
+    "ex": "Das Sozialsystem schützt die Schwächsten.",
+    "ex_ar": "نظام الحماية الاجتماعية بيحمي الأضعف.",
+    "rel": "sozial (اجتماعي) · die Versicherung (التأمين)",
+    "use": "الجمع die Sozialsysteme."
+   },
+   {
+    "w": "absichern",
+    "ipa": "/ˈapzɪçɐn/",
+    "ar": "يضمن / يحمي",
+    "pron": "آپزيشرن",
+    "pos": "Verb",
+    "ex": "Die Familie ist finanziell abgesichert.",
+    "ex_ar": "الأسرة مضمونة ماليًا.",
+    "rel": "die Absicherung (الضمان) · sichern (يؤمّن)",
+    "use": "فعل منفصل: sichert ab، hat abgesichert. + Akkusativ."
+   },
+   {
+    "w": "die Gerechtigkeit",
+    "ipa": "/diː ɡəˈʁɛçtɪçkaɪ̯t/",
+    "ar": "العدالة",
+    "pron": "دي جريشتيشكايت",
+    "pos": "Nomen",
+    "ex": "Soziale Gerechtigkeit ist ein großes Thema.",
+    "ex_ar": "العدالة الاجتماعية موضوع كبير.",
+    "rel": "gerecht (عادل) · die Fairness (الإنصاف)",
+    "use": "بدون جمع. soziale Gerechtigkeit تعبير ثابت."
+   },
+   {
+    "w": "gerecht",
+    "ipa": "/ɡəˈʁɛçt/",
+    "ar": "عادل",
+    "pron": "جريشت",
+    "pos": "Adjektiv",
+    "ex": "Das System ist nicht gerecht.",
+    "ex_ar": "النظام مش عادل.",
+    "rel": "die Gerechtigkeit (العدالة) · unfair (غير منصف)",
+    "use": "عكسها ungerecht. gerecht zu + Dativ = عادل تجاه."
+   }
+  ],
+  "grammar": {
+   "title": "Ungleichheit beschreiben und Lösungen vorschlagen",
+   "ar": "في المواضيع الاجتماعية بنستخدم: (1) وصف المشكلة بالأرقام: Die Kluft zwischen Arm und Reich wächst؛ Der Anteil der Armen ist gestiegen. (2) السبب والنتيجة: Wer wenig Bildung hat, hat oft schlechteren Zugang zum Arbeitsmarkt. / Dadurch, dass ... , entsteht ... (3) الاقتراح المؤدب بـ Konjunktiv II: Es wäre sinnvoll, die Förderung auszubauen. / Man könnte die Steuern anders verteilen. (4) الربط: indem (بأن)، dadurch dass (بسبب إن)، sodass (بحيث إن)، zumal (خصوصًا إن). وخد بالك: بعد indem الفعل بيروح آخر الجملة، وبعد dadurch dass برضه.",
+   "examples": [
+    [
+     "Die Kluft zwischen Arm und Reich wächst.",
+     "الفجوة بين الغني والفقير بتزيد."
+    ],
+    [
+     "Wer wenig Bildung hat, hat oft schlechteren Zugang zum Arbeitsmarkt.",
+     "اللي تعليمه قليل، وصوله لسوق العمل أضعف كتير."
+    ],
+    [
+     "Es wäre sinnvoll, die Förderung von Kindern auszubauen.",
+     "هيبقى منطقي إننا نوسّع دعم الأطفال."
+    ],
+    [
+     "Man könnte die Steuern gerechter verteilen.",
+     "ممكن نوزّع الضرايب بشكل أعدل."
+    ],
+    [
+     "Das Sozialsystem sichert die Schwächsten ab.",
+     "نظام الحماية الاجتماعية بيحمي الأضعف."
+    ],
+    [
+     "Kinder aus armen Familien werden oft benachteiligt.",
+     "أطفال الأسر الفقيرة بيتحطوا في وضع أسوأ كتير."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Der Zugang für Bildung ist schwierig.",
+     "Der Zugang zu Bildung ist schwierig.",
+     "der Zugang zu + Dativ."
+    ],
+    [
+     "Es wäre sinnvoll, die Förderung ausbauen.",
+     "Es wäre sinnvoll, die Förderung auszubauen.",
+     "zu + مصدر في الآخر، والفعل المنفصل بيرجع متصل: auszubauen."
+    ],
+    [
+     "Die Kinder werden benachteiligt von Armut.",
+     "Kinder aus armen Familien werden benachteiligt.",
+     "benachteiligen + Akkusativ مباشرة، والتركيب ده أوضح."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie hat sich die Ungleichheit in den letzten Jahren entwickelt?",
+    "ar": "عدم المساواة اتطور إزاي في السنين الأخيرة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Kluft ist gewachsen, vor allem beim Vermögen.",
+    "ar": "الفجوة زادت، خاصة في الثروة."
+   },
+   {
+    "spk": "A",
+    "text": "Und was sind die Ursachen?",
+    "ar": "وإيه الأسباب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Wer wenig Bildung hat, hat oft schlechteren Zugang zum Arbeitsmarkt.",
+    "ar": "اللي تعليمه قليل، وصوله لسوق العمل أضعف كتير."
+   },
+   {
+    "spk": "A",
+    "text": "Was wäre Ihrer Meinung nach sinnvoll?",
+    "ar": "إيه اللي هيبقى منطقي في رأيك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es wäre sinnvoll, die Förderung früh anzusetzen und die Steuern gerechter zu verteilen.",
+    "ar": "هيبقى منطقي إن الدعم يبدأ بدري والضرايب تتوزع بشكل أعدل."
+   },
+   {
+    "spk": "A",
+    "text": "Aber das kostet viel Geld.",
+    "ar": "بس ده بيكلف فلوس كتير."
+   },
+   {
+    "spk": "B",
+    "text": "Das stimmt, allerdings ist ein starkes Sozialsystem langfristig billiger.",
+    "ar": "ده صح، لكن نظام حماية قوي على المدى الطويل أرخص."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Der Zugang ___ Bildung muss offen sein.",
+    "options": [
+     "zu",
+     "für",
+     "auf",
+     "von"
+    ],
+    "answer": 0,
+    "why": "der Zugang zu + Dativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Es wäre sinnvoll, die Förderung ___.",
+    "options": [
+     "auszubauen",
+     "ausbauen",
+     "ausgebaut",
+     "ausbauen zu"
+    ],
+    "answer": 0,
+    "why": "zu + مصدر، والفعل المنفصل بيرجع متصل: auszubauen."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Kinder werden oft ___.",
+    "options": [
+     "benachteiligt",
+     "benachteiligen",
+     "benachteiligend",
+     "bevorzugt"
+    ],
+    "answer": 0,
+    "why": "benachteiligen في المجهول: werden benachteiligt."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Sozialsystem ___ die Schwächsten ab.",
+    "options": [
+     "sichert",
+     "sichert zu",
+     "sichert an",
+     "absichert"
+    ],
+    "answer": 0,
+    "why": "absichern فعل منفصل: sichert ... ab."
+   },
+   {
+    "type": "tf",
+    "q": "„die Bildung“ und „die Ausbildung“ bedeuten genau dasselbe.",
+    "answer": false,
+    "why": "Bildung = تعليم عام؛ Ausbildung = تدريب مهني."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ zwischen Arm und Reich wächst.",
+    "answers": [
+     "Kluft"
+    ],
+    "why": "die Kluft = الفجوة."
+   },
+   {
+    "type": "fill",
+    "q": "Das durchschnittliche ___ ist gestiegen.",
+    "answers": [
+     "Einkommen"
+    ],
+    "why": "das Einkommen = الدخل."
+   },
+   {
+    "type": "fill",
+    "q": "Soziale ___ ist ein großes Thema.",
+    "answers": [
+     "Gerechtigkeit"
+    ],
+    "why": "die Gerechtigkeit = العدالة."
+   },
+   {
+    "type": "fill",
+    "q": "Das Programm ___ kleine Betriebe.",
+    "answers": [
+     "fördert"
+    ],
+    "why": "fördern = يدعم، وهو → fördert."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zwischen",
+     "Die",
+     "Arm",
+     "Kluft",
+     "Reich",
+     "und",
+     "wächst"
+    ],
+    "answer": "Die Kluft zwischen Arm und Reich wächst",
+    "hint": "الفجوة بين الغني والفقير بتزيد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sinnvoll",
+     "Es",
+     "wäre",
+     "fördern",
+     "Kinder",
+     "zu"
+    ],
+    "answer": "Es wäre sinnvoll Kinder zu fördern",
+    "hint": "هيبقى منطقي إننا ندعم الأطفال."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "نظام الحماية الاجتماعية بيحمي الأضعف.",
+    "answers": [
+     "Das Sozialsystem sichert die Schwächsten ab",
+     "Das Sozialsystem sichert die Schwächsten ab."
+    ],
+    "why": "absichern فعل منفصل: sichert ... ab."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das System ist nicht gerecht.",
+    "answers": [
+     "النظام مش عادل.",
+     "النظام مش عادل"
+    ],
+    "why": "gerecht = عادل."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Armut = ?",
+    "options": [
+     "الثروة",
+     "الفقر",
+     "الدخل",
+     "العدالة"
     ],
     "answer": 1,
-    "why": "sein + zu + Infinitiv بتحل محل müssen + Passiv بمعني يجب قراءته."
+    "why": "die Armut = الفقر."
+   },
+   {
+    "type": "mcq",
+    "q": "Man ___ die Steuern gerechter verteilen.",
+    "options": [
+     "könnte",
+     "kann",
+     "konnte",
+     "gekonnt"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv II للاقتراح المؤدب: könnte."
    },
    {
     "type": "order",
     "words": [
      "ist",
-     "Die",
-     "Aufgabe",
-     "heute",
-     "noch",
-     "zu",
-     "erledigen."
+     "Bildung",
+     "der",
+     "Schlüssel",
+     "zum",
+     "Arbeitsmarkt"
     ],
-    "answer": "Die Aufgabe ist heute noch zu erledigen.",
-    "hint": "رتب الجملة مستخدماً صيغة sein + zu."
+    "answer": "Bildung ist der Schlüssel zum Arbeitsmarkt",
+    "hint": "التعليم هو مفتاح سوق العمل."
    },
    {
     "type": "mcq",
-    "q": "Was bedeutet das Wort 'machbar'?",
+    "q": "die Chancengleichheit = ?",
     "options": [
-     "قابل للتحقيق أو التنفيذ",
-     "صعب جداً",
-     "مستحيل",
-     "ممنوع"
+     "تكافؤ الفرص",
+     "الفجوة",
+     "الدعم",
+     "العدالة"
     ],
     "answer": 0,
-    "why": "Machbar صفة تعني أن الشيء ممكن عمله أو تنفيذه."
-   },
-   {
-    "type": "mcq",
-    "q": "Welcher Satz ist grammatikalisch ein korrekter Passiversatz?",
-    "options": [
-     "Das Problem ist zu lösen.",
-     "Das Problem hat gelassen.",
-     "Das Problem wird sich gelöst.",
-     "Das Problem lässt sich lösen."
-    ],
-    "answer": 3,
-    "why": "lassen sich + Infinitiv هي التركيبة الصحيحة هنا."
+    "why": "die Chancengleichheit = تكافؤ الفرص."
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
+   "by": "authored-by-agent",
    "changes": [],
-   "at": "2026-11-30",
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u2-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 2,
+  "unit_title": "Gesellschaft und Ideen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 2: Umwelt und globale Themen · Passiv und Passiversatzformen · Soziale Ungleichheit und Lösungen",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 2 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 2. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Umwelt und globale Themen / Passiv und Passiversatzformen / Soziale Ungleichheit und Lösungen). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "die Emission",
+    "ipa": "/diː emɪˈsi̯oːn/",
+    "ar": "الانبعاث",
+    "pron": "دي إميسيون",
+    "pos": "Nomen",
+    "ex": "Die Emissionen müssen deutlich sinken.",
+    "ex_ar": "الانبعاثات لازم تقل بشكل واضح.",
+    "rel": "der Ausstoß (الانبعاث) · ausstoßen (يبعث)",
+    "use": "غالبًا جمع: die Emissionen. في التقارير الرسمية."
+   },
+   {
+    "w": "das Abkommen",
+    "ipa": "/das ˈapkɔmən/",
+    "ar": "الاتفاقية",
+    "pron": "داس آپكومن",
+    "pos": "Nomen",
+    "ex": "Das Abkommen wurde von vielen Staaten unterzeichnet.",
+    "ex_ar": "الاتفاقية اتوقعت من دول كتير.",
+    "rel": "der Vertrag (العقد) · die Vereinbarung (الاتفاق)",
+    "use": "الجمع die Abkommen. اتفاقية دولية."
+   },
+   {
+    "w": "der Klimawandel",
+    "ipa": "/deːɐ̯ ˈkliːmaˌvandl̩/",
+    "ar": "تغير المناخ",
+    "pron": "دير كليماڤاندل",
+    "pos": "Nomen",
+    "ex": "Der Klimawandel ist eine der größten Herausforderungen.",
+    "ex_ar": "تغير المناخ من أكبر التحديات.",
+    "rel": "das Klima (المناخ) · die Erderwärmung (ارتفاع الحرارة)",
+    "use": "بدون جمع. بيتكلم عن الظاهرة العامة."
+   },
+   {
+    "w": "das Artensterben",
+    "ipa": "/das ˈaːɐ̯tn̩ˌʃtɛʁbn̩/",
+    "ar": "انقراض الأنواع",
+    "pron": "داس آرتنشتيربن",
+    "pos": "Nomen",
+    "ex": "Das Artensterben schreitet schnell voran.",
+    "ex_ar": "انقراض الأنواع بيتقدم بسرعة.",
+    "rel": "die Art (النوع) · der Artenschutz (الحماية)",
+    "use": "بدون جمع. مصطلح بيئي."
+   },
+   {
+    "w": "verzichten auf",
+    "ipa": "/fɛɐ̯ˈt͡sɪçtn̩ aʊ̯f/",
+    "ar": "يستغنى عن",
+    "pron": "فيرتسيشتن أوف",
+    "pos": "Verb",
+    "ex": "Auf die Nennung des Täters wird verzichtet.",
+    "ex_ar": "بيتستغنى عن ذكر الفاعل.",
+    "rel": "weglassen (يحذف) · ablehnen (يرفض)",
+    "use": "verzichten auf + Akkusativ. شائعة جدًا في الأسلوب الرسمي."
+   },
+   {
+    "w": "überprüfen",
+    "ipa": "/yːbɐˈpʁyːfn̩/",
+    "ar": "يراجع / يتحقق من",
+    "pron": "إيبربروفن",
+    "pos": "Verb",
+    "ex": "Die Ergebnisse werden regelmäßig überprüft.",
+    "ex_ar": "النتائج بتتراجع بانتظام.",
+    "rel": "die Überprüfung (المراجعة) · prüfen (يفحص)",
+    "use": "غير منفصل. الماضي: hat überprüft."
+   },
+   {
+    "w": "das Objekt",
+    "ipa": "/das ɔpˈjɛkt/",
+    "ar": "المفعول",
+    "pron": "داس أوبييكت",
+    "pos": "Nomen",
+    "ex": "Das Akkusativobjekt wird zum Subjekt.",
+    "ex_ar": "مفعول الأكوزاتيف بيبقى مبتدأ.",
+    "rel": "das Subjekt (المبتدأ) · der Fall (الحالة الإعرابية)",
+    "use": "الجمع die Objekte."
+   },
+   {
+    "w": "der Zweck",
+    "ipa": "/deːɐ̯ t͡svɛk/",
+    "ar": "الغرض",
+    "pron": "دير تسڤيك",
+    "pos": "Nomen",
+    "ex": "Der Zweck der Maßnahme ist klar.",
+    "ex_ar": "غرض الإجراء واضح.",
+    "rel": "zweckmäßig (ملائم) · das Ziel (الهدف)",
+    "use": "الجمع die Zwecke. zu welchem Zweck = لأي غرض."
+   }
+  ],
+  "grammar": {
+   "title": "Ursachen und Folgen sachlich beschreiben",
+   "ar": "في المواضيع العالمية بنستخدم أسلوب موضوعي فيه: (1) السبب والنتيجة: Der Ausstoß von CO2 führt zu einer Erwärmung. / Das hat zur Folge, dass ... / Verantwortlich dafür ist ... (2) الإجراءات: Emissionen senken، Energie einsparen، den Ausbau erneuerbarer Energien fördern — لاحظ الأسلوب الاسمي (Nominalstil) الشائع في التقارير. (3) الالتزام: sich verpflichten, ... zu + مصدر: Die Länder verpflichten sich, weniger CO2 auszustoßen. (4) المبني للمجهول: Es wurde beschlossen, dass ... / Die Regeln werden verschärft. وخد بالك إن senken بمعنى يخفّض حاجة (بمفعول)، لكن sinken بمعنى يقل لوحده.",
+   "examples": [
+    [
+     "Der Ausstoß von CO2 führt zu einer Erderwärmung.",
+     "انبعاث ثاني أكسيد الكربون بيؤدي لارتفاع حرارة الأرض."
+    ],
+    [
+     "Das hat zur Folge, dass der Meeresspiegel steigt.",
+     "ده نتيجته إن منسوب البحر بيزيد."
+    ],
+    [
+     "Haushalte können viel Energie einsparen.",
+     "البيوت تقدر توفر طاقة كتير."
+    ],
+    [
+     "Die Länder verpflichten sich, weniger CO2 auszustoßen.",
+     "الدول بتلتزم بانبعاث كربون أقل."
+    ],
+    [
+     "Der Ausbau erneuerbarer Energien geht zu langsam voran.",
+     "التوسع في الطاقات المتجددة بطيء أوي."
+    ],
+    [
+     "Es wurde beschlossen, die Emissionen bis 2030 zu senken.",
+     "اتقرر تخفيض الانبعاثات لحد ٢٠٣٠."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Die Emissionen werden gesunken.",
+     "Die Emissionen werden gesenkt.",
+     "senken (يخفّض) بياخد مفعول؛ sinken (يقل) مابياخدش مفعول: Die Emissionen sinken."
+    ],
+    [
+     "Das führt einer Erwärmung.",
+     "Das führt zu einer Erwärmung.",
+     "führen zu + Dativ."
+    ],
+    [
+     "Die Länder verpflichten, weniger auszustoßen.",
+     "Die Länder verpflichten sich, weniger auszustoßen.",
+     "sich verpflichten انعكاسي."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was steht heute auf der Tagesordnung der Konferenz?",
+    "ar": "إيه في جدول أعمال المؤتمر النهاردة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Vor allem der Klimawandel und der Ausstoß von CO2.",
+    "ar": "قبل كل حاجة تغير المناخ وانبعاث ثاني أكسيد الكربون."
+   },
+   {
+    "spk": "A",
+    "text": "Gibt es neue Zahlen zur Erderwärmung?",
+    "ar": "فيه أرقام جديدة عن ارتفاع حرارة الأرض؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Die Forschung zeigt, dass die Dürren zunehmen und der Meeresspiegel steigt.",
+    "ar": "أيوه. البحث بيوري إن الجفاف بيزيد ومنسوب البحر بيطلع."
+   },
+   {
+    "spk": "A",
+    "text": "Und welche Maßnahmen werden vorgeschlagen?",
+    "ar": "وإيه الإجراءات اللي بتتقترح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Ausbau erneuerbarer Energien und mehr Artenschutz.",
+    "ar": "التوسع في الطاقات المتجددة وحماية أكتر للأنواع."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Emission\" auf Arabisch?",
+    "options": [
+     "العملية",
+     "منسوب البحر",
+     "الانبعاث",
+     "الدعم"
+    ],
+    "answer": 2,
+    "why": "die Emission = الانبعاث"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Abkommen\" auf Arabisch?",
+    "options": [
+     "الاتفاقية",
+     "البديل",
+     "غني",
+     "يعيد التوزيع"
+    ],
+    "answer": 0,
+    "why": "das Abkommen = الاتفاقية"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Klimawandel\" auf Arabisch?",
+    "options": [
+     "التعليمات",
+     "العملية",
+     "تغير المناخ",
+     "التعليم / التكوين"
+    ],
+    "answer": 2,
+    "why": "der Klimawandel = تغير المناخ"
+   },
+   {
+    "type": "fill",
+    "q": "___ schreitet schnell voran.",
+    "answers": [
+     "Das Artensterben"
+    ],
+    "why": "الكلمة المناسبة هنا: das Artensterben (انقراض الأنواع)"
+   },
+   {
+    "type": "fill",
+    "q": "___ die Nennung des Täters wird verzichtet.",
+    "answers": [
+     "Auf"
+    ],
+    "why": "الكلمة المناسبة هنا: verzichten auf (يستغنى عن)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Akkusativobjekt",
+     "zum",
+     "Das",
+     "Subjekt",
+     "wird"
+    ],
+    "answer": "Das Akkusativobjekt wird zum Subjekt",
+    "hint": "المفعول"
+   },
+   {
+    "type": "order",
+    "words": [
+     "klar",
+     "ist",
+     "Der",
+     "der",
+     "Zweck",
+     "Maßnahme"
+    ],
+    "answer": "Der Zweck der Maßnahme ist klar",
+    "hint": "الغرض"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الانبعاثات لازم تقل بشكل واضح.",
+    "answers": [
+     "Die Emissionen müssen deutlich sinken."
+    ],
+    "why": "الانبعاثات لازم تقل بشكل واضح. = Die Emissionen müssen deutlich sinken."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الاتفاقية اتوقعت من دول كتير.",
+    "answers": [
+     "Das Abkommen wurde von vielen Staaten unterzeichnet."
+    ],
+    "why": "الاتفاقية اتوقعت من دول كتير. = Das Abkommen wurde von vielen Staaten unterzeichnet."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Klimawandel ist eine der größten Herausforderungen.",
+    "answers": [
+     "تغير المناخ من أكبر التحديات."
+    ],
+    "why": "Der Klimawandel ist eine der größten Herausforderungen. = تغير المناخ من أكبر التحديات."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das Artensterben schreitet schnell voran.",
+    "answers": [
+     "انقراض الأنواع بيتقدم بسرعة."
+    ],
+    "why": "Das Artensterben schreitet schnell voran. = انقراض الأنواع بيتقدم بسرعة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"verzichten auf\"?",
+    "options": [
+     "الجفاف",
+     "الانبعاث / الإخراج",
+     "يستغنى عن",
+     "يخفّض"
+    ],
+    "answer": 2,
+    "why": "verzichten auf = يستغنى عن"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"überprüfen\"?",
+    "options": [
+     "إعادة التوزيع",
+     "يضع في وضع أسوأ",
+     "تكافؤ الفرص",
+     "يراجع / يتحقق من"
+    ],
+    "answer": 3,
+    "why": "überprüfen = يراجع / يتحقق من"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Das",
+     "Subjekt",
+     "Akkusativobjekt",
+     "zum",
+     "wird"
+    ],
+    "answer": "Das Akkusativobjekt wird zum Subjekt",
+    "hint": "المفعول"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Maßnahme",
+     "ist",
+     "Zweck",
+     "klar",
+     "der",
+     "Der"
+    ],
+    "answer": "Der Zweck der Maßnahme ist klar",
+    "hint": "الغرض"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
    "humanReviewed": false
   },
   "rev": 2026120812
