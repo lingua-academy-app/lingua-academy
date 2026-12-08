@@ -25953,5 +25953,1865 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u15-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 15,
+  "unit_title": "Medien, Nachrichten und Information",
+  "order": 1,
+  "title": "Nachrichten und Journalismus: indirekte Rede",
+  "goal": "Nachrichten wiedergeben und die indirekte Rede mit Konjunktiv I benutzen.",
+  "explain_ar": "الدرس ده عن الأخبار والصحافة، وعن الكلام غير المباشر (indirekte Rede) بـ Konjunktiv I. بنستخدمه لما ننقل كلام حد من غير ما نأكده: Der Minister sagte, die Lage sei ernst. Er erklärte, er habe nichts gewusst. (1) التصريف: ich sei/habe/werde، du seist/habest، er sei/habe/werde، wir seien/haben، sie seien/haben. (2) لو شكل Konjunktiv I زي الحاضر العادي (زي wir/sie gehen) بنستخدم Konjunktiv II بدلًا منه للتوضيح: Sie sagten, sie hätten keine Zeit. (3) في الجملة التابعة الفعل في الآخر: Er sagte, dass die Lage ernst sei. (4) كلمات: die Nachricht (الخبر)، die Meldung (الإفادة)، die Quelle (المصدر)، der Bericht (التقرير)، berichten (يذكر/يغطي)، die Schlagzeile (العنوان الرئيسي)، die Redaktion (غرفة الأخبار)، veröffentlichen (ينشر)، die Recherche (التحقيق الصحفي)، die Presse (الصحافة).",
+  "vocab": [
+   {
+    "w": "die Nachricht",
+    "ipa": "/diː ˈnaːxʁɪçt/",
+    "ar": "الخبر",
+    "pron": "دي ناخريشت",
+    "pos": "Nomen",
+    "ex": "Die Nachricht wurde gestern veröffentlicht.",
+    "ex_ar": "الخبر اتنشر امبارح.",
+    "rel": "die Meldung",
+    "use": "الجمع: die Nachrichten (كمان بمعنى نشرة الأخبار)."
+   },
+   {
+    "w": "die Meldung",
+    "ipa": "/diː ˈmɛldʊŋ/",
+    "ar": "الإفادة / الخبر العاجل",
+    "pron": "دي ميلدونج",
+    "pos": "Nomen",
+    "ex": "Laut Meldung sei niemand verletzt worden.",
+    "ex_ar": "حسب الإفادة محدش اتأذى.",
+    "rel": "melden",
+    "use": "الجمع: die Meldungen."
+   },
+   {
+    "w": "melden",
+    "ipa": "/ˈmɛldn̩/",
+    "ar": "يبلغ / ينشر خبر",
+    "pron": "ميلدن",
+    "pos": "Verb",
+    "ex": "Die Agentur meldete, es habe ein Treffen gegeben.",
+    "ex_ar": "الوكالة ذكرت إن كان في لقاء.",
+    "rel": "die Meldung",
+    "use": "Partizip: gemeldet."
+   },
+   {
+    "w": "die Zeitung",
+    "ipa": "/diː ˈtsaɪ̯tʊŋ/",
+    "ar": "الجريدة",
+    "pron": "دي تسايتونج",
+    "pos": "Nomen",
+    "ex": "Die Zeitung berichtete ausführlich darüber.",
+    "ex_ar": "الجريدة غطت الموضوع بالتفصيل.",
+    "rel": "die Zeitschrift",
+    "use": "الجمع: die Zeitungen."
+   },
+   {
+    "w": "die Zeitschrift",
+    "ipa": "/diː ˈtsaɪ̯tʃʁɪft/",
+    "ar": "المجلة",
+    "pron": "دي تسايتشريفت",
+    "pos": "Nomen",
+    "ex": "In der Zeitschrift stehe ein langer Artikel.",
+    "ex_ar": "في المجلة في مقال طويل.",
+    "rel": "die Zeitung",
+    "use": "الجمع: die Zeitschriften."
+   },
+   {
+    "w": "der Artikel",
+    "ipa": "/deːɐ̯ aʁˈtiːkl̩/",
+    "ar": "المقال",
+    "pron": "دير أرتیكل",
+    "pos": "Nomen",
+    "ex": "Der Artikel sei stark übertrieben, sagte sie.",
+    "ex_ar": "قالت إن المقال مبالغ فيه بشدة.",
+    "rel": "der Bericht",
+    "use": "الجمع: die Artikel."
+   },
+   {
+    "w": "der Bericht",
+    "ipa": "/deːɐ̯ bəˈʁɪçt/",
+    "ar": "التقرير",
+    "pron": "دير بِريشت",
+    "pos": "Nomen",
+    "ex": "Der Bericht enthalte mehrere Fehler.",
+    "ex_ar": "التقرير فيه أكتر من غلطة.",
+    "rel": "berichten",
+    "use": "الجمع: die Berichte."
+   },
+   {
+    "w": "berichten",
+    "ipa": "/bəˈʁɪçtn̩/",
+    "ar": "يغطي / يذكر",
+    "pron": "بِريشتن",
+    "pos": "Verb",
+    "ex": "Mehrere Sender berichteten, die Lage sei ruhig.",
+    "ex_ar": "قنوات كتير ذكرت إن الوضع هادي.",
+    "rel": "der Bericht",
+    "use": "berichten über + Akkusativ."
+   },
+   {
+    "w": "die Quelle",
+    "ipa": "/diː ˈkvɛlə/",
+    "ar": "المصدر",
+    "pron": "دي كڤيلِه",
+    "pos": "Nomen",
+    "ex": "Die Quelle wolle nicht genannt werden.",
+    "ex_ar": "المصدر مش عايز اسمه يتذكر.",
+    "rel": "belegen",
+    "use": "الجمع: die Quellen."
+   },
+   {
+    "w": "der Journalist",
+    "ipa": "/deːɐ̯ ʒʊʁnaˈlɪst/",
+    "ar": "الصحفي",
+    "pron": "دير جورناليست",
+    "pos": "Nomen",
+    "ex": "Der Journalist sagte, er prüfe alle Angaben.",
+    "ex_ar": "الصحفي قال إنه بيتحقق من كل المعلومات.",
+    "rel": "der Journalismus",
+    "use": "الجمع: die Journalisten."
+   },
+   {
+    "w": "die Redaktion",
+    "ipa": "/diː ʁedakˈtsi̯oːn/",
+    "ar": "غرفة الأخبار / هيئة التحرير",
+    "pron": "دي ريداكتسيون",
+    "pos": "Nomen",
+    "ex": "Die Redaktion habe den Fehler korrigiert.",
+    "ex_ar": "هيئة التحرير صححت الغلطة.",
+    "rel": "der Redakteur",
+    "use": "الجمع: die Redaktionen."
+   },
+   {
+    "w": "die Schlagzeile",
+    "ipa": "/diː ˈʃlaːktsaɪ̯lə/",
+    "ar": "العنوان الرئيسي",
+    "pron": "دي شلاك تسايلِه",
+    "pos": "Nomen",
+    "ex": "Die Schlagzeile sei irreführend gewesen.",
+    "ex_ar": "العنوان كان مضلل.",
+    "rel": "die Überschrift",
+    "use": "الجمع: die Schlagzeilen."
+   },
+   {
+    "w": "die Sendung",
+    "ipa": "/diː ˈzɛndʊŋ/",
+    "ar": "البرنامج (الإذاعي/التلفزيوني)",
+    "pron": "دي زيندونج",
+    "pos": "Nomen",
+    "ex": "Die Sendung laufe jeden Abend um acht.",
+    "ex_ar": "البرنامج بييجي كل يوم الساعة تمانية.",
+    "rel": "senden",
+    "use": "الجمع: die Sendungen."
+   },
+   {
+    "w": "der Sender",
+    "ipa": "/deːɐ̯ ˈzɛndɐ/",
+    "ar": "القناة / المحطة",
+    "pron": "دير زيندِر",
+    "pos": "Nomen",
+    "ex": "Der Sender bestätigte die Meldung nicht.",
+    "ex_ar": "القناة ما أكدتش الإفادة.",
+    "rel": "senden",
+    "use": "الجمع: die Sender."
+   },
+   {
+    "w": "veröffentlichen",
+    "ipa": "/fɛɐ̯ˈʔœffəntlɪçn̩/",
+    "ar": "ينشر",
+    "pron": "فيرأوفنتليشن",
+    "pos": "Verb",
+    "ex": "Der Bericht sei zu früh veröffentlicht worden.",
+    "ex_ar": "التقرير اتنشر بدري أوي.",
+    "rel": "die Veröffentlichung",
+    "use": "Partizip: veröffentlicht."
+   },
+   {
+    "w": "die Recherche",
+    "ipa": "/diː ʁeˈʃɛʁʃə/",
+    "ar": "التحقيق الصحفي",
+    "pron": "دي ريشيرشِه",
+    "pos": "Nomen",
+    "ex": "Die Recherche habe Monate gedauert.",
+    "ex_ar": "التحقيق خد شهور.",
+    "rel": "recherchieren",
+    "use": "الجمع: die Recherchen."
+   },
+   {
+    "w": "recherchieren",
+    "ipa": "/ʁeʃɛʁˈʃiːʁən/",
+    "ar": "يتحقق / يجمع معلومات",
+    "pron": "ريشيرشيرِن",
+    "pos": "Verb",
+    "ex": "Sie sagte, sie recherchiere weiter.",
+    "ex_ar": "قالت إنها لسه بتتحقق.",
+    "rel": "die Recherche",
+    "use": "Partizip: recherchiert."
+   },
+   {
+    "w": "die Presse",
+    "ipa": "/diː ˈpʁɛsə/",
+    "ar": "الصحافة",
+    "pron": "دي پريسِه",
+    "pos": "Nomen",
+    "ex": "Die Presse berichte einseitig, kritisierten viele.",
+    "ex_ar": "ناس كتير انتقدوا إن الصحافة بتغطي من ناحية واحدة.",
+    "rel": "die Medien",
+    "use": "بدون جمع. die Pressefreiheit = حرية الصحافة."
+   },
+   {
+    "w": "die Nachrichtenagentur",
+    "ipa": "/diː ˈnaːxʁɪçtn̩ʔaɡɛntuːɐ̯/",
+    "ar": "وكالة الأنباء",
+    "pron": "دي ناخريشتنأجنتور",
+    "pos": "Nomen",
+    "ex": "Die Nachrichtenagentur meldete, der Termin sei verschoben.",
+    "ex_ar": "وكالة الأنباء ذكرت إن الموعد اتأجل.",
+    "rel": "die Agentur",
+    "use": "الجمع: die Nachrichtenagenturen."
+   },
+   {
+    "w": "die Information",
+    "ipa": "/diː ɪnfɔʁmaˈtsi̯oːn/",
+    "ar": "المعلومة",
+    "pron": "دي إنفورماتسيون",
+    "pos": "Nomen",
+    "ex": "Diese Information sei nicht bestätigt.",
+    "ex_ar": "المعلومة دي مش مؤكدة.",
+    "rel": "informieren",
+    "use": "الجمع: die Informationen."
+   }
+  ],
+  "grammar": {
+   "title": "Indirekte Rede mit Konjunktiv I",
+   "ar": "بننقل كلام حد بـ Konjunktiv I: (1) sein: ich sei, du seist, er/sie sei, wir seien, ihr seiet, sie seien. (2) haben: ich habe, er habe, wir haben → هنا wir/sie زي الحاضر، فبنستخدم Konjunktiv II: hätten. (3) الأفعال العادية: er gehe, sie komme, er werde. (4) لو الشكل مش واضح بنستبدله بـ würde + Infinitiv أو Konjunktiv II: Sie sagten, sie würden kommen. (5) بدون dass: Der Minister sagte, die Lage sei ernst. مع dass: Er sagte, dass die Lage ernst sei. (6) الضمائر بتتغير حسب المتكلم: Er sagte, er habe nichts gewusst (هو نفسه) / Er sagte, ich hätte nichts gewusst (أنا).",
+   "examples": [
+    [
+     "Der Minister sagte, die Lage sei ernst.",
+     "الوزير قال إن الوضع خطير."
+    ],
+    [
+     "Er erklärte, er habe nichts gewusst.",
+     "هو أوضح إنه مكانش يعرف حاجة."
+    ],
+    [
+     "Die Agentur meldete, es habe ein Treffen gegeben.",
+     "الوكالة ذكرت إن كان في لقاء."
+    ],
+    [
+     "Sie sagten, sie hätten keine Zeit.",
+     "قالوا إن معندهمش وقت."
+    ],
+    [
+     "Der Journalist sagte, er prüfe alle Angaben.",
+     "الصحفي قال إنه بيتحقق من كل المعلومات."
+    ],
+    [
+     "Die Quelle wolle nicht genannt werden.",
+     "المصدر مش عايز اسمه يتذكر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was steht heute in der Zeitung?",
+    "ar": "في إيه في الجريدة النهارده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Redaktion schreibt, der Bericht sei fehlerhaft.",
+    "ar": "هيئة التحرير كاتبة إن التقرير فيه أخطاء."
+   },
+   {
+    "spk": "A",
+    "text": "Und was sagt die Agentur?",
+    "ar": "والوكالة بتقول إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie meldet, es habe kein Treffen gegeben.",
+    "ar": "بتذكر إن مفيش لقاء حصل."
+   },
+   {
+    "spk": "A",
+    "text": "Wem glaubst du?",
+    "ar": "مين بتصدق؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Journalist sagte, er prüfe gerade alle Quellen.",
+    "ar": "الصحفي قال إنه بيتحقق من كل المصادر دلوقتي."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Schlagzeile?",
+    "ar": "والعنوان الرئيسي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die sei irreführend, meinte er.",
+    "ar": "قال إنه مضلل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Der Minister sagte, die Lage ___ ernst.",
+    "options": [
+     "sei",
+     "ist",
+     "war",
+     "wäre gewesen"
+    ],
+    "answer": 0,
+    "why": "indirekte Rede: Konjunktiv I من sein = sei."
+   },
+   {
+    "type": "mcq",
+    "q": "Er erklärte, er ___ nichts gewusst.",
+    "options": [
+     "habe",
+     "hat",
+     "hätte gehabt",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I من haben = habe."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie sagten, sie ___ keine Zeit.",
+    "options": [
+     "hätten",
+     "haben",
+     "habe",
+     "hatten"
+    ],
+    "answer": 0,
+    "why": "wir/sie haben شكلها زي الحاضر، فبنستخدم hätten."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Journalist sagte, er ___ alle Angaben.",
+    "options": [
+     "prüfe",
+     "prüft",
+     "geprüft",
+     "prüfen"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I: er prüfe."
+   },
+   {
+    "type": "fill",
+    "q": "Die Agentur meldete, es ___ ein Treffen gegeben.",
+    "answers": [
+     "habe"
+    ],
+    "why": "Konjunktiv I من haben."
+   },
+   {
+    "type": "fill",
+    "q": "Der Bericht ___ zu früh veröffentlicht worden.",
+    "answers": [
+     "sei"
+    ],
+    "why": "Passiv في indirekte Rede: sei ... worden."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ wolle nicht genannt werden.",
+    "answers": [
+     "Quelle"
+    ],
+    "why": "die Quelle = المصدر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ernst",
+     "Lage",
+     "die",
+     "sei",
+     "sagte,",
+     "Minister",
+     "Der"
+    ],
+    "answer": "Der Minister sagte, die Lage sei ernst",
+    "hint": "الوزير قال إن الوضع خطير."
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "bestätigte",
+     "Der",
+     "nicht",
+     "Sender",
+     "Meldung"
+    ],
+    "answer": "Der Sender bestätigte die Meldung nicht",
+    "hint": "القناة ما أكدتش الإفادة."
+   },
+   {
+    "type": "tf",
+    "q": "In der indirekten Rede steht das Verb im Konjunktiv I.",
+    "answer": true,
+    "why": "دي القاعدة الأساسية."
+   },
+   {
+    "type": "tf",
+    "q": "Wenn Konjunktiv I wie der Indikativ aussieht, benutzt man oft Konjunktiv II.",
+    "answer": true,
+    "why": "عشان التوضيح."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الوزير قال إن الوضع خطير.",
+    "answers": [
+     "Der Minister sagte, die Lage sei ernst",
+     "Der Minister sagte die Lage sei ernst."
+    ],
+    "why": "indirekte Rede بـ sei."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Recherche habe Monate gedauert.",
+    "answers": [
+     "التحقيق خد شهور",
+     "التحقيق استغرق شهورًا."
+    ],
+    "why": "dauern = يستغرق."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Quelle = ?",
+    "options": [
+     "المصدر",
+     "العنوان",
+     "القناة",
+     "المقال"
+    ],
+    "answer": 0,
+    "why": "die Quelle = المصدر."
+   },
+   {
+    "type": "mcq",
+    "q": "die Schlagzeile = ?",
+    "options": [
+     "العنوان الرئيسي",
+     "التقرير",
+     "المجلة",
+     "الإفادة"
+    ],
+    "answer": 0,
+    "why": "die Schlagzeile = العنوان الرئيسي."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Sie sagte, sie ___ weiter recherchieren.“",
+    "options": [
+     "werde",
+     "wird",
+     "wurde",
+     "werden"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I من werden = werde."
+   },
+   {
+    "type": "order",
+    "words": [
+     "veröffentlicht",
+     "Nachricht",
+     "Die",
+     "gestern",
+     "wurde"
+    ],
+    "answer": "Die Nachricht wurde gestern veröffentlicht",
+    "hint": "الخبر اتنشر امبارح."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mehrere",
+     "Der",
+     "enthalte",
+     "Fehler",
+     "Bericht"
+    ],
+    "answer": "Der Bericht enthalte mehrere Fehler",
+    "hint": "التقرير فيه أكتر من غلطة."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u15-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 15,
+  "unit_title": "Medien, Nachrichten und Information",
+  "order": 2,
+  "title": "Soziale Medien und Einfluss: Verben des Berichtens",
+  "goal": "Über soziale Medien sprechen und die Verben des Berichtens sicher unterscheiden.",
+  "explain_ar": "الدرس ده عن السوشيال ميديا والتأثير، وعن أفعال النقل: behaupten (يدّعي)، betonen (يشدد)، zugeben (يعترف)، bestreiten (ينكر)، erwähnen (يذكر عابرًا)، hinweisen auf (يشير لـ)، angeben (يصرح)، erklären (يوضح)، meinen (يرى)، berichten (يذكر). كل الأفعال دي بتاخد dass-Satz أو Konjunktiv I في الكلام غير المباشر: Er behauptete, das sei erfunden. Sie betonte, sie habe nichts gewusst. وخد بالك من الفرق: behaupten مش متأكد منه، betonen تأكيد، zugeben اعتراف، bestreiten نفي. وكلمات: das Netzwerk (الشبكة)، der Beitrag (البوست)، posten (ينشر)، teilen (يشارك)، die Reichweite (الوصول/الانتشار)، beeinflussen (يؤثر)، die Plattform (المنصة)، der Algorithmus (الخوارزمية)، verbreiten (ينشر)، die Falschmeldung (الخبر الكاذب)، glaubwürdig (موثوق)، die Zielgruppe (الجمهور المستهدف)، die Aufmerksamkeit (الانتباه).",
+  "vocab": [
+   {
+    "w": "das Netzwerk",
+    "ipa": "/das ˈnɛtsvɛʁk/",
+    "ar": "الشبكة",
+    "pron": "داس نيتسڤيرك",
+    "pos": "Nomen",
+    "ex": "Das Netzwerk verbindet Millionen Menschen.",
+    "ex_ar": "الشبكة بتربط ملايين الناس.",
+    "rel": "vernetzen",
+    "use": "الجمع: die Netzwerke."
+   },
+   {
+    "w": "der Beitrag",
+    "ipa": "/deːɐ̯ ˈbaɪ̯tʁaːk/",
+    "ar": "البوست / المساهمة",
+    "pron": "دير بايتراك",
+    "pos": "Nomen",
+    "ex": "Der Beitrag wurde tausendfach geteilt.",
+    "ex_ar": "البوست اتشارك ألف مرة.",
+    "rel": "beitragen",
+    "use": "الجمع: die Beiträge."
+   },
+   {
+    "w": "posten",
+    "ipa": "/ˈpoːstn̩/",
+    "ar": "ينشر بوست",
+    "pron": "پوستِن",
+    "pos": "Verb",
+    "ex": "Sie postet fast täglich Fotos.",
+    "ex_ar": "بتنشر صور كل يوم تقريبًا.",
+    "rel": "der Beitrag",
+    "use": "Partizip: gepostet."
+   },
+   {
+    "w": "teilen",
+    "ipa": "/ˈtaɪ̯lən/",
+    "ar": "يشارك",
+    "pron": "تايلِن",
+    "pos": "Verb",
+    "ex": "Er behauptete, er habe den Beitrag nicht geteilt.",
+    "ex_ar": "ادّعى إنه ما شاركش البوست.",
+    "rel": "das Teilen",
+    "use": "Partizip: geteilt."
+   },
+   {
+    "w": "der Follower",
+    "ipa": "/deːɐ̯ ˈfɔloʊ̯ɐ/",
+    "ar": "المتابع",
+    "pron": "دير فولوِر",
+    "pos": "Nomen",
+    "ex": "Innerhalb einer Woche gewann sie tausend Follower.",
+    "ex_ar": "في أسبوع كسبت ألف متابع.",
+    "rel": "folgen",
+    "use": "الجمع: die Follower."
+   },
+   {
+    "w": "die Reichweite",
+    "ipa": "/diː ˈʁaɪ̯çvaɪ̯tə/",
+    "ar": "الانتشار / الوصول",
+    "pron": "دي رايچڤايتِه",
+    "pos": "Nomen",
+    "ex": "Die Reichweite hängt vom Algorithmus ab.",
+    "ex_ar": "الانتشار بيعتمد على الخوارزمية.",
+    "rel": "erreichen",
+    "use": "بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "der Einfluss",
+    "ipa": "/deːɐ̯ ˈaɪ̯nflʊs/",
+    "ar": "التأثير",
+    "pron": "دير أينفلوس",
+    "pos": "Nomen",
+    "ex": "Der Einfluss der Plattformen wird oft unterschätzt.",
+    "ex_ar": "تأثير المنصات بيتقلل من قيمته كتير.",
+    "rel": "beeinflussen",
+    "use": "الجمع: die Einflüsse."
+   },
+   {
+    "w": "beeinflussen",
+    "ipa": "/bəˈʔaɪ̯nflʊsn̩/",
+    "ar": "يؤثر في",
+    "pron": "بِأينفلوسن",
+    "pos": "Verb",
+    "ex": "Kritiker betonen, Werbung beeinflusse die Meinung.",
+    "ex_ar": "النقاد بيشددوا إن الإعلانات بتأثر في الرأي.",
+    "rel": "der Einfluss",
+    "use": "Partizip: beeinflusst."
+   },
+   {
+    "w": "die Meinung",
+    "ipa": "/diː ˈmaɪ̯nʊŋ/",
+    "ar": "الرأي",
+    "pron": "دي ماينونج",
+    "pos": "Nomen",
+    "ex": "Er äußerte die Meinung, das sei übertrieben.",
+    "ex_ar": "عبّر عن رأيه إن ده مبالغ فيه.",
+    "rel": "meinen",
+    "use": "meiner Meinung nach = في رأيي."
+   },
+   {
+    "w": "der Kommentar",
+    "ipa": "/deːɐ̯ kɔmɛnˈtaːɐ̯/",
+    "ar": "التعليق",
+    "pron": "دير كومينتار",
+    "pos": "Nomen",
+    "ex": "Unter dem Video stehen hunderte Kommentare.",
+    "ex_ar": "تحت الفيديو في مئات التعليقات.",
+    "rel": "kommentieren",
+    "use": "الجمع: die Kommentare."
+   },
+   {
+    "w": "kommentieren",
+    "ipa": "/kɔmɛnˈtiːʁən/",
+    "ar": "يعلق",
+    "pron": "كومينتيرِن",
+    "pos": "Verb",
+    "ex": "Sie kommentierte, der Beitrag sei unseriös.",
+    "ex_ar": "علقت إن البوست مش موثوق.",
+    "rel": "der Kommentar",
+    "use": "Partizip: kommentiert."
+   },
+   {
+    "w": "die Plattform",
+    "ipa": "/diː ˈplatfɔʁm/",
+    "ar": "المنصة",
+    "pron": "دي پلاتفورم",
+    "pos": "Nomen",
+    "ex": "Die Plattform bestreitet jede Verantwortung.",
+    "ex_ar": "المنصة بتنكر أي مسؤولية.",
+    "rel": "das Netzwerk",
+    "use": "الجمع: die Plattformen."
+   },
+   {
+    "w": "der Algorithmus",
+    "ipa": "/deːɐ̯ alɡoˈʁɪtmʊs/",
+    "ar": "الخوارزمية",
+    "pron": "دير ألجوريتموس",
+    "pos": "Nomen",
+    "ex": "Der Algorithmus entscheidet, was sichtbar ist.",
+    "ex_ar": "الخوارزمية هي اللي بتقرر إيه اللي يبان.",
+    "rel": "die Software",
+    "use": "الجمع: die Algorithmen."
+   },
+   {
+    "w": "verbreiten",
+    "ipa": "/fɛɐ̯ˈbʁaɪ̯tn̩/",
+    "ar": "ينشر / يذيع",
+    "pron": "فيربرايتن",
+    "pos": "Verb",
+    "ex": "Falschmeldungen verbreiten sich schneller als Fakten.",
+    "ex_ar": "الأخبار الكاذبة بتنتشر أسرع من الحقائق.",
+    "rel": "die Verbreitung",
+    "use": "Partizip: verbreitet."
+   },
+   {
+    "w": "die Falschmeldung",
+    "ipa": "/diː ˈfalʃmɛldʊŋ/",
+    "ar": "الخبر الكاذب",
+    "pron": "دي فالش ميلدونج",
+    "pos": "Nomen",
+    "ex": "Die Falschmeldung wurde millionenfach geteilt.",
+    "ex_ar": "الخبر الكاذب اتشارك ملايين المرات.",
+    "rel": "falsch",
+    "use": "الجمع: die Falschmeldungen."
+   },
+   {
+    "w": "glaubwürdig",
+    "ipa": "/ˈɡlaʊ̯pvʏʁdɪç/",
+    "ar": "موثوق",
+    "pron": "جلاوپڤورديش",
+    "pos": "Adjektiv",
+    "ex": "Nicht jede Quelle ist glaubwürdig.",
+    "ex_ar": "مش كل مصدر موثوق.",
+    "rel": "die Glaubwürdigkeit",
+    "use": "glaubwürdig wirken = يبان موثوق."
+   },
+   {
+    "w": "die Zielgruppe",
+    "ipa": "/diː ˈtsiːlɡʁʊpə/",
+    "ar": "الجمهور المستهدف",
+    "pron": "دي تسيلجروپِه",
+    "pos": "Nomen",
+    "ex": "Die Zielgruppe ist überwiegend jung.",
+    "ex_ar": "الجمهور المستهدف أغلبه شباب.",
+    "rel": "das Ziel",
+    "use": "الجمع: die Zielgruppen."
+   },
+   {
+    "w": "die Aufmerksamkeit",
+    "ipa": "/diː ˈaʊ̯fmɛʁkzaːmkaɪ̯t/",
+    "ar": "الانتباه",
+    "pron": "دي أوفميركزامكايت",
+    "pos": "Nomen",
+    "ex": "Aufmerksamkeit lässt sich kaufen.",
+    "ex_ar": "الانتباه ممكن يتشرى.",
+    "rel": "aufmerksam",
+    "use": "Aufmerksamkeit erregen = يجذب الانتباه."
+   },
+   {
+    "w": "behaupten",
+    "ipa": "/bəˈhaʊ̯ptn̩/",
+    "ar": "يدّعي",
+    "pron": "بِهاوپتن",
+    "pos": "Verb",
+    "ex": "Er behauptete, das Video sei echt.",
+    "ex_ar": "ادّعى إن الفيديو حقيقي.",
+    "rel": "die Behauptung",
+    "use": "Partizip: behauptet."
+   },
+   {
+    "w": "bestreiten",
+    "ipa": "/bəˈʃtʁaɪ̯tn̩/",
+    "ar": "ينكر",
+    "pron": "بِشترايتن",
+    "pos": "Verb",
+    "ex": "Die Firma bestritt, dafür bezahlt zu haben.",
+    "ex_ar": "الشركة نكرت إنها دفعت مقابل ده.",
+    "rel": "abstreiten",
+    "use": "Partizip: bestritten."
+   }
+  ],
+  "grammar": {
+   "title": "Verben des Berichtens",
+   "ar": "أفعال النقل بتحدد موقف المتكلم من الخبر: (1) behaupten (يدّعي — مش مأكد)، betonen (يشدد)، zugeben (يعترف — الخبر ضد اللي بيتكلم)، bestreiten (ينكر)، erwähnen (يذكر عابرًا)، hinweisen auf (يشير لـ)، angeben (يصرح)، erklären (يوضح)، meinen (يرى)، berichten (يذكر). (2) كلهم بياخدوا dass-Satz أو Konjunktiv I بدون dass: Er behauptete, das sei erfunden. Sie betonte, sie habe nichts gewusst. (3) بعضهم بياخد حرف جر: hinweisen auf + Akkusativ، berichten über + Akkusativ، sich äußern zu + Dativ. (4) الفرق المهم: behaupten ≠ beweisen. الادعاء مش دليل. (5) في الجملة التابعة الفعل في الآخر.",
+   "examples": [
+    [
+     "Er behauptete, das Video sei echt.",
+     "ادّعى إن الفيديو حقيقي."
+    ],
+    [
+     "Sie betonte, sie habe nichts gewusst.",
+     "شددت إنها مكانتش تعرف حاجة."
+    ],
+    [
+     "Die Firma bestritt, dafür bezahlt zu haben.",
+     "الشركة نكرت إنها دفعت مقابل ده."
+    ],
+    [
+     "Kritiker betonen, Werbung beeinflusse die Meinung.",
+     "النقاد بيشددوا إن الإعلانات بتأثر في الرأي."
+    ],
+    [
+     "Er wies darauf hin, dass die Quelle unbekannt sei.",
+     "أشار إن المصدر مجهول."
+    ],
+    [
+     "Sie kommentierte, der Beitrag sei unseriös.",
+     "علقت إن البوست مش موثوق."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du den Beitrag über die Falschmeldung gesehen?",
+    "ar": "شفت البوست عن الخبر الكاذب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Die Plattform behauptet, sie habe nichts damit zu tun.",
+    "ar": "أيوه. المنصة بتدّعي إن ملهاش علاقة."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Journalist?",
+    "ar": "والصحفي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er betonte, er habe alle Quellen geprüft.",
+    "ar": "شدد إنه راجع كل المصادر."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du ihm?",
+    "ar": "مصدقه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er ist glaubwürdig, finde ich. Er gab sogar einen Fehler zu.",
+    "ar": "موثوق في نظري. حتى اعترف بغلطة."
+   },
+   {
+    "spk": "A",
+    "text": "Warum verbreiten sich solche Meldungen so schnell?",
+    "ar": "ليه الأخبار دي بتنتشر بسرعة كده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Weil der Algorithmus Aufmerksamkeit belohnt, nicht Wahrheit.",
+    "ar": "عشان الخوارزمية بتكافئ الانتباه مش الحقيقة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Er ___, das Video sei echt.",
+    "options": [
+     "behauptete",
+     "bestritt",
+     "gab zu",
+     "erwähnte"
+    ],
+    "answer": 0,
+    "why": "ادّعى = behaupten."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Firma ___, dafür bezahlt zu haben.",
+    "options": [
+     "bestritt",
+     "betonte",
+     "berichtete",
+     "meinte"
+    ],
+    "answer": 0,
+    "why": "نكر = bestreiten."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie ___ hervor, dass die Quelle unbekannt sei.",
+    "options": [
+     "hob",
+     "gab",
+     "wies",
+     "teilte"
+    ],
+    "answer": 0,
+    "why": "hervorheben = يشدد على."
+   },
+   {
+    "type": "mcq",
+    "q": "Kritiker betonen, Werbung ___ die Meinung.",
+    "options": [
+     "beeinflusse",
+     "beeinflusst",
+     "beeinflusste",
+     "beeinflussen"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I: er/sie beeinflusse."
+   },
+   {
+    "type": "fill",
+    "q": "Er ___ darauf hin, dass die Quelle unbekannt sei.",
+    "answers": [
+     "wies"
+    ],
+    "why": "hinweisen، الماضي: wies hin."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ wurde millionenfach geteilt.",
+    "answers": [
+     "Falschmeldung"
+    ],
+    "why": "die Falschmeldung = الخبر الكاذب."
+   },
+   {
+    "type": "fill",
+    "q": "Nicht jede Quelle ist ___.",
+    "answers": [
+     "glaubwürdig"
+    ],
+    "why": "glaubwürdig = موثوق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sei",
+     "das",
+     "Er",
+     "Video",
+     "behauptete,",
+     "echt"
+    ],
+    "answer": "Er behauptete, das Video sei echt",
+    "hint": "ادّعى إن الفيديو حقيقي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Falschmeldungen",
+     "schneller",
+     "verbreiten",
+     "als",
+     "Fakten"
+    ],
+    "answer": "Falschmeldungen verbreiten sich schneller als Fakten",
+    "hint": "الأخبار الكاذبة بتنتشر أسرع من الحقائق."
+   },
+   {
+    "type": "tf",
+    "q": "„behaupten“ bedeutet, dass etwas bewiesen ist.",
+    "answer": false,
+    "why": "الادعاء مش دليل."
+   },
+   {
+    "type": "tf",
+    "q": "„zugeben“ benutzt man, wenn jemand etwas gegen sich selbst einräumt.",
+    "answer": true,
+    "why": "اعتراف ضد النفس."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المنصة بتنكر أي مسؤولية.",
+    "answers": [
+     "Die Plattform bestreitet jede Verantwortung",
+     "Die Plattform bestreitet jegliche Verantwortung."
+    ],
+    "why": "bestreiten = ينكر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Algorithmus entscheidet, was sichtbar ist.",
+    "answers": [
+     "الخوارزمية هي اللي بتقرر إيه اللي يبان",
+     "الخوارزمية تقرر ما هو مرئي."
+    ],
+    "why": "sichtbar = مرئي/ظاهر."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Reichweite = ?",
+    "options": [
+     "الانتشار",
+     "التأثير",
+     "الجمهور",
+     "الخوارزمية"
+    ],
+    "answer": 0,
+    "why": "die Reichweite = الانتشار."
+   },
+   {
+    "type": "mcq",
+    "q": "bestreiten = ?",
+    "options": [
+     "ينكر",
+     "يعترف",
+     "يشدد",
+     "يذكر"
+    ],
+    "answer": 0,
+    "why": "bestreiten = ينكر."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Sie betonte, sie ___ nichts gewusst.“",
+    "options": [
+     "habe",
+     "hat",
+     "hätte",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I من haben."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Follower",
+     "Innerhalb",
+     "Woche",
+     "tausend",
+     "einer",
+     "gewann",
+     "sie"
+    ],
+    "answer": "Innerhalb einer Woche gewann sie tausend Follower",
+    "hint": "في أسبوع كسبت ألف متابع."
+   },
+   {
+    "type": "order",
+    "words": [
+     "jede",
+     "Nicht",
+     "ist",
+     "Quelle",
+     "glaubwürdig"
+    ],
+    "answer": "Nicht jede Quelle ist glaubwürdig",
+    "hint": "مش كل مصدر موثوق."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u15-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 15,
+  "unit_title": "Medien, Nachrichten und Information",
+  "order": 3,
+  "title": "Werbung und Überzeugung: Spaltsätze",
+  "goal": "Über Werbung und Überzeugung sprechen und Spaltsätze (Es ist ..., das/was ...) bilden.",
+  "explain_ar": "الدرس ده عن الإعلانات والإقناع، وعن جمل التقسيم (Spaltsätze) اللي بنبرز بيها حاجة: (1) Es ist + العنصر المبروز + , + das/was + باقي الجملة: Es ist die Werbung, die die Meinung beeinflusst (الإعلانات هي اللي بتأثر في الرأي). (2) Was mich überzeugt, ist die Ehrlichkeit (اللي بيقنعني هو الصدق) — لو بنبرز الفاعل بنبدأ بـ Was. (3) الفعل في الجملة التانية بيتطابق مع العنصر المبروز: Es sind die Kunden, die das entscheiden. (4) الجملة التانية جملة تابعة، الفعل في الآخر. وكلمات: die Werbung (الإعلان)، werben (يعلن)، die Anzeige (الإعلان المطبوع)، der Slogan (الشعار)، die Marke (الماركة)، überzeugen (يقنع)، das Argument (الحجة)، argumentieren (يحتج)، der Verbraucher (المستهلك)، das Angebot (العرض)، der Rabatt (الخصم)، die Qualität (الجودة)، das Vertrauen (الثقة)، das Image (الصورة الذهنية)، der Wettbewerb (المنافسة).",
+  "vocab": [
+   {
+    "w": "die Werbung",
+    "ipa": "/diː ˈvɛʁbʊŋ/",
+    "ar": "الإعلان",
+    "pron": "دي ڤيربونج",
+    "pos": "Nomen",
+    "ex": "Es ist die Werbung, die die Meinung beeinflusst.",
+    "ex_ar": "الإعلانات هي اللي بتأثر في الرأي.",
+    "rel": "werben",
+    "use": "الجمع: die Werbungen. Werbung machen für + Akkusativ."
+   },
+   {
+    "w": "werben",
+    "ipa": "/ˈvɛʁbn̩/",
+    "ar": "يعلن / يجذب",
+    "pron": "ڤيربن",
+    "pos": "Verb",
+    "ex": "Die Firma wirbt mit einem neuen Slogan.",
+    "ex_ar": "الشركة بتعلن بشعار جديد.",
+    "rel": "die Werbung",
+    "use": "werben für + Akkusativ. Partizip: geworben."
+   },
+   {
+    "w": "die Anzeige",
+    "ipa": "/diː ˈantsaɪ̯ɡə/",
+    "ar": "الإعلان (المطبوع)",
+    "pron": "دي أنتسايجه",
+    "pos": "Nomen",
+    "ex": "Es war die Anzeige, die mich neugierig machte.",
+    "ex_ar": "الإعلان هو اللي خلاني أتشد.",
+    "rel": "die Werbung",
+    "use": "الجمع: die Anzeigen."
+   },
+   {
+    "w": "der Slogan",
+    "ipa": "/deːɐ̯ ˈsloːɡn̩/",
+    "ar": "الشعار الإعلاني",
+    "pron": "دير سلوجن",
+    "pos": "Nomen",
+    "ex": "Der Slogan bleibt im Kopf.",
+    "ex_ar": "الشعار بيفضل في الدماغ.",
+    "rel": "der Spruch",
+    "use": "الجمع: die Slogans."
+   },
+   {
+    "w": "die Marke",
+    "ipa": "/diː ˈmaʁkə/",
+    "ar": "الماركة",
+    "pron": "دي ماركِه",
+    "pos": "Nomen",
+    "ex": "Was zählt, ist die Marke, nicht der Preis.",
+    "ex_ar": "اللي بيفرق هو الماركة مش السعر.",
+    "rel": "das Image",
+    "use": "الجمع: die Marken."
+   },
+   {
+    "w": "überzeugen",
+    "ipa": "/yːbɐˈtsɔɪ̯ɡn̩/",
+    "ar": "يقنع",
+    "pron": "ۊبيرتسويجن",
+    "pos": "Verb",
+    "ex": "Was mich überzeugt, ist die Ehrlichkeit.",
+    "ex_ar": "اللي بيقنعني هو الصدق.",
+    "rel": "die Überzeugung",
+    "use": "jemanden von etwas überzeugen."
+   },
+   {
+    "w": "die Überzeugung",
+    "ipa": "/diː yːbɐˈtsɔɪ̯ɡʊŋ/",
+    "ar": "القناعة",
+    "pron": "دي ۊبيرتسويجونج",
+    "pos": "Nomen",
+    "ex": "Ich bin der Überzeugung, dass Werbung nötig ist.",
+    "ex_ar": "أنا مقتنع إن الإعلان ضروري.",
+    "rel": "überzeugen",
+    "use": "der Überzeugung sein = يكون مقتنع."
+   },
+   {
+    "w": "das Argument",
+    "ipa": "/das aʁɡuˈmɛnt/",
+    "ar": "الحجة",
+    "pron": "داس أرجومينت",
+    "pos": "Nomen",
+    "ex": "Es ist dieses Argument, das die Kunden überzeugt.",
+    "ex_ar": "الحجة دي هي اللي بتقنع العملاء.",
+    "rel": "argumentieren",
+    "use": "الجمع: die Argumente."
+   },
+   {
+    "w": "argumentieren",
+    "ipa": "/aʁɡumɛnˈtiːʁən/",
+    "ar": "يحتج / يجادل",
+    "pron": "أرجومينتيرِن",
+    "pos": "Verb",
+    "ex": "Sie argumentiert mit Qualität, nicht mit Rabatten.",
+    "ex_ar": "بتحتج بالجودة مش بالخصومات.",
+    "rel": "das Argument",
+    "use": "Partizip: argumentiert."
+   },
+   {
+    "w": "der Kunde",
+    "ipa": "/deːɐ̯ ˈkʊndə/",
+    "ar": "العميل",
+    "pron": "دير كوندِه",
+    "pos": "Nomen",
+    "ex": "Es sind die Kunden, die das entscheiden.",
+    "ex_ar": "العملاء هم اللي بيقرروا ده.",
+    "rel": "die Kundin",
+    "use": "الجمع: die Kunden."
+   },
+   {
+    "w": "der Verbraucher",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈbʁaʊ̯xɐ/",
+    "ar": "المستهلك",
+    "pron": "دير فيربراوخِر",
+    "pos": "Nomen",
+    "ex": "Der Verbraucher lässt sich nicht leicht täuschen.",
+    "ex_ar": "المستهلك مش سهل يتضحك عليه.",
+    "rel": "verbrauchen",
+    "use": "الجمع: die Verbraucher."
+   },
+   {
+    "w": "das Angebot",
+    "ipa": "/das ˈanɡəboːt/",
+    "ar": "العرض",
+    "pron": "داس أنجِبوت",
+    "pos": "Nomen",
+    "ex": "Das Angebot klingt besser, als es ist.",
+    "ex_ar": "العرض شكله أحسن من حقيقته.",
+    "rel": "anbieten",
+    "use": "الجمع: die Angebote."
+   },
+   {
+    "w": "der Rabatt",
+    "ipa": "/deːɐ̯ ʁaˈbat/",
+    "ar": "الخصم",
+    "pron": "دير رابات",
+    "pos": "Nomen",
+    "ex": "Es ist der Rabatt, der die Leute lockt.",
+    "ex_ar": "الخصم هو اللي بيجذب الناس.",
+    "rel": "der Nachlass",
+    "use": "الجمع: die Rabatte."
+   },
+   {
+    "w": "die Qualität",
+    "ipa": "/diː kvaliˈtɛːt/",
+    "ar": "الجودة",
+    "pron": "دي كڤاليتيت",
+    "pos": "Nomen",
+    "ex": "Was überzeugt, ist die Qualität.",
+    "ex_ar": "اللي بيقنع هو الجودة.",
+    "rel": "qualitativ",
+    "use": "الجمع: die Qualitäten."
+   },
+   {
+    "w": "das Vertrauen",
+    "ipa": "/das fɛɐ̯ˈtʁaʊ̯ən/",
+    "ar": "الثقة",
+    "pron": "داس فيرتراوِن",
+    "pos": "Nomen",
+    "ex": "Vertrauen lässt sich nicht kaufen.",
+    "ex_ar": "الثقة مش بتتشرى.",
+    "rel": "vertrauen",
+    "use": "بدون جمع. Vertrauen gewinnen = يكسب ثقة."
+   },
+   {
+    "w": "das Image",
+    "ipa": "/das ˈɪmɪtʃ/",
+    "ar": "الصورة الذهنية",
+    "pron": "داس إميتش",
+    "pos": "Nomen",
+    "ex": "Das Image der Marke hat gelitten.",
+    "ex_ar": "الصورة الذهنية للماركة اتأثرت.",
+    "rel": "der Ruf",
+    "use": "الجمع: die Images."
+   },
+   {
+    "w": "das Produkt",
+    "ipa": "/das pʁoˈdʊkt/",
+    "ar": "المنتج",
+    "pron": "داس پرودوكت",
+    "pos": "Nomen",
+    "ex": "Es ist das Produkt, das überzeugt, nicht die Werbung.",
+    "ex_ar": "المنتج هو اللي بيقنع، مش الإعلان.",
+    "rel": "produzieren",
+    "use": "الجمع: die Produkte."
+   },
+   {
+    "w": "der Wettbewerb",
+    "ipa": "/deːɐ̯ ˈvɛtbəvɛʁp/",
+    "ar": "المنافسة",
+    "pron": "دير ڤيتبِڤيرب",
+    "pos": "Nomen",
+    "ex": "Im Wettbewerb zählt jeder Vorteil.",
+    "ex_ar": "في المنافسة كل ميزة بتفرق.",
+    "rel": "konkurrieren",
+    "use": "الجمع: die Wettbewerbe."
+   },
+   {
+    "w": "die Nachfrage",
+    "ipa": "/diː ˈnaːxfʁaːɡə/",
+    "ar": "الطلب",
+    "pron": "دي ناخفراجِه",
+    "pos": "Nomen",
+    "ex": "Die Nachfrage ist nach der Kampagne gestiegen.",
+    "ex_ar": "الطلب زاد بعد الحملة.",
+    "rel": "nachfragen",
+    "use": "الجمع: die Nachfragen."
+   },
+   {
+    "w": "der Preis",
+    "ipa": "/deːɐ̯ pʁaɪ̯s/",
+    "ar": "السعر",
+    "pron": "دير پرايس",
+    "pos": "Nomen",
+    "ex": "Es ist nicht der Preis, der hier entscheidet.",
+    "ex_ar": "السعر مش هو اللي بيحكم هنا.",
+    "rel": "die Qualität",
+    "use": "الجمع: die Preise."
+   }
+  ],
+  "grammar": {
+   "title": "Spaltsätze (Es ist ... , das/was ...)",
+   "ar": "جمل التقسيم بتبرز عنصر واحد: (1) Es ist + العنصر + , + das/was + باقي الجملة: Es ist die Werbung, die die Meinung beeinflusst. (2) لو العنصر جمع: Es sind die Kunden, die das entscheiden. (3) لو بنبرز المفعول أو فكرة: Was mich überzeugt, ist die Ehrlichkeit. (4) الفعل في الجملة التانية بيتطابق مع العنصر المبروز: Es ist der Rabatt, der die Leute lockt. (5) الجملة التانية جملة تابعة، الفعل في الآخر. (6) الفرق عن الجملة العادية: الجملة العادية Die Werbung beeinflusst die Meinung، وجملة التقسيم بتركز على Werbung. (7) مش بنستخدم Spaltsatz كتير في الكلام العادي، أكتر في الكتابة والإعلان.",
+   "examples": [
+    [
+     "Es ist die Werbung, die die Meinung beeinflusst.",
+     "الإعلانات هي اللي بتأثر في الرأي."
+    ],
+    [
+     "Es sind die Kunden, die das entscheiden.",
+     "العملاء هم اللي بيقرروا ده."
+    ],
+    [
+     "Was mich überzeugt, ist die Ehrlichkeit.",
+     "اللي بيقنعني هو الصدق."
+    ],
+    [
+     "Es ist der Rabatt, der die Leute lockt.",
+     "الخصم هو اللي بيجذب الناس."
+    ],
+    [
+     "Es ist das Produkt, das überzeugt, nicht die Werbung.",
+     "المنتج هو اللي بيقنع، مش الإعلان."
+    ],
+    [
+     "Was zählt, ist die Marke, nicht der Preis.",
+     "اللي بيفرق هو الماركة مش السعر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Warum kaufen so viele dieses Produkt?",
+    "ar": "ليه ناس كتير بتشتري المنتج ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es ist die Werbung, die die Leute überzeugt.",
+    "ar": "الإعلانات هي اللي بتقنع الناس."
+   },
+   {
+    "spk": "A",
+    "text": "Und nicht die Qualität?",
+    "ar": "ومش الجودة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Was wirklich zählt, ist das Vertrauen in die Marke.",
+    "ar": "اللي بيفرق فعلًا هو الثقة في الماركة."
+   },
+   {
+    "spk": "A",
+    "text": "Hilft der Rabatt?",
+    "ar": "الخصم بيساعد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es ist der Rabatt, der die Leute lockt, aber er schadet dem Image.",
+    "ar": "الخصم هو اللي بيجذب الناس، بس بيضر الصورة الذهنية."
+   },
+   {
+    "spk": "A",
+    "text": "Was würdest du anders machen?",
+    "ar": "كنت هتعمل إيه مختلف؟"
+   },
+   {
+    "spk": "B",
+    "text": "Was ich ändern würde, ist die Ehrlichkeit im Angebot.",
+    "ar": "اللي كنت هغيره هو الصدق في العرض."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ ist die Werbung, die die Meinung beeinflusst.",
+    "options": [
+     "Es",
+     "Das",
+     "Was",
+     "Wer"
+    ],
+    "answer": 0,
+    "why": "Spaltsatz: Es ist ... , die ..."
+   },
+   {
+    "type": "mcq",
+    "q": "Es ___ die Kunden, die das entscheiden.",
+    "options": [
+     "sind",
+     "ist",
+     "war",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "العنصر جمع → sind."
+   },
+   {
+    "type": "mcq",
+    "q": "___ mich überzeugt, ist die Ehrlichkeit.",
+    "options": [
+     "Was",
+     "Es",
+     "Das",
+     "Wer"
+    ],
+    "answer": 0,
+    "why": "بنبدأ بـ Was لإبراز المفعول."
+   },
+   {
+    "type": "mcq",
+    "q": "Es ist der Rabatt, ___ die Leute lockt.",
+    "options": [
+     "der",
+     "die",
+     "das",
+     "den"
+    ],
+    "answer": 0,
+    "why": "der Rabatt مذكر → der."
+   },
+   {
+    "type": "fill",
+    "q": "Es ist die Anzeige, ___ mich neugierig machte.",
+    "answers": [
+     "die"
+    ],
+    "why": "die Anzeige مؤنث → die."
+   },
+   {
+    "type": "fill",
+    "q": "Was zählt, ___ die Marke, nicht der Preis.",
+    "answers": [
+     "ist"
+    ],
+    "why": "العنصر مفرد → ist."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ ist nach der Kampagne gestiegen.",
+    "answers": [
+     "Nachfrage"
+    ],
+    "why": "die Nachfrage = الطلب."
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "ist",
+     "Es",
+     "die",
+     "Werbung,",
+     "beeinflusst",
+     "die",
+     "Meinung"
+    ],
+    "answer": "Es ist die Werbung, die die Meinung beeinflusst",
+    "hint": "الإعلانات هي اللي بتأثر في الرأي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Vertrauen",
+     "nicht",
+     "lässt",
+     "kaufen"
+    ],
+    "answer": "Vertrauen lässt sich nicht kaufen",
+    "hint": "الثقة مش بتتشرى."
+   },
+   {
+    "type": "tf",
+    "q": "Im Spaltsatz steht das Verb im zweiten Teilsatz am Ende.",
+    "answer": true,
+    "why": "التاني جملة تابعة."
+   },
+   {
+    "type": "tf",
+    "q": "„Es ist die Kunden, die ...“ ist grammatisch korrekt.",
+    "answer": false,
+    "why": "لازم Es sind مع الجمع."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اللي بيقنعني هو الصدق.",
+    "answers": [
+     "Was mich überzeugt, ist die Ehrlichkeit"
+    ],
+    "why": "Was ... , ist ..."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Slogan bleibt im Kopf.",
+    "answers": [
+     "الشعار بيفضل في الدماغ",
+     "الشعار يبقى في الذهن."
+    ],
+    "why": "bleiben = يفضل."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Verbraucher = ?",
+    "options": [
+     "المستهلك",
+     "العميل",
+     "المنتج",
+     "الخصم"
+    ],
+    "answer": 0,
+    "why": "der Verbraucher = المستهلك."
+   },
+   {
+    "type": "mcq",
+    "q": "der Wettbewerb = ?",
+    "options": [
+     "المنافسة",
+     "الجودة",
+     "الثقة",
+     "الطلب"
+    ],
+    "answer": 0,
+    "why": "der Wettbewerb = المنافسة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Es ___ die Kunden, die das entscheiden.“",
+    "options": [
+     "sind",
+     "ist",
+     "hat",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "الجمع → sind."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Qualität",
+     "ist",
+     "Was",
+     "die",
+     "überzeugt,"
+    ],
+    "answer": "Was überzeugt, ist die Qualität",
+    "hint": "اللي بيقنع هو الجودة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "jeder",
+     "Im",
+     "zählt",
+     "Vorteil",
+     "Wettbewerb"
+    ],
+    "answer": "Im Wettbewerb zählt jeder Vorteil",
+    "hint": "في المنافسة كل ميزة بتفرق."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u15-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 15,
+  "unit_title": "Medien, Nachrichten und Information",
+  "order": 4,
+  "title": "Wiederholungstest Unit 15: Nachrichten und Journalismus: indirekte Rede · Soziale Medien und Einfluss: Verben des Berichtens · Werbung und Überzeugung: Spaltsätze",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 15 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 15. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Nachrichten und Journalismus: indirekte Rede / Soziale Medien und Einfluss: Verben des Berichtens / Werbung und Überzeugung: Spaltsätze). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "der Wettbewerb",
+    "ipa": "/deːɐ̯ ˈvɛtbəvɛʁp/",
+    "ar": "المنافسة",
+    "pron": "دير ڤيتبِڤيرب",
+    "pos": "Nomen",
+    "ex": "Im Wettbewerb zählt jeder Vorteil.",
+    "ex_ar": "في المنافسة كل ميزة بتفرق.",
+    "rel": "konkurrieren",
+    "use": "الجمع: die Wettbewerbe."
+   },
+   {
+    "w": "posten",
+    "ipa": "/ˈpoːstn̩/",
+    "ar": "ينشر بوست",
+    "pron": "پوستِن",
+    "pos": "Verb",
+    "ex": "Sie postet fast täglich Fotos.",
+    "ex_ar": "بتنشر صور كل يوم تقريبًا.",
+    "rel": "der Beitrag",
+    "use": "Partizip: gepostet."
+   },
+   {
+    "w": "das Vertrauen",
+    "ipa": "/das fɛɐ̯ˈtʁaʊ̯ən/",
+    "ar": "الثقة",
+    "pron": "داس فيرتراوِن",
+    "pos": "Nomen",
+    "ex": "Vertrauen lässt sich nicht kaufen.",
+    "ex_ar": "الثقة مش بتتشرى.",
+    "rel": "vertrauen",
+    "use": "بدون جمع. Vertrauen gewinnen = يكسب ثقة."
+   },
+   {
+    "w": "der Bericht",
+    "ipa": "/deːɐ̯ bəˈʁɪçt/",
+    "ar": "التقرير",
+    "pron": "دير بِريشت",
+    "pos": "Nomen",
+    "ex": "Der Bericht enthalte mehrere Fehler.",
+    "ex_ar": "التقرير فيه أكتر من غلطة.",
+    "rel": "berichten",
+    "use": "الجمع: die Berichte."
+   },
+   {
+    "w": "bestreiten",
+    "ipa": "/bəˈʃtʁaɪ̯tn̩/",
+    "ar": "ينكر",
+    "pron": "بِشترايتن",
+    "pos": "Verb",
+    "ex": "Die Firma bestritt, dafür bezahlt zu haben.",
+    "ex_ar": "الشركة نكرت إنها دفعت مقابل ده.",
+    "rel": "abstreiten",
+    "use": "Partizip: bestritten."
+   },
+   {
+    "w": "das Netzwerk",
+    "ipa": "/das ˈnɛtsvɛʁk/",
+    "ar": "الشبكة",
+    "pron": "داس نيتسڤيرك",
+    "pos": "Nomen",
+    "ex": "Das Netzwerk verbindet Millionen Menschen.",
+    "ex_ar": "الشبكة بتربط ملايين الناس.",
+    "rel": "vernetzen",
+    "use": "الجمع: die Netzwerke."
+   },
+   {
+    "w": "der Kunde",
+    "ipa": "/deːɐ̯ ˈkʊndə/",
+    "ar": "العميل",
+    "pron": "دير كوندِه",
+    "pos": "Nomen",
+    "ex": "Es sind die Kunden, die das entscheiden.",
+    "ex_ar": "العملاء هم اللي بيقرروا ده.",
+    "rel": "die Kundin",
+    "use": "الجمع: die Kunden."
+   },
+   {
+    "w": "berichten",
+    "ipa": "/bəˈʁɪçtn̩/",
+    "ar": "يغطي / يذكر",
+    "pron": "بِريشتن",
+    "pos": "Verb",
+    "ex": "Mehrere Sender berichteten, die Lage sei ruhig.",
+    "ex_ar": "قنوات كتير ذكرت إن الوضع هادي.",
+    "rel": "der Bericht",
+    "use": "berichten über + Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Indirekte Rede mit Konjunktiv I",
+   "ar": "بننقل كلام حد بـ Konjunktiv I: (1) sein: ich sei, du seist, er/sie sei, wir seien, ihr seiet, sie seien. (2) haben: ich habe, er habe, wir haben → هنا wir/sie زي الحاضر، فبنستخدم Konjunktiv II: hätten. (3) الأفعال العادية: er gehe, sie komme, er werde. (4) لو الشكل مش واضح بنستبدله بـ würde + Infinitiv أو Konjunktiv II: Sie sagten, sie würden kommen. (5) بدون dass: Der Minister sagte, die Lage sei ernst. مع dass: Er sagte, dass die Lage ernst sei. (6) الضمائر بتتغير حسب المتكلم: Er sagte, er habe nichts gewusst (هو نفسه) / Er sagte, ich hätte nichts gewusst (أنا).",
+   "examples": [
+    [
+     "Der Minister sagte, die Lage sei ernst.",
+     "الوزير قال إن الوضع خطير."
+    ],
+    [
+     "Er erklärte, er habe nichts gewusst.",
+     "هو أوضح إنه مكانش يعرف حاجة."
+    ],
+    [
+     "Die Agentur meldete, es habe ein Treffen gegeben.",
+     "الوكالة ذكرت إن كان في لقاء."
+    ],
+    [
+     "Sie sagten, sie hätten keine Zeit.",
+     "قالوا إن معندهمش وقت."
+    ],
+    [
+     "Der Journalist sagte, er prüfe alle Angaben.",
+     "الصحفي قال إنه بيتحقق من كل المعلومات."
+    ],
+    [
+     "Die Quelle wolle nicht genannt werden.",
+     "المصدر مش عايز اسمه يتذكر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was steht heute in der Zeitung?",
+    "ar": "في إيه في الجريدة النهارده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Redaktion schreibt, der Bericht sei fehlerhaft.",
+    "ar": "هيئة التحرير كاتبة إن التقرير فيه أخطاء."
+   },
+   {
+    "spk": "A",
+    "text": "Und was sagt die Agentur?",
+    "ar": "والوكالة بتقول إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie meldet, es habe kein Treffen gegeben.",
+    "ar": "بتذكر إن مفيش لقاء حصل."
+   },
+   {
+    "spk": "A",
+    "text": "Wem glaubst du?",
+    "ar": "مين بتصدق؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Journalist sagte, er prüfe gerade alle Quellen.",
+    "ar": "الصحفي قال إنه بيتحقق من كل المصادر دلوقتي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Wettbewerb\" auf Arabisch?",
+    "options": [
+     "الرأي",
+     "الصورة الذهنية",
+     "المنافسة",
+     "الشعار الإعلاني"
+    ],
+    "answer": 2,
+    "why": "der Wettbewerb = المنافسة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"posten\" auf Arabisch?",
+    "options": [
+     "البرنامج (الإذاعي/التلفزيوني)",
+     "ينشر بوست",
+     "يدّعي",
+     "الخبر الكاذب"
+    ],
+    "answer": 1,
+    "why": "posten = ينشر بوست"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Vertrauen\" auf Arabisch?",
+    "options": [
+     "الخوارزمية",
+     "يعلن / يجذب",
+     "الانتباه",
+     "الثقة"
+    ],
+    "answer": 3,
+    "why": "das Vertrauen = الثقة"
+   },
+   {
+    "type": "mcq",
+    "q": "Er behauptete, das Video ___ echt.",
+    "options": [
+     "sei",
+     "ist",
+     "war",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "indirekte Rede: Konjunktiv I sei."
+   },
+   {
+    "type": "fill",
+    "q": "___ enthalte mehrere Fehler.",
+    "answers": [
+     "Der Bericht"
+    ],
+    "why": "الكلمة المناسبة هنا: der Bericht (التقرير)"
+   },
+   {
+    "type": "fill",
+    "q": "___ verbindet Millionen Menschen.",
+    "answers": [
+     "Das Netzwerk"
+    ],
+    "why": "الكلمة المناسبة هنا: das Netzwerk (الشبكة)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "Es",
+     "das",
+     "entscheiden",
+     "sind",
+     "Kunden",
+     "die"
+    ],
+    "answer": "Es sind die Kunden, die das entscheiden",
+    "hint": "العميل"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Mehrere",
+     "ruhig",
+     "Lage",
+     "Sender",
+     "berichteten",
+     "die",
+     "sei"
+    ],
+    "answer": "Mehrere Sender berichteten, die Lage sei ruhig",
+    "hint": "يغطي / يذكر"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "في المنافسة كل ميزة بتفرق.",
+    "answers": [
+     "Im Wettbewerb zählt jeder Vorteil."
+    ],
+    "why": "في المنافسة كل ميزة بتفرق. = Im Wettbewerb zählt jeder Vorteil."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتنشر صور كل يوم تقريبًا.",
+    "answers": [
+     "Sie postet fast täglich Fotos."
+    ],
+    "why": "بتنشر صور كل يوم تقريبًا. = Sie postet fast täglich Fotos."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Vertrauen lässt sich nicht kaufen.",
+    "answers": [
+     "الثقة مش بتتشرى."
+    ],
+    "why": "Vertrauen lässt sich nicht kaufen. = الثقة مش بتتشرى."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Bericht enthalte mehrere Fehler.",
+    "answers": [
+     "التقرير فيه أكتر من غلطة."
+    ],
+    "why": "Der Bericht enthalte mehrere Fehler. = التقرير فيه أكتر من غلطة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"bestreiten\"?",
+    "options": [
+     "يدّعي",
+     "ينكر",
+     "الانتباه",
+     "الطلب"
+    ],
+    "answer": 1,
+    "why": "bestreiten = ينكر"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Netzwerk\"?",
+    "options": [
+     "الشبكة",
+     "المقال",
+     "الخصم",
+     "يشارك"
+    ],
+    "answer": 0,
+    "why": "das Netzwerk = الشبكة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "Es",
+     "entscheiden",
+     "die",
+     "sind",
+     "Kunden",
+     "das"
+    ],
+    "answer": "Es sind die Kunden, die das entscheiden",
+    "hint": "العميل"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Sender",
+     "ruhig",
+     "Mehrere",
+     "die",
+     "berichteten",
+     "sei",
+     "Lage"
+    ],
+    "answer": "Mehrere Sender berichteten, die Lage sei ruhig",
+    "hint": "يغطي / يذكر"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
