@@ -60,8 +60,8 @@ async function gem(system, user, tries = 8, slot = 0) {
       if (!r.ok) {
         const body = (await r.text()).slice(0, 160);
         last = new Error(r.status + ' ' + model + ' ' + body);
-        if (r.status === 429) { await new Promise(x => setTimeout(x, 20000 * (t + 1))); continue; }
-        await new Promise(x => setTimeout(x, 3000 * (t + 1))); continue;
+        if (r.status === 429) { await new Promise(x => setTimeout(x, 2500 * (t + 1))); continue; }
+        await new Promise(x => setTimeout(x, 1500 * (t + 1))); continue;
       }
       const j = await r.json();
       const txt = (j.candidates?.[0]?.content?.parts?.map(p => p.text).join('') || '').replace(/^```json\s*|```$/g, '');
