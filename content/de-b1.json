@@ -14263,5 +14263,3580 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u9-l1",
+  "lang": "de",
+  "level": "B1",
+  "unit": 9,
+  "unit_title": "Bildung und Lernen",
+  "order": 1,
+  "title": "Früher und heute lernen",
+  "goal": "Über vergangene Lernerfahrungen sprechen und das Perfekt sicher anwenden.",
+  "explain_ar": "في الدرس ده هنتكلم عن التعليم زمان ودلوقتي. عشان نوصف حاجات حصلت في الماضي، بنستخدم زمن الـ Perfekt. القاعدة دي مهمة جداً في الألماني. بنستخدم الفعل المساعد haben أو sein في المركز التاني، وبعدين الـ Partizip II في آخر الجملة. مثلاً بنقول \"Ich habe viel gelernt\" (أنا اتعلمت كتير). خلي بالك إن الأفعال اللي فيها حركة أو تغيير حالة بتاخد sein زي \"Ich bin in die Schule gegangen\". المهم تعرف إن الـ Partizip II غالباً بيبدأ بـ ge-. الموضوع محتاج تدريب بس، ومع الوقت هتحس إن الجملة بقت طبيعية جداً على لسانك. ركز في تصريف الأفعال المساعدة وتكوين التصريف التالت.",
+  "vocab": [
+   {
+    "w": "die Bildung",
+    "ipa": "/ˈbɪldʊŋ/",
+    "ar": "التعليم",
+    "pron": "دي بيلدونج",
+    "pos": "Nomen",
+    "ex": "Bildung ist sehr wichtig für die Zukunft.",
+    "ex_ar": "التعليم مهم جداً للمستقبل.",
+    "rel": "bilden (يُعلم)",
+    "use": "استخدمها لما تتكلم عن نظام التعليم بشكل عام، مش بس المدرسة."
+   },
+   {
+    "w": "lernen",
+    "ipa": "/ˈlɛʁnən/",
+    "ar": "يتعلم",
+    "pron": "ليرنن",
+    "pos": "Verb",
+    "ex": "Ich habe heute viel gelernt.",
+    "ex_ar": "أنا اتعلمت كتير النهارده.",
+    "rel": "das Lernen (التعلم)",
+    "use": "فعل أساسي لأي حاجة بتكتسب فيها مهارة جديدة."
+   },
+   {
+    "w": "früher",
+    "ipa": "/ˈfʁyːɐ/",
+    "ar": "سابقاً / زمان",
+    "pron": "فرور",
+    "pos": "Adverb",
+    "ex": "Früher war alles anders.",
+    "ex_ar": "زمان كان كل حاجة مختلفة.",
+    "rel": "damals (في ذلك الوقت)",
+    "use": "بيستخدم للمقارنة بين الماضي والحاضر."
+   },
+   {
+    "w": "die Schule",
+    "ipa": "/ˈʃuːlə/",
+    "ar": "المدرسة",
+    "pron": "دي شوله",
+    "pos": "Nomen",
+    "ex": "Er geht in die Schule.",
+    "ex_ar": "هو يذهب إلى المدرسة.",
+    "rel": "der Schüler (تلميذ)",
+    "use": "بتتقال لما تتكلم عن مكان الدراسة."
+   },
+   {
+    "w": "das Studium",
+    "ipa": "/ˈʃtuːdiʊm/",
+    "ar": "الدراسة الجامعية",
+    "pron": "داس شتوديوم",
+    "pos": "Nomen",
+    "ex": "Das Studium dauert drei Jahre.",
+    "ex_ar": "الدراسة الجامعية تستغرق ثلاث سنوات.",
+    "rel": "studieren (يدرس في الجامعة)",
+    "use": "ماتستخدمش lernen للجامعة، استخدم studieren."
+   },
+   {
+    "w": "die Prüfung",
+    "ipa": "/ˈpʁyːfʊŋ/",
+    "ar": "الامتحان",
+    "pron": "دي بروفونج",
+    "pos": "Nomen",
+    "ex": "Ich habe die Prüfung bestanden.",
+    "ex_ar": "أنا نجحت في الامتحان.",
+    "rel": "prüfen (يفحص)",
+    "use": "بتيجي مع فعل bestehen (ينجح)."
+   },
+   {
+    "w": "die Note",
+    "ipa": "/ˈnoːtə/",
+    "ar": "الدرجة / التقدير",
+    "pron": "دي نوته",
+    "pos": "Nomen",
+    "ex": "Ich habe eine gute Note bekommen.",
+    "ex_ar": "أنا حصلت على درجة كويسة.",
+    "rel": "bewerten (يقيم)",
+    "use": "بتستخدم للدرجات المدرسية أو الجامعية."
+   },
+   {
+    "w": "vergessen",
+    "ipa": "/fɛɐ̯ˈɡɛsən/",
+    "ar": "ينسى",
+    "pron": "فيرجيسن",
+    "pos": "Verb",
+    "ex": "Ich habe das Buch vergessen.",
+    "ex_ar": "أنا نسيت الكتاب.",
+    "rel": "sich erinnern (يتذكر)",
+    "use": "فعل غير منتظم، التصريف التالت بتاعه vergessen."
+   },
+   {
+    "w": "erklären",
+    "ipa": "/ɛɐ̯ˈklɛːʁən/",
+    "ar": "يشرح",
+    "pron": "إيركليرن",
+    "pos": "Verb",
+    "ex": "Kannst du mir das erklären?",
+    "ex_ar": "ممكن تشرح لي ده؟",
+    "rel": "die Erklärung (الشرح)",
+    "use": "بيستخدم لما تطلب توضيح لحاجة صعبة."
+   },
+   {
+    "w": "die Hausaufgabe",
+    "ipa": "/ˈhaʊ̯sˌʔaʊ̯fɡaːbə/",
+    "ar": "الواجب المنزلي",
+    "pron": "دي هاوس-أوف-جابه",
+    "pos": "Nomen",
+    "ex": "Ich mache meine Hausaufgaben.",
+    "ex_ar": "أنا بعمل واجباتي.",
+    "rel": "die Aufgabe (المهمة)",
+    "use": "غالباً بتيجي في الجمع Hausaufgaben."
+   },
+   {
+    "w": "der Lehrer",
+    "ipa": "/ˈleːʁɐ/",
+    "ar": "المدرس",
+    "pron": "دير ليرر",
+    "pos": "Nomen",
+    "ex": "Mein Lehrer ist sehr nett.",
+    "ex_ar": "مدرسي لطيف جداً.",
+    "rel": "die Lehrerin (مدرسة)",
+    "use": "للمذكر، وللمؤنث بنضيف in."
+   },
+   {
+    "w": "verstehen",
+    "ipa": "/fɛɐ̯ˈʃteːən/",
+    "ar": "يفهم",
+    "pron": "فيرشتين",
+    "pos": "Verb",
+    "ex": "Ich habe den Satz verstanden.",
+    "ex_ar": "أنا فهمت الجملة.",
+    "rel": "das Verständnis (الفهم)",
+    "use": "فعل مهم جداً في الفصل الدراسي."
+   },
+   {
+    "w": "schreiben",
+    "ipa": "/ˈʃʁaɪ̯bən/",
+    "ar": "يكتب",
+    "pron": "شرايبن",
+    "pos": "Verb",
+    "ex": "Er hat einen Brief geschrieben.",
+    "ex_ar": "هو كتب جواب.",
+    "rel": "die Schrift (الكتابة)",
+    "use": "فعل قوي بيستخدم في الامتحانات."
+   },
+   {
+    "w": "lesen",
+    "ipa": "/ˈleːzən/",
+    "ar": "يقرأ",
+    "pron": "ليزن",
+    "pos": "Verb",
+    "ex": "Ich habe das Buch gelesen.",
+    "ex_ar": "أنا قرأت الكتاب.",
+    "rel": "die Lesung (قراءة عامة)",
+    "use": "التصريف التالت منه gelesen."
+   },
+   {
+    "w": "die Universität",
+    "ipa": "/ˌunivɛʁziˈtɛːt/",
+    "ar": "الجامعة",
+    "pron": "دي أونيفرسيتيت",
+    "pos": "Nomen",
+    "ex": "Sie studiert an der Universität.",
+    "ex_ar": "هي تدرس في الجامعة.",
+    "rel": "die Uni (اختصار)",
+    "use": "كلمة رسمية، ممكن تقول Uni في الكلام العادي."
+   },
+   {
+    "w": "wiederholen",
+    "ipa": "/viːdɐˈhoːlən/",
+    "ar": "يكرر / يراجع",
+    "pron": "فيدر-هولن",
+    "pos": "Verb",
+    "ex": "Können Sie das bitte wiederholen?",
+    "ex_ar": "ممكن حضرتك تكرر ده؟",
+    "rel": "die Wiederholung (المراجعة)",
+    "use": "تستخدمها لما ماتسمعش حاجة كويس."
+   },
+   {
+    "w": "praktisch",
+    "ipa": "/ˈpʁaktɪʃ/",
+    "ar": "عملي",
+    "pron": "براكتيش",
+    "pos": "Adjektiv",
+    "ex": "Das ist sehr praktisch.",
+    "ex_ar": "ده عملي جداً.",
+    "rel": "theoretisch (نظري)",
+    "use": "بتوصف بيها الحاجات اللي ليها فايدة في الحياة."
+   },
+   {
+    "w": "schwierig",
+    "ipa": "/ˈʃviːʁɪç/",
+    "ar": "صعب",
+    "pron": "شفيريش",
+    "pos": "Adjektiv",
+    "ex": "Die Prüfung war schwierig.",
+    "ex_ar": "الامتحان كان صعب.",
+    "rel": "einfach (سهل)",
+    "use": "عكسها einfach."
+   }
+  ],
+  "grammar": {
+   "title": "Das Perfekt",
+   "ar": "زمن Perfekt بنستخدمه عشان نحكي عن أحداث خلصت في الماضي. بيتكون من جزئين: فعل مساعد (haben أو sein) في المركز التاني، و Partizip II في آخر الجملة. معظم الأفعال بتاخد haben، لكن أفعال الحركة (زي gehen, fahren) أو تغيير الحالة (زي aufstehen) بتاخد sein. الـ Partizip II غالباً بيبدأ بـ ge- وينتهي بـ -t (للأفعال المنتظمة) أو -en (للأفعال غير المنتظمة).",
+   "examples": [
+    [
+     "Ich habe viel gelernt.",
+     "أنا تعلمت كثيراً."
+    ],
+    [
+     "Er ist zur Schule gegangen.",
+     "هو ذهب إلى المدرسة."
+    ],
+    [
+     "Wir haben das Buch gelesen.",
+     "نحن قرأنا الكتاب."
+    ],
+    [
+     "Hast du die Aufgabe gemacht?",
+     "هل قمت بالواجب؟"
+    ],
+    [
+     "Ich bin früh aufgestanden.",
+     "أنا استيقظت مبكراً."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich habe gegangen.",
+     "Ich bin gegangen.",
+     "أفعال الحركة بتاخد sein مش haben."
+    ],
+    [
+     "Ich habe gelernt viel.",
+     "Ich habe viel gelernt.",
+     "الـ Partizip II لازم ييجي في آخر الجملة."
+    ],
+    [
+     "Er hat geessen.",
+     "Er hat gegessen.",
+     "لازم نحفظ تصريف الأفعال غير المنتظمة كويس."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hallo Sarah, wie war dein Schultag?",
+    "ar": "أهلاً سارة، كيف كان يومك الدراسي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Hallo! Er war okay, aber ich habe viel gelernt.",
+    "ar": "أهلاً! كان جيداً، لكنني تعلمت الكثير."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du die Prüfung bestanden?",
+    "ar": "هل نجحت في الامتحان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich habe eine gute Note bekommen.",
+    "ar": "نعم، حصلت على درجة جيدة."
+   },
+   {
+    "spk": "A",
+    "text": "Früher war alles einfacher, oder?",
+    "ar": "زمان كان كل شيء أسهل، أليس كذلك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Vielleicht, aber heute lernen wir viel mehr.",
+    "ar": "ربما، لكن اليوم نحن نتعلم أكثر بكثير."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ gestern viel gelernt.",
+    "options": [
+     "bin",
+     "habe",
+     "hat",
+     "ist"
+    ],
+    "answer": 1,
+    "why": "مع فعل lernen بنستخدم haben."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir ___ in die Schule gegangen.",
+    "options": [
+     "haben",
+     "sind",
+     "bin",
+     "hast"
+    ],
+    "answer": 1,
+    "why": "أفعال الحركة بتاخد sein."
+   },
+   {
+    "type": "tf",
+    "q": "Das Partizip II steht immer am Satzanfang.",
+    "answer": false,
+    "why": "الـ Partizip II بييجي في آخر الجملة."
+   },
+   {
+    "type": "fill",
+    "q": "Ich habe das Buch ___ (lesen).",
+    "answers": [
+     "gelesen"
+    ],
+    "why": "التصريف التالت من lesen هو gelesen."
+   },
+   {
+    "type": "fill",
+    "q": "Er ist nach Hause ___ (fahren).",
+    "answers": [
+     "gefahren"
+    ],
+    "why": "فعل الحركة fahren بياخد sein والتصريف التالت gefahren."
+   },
+   {
+    "type": "order",
+    "words": [
+     "habe",
+     "ich",
+     "gelernt",
+     "viel"
+    ],
+    "answer": "ich habe viel gelernt",
+    "hint": "ابدأ بالفاعل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "er",
+     "gegangen",
+     "nach",
+     "Hause"
+    ],
+    "answer": "er ist nach Hause gegangen",
+    "hint": "الفعل المساعد في المركز التاني."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا نسيت الواجب.",
+    "answers": [
+     "Ich habe die Hausaufgabe vergessen."
+    ],
+    "why": "ترجمة مباشرة مع تصريف الفعل في الماضي."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Hast du den Lehrer verstanden?",
+    "answers": [
+     "هل فهمت المدرس؟"
+    ],
+    "why": "ترجمة سؤال في زمن Perfekt."
+   },
+   {
+    "type": "mcq",
+    "q": "Was ist das Partizip II von 'machen'?",
+    "options": [
+     "gemacht",
+     "gemachten",
+     "ge-machen",
+     "macht"
+    ],
+    "answer": 0,
+    "why": "الفعل المنتظم بياخد ge- + stem + t."
+   },
+   {
+    "type": "tf",
+    "q": "Man benutzt 'sein' für alle Verben im Perfekt.",
+    "answer": false,
+    "why": "معظم الأفعال بتاخد haben."
+   },
+   {
+    "type": "fill",
+    "q": "Sie ___ eine gute Note bekommen.",
+    "answers": [
+     "hat"
+    ],
+    "why": "تصريف haben مع sie المفرد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wir",
+     "haben",
+     "gearbeitet",
+     "heute"
+    ],
+    "answer": "wir haben heute gearbeitet",
+    "hint": "ابدأ بالفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Verb braucht 'sein'?",
+    "options": [
+     "lernen",
+     "machen",
+     "gehen",
+     "lesen"
+    ],
+    "answer": 2,
+    "why": "gehen فعل حركة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ gestern nach Berlin gefahren.",
+    "options": [
+     "habe",
+     "bin",
+     "hat",
+     "ist"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "q": "Hast du die Aufgabe ___?",
+    "options": [
+     "gemacht",
+     "machen",
+     "macht",
+     "gemachten"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "order",
+    "words": [
+     "habe",
+     "ich",
+     "verstanden",
+     "alles"
+    ],
+    "answer": "ich habe alles verstanden",
+    "hint": "ابدأ بالفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Wort bedeutet 'früher'?",
+    "options": [
+     "damals",
+     "heute",
+     "morgen",
+     "jetzt"
+    ],
+    "answer": 0
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u9-l2",
+  "lang": "de",
+  "level": "B1",
+  "unit": 9,
+  "unit_title": "Bildung und Lernen",
+  "order": 2,
+  "title": "Gefühle beim Lernen: kann, könnte und muss",
+  "goal": "Modalverben zur Ausdrucksweise von Möglichkeiten, Notwendigkeiten und Wünschen beim Lernen verwenden.",
+  "explain_ar": "في الدرس ده هنتكلم عن إزاي نعبر عن قدرتنا أو التزامنا تجاه المذاكرة باستخدام أفعال المودال (Modalverben). لما نحب نقول إننا قادرين نعمل حاجة بنستخدم 'kann' زي 'Ich kann die Prüfung bestehen'. لو عايزين نبين إننا مضطرين نذاكر بنستخدم 'muss' زي 'Ich muss heute viel lernen'. أما لو بنقترح حاجة أو بنعبر عن احتمال، بنستخدم 'könnte' (صيغة Konjunktiv II) زي 'Ich könnte besser lernen, wenn ich Zeit hätte'. الأفعال دي بتغير معنى الجملة، وافتكر دايماً إن الفعل التاني في الجملة بيجي في آخر الجملة وفي المصدر، يعني 'Ich muss Vokabeln lernen' مش 'Ich muss lerne'.",
+  "vocab": [
+   {
+    "w": "die Prüfung",
+    "ipa": "/diː ˈpʁʏfʊŋ/",
+    "ar": "الامتحان",
+    "pron": "دي بروفونج",
+    "pos": "Nomen",
+    "ex": "Ich habe morgen eine schwere Prüfung.",
+    "ex_ar": "عندي امتحان صعب بكرة.",
+    "rel": "prüfen (يمتحن)",
+    "use": "بتستخدمها لما تتكلم عن اختبار رسمي في المدرسة أو الجامعة."
+   },
+   {
+    "w": "können",
+    "ipa": "/ˈkœnən/",
+    "ar": "يستطيع",
+    "pron": "كونين",
+    "pos": "Verb",
+    "ex": "Ich kann Deutsch sprechen.",
+    "ex_ar": "أنا أستطيع التحدث بالألمانية.",
+    "rel": "fähig sein (قادر على)",
+    "use": "بتستخدمها للقدرة على فعل شيء معين."
+   },
+   {
+    "w": "müssen",
+    "ipa": "/ˈmʏsən/",
+    "ar": "يجب",
+    "pron": "موسين",
+    "pos": "Verb",
+    "ex": "Wir müssen pünktlich sein.",
+    "ex_ar": "يجب أن نكون في الموعد.",
+    "rel": "brauchen (يحتاج)",
+    "use": "بتستخدمها للضرورة أو الإلزام."
+   },
+   {
+    "w": "könnte",
+    "ipa": "/ˈkœntə/",
+    "ar": "يمكن أن (احتمال)",
+    "pron": "كونتي",
+    "pos": "Verb",
+    "ex": "Ich könnte dir helfen.",
+    "ex_ar": "يمكنني مساعدتك.",
+    "rel": "vielleicht (ربما)",
+    "use": "بتستخدمها للاقتراحات أو الاحتمالات المهذبة."
+   },
+   {
+    "w": "die Konzentration",
+    "ipa": "/diː kɔntsɛntʁaˈt͡sjoːn/",
+    "ar": "التركيز",
+    "pron": "دي كونتسنتراتسيون",
+    "pos": "Nomen",
+    "ex": "Ich brauche Konzentration beim Lernen.",
+    "ex_ar": "أحتاج للتركيز أثناء المذاكرة.",
+    "rel": "konzentriert (مركز)",
+    "use": "بتستخدمها لما تتكلم عن قدرتك على التركيز في حاجة."
+   },
+   {
+    "w": "die Vokabel",
+    "ipa": "/diː voˈkaːbl̩/",
+    "ar": "المفردات",
+    "pron": "دي فوكابل",
+    "pos": "Nomen",
+    "ex": "Ich lerne jeden Tag neue Vokabeln.",
+    "ex_ar": "أتعلم كلمات جديدة كل يوم.",
+    "rel": "das Wort (الكلمة)",
+    "use": "كلمة أساسية لأي حد بيتعلم لغة جديدة."
+   },
+   {
+    "w": "der Fortschritt",
+    "ipa": "/deːɐ̯ ˈfɔʁtʃʁɪt/",
+    "ar": "التقدم",
+    "pron": "دير فورتشريت",
+    "pos": "Nomen",
+    "ex": "Ich mache gute Fortschritte.",
+    "ex_ar": "أنا أحرز تقدماً جيداً.",
+    "rel": "vorwärts (للأمام)",
+    "use": "بتستخدمها لما تتكلم عن تحسن مستواك في حاجة."
+   },
+   {
+    "w": "erfolgreich",
+    "ipa": "/ɛɐ̯ˈfɔlɡʁaɪç/",
+    "ar": "ناجح",
+    "pron": "إيرفولجرايش",
+    "pos": "Adjektiv",
+    "ex": "Er ist ein erfolgreicher Student.",
+    "ex_ar": "هو طالب ناجح.",
+    "rel": "der Erfolg (النجاح)",
+    "use": "بتوصف بيها شخص أو نتيجة عمل."
+   },
+   {
+    "w": "die Müdigkeit",
+    "ipa": "/diː ˈmyːdɪçkaɪt/",
+    "ar": "التعب / الإرهاق",
+    "pron": "دي موديشكايت",
+    "pos": "Nomen",
+    "ex": "Die Müdigkeit stört beim Lernen.",
+    "ex_ar": "التعب بيعطل المذاكرة.",
+    "rel": "müde (تعبان)",
+    "use": "بتستخدمها لما تحس إنك مش قادر تكمل شغل بسبب الإرهاق."
+   },
+   {
+    "w": "die Motivation",
+    "ipa": "/diː moːtiˈvaːt͡sjoːn/",
+    "ar": "الدافع / التحفيز",
+    "pron": "دي موتيفاتسيون",
+    "pos": "Nomen",
+    "ex": "Ich habe heute keine Motivation.",
+    "ex_ar": "معنديش دافع النهاردة.",
+    "rel": "motiviert (متحفز)",
+    "use": "بتستخدمها لما تتكلم عن رغبتك في عمل حاجة."
+   },
+   {
+    "w": "auswendig lernen",
+    "ipa": "/ˈaʊsvɛndɪç ˈlɛʁnən/",
+    "ar": "يحفظ عن ظهر قلب",
+    "pron": "أوسفينديش ليرنين",
+    "pos": "Phrase",
+    "ex": "Ich muss das Gedicht auswendig lernen.",
+    "ex_ar": "لازم أحفظ القصيدة دي صم.",
+    "rel": "das Gedächtnis (الذاكرة)",
+    "use": "بتستخدمها لما تحفظ حاجة بالحرف من غير فهم عميق."
+   },
+   {
+    "w": "der Kurs",
+    "ipa": "/deːɐ̯ kʊʁs/",
+    "ar": "الدورة / الكورس",
+    "pron": "دير كورس",
+    "pos": "Nomen",
+    "ex": "Ich besuche einen Deutschkurs.",
+    "ex_ar": "أنا بحضر كورس ألماني.",
+    "rel": "der Unterricht (الحصة)",
+    "use": "بتستخدمها لما تتكلم عن كورس تعليمي."
+   },
+   {
+    "w": "die Übung",
+    "ipa": "/diː ˈyːbʊŋ/",
+    "ar": "التمرين",
+    "pron": "دي أوبونج",
+    "pos": "Nomen",
+    "ex": "Diese Übung ist sehr wichtig.",
+    "ex_ar": "التمرين ده مهم جداً.",
+    "rel": "üben (يتمرن)",
+    "use": "بتستخدمها لما تتكلم عن تمرين حلته في كتاب."
+   },
+   {
+    "w": "schaffen",
+    "ipa": "/ˈʃafn̩/",
+    "ar": "ينجز / يلحق",
+    "pron": "شافين",
+    "pos": "Verb",
+    "ex": "Ich schaffe das heute nicht.",
+    "ex_ar": "مش هلحق أخلص ده النهاردة.",
+    "rel": "erledigen (يخلص)",
+    "use": "بتستخدمها لما تتكلم عن قدرتك على إنهاء مهمة في وقت معين."
+   },
+   {
+    "w": "sich konzentrieren",
+    "ipa": "/zɪç kɔntsɛnˈtʁiːʁən/",
+    "ar": "يركز",
+    "pron": "زيش كونتسنتريرين",
+    "pos": "Verb",
+    "ex": "Ich kann mich nicht konzentrieren.",
+    "ex_ar": "مش عارف أركز.",
+    "rel": "die Konzentration (التركيز)",
+    "use": "فعل انعكاسي، لازم تستخدم 'mich' أو 'dich' معاه."
+   },
+   {
+    "w": "einfach",
+    "ipa": "/ˈaɪnfaχ/",
+    "ar": "سهل / بسيط",
+    "pron": "أينفاخ",
+    "pos": "Adjektiv",
+    "ex": "Das ist eine einfache Aufgabe.",
+    "ex_ar": "دي مهمة سهلة.",
+    "rel": "schwer (صعب)",
+    "use": "بتستخدمها لوصف حاجة مش معقدة."
+   },
+   {
+    "w": "schwierig",
+    "ipa": "/ˈʃviːʁɪç/",
+    "ar": "صعب",
+    "pron": "شفيريخ",
+    "pos": "Adjektiv",
+    "ex": "Die Grammatik ist oft schwierig.",
+    "ex_ar": "القواعد غالباً بتبقى صعبة.",
+    "rel": "kompliziert (معقد)",
+    "use": "بتستخدمها لوصف حاجة محتاجة مجهود."
+   },
+   {
+    "w": "die Pause",
+    "ipa": "/diː ˈpaʊzə/",
+    "ar": "الاستراحة",
+    "pron": "دي باوزي",
+    "pos": "Nomen",
+    "ex": "Wir machen eine kurze Pause.",
+    "ex_ar": "هناخد استراحة قصيرة.",
+    "rel": "pausieren (يستريح)",
+    "use": "بتستخدمها لما تاخد وقت راحة وسط المذاكرة."
+   },
+   {
+    "w": "geplant",
+    "ipa": "/ɡəˈplant/",
+    "ar": "مخطط له",
+    "pron": "جبلانت",
+    "pos": "Adjektiv",
+    "ex": "Das war so nicht geplant.",
+    "ex_ar": "ده مكنش مخطط له.",
+    "rel": "planen (يخطط)",
+    "use": "بتستخدمها لما تتكلم عن حاجة رتبت لها."
+   },
+   {
+    "w": "die Zeit",
+    "ipa": "/diː t͡saɪt/",
+    "ar": "الوقت",
+    "pron": "دي تسايت",
+    "pos": "Nomen",
+    "ex": "Ich habe keine Zeit zum Lernen.",
+    "ex_ar": "معنديش وقت للمذاكرة.",
+    "rel": "die Stunde (الساعة)",
+    "use": "كلمة أساسية للتعبير عن جدولك اليومي."
+   }
+  ],
+  "grammar": {
+   "title": "Modalverben: können, müssen, könnte",
+   "ar": "أفعال المودال بتغير معنى الجملة الأساسي. 'können' بتعبر عن القدرة (أقدر أعمل ده). 'müssen' بتعبر عن الإلزام أو الضرورة (لازم أعمل ده). أما 'könnte' فهي صيغة Konjunktiv II من 'können' وبتستخدم للطلبات المهذبة أو الاقتراحات أو الاحتمالات. القاعدة الذهبية: فعل المودال بيتصرف مع الفاعل، والفعل التاني بيجي في آخر الجملة في المصدر (Infinitive).",
+   "examples": [
+    [
+     "Ich kann gut Deutsch lernen.",
+     "أنا أستطيع تعلم الألمانية جيداً."
+    ],
+    [
+     "Ich muss heute viel lesen.",
+     "يجب أن أقرأ كثيراً اليوم."
+    ],
+    [
+     "Könntest du mir helfen?",
+     "هل يمكنك مساعدتي؟"
+    ],
+    [
+     "Wir müssen die Prüfung bestehen.",
+     "يجب أن نجتاز الامتحان."
+    ],
+    [
+     "Ich könnte morgen lernen.",
+     "يمكنني أن أذاكر غداً (احتمال)."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich muss lerne.",
+     "Ich muss lernen.",
+     "بعد فعل المودال لازم الفعل التاني يجي في المصدر."
+    ],
+    [
+     "Ich kann zu lernen.",
+     "Ich kann lernen.",
+     "مع أفعال المودال مش بنستخدم 'zu' قبل الفعل التاني."
+    ],
+    [
+     "Muss du lernen?",
+     "Musst du lernen?",
+     "تصريف الفعل مع 'du' لازم ينتهي بـ 'st'."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hallo, wie läuft dein Deutschkurs?",
+    "ar": "أهلاً، إيه أخبار كورس الألماني بتاعك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es ist gut, aber ich muss sehr viel lernen.",
+    "ar": "كويس، بس لازم أذاكر كتير جداً."
+   },
+   {
+    "spk": "A",
+    "text": "Kannst du die Grammatik verstehen?",
+    "ar": "هل تقدر تفهم القواعد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Manchmal ist es schwierig. Ich könnte mehr Übungen machen.",
+    "ar": "أحياناً بتبقى صعبة. ممكن أعمل تمارين أكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Das ist eine gute Idee. Möchtest du zusammen lernen?",
+    "ar": "دي فكرة كويسة. تحب نذاكر سوا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, das klingt super! Dann kann ich mich besser konzentrieren.",
+    "ar": "أيوه، ده يبان رائع! كده أقدر أركز أكتر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ heute die Vokabeln lernen.",
+    "options": [
+     "kannst",
+     "muss",
+     "mussst",
+     "könnt"
+    ],
+    "answer": 1,
+    "why": "تصريف الفعل مع Ich هو muss."
+   },
+   {
+    "type": "tf",
+    "q": "Nach einem Modalverb steht das zweite Verb im Partizip II.",
+    "answer": false,
+    "why": "بعد فعل المودال الفعل التاني بيجي في المصدر (Infinitive)."
+   },
+   {
+    "type": "fill",
+    "q": "Ich ___ dir helfen, wenn du willst.",
+    "answers": [
+     "könnte"
+    ],
+    "why": "könnte بتعبر عن اقتراح مهذب."
+   },
+   {
+    "type": "order",
+    "words": [
+     "muss",
+     "ich",
+     "lernen",
+     "heute"
+    ],
+    "answer": "ich muss heute lernen",
+    "hint": "رتب الجملة بحيث يكون المودال في المركز التاني والفعل المصدر في الآخر."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا أستطيع التحدث بالألمانية.",
+    "answers": [
+     "Ich kann Deutsch sprechen."
+    ],
+    "why": "kann بتعبر عن القدرة."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist grammatikalisch korrekt?",
+    "options": [
+     "Ich muss zu lernen.",
+     "Ich muss lernt.",
+     "Ich muss lerne.",
+     "Ich muss lernen."
+    ],
+    "answer": 3,
+    "why": "الفعل بعد المودال دايماً في المصدر بدون إضافات."
+   },
+   {
+    "type": "tf",
+    "q": "Könnte ist die Konjunktiv II Form von können.",
+    "answer": true,
+    "why": "صح، 'könnte' هي صيغة الاحتمال من 'können'."
+   },
+   {
+    "type": "fill",
+    "q": "Wir ___ die Prüfung bestehen.",
+    "answers": [
+     "müssen"
+    ],
+    "why": "مطلوب فعل يعبر عن الضرورة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "du",
+     "könntest",
+     "helfen",
+     "mir"
+    ],
+    "answer": "könntest du mir helfen",
+    "hint": "في السؤال بيبدأ الفعل المساعد."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ich könnte morgen lernen.",
+    "answers": [
+     "يمكنني أن أذاكر غداً."
+    ],
+    "why": "كودتي تعبر عن احتمال أو اقتراح."
+   },
+   {
+    "type": "mcq",
+    "q": "Was passt hier? 'Ich ___ mich nicht konzentrieren.'",
+    "options": [
+     "könnte",
+     "muss",
+     "kann",
+     "alle sind richtig"
+    ],
+    "answer": 3,
+    "why": "كلهم أفعال مودال صحيحة لغوياً حسب المعنى."
+   },
+   {
+    "type": "tf",
+    "q": "Kannst du mir helfen? ist ein höflicher Satz.",
+    "answer": true,
+    "why": "صح، ده طلب مهذب."
+   },
+   {
+    "type": "fill",
+    "q": "Ich ___ jeden Tag Fortschritte machen.",
+    "answers": [
+     "kann"
+    ],
+    "why": "بنعبر عن قدرة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Welches Wort bedeutet 'die Aufgabe'?",
+    "options": [
+     "die Motivation",
+     "die Pause",
+     "die Übung",
+     "die Prüfung"
+    ],
+    "answer": 2,
+    "why": "Übung هي التمرين أو المهمة."
+   },
+   {
+    "type": "mcq",
+    "q": "Wähle die richtige Form: 'Er ___ viel lernen.'",
+    "options": [
+     "müsst",
+     "muss",
+     "müssen",
+     "musst"
+    ],
+    "answer": 1,
+    "why": "Er بياخد تصريف muss."
+   },
+   {
+    "type": "order",
+    "words": [
+     "könnte",
+     "ich",
+     "helfen",
+     "dir"
+    ],
+    "answer": "ich könnte dir helfen",
+    "hint": "جملة خبرية بسيطة."
+   },
+   {
+    "type": "mcq",
+    "q": "Was ist das Gegenteil von 'einfach'?",
+    "options": [
+     "schwierig",
+     "müde",
+     "erfolgreich",
+     "geplant"
+    ],
+    "answer": 0,
+    "why": "schwierig هو عكس سهل."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u9-l3",
+  "lang": "de",
+  "level": "B1",
+  "unit": 9,
+  "unit_title": "Bildung und Lernen",
+  "order": 3,
+  "title": "Prüfungen und Regeln: falls, obwohl und ob",
+  "goal": "Lernen, wie man komplexe Sätze mit falls, obwohl und ob bildet, um Bedingungen, Gegensätze und indirekte Fragen auszudrücken.",
+  "explain_ar": "النهاردة هنتكلم عن تلات أدوات ربط مهمين جداً في الألماني. أول حاجة 'falls' بنستخدمها عشان نعبر عن شرط، زي لما تقول 'Falls ich Zeit habe, lerne ich' (لو عندي وقت، هذاكر). تاني حاجة 'obwohl' ودي للتعارض، يعني 'بالرغم من'، زي 'Ich lerne, obwohl ich müde bin' (بذاكر بالرغم إني تعبان). تالت حاجة 'ob' ودي للسؤال غير المباشر، زي 'Ich weiß nicht, ob die Prüfung schwer ist' (مش عارف إذا كان الامتحان صعب ولا لأ). خد بالك إن 'falls' و 'obwohl' و 'ob' بيخلوا الفعل المتصرف في آخر الجملة، وده قانون ثابت لازم تحفظه عشان جملك تكون صح ومفهومة زي الألمان بالظبط.",
+  "vocab": [
+   {
+    "w": "die Prüfung",
+    "ipa": "/diː ˈpʁyːʊŋ/",
+    "ar": "الامتحان",
+    "pron": "دي بروفونج",
+    "pos": "Nomen",
+    "ex": "Ich habe morgen eine wichtige Prüfung.",
+    "ex_ar": "عندي امتحان مهم بكرة.",
+    "rel": "das Examen (اختبار)",
+    "use": "بتستخدمها لما تتكلم عن اختبار رسمي في المدرسة أو الجامعة."
+   },
+   {
+    "w": "falls",
+    "ipa": "/fals/",
+    "ar": "في حال / لو",
+    "pron": "فالس",
+    "pos": "Konjunktion",
+    "ex": "Falls es regnet, bleiben wir zu Hause.",
+    "ex_ar": "في حال لو مطرت، هنقعد في البيت.",
+    "rel": "wenn (إذا)",
+    "use": "بتستخدم 'falls' لما تكون الحالة مش أكيدة وممكن تحصل."
+   },
+   {
+    "w": "obwohl",
+    "ipa": "/ɔpˈvoːl/",
+    "ar": "بالرغم من",
+    "pron": "أوب-فول",
+    "pos": "Konjunktion",
+    "ex": "Er geht zur Schule, obwohl er krank ist.",
+    "ex_ar": "هو رايح المدرسة بالرغم إنه عيان.",
+    "rel": "trotzdem (مع ذلك)",
+    "use": "بتربط جملتين بينهم تعارض في المعنى."
+   },
+   {
+    "w": "ob",
+    "ipa": "/ɔp/",
+    "ar": "إذا / هل",
+    "pron": "أوب",
+    "pos": "Konjunktion",
+    "ex": "Ich frage mich, ob er kommt.",
+    "ex_ar": "بسأل نفسي إذا كان هو هييجي.",
+    "rel": "dass (أن)",
+    "use": "بتستخدمها في الأسئلة غير المباشرة لما تكون الإجابة بـ 'نعم' أو 'لا'."
+   },
+   {
+    "w": "bestehen",
+    "ipa": "/bəˈʃteːən/",
+    "ar": "ينجح (في امتحان)",
+    "pron": "بي-شتين",
+    "pos": "Verb",
+    "ex": "Ich hoffe, dass ich die Prüfung bestehe.",
+    "ex_ar": "أتمنى إني أنجح في الامتحان.",
+    "rel": "durchfallen (يرسب)",
+    "use": "بتيجي دايماً مع كلمة 'Prüfung'."
+   },
+   {
+    "w": "die Regel",
+    "ipa": "/diː ˈʁeːɡl̩/",
+    "ar": "القاعدة",
+    "pron": "دي ريجيل",
+    "pos": "Nomen",
+    "ex": "In der Schule gibt es viele Regeln.",
+    "ex_ar": "في المدرسة فيه قواعد كتير.",
+    "rel": "die Vorschrift (تعليمات)",
+    "use": "بتستخدمها لما تتكلم عن قوانين أو تعليمات لازم تتنفذ."
+   },
+   {
+    "w": "die Note",
+    "ipa": "/diː ˈnoːtə/",
+    "ar": "الدرجة / التقدير",
+    "pron": "دي نوته",
+    "pos": "Nomen",
+    "ex": "Ich habe eine gute Note bekommen.",
+    "ex_ar": "أخدت درجة كويسة.",
+    "rel": "das Zeugnis (شهادة)",
+    "use": "بتستخدمها لما تتكلم عن درجات الامتحانات."
+   },
+   {
+    "w": "vorbereiten",
+    "ipa": "/ˈfoːɐ̯bəˌʁaɪ̯tn̩/",
+    "ar": "يُحضر / يجهز",
+    "pron": "فور-بيريتن",
+    "pos": "Verb",
+    "ex": "Ich muss mich auf die Prüfung vorbereiten.",
+    "ex_ar": "لازم أجهز نفسي للامتحان.",
+    "rel": "die Vorbereitung (التحضير)",
+    "use": "لازم تستخدم حرف الجر 'auf' مع الفعل ده."
+   },
+   {
+    "w": "wichtig",
+    "ipa": "/ˈvɪçtɪç/",
+    "ar": "مهم",
+    "pron": "فيشتيش",
+    "pos": "Adjektiv",
+    "ex": "Das ist eine wichtige Regel.",
+    "ex_ar": "دي قاعدة مهمة.",
+    "rel": "unwichtig (غير مهم)",
+    "use": "كلمة أساسية بتوصف بيها أي حاجة ليها قيمة."
+   },
+   {
+    "w": "schwierig",
+    "ipa": "/ˈʃviːʁɪç/",
+    "ar": "صعب",
+    "pron": "شفيريخ",
+    "pos": "Adjektiv",
+    "ex": "Die Aufgabe ist sehr schwierig.",
+    "ex_ar": "المهمة صعبة جداً.",
+    "rel": "einfach (سهل)",
+    "use": "بتوصف بيها الحاجات اللي محتاجة مجهود كبير."
+   },
+   {
+    "w": "lernen",
+    "ipa": "/ˈlɛʁnən/",
+    "ar": "يتعلم / يذاكر",
+    "pron": "ليرنن",
+    "pos": "Verb",
+    "ex": "Ich lerne jeden Tag Deutsch.",
+    "ex_ar": "بذاكر ألماني كل يوم.",
+    "rel": "studieren (يدرس في جامعة)",
+    "use": "خد بالك 'studieren' بتستخدم للجامعة بس، 'lernen' لأي حاجة تانية."
+   },
+   {
+    "w": "die Antwort",
+    "ipa": "/diː ˈantvɔʁt/",
+    "ar": "الإجابة",
+    "pron": "دي أنت-فورت",
+    "pos": "Nomen",
+    "ex": "Weißt du die Antwort?",
+    "ex_ar": "تعرف الإجابة؟",
+    "rel": "die Frage (سؤال)",
+    "use": "بتيجي مع فعل 'geben' أو 'wissen'."
+   },
+   {
+    "w": "die Aufgabe",
+    "ipa": "/diː ˈaʊ̯fˌɡaːbə/",
+    "ar": "المهمة / الواجب",
+    "pron": "دي أوف-جابه",
+    "pos": "Nomen",
+    "ex": "Ich mache meine Hausaufgabe.",
+    "ex_ar": "بعمل الواجب بتاع المدرسة.",
+    "rel": "die Übung (تمرين)",
+    "use": "بتستخدمها للمهام المدرسية أو الشغل."
+   },
+   {
+    "w": "wissen",
+    "ipa": "/ˈvɪsn̩/",
+    "ar": "يعرف",
+    "pron": "فيسن",
+    "pos": "Verb",
+    "ex": "Ich weiß nicht, ob er kommt.",
+    "ex_ar": "مش عارف إذا كان هييجي.",
+    "rel": "kennen (يعرف شخص أو مكان)",
+    "use": "بتستخدمها للمعلومات والحقائق، مش للأشخاص."
+   },
+   {
+    "w": "der Fehler",
+    "ipa": "/deːɐ̯ ˈfeːlɐ/",
+    "ar": "الخطأ",
+    "pron": "دير فيلر",
+    "pos": "Nomen",
+    "ex": "Das war ein großer Fehler.",
+    "ex_ar": "ده كان خطأ كبير.",
+    "rel": "korrigieren (يصحح)",
+    "use": "بتستخدمها لما تتكلم عن حاجة غلط عملتها."
+   },
+   {
+    "w": "die Zeit",
+    "ipa": "/diː t͡saɪ̯t/",
+    "ar": "الوقت",
+    "pron": "دي تسايت",
+    "pos": "Nomen",
+    "ex": "Ich habe keine Zeit.",
+    "ex_ar": "معنديش وقت.",
+    "rel": "der Moment (لحظة)",
+    "use": "كلمة يومية مهمة جداً."
+   },
+   {
+    "w": "der Kurs",
+    "ipa": "/deːɐ̯ kʊʁs/",
+    "ar": "الكورس / الدورة",
+    "pron": "دير كورس",
+    "pos": "Nomen",
+    "ex": "Ich besuche einen Deutschkurs.",
+    "ex_ar": "بحضر كورس ألماني.",
+    "rel": "der Unterricht (الحصة)",
+    "use": "بتستخدمها لما تتكلم عن كورس تعليمي."
+   },
+   {
+    "w": "fragen",
+    "ipa": "/ˈfʁaːɡn̩/",
+    "ar": "يسأل",
+    "pron": "فراجن",
+    "pos": "Verb",
+    "ex": "Darf ich dich etwas fragen?",
+    "ex_ar": "ممكن أسألك حاجة؟",
+    "rel": "die Frage (سؤال)",
+    "use": "بتحتاج مفعول به في حالة الـ Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Satzbau mit Konjunktionen",
+   "ar": "في الألماني، لما نستخدم 'falls' (شرط) أو 'obwohl' (تعارض) أو 'ob' (سؤال غير مباشر)، الفعل المتصرف لازم يروح لآخر الجملة. ده بيخلي الجملة 'Nebensatz' (جملة فرعية). لو الجملة بدأت بـ 'Falls' أو 'Obwohl'، الجملة التانية بتبدأ بالفعل مباشرة عشان نحافظ على ترتيب الفعل في المركز التاني في الجملة الأساسية.",
+   "examples": [
+    [
+     "Falls ich Zeit habe, lerne ich.",
+     "لو عندي وقت، سأذاكر."
+    ],
+    [
+     "Ich lerne, obwohl ich müde bin.",
+     "أنا بذاكر بالرغم إني تعبان."
+    ],
+    [
+     "Ich weiß nicht, ob er kommt.",
+     "أنا مش عارف إذا كان هو هييجي."
+    ],
+    [
+     "Obwohl es regnet, gehe ich raus.",
+     "بالرغم إن الدنيا بتمطر، أنا خارج."
+    ],
+    [
+     "Frag ihn, ob er Zeit hat.",
+     "اسأله إذا كان عنده وقت."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Falls ich habe Zeit, lerne ich.",
+     "Falls ich Zeit habe, lerne ich.",
+     "الفعل لازم يروح آخر الجملة الفرعية."
+    ],
+    [
+     "Obwohl ich bin müde, lerne ich.",
+     "Obwohl ich müde bin, lerne ich.",
+     "الفعل لازم يجي في آخر الجملة بعد 'obwohl'."
+    ],
+    [
+     "Ich weiß, ob kommt er.",
+     "Ich weiß, ob er kommt.",
+     "في الجملة الفرعية بـ 'ob' الفعل لازم يكون في الآخر."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du dich auf die Prüfung vorbereitet?",
+    "ar": "هل حضرت نفسك للامتحان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, obwohl ich sehr müde bin.",
+    "ar": "أيوه، بالرغم إني تعبان جداً."
+   },
+   {
+    "spk": "A",
+    "text": "Weißt du, ob die Prüfung schwierig ist?",
+    "ar": "تعرف إذا كان الامتحان صعب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich weiß es nicht. Falls ich bestehe, bin ich froh.",
+    "ar": "مش عارف. في حال لو نجحت، هكون مبسوط."
+   },
+   {
+    "spk": "A",
+    "text": "Lernst du heute noch?",
+    "ar": "هتذاكر النهاردة كمان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, obwohl ich eigentlich schlafen will.",
+    "ar": "أيوه، بالرغم إني عايز أنام أصلاً."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich lerne, ___ ich müde bin.",
+    "options": [
+     "falls",
+     "obwohl",
+     "ob",
+     "dass"
+    ],
+    "answer": 1,
+    "why": "لأن الجملة بتعبر عن تعارض."
+   },
+   {
+    "type": "tf",
+    "q": "Bei 'falls' steht das Verb am Ende.",
+    "answer": true,
+    "why": "لأن 'falls' رابط بيعمل جملة فرعية."
+   },
+   {
+    "type": "fill",
+    "q": "Ich frage mich, ___ er kommt.",
+    "answers": [
+     "ob"
+    ],
+    "why": "لأننا بنسأل عن احتمال حدوث شيء."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ich",
+     "habe",
+     "Zeit",
+     "Falls",
+     "lerne",
+     "ich"
+    ],
+    "answer": "Falls ich Zeit habe lerne ich",
+    "hint": "ابدأ بـ Falls."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بالرغم إني تعبان، بذاكر.",
+    "answers": [
+     "Obwohl ich müde bin, lerne ich."
+    ],
+    "why": "استخدام obwohl مع الفعل في آخر الجملة."
+   },
+   {
+    "type": "mcq",
+    "q": "___ es regnet, bleibe ich zu Hause.",
+    "options": [
+     "Dass",
+     "Obwohl",
+     "Falls",
+     "Ob"
+    ],
+    "answer": 2,
+    "why": "لأنها جملة شرطية."
+   },
+   {
+    "type": "tf",
+    "q": "Man kann 'ob' für Fragen benutzen, die man mit Ja oder Nein beantwortet.",
+    "answer": true,
+    "why": "هذا هو الاستخدام الصحيح لـ ob."
+   },
+   {
+    "type": "fill",
+    "q": "Ich weiß nicht, ___ die Prüfung schwer ist.",
+    "answers": [
+     "ob"
+    ],
+    "why": "سؤال غير مباشر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ob",
+     "kommt",
+     "er",
+     "weiß",
+     "Ich",
+     "nicht"
+    ],
+    "answer": "Ich weiß nicht ob er kommt",
+    "hint": "Ich weiß nicht..."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Falls ich Zeit habe, komme ich.",
+    "answers": [
+     "لو عندي وقت، هآجي."
+    ],
+    "why": "ترجمة جملة شرطية."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Wort drückt eine Bedingung aus?",
+    "options": [
+     "obwohl",
+     "falls",
+     "aber",
+     "und"
+    ],
+    "answer": 1,
+    "why": "falls هي أداة شرط."
+   },
+   {
+    "type": "tf",
+    "q": "Die Satzstruktur nach 'obwohl' ist immer Hauptsatz.",
+    "answer": false,
+    "why": "بعد obwohl يأتي جملة فرعية (Nebensatz)."
+   },
+   {
+    "type": "fill",
+    "q": "___ ich müde bin, lerne ich weiter.",
+    "answers": [
+     "Obwohl"
+    ],
+    "why": "للتعبير عن التعارض."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Welches Wort passt hier: Ich frage mich, ___ er die Prüfung besteht.",
+    "options": [
+     "dass",
+     "ob",
+     "falls",
+     "obwohl"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist richtig?",
+    "options": [
+     "Falls ich Zeit lerne, habe ich.",
+     "Falls habe ich Zeit, lerne ich.",
+     "Falls ich Zeit habe, lerne ich.",
+     "Falls ich habe Zeit, lerne ich."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "order",
+    "words": [
+     "obwohl",
+     "müde",
+     "ich",
+     "bin",
+     "Ich",
+     "lerne"
+    ],
+    "answer": "Ich lerne obwohl ich müde bin"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet 'obwohl'?",
+    "options": [
+     "لأن",
+     "إذا",
+     "بالرغم من",
+     "في حال"
+    ],
+    "answer": 2
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u9-test",
+  "lang": "de",
+  "level": "B1",
+  "unit": 9,
+  "unit_title": "Bildung und Lernen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 9: Früher und heute lernen · Gefühle beim Lernen: kann, könnte und muss · Prüfungen und Regeln: falls, obwohl und ob",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 9 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 9. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Früher und heute lernen / Gefühle beim Lernen: kann, könnte und muss / Prüfungen und Regeln: falls, obwohl und ob). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "erfolgreich",
+    "ipa": "/ɛɐ̯ˈfɔlɡʁaɪç/",
+    "ar": "ناجح",
+    "pron": "إيرفولجرايش",
+    "pos": "Adjektiv",
+    "ex": "Er ist ein erfolgreicher Student.",
+    "ex_ar": "هو طالب ناجح.",
+    "rel": "der Erfolg (النجاح)",
+    "use": "بتوصف بيها شخص أو نتيجة عمل."
+   },
+   {
+    "w": "wissen",
+    "ipa": "/ˈvɪsn̩/",
+    "ar": "يعرف",
+    "pron": "فيسن",
+    "pos": "Verb",
+    "ex": "Ich weiß nicht, ob er kommt.",
+    "ex_ar": "مش عارف إذا كان هييجي.",
+    "rel": "kennen (يعرف شخص أو مكان)",
+    "use": "بتستخدمها للمعلومات والحقائق، مش للأشخاص."
+   },
+   {
+    "w": "die Hausaufgabe",
+    "ipa": "/ˈhaʊ̯sˌʔaʊ̯fɡaːbə/",
+    "ar": "الواجب المنزلي",
+    "pron": "دي هاوس-أوف-جابه",
+    "pos": "Nomen",
+    "ex": "Ich mache meine Hausaufgaben.",
+    "ex_ar": "أنا بعمل واجباتي.",
+    "rel": "die Aufgabe (المهمة)",
+    "use": "غالباً بتيجي في الجمع Hausaufgaben."
+   },
+   {
+    "w": "wiederholen",
+    "ipa": "/viːdɐˈhoːlən/",
+    "ar": "يكرر / يراجع",
+    "pron": "فيدر-هولن",
+    "pos": "Verb",
+    "ex": "Können Sie das bitte wiederholen?",
+    "ex_ar": "ممكن حضرتك تكرر ده؟",
+    "rel": "die Wiederholung (المراجعة)",
+    "use": "تستخدمها لما ماتسمعش حاجة كويس."
+   },
+   {
+    "w": "die Universität",
+    "ipa": "/ˌunivɛʁziˈtɛːt/",
+    "ar": "الجامعة",
+    "pron": "دي أونيفرسيتيت",
+    "pos": "Nomen",
+    "ex": "Sie studiert an der Universität.",
+    "ex_ar": "هي تدرس في الجامعة.",
+    "rel": "die Uni (اختصار)",
+    "use": "كلمة رسمية، ممكن تقول Uni في الكلام العادي."
+   },
+   {
+    "w": "sich konzentrieren",
+    "ipa": "/zɪç kɔntsɛnˈtʁiːʁən/",
+    "ar": "يركز",
+    "pron": "زيش كونتسنتريرين",
+    "pos": "Verb",
+    "ex": "Ich kann mich nicht konzentrieren.",
+    "ex_ar": "مش عارف أركز.",
+    "rel": "die Konzentration (التركيز)",
+    "use": "فعل انعكاسي، لازم تستخدم 'mich' أو 'dich' معاه."
+   },
+   {
+    "w": "der Lehrer",
+    "ipa": "/ˈleːʁɐ/",
+    "ar": "المدرس",
+    "pron": "دير ليرر",
+    "pos": "Nomen",
+    "ex": "Mein Lehrer ist sehr nett.",
+    "ex_ar": "مدرسي لطيف جداً.",
+    "rel": "die Lehrerin (مدرسة)",
+    "use": "للمذكر، وللمؤنث بنضيف in."
+   },
+   {
+    "w": "auswendig lernen",
+    "ipa": "/ˈaʊsvɛndɪç ˈlɛʁnən/",
+    "ar": "يحفظ عن ظهر قلب",
+    "pron": "أوسفينديش ليرنين",
+    "pos": "Phrase",
+    "ex": "Ich muss das Gedicht auswendig lernen.",
+    "ex_ar": "لازم أحفظ القصيدة دي صم.",
+    "rel": "das Gedächtnis (الذاكرة)",
+    "use": "بتستخدمها لما تحفظ حاجة بالحرف من غير فهم عميق."
+   }
+  ],
+  "grammar": {
+   "title": "Das Perfekt",
+   "ar": "زمن Perfekt بنستخدمه عشان نحكي عن أحداث خلصت في الماضي. بيتكون من جزئين: فعل مساعد (haben أو sein) في المركز التاني، و Partizip II في آخر الجملة. معظم الأفعال بتاخد haben، لكن أفعال الحركة (زي gehen, fahren) أو تغيير الحالة (زي aufstehen) بتاخد sein. الـ Partizip II غالباً بيبدأ بـ ge- وينتهي بـ -t (للأفعال المنتظمة) أو -en (للأفعال غير المنتظمة).",
+   "examples": [
+    [
+     "Ich habe viel gelernt.",
+     "أنا تعلمت كثيراً."
+    ],
+    [
+     "Er ist zur Schule gegangen.",
+     "هو ذهب إلى المدرسة."
+    ],
+    [
+     "Wir haben das Buch gelesen.",
+     "نحن قرأنا الكتاب."
+    ],
+    [
+     "Hast du die Aufgabe gemacht?",
+     "هل قمت بالواجب؟"
+    ],
+    [
+     "Ich bin früh aufgestanden.",
+     "أنا استيقظت مبكراً."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich habe gegangen.",
+     "Ich bin gegangen.",
+     "أفعال الحركة بتاخد sein مش haben."
+    ],
+    [
+     "Ich habe gelernt viel.",
+     "Ich habe viel gelernt.",
+     "الـ Partizip II لازم ييجي في آخر الجملة."
+    ],
+    [
+     "Er hat geessen.",
+     "Er hat gegessen.",
+     "لازم نحفظ تصريف الأفعال غير المنتظمة كويس."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hallo Sarah, wie war dein Schultag?",
+    "ar": "أهلاً سارة، كيف كان يومك الدراسي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Hallo! Er war okay, aber ich habe viel gelernt.",
+    "ar": "أهلاً! كان جيداً، لكنني تعلمت الكثير."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du die Prüfung bestanden?",
+    "ar": "هل نجحت في الامتحان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich habe eine gute Note bekommen.",
+    "ar": "نعم، حصلت على درجة جيدة."
+   },
+   {
+    "spk": "A",
+    "text": "Früher war alles einfacher, oder?",
+    "ar": "زمان كان كل شيء أسهل، أليس كذلك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Vielleicht, aber heute lernen wir viel mehr.",
+    "ar": "ربما، لكن اليوم نحن نتعلم أكثر بكثير."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"erfolgreich\" auf Arabisch?",
+    "options": [
+     "الامتحان",
+     "ناجح",
+     "التقدم",
+     "صعب"
+    ],
+    "answer": 1,
+    "why": "erfolgreich = ناجح"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"wissen\" auf Arabisch?",
+    "options": [
+     "يعرف",
+     "يجب",
+     "التركيز",
+     "التعب / الإرهاق"
+    ],
+    "answer": 0,
+    "why": "wissen = يعرف"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Hausaufgabe\" auf Arabisch?",
+    "options": [
+     "بالرغم من",
+     "الدرجة / التقدير",
+     "الواجب المنزلي",
+     "الامتحان"
+    ],
+    "answer": 2,
+    "why": "die Hausaufgabe = الواجب المنزلي"
+   },
+   {
+    "type": "fill",
+    "q": "Können Sie das bitte ___?",
+    "answers": [
+     "wiederholen"
+    ],
+    "why": "الكلمة المناسبة هنا: wiederholen (يكرر / يراجع)"
+   },
+   {
+    "type": "fill",
+    "q": "Sie studiert an der ___.",
+    "answers": [
+     "Universität"
+    ],
+    "why": "الكلمة المناسبة هنا: die Universität (الجامعة)"
+   },
+   {
+    "type": "fill",
+    "q": "Ich kann mich nicht ___.",
+    "answers": [
+     "konzentrieren"
+    ],
+    "why": "الكلمة المناسبة هنا: sich konzentrieren (يركز)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "nett",
+     "ist",
+     "Mein",
+     "sehr",
+     "Lehrer"
+    ],
+    "answer": "Mein Lehrer ist sehr nett",
+    "hint": "المدرس"
+   },
+   {
+    "type": "order",
+    "words": [
+     "auswendig",
+     "Gedicht",
+     "lernen",
+     "das",
+     "muss",
+     "Ich"
+    ],
+    "answer": "Ich muss das Gedicht auswendig lernen",
+    "hint": "يحفظ عن ظهر قلب"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هو طالب ناجح.",
+    "answers": [
+     "Er ist ein erfolgreicher Student."
+    ],
+    "why": "هو طالب ناجح. = Er ist ein erfolgreicher Student."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "مش عارف إذا كان هييجي.",
+    "answers": [
+     "Ich weiß nicht, ob er kommt."
+    ],
+    "why": "مش عارف إذا كان هييجي. = Ich weiß nicht, ob er kommt."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ich mache meine Hausaufgaben.",
+    "answers": [
+     "أنا بعمل واجباتي."
+    ],
+    "why": "Ich mache meine Hausaufgaben. = أنا بعمل واجباتي."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Können Sie das bitte wiederholen?",
+    "answers": [
+     "ممكن حضرتك تكرر ده؟"
+    ],
+    "why": "Können Sie das bitte wiederholen? = ممكن حضرتك تكرر ده؟"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Universität\"?",
+    "options": [
+     "يستطيع",
+     "الجامعة",
+     "القاعدة",
+     "يسأل"
+    ],
+    "answer": 1,
+    "why": "die Universität = الجامعة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"sich konzentrieren\"?",
+    "options": [
+     "الدورة / الكورس",
+     "يركز",
+     "يشرح",
+     "الخطأ"
+    ],
+    "answer": 1,
+    "why": "sich konzentrieren = يركز"
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "sehr",
+     "Mein",
+     "nett",
+     "Lehrer"
+    ],
+    "answer": "Mein Lehrer ist sehr nett",
+    "hint": "المدرس"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ich",
+     "Gedicht",
+     "das",
+     "auswendig",
+     "muss",
+     "lernen"
+    ],
+    "answer": "Ich muss das Gedicht auswendig lernen",
+    "hint": "يحفظ عن ظهر قلب"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u10-l1",
+  "lang": "de",
+  "level": "B1",
+  "unit": 10,
+  "unit_title": "Arbeit und Geld",
+  "order": 1,
+  "title": "Zukunftspläne im Beruf",
+  "goal": "Über berufliche Ziele und Gehaltsvorstellungen sprechen",
+  "explain_ar": "في الدرس ده هنتعلم إزاي نتكلم عن خططنا المستقبلية في الشغل. عشان نعبر عن التمني أو الخطة، بنستخدم الفعل المساعد 'werden' في زمن المستقبل (Futur I). مثلاً لو عايز تقول 'أنا هشتغل في شركة كبيرة'، هتقول 'Ich werde in einer großen Firma arbeiten'. كمان هنتعلم إزاي نسأل عن المرتب 'Gehalt' ونعبر عن طموحاتنا. مهم جداً تعرف إن 'werden' بيجي في المركز التاني والفعل الأساسي في المصدر في آخر الجملة. بنستخدم كمان 'wollen' أو 'möchten' لما نحب نعبر عن رغبة قوية. ركز إنك تستخدم الكلمات المناسبة زي 'aufsteigen' للترقي أو 'kündigen' لو عايز تستقيل. التدريب المستمر هيخليك تتكلم بثقة عن مستقبلك المهني.",
+  "vocab": [
+   {
+    "w": "das Gehalt",
+    "ipa": "/ɡəˈhalt/",
+    "ar": "الراتب",
+    "pron": "داس جيهالت",
+    "pos": "Nomen",
+    "ex": "Wie hoch ist das Gehalt?",
+    "ex_ar": "كم يبلغ الراتب؟",
+    "rel": "der Lohn (أجر يومي)",
+    "use": "بتستخدمها لما تسأل عن مرتبك الشهري، خلي بالك مش بنقول 'das Geld' في سياق الوظيفة."
+   },
+   {
+    "w": "der Aufstieg",
+    "ipa": "/ˈaʊfˌʃtiːk/",
+    "ar": "الترقي",
+    "pron": "دير أوفشتيج",
+    "pos": "Nomen",
+    "ex": "Ich hoffe auf einen schnellen Aufstieg.",
+    "ex_ar": "آمل في ترقية سريعة.",
+    "rel": "aufsteigen (يرتقي)",
+    "use": "بتستخدمها لما تتكلم عن طموحك في السلم الوظيفي."
+   },
+   {
+    "w": "kündigen",
+    "ipa": "/ˈkʏndɪɡən/",
+    "ar": "يستقيل",
+    "pron": "كونديجن",
+    "pos": "Verb",
+    "ex": "Ich werde morgen kündigen.",
+    "ex_ar": "سأستقيل غداً.",
+    "rel": "die Kündigung (الاستقالة)",
+    "use": "كلمة قوية بتستخدمها لما تقرر تسيب شغلك رسمياً."
+   },
+   {
+    "w": "die Karriere",
+    "ipa": "/kaˈʁi̯ɛʁə/",
+    "ar": "المسار المهني",
+    "pron": "دي كاريير",
+    "pos": "Nomen",
+    "ex": "Sie macht eine tolle Karriere.",
+    "ex_ar": "إنها تقوم بمسار مهني رائع.",
+    "rel": "beruflicher Werdegang (تطور مهني)",
+    "use": "بتستخدم لما تتكلم عن رحلتك المهنية ككل."
+   },
+   {
+    "w": "erfolgreich",
+    "ipa": "/ɛɐ̯ˈfɔlɡʁaɪç/",
+    "ar": "ناجح",
+    "pron": "إيرفولجرايخ",
+    "pos": "Adjektiv",
+    "ex": "Er ist ein erfolgreicher Manager.",
+    "ex_ar": "هو مدير ناجح.",
+    "rel": "der Erfolg (النجاح)",
+    "use": "وصف للشخص أو العمل اللي بيحقق نتايج كويسة."
+   },
+   {
+    "w": "sich bewerben",
+    "ipa": "/zɪç bəˈvɛʁbən/",
+    "ar": "يتقدم بطلب وظيفة",
+    "pron": "زيش بيفيربن",
+    "pos": "Verb",
+    "ex": "Ich bewerbe mich bei dieser Firma.",
+    "ex_ar": "سأتقدم بطلب لهذه الشركة.",
+    "rel": "die Bewerbung (التقديم)",
+    "use": "لازم يجي معاها حرف الجر 'bei' لو بتتكلم عن شركة."
+   },
+   {
+    "w": "die Stelle",
+    "ipa": "/ˈʃtɛlə/",
+    "ar": "الوظيفة",
+    "pron": "دي شتيله",
+    "pos": "Nomen",
+    "ex": "Ich suche eine neue Stelle.",
+    "ex_ar": "أبحث عن وظيفة جديدة.",
+    "rel": "der Arbeitsplatz (مكان العمل)",
+    "use": "كلمة عامة بتستخدمها بدل 'der Job' في السياق الرسمي."
+   },
+   {
+    "w": "die Überstunden",
+    "ipa": "/ˈyːbɐˌʃtuːndən/",
+    "ar": "ساعات العمل الإضافية",
+    "pron": "دي أوبرشتوندن",
+    "pos": "Nomen",
+    "ex": "Ich mache viele Überstunden.",
+    "ex_ar": "أعمل ساعات إضافية كثيرة.",
+    "rel": "die Arbeitszeit (وقت العمل)",
+    "use": "بتستخدمها لما تشتغل أكتر من الساعات المتفق عليها."
+   },
+   {
+    "w": "der Vorgesetzte",
+    "ipa": "/foːɐ̯ˈɡəˌzɛt͡stə/",
+    "ar": "المدير المباشر",
+    "pron": "دير فورجيزيتسه",
+    "pos": "Nomen",
+    "ex": "Mein Vorgesetzter ist sehr nett.",
+    "ex_ar": "مديري المباشر لطيف جداً.",
+    "rel": "der Chef (الرئيس)",
+    "use": "كلمة رسمية بتستخدمها في بيئة العمل."
+   },
+   {
+    "w": "die Weiterbildung",
+    "ipa": "/ˈvaɪtɐˌbɪldʊŋ/",
+    "ar": "التدريب المستمر",
+    "pron": "دي فايتربيلدونج",
+    "pos": "Nomen",
+    "ex": "Ich mache eine Weiterbildung.",
+    "ex_ar": "أقوم بتدريب إضافي.",
+    "rel": "lernen (يتعلم)",
+    "use": "بتستخدمها لما تاخد كورس عشان تطور مهاراتك في الشغل."
+   },
+   {
+    "w": "anstrengend",
+    "ipa": "/ˈanˌʃtʁɛŋənt/",
+    "ar": "مرهق",
+    "pron": "أنشتينجنت",
+    "pos": "Adjektiv",
+    "ex": "Der Job ist sehr anstrengend.",
+    "ex_ar": "الوظيفة مرهقة جداً.",
+    "rel": "müde (متعب)",
+    "use": "وصف للشغل اللي بياخد مجهود بدني أو ذهني كبير."
+   },
+   {
+    "w": "die Branche",
+    "ipa": "/ˈbʁɑ̃ːʃə/",
+    "ar": "قطاع العمل",
+    "pron": "دي برانشه",
+    "pos": "Nomen",
+    "ex": "In welcher Branche arbeiten Sie?",
+    "ex_ar": "في أي قطاع تعمل؟",
+    "rel": "der Bereich (المجال)",
+    "use": "بتستخدمها عشان تحدد نوع الصناعة أو المجال اللي بتشتغل فيه."
+   },
+   {
+    "w": "erfahren",
+    "ipa": "/ɛɐ̯ˈfaːʁən/",
+    "ar": "ذو خبرة",
+    "pron": "إيرفارين",
+    "pos": "Adjektiv",
+    "ex": "Wir suchen einen erfahrenen Mitarbeiter.",
+    "ex_ar": "نبحث عن موظف ذو خبرة.",
+    "rel": "die Erfahrung (الخبرة)",
+    "use": "صفة بتستخدمها لما توصف حد بقاله سنين في المجال."
+   },
+   {
+    "w": "die Verantwortung",
+    "ipa": "/fɛɐ̯ˈantˌvɔʁtʊŋ/",
+    "ar": "المسؤولية",
+    "pron": "دي فيرأنتفورتونج",
+    "pos": "Nomen",
+    "ex": "Ich möchte mehr Verantwortung.",
+    "ex_ar": "أريد مسؤولية أكبر.",
+    "rel": "verantwortlich (مسؤول)",
+    "use": "بتستخدمها لما تتكلم عن مهامك الكبيرة في الشغل."
+   },
+   {
+    "w": "die Arbeitsbedingungen",
+    "ipa": "/ˈaʁbaɪt͡s bəˌdɪŋʊŋən/",
+    "ar": "ظروف العمل",
+    "pron": "دي أربايتس بيدينجونجن",
+    "pos": "Nomen",
+    "ex": "Die Arbeitsbedingungen sind gut.",
+    "ex_ar": "ظروف العمل جيدة.",
+    "rel": "das Klima (المناخ)",
+    "use": "بتستخدمها لما توصف البيئة اللي بتشتغل فيها."
+   },
+   {
+    "w": "fest",
+    "ipa": "/fɛst/",
+    "ar": "ثابت / دائم",
+    "pron": "فيست",
+    "pos": "Adjektiv",
+    "ex": "Ich habe eine feste Stelle.",
+    "ex_ar": "عندي وظيفة دائمة.",
+    "rel": "unbefristet (غير محدد المدة)",
+    "use": "بتستخدمها لوصف عقد العمل اللي ملوش تاريخ انتهاء."
+   },
+   {
+    "w": "die Gehaltsvorstellung",
+    "ipa": "/ɡəˈhalt͡s fɔɐ̯ˌʃtɛlʊŋ/",
+    "ar": "توقعات الراتب",
+    "pron": "دي جيهالتس فورشتيلونج",
+    "pos": "Nomen",
+    "ex": "Was ist Ihre Gehaltsvorstellung?",
+    "ex_ar": "ما هي توقعاتك للراتب؟",
+    "rel": "das Gehalt (الراتب)",
+    "use": "سؤال مهم جداً في مقابلات العمل."
+   },
+   {
+    "w": "die Herausforderung",
+    "ipa": "/həˈʁaʊsˌfoːɐ̯dɛʁʊŋ/",
+    "ar": "التحدي",
+    "pron": "دي هيرأوس فوردرونج",
+    "pos": "Nomen",
+    "ex": "Ich liebe diese Herausforderung.",
+    "ex_ar": "أحب هذا التحدي.",
+    "rel": "schwierig (صعب)",
+    "use": "بتستخدمها لما تتكلم عن مهمة صعبة بس ممتعة."
+   },
+   {
+    "w": "sich leisten",
+    "ipa": "/zɪç ˈlaɪstən/",
+    "ar": "يتحمل تكلفة",
+    "pron": "زيش لايستن",
+    "pos": "Verb",
+    "ex": "Ich kann mir das leisten.",
+    "ex_ar": "أستطيع تحمل تكلفة ذلك.",
+    "rel": "bezahlen (يدفع)",
+    "use": "بتستخدمها لما تتكلم عن قدرتك المالية لشراء شيء."
+   }
+  ],
+  "grammar": {
+   "title": "Futur I: Pläne ausdrücken",
+   "ar": "زمن المستقبل (Futur I) في الألماني بيتكون من الفعل المساعد 'werden' متصرف حسب الفاعل، وبعدين المصدر (Infinitiv) في آخر الجملة. بنستخدمه عشان نتكلم عن خططنا أو قراراتنا المستقبلية. الترتيب: فاعل + werden + مفعول/ظرف + مصدر. لو الجملة فيها سؤال، 'werden' بيجي في الأول. لاحظ إننا في الألماني أحياناً بنستخدم زمن المضارع (Präsens) مع كلمة بتدل على المستقبل، وده شائع جداً في الكلام اليومي، لكن Futur I بيدي معنى التخطيط والنية أكتر.",
+   "examples": [
+    [
+     "Ich werde nächstes Jahr eine neue Stelle suchen.",
+     "سأبحث عن وظيفة جديدة العام القادم."
+    ],
+    [
+     "Wirst du mehr Verantwortung übernehmen?",
+     "هل ستتحمل مسؤولية أكبر؟"
+    ],
+    [
+     "Er wird eine Weiterbildung machen.",
+     "سيقوم بعمل تدريب إضافي."
+    ],
+    [
+     "Wir werden in einer anderen Branche arbeiten.",
+     "سنعمل في قطاع آخر."
+    ],
+    [
+     "Sie wird bald kündigen.",
+     "ستستقيل قريباً."
+    ],
+    [
+     "Werdet ihr euch bewerben?",
+     "هل ستقدمون طلباً؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich werde suchen eine Stelle.",
+     "Ich werde eine Stelle suchen.",
+     "الفعل في المصدر لازم يجي في آخر الجملة مش بعد werden."
+    ],
+    [
+     "Ich werde arbeiten morgen.",
+     "Ich werde morgen arbeiten.",
+     "الظرف الزماني بيجي قبل الفعل في المصدر."
+    ],
+    [
+     "Ich werde eine neue Job.",
+     "Ich werde einen neuen Job.",
+     "كلمة Job مذكر (der Job) وفي حالة المفعول (Akkusativ) لازم نغير الأداة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hallo Sarah, hast du schon Pläne für die Zukunft?",
+    "ar": "أهلاً سارة، هل عندك خطط للمستقبل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich werde nächstes Jahr eine neue Stelle suchen.",
+    "ar": "نعم، سأبحث عن وظيفة جديدة العام القادم."
+   },
+   {
+    "spk": "A",
+    "text": "Warum? Bist du nicht zufrieden?",
+    "ar": "لماذا؟ ألستِ راضية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Doch, aber ich möchte mehr Verantwortung und Gehalt.",
+    "ar": "بلى، لكنني أريد مسؤولية أكبر وراتباً أعلى."
+   },
+   {
+    "spk": "A",
+    "text": "Das verstehe ich. Wirst du dich in dieser Branche bewerben?",
+    "ar": "أتفهم ذلك. هل ستقدمين في نفس القطاع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich bin sehr erfahren und werde mich bei großen Firmen bewerben.",
+    "ar": "نعم، أنا ذات خبرة كبيرة وسأقدم في شركات كبيرة."
+   },
+   {
+    "spk": "A",
+    "text": "Viel Erfolg bei deiner Suche!",
+    "ar": "بالتوفيق في بحثك!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich ___ nächstes Jahr eine neue Stelle suchen.",
+    "options": [
+     "werden",
+     "werdet",
+     "wirst",
+     "werde"
+    ],
+    "answer": 3,
+    "why": "الفعل المساعد مع Ich هو werde."
+   },
+   {
+    "type": "mcq",
+    "q": "Was ist Ihre ___?",
+    "options": [
+     "Gehaltsplan",
+     "Gehaltsvorstellung",
+     "Gehaltssuche",
+     "Gehaltswunsch"
+    ],
+    "answer": 1,
+    "why": "المصطلح الصحيح للسؤال عن الراتب المتوقع هو Gehaltsvorstellung."
+   },
+   {
+    "type": "tf",
+    "q": "Im Futur I steht das Verb am Ende im Infinitiv.",
+    "answer": true,
+    "why": "صح، في زمن المستقبل الفعل الأساسي بيجي في المصدر في آخر الجملة."
+   },
+   {
+    "type": "fill",
+    "q": "Er ___ bald kündigen.",
+    "answers": [
+     "wird"
+    ],
+    "why": "مع Er بنستخدم الفعل المساعد wird."
+   },
+   {
+    "type": "order",
+    "words": [
+     "werde",
+     "ich",
+     "mich",
+     "bewerben",
+     "bald"
+    ],
+    "answer": "ich werde mich bald bewerben",
+    "hint": "أنا سأقدم قريباً."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "سأبحث عن عمل جديد.",
+    "answers": [
+     "Ich werde eine neue Arbeit suchen.",
+     "Ich werde einen neuen Job suchen."
+    ],
+    "why": "ترجمة صحيحة باستخدام المستقبل."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Wort passt zu 'Erfahrung'?",
+    "options": [
+     "fest",
+     "erfahren",
+     "erfolgreich",
+     "anstrengend"
+    ],
+    "answer": 1,
+    "why": "كلمة erfahren هي الصفة المشتقة من كلمة Erfahrung."
+   },
+   {
+    "type": "tf",
+    "q": "Man sagt 'Ich werde kündigen' wenn man bleiben möchte.",
+    "answer": false,
+    "why": "خطأ، kündigen معناها الاستقالة يعني ترك العمل."
+   },
+   {
+    "type": "fill",
+    "q": "Die Arbeit ist sehr ___, ich bin abends müde.",
+    "answers": [
+     "anstrengend"
+    ],
+    "why": "كلمة anstrengend بتوصف الشغل المرهق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wirst",
+     "du",
+     "aufsteigen",
+     "schnell"
+    ],
+    "answer": "wirst du schnell aufsteigen",
+    "hint": "هل سترتقي بسرعة؟"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet 'die Branche'?",
+    "options": [
+     "الاستقالة",
+     "المسؤولية",
+     "الراتب",
+     "قطاع العمل"
+    ],
+    "answer": 3,
+    "why": "Branche يعني قطاع أو مجال العمل."
+   },
+   {
+    "type": "tf",
+    "q": "Ich werde eine Gehaltserhöhung bekommen.",
+    "answer": true,
+    "why": "الجملة صحيحة لغوياً ومعناها سأحصل على زيادة في الراتب."
+   },
+   {
+    "type": "fill",
+    "q": "Er hat eine ___ Stelle, er muss nicht kündigen.",
+    "answers": [
+     "feste"
+    ],
+    "why": "feste Stelle يعني وظيفة ثابتة."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Hilfsverb nutzt man für Futur I?",
+    "options": [
+     "werden",
+     "sein",
+     "können",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "المستقبل في الألماني بيستخدم الفعل werden."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Wie bildet man das Futur I?",
+    "options": [
+     "haben + Infinitiv",
+     "werden + Partizip II",
+     "werden + Infinitiv",
+     "sein + Partizip II"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet 'kündigen'?",
+    "options": [
+     "توظيف",
+     "تدريب",
+     "استقالة",
+     "ترقية"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "order",
+    "words": [
+     "wird",
+     "er",
+     "erfolgreich",
+     "sein"
+    ],
+    "answer": "er wird erfolgreich sein",
+    "hint": "سيكون ناجحاً."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Wort beschreibt eine schwierige Aufgabe?",
+    "options": [
+     "Gehalt",
+     "Karriere",
+     "Herausforderung",
+     "Erfolg"
+    ],
+    "answer": 2
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u10-l2",
+  "lang": "de",
+  "level": "B1",
+  "unit": 10,
+  "unit_title": "Arbeit und Geld",
+  "order": 2,
+  "title": "Preise und Einkaufen: zu und genug",
+  "goal": "Einkaufssituationen meistern und Mengenangaben mit 'zu' und 'genug' verwenden.",
+  "explain_ar": "في الدرس ده هنتعلم إزاي نعبر عن الكمية والأسعار. لما تحب تقول إن حاجة 'كتير زيادة عن اللزوم' بنستخدم 'zu' زي 'Das ist zu teuer' (ده غالي زيادة). أما لو عايز تقول إن فيه 'كفاية' من حاجة، بنستخدم 'genug'. خلي بالك إن 'genug' بتيجي بعد الصفة أو الاسم، زي 'Das reicht mir nicht, ich habe nicht genug Geld' (ده مش مكفيني، معنديش فلوس كفاية). كمان بنستخدم 'zu' قبل الصفات والظروف عشان نبين إن فيه مبالغة. ركز إن 'zu' بتيجي قبل الصفة، لكن 'genug' بتيجي بعدها. استخدامهم صح بيخلي كلامك طبيعي جداً لما تتسوق أو تتكلم عن ميزانيتك في ألمانيا.",
+  "vocab": [
+   {
+    "w": "der Preis",
+    "ipa": "/pʁaɪ̯s/",
+    "ar": "السعر",
+    "pron": "دير برايس",
+    "pos": "Nomen",
+    "ex": "Der Preis ist angemessen.",
+    "ex_ar": "السعر مناسب.",
+    "rel": "die Kosten (تكاليف)",
+    "use": "تستخدمها لما تسأل عن تمن حاجة، زي 'Wie hoch ist der Preis?'."
+   },
+   {
+    "w": "genug",
+    "ipa": "/ɡəˈnuːk/",
+    "ar": "كفاية",
+    "pron": "جنوك",
+    "pos": "Adjektiv/Adverb",
+    "ex": "Ich habe genug Geld.",
+    "ex_ar": "معايا فلوس كفاية.",
+    "rel": "ausreichend (كافٍ)",
+    "use": "تستخدمها لما تكون الكمية مناسبة لاحتياجك، بتيجي بعد الاسم أو الصفة."
+   },
+   {
+    "w": "zu teuer",
+    "ipa": "/tsuː ˈtɔɪ̯ɐ/",
+    "ar": "غالي جداً",
+    "pron": "تسو توير",
+    "pos": "Phrase",
+    "ex": "Das Kleid ist mir zu teuer.",
+    "ex_ar": "الفستان ده غالي عليا جداً.",
+    "rel": "überteuert (مبالغ في سعره)",
+    "use": "تستخدمها لما السعر يتخطى ميزانيتك، خلي بالك إن zu هنا معناها زيادة عن اللزوم."
+   },
+   {
+    "w": "sparen",
+    "ipa": "/ˈʃpaːʁən/",
+    "ar": "يوفر/يدخر",
+    "pron": "شبّارن",
+    "pos": "Verb",
+    "ex": "Ich spare für ein neues Auto.",
+    "ex_ar": "أنا بوفر عشان عربية جديدة.",
+    "rel": "aufbewahren (يخزن)",
+    "use": "تستخدمها مع الفلوس أو الوقت."
+   },
+   {
+    "w": "die Quittung",
+    "ipa": "/ˈkvɪtʊŋ/",
+    "ar": "إيصال",
+    "pron": "دي كفيتونج",
+    "pos": "Nomen",
+    "ex": "Haben Sie die Quittung?",
+    "ex_ar": "هل معاك الإيصال؟",
+    "rel": "der Kassenbon (فاتورة الكاشير)",
+    "use": "مهمة جداً لو حبيت ترجع سلعة للمحل."
+   },
+   {
+    "w": "das Sonderangebot",
+    "ipa": "/ˈzɔndɐˌʔanɡəboːt/",
+    "ar": "عرض خاص",
+    "pron": "داس زوندر-أنغيبوت",
+    "pos": "Nomen",
+    "ex": "Das ist ein tolles Sonderangebot.",
+    "ex_ar": "ده عرض خاص ممتاز.",
+    "rel": "der Rabatt (خصم)",
+    "use": "تستخدمها لما تلاقي حاجة عليها تخفيض."
+   },
+   {
+    "w": "bezahlen",
+    "ipa": "/bəˈtsaːlən/",
+    "ar": "يدفع",
+    "pron": "بيتسالن",
+    "pos": "Verb",
+    "ex": "Kann ich bar bezahlen?",
+    "ex_ar": "ممكن أدفع كاش؟",
+    "rel": "zahlen (يدفع)",
+    "use": "فعل أساسي عند الكاشير."
+   },
+   {
+    "w": "bar",
+    "ipa": "/baːɐ̯/",
+    "ar": "كاش/نقدي",
+    "pron": "بار",
+    "pos": "Adverb",
+    "ex": "Ich möchte bar bezahlen.",
+    "ex_ar": "عايز أدفع نقدي.",
+    "rel": "mit Karte (بالبطاقة)",
+    "use": "تستخدمها لما تختار طريقة الدفع."
+   },
+   {
+    "w": "die Karte",
+    "ipa": "/ˈkaʁtə/",
+    "ar": "البطاقة (البنكية)",
+    "pron": "دي كارتة",
+    "pos": "Nomen",
+    "ex": "Zahlen Sie mit Karte?",
+    "ex_ar": "هتدفع بالبطاقة؟",
+    "rel": "die EC-Karte (بطاقة الصراف)",
+    "use": "تستخدمها للسؤال عن الدفع الإلكتروني."
+   },
+   {
+    "w": "günstig",
+    "ipa": "/ˈɡʏnstɪç/",
+    "ar": "رخيص/مناسب",
+    "pron": "جونستيج",
+    "pos": "Adjektiv",
+    "ex": "Das ist sehr günstig.",
+    "ex_ar": "ده رخيص جداً.",
+    "rel": "billig (رخيص/رديء)",
+    "use": "كلمة إيجابية لوصف سعر كويس، عكس 'teuer'."
+   },
+   {
+    "w": "der Einkauf",
+    "ipa": "/ˈaɪ̯nˌkaʊ̯f/",
+    "ar": "التسوق",
+    "pron": "دير أينكاوف",
+    "pos": "Nomen",
+    "ex": "Ich muss den Einkauf erledigen.",
+    "ex_ar": "لازم أخلص التسوق.",
+    "rel": "einkaufen (يتسوق)",
+    "use": "تستخدمها لما تتكلم عن مشاوير السوبر ماركت."
+   },
+   {
+    "w": "das Wechselgeld",
+    "ipa": "/ˈvɛksl̩ˌɡɛlt/",
+    "ar": "الباقي (من الفلوس)",
+    "pron": "داس فيكسل-جلت",
+    "pos": "Nomen",
+    "ex": "Hier ist Ihr Wechselgeld.",
+    "ex_ar": "اتفضل الباقي بتاعك.",
+    "rel": "zurückgeben (يرجع)",
+    "use": "تستخدمها لما تدفع مبلغ أكبر من تمن السلعة."
+   },
+   {
+    "w": "der Rabatt",
+    "ipa": "/ʁaˈbat/",
+    "ar": "خصم",
+    "pron": "دير رابات",
+    "pos": "Nomen",
+    "ex": "Gibt es hier Rabatt?",
+    "ex_ar": "هل فيه خصم هنا؟",
+    "rel": "der Preisnachlass (تخفيض السعر)",
+    "use": "تستخدمها لما تسأل عن نسبة تخفيض."
+   },
+   {
+    "w": "teuer",
+    "ipa": "/ˈtɔɪ̯ɐ/",
+    "ar": "غالي",
+    "pron": "توير",
+    "pos": "Adjektiv",
+    "ex": "Das ist mir zu teuer.",
+    "ex_ar": "ده غالي عليا.",
+    "rel": "preiswert (سعره فيه)",
+    "use": "لوصف الأشياء اللي سعرها عالي."
+   },
+   {
+    "w": "die Qualität",
+    "ipa": "/kvalitaːt/",
+    "ar": "الجودة",
+    "pron": "دي كفاليتيت",
+    "pos": "Nomen",
+    "ex": "Die Qualität ist gut.",
+    "ex_ar": "الجودة كويسة.",
+    "rel": "die Güte (جودة/طيبة)",
+    "use": "تستخدمها لما تحكم على قيمة الحاجة مش بس سعرها."
+   },
+   {
+    "w": "ausgeben",
+    "ipa": "/ˈaʊ̯sˌɡeːbən/",
+    "ar": "يصرف (فلوس)",
+    "pron": "أوس-جيبن",
+    "pos": "Verb",
+    "ex": "Ich will nicht viel Geld ausgeben.",
+    "ex_ar": "مش عايز أصرف فلوس كتير.",
+    "rel": "konsumieren (يستهلك)",
+    "use": "تستخدمها لما تتكلم عن ميزانيتك."
+   },
+   {
+    "w": "der Laden",
+    "ipa": "/ˈlaːdən/",
+    "ar": "المحل",
+    "pron": "دير لادن",
+    "pos": "Nomen",
+    "ex": "Der Laden ist geschlossen.",
+    "ex_ar": "المحل مقفول.",
+    "rel": "das Geschäft (متجر/عمل)",
+    "use": "كلمة عامة لأي محل بيع."
+   },
+   {
+    "w": "reichen",
+    "ipa": "/ˈʁaɪ̯çən/",
+    "ar": "يكفي",
+    "pron": "رايخن",
+    "pos": "Verb",
+    "ex": "Das reicht mir.",
+    "ex_ar": "ده يكفيني.",
+    "rel": "genügen (يكفي)",
+    "use": "تستخدمها لما تعبر عن الاكتفاء."
+   },
+   {
+    "w": "zu viel",
+    "ipa": "/tsuː fiːl/",
+    "ar": "كتير جداً",
+    "pron": "تسو فيل",
+    "pos": "Phrase",
+    "ex": "Das ist zu viel Arbeit.",
+    "ex_ar": "ده شغل كتير جداً.",
+    "rel": "übermäßig (مفرط)",
+    "use": "تستخدمها للكميات اللي زادت عن الحد المطلوب."
+   }
+  ],
+  "grammar": {
+   "title": "Gebrauch von 'zu' und 'genug'",
+   "ar": "في المستوى ده، بنستخدم 'zu' عشان نوصف المبالغة (زيادة عن اللزوم) وبتيجي قبل الصفة. مثال: 'Der Kaffee ist zu heiß' (القهوة سخنة زيادة). أما 'genug' فبنعبر بيها عن الكفاية، وبتيجي بعد الصفة أو الاسم. مثال: 'Ich habe genug Zeit' (عندي وقت كفاية) أو 'Das ist gut genug' (ده كويس بما فيه الكفاية).",
+   "examples": [
+    [
+     "Das Auto ist zu teuer.",
+     "العربية غالية زيادة عن اللزوم."
+    ],
+    [
+     "Ich habe nicht genug Geld.",
+     "معنديش فلوس كفاية."
+    ],
+    [
+     "Der Mantel ist zu groß.",
+     "البالطو كبير زيادة."
+    ],
+    [
+     "Haben wir genug Brot?",
+     "هل معانا عيش كفاية؟"
+    ],
+    [
+     "Das ist warm genug.",
+     "ده دافي بما يكفي."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Das ist genug teuer.",
+     "Das ist zu teuer.",
+     "genug بتيجي بعد الصفة، و zu بتيجي قبلها للمبالغة."
+    ],
+    [
+     "Ich habe zu Geld.",
+     "Ich habe genug Geld.",
+     "zu بتيجي مع الصفات، لكن مع الأسماء بنستخدم genug."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Guten Tag, wie viel kostet diese Jacke?",
+    "ar": "صباح الخير، الجاكت ده بكام؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die kostet 120 Euro.",
+    "ar": "تمنه 120 يورو."
+   },
+   {
+    "spk": "A",
+    "text": "Das ist mir zu teuer. Haben Sie etwas Günstigeres?",
+    "ar": "ده غالي عليا جداً. عندك حاجة أرخص؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, diese hier kostet nur 80 Euro.",
+    "ar": "أيوه، دي تمنها 80 يورو بس."
+   },
+   {
+    "spk": "A",
+    "text": "Haben Sie genug davon im Lager?",
+    "ar": "هل عندك منها كفاية في المخزن؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, wir haben noch genug Größen da.",
+    "ar": "أيوه، لسه عندنا مقاسات كفاية."
+   },
+   {
+    "spk": "A",
+    "text": "Gut, ich nehme sie.",
+    "ar": "تمام، هاخدها."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Das Kleid ist ___ teuer.",
+    "options": [
+     "kein",
+     "zu",
+     "genug",
+     "viel"
+    ],
+    "answer": 1,
+    "why": "zu تستخدم قبل الصفة للمبالغة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe ___ Zeit für den Einkauf.",
+    "options": [
+     "zu viel",
+     "genug",
+     "zu",
+     "keine genug"
+    ],
+    "answer": 1,
+    "why": "genug تأتي قبل الاسم."
+   },
+   {
+    "type": "tf",
+    "q": "Man sagt 'Das ist genug teuer'.",
+    "answer": false,
+    "why": "الصحيح هو 'Das ist zu teuer'."
+   },
+   {
+    "type": "fill",
+    "q": "Der Kaffee ist ___ heiß, ich kann ihn nicht trinken.",
+    "answers": [
+     "zu"
+    ],
+    "why": "القهوة ساخنة جداً لدرجة عدم القدرة على شربها."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "das",
+     "zu",
+     "klein"
+    ],
+    "answer": "das ist zu klein",
+    "hint": "هذا صغير جداً."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "هذا رخيص بما يكفي.",
+    "answers": [
+     "Das ist billig genug",
+     "Das ist günstig genug"
+    ],
+    "why": "genug تأتي بعد الصفة."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Das ist genug zu Geld.",
+     "Das ist zu viel Geld.",
+     "Das ist viel zu Geld.",
+     "Das ist Geld zu genug."
+    ],
+    "answer": 1,
+    "why": "zu viel هي التعبير الصحيح عن كثرة المال."
+   },
+   {
+    "type": "tf",
+    "q": "Das Wort 'genug' kann vor einem Adjektiv stehen.",
+    "answer": false,
+    "why": "genug تأتي دائماً بعد الصفة."
+   },
+   {
+    "type": "fill",
+    "q": "Wir haben nicht ___ Äpfel für den Kuchen.",
+    "answers": [
+     "genug"
+    ],
+    "why": "genug تستخدم مع الأسماء للتعبير عن الكمية الكافية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "genug",
+     "ich",
+     "habe",
+     "Geld"
+    ],
+    "answer": "ich habe genug Geld",
+    "hint": "معي مال كافٍ."
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet 'zu teuer'?",
+    "options": [
+     "مناسب",
+     "غالي جداً",
+     "رخيص جداً",
+     "مجاني"
+    ],
+    "answer": 1,
+    "why": "zu teuer تعني غالي لدرجة لا تناسب الميزانية."
+   },
+   {
+    "type": "tf",
+    "q": "Man kann 'zu' auch als 'sehr' im positiven Sinne benutzen.",
+    "answer": false,
+    "why": "zu تستخدم للمبالغة السلبية غالباً."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das ist zu groß.",
+    "answers": [
+     "ده كبير زيادة",
+     "هذا كبير جداً"
+    ],
+    "why": "zu تعبر عن زيادة عن اللزوم."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Wählen Sie den richtigen Satz:",
+    "options": [
+     "Das ist zu genug.",
+     "Das ist zu viel.",
+     "Das ist genug zu.",
+     "Das ist viel zu."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "q": "Wo steht 'genug'?",
+    "options": [
+     "Nach dem Adjektiv",
+     "Am Satzanfang",
+     "Vor dem Verb",
+     "Vor dem Adjektiv"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "order",
+    "words": [
+     "zu",
+     "ist",
+     "der",
+     "Mantel",
+     "teuer"
+    ],
+    "answer": "der Mantel ist zu teuer"
+   },
+   {
+    "type": "mcq",
+    "q": "Was passt? 'Ich habe ___ Wasser.'",
+    "options": [
+     "zu",
+     "genug",
+     "zu viel genug",
+     "teuer"
+    ],
+    "answer": 1
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-second-pass",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u10-l3",
+  "lang": "de",
+  "level": "B1",
+  "unit": 10,
+  "unit_title": "Arbeit und Geld",
+  "order": 3,
+  "title": "Arbeitsleben: lassen mit Infinitiv",
+  "goal": "Express permission, causation, or letting someone do something using 'lassen' with an infinitive in professional contexts.",
+  "explain_ar": "أهلاً بيك يا سيدي! النهاردة هنتكلم عن قاعدة مهمة جداً في الشغل والحياة اليومية وهي استخدام الفعل 'lassen' مع المصدر (Infinitiv). القاعدة دي ليها معنيين أساسيين. الأول لما تطلب من حد يعملك حاجة، زي مثلاً لما تقول 'Ich lasse mein Auto repreparieren' (أنا هصلح عربيتي عند الميكانيكي مش بنفسي). المعني التاني لما تسمح لحد يعمل حاجة أو تسيبه في حاله، زي 'Lass mich arbeiten!' (سيبني أشتغل!). خد بالك إن في الجملة المركبة الفعل الأساسي بيفضل في آخر الجملة بصيغة المصدر، و'lassen' بيتصرف عادي مع الفاعل. القاعدة سهلة بس محتاجة تركيز في المعنى حسب السياق.",
+  "vocab": [
+   {
+    "w": "das Arbeitsleben",
+    "ipa": "/ˈaʁbaɪtsˌleːbn̩/",
+    "ar": "الحياة العملية",
+    "pron": "داس آربايتسليبن",
+    "pos": "Nomen",
+    "ex": "Das Arbeitsleben in Deutschland ist oft stressig.",
+    "ex_ar": "الحياة العملية في ألمانيا غالباً بتكون مجهدة.",
+    "rel": "Beruf (مهنة), Arbeit (عمل)",
+    "use": "تستخدمها وأنت بتتكلم عن روتين الشغل والحياة المهنية عموماً."
+   },
+   {
+    "w": "reparieren",
+    "ipa": "/ʁepaˈʁiːʁən/",
+    "ar": "يصلح",
+    "pron": "ريباريрен",
+    "pos": "Verb",
+    "ex": "Ich lasse den Laptop reparieren.",
+    "ex_ar": "أنا هصلح اللابتوب (عند حد تاني).",
+    "rel": "Reparatur (تصليح), kaputt (مكسور)",
+    "use": "فعل أساسي لما تيجي تصلح أي جهاز، وغالباً بييجي مع lassen."
+   },
+   {
+    "w": "erledigen",
+    "ipa": "/ɛɐ̯ˈleːdɪɡn̩/",
+    "ar": "يُنهي / يخلص مهمة",
+    "pron": "إيرليديجين",
+    "pos": "Verb",
+    "ex": "Kannst du das für mich erledigen?",
+    "ex_ar": "ممكن تخلص لي ده؟",
+    "rel": "machen (يعمل), fertig (جاهز)",
+    "use": "كلمة ممتازة في الشغل لما تخلص أوراق أو مهام مطلوبة منك."
+   },
+   {
+    "w": "die Frist",
+    "ipa": "/fʁɪst/",
+    "ar": "المهلة / الميعاد النهائي",
+    "pron": "دي فريست",
+    "pos": "Nomen",
+    "ex": "Die Frist für die Abgabe läuft morgen ab.",
+    "ex_ar": "المهلة بتاعة التقديم بتخلص بكره.",
+    "rel": "Termin (ميعاد), Deadline (ميعاد نهائي)",
+    "use": "استخدمها لما يكون فيه ميعاد نهائي لتسليم شغل أو مشروع."
+   },
+   {
+    "w": "die Überstunde",
+    "ipa": "/ˈyːbɐˌʃtʊndə/",
+    "ar": "ساعة إضافية",
+    "pron": "دي أوبرشتوندة",
+    "pos": "Nomen",
+    "ex": "Heute muss ich zwei Überstunden machen.",
+    "ex_ar": "النهارده لازم أعمل ساعتين شغل إضافي.",
+    "rel": "Arbeitszeit (وقت العمل), Pause (استراحة)",
+    "use": "بتتقال لما تشتغل أكتر من ساعاتك الطبيعية في الشغل."
+   },
+   {
+    "w": "die Besprechung",
+    "ipa": "/bəˈʃpʁɛçʊŋ/",
+    "ar": "اجتماع / مناقشة",
+    "pron": "دي بيشبرهونج",
+    "pos": "Nomen",
+    "ex": "Wir haben um zehn Uhr eine wichtige Besprechung.",
+    "ex_ar": "عندنا الساعة عشرة اجتماع مهم.",
+    "rel": "Meeting (ميتينغ), Gespräch (حوار)",
+    "use": "بديل ممتاز لكلمة Meeting الإنجليزية في بيئة العمل الرسمية."
+   },
+   {
+    "w": "verschoben",
+    "ipa": "/fɛɐ̯ˈʃoːbn̩/",
+    "ar": "مؤجل",
+    "pron": "فيرشوبين",
+    "pos": "Adjektiv",
+    "ex": "Der Termin wurde auf nächste Woche verschoben.",
+    "ex_ar": "الميعاد اتأجل للأسبوع الجاي.",
+    "rel": "verschieben (يؤجل), später (لاحقاً)",
+    "use": "بتوصف بيها أي ميعاد أو اجتماع اترحّل لوقت تاني."
+   },
+   {
+    "w": "die Gehaltsverhandlung",
+    "ipa": "/ɡəˈhaltsfɛɐ̯ˌhandlʊŋ/",
+    "ar": "مفاوضات الراتب",
+    "pron": "دي جيهالتسفيرهاندلونج",
+    "pos": "Nomen",
+    "ex": "Ich bereite mich auf die Gehaltsverhandlung vor.",
+    "ex_ar": "أنا بجهز نفسي لمفاوضات الراتب.",
+    "rel": "Gehalt (مرتب), Geld (فلوس)",
+    "use": "استخدمها لما تقعد مع مديرك عشان تطلب زيادة في المرتب."
+   },
+   {
+    "w": "erlauben",
+    "ipa": "/ɛɐ̯ˈlaʊbn̩/",
+    "ar": "يسمح",
+    "pron": "إيرلاوبين",
+    "pos": "Verb",
+    "ex": "Mein Chef erlaubt mir, von zu Hause zu arbeiten.",
+    "ex_ar": "مديري بيسمح لي أشتغل من البيت.",
+    "rel": "Verbot (منع), dürfen (يجوز)",
+    "use": "فعل معناه الصريح السماح، عكسه verbieten (يمنع)."
+   },
+   {
+    "w": "bestellen",
+    "ipa": "/bəˈʃtɛlən/",
+    "ar": "يطلب (حاجة لشغل أو أكل)",
+    "pron": "بيشتيلين",
+    "pos": "Verb",
+    "ex": "Wir müssen neue Büromaterialien bestellen.",
+    "ex_ar": "لازم نطلب أدوات مكتبية جديدة.",
+    "rel": "Bestellung (طلب), kaufen (يشترى)",
+    "use": "بتستخدمها لما تطلب بضاعة للمكتب أو أدوات شغل."
+   },
+   {
+    "w": "die Pflicht",
+    "ipa": "/pflɪçt/",
+    "ar": "واجب / التزام",
+    "pron": "دي فليشت",
+    "pos": "Nomen",
+    "ex": "Das Tragen eines Helms ist hier Pflicht.",
+    "ex_ar": "لبس الخوذة هنا إلزامي (واجب).",
+    "rel": "müssen (يجب), Recht (حق)",
+    "use": "بتعبر عن حاجة ضرورية ولازم تعملها في الشغل."
+   },
+   {
+    "w": "organisieren",
+    "ipa": "/ɔʁɡaniˈziːʁən/",
+    "ar": "ينظم",
+    "pron": "أورجانيسيرن",
+    "pos": "Verb",
+    "ex": "Sie lässt die Konferenz von ihrer Assistentin organisieren.",
+    "ex_ar": "هي بتخلي المساعدة بتاعتها تنظم المؤتمر.",
+    "rel": "Organisation (تنظيم), Plan (خطة)",
+    "use": "فعل جميل لما تخلي حد تاني يقوم بعملية التنظيم نيابة عنك."
+   },
+   {
+    "w": "die Verantwortung",
+    "ipa": "/fɛɐ̯ˈantvɔʁtʊŋ/",
+    "ar": "المسؤولية",
+    "pron": "دي فيرانتبورتونج",
+    "pos": "Nomen",
+    "ex": "Er trägt die Verantwortung für dieses Projekt.",
+    "ex_ar": "هو شايل مسؤولية المشروع ده.",
+    "rel": "verantwortlich (مسؤول)",
+    "use": "كلمة أساسية لما تتكلم عن شغلك ومهامك القيادية."
+   },
+   {
+    "w": "unterschreiben",
+    "ipa": "/ˈʊntɐˌʃʁaɪbn̩/",
+    "ar": "يمضي / يوقع (عقد)",
+    "pron": "أونترشرايبين",
+    "pos": "Verb",
+    "ex": "Ich lasse den Vertrag heute unterschreiben.",
+    "ex_ar": "أنا هخلي العقد يتوقع النهارده (أو هوقعه).",
+    "rel": "die Unterschrift (التوقيع), der Vertrag (العقد)",
+    "use": "فعل رئيسي أول ما تقبل وظيفة جديدة وتوقع العقد."
+   },
+   {
+    "w": "stressig",
+    "ipa": "/ˈʃtʁɛsɪç/",
+    "ar": "مجهد / فيه ضغط",
+    "pron": "شتريسيك",
+    "pos": "Adjektiv",
+    "ex": "Diese Woche war wirklich stressig.",
+    "ex_ar": "الأسبوع ده كان بجد متعب ومضغوط.",
+    "rel": "Stress (ضغط عصبي), ruhig (هادئ)",
+    "use": "وصف ممتاز لأيام الشغل الصعبة والمليانة شغل."
+   },
+   {
+    "w": "kدين",
+    "ipa": "/kyːndɪɡn̩/",
+    "ar": "يستقيل / ينهي عقد",
+    "pron": "كينديجين",
+    "pos": "Verb",
+    "ex": "Er hat gestern gekündigt.",
+    "ex_ar": "هو استقال امبارح.",
+    "rel": "die Kündigung (الاستقالة), Job (وظيفة)",
+    "use": "فعل خطير بيعني إن حد ساب الشغل أو فصل موظف."
+   },
+   {
+    "w": "die Arbeitszeit",
+    "ipa": "/ˈaʁbaɪtsˌtsaɪt/",
+    "ar": "وقت العمل",
+    "pron": "دي آربايتسزايت",
+    "pos": "Nomen",
+    "ex": "Unsere Arbeitszeit beginnt um 8 Uhr.",
+    "ex_ar": "وقت الشغل بتاعنا بيتبدأ الساعة 8.",
+    "rel": "Arbeit (عمل), Zeit (وقت)",
+    "use": "بتتكلم بيها عن الساعات اللي بتقضيها في الشغل يومياً."
+   },
+   {
+    "w": "freigeben",
+    "ipa": "/ˈfʁaɪˌɡeːbn̩/",
+    "ar": "يوافق على / يفرج عن (ميزانية أو مستند)",
+    "pron": "فرايجيبين",
+    "pos": "Verb",
+    "ex": "Der Chef hat das Budget freigegeben.",
+    "ex_ar": "المدير وافق على الميزانية وطلعها.",
+    "rel": "frei (حر), Erlaubnis (إذن)",
+    "use": "بتتقال في الشغل لما الإدارة توافق رسمياً على فلوس لمشروع."
+   }
+  ],
+  "grammar": {
+   "title": "Verwendung von „lassen“ mit Infinitiv",
+   "ar": "قاعدة 'lassen' مع المصدر ليها استخدامين رئيسيين في المستوى ده. الأول: لما نطلب من شخص تاني يعملنا خدمة (عوضاً عننا)، زي إصلاح شيء أو إنجاز مهمة، وهنا الفاعل مش هو اللي بيعمل الفعل بنفسه. الثاني: بمعنى السماح أو الترك، زي 'Lass mich arbeiten'. التركيب النحوي بيعتمد على تصريف الفعل 'lassen' في المركز الثاني بالجملة، بينما الفعل الأساسي التاني بيقعد في آخر الجملة بصيغة المصدر (Infinitiv) من غير 'zu'.",
+   "examples": [
+    [
+     "Ich lasse mein Auto reparieren.",
+     "أنا بصلح عربيتي (عند ميكانيكي)."
+    ],
+    [
+     "Sie lässt die Dokumente übersetzen.",
+     "هي بتخلي المستندات تترجم."
+    ],
+    [
+     "Lass mich bitte in Ruhe arbeiten!",
+     "من فضلك سيبني أشتغل بهدوء!"
+    ],
+    [
+     "Wir lassen das Büro renovieren.",
+     "إحنا بنجدد المكتب (بواسطة شركة)."
+    ],
+    [
+     "Er lässt seinen Chef nicht ausreden.",
+     "هو مش بيسيب مديره يخلص كلامه."
+    ],
+    [
+     "Kannst du mich heute etwas früher gehen lassen?",
+     "ممكن تخليني أبدري شوية النهاردة؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich lasse mein Auto repariert.",
+     "Ich lasse mein Auto reparieren.",
+     "بعد lassen بنستخدم الفعل في المصدر (Infinitiv مش Partizip II)."
+    ],
+    [
+     "Er lässt mich das zu machen.",
+     "Er lassen mich das machen.",
+     "مع lassen المصدر بييجي من غير حرف الجر zu."
+    ],
+    [
+     "Lass arbeiten mich!",
+     "Lass mich arbeiten!",
+     "ترتيب الجملة بيخلي المفعول به ييجي بعد lassen على طول وقبل المصدر الأخير."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Guten Morgen, Chef. Kann ich heute etwas früher gehen lassen?",
+    "ar": "صباح الخير يا مدير. ممكن تسمح لي أخرج بدري شوية النهاردة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Guten Morgen. Hast du denn alle Berichte fertig?",
+    "ar": "صباح الخير. هو أنت خلصت كل التقارير؟"
+   },
+   {
+    "spk": "A",
+    "text": "Ja, ich habe sie von meiner Kollegin noch prüfen lassen.",
+    "ar": "أيوه، أنا خليت زميلتي تراجعهم."
+   },
+   {
+    "spk": "B",
+    "text": "Sehr gut. Und was ist mit dem neuen Projekt?",
+    "ar": "حاجة ممتازة. وإيه أخبار المشروع الجديد؟"
+   },
+   {
+    "spk": "A",
+    "text": "Das lasse ich morgen von der Technikabteilung organisieren.",
+    "ar": "ده هخلي قسم التكنولوجيا ينظمه بكره."
+   },
+   {
+    "spk": "B",
+    "text": "Alles klar, das klingt gut. Dann kannst du gehen.",
+    "ar": "تمام، الكلام ده كويس. يبقى تقدر تمشي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist grammatikalisch richtig?",
+    "options": [
+     "Ich lasse mein Fahrrad reparieren.",
+     "Ich lasse mein Fahrrad repariert.",
+     "Ich lasse reparieren mein Fahrrad.",
+     "Ich lasse mein Fahrrad zu reparieren."
+    ],
+    "answer": 0,
+    "why": "بعد lassen بنحط المصدر في الآخر من غير zu."
+   },
+   {
+    "type": "tf",
+    "q": "Bei der Konstruktion „lassen + Infinitiv“ steht das zweite Verb immer am Satzende.",
+    "answer": true,
+    "why": "صح جداً، الفعل التاني بييجي دايماً في نهاية الجملة بصيغة المصدر."
+   },
+   {
+    "type": "fill",
+    "q": "Ich lasse meine Haare beim Friseur ___.",
+    "answers": [
+     "schneiden"
+    ],
+    "why": "بنستخدم الفعل schneiden في المصدر للتعبير عن قص الشعر عند الحلاق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "lassen",
+     "Dokumente",
+     "wir",
+     "übersetzen",
+     "die"
+    ],
+    "answer": "wir lassen die Dokumente übersetzen",
+    "hint": "رتب الجملة بحيث يكون الفعل lassen في المركز الثاني والمصدر في النهاية."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أنا هصلح اللابتوب عند الفني.",
+    "answers": [
+     "Ich lasse den Laptop reparieren."
+    ],
+    "why": "الترجمة الصحيحة لاستخدام lassen لما تخلي حد تاني يعمل الخدمة."
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet „Lass mich arbeiten!“?",
+    "options": [
+     "سيبني أشتغل لو سمحت!",
+     "أنا ممنوع من العمل",
+     "أنت بتشتغل معايا",
+     "أنا بشتغل بنفسي"
+    ],
+    "answer": 0,
+    "why": "التعبير معناه ترك الشخص أو السماح له بالعمل بدون إزعاج."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „lassen“ benutzen wir das Partizip II am Satzende.",
+    "answer": false,
+    "why": "خطأ، بنستخدم الفعل بصيغة المصدر (Infinitiv) مش التصريف التالت."
+   },
+   {
+    "type": "fill",
+    "q": "Der Chef lässt das Projekt nächste Woche ___.",
+    "answers": [
+     "starten"
+    ],
+    "why": "الفعل starten بييجي في المصدر في آخر الجملة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mich",
+     "arbeiten",
+     "bitte",
+     "Lass",
+     "ruhig"
+    ],
+    "answer": "Lass mich bitte ruhig arbeiten",
+    "hint": "ابدأ بالفعل الأمره 'Lass'."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wir lassen das Büro renovieren.",
+    "answers": [
+     "إحنا بنجدد المكتب.",
+     "احنا بنخلي المكتب يتجدد."
+    ],
+    "why": "تعبر عن تجديد المكتب بواسطة شركة متخصصة."
+   },
+   {
+    "type": "mcq",
+    "q": "Welches Wort passt: „Wir müssen neue Büromaterialien ___“?",
+    "options": [
+     "bestellung",
+     "bestellt",
+     "bestell",
+     "bestellen"
+    ],
+    "answer": 3,
+    "why": "بعد müssen بنحتاج فعل في المصدر وهو bestellen."
+   },
+   {
+    "type": "tf",
+    "q": "Man benutzt „lassen + Infinitiv“ oft, wenn man eine Dienstleistung in Anspruch nimmt.",
+    "answer": true,
+    "why": "صح تماماً، دي من الاستخدامات الأساسية للقاعدة (زي تصليح العربية أو قص الشعر)."
+   },
+   {
+    "type": "fill",
+    "q": "Kannst du mich früher gehen ___?",
+    "answers": [
+     "lassen"
+    ],
+    "why": "الجملة فيها طلب إذن بالانصراف المبكر."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Wählen Sie den korrekten Satz:",
+    "options": [
+     "Er lässt reparieren sein Auto.",
+     "Er lassen sein Auto reparieren.",
+     "Er lässt sein Auto repariert.",
+     "Er lässt sein Auto reparieren."
+    ],
+    "answer": 3,
+    "why": "التصريف الصح مع Er هو lässt والمصدر في الآخر reparieren."
+   },
+   {
+    "type": "order",
+    "words": [
+     "übersetzen",
+     "lassen",
+     "Vertrag",
+     "den",
+     "ich"
+    ],
+    "answer": "ich lassen den Vertrag übersetzen",
+    "hint": "رتب الجملة مع مراعاة مكان الفعل الأساسي."
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet „Ich lasse meine Haare schneiden“?",
+    "options": [
+     "أنا بقص شعري عند الحلاق",
+     "أنا بقص شعري لنفسي",
+     "أنا حلقت شعري امبارح",
+     "أنا مش عايز أحلق شعري"
+    ],
+    "answer": 0,
+    "why": "استخدام lassen بيوضح إن شخص تاني (الحلاق) هو اللي قام بالفعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Welche Form ist nach „lassen“ korrekt?",
+    "options": [
+     "Infinitiv ohne zu",
+     "Partizip II",
+     "Infinitiv mit zu",
+     "Präteritum"
+    ],
+    "answer": 0,
+    "why": "قاعدة lassen بتاخد دايماً مصدر من غير zu."
+   }
+  ],
+  "reviewed": {
+   "by": "gemini-first-pass-only",
+   "changes": [
+    "reviewer failed: order: words must be a shuffled permutation of the answer"
+   ],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b1-u10-test",
+  "lang": "de",
+  "level": "B1",
+  "unit": 10,
+  "unit_title": "Arbeit und Geld",
+  "order": 4,
+  "title": "Wiederholungstest Unit 10: Zukunftspläne im Beruf · Preise und Einkaufen: zu und genug · Arbeitsleben: lassen mit Infinitiv",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 10 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 10. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Zukunftspläne im Beruf / Preise und Einkaufen: zu und genug / Arbeitsleben: lassen mit Infinitiv). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "der Einkauf",
+    "ipa": "/ˈaɪ̯nˌkaʊ̯f/",
+    "ar": "التسوق",
+    "pron": "دير أينكاوف",
+    "pos": "Nomen",
+    "ex": "Ich muss den Einkauf erledigen.",
+    "ex_ar": "لازم أخلص التسوق.",
+    "rel": "einkaufen (يتسوق)",
+    "use": "تستخدمها لما تتكلم عن مشاوير السوبر ماركت."
+   },
+   {
+    "w": "der Laden",
+    "ipa": "/ˈlaːdən/",
+    "ar": "المحل",
+    "pron": "دير لادن",
+    "pos": "Nomen",
+    "ex": "Der Laden ist geschlossen.",
+    "ex_ar": "المحل مقفول.",
+    "rel": "das Geschäft (متجر/عمل)",
+    "use": "كلمة عامة لأي محل بيع."
+   },
+   {
+    "w": "die Besprechung",
+    "ipa": "/bəˈʃpʁɛçʊŋ/",
+    "ar": "اجتماع / مناقشة",
+    "pron": "دي بيشبرهونج",
+    "pos": "Nomen",
+    "ex": "Wir haben um zehn Uhr eine wichtige Besprechung.",
+    "ex_ar": "عندنا الساعة عشرة اجتماع مهم.",
+    "rel": "Meeting (ميتينغ), Gespräch (حوار)",
+    "use": "بديل ممتاز لكلمة Meeting الإنجليزية في بيئة العمل الرسمية."
+   },
+   {
+    "w": "die Weiterbildung",
+    "ipa": "/ˈvaɪtɐˌbɪldʊŋ/",
+    "ar": "التدريب المستمر",
+    "pron": "دي فايتربيلدونج",
+    "pos": "Nomen",
+    "ex": "Ich mache eine Weiterbildung.",
+    "ex_ar": "أقوم بتدريب إضافي.",
+    "rel": "lernen (يتعلم)",
+    "use": "بتستخدمها لما تاخد كورس عشان تطور مهاراتك في الشغل."
+   },
+   {
+    "w": "erfolgreich",
+    "ipa": "/ɛɐ̯ˈfɔlɡʁaɪç/",
+    "ar": "ناجح",
+    "pron": "إيرفولجرايخ",
+    "pos": "Adjektiv",
+    "ex": "Er ist ein erfolgreicher Manager.",
+    "ex_ar": "هو مدير ناجح.",
+    "rel": "der Erfolg (النجاح)",
+    "use": "وصف للشخص أو العمل اللي بيحقق نتايج كويسة."
+   },
+   {
+    "w": "bestellen",
+    "ipa": "/bəˈʃtɛlən/",
+    "ar": "يطلب (حاجة لشغل أو أكل)",
+    "pron": "بيشتيلين",
+    "pos": "Verb",
+    "ex": "Wir müssen neue Büromaterialien bestellen.",
+    "ex_ar": "لازم نطلب أدوات مكتبية جديدة.",
+    "rel": "Bestellung (طلب), kaufen (يشترى)",
+    "use": "بتستخدمها لما تطلب بضاعة للمكتب أو أدوات شغل."
+   },
+   {
+    "w": "die Überstunden",
+    "ipa": "/ˈyːbɐˌʃtuːndən/",
+    "ar": "ساعات العمل الإضافية",
+    "pron": "دي أوبرشتوندن",
+    "pos": "Nomen",
+    "ex": "Ich mache viele Überstunden.",
+    "ex_ar": "أعمل ساعات إضافية كثيرة.",
+    "rel": "die Arbeitszeit (وقت العمل)",
+    "use": "بتستخدمها لما تشتغل أكتر من الساعات المتفق عليها."
+   },
+   {
+    "w": "fest",
+    "ipa": "/fɛst/",
+    "ar": "ثابت / دائم",
+    "pron": "فيست",
+    "pos": "Adjektiv",
+    "ex": "Ich habe eine feste Stelle.",
+    "ex_ar": "عندي وظيفة دائمة.",
+    "rel": "unbefristet (غير محدد المدة)",
+    "use": "بتستخدمها لوصف عقد العمل اللي ملوش تاريخ انتهاء."
+   }
+  ],
+  "grammar": {
+   "title": "Futur I: Pläne ausdrücken",
+   "ar": "زمن المستقبل (Futur I) في الألماني بيتكون من الفعل المساعد 'werden' متصرف حسب الفاعل، وبعدين المصدر (Infinitiv) في آخر الجملة. بنستخدمه عشان نتكلم عن خططنا أو قراراتنا المستقبلية. الترتيب: فاعل + werden + مفعول/ظرف + مصدر. لو الجملة فيها سؤال، 'werden' بيجي في الأول. لاحظ إننا في الألماني أحياناً بنستخدم زمن المضارع (Präsens) مع كلمة بتدل على المستقبل، وده شائع جداً في الكلام اليومي، لكن Futur I بيدي معنى التخطيط والنية أكتر.",
+   "examples": [
+    [
+     "Ich werde nächstes Jahr eine neue Stelle suchen.",
+     "سأبحث عن وظيفة جديدة العام القادم."
+    ],
+    [
+     "Wirst du mehr Verantwortung übernehmen?",
+     "هل ستتحمل مسؤولية أكبر؟"
+    ],
+    [
+     "Er wird eine Weiterbildung machen.",
+     "سيقوم بعمل تدريب إضافي."
+    ],
+    [
+     "Wir werden in einer anderen Branche arbeiten.",
+     "سنعمل في قطاع آخر."
+    ],
+    [
+     "Sie wird bald kündigen.",
+     "ستستقيل قريباً."
+    ],
+    [
+     "Werdet ihr euch bewerben?",
+     "هل ستقدمون طلباً؟"
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich werde suchen eine Stelle.",
+     "Ich werde eine Stelle suchen.",
+     "الفعل في المصدر لازم يجي في آخر الجملة مش بعد werden."
+    ],
+    [
+     "Ich werde arbeiten morgen.",
+     "Ich werde morgen arbeiten.",
+     "الظرف الزماني بيجي قبل الفعل في المصدر."
+    ],
+    [
+     "Ich werde eine neue Job.",
+     "Ich werde einen neuen Job.",
+     "كلمة Job مذكر (der Job) وفي حالة المفعول (Akkusativ) لازم نغير الأداة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hallo Sarah, hast du schon Pläne für die Zukunft?",
+    "ar": "أهلاً سارة، هل عندك خطط للمستقبل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich werde nächstes Jahr eine neue Stelle suchen.",
+    "ar": "نعم، سأبحث عن وظيفة جديدة العام القادم."
+   },
+   {
+    "spk": "A",
+    "text": "Warum? Bist du nicht zufrieden?",
+    "ar": "لماذا؟ ألستِ راضية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Doch, aber ich möchte mehr Verantwortung und Gehalt.",
+    "ar": "بلى، لكنني أريد مسؤولية أكبر وراتباً أعلى."
+   },
+   {
+    "spk": "A",
+    "text": "Das verstehe ich. Wirst du dich in dieser Branche bewerben?",
+    "ar": "أتفهم ذلك. هل ستقدمين في نفس القطاع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich bin sehr erfahren und werde mich bei großen Firmen bewerben.",
+    "ar": "نعم، أنا ذات خبرة كبيرة وسأقدم في شركات كبيرة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Einkauf\" auf Arabisch?",
+    "options": [
+     "المسؤولية",
+     "الراتب",
+     "يمضي / يوقع (عقد)",
+     "التسوق"
+    ],
+    "answer": 3,
+    "why": "der Einkauf = التسوق"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Laden\" auf Arabisch?",
+    "options": [
+     "المحل",
+     "ساعة إضافية",
+     "ذو خبرة",
+     "توقعات الراتب"
+    ],
+    "answer": 0,
+    "why": "der Laden = المحل"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Besprechung\" auf Arabisch?",
+    "options": [
+     "اجتماع / مناقشة",
+     "يوافق على / يفرج عن (ميزانية أو مستند)",
+     "رخيص/مناسب",
+     "كفاية"
+    ],
+    "answer": 0,
+    "why": "die Besprechung = اجتماع / مناقشة"
+   },
+   {
+    "type": "fill",
+    "q": "Ich mache eine ___.",
+    "answers": [
+     "Weiterbildung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Weiterbildung (التدريب المستمر)"
+   },
+   {
+    "type": "fill",
+    "q": "Wir müssen neue Büromaterialien ___.",
+    "answers": [
+     "bestellen"
+    ],
+    "why": "الكلمة المناسبة هنا: bestellen (يطلب (حاجة لشغل أو أكل))"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Überstunden",
+     "viele",
+     "mache",
+     "Ich"
+    ],
+    "answer": "Ich mache viele Überstunden",
+    "hint": "ساعات العمل الإضافية"
+   },
+   {
+    "type": "order",
+    "words": [
+     "eine",
+     "habe",
+     "Stelle",
+     "Ich",
+     "feste"
+    ],
+    "answer": "Ich habe eine feste Stelle",
+    "hint": "ثابت / دائم"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لازم أخلص التسوق.",
+    "answers": [
+     "Ich muss den Einkauf erledigen."
+    ],
+    "why": "لازم أخلص التسوق. = Ich muss den Einkauf erledigen."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المحل مقفول.",
+    "answers": [
+     "Der Laden ist geschlossen."
+    ],
+    "why": "المحل مقفول. = Der Laden ist geschlossen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wir haben um zehn Uhr eine wichtige Besprechung.",
+    "answers": [
+     "عندنا الساعة عشرة اجتماع مهم."
+    ],
+    "why": "Wir haben um zehn Uhr eine wichtige Besprechung. = عندنا الساعة عشرة اجتماع مهم."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ich mache eine Weiterbildung.",
+    "answers": [
+     "أقوم بتدريب إضافي."
+    ],
+    "why": "Ich mache eine Weiterbildung. = أقوم بتدريب إضافي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"erfolgreich\"?",
+    "options": [
+     "يدفع",
+     "الوظيفة",
+     "مفاوضات الراتب",
+     "ناجح"
+    ],
+    "answer": 3,
+    "why": "erfolgreich = ناجح"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"bestellen\"?",
+    "options": [
+     "المهلة / الميعاد النهائي",
+     "يوفر/يدخر",
+     "يطلب (حاجة لشغل أو أكل)",
+     "يوافق على / يفرج عن (ميزانية أو مستند)"
+    ],
+    "answer": 2,
+    "why": "bestellen = يطلب (حاجة لشغل أو أكل)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ich",
+     "Überstunden",
+     "mache",
+     "viele"
+    ],
+    "answer": "Ich mache viele Überstunden",
+    "hint": "ساعات العمل الإضافية"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Stelle",
+     "eine",
+     "Ich",
+     "feste",
+     "habe"
+    ],
+    "answer": "Ich habe eine feste Stelle",
+    "hint": "ثابت / دائم"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
