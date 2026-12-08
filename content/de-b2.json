@@ -44571,5 +44571,1870 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 25,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Notfälle und Unfälle",
+  "id": "de-b2-u25-l1",
+  "order": 1,
+  "title": "Katastrophen und Rettung: Passiv mit Berichten",
+  "goal": "تحكي عن حادثة أو كارثة بصيغة المبني للمجهول زي ما بيجي في الأخبار.",
+  "explain_ar": "في تقارير الحوادث بنستخدم المبني للمجهول في الماضي: Zehn Menschen wurden gerettet. وبنحدد الفاعل بـ von + شخص، أو السبب بـ durch + وسيلة. وبنشوف كمان المبني للمجهول مع الأفعال المساعدة.",
+  "vocab": [
+   {
+    "w": "die Katastrophe",
+    "ipa": "/diː katasˈtʁoːfə/",
+    "ar": "الكارثة",
+    "pron": "دي كاتاستروفه",
+    "pos": "Nomen",
+    "ex": "Bei der Katastrophe wurden viele Häuser zerstört.",
+    "ex_ar": "في الكارثة اتدمّر بيوت كتير.",
+    "rel": "die Katastrophen",
+    "use": "الجمع: die Katastrophen."
+   },
+   {
+    "w": "der Notfall",
+    "ipa": "/deːɐ̯ ˈnoːtfal/",
+    "ar": "الحالة الطارئة",
+    "pron": "دير نوتفال",
+    "pos": "Nomen",
+    "ex": "Im Notfall wurde sofort die Feuerwehr gerufen.",
+    "ex_ar": "في الحالة الطارئة اتصلوا بالمطافي فورًا.",
+    "rel": "die Notfälle",
+    "use": "الجمع: die Notfälle."
+   },
+   {
+    "w": "das Unglück",
+    "ipa": "/das ˈʊnɡlʏk/",
+    "ar": "الحادث المشؤوم",
+    "pron": "داس أونجليك",
+    "pos": "Nomen",
+    "ex": "Das Unglück wurde erst spät gemeldet.",
+    "ex_ar": "الحادث المشؤوم اتبلّغ عنه متأخر.",
+    "rel": "die Unglücke",
+    "use": "الجمع: die Unglücke."
+   },
+   {
+    "w": "der Unfall",
+    "ipa": "/deːɐ̯ ˈʊnfal/",
+    "ar": "الحادث",
+    "pron": "دير أونفال",
+    "pos": "Nomen",
+    "ex": "Der Unfall wurde von Zeugen gefilmt.",
+    "ex_ar": "الحادث ات filmed من الشهود.",
+    "rel": "die Unfälle",
+    "use": "الجمع: die Unfälle."
+   },
+   {
+    "w": "die Rettung",
+    "ipa": "/diː ˈʁɛtʊŋ/",
+    "ar": "الإنقاذ",
+    "pron": "دي ريتونج",
+    "pos": "Nomen",
+    "ex": "Die Rettung der Familie dauerte drei Stunden.",
+    "ex_ar": "إنقاذ الأسرة خد ثلاث ساعات.",
+    "rel": "retten",
+    "use": "فعل: retten."
+   },
+   {
+    "w": "die Feuerwehr",
+    "ipa": "/diː ˈfɔɪ̯ɐveːɐ̯/",
+    "ar": "المطافي",
+    "pron": "دي فويرڤير",
+    "pos": "Nomen",
+    "ex": "Die Feuerwehr wurde um Mitternacht alarmiert.",
+    "ex_ar": "اتصلوا بالمطافي عند نص الليل.",
+    "rel": "—",
+    "use": "مؤنث، من غير جمع شائع."
+   },
+   {
+    "w": "der Notruf",
+    "ipa": "/deːɐ̯ ˈnoːtʁuːf/",
+    "ar": "مكالمة الطوارئ",
+    "pron": "دير نوتروف",
+    "pos": "Nomen",
+    "ex": "Ein Notruf wurde um 3 Uhr abgesetzt.",
+    "ex_ar": "اتعملت مكالمة طوارئ الساعة 3.",
+    "rel": "die Notrufe",
+    "use": "الجمع: die Notrufe."
+   },
+   {
+    "w": "der Rettungswagen",
+    "ipa": "/deːɐ̯ ˈʁɛtʊŋsvaːɡn̩/",
+    "ar": "عربية الإسعاف",
+    "pron": "دير ريتونجسڤاجن",
+    "pos": "Nomen",
+    "ex": "Der Rettungswagen wurde sofort geschickt.",
+    "ex_ar": "عربية الإسعاف اتبعتت على طول.",
+    "rel": "die Rettungswagen",
+    "use": "الجمع: die Rettungswagen."
+   },
+   {
+    "w": "die Polizei",
+    "ipa": "/diː poliˈt͡saɪ̯/",
+    "ar": "الشرطة",
+    "pron": "دي بوليتساي",
+    "pos": "Nomen",
+    "ex": "Die Straße wurde von der Polizei gesperrt.",
+    "ex_ar": "الشارع اتقفل من الشرطة.",
+    "rel": "—",
+    "use": "مؤنث، من غير جمع."
+   },
+   {
+    "w": "die Überschwemmung",
+    "ipa": "/diː yːbɐˈʃvɛmʊŋ/",
+    "ar": "الفيضان",
+    "pron": "دي إيبرشڤيمونج",
+    "pos": "Nomen",
+    "ex": "Durch die Überschwemmung wurden Straßen zerstört.",
+    "ex_ar": "بسبب الفيضان شوارع اتدمّرت.",
+    "rel": "überschwemmen",
+    "use": "فعل: überschwemmen."
+   },
+   {
+    "w": "das Erdbeben",
+    "ipa": "/das ˈeːɐ̯tbeːbn̩/",
+    "ar": "الزلزال",
+    "pron": "داس إيردبيبن",
+    "pos": "Nomen",
+    "ex": "Das Erdbeben wurde in der Nacht gemessen.",
+    "ex_ar": "الزلزال اتقاس بالليل.",
+    "rel": "—",
+    "use": "الجمع: die Erdbeben."
+   },
+   {
+    "w": "der Sturm",
+    "ipa": "/deːɐ̯ ʃtʊʁm/",
+    "ar": "العاصفة",
+    "pron": "دير شتورm",
+    "pos": "Nomen",
+    "ex": "Durch den Sturm wurden Bäume umgeworfen.",
+    "ex_ar": "بسبب العاصفة شجر اتقلب.",
+    "rel": "stürmisch",
+    "use": "صفة: stürmisch."
+   },
+   {
+    "w": "der Brand",
+    "ipa": "/deːɐ̯ bʁant/",
+    "ar": "الحريق",
+    "pron": "دير براند",
+    "pos": "Nomen",
+    "ex": "Der Brand wurde schnell gelöscht.",
+    "ex_ar": "الحريق اتطفي بسرعة.",
+    "rel": "brennen",
+    "use": "فعل: brennen."
+   },
+   {
+    "w": "die Evakuierung",
+    "ipa": "/diː evakuˈiːʁʊŋ/",
+    "ar": "الإخلاء",
+    "pron": "دي إيڤاكوييرونج",
+    "pos": "Nomen",
+    "ex": "Die Evakuierung musste angeordnet werden.",
+    "ex_ar": "الإخلاء كان لازم يتأمر بيه.",
+    "rel": "evakuieren",
+    "use": "فعل: evakuieren."
+   },
+   {
+    "w": "der Schaden",
+    "ipa": "/deːɐ̯ ˈʃaːdn̩/",
+    "ar": "الضرر",
+    "pron": "دير شادن",
+    "pos": "Nomen",
+    "ex": "Der Schaden wurde auf Millionen geschätzt.",
+    "ex_ar": "الضرر اتقدّر بالملايين.",
+    "rel": "die Schäden",
+    "use": "الجمع: die Schäden."
+   },
+   {
+    "w": "die Warnung",
+    "ipa": "/diː ˈvaʁnʊŋ/",
+    "ar": "التحذير",
+    "pron": "دي ڤارنونج",
+    "pos": "Nomen",
+    "ex": "Eine Warnung wurde rechtzeitig gesendet.",
+    "ex_ar": "تحذير اتبعت في الوقت المناسب.",
+    "rel": "warnen",
+    "use": "فعل: warnen."
+   },
+   {
+    "w": "der Hubschrauber",
+    "ipa": "/deːɐ̯ ˈhuːpʃʁaʊ̯bɐ/",
+    "ar": "الهليكوبتر",
+    "pron": "دير هوبشراوبير",
+    "pos": "Nomen",
+    "ex": "Die Verletzten wurden mit dem Hubschrauber gebracht.",
+    "ex_ar": "المصابين اتجابوا بالهليكوبتر.",
+    "rel": "die Hubschrauber",
+    "use": "الجمع: die Hubschrauber."
+   },
+   {
+    "w": "der Sanitäter",
+    "ipa": "/deːɐ̯ zaniˈtɛːtɐ/",
+    "ar": "المسعف",
+    "pron": "دير زانيتيتر",
+    "pos": "Nomen",
+    "ex": "Die Sanitäter wurden von einem Passanten gerufen.",
+    "ex_ar": "المسعفين اتنادوا من واحد مار.",
+    "rel": "die Sanitäter",
+    "use": "الجمع: die Sanitäter."
+   },
+   {
+    "w": "das Opfer",
+    "ipa": "/das ˈɔpfɐ/",
+    "ar": "الضحية",
+    "pron": "داس أوففر",
+    "pos": "Nomen",
+    "ex": "Die Opfer wurden in ein Krankenhaus gebracht.",
+    "ex_ar": "الضحايا اتودّوا مستشفى.",
+    "rel": "die Opfer",
+    "use": "الجمع: die Opfer."
+   },
+   {
+    "w": "die Ursache",
+    "ipa": "/diː ˈuːʁzaxə/",
+    "ar": "السبب",
+    "pron": "دي أورزاخه",
+    "pos": "Nomen",
+    "ex": "Die Ursache wurde noch nicht geklärt.",
+    "ex_ar": "السبب لسه ما اتوضحش.",
+    "rel": "die Ursachen",
+    "use": "الجمع: die Ursachen."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in Berichten",
+   "ar": "(1) المبني للمجهول في الماضي: wurde + Partizip II: Zehn Menschen wurden gerettet. (2) مع الأفعال المساعدة: Die Evakuierung musste angeordnet werden (musste + Partizip + werden). (3) الفاعل الحقيقي: von + شخص، durch + سبب/وسيلة: von der Feuerwehr / durch den Sturm. (4) بدون فاعل خالص: Es wurde gemeldet, dass … (5) الماضي التام: Die Straße ist gesperrt worden. (6) في التقارير بنقدّم الظرف: In der Nacht wurden zwei Personen verletzt. (7) المبني للمجهول مع الأفعال المساعدة في الماضي: Das Haus hätte evakuiert werden müssen.",
+   "examples": [
+    [
+     "Zehn Menschen wurden aus dem Haus gerettet.",
+     "عشرة أشخاص اتنقذوا من البيت."
+    ],
+    [
+     "Die Straße wurde von der Polizei gesperrt.",
+     "الشارع اتقفل من الشرطة."
+    ],
+    [
+     "Durch den Sturm wurden viele Bäume umgeworfen.",
+     "بسبب العاصفة شجر كتير اتقلب."
+    ],
+    [
+     "Die Ursache wurde noch nicht geklärt.",
+     "السبب لسه ما اتوضحش."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was ist heute Nacht passiert?",
+    "ar": "حصل إيه الليلة اللي فاتت؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ein Brand wurde in einem Wohnhaus gemeldet.",
+    "ar": "اتبلّغ عن حريق في عمارة سكنية."
+   },
+   {
+    "spk": "A",
+    "text": "Wurden alle Bewohner gerettet?",
+    "ar": "كل السكان اتنقذوا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sie wurden von der Feuerwehr rausgeholt.",
+    "ar": "أيوه، المطافي طلّعتهم."
+   },
+   {
+    "spk": "A",
+    "text": "Und wie hoch ist der Schaden?",
+    "ar": "والضرر قد إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Schaden wird noch geschätzt.",
+    "ar": "الضرر لسه بيتقدّر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Zehn Menschen ___ aus dem Haus gerettet.",
+    "options": [
+     "wurden",
+     "werden",
+     "wurde",
+     "warden"
+    ],
+    "answer": 0,
+    "why": "جمع في الماضي ← wurden + Partizip."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Straße wurde ___ der Polizei gesperrt.",
+    "options": [
+     "von",
+     "durch",
+     "bei",
+     "mit"
+    ],
+    "answer": 0,
+    "why": "von + شخص/جهة."
+   },
+   {
+    "type": "mcq",
+    "q": "Durch den Sturm ___ viele Bäume umgeworfen.",
+    "options": [
+     "wurden",
+     "wurde",
+     "werden",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "جمع ← wurden."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Evakuierung ___ angeordnet werden.",
+    "options": [
+     "musste",
+     "mussten",
+     "muss",
+     "musste worden"
+    ],
+    "answer": 0,
+    "why": "Modalverb في الماضي + Partizip + werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Brand wurde schnell ___.",
+    "options": [
+     "gelöscht",
+     "löschen",
+     "löschte",
+     "löschend"
+    ],
+    "answer": 0,
+    "why": "Partizip II في المبني للمجهول."
+   },
+   {
+    "type": "mcq",
+    "q": "Es ___ gemeldet, dass niemand verletzt wurde.",
+    "options": [
+     "wurde",
+     "wurden",
+     "wird sein",
+     "werden"
+    ],
+    "answer": 0,
+    "why": "Es wurde gemeldet."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Ursache ___ noch nicht geklärt.",
+    "options": [
+     "wurde",
+     "wurden",
+     "werden",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "مفرد ← wurde."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Straße ist nach dem Unfall gesperrt ___.",
+    "options": [
+     "worden",
+     "geworden",
+     "werden",
+     "wurde"
+    ],
+    "answer": 0,
+    "why": "الماضي التام في المبني للمجهول: worden."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Verletzten wurden mit dem Hubschrauber in die Klinik ___.",
+    "options": [
+     "gebracht",
+     "bringen",
+     "brachten",
+     "bringend"
+    ],
+    "answer": 0,
+    "why": "Partizip II: gebracht."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Schaden ___ auf zwei Millionen geschätzt.",
+    "options": [
+     "wurde",
+     "wurden",
+     "worden",
+     "werden"
+    ],
+    "answer": 0,
+    "why": "مفرد ← wurde."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Haus hätte evakuiert werden ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "muss",
+     "musste"
+    ],
+    "answer": 0,
+    "why": "المبني للمجهول مع Modalverb في الماضي ← müssen."
+   },
+   {
+    "type": "mcq",
+    "q": "Viele Familien wurden ___ dem Hochwasser überrascht.",
+    "options": [
+     "von",
+     "durch",
+     "bei",
+     "aus"
+    ],
+    "answer": 0,
+    "why": "السبب/الوسيلة ← durch."
+   },
+   {
+    "type": "mcq",
+    "q": "Eine Warnung ___ rechtzeitig gesendet.",
+    "options": [
+     "wurde",
+     "wurden",
+     "worden",
+     "wird worden"
+    ],
+    "answer": 0,
+    "why": "مفرد ← wurde."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Feuerwehr = ?",
+    "options": [
+     "المطافي",
+     "الشرطة",
+     "الإسعاف",
+     "المسعف"
+    ],
+    "answer": 0,
+    "why": "die Feuerwehr = المطافي."
+   },
+   {
+    "type": "mcq",
+    "q": "die Überschwemmung = ?",
+    "options": [
+     "الفيضان",
+     "الزلزال",
+     "الحريق",
+     "العاصفة"
+    ],
+    "answer": 0,
+    "why": "die Überschwemmung = الفيضان."
+   },
+   {
+    "type": "mcq",
+    "q": "der Schaden = ?",
+    "options": [
+     "الضرر",
+     "السبب",
+     "التحذير",
+     "الضحية"
+    ],
+    "answer": 0,
+    "why": "der Schaden = الضرر."
+   },
+   {
+    "type": "mcq",
+    "q": "die Evakuierung = ?",
+    "options": [
+     "الإخلاء",
+     "الإنقاذ",
+     "التحذير",
+     "الحريق"
+    ],
+    "answer": 0,
+    "why": "die Evakuierung = الإخلاء."
+   },
+   {
+    "type": "mcq",
+    "q": "die Ursache = ?",
+    "options": [
+     "السبب",
+     "الضرر",
+     "الضحية",
+     "الحادث"
+    ],
+    "answer": 0,
+    "why": "die Ursache = السبب."
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 25,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Notfälle und Unfälle",
+  "id": "de-b2-u25-l2",
+  "order": 2,
+  "title": "Verkehrsunfälle und erste Hilfe: Modalverben im Perfekt",
+  "goal": "تحكي عن حادثة في الماضي مع أفعال مساعدة في صيغة Perfekt (hat … müssen / hat … können).",
+  "explain_ar": "لما يكون الفعل المساعد نفسه في الماضي بنقول: Er hat bremsen müssen. المفعول بياخد شكل Infinitiv في الآخر، مش Partizip. الدرس ده بيشرح الترتيب ده في الحوادث والإسعافات الأولية.",
+  "vocab": [
+   {
+    "w": "der Verkehrsunfall",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈkeːɐ̯sʔʊnfal/",
+    "ar": "حادث مروري",
+    "pron": "دير فيركيرسأونفال",
+    "pos": "Nomen",
+    "ex": "Er hat sofort bremsen müssen.",
+    "ex_ar": "كان لازم يفرمل على طول.",
+    "rel": "die Verkehrsunfälle",
+    "use": "الجمع: die Verkehrsunfälle."
+   },
+   {
+    "w": "die Kreuzung",
+    "ipa": "/diː ˈkʁɔɪ̯t͡sʊŋ/",
+    "ar": "التقاطع",
+    "pron": "دي كرويتسونج",
+    "pos": "Nomen",
+    "ex": "An der Kreuzung hat er warten müssen.",
+    "ex_ar": "عند التقاطع كان لازم يستنى.",
+    "rel": "die Kreuzungen",
+    "use": "الجمع: die Kreuzungen."
+   },
+   {
+    "w": "die Ampel",
+    "ipa": "/diː ˈampl̩/",
+    "ar": "إشارة المرور",
+    "pron": "دي أمبل",
+    "pos": "Nomen",
+    "ex": "Die Ampel hat auf Rot gestanden.",
+    "ex_ar": "الإشارة كانت حمرا.",
+    "rel": "die Ampeln",
+    "use": "الجمع: die Ampeln."
+   },
+   {
+    "w": "die Bremse",
+    "ipa": "/diː ˈbʁɛmzə/",
+    "ar": "الفرامل",
+    "pron": "دي بريمزه",
+    "pos": "Nomen",
+    "ex": "Die Bremse hat nicht mehr funktioniert.",
+    "ex_ar": "الفرامل مكانتش شغالة.",
+    "rel": "bremsen",
+    "use": "فعل: bremsen."
+   },
+   {
+    "w": "der Reifen",
+    "ipa": "/deːɐ̯ ˈʁaɪ̯fn̩/",
+    "ar": "الكاوتش",
+    "pron": "دير رايفن",
+    "pos": "Nomen",
+    "ex": "Der Reifen ist während der Fahrt geplatzt.",
+    "ex_ar": "الكاوتش فرقع وهو سايق.",
+    "rel": "die Reifen",
+    "use": "الجمع: die Reifen."
+   },
+   {
+    "w": "der Fahrer",
+    "ipa": "/deːɐ̯ ˈfaːʁɐ/",
+    "ar": "السواق",
+    "pron": "دير فارر",
+    "pos": "Nomen",
+    "ex": "Der Fahrer hat den Unfall nicht sehen können.",
+    "ex_ar": "السواق مكانش يقدر يشوف الحادث.",
+    "rel": "fahren",
+    "use": "فعل: fahren."
+   },
+   {
+    "w": "der Fußgänger",
+    "ipa": "/deːɐ̯ ˈfuːsɡɛŋɐ/",
+    "ar": "الماشي",
+    "pron": "دير فوسجينجر",
+    "pos": "Nomen",
+    "ex": "Der Fußgänger hat ausweichen müssen.",
+    "ex_ar": "الماشي كان لازم يتجنّب.",
+    "rel": "die Fußgänger",
+    "use": "الجمع: die Fußgänger."
+   },
+   {
+    "w": "der Helm",
+    "ipa": "/deːɐ̯ hɛlm/",
+    "ar": "الخوذة",
+    "pron": "دير هيلم",
+    "pos": "Nomen",
+    "ex": "Ohne Helm hätte er nicht fahren dürfen.",
+    "ex_ar": "من غير خوذة مكانش يجوز يسوق.",
+    "rel": "die Helme",
+    "use": "الجمع: die Helme."
+   },
+   {
+    "w": "die Geschwindigkeit",
+    "ipa": "/diː ɡəˈʃvɪndɪçkaɪ̯t/",
+    "ar": "السرعة",
+    "pron": "دي جشڤينديشكايت",
+    "pos": "Nomen",
+    "ex": "Er hat die Geschwindigkeit nicht anpassen können.",
+    "ex_ar": "مكانش يقدر يظبط السرعة.",
+    "rel": "schnell",
+    "use": "صفة: schnell."
+   },
+   {
+    "w": "die Verletzung",
+    "ipa": "/diː fɛɐ̯ˈlɛt͡sʊŋ/",
+    "ar": "الإصابة",
+    "pron": "دي فيرليتسونج",
+    "pos": "Nomen",
+    "ex": "Die Verletzung hat genäht werden müssen.",
+    "ex_ar": "الإصابة كان لازم تتخيط.",
+    "rel": "verletzen",
+    "use": "فعل: verletzen."
+   },
+   {
+    "w": "die Wunde",
+    "ipa": "/diː ˈvʊndə/",
+    "ar": "الجرح",
+    "pron": "دي ڤونده",
+    "pos": "Nomen",
+    "ex": "Die Wunde hat stark geblutet.",
+    "ex_ar": "الجرح كان بينزف جامد.",
+    "rel": "die Wunden",
+    "use": "الجمع: die Wunden."
+   },
+   {
+    "w": "das Blut",
+    "ipa": "/das bluːt/",
+    "ar": "الدم",
+    "pron": "داس بلوت",
+    "pos": "Nomen",
+    "ex": "Er hat das Blut nicht sehen können.",
+    "ex_ar": "مكانش يقدر يشوف الدم.",
+    "rel": "bluten",
+    "use": "فعل: bluten."
+   },
+   {
+    "w": "der Verband",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈbant/",
+    "ar": "الضمادة",
+    "pron": "دير فيرباند",
+    "pos": "Nomen",
+    "ex": "Wir haben einen Verband anlegen müssen.",
+    "ex_ar": "كان لازم نعمل ضمادة.",
+    "rel": "verbinden",
+    "use": "فعل: verbinden."
+   },
+   {
+    "w": "der Krankenwagen",
+    "ipa": "/deːɐ̯ ˈkʁaŋkn̩vaːɡn̩/",
+    "ar": "عربية الإسعاف",
+    "pron": "دير كرانكنڤاجن",
+    "pos": "Nomen",
+    "ex": "Der Krankenwagen hat zehn Minuten gebraucht.",
+    "ex_ar": "عربية الإسعاف خدت عشر دقايق.",
+    "rel": "die Krankenwagen",
+    "use": "الجمع: die Krankenwagen."
+   },
+   {
+    "w": "die Notaufnahme",
+    "ipa": "/diː ˈnoːtʔaʊ̯fnaːmə/",
+    "ar": "الطوارئ",
+    "pron": "دي نوتأوفناهمه",
+    "pos": "Nomen",
+    "ex": "Er hat in die Notaufnahme gebracht werden müssen.",
+    "ex_ar": "كان لازم يتودّى الطوارئ.",
+    "rel": "die Notaufnahmen",
+    "use": "الجمع: die Notaufnahmen."
+   },
+   {
+    "w": "der Zeuge",
+    "ipa": "/deːɐ̯ ˈt͡sɔɪ̯ɡə/",
+    "ar": "الشاهد",
+    "pron": "دير تسويجه",
+    "pos": "Nomen",
+    "ex": "Der Zeuge hat alles gesehen haben wollen.",
+    "ex_ar": "الشاهد قال إنه شاف كل حاجة.",
+    "rel": "die Zeugen",
+    "use": "الجمع: die Zeugen."
+   },
+   {
+    "w": "die Versicherung",
+    "ipa": "/diː fɛɐ̯ˈzɪçəʁʊŋ/",
+    "ar": "التأمين",
+    "pron": "دي فيرزيشرونج",
+    "pos": "Nomen",
+    "ex": "Die Versicherung hat zahlen müssen.",
+    "ex_ar": "التأمين كان لازم يدفع.",
+    "rel": "versichern",
+    "use": "فعل: versichern."
+   },
+   {
+    "w": "die Schuld",
+    "ipa": "/diː ʃʊlt/",
+    "ar": "الذنب/المسؤولية",
+    "pron": "دي شولت",
+    "pos": "Nomen",
+    "ex": "Die Polizei hat die Schuld nicht klären können.",
+    "ex_ar": "الشرطة مكانتش تقدر تحدد المسؤولية.",
+    "rel": "schuldig",
+    "use": "صفة: schuldig."
+   },
+   {
+    "w": "der Stau",
+    "ipa": "/deːɐ̯ ʃtaʊ̯/",
+    "ar": "الزحمة",
+    "pron": "دير شتاو",
+    "pos": "Nomen",
+    "ex": "Wegen des Unfalls hat es einen Stau gegeben.",
+    "ex_ar": "بسبب الحادث حصلت زحمة.",
+    "rel": "die Staus",
+    "use": "الجمع: die Staus."
+   },
+   {
+    "w": "die erste Hilfe",
+    "ipa": "/diː ˈeːɐ̯stə ˈhɪlfə/",
+    "ar": "الإسعافات الأولية",
+    "pron": "دي إيرسته هيلفه",
+    "pos": "Nomen",
+    "ex": "Er hat erste Hilfe leisten können.",
+    "ex_ar": "قدر يقدم إسعافات أولية.",
+    "rel": "helfen",
+    "use": "فعل: helfen."
+   }
+  ],
+  "grammar": {
+   "title": "Modalverben im Perfekt",
+   "ar": "(1) الفعل المساعد في الماضي بياخد شكل Infinitiv مش Partizip: Er hat bremsen müssen (مش gemusst). (2) الترتيب: haben + … + Infinitiv + Modalverb في الآخر. (3) مع فعل تاني في الماضي التام: Er hat den Wagen nicht halten können. (4) الأفعال: müssen، können، dürfen، wollen، sollen، mögen كلها بنفس الطريقة. (5) لو الفعل المساعد لوحده: Ich habe das nicht gewollt (هنا Partizip عادي). (6) في الجمل الثانوية: …, weil er hat bremsen müssen → …, weil er bremsen müssen hat (أو بالأسلوب الأشهر: weil er hat bremsen müssen في الكلام). (7) عدم التحقق: Er hätte bremsen können = كان يقدر يفرمل (لكن مفرملش).",
+   "examples": [
+    [
+     "Er hat sofort bremsen müssen.",
+     "كان لازم يفرمل على طول."
+    ],
+    [
+     "Der Fahrer hat den Unfall nicht sehen können.",
+     "السواق مكانش قادر يشوف الحادث."
+    ],
+    [
+     "Wir haben einen Verband anlegen müssen.",
+     "كان لازم نعمل ضمادة."
+    ],
+    [
+     "Er hätte bremsen können.",
+     "كان يقدر يفرمل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was ist an der Kreuzung passiert?",
+    "ar": "حصل إيه عند التقاطع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Fahrer hat nicht mehr bremsen können.",
+    "ar": "السواق مكانش قادر يفرمل تاني."
+   },
+   {
+    "spk": "A",
+    "text": "Hat jemand erste Hilfe geleistet?",
+    "ar": "حد قدّم إسعافات أولية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ein Zeuge hat einen Verband anlegen müssen.",
+    "ar": "شاهد كان لازم يعمل ضمادة."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Verletzte?",
+    "ar": "والمصاب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er hat in die Notaufnahme gebracht werden müssen.",
+    "ar": "كان لازم يتودّى الطوارئ."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Er ___ sofort bremsen müssen.",
+    "options": [
+     "hat",
+     "ist",
+     "habe",
+     "hatte"
+    ],
+    "answer": 0,
+    "why": "haben + Infinitiv + müssen."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Fahrer hat den Unfall nicht sehen ___.",
+    "options": [
+     "können",
+     "gekonnt",
+     "kann",
+     "konnte"
+    ],
+    "answer": 0,
+    "why": "Modalverb في الآخر بشكل Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben einen Verband anlegen ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "musste",
+     "muss"
+    ],
+    "answer": 0,
+    "why": "Infinitiv في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie hat nicht kommen ___.",
+    "options": [
+     "dürfen",
+     "gedurft",
+     "darf",
+     "durfte"
+    ],
+    "answer": 0,
+    "why": "dürfen بشكل Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe das nicht ___.",
+    "options": [
+     "gewollt",
+     "wollen",
+     "will",
+     "wollte"
+    ],
+    "answer": 0,
+    "why": "لما Modalverb لوحده ← Partizip gewollt."
+   },
+   {
+    "type": "mcq",
+    "q": "Er ___ bremsen können, aber er war zu schnell.",
+    "options": [
+     "hätte",
+     "hat",
+     "hatte",
+     "wäre"
+    ],
+    "answer": 0,
+    "why": "عدم التحقق ← hätte … können."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Polizei hat die Schuld nicht klären ___.",
+    "options": [
+     "können",
+     "gekonnt",
+     "kann",
+     "konnte"
+    ],
+    "answer": 0,
+    "why": "Infinitiv في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Zeuge hat alles gesehen haben ___.",
+    "options": [
+     "wollen",
+     "gewollt",
+     "will",
+     "wollte"
+    ],
+    "answer": 0,
+    "why": "Infinitiv wollen في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Wegen des Unfalls hat es einen Stau ___.",
+    "options": [
+     "gegeben",
+     "geben",
+     "gibt",
+     "gab"
+    ],
+    "answer": 0,
+    "why": "es hat … gegeben."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Versicherung hat zahlen ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "musste",
+     "muss"
+    ],
+    "answer": 0,
+    "why": "Infinitiv müssen."
+   },
+   {
+    "type": "mcq",
+    "q": "Er hat erste Hilfe leisten ___.",
+    "options": [
+     "können",
+     "gekonnt",
+     "kann",
+     "konnte"
+    ],
+    "answer": 0,
+    "why": "Infinitiv können."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe den Krankenwagen rufen ___.",
+    "options": [
+     "müssen",
+     "gemusst",
+     "musste",
+     "muss"
+    ],
+    "answer": 0,
+    "why": "Infinitiv müssen."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie hat den Helm tragen ___.",
+    "options": [
+     "sollen",
+     "gesollt",
+     "soll",
+     "sollte"
+    ],
+    "answer": 0,
+    "why": "Infinitiv sollen."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Bremse = ?",
+    "options": [
+     "الفرامل",
+     "الكاوتش",
+     "الإشارة",
+     "السرعة"
+    ],
+    "answer": 0,
+    "why": "die Bremse = الفرامل."
+   },
+   {
+    "type": "mcq",
+    "q": "die Wunde = ?",
+    "options": [
+     "الجرح",
+     "الدم",
+     "الضمادة",
+     "الإصابة"
+    ],
+    "answer": 0,
+    "why": "die Wunde = الجرح."
+   },
+   {
+    "type": "mcq",
+    "q": "der Zeuge = ?",
+    "options": [
+     "الشاهد",
+     "السواق",
+     "الماشي",
+     "المسعف"
+    ],
+    "answer": 0,
+    "why": "der Zeuge = الشاهد."
+   },
+   {
+    "type": "mcq",
+    "q": "die Notaufnahme = ?",
+    "options": [
+     "الطوارئ",
+     "الإسعاف",
+     "المستشفى",
+     "التأمين"
+    ],
+    "answer": 0,
+    "why": "die Notaufnahme = الطوارئ."
+   },
+   {
+    "type": "mcq",
+    "q": "der Stau = ?",
+    "options": [
+     "الزحمة",
+     "الحادث",
+     "التقاطع",
+     "الخوذة"
+    ],
+    "answer": 0,
+    "why": "der Stau = الزحمة."
+   }
+  ]
+ },
+ {
+  "id": "de-b2-u25-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 25,
+  "unit_title": "Notfälle und Unfälle",
+  "order": 3,
+  "rev": 2026120812,
+  "reviewed": true,
+  "title": "Kriminalität und Justiz: Inversion",
+  "goal": "ترتب الجملة صح لما تبدأ بظرف أو نفي، وتعكس ترتيب الفاعل والفعل زي الألمان.",
+  "explain_ar": "في الألماني الفعل لازم يبقى تاني عنصر في الجملة الرئيسية. لو بدأت بظرف (Am Montag، Selten، Kaum) الفاعل بييجي بعد الفعل. ده اسمه Inversion، وهو أساسي في أسلوب التقارير والقصص.",
+  "vocab": [
+   {
+    "w": "das Verbrechen",
+    "ipa": "/das fɛɐ̯ˈbʁɛçn̩/",
+    "ar": "الجريمة",
+    "pron": "داس فيربريشن",
+    "pos": "Nomen",
+    "ex": "Selten wurde ein Verbrechen so schnell aufgeklärt.",
+    "ex_ar": "نادرًا ما اتكشفت جريمة بالسرعة دي.",
+    "rel": "die Verbrechen",
+    "use": "الجمع: die Verbrechen."
+   },
+   {
+    "w": "der Dieb",
+    "ipa": "/deːɐ̯ diːp/",
+    "ar": "الحرامي",
+    "pron": "دير ديب",
+    "pos": "Nomen",
+    "ex": "Am nächsten Tag wurde der Dieb gefasst.",
+    "ex_ar": "اليوم اللي بعده الحرامي اتقبض عليه.",
+    "rel": "die Diebe",
+    "use": "الجمع: die Diebe."
+   },
+   {
+    "w": "der Diebstahl",
+    "ipa": "/deːɐ̯ ˈdiːpʃtaːl/",
+    "ar": "السرقة",
+    "pron": "دير ديبتسال",
+    "pos": "Nomen",
+    "ex": "Gestern wurde ein Diebstahl gemeldet.",
+    "ex_ar": "امبارح اتبلّغ عن سرقة.",
+    "rel": "die Diebstähle",
+    "use": "الجمع: die Diebstähle."
+   },
+   {
+    "w": "der Einbruch",
+    "ipa": "/deːɐ̯ ˈaɪ̯nbʁʊx/",
+    "ar": "السطو على مكان",
+    "pron": "دير آينبروخ",
+    "pos": "Nomen",
+    "ex": "In der Nacht kam es zu einem Einbruch.",
+    "ex_ar": "بالليل حصل سطو.",
+    "rel": "einbrechen",
+    "use": "فعل: einbrechen."
+   },
+   {
+    "w": "die Tat",
+    "ipa": "/diː taːt/",
+    "ar": "الفعل الإجرامي",
+    "pron": "دي تات",
+    "pos": "Nomen",
+    "ex": "Kaum war die Tat bekannt, meldeten sich Zeugen.",
+    "ex_ar": "أول ما الجريمة اتعرفت، شهود بلّغوا.",
+    "rel": "die Taten",
+    "use": "الجمع: die Taten."
+   },
+   {
+    "w": "der Täter",
+    "ipa": "/deːɐ̯ ˈtɛːtɐ/",
+    "ar": "الجاني",
+    "pron": "دير تيتر",
+    "pos": "Nomen",
+    "ex": "Bisher konnte der Täter nicht gefunden werden.",
+    "ex_ar": "حتى الآن الجاني ما اتعرفش.",
+    "rel": "die Täter",
+    "use": "الجمع: die Täter."
+   },
+   {
+    "w": "das Gericht",
+    "ipa": "/das ɡəˈʁɪçt/",
+    "ar": "المحكمة",
+    "pron": "داس جريشت",
+    "pos": "Nomen",
+    "ex": "Vor Gericht schwieg der Angeklagte.",
+    "ex_ar": "في المحكمة المتهم سكت.",
+    "rel": "die Gerichte",
+    "use": "الجمع: die Gerichte."
+   },
+   {
+    "w": "der Richter",
+    "ipa": "/deːɐ̯ ˈʁɪçtɐ/",
+    "ar": "القاضي",
+    "pron": "دير ريشتير",
+    "pos": "Nomen",
+    "ex": "Zum Schluss sprach der Richter das Urteil.",
+    "ex_ar": "في الآخر القاضي نطق بالحكم.",
+    "rel": "die Richter",
+    "use": "الجمع: die Richter."
+   },
+   {
+    "w": "die Strafe",
+    "ipa": "/diː ˈʃtʁaːfə/",
+    "ar": "العقوبة",
+    "pron": "دي شترافه",
+    "pos": "Nomen",
+    "ex": "Selten war die Strafe so mild.",
+    "ex_ar": "نادرًا ما كانت العقوبة باللطف ده.",
+    "rel": "bestrafen",
+    "use": "فعل: bestrafen."
+   },
+   {
+    "w": "das Urteil",
+    "ipa": "/das ˈʊʁtaɪ̯l/",
+    "ar": "الحكم",
+    "pron": "داس أورتايل",
+    "pos": "Nomen",
+    "ex": "Gestern wurde das Urteil verkündet.",
+    "ex_ar": "امبارح اتعلن الحكم.",
+    "rel": "die Urteile",
+    "use": "الجمع: die Urteile."
+   },
+   {
+    "w": "die Anzeige",
+    "ipa": "/diː ˈant͡saɪ̯ɡə/",
+    "ar": "البلاغ",
+    "pron": "دي أنتسايجه",
+    "pos": "Nomen",
+    "ex": "Danach erstattete sie eine Anzeige.",
+    "ex_ar": "بعدها عملت بلاغ.",
+    "rel": "anzeigen",
+    "use": "فعل: anzeigen."
+   },
+   {
+    "w": "der Anwalt",
+    "ipa": "/deːɐ̯ ˈanvalt/",
+    "ar": "المحامي",
+    "pron": "دير أنڤالت",
+    "pos": "Nomen",
+    "ex": "Nur selten äußert sich der Anwalt öffentlich.",
+    "ex_ar": "نادرًا ما المحامي بيتكلم علنًا.",
+    "rel": "die Anwälte",
+    "use": "الجمع: die Anwälte."
+   },
+   {
+    "w": "der Beweis",
+    "ipa": "/deːɐ̯ bəˈvaɪ̯s/",
+    "ar": "الدليل",
+    "pron": "دير بيڤايس",
+    "pos": "Nomen",
+    "ex": "Ohne Beweis durfte er nicht verurteilt werden.",
+    "ex_ar": "من غير دليل مينفعش يتدان.",
+    "rel": "beweisen",
+    "use": "فعل: beweisen."
+   },
+   {
+    "w": "die Aussage",
+    "ipa": "/diː ˈaʊ̯szaːɡə/",
+    "ar": "الإفادة",
+    "pron": "دي أوسزاجه",
+    "pos": "Nomen",
+    "ex": "Zunächst verweigerte er die Aussage.",
+    "ex_ar": "في الأول رفض الإفادة.",
+    "rel": "aussagen",
+    "use": "فعل: aussagen."
+   },
+   {
+    "w": "die Festnahme",
+    "ipa": "/diː ˈfɛstnaːmə/",
+    "ar": "القبض",
+    "pron": "دي فيستناهمه",
+    "pos": "Nomen",
+    "ex": "Kurz darauf erfolgte die Festnahme.",
+    "ex_ar": "بعدها بقليل حصل القبض.",
+    "rel": "festnehmen",
+    "use": "فعل: festnehmen."
+   },
+   {
+    "w": "verhaften",
+    "ipa": "/fɛɐ̯ˈhaftn̩/",
+    "ar": "يقبض على",
+    "pron": "فيرهافتن",
+    "pos": "Verb",
+    "ex": "Am Freitag wurde er verhaftet.",
+    "ex_ar": "يوم الجمعة اتقبض عليه.",
+    "rel": "die Verhaftung",
+    "use": "اسم: die Verhaftung."
+   },
+   {
+    "w": "der Verdacht",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈdaxt/",
+    "ar": "الشك/الاشتباه",
+    "pron": "دير فيرداخت",
+    "pos": "Nomen",
+    "ex": "Zunächst bestand kein Verdacht.",
+    "ex_ar": "في الأول مكانش فيه اشتباه.",
+    "rel": "verdächtig",
+    "use": "صفة: verdächtig."
+   },
+   {
+    "w": "verdächtig",
+    "ipa": "/fɛɐ̯ˈdɛçtɪç/",
+    "ar": "مشتبه فيه",
+    "pron": "فيرديشتيش",
+    "pos": "Adjektiv",
+    "ex": "Kaum war er verdächtig, verschwand er.",
+    "ex_ar": "أول ما بقى مشتبه فيه اختفى.",
+    "rel": "der Verdacht",
+    "use": "اسم: der Verdacht."
+   },
+   {
+    "w": "die Haft",
+    "ipa": "/diː haft/",
+    "ar": "الحبس الاحتياطي",
+    "pron": "دي هافت",
+    "pos": "Nomen",
+    "ex": "Nach der Festnahme kam er in Haft.",
+    "ex_ar": "بعد القبض دخل الحبس.",
+    "rel": "—",
+    "use": "من غير جمع شائع."
+   },
+   {
+    "w": "die Justiz",
+    "ipa": "/diː jʊsˈtiːt͡s/",
+    "ar": "القضاء",
+    "pron": "دي يوستيتس",
+    "pos": "Nomen",
+    "ex": "Nur langsam arbeitet die Justiz.",
+    "ex_ar": "القضاء بيشتغل ببطء.",
+    "rel": "—",
+    "use": "من غير جمع."
+   }
+  ],
+  "grammar": {
+   "title": "Inversion",
+   "ar": "(1) القاعدة: الفعل في المكان التاني في الجملة الرئيسية. لو البدء بظرف، الفاعل بييجي بعد الفعل: Am Montag wurde er verhaftet. (2) بعد النفي أو شبه النفي: Selten habe ich so etwas gesehen / Kaum hatte er das gesagt, als … (3) بعد ظروف الزمن: Gestern wurde das Urteil verkündet. (4) بعد الظروف المكانية: Vor Gericht schwieg der Angeklagte. (5) مع kaum … als: Kaum war die Tat bekannt, meldeten sich Zeugen. (6) في الجملة الثانوية الفعل في الآخر خالص، فالانعكاس بيخص الجملة الرئيسية بس. (7) الأسلوب ده بيخلي التقارير والقصص أقوى، بس مينفعش نستخدمه في كل جملة.",
+   "examples": [
+    [
+     "Am Montag wurde er verhaftet.",
+     "يوم الاتنين اتقبض عليه."
+    ],
+    [
+     "Selten habe ich so etwas gesehen.",
+     "نادرًا ما شفت حاجة زي دي."
+    ],
+    [
+     "Kaum war die Tat bekannt, meldeten sich Zeugen.",
+     "أول ما الجريمة اتعرفت، شهود بلّغوا."
+    ],
+    [
+     "Vor Gericht schwieg der Angeklagte.",
+     "في المحكمة المتهم سكت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was stand heute in der Zeitung?",
+    "ar": "كان مكتوب إيه في الجرايد النهاردة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Am Dienstag wurde ein Einbruch gemeldet.",
+    "ar": "يوم التلات اتبلّغ عن سطو."
+   },
+   {
+    "spk": "A",
+    "text": "Und wurde der Täter gefasst?",
+    "ar": "والجاني اتقبض عليه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kurz darauf erfolgte die Festnahme.",
+    "ar": "بعدها بقليل حصل القبض."
+   },
+   {
+    "spk": "A",
+    "text": "Selten geht das so schnell, oder?",
+    "ar": "نادرًا ما بيحصل بالسرعة دي، صح؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kaum war die Tat bekannt, meldeten sich Zeugen.",
+    "ar": "أول ما الجريمة اتعرفت، شهود بلّغوا."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Am Montag ___ er verhaftet.",
+    "options": [
+     "wurde",
+     "wird",
+     "werden",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "البدء بظرف ← الفعل بعده والفاعل بعده."
+   },
+   {
+    "type": "mcq",
+    "q": "Selten ___ ich so etwas gesehen.",
+    "options": [
+     "habe",
+     "hat",
+     "haben",
+     "hatte"
+    ],
+    "answer": 0,
+    "why": "بعد selten الفعل قبل الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Gestern ___ das Urteil verkündet.",
+    "options": [
+     "wurde",
+     "wird",
+     "werden",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "Inversion بعد الظرف."
+   },
+   {
+    "type": "mcq",
+    "q": "Vor Gericht ___ der Angeklagte.",
+    "options": [
+     "schwieg",
+     "schweigt",
+     "schweigen",
+     "geschwiegen"
+    ],
+    "answer": 0,
+    "why": "الفعل في المكان التاني."
+   },
+   {
+    "type": "mcq",
+    "q": "Kaum ___ die Tat bekannt, meldeten sich Zeugen.",
+    "options": [
+     "war",
+     "ist",
+     "wurde",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "kaum + الفعل + الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Nur selten ___ sich der Anwalt öffentlich.",
+    "options": [
+     "äußert",
+     "äußern",
+     "äußerte",
+     "geäußert"
+    ],
+    "answer": 0,
+    "why": "بعد nur selten الفعل قبل الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "Zunächst ___ kein Verdacht.",
+    "options": [
+     "bestand",
+     "besteht",
+     "bestanden",
+     "bestehen"
+    ],
+    "answer": 0,
+    "why": "الجملة الرئيسية والفعل تاني."
+   },
+   {
+    "type": "mcq",
+    "q": "Danach ___ sie eine Anzeige.",
+    "options": [
+     "erstattete",
+     "erstattet",
+     "erstatten",
+     "erstattet hat"
+    ],
+    "answer": 0,
+    "why": "بعد danach الفعل قبل الفاعل."
+   },
+   {
+    "type": "mcq",
+    "q": "In der Nacht ___ es zu einem Einbruch.",
+    "options": [
+     "kam",
+     "kommt",
+     "kommen",
+     "gekommen"
+    ],
+    "answer": 0,
+    "why": "es kam zu + Dativ."
+   },
+   {
+    "type": "mcq",
+    "q": "___ hatte er das gesagt, als die Polizei kam.",
+    "options": [
+     "Kaum",
+     "Selten",
+     "Nur",
+     "Zunächst"
+    ],
+    "answer": 0,
+    "why": "kaum … als."
+   },
+   {
+    "type": "mcq",
+    "q": "Ohne Beweis ___ er nicht verurteilt werden.",
+    "options": [
+     "durfte",
+     "darf",
+     "dürfte",
+     "dürfen"
+    ],
+    "answer": 0,
+    "why": "الماضي + werden في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Zum Schluss ___ der Richter das Urteil.",
+    "options": [
+     "sprach",
+     "spricht",
+     "sprechen",
+     "gesprochen"
+    ],
+    "answer": 0,
+    "why": "Inversion بعد الظرف."
+   },
+   {
+    "type": "mcq",
+    "q": "Nach der Festnahme ___ er in Haft.",
+    "options": [
+     "kam",
+     "kommt",
+     "kommen",
+     "gekommen"
+    ],
+    "answer": 0,
+    "why": "Inversion، والفعل في المكان التاني."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Täter = ?",
+    "options": [
+     "الجاني",
+     "القاضي",
+     "الشاهد",
+     "المحامي"
+    ],
+    "answer": 0,
+    "why": "der Täter = الجاني."
+   },
+   {
+    "type": "mcq",
+    "q": "das Urteil = ?",
+    "options": [
+     "الحكم",
+     "البلاغ",
+     "الدليل",
+     "العقوبة"
+    ],
+    "answer": 0,
+    "why": "das Urteil = الحكم."
+   },
+   {
+    "type": "mcq",
+    "q": "die Haft = ?",
+    "options": [
+     "الحبس",
+     "الشك",
+     "الإفادة",
+     "السرقة"
+    ],
+    "answer": 0,
+    "why": "die Haft = الحبس."
+   },
+   {
+    "type": "mcq",
+    "q": "der Beweis = ?",
+    "options": [
+     "الدليل",
+     "البلاغ",
+     "الحكم",
+     "الجريمة"
+    ],
+    "answer": 0,
+    "why": "der Beweis = الدليل."
+   },
+   {
+    "type": "mcq",
+    "q": "die Festnahme = ?",
+    "options": [
+     "القبض",
+     "الحكم",
+     "السرقة",
+     "الشك"
+    ],
+    "answer": 0,
+    "why": "die Festnahme = القبض."
+   }
+  ]
+ },
+ {
+  "id": "de-b2-u25-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 25,
+  "unit_title": "Notfälle und Unfälle",
+  "order": 4,
+  "title": "Wiederholungstest Unit 25: Katastrophen und Rettung: Passiv mit Berichten · Verkehrsunfälle und erste Hilfe: Modalverben im Perfekt · Kriminalität und Justiz: Inversion",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 25 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 25. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Katastrophen und Rettung: Passiv mit Berichten / Verkehrsunfälle und erste Hilfe: Modalverben im Perfekt / Kriminalität und Justiz: Inversion). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "die Überschwemmung",
+    "ipa": "/diː yːbɐˈʃvɛmʊŋ/",
+    "ar": "الفيضان",
+    "pron": "دي إيبرشڤيمونج",
+    "pos": "Nomen",
+    "ex": "Durch die Überschwemmung wurden Straßen zerstört.",
+    "ex_ar": "بسبب الفيضان شوارع اتدمّرت.",
+    "rel": "überschwemmen",
+    "use": "فعل: überschwemmen."
+   },
+   {
+    "w": "der Brand",
+    "ipa": "/deːɐ̯ bʁant/",
+    "ar": "الحريق",
+    "pron": "دير براند",
+    "pos": "Nomen",
+    "ex": "Der Brand wurde schnell gelöscht.",
+    "ex_ar": "الحريق اتطفي بسرعة.",
+    "rel": "brennen",
+    "use": "فعل: brennen."
+   },
+   {
+    "w": "die Ampel",
+    "ipa": "/diː ˈampl̩/",
+    "ar": "إشارة المرور",
+    "pron": "دي أمبل",
+    "pos": "Nomen",
+    "ex": "Die Ampel hat auf Rot gestanden.",
+    "ex_ar": "الإشارة كانت حمرا.",
+    "rel": "die Ampeln",
+    "use": "الجمع: die Ampeln."
+   },
+   {
+    "w": "der Helm",
+    "ipa": "/deːɐ̯ hɛlm/",
+    "ar": "الخوذة",
+    "pron": "دير هيلم",
+    "pos": "Nomen",
+    "ex": "Ohne Helm hätte er nicht fahren dürfen.",
+    "ex_ar": "من غير خوذة مكانش يجوز يسوق.",
+    "rel": "die Helme",
+    "use": "الجمع: die Helme."
+   },
+   {
+    "w": "der Verdacht",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈdaxt/",
+    "ar": "الشك/الاشتباه",
+    "pron": "دير فيرداخت",
+    "pos": "Nomen",
+    "ex": "Zunächst bestand kein Verdacht.",
+    "ex_ar": "في الأول مكانش فيه اشتباه.",
+    "rel": "verdächtig",
+    "use": "صفة: verdächtig."
+   },
+   {
+    "w": "das Gericht",
+    "ipa": "/das ɡəˈʁɪçt/",
+    "ar": "المحكمة",
+    "pron": "داس جريشت",
+    "pos": "Nomen",
+    "ex": "Vor Gericht schwieg der Angeklagte.",
+    "ex_ar": "في المحكمة المتهم سكت.",
+    "rel": "die Gerichte",
+    "use": "الجمع: die Gerichte."
+   },
+   {
+    "w": "die Anzeige",
+    "ipa": "/diː ˈant͡saɪ̯ɡə/",
+    "ar": "البلاغ",
+    "pron": "دي أنتسايجه",
+    "pos": "Nomen",
+    "ex": "Danach erstattete sie eine Anzeige.",
+    "ex_ar": "بعدها عملت بلاغ.",
+    "rel": "anzeigen",
+    "use": "فعل: anzeigen."
+   },
+   {
+    "w": "der Richter",
+    "ipa": "/deːɐ̯ ˈʁɪçtɐ/",
+    "ar": "القاضي",
+    "pron": "دير ريشتير",
+    "pos": "Nomen",
+    "ex": "Zum Schluss sprach der Richter das Urteil.",
+    "ex_ar": "في الآخر القاضي نطق بالحكم.",
+    "rel": "die Richter",
+    "use": "الجمع: die Richter."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in Berichten",
+   "ar": "(1) المبني للمجهول في الماضي: wurde + Partizip II: Zehn Menschen wurden gerettet. (2) مع الأفعال المساعدة: Die Evakuierung musste angeordnet werden (musste + Partizip + werden). (3) الفاعل الحقيقي: von + شخص، durch + سبب/وسيلة: von der Feuerwehr / durch den Sturm. (4) بدون فاعل خالص: Es wurde gemeldet, dass … (5) الماضي التام: Die Straße ist gesperrt worden. (6) في التقارير بنقدّم الظرف: In der Nacht wurden zwei Personen verletzt. (7) المبني للمجهول مع الأفعال المساعدة في الماضي: Das Haus hätte evakuiert werden müssen.",
+   "examples": [
+    [
+     "Zehn Menschen wurden aus dem Haus gerettet.",
+     "عشرة أشخاص اتنقذوا من البيت."
+    ],
+    [
+     "Die Straße wurde von der Polizei gesperrt.",
+     "الشارع اتقفل من الشرطة."
+    ],
+    [
+     "Durch den Sturm wurden viele Bäume umgeworfen.",
+     "بسبب العاصفة شجر كتير اتقلب."
+    ],
+    [
+     "Die Ursache wurde noch nicht geklärt.",
+     "السبب لسه ما اتوضحش."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was ist heute Nacht passiert?",
+    "ar": "حصل إيه الليلة اللي فاتت؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ein Brand wurde in einem Wohnhaus gemeldet.",
+    "ar": "اتبلّغ عن حريق في عمارة سكنية."
+   },
+   {
+    "spk": "A",
+    "text": "Wurden alle Bewohner gerettet?",
+    "ar": "كل السكان اتنقذوا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sie wurden von der Feuerwehr rausgeholt.",
+    "ar": "أيوه، المطافي طلّعتهم."
+   },
+   {
+    "spk": "A",
+    "text": "Und wie hoch ist der Schaden?",
+    "ar": "والضرر قد إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Schaden wird noch geschätzt.",
+    "ar": "الضرر لسه بيتقدّر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Überschwemmung\" auf Arabisch?",
+    "options": [
+     "السطو على مكان",
+     "المحامي",
+     "الفيضان",
+     "الدليل"
+    ],
+    "answer": 2,
+    "why": "die Überschwemmung = الفيضان"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Brand\" auf Arabisch?",
+    "options": [
+     "الكارثة",
+     "الحرامي",
+     "الحريق",
+     "السرعة"
+    ],
+    "answer": 2,
+    "why": "der Brand = الحريق"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Ampel\" auf Arabisch?",
+    "options": [
+     "الجريمة",
+     "الحكم",
+     "الكارثة",
+     "إشارة المرور"
+    ],
+    "answer": 3,
+    "why": "die Ampel = إشارة المرور"
+   },
+   {
+    "type": "fill",
+    "q": "Ohne ___ hätte er nicht fahren dürfen.",
+    "answers": [
+     "Helm"
+    ],
+    "why": "الكلمة المناسبة هنا: der Helm (الخوذة)"
+   },
+   {
+    "type": "fill",
+    "q": "Zunächst bestand kein ___.",
+    "answers": [
+     "Verdacht"
+    ],
+    "why": "الكلمة المناسبة هنا: der Verdacht (الشك/الاشتباه)"
+   },
+   {
+    "type": "fill",
+    "q": "Vor ___ schwieg der Angeklagte.",
+    "answers": [
+     "Gericht"
+    ],
+    "why": "الكلمة المناسبة هنا: das Gericht (المحكمة)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "sie",
+     "erstattete",
+     "eine",
+     "Anzeige",
+     "Danach"
+    ],
+    "answer": "Danach erstattete sie eine Anzeige",
+    "hint": "البلاغ"
+   },
+   {
+    "type": "order",
+    "words": [
+     "das",
+     "sprach",
+     "Schluss",
+     "Zum",
+     "der",
+     "Urteil",
+     "Richter"
+    ],
+    "answer": "Zum Schluss sprach der Richter das Urteil",
+    "hint": "القاضي"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بسبب الفيضان شوارع اتدمّرت.",
+    "answers": [
+     "Durch die Überschwemmung wurden Straßen zerstört."
+    ],
+    "why": "بسبب الفيضان شوارع اتدمّرت. = Durch die Überschwemmung wurden Straßen zerstört."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الحريق اتطفي بسرعة.",
+    "answers": [
+     "Der Brand wurde schnell gelöscht."
+    ],
+    "why": "الحريق اتطفي بسرعة. = Der Brand wurde schnell gelöscht."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Ampel hat auf Rot gestanden.",
+    "answers": [
+     "الإشارة كانت حمرا."
+    ],
+    "why": "Die Ampel hat auf Rot gestanden. = الإشارة كانت حمرا."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ohne Helm hätte er nicht fahren dürfen.",
+    "answers": [
+     "من غير خوذة مكانش يجوز يسوق."
+    ],
+    "why": "Ohne Helm hätte er nicht fahren dürfen. = من غير خوذة مكانش يجوز يسوق."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Verdacht\"?",
+    "options": [
+     "الدم",
+     "الشرطة",
+     "الشك/الاشتباه",
+     "حادث مروري"
+    ],
+    "answer": 2,
+    "why": "der Verdacht = الشك/الاشتباه"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Gericht\"?",
+    "options": [
+     "العاصفة",
+     "الذنب/المسؤولية",
+     "المحكمة",
+     "الضمادة"
+    ],
+    "answer": 2,
+    "why": "das Gericht = المحكمة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "sie",
+     "Anzeige",
+     "eine",
+     "erstattete",
+     "Danach"
+    ],
+    "answer": "Danach erstattete sie eine Anzeige",
+    "hint": "البلاغ"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Zum",
+     "Urteil",
+     "das",
+     "Richter",
+     "Schluss",
+     "der",
+     "sprach"
+    ],
+    "answer": "Zum Schluss sprach der Richter das Urteil",
+    "hint": "القاضي"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
