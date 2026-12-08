@@ -35254,5 +35254,1859 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u20-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 20,
+  "unit_title": "Essen und Kochen",
+  "order": 1,
+  "title": "In der Küche: Passiv in Prozessen",
+  "goal": "Kochabläufe beschreiben und das Passiv in Prozessbeschreibungen benutzen.",
+  "explain_ar": "الدرس ده عن المطبخ والوصفات، وعن المبني للمجهول في وصف العمليات: في الوصفة بنقول إيه بيتعمل من غير ما نذكر مين بيعمله. أمثلة: Zuerst wird das Gemüse gewaschen (الأول الخضار بيتغسل)، Dann wird es klein geschnitten (بعدين بيتقطع صغير)، Zum Schluss wird alles serviert. (1) الترتيب: ظرف الزمن + werden + الفاعل + Partizip II: Zuerst wird das Gemüse gewaschen. (2) في وصفة كاملة: werden بيتكرر، وده طبيعي. (3) مع الأفعال الشرطية: Der Teig muss zehn Minuten ruhen. (4) بديل: man + الفعل: Man wäscht das Gemüse. وكلمات: die Küche (المطبخ)، das Rezept (الوصفة)، die Zutat (المكون)، der Topf (الحلة)، die Pfanne (الطاسة)، der Ofen (الفرن)، schneiden (يقطع)، mischen (يخلط)، rühren (يقلب)، kochen (يطبخ/يسلق)، braten (يقلي)، backen (يخبز)، würzen (يتبل)، das Gewürz (البهار)، der Teig (العجين)، die Schüssel (السلطانية)، das Messer (السكينة)، der Löffel (المعلقة)، die Gabel (الشوكة)، der Teller (الطبق).",
+  "vocab": [
+   {
+    "w": "die Küche",
+    "ipa": "/diː ˈkʏçə/",
+    "ar": "المطبخ",
+    "pron": "دي كوشِه",
+    "pos": "Nomen",
+    "ex": "In der Küche wird viel gelacht und gekocht.",
+    "ex_ar": "في المطبخ بيتضحك ويتطبخ كتير.",
+    "rel": "kochen",
+    "use": "الجمع: die Küchen."
+   },
+   {
+    "w": "das Rezept",
+    "ipa": "/das ʁeˈtsɛpt/",
+    "ar": "الوصفة",
+    "pron": "داس رِتسيپت",
+    "pos": "Nomen",
+    "ex": "Das Rezept wird zuerst genau gelesen.",
+    "ex_ar": "الوصفة بتتقري بدقة الأول.",
+    "rel": "die Zutat",
+    "use": "الجمع: die Rezepte."
+   },
+   {
+    "w": "die Zutat",
+    "ipa": "/diː ˈtsuːtaːt/",
+    "ar": "المكون",
+    "pron": "دي تسوتات",
+    "pos": "Nomen",
+    "ex": "Alle Zutaten werden vorher bereitgestellt.",
+    "ex_ar": "كل المكونات بتتجهز قبلها.",
+    "rel": "das Rezept",
+    "use": "الجمع: die Zutaten."
+   },
+   {
+    "w": "der Topf",
+    "ipa": "/deːɐ̯ tɔpf/",
+    "ar": "الحلة",
+    "pron": "دير توپف",
+    "pos": "Nomen",
+    "ex": "Der Topf wird mit Wasser gefüllt.",
+    "ex_ar": "الحلة بتتملي مية.",
+    "rel": "die Pfanne",
+    "use": "الجمع: die Töpfe."
+   },
+   {
+    "w": "die Pfanne",
+    "ipa": "/diː ˈpfanə/",
+    "ar": "الطاسة",
+    "pron": "دي پفانِه",
+    "pos": "Nomen",
+    "ex": "Die Pfanne wird vorher heiß gemacht.",
+    "ex_ar": "الطاسة بتتسخن قبلها.",
+    "rel": "der Topf",
+    "use": "الجمع: die Pfannen."
+   },
+   {
+    "w": "der Ofen",
+    "ipa": "/deːɐ̯ ˈoːfn̩/",
+    "ar": "الفرن",
+    "pron": "دير أوفن",
+    "pos": "Nomen",
+    "ex": "Der Ofen wird auf zweihundert Grad vorgeheizt.",
+    "ex_ar": "الفرن بيتسخن على مية وتمانين درجة.",
+    "rel": "backen",
+    "use": "الجمع: die Öfen."
+   },
+   {
+    "w": "schneiden",
+    "ipa": "/ˈʃnaɪ̯dn̩/",
+    "ar": "يقطع",
+    "pron": "شنايدن",
+    "pos": "Verb",
+    "ex": "Das Gemüse wird klein geschnitten.",
+    "ex_ar": "الخضار بيتقطع صغير.",
+    "rel": "das Messer",
+    "use": "Partizip: geschnitten."
+   },
+   {
+    "w": "mischen",
+    "ipa": "/ˈmɪʃn̩/",
+    "ar": "يخلط",
+    "pron": "ميشن",
+    "pos": "Verb",
+    "ex": "Alle Zutaten werden in einer Schüssel gemischt.",
+    "ex_ar": "كل المكونات بتتخلط في سلطانية.",
+    "rel": "die Mischung",
+    "use": "Partizip: gemischt."
+   },
+   {
+    "w": "rühren",
+    "ipa": "/ˈʁyːʁən/",
+    "ar": "يقلب",
+    "pron": "رورن",
+    "pos": "Verb",
+    "ex": "Die Soße wird langsam gerührt.",
+    "ex_ar": "الصوص بيتقلب بهدوء.",
+    "rel": "der Löffel",
+    "use": "Partizip: gerührt."
+   },
+   {
+    "w": "kochen",
+    "ipa": "/ˈkɔxn̩/",
+    "ar": "يطبخ / يسلق",
+    "pron": "كوخن",
+    "pos": "Verb",
+    "ex": "Die Nudeln werden zehn Minuten gekocht.",
+    "ex_ar": "المكرونة بتتسلق عشر دقايق.",
+    "rel": "der Koch",
+    "use": "Partizip: gekocht."
+   },
+   {
+    "w": "braten",
+    "ipa": "/ˈbʁaːtn̩/",
+    "ar": "يقلي",
+    "pron": "براتن",
+    "pos": "Verb",
+    "ex": "Das Fleisch wird in der Pfanne gebraten.",
+    "ex_ar": "اللحمة بتتقلي في الطاسة.",
+    "rel": "die Pfanne",
+    "use": "Partizip: gebraten."
+   },
+   {
+    "w": "backen",
+    "ipa": "/ˈbakn̩/",
+    "ar": "يخبز",
+    "pron": "باكن",
+    "pos": "Verb",
+    "ex": "Der Kuchen wird eine Stunde gebacken.",
+    "ex_ar": "الكيكة بتتخبز ساعة.",
+    "rel": "der Ofen",
+    "use": "Partizip: gebacken."
+   },
+   {
+    "w": "würzen",
+    "ipa": "/ˈvʏʁtsn̩/",
+    "ar": "يتبل",
+    "pron": "ڤورتسن",
+    "pos": "Verb",
+    "ex": "Zum Schluss wird die Soße gewürzt.",
+    "ex_ar": "في الآخر الصوص بيتبل.",
+    "rel": "das Gewürz",
+    "use": "Partizip: gewürzt."
+   },
+   {
+    "w": "das Gewürz",
+    "ipa": "/das ɡəˈvʏʁts/",
+    "ar": "البهار",
+    "pron": "داس جِڤورتس",
+    "pos": "Nomen",
+    "ex": "Die Gewürze werden erst am Ende hinzugefügt.",
+    "ex_ar": "البهارات بتتضاف في الآخر بس.",
+    "rel": "würzen",
+    "use": "الجمع: die Gewürze."
+   },
+   {
+    "w": "der Teig",
+    "ipa": "/deːɐ̯ taɪ̯k/",
+    "ar": "العجين",
+    "pron": "دير تايك",
+    "pos": "Nomen",
+    "ex": "Der Teig muss zehn Minuten ruhen.",
+    "ex_ar": "العجين لازم يرتاح عشر دقايق.",
+    "rel": "backen",
+    "use": "الجمع: die Teige."
+   },
+   {
+    "w": "die Schüssel",
+    "ipa": "/diː ˈʃʏsl̩/",
+    "ar": "السلطانية",
+    "pron": "دي شوسل",
+    "pos": "Nomen",
+    "ex": "Die Schüssel wird zuerst gesäubert.",
+    "ex_ar": "السلطانية بتتنضف الأول.",
+    "rel": "der Topf",
+    "use": "الجمع: die Schüsseln."
+   },
+   {
+    "w": "das Messer",
+    "ipa": "/das ˈmɛsɐ/",
+    "ar": "السكينة",
+    "pron": "داس ميسِر",
+    "pos": "Nomen",
+    "ex": "Das Messer wird nach dem Schneiden gespült.",
+    "ex_ar": "السكينة بتتغسل بعد التقطيع.",
+    "rel": "schneiden",
+    "use": "الجمع: die Messer."
+   },
+   {
+    "w": "der Löffel",
+    "ipa": "/deːɐ̯ ˈlœfl̩/",
+    "ar": "المعلقة",
+    "pron": "دير لوفل",
+    "pos": "Nomen",
+    "ex": "Mit dem Löffel wird die Soße gerührt.",
+    "ex_ar": "بالمعلقة الصوص بيتقلب.",
+    "rel": "die Gabel",
+    "use": "الجمع: die Löffel."
+   },
+   {
+    "w": "die Gabel",
+    "ipa": "/diː ˈɡaːbl̩/",
+    "ar": "الشوكة",
+    "pron": "دي جابل",
+    "pos": "Nomen",
+    "ex": "Die Gabel wird zum Servieren benutzt.",
+    "ex_ar": "الشوكة بتتستخدم للتقديم.",
+    "rel": "der Löffel",
+    "use": "الجمع: die Gabeln."
+   },
+   {
+    "w": "der Teller",
+    "ipa": "/deːɐ̯ ˈtɛlɐ/",
+    "ar": "الطبق",
+    "pron": "دير تيلِر",
+    "pos": "Nomen",
+    "ex": "Die Teller werden zum Schluss auf den Tisch gestellt.",
+    "ex_ar": "الأطباق بتتحط على الترابيزة في الآخر.",
+    "rel": "servieren",
+    "use": "الجمع: die Teller."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in Prozessbeschreibungen",
+   "ar": "(1) في الوصفة بنحكي إيه بيحصل من غير فاعل: Zuerst wird das Gemüse gewaschen. (2) الترتيب: ظرف + werden + فاعل + Partizip II. (3) werden بيتكرر مع كل خطوة: Dann wird geschnitten, danach wird gebraten. (4) مع الأفعال الشرطية: Der Teig muss zehn Minuten ruhen / Das Fleisch muss gut gewürzt werden. (5) بديل شائع: man + الفعل: Man wäscht das Gemüse zuerst. (6) زمن الماضي في الوصفة: wurde + Partizip II (Es wurde alles vorbereitet). (7) الفاعل في المجهول بيتحوّل لفاعل الجملة وبياخد Nominativ.",
+   "examples": [
+    [
+     "Zuerst wird das Gemüse gewaschen.",
+     "الأول الخضار بيتغسل."
+    ],
+    [
+     "Danach wird es klein geschnitten.",
+     "بعدين بيتقطع صغير."
+    ],
+    [
+     "Das Fleisch wird in der Pfanne gebraten.",
+     "اللحمة بتتقلي في الطاسة."
+    ],
+    [
+     "Der Teig muss zehn Minuten ruhen.",
+     "العجين لازم يرتاح عشر دقايق."
+    ],
+    [
+     "Zum Schluss wird alles gewürzt und serviert.",
+     "في الآخر كل حاجة بتتبل وتتقدم."
+    ],
+    [
+     "Die Teller werden auf den Tisch gestellt.",
+     "الأطباق بتتحط على الترابيزة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie kochst du die Nudeln?",
+    "ar": "بتسلق المكرونة إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zuerst wird Wasser gekocht, dann werden die Nudeln zehn Minuten gekocht.",
+    "ar": "الأول المية بتتسلق، بعدين المكرونة بتتسلق عشر دقايق."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Soße?",
+    "ar": "والصوص؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Zutaten werden klein geschnitten und langsam gerührt.",
+    "ar": "المكونات بتتقطع صغير وبتتقلب بهدوء."
+   },
+   {
+    "spk": "A",
+    "text": "Wann wird gewürzt?",
+    "ar": "بيتبل إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zum Schluss, sonst wird es zu salzig.",
+    "ar": "في الآخر، وإلا هيبقى مالح أوي."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Kuchen?",
+    "ar": "والكيكة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Der Teig muss zehn Minuten ruhen, dann wird er eine Stunde gebacken.",
+    "ar": "العجين لازم يرتاح عشر دقايق، بعدين بيتخبز ساعة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Zuerst ___ das Gemüse gewaschen.",
+    "options": [
+     "wird",
+     "werden",
+     "ist",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "Passiv مفرد: wird."
+   },
+   {
+    "type": "mcq",
+    "q": "Danach ___ es klein geschnitten.",
+    "options": [
+     "wird",
+     "werden",
+     "ist",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "wird + Partizip II."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Nudeln werden zehn Minuten ___.",
+    "options": [
+     "gekocht",
+     "kochen",
+     "kocht",
+     "zu kochen"
+    ],
+    "answer": 0,
+    "why": "Partizip II: gekocht."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Teig ___ zehn Minuten ruhen.",
+    "options": [
+     "muss",
+     "müssen",
+     "musst",
+     "gemusst"
+    ],
+    "answer": 0,
+    "why": "der Teig مفرد → muss."
+   },
+   {
+    "type": "fill",
+    "q": "Alle Zutaten werden in einer Schüssel ___.",
+    "answers": [
+     "gemischt"
+    ],
+    "why": "mischen، Partizip: gemischt."
+   },
+   {
+    "type": "fill",
+    "q": "Das Fleisch wird in der Pfanne ___.",
+    "answers": [
+     "gebraten"
+    ],
+    "why": "braten، Partizip: gebraten."
+   },
+   {
+    "type": "fill",
+    "q": "Zum Schluss wird die Soße ___.",
+    "answers": [
+     "gewürzt"
+    ],
+    "why": "würzen، Partizip: gewürzt."
+   },
+   {
+    "type": "order",
+    "words": [
+     "gewaschen",
+     "Gemüse",
+     "Zuerst",
+     "das",
+     "wird"
+    ],
+    "answer": "Zuerst wird das Gemüse gewaschen",
+    "hint": "الأول الخضار بيتغسل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "auf",
+     "Teller",
+     "Die",
+     "gestellt",
+     "den",
+     "Tisch",
+     "werden"
+    ],
+    "answer": "Die Teller werden auf den Tisch gestellt",
+    "hint": "الأطباق بتتحط على الترابيزة."
+   },
+   {
+    "type": "tf",
+    "q": "In Prozessbeschreibungen steht das Passiv oft mit „werden“.",
+    "answer": true,
+    "why": "ده أسلوب الوصفة."
+   },
+   {
+    "type": "tf",
+    "q": "Im Passiv des Prozesses nennt man immer den Handelnden.",
+    "answer": false,
+    "why": "الفاعل غالبًا مش مذكور."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الأول الخضار بيتغسل.",
+    "answers": [
+     "Zuerst wird das Gemüse gewaschen"
+    ],
+    "why": "Passiv في وصف العملية."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Ofen wird auf zweihundert Grad vorgeheizt.",
+    "answers": [
+     "الفرن بيتسخن على مية وتمانين درجة",
+     "يُسخَّن الفرن مسبقًا إلى مئتي درجة."
+    ],
+    "why": "vorheizen = يسخن مسبقًا."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Zutat = ?",
+    "options": [
+     "المكون",
+     "الوصفة",
+     "الفرن",
+     "البهار"
+    ],
+    "answer": 0,
+    "why": "die Zutat = المكون."
+   },
+   {
+    "type": "mcq",
+    "q": "der Teig = ?",
+    "options": [
+     "العجين",
+     "الحلة",
+     "السكينة",
+     "الطبق"
+    ],
+    "answer": 0,
+    "why": "der Teig = العجين."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Die Soße ___ langsam gerührt.",
+    "options": [
+     "wird",
+     "werden",
+     "ist",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "Passiv مفرد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zehn",
+     "Nudeln",
+     "Die",
+     "gekocht",
+     "Minuten",
+     "werden"
+    ],
+    "answer": "Die Nudeln werden zehn Minuten gekocht",
+    "hint": "المكرونة بتتسلق عشر دقايق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "heiß",
+     "Pfanne",
+     "Die",
+     "gemacht",
+     "wird",
+     "vorher"
+    ],
+    "answer": "Die Pfanne wird vorher heiß gemacht",
+    "hint": "الطاسة بتتسخن قبلها."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u20-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 20,
+  "unit_title": "Essen und Kochen",
+  "order": 2,
+  "title": "Ernährung und Gesundheit: Mengenwörter",
+  "goal": "Über Ernährung sprechen und Mengenwörter richtig verwenden.",
+  "explain_ar": "الدرس ده عن الأكل الصحي، وعن كلمات الكمية: viel/wenig (كتير/قليل)، ein paar (كام واحد)، mehrere (كذا واحد)، die Hälfte (النص)، ein Liter (لتر)، eine Portion (حصة)، kaum (بالعافية)، genug (كفاية)، zu viel/zu wenig (أكتر من اللازم/أقل من اللازم). وخد بالك: (1) viel وwenig قبل اسم غير معدود بيبقوا بدون نهاية: viel Zucker، wenig Salz. (2) قبل اسم معدود جمع: viele Kalorien، wenige Portionen. (3) ein paar = كام واحد وبياخد جمع: ein paar Äpfel. (4) die Hälfte + von أو Genitiv: die Hälfte der Portion. (5) genug بييجي بعد الصفة وقبل الاسم: genug Wasser. وكلمات: die Ernährung (التغذية)، sich ernähren (يتغذى)، gesund (صحي)، das Gemüse (الخضار)، das Obst (الفاكهة)، das Fleisch (اللحمة)، der Fisch (السمك)، das Getreide (الحبوب)، das Eiweiß (البروتين)، das Fett (الدهون)، der Zucker (السكر)، das Salz (الملح)، die Kalorie (الكالوري)، die Portion (الحصة)، die Mahlzeit (الوجبة)، das Frühstück (الفطار)، das Getränk (المشروب)، der Saft (العصير)، die Diät (الحمية)، sättigen (يشبع).",
+  "vocab": [
+   {
+    "w": "die Ernährung",
+    "ipa": "/diː ɛɐ̯ˈnɛːʁʊŋ/",
+    "ar": "التغذية",
+    "pron": "دي إرنيرونج",
+    "pos": "Nomen",
+    "ex": "Eine gesunde Ernährung braucht nicht viel Geld.",
+    "ex_ar": "التغذية الصحية مش محتاجة فلوس كتير.",
+    "rel": "sich ernähren",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "sich ernähren",
+    "ipa": "/zɪç ɛɐ̯ˈnɛːʁən/",
+    "ar": "يتغذى",
+    "pron": "زيش إرنيرِن",
+    "pos": "Verb",
+    "ex": "Sie ernährt sich überwiegend vegetarisch.",
+    "ex_ar": "بتتغذى نباتي أكتر.",
+    "rel": "die Ernährung",
+    "use": "sich ernähren von + Dativ."
+   },
+   {
+    "w": "gesund",
+    "ipa": "/ɡəˈzʊnt/",
+    "ar": "صحي",
+    "pron": "جِزونت",
+    "pos": "Adjektiv",
+    "ex": "Zu viel Zucker ist nicht gesund.",
+    "ex_ar": "سكر كتير مش صحي.",
+    "rel": "die Gesundheit",
+    "use": "gesund leben."
+   },
+   {
+    "w": "das Gemüse",
+    "ipa": "/das ɡəˈmyːzə/",
+    "ar": "الخضار",
+    "pron": "داس جِموزِه",
+    "pos": "Nomen",
+    "ex": "Iss genug Gemüse zum Mittagessen.",
+    "ex_ar": "كل خضار كفاية مع الغدا.",
+    "rel": "das Obst",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "das Obst",
+    "ipa": "/das oːpst/",
+    "ar": "الفاكهة",
+    "pron": "داس أوپست",
+    "pos": "Nomen",
+    "ex": "Ein paar Äpfel reichen als Snack.",
+    "ex_ar": "كام تفاحة كفاية كسناكس.",
+    "rel": "das Gemüse",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "das Fleisch",
+    "ipa": "/das flaɪ̯ʃ/",
+    "ar": "اللحمة",
+    "pron": "داس فلايش",
+    "pos": "Nomen",
+    "ex": "Zu viel Fleisch belastet den Körper.",
+    "ex_ar": "لحمة كتير بتتعب الجسم.",
+    "rel": "der Fisch",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Fisch",
+    "ipa": "/deːɐ̯ fɪʃ/",
+    "ar": "السمك",
+    "pron": "دير فيش",
+    "pos": "Nomen",
+    "ex": "Fisch enthält viel Eiweiß.",
+    "ex_ar": "السمك فيه بروتين كتير.",
+    "rel": "das Fleisch",
+    "use": "الجمع: die Fische."
+   },
+   {
+    "w": "das Getreide",
+    "ipa": "/das ɡəˈtʁaɪ̯də/",
+    "ar": "الحبوب",
+    "pron": "داس جِترايدِه",
+    "pos": "Nomen",
+    "ex": "Getreide liefert Energie für den Tag.",
+    "ex_ar": "الحبوب بتدي طاقة لليوم.",
+    "rel": "das Brot",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "das Eiweiß",
+    "ipa": "/das ˈaɪ̯vaɪ̯s/",
+    "ar": "البروتين",
+    "pron": "داس أيفايس",
+    "pos": "Nomen",
+    "ex": "Man braucht genug Eiweiß für die Muskeln.",
+    "ex_ar": "محتاج بروتين كفاية للعضلات.",
+    "rel": "das Fett",
+    "use": "بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "das Fett",
+    "ipa": "/das fɛt/",
+    "ar": "الدهون",
+    "pron": "داس فيت",
+    "pos": "Nomen",
+    "ex": "Zu viel Fett macht das Essen schwer.",
+    "ex_ar": "دهون كتير بتخلي الأكل تقيل.",
+    "rel": "fettig",
+    "use": "الجمع: die Fette."
+   },
+   {
+    "w": "der Zucker",
+    "ipa": "/deːɐ̯ ˈtsʊkɐ/",
+    "ar": "السكر",
+    "pron": "دير تسوكِر",
+    "pos": "Nomen",
+    "ex": "Nimm nur wenig Zucker in den Kaffee.",
+    "ex_ar": "حط سكر قليل بس في القهوة.",
+    "rel": "süß",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "das Salz",
+    "ipa": "/das zalts/",
+    "ar": "الملح",
+    "pron": "داس زالتس",
+    "pos": "Nomen",
+    "ex": "Zu viel Salz ist ungesund.",
+    "ex_ar": "ملح كتير مش صحي.",
+    "rel": "salzig",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "die Kalorie",
+    "ipa": "/diː kaloˈʁiː/",
+    "ar": "الكالوري",
+    "pron": "دي كالوري",
+    "pos": "Nomen",
+    "ex": "Viele Kalorien stecken in Süßigkeiten.",
+    "ex_ar": "كالوري كتير في الحلويات.",
+    "rel": "die Energie",
+    "use": "الجمع: die Kalorien."
+   },
+   {
+    "w": "die Portion",
+    "ipa": "/diː pɔʁˈtsi̯oːn/",
+    "ar": "الحصة",
+    "pron": "دي پورتسيون",
+    "pos": "Nomen",
+    "ex": "Die Hälfte der Portion hätte gereicht.",
+    "ex_ar": "نص الحصة كان كفاية.",
+    "rel": "die Menge",
+    "use": "الجمع: die Portionen."
+   },
+   {
+    "w": "die Mahlzeit",
+    "ipa": "/diː ˈmaːltsaɪ̯t/",
+    "ar": "الوجبة",
+    "pron": "دي مالتسايت",
+    "pos": "Nomen",
+    "ex": "Drei Mahlzeiten am Tag sind für viele genug.",
+    "ex_ar": "تلات وجبات في اليوم كفاية لناس كتير.",
+    "rel": "das Essen",
+    "use": "الجمع: die Mahlzeiten."
+   },
+   {
+    "w": "das Frühstück",
+    "ipa": "/das ˈfʁyːʃtʏk/",
+    "ar": "الفطار",
+    "pron": "داس فروشتوك",
+    "pos": "Nomen",
+    "ex": "Ein paar Scheiben Brot sind ein gutes Frühstück.",
+    "ex_ar": "كام شريحة عيش فطار حلو.",
+    "rel": "frühstücken",
+    "use": "الجمع: die Frühstücke."
+   },
+   {
+    "w": "das Getränk",
+    "ipa": "/das ɡəˈtʁɛŋk/",
+    "ar": "المشروب",
+    "pron": "داس جِترينك",
+    "pos": "Nomen",
+    "ex": "Trink genug, vor allem Wasser.",
+    "ex_ar": "اشرب كفاية، خصوصًا مية.",
+    "rel": "trinken",
+    "use": "الجمع: die Getränke."
+   },
+   {
+    "w": "der Saft",
+    "ipa": "/deːɐ̯ zaft/",
+    "ar": "العصير",
+    "pron": "دير زافت",
+    "pos": "Nomen",
+    "ex": "Ein Glas Saft am Morgen reicht.",
+    "ex_ar": "كوباية عصير الصبح كفاية.",
+    "rel": "das Getränk",
+    "use": "الجمع: die Säfte."
+   },
+   {
+    "w": "die Diät",
+    "ipa": "/diː diˈɛːt/",
+    "ar": "الحمية",
+    "pron": "دي دييت",
+    "pos": "Nomen",
+    "ex": "Eine strenge Diät hilft selten langfristig.",
+    "ex_ar": "الحمية القاسية نادرًا بتساعد على المدى الطويل.",
+    "rel": "abnehmen",
+    "use": "الجمع: die Diäten."
+   },
+   {
+    "w": "sättigen",
+    "ipa": "/ˈzɛtɪɡn̩/",
+    "ar": "يشبع",
+    "pron": "زيتيجن",
+    "pos": "Verb",
+    "ex": "Gemüse sättigt, ohne viele Kalorien zu haben.",
+    "ex_ar": "الخضار بيشبع من غير كالوري كتير.",
+    "rel": "satt",
+    "use": "Partizip: gesättigt."
+   }
+  ],
+  "grammar": {
+   "title": "Mengenwörter",
+   "ar": "(1) viel/wenig قبل غير المعدود بدون نهاية: viel Zucker، wenig Salz. (2) viele/wenige قبل الجمع المعدود: viele Kalorien، wenige Portionen. (3) ein paar = كام واحد + جمع: ein paar Äpfel. (4) mehrere = كذا واحد + جمع: mehrere Portionen. (5) die Hälfte + von/Genitiv: die Hälfte der Portion. (6) genug بييجي قبل الاسم أو بعده: genug Wasser / Wasser genug (الأول أشيع). (7) zu viel / zu wenig = أكتر/أقل من اللازم. (8) kaum = بالعافية، وبيركز على النفي: kaum Zucker = سكر بالعافية.",
+   "examples": [
+    [
+     "Zu viel Zucker ist nicht gesund.",
+     "سكر كتير مش صحي."
+    ],
+    [
+     "Iss genug Gemüse zum Mittagessen.",
+     "كل خضار كفاية مع الغدا."
+    ],
+    [
+     "Ein paar Äpfel reichen als Snack.",
+     "كام تفاحة كفاية كسناكس."
+    ],
+    [
+     "Die Hälfte der Portion hätte gereicht.",
+     "نص الحصة كان كفاية."
+    ],
+    [
+     "Viele Kalorien stecken in Süßigkeiten.",
+     "كالوري كتير في الحلويات."
+    ],
+    [
+     "Man braucht genug Eiweiß für die Muskeln.",
+     "محتاج بروتين كفاية للعضلات."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie ernährst du dich?",
+    "ar": "بتتغذى إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich esse viel Gemüse und wenig Fleisch.",
+    "ar": "باكل خضار كتير ولحمة قليلة."
+   },
+   {
+    "spk": "A",
+    "text": "Und Süßigkeiten?",
+    "ar": "والحلويات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nur ein paar Stücke pro Woche, sonst wird es zu viel Zucker.",
+    "ar": "كام قطعة بس في الأسبوع، وإلا السكر يبقى كتير."
+   },
+   {
+    "spk": "A",
+    "text": "Trinkst du genug?",
+    "ar": "بتشرب كفاية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, mehrere Gläser Wasser am Tag.",
+    "ar": "أيوه، كذا كوباية مية في اليوم."
+   },
+   {
+    "spk": "A",
+    "text": "Und das Frühstück?",
+    "ar": "والفطار؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ein paar Scheiben Brot mit Eiweiß, das sättigt lange.",
+    "ar": "كام شريحة عيش مع بروتين، ده بيشبع طويل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Zu ___ Zucker ist nicht gesund.",
+    "options": [
+     "viel",
+     "viele",
+     "vieler",
+     "vielen"
+    ],
+    "answer": 0,
+    "why": "Zucker غير معدود → viel."
+   },
+   {
+    "type": "mcq",
+    "q": "___ Kalorien stecken in Süßigkeiten.",
+    "options": [
+     "Viele",
+     "Viel",
+     "Vieler",
+     "Vieles"
+    ],
+    "answer": 0,
+    "why": "Kalorien جمع → viele."
+   },
+   {
+    "type": "mcq",
+    "q": "Ein ___ Äpfel reichen als Snack.",
+    "options": [
+     "paar",
+     "Stück",
+     "Anzahl",
+     "Menge"
+    ],
+    "answer": 0,
+    "why": "ein paar + جمع."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Hälfte ___ Portion hätte gereicht.",
+    "options": [
+     "der",
+     "die",
+     "das",
+     "den"
+    ],
+    "answer": 0,
+    "why": "Genitiv: die Hälfte der Portion."
+   },
+   {
+    "type": "fill",
+    "q": "Man braucht ___ Eiweiß für die Muskeln.",
+    "answers": [
+     "genug"
+    ],
+    "why": "genug = كفاية."
+   },
+   {
+    "type": "fill",
+    "q": "Nimm nur ___ Zucker in den Kaffee.",
+    "answers": [
+     "wenig"
+    ],
+    "why": "wenig + غير معدود."
+   },
+   {
+    "type": "fill",
+    "q": "Eine strenge ___ hilft selten langfristig.",
+    "answers": [
+     "Diät"
+    ],
+    "why": "die Diät = الحمية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Gemüse",
+     "genug",
+     "Iss",
+     "Mittagessen",
+     "zum"
+    ],
+    "answer": "Iss genug Gemüse zum Mittagessen",
+    "hint": "كل خضار كفاية مع الغدا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "enthält",
+     "Fisch",
+     "viel",
+     "Eiweiß"
+    ],
+    "answer": "Fisch enthält viel Eiweiß",
+    "hint": "السمك فيه بروتين كتير."
+   },
+   {
+    "type": "tf",
+    "q": "Vor einem unzählbaren Nomen steht „viel“ ohne Endung.",
+    "answer": true,
+    "why": "viel Zucker."
+   },
+   {
+    "type": "tf",
+    "q": "„ein paar“ wird mit dem Singular verwendet.",
+    "answer": false,
+    "why": "بياخد جمع."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "سكر كتير مش صحي.",
+    "answers": [
+     "Zu viel Zucker ist nicht gesund"
+    ],
+    "why": "zu viel + غير معدود."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Gemüse sättigt, ohne viele Kalorien zu haben.",
+    "answers": [
+     "الخضار بيشبع من غير كالوري كتير",
+     "الخضروات تُشبع دون سعرات كثيرة."
+    ],
+    "why": "ohne ... zu + مصدر."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "das Eiweiß = ?",
+    "options": [
+     "البروتين",
+     "الدهون",
+     "السكر",
+     "الملح"
+    ],
+    "answer": 0,
+    "why": "das Eiweiß = البروتين."
+   },
+   {
+    "type": "mcq",
+    "q": "die Portion = ?",
+    "options": [
+     "الحصة",
+     "الوجبة",
+     "الحمية",
+     "الكالوري"
+    ],
+    "answer": 0,
+    "why": "die Portion = الحصة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Sie ernährt ___ vegetarisch.",
+    "options": [
+     "sich",
+     "ihn",
+     "sie",
+     "es"
+    ],
+    "answer": 0,
+    "why": "sich ernähren."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Salz",
+     "viel",
+     "Zu",
+     "ungesund",
+     "ist"
+    ],
+    "answer": "Zu viel Salz ist ungesund",
+    "hint": "ملح كتير مش صحي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Tag",
+     "Gläser",
+     "Mehrere",
+     "Wasser",
+     "am"
+    ],
+    "answer": "Mehrere Gläser Wasser am Tag",
+    "hint": "كذا كوباية مية في اليوم."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u20-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 20,
+  "unit_title": "Essen und Kochen",
+  "order": 3,
+  "title": "Ausgehen und Einkaufen: Vorlieben",
+  "goal": "Über Vorlieben beim Essen und Einkaufen sprechen und sie passend ausdrücken.",
+  "explain_ar": "الدرس ده عن الأكل برة والتسوق، وعن التعبير عن التفضيلات: (1) gern / lieber / am liebsten: Ich esse gern Fisch, lieber Gemüse, am liebsten Pasta. (2) mögen: Ich mag keinen Kaffee. (3) gefallen + Dativ: Der Markt gefällt mir. (4) vorziehen: Ich ziehe den Markt dem Supermarkt vor. (5) hätte lieber = كنت أفضل: Ich hätte lieber Tee. (6) schmecken + Dativ: Das schmeckt mir. وكلمات: das Restaurant (المطعم)، die Speisekarte (قائمة الطعام)، bestellen (يطلب)، der Kellner (الجرسون)، die Rechnung (الحساب)، das Trinkgeld (البقشيش)، das Café (الكافيه)، reservieren (يحجز)، die Vorspeise (المقبلات)، der Nachtisch (الحلو)، einkaufen (يتسوق)، der Markt (السوق)، die Kasse (الكاشير)، die Tüte (الكيس)، die Auswahl (التنوع)، probieren (يجرب)، schmecken (طعمه)، vorziehen (يفضل)، gefallen (يعجب).",
+  "vocab": [
+   {
+    "w": "das Restaurant",
+    "ipa": "/das ʁɛstoˈʁɑ̃ː/",
+    "ar": "المطعم",
+    "pron": "داس ريستورانت",
+    "pos": "Nomen",
+    "ex": "Am liebsten gehe ich in ein kleines Restaurant.",
+    "ex_ar": "أكتر حاجة بحب أروح مطعم صغير.",
+    "rel": "das Café",
+    "use": "الجمع: die Restaurants."
+   },
+   {
+    "w": "die Speisekarte",
+    "ipa": "/diː ˈʃpaɪ̯zəkaʁtə/",
+    "ar": "قائمة الطعام",
+    "pron": "دي شپايزِكارتِه",
+    "pos": "Nomen",
+    "ex": "Die Speisekarte gefällt mir sehr.",
+    "ex_ar": "قائمة الطعام عاجباني جدًا.",
+    "rel": "die Karte",
+    "use": "الجمع: die Speisekarten."
+   },
+   {
+    "w": "bestellen",
+    "ipa": "/bəˈʃtɛlən/",
+    "ar": "يطلب",
+    "pron": "بِشتيلِن",
+    "pos": "Verb",
+    "ex": "Ich bestelle lieber vegetarisch.",
+    "ex_ar": "بفضل أطلب نباتي.",
+    "rel": "die Bestellung",
+    "use": "Partizip: bestellt."
+   },
+   {
+    "w": "die Bestellung",
+    "ipa": "/diː bəˈʃtɛlʊŋ/",
+    "ar": "الطلب",
+    "pron": "دي بِشتيلونج",
+    "pos": "Nomen",
+    "ex": "Die Bestellung kam nach zehn Minuten.",
+    "ex_ar": "الطلب وصل بعد عشر دقايق.",
+    "rel": "bestellen",
+    "use": "الجمع: die Bestellungen."
+   },
+   {
+    "w": "der Kellner",
+    "ipa": "/deːɐ̯ ˈkɛlnɐ/",
+    "ar": "الجرسون",
+    "pron": "دير كيلنِر",
+    "pos": "Nomen",
+    "ex": "Der Kellner hat uns gut beraten.",
+    "ex_ar": "الجرسون نصحنا كويس.",
+    "rel": "die Kellnerin",
+    "use": "الجمع: die Kellner."
+   },
+   {
+    "w": "die Rechnung",
+    "ipa": "/diː ˈʁɛçnʊŋ/",
+    "ar": "الحساب",
+    "pron": "دي ريشنونج",
+    "pos": "Nomen",
+    "ex": "Die Rechnung möchte ich bitte getrennt.",
+    "ex_ar": "عايز الحساب منفصل لو سمحت.",
+    "rel": "bezahlen",
+    "use": "الجمع: die Rechnungen."
+   },
+   {
+    "w": "das Trinkgeld",
+    "ipa": "/das ˈtʁɪŋkɡɛlt/",
+    "ar": "البقشيش",
+    "pron": "داس ترينكجيلت",
+    "pos": "Nomen",
+    "ex": "Ich gebe lieber etwas mehr Trinkgeld.",
+    "ex_ar": "بفضل أدي بقشيش أكتر شوية.",
+    "rel": "die Rechnung",
+    "use": "الجمع: die Trinkgelder."
+   },
+   {
+    "w": "das Café",
+    "ipa": "/das kaˈfeː/",
+    "ar": "الكافيه",
+    "pron": "داس كافيه",
+    "pos": "Nomen",
+    "ex": "Am liebsten sitze ich im Café am Fenster.",
+    "ex_ar": "أكتر حاجة بحب أقعد في الكافيه جنب الشباك.",
+    "rel": "das Restaurant",
+    "use": "الجمع: die Cafés."
+   },
+   {
+    "w": "reservieren",
+    "ipa": "/ʁezɛʁˈviːʁən/",
+    "ar": "يحجز",
+    "pron": "ريزيرڤيرِن",
+    "pos": "Verb",
+    "ex": "Ich habe lieber vorher reserviert.",
+    "ex_ar": "فضلت أحجز قبلها.",
+    "rel": "die Reservierung",
+    "use": "Partizip: reserviert."
+   },
+   {
+    "w": "die Vorspeise",
+    "ipa": "/diː ˈfoːɐ̯ʃpaɪ̯zə/",
+    "ar": "المقبلات",
+    "pron": "دي فورشپايزِه",
+    "pos": "Nomen",
+    "ex": "Als Vorspeise nehme ich lieber eine Suppe.",
+    "ex_ar": "كمقبلات بفضل آخد شوربة.",
+    "rel": "der Nachtisch",
+    "use": "الجمع: die Vorspeisen."
+   },
+   {
+    "w": "der Nachtisch",
+    "ipa": "/deːɐ̯ ˈnaːxtɪʃ/",
+    "ar": "الحلو",
+    "pron": "دير ناختش",
+    "pos": "Nomen",
+    "ex": "Den Nachtisch teile ich lieber.",
+    "ex_ar": "الحلو بفضله نتقاسمه.",
+    "rel": "die Vorspeise",
+    "use": "الجمع: die Nachspeisen."
+   },
+   {
+    "w": "einkaufen",
+    "ipa": "/ˈaɪ̯nkaʊ̯fn̩/",
+    "ar": "يتسوق",
+    "pron": "أينكاوفن",
+    "pos": "Verb",
+    "ex": "Ich kaufe lieber auf dem Markt ein.",
+    "ex_ar": "بفضل أتسوق من السوق.",
+    "rel": "der Einkauf",
+    "use": "فعل منفصل. Partizip: eingekauft."
+   },
+   {
+    "w": "der Markt",
+    "ipa": "/deːɐ̯ maʁkt/",
+    "ar": "السوق",
+    "pron": "دير ماركت",
+    "pos": "Nomen",
+    "ex": "Der Markt gefällt mir besser als der Supermarkt.",
+    "ex_ar": "السوق عاجبني أكتر من السوبرماركت.",
+    "rel": "einkaufen",
+    "use": "الجمع: die Märkte."
+   },
+   {
+    "w": "die Kasse",
+    "ipa": "/diː ˈkasə/",
+    "ar": "الكاشير",
+    "pron": "دي كاسِه",
+    "pos": "Nomen",
+    "ex": "An der Kasse war eine lange Schlange.",
+    "ex_ar": "على الكاشير كان طابور طويل.",
+    "rel": "bezahlen",
+    "use": "الجمع: die Kassen."
+   },
+   {
+    "w": "die Tüte",
+    "ipa": "/diː ˈtyːtə/",
+    "ar": "الكيس",
+    "pron": "دي توتِه",
+    "pos": "Nomen",
+    "ex": "Ich nehme lieber eine Tüte mit.",
+    "ex_ar": "بفضل آخد كيس معايا.",
+    "rel": "die Tasche",
+    "use": "الجمع: die Tüten."
+   },
+   {
+    "w": "die Auswahl",
+    "ipa": "/diː ˈaʊ̯svaːl/",
+    "ar": "الاختيار / التنوع",
+    "pron": "دي أوسڤال",
+    "pos": "Nomen",
+    "ex": "Die Auswahl auf dem Markt ist größer.",
+    "ex_ar": "التنوع في السوق أكبر.",
+    "rel": "auswählen",
+    "use": "الجمع: die Auswahlen."
+   },
+   {
+    "w": "probieren",
+    "ipa": "/pʁoˈbiːʁən/",
+    "ar": "يجرب",
+    "pron": "پروبيرِن",
+    "pos": "Verb",
+    "ex": "Ich probiere lieber, bevor ich kaufe.",
+    "ex_ar": "بفضل أجرب قبل ما أشتري.",
+    "rel": "der Geschmack",
+    "use": "Partizip: probiert."
+   },
+   {
+    "w": "schmecken",
+    "ipa": "/ˈʃmɛkn̩/",
+    "ar": "يكون طعمه",
+    "pron": "شميكن",
+    "pos": "Verb",
+    "ex": "Das schmeckt mir besser als im Restaurant.",
+    "ex_ar": "ده طعمه أحلى عندي من المطعم.",
+    "rel": "der Geschmack",
+    "use": "schmecken + Dativ: Es schmeckt mir."
+   },
+   {
+    "w": "vorziehen",
+    "ipa": "/ˈfoːɐ̯tsiːən/",
+    "ar": "يفضل",
+    "pron": "فورتسيِن",
+    "pos": "Verb",
+    "ex": "Ich ziehe den Markt dem Supermarkt vor.",
+    "ex_ar": "بفضل السوق على السوبرماركت.",
+    "rel": "bevorzugen",
+    "use": "vorziehen + Akkusativ + Dativ. Partizip: vorgezogen."
+   },
+   {
+    "w": "gefallen",
+    "ipa": "/ɡəˈfaln̩/",
+    "ar": "يعجب",
+    "pron": "جِفالن",
+    "pos": "Verb",
+    "ex": "Das Café gefällt mir wegen der Atmosphäre.",
+    "ex_ar": "الكافيه عاجبني بسبب الجو.",
+    "rel": "der Gefallen",
+    "use": "gefallen + Dativ. Partizip: gefallen."
+   }
+  ],
+  "grammar": {
+   "title": "Vorlieben ausdrücken",
+   "ar": "(1) gern ثم lieber ثم am liebsten: Ich esse gern Fisch, lieber Gemüse, am liebsten Pasta. (2) mögen: Ich mag keinen Kaffee. (3) gefallen + Dativ: Der Markt gefällt mir. (4) vorziehen + Akkusativ + Dativ: Ich ziehe den Markt dem Supermarkt vor. (5) hätte lieber = كنت أفضل: Ich hätte lieber Tee. (6) schmecken + Dativ: Das schmeckt mir. (7) lieber بعد الفعل المصرّف: Ich gehe lieber ins Café.",
+   "examples": [
+    [
+     "Am liebsten gehe ich in ein kleines Restaurant.",
+     "أكتر حاجة بحب أروح مطعم صغير."
+    ],
+    [
+     "Ich esse gern Fisch, lieber Gemüse, am liebsten Pasta.",
+     "باكل سمك بحب، وخضار أكتر، ومكرونة أكتر حاجة."
+    ],
+    [
+     "Der Markt gefällt mir besser als der Supermarkt.",
+     "السوق عاجبني أكتر من السوبرماركت."
+    ],
+    [
+     "Ich ziehe den Markt dem Supermarkt vor.",
+     "بفضل السوق على السوبرماركت."
+    ],
+    [
+     "Ich hätte lieber Tee.",
+     "كنت أفضل شاي."
+    ],
+    [
+     "Das schmeckt mir besser als im Restaurant.",
+     "ده طعمه أحلى عندي من المطعم."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wo kaufst du lieber ein?",
+    "ar": "بتفضل تتسوق فين؟"
+   },
+   {
+    "spk": "B",
+    "text": "Am liebsten auf dem Markt, die Auswahl ist größer.",
+    "ar": "أكتر حاجة من السوق، التنوع أكبر."
+   },
+   {
+    "spk": "A",
+    "text": "Und im Restaurant?",
+    "ar": "وفي المطعم؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich esse gern Fisch, aber lieber vegetarisch.",
+    "ar": "باكل سمك بحب، بس نباتي أكتر."
+   },
+   {
+    "spk": "A",
+    "text": "Was bestellst du als Vorspeise?",
+    "ar": "بتطلب إيه كمقبلات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich hätte lieber eine Suppe.",
+    "ar": "كنت أفضل شوربة."
+   },
+   {
+    "spk": "A",
+    "text": "Gefällt dir das Café hier?",
+    "ar": "الكافيه هنا عاجبك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sehr. Aber ich ziehe das kleine Café um die Ecke vor.",
+    "ar": "أيوه جدًا. بس بفضل الكافيه الصغير اللي على الناصية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Am ___ gehe ich in ein kleines Restaurant.",
+    "options": [
+     "liebsten",
+     "lieber",
+     "gern",
+     "gernsten"
+    ],
+    "answer": 0,
+    "why": "am liebsten = أكتر حاجة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich esse gern Fisch, ___ Gemüse.",
+    "options": [
+     "lieber",
+     "am liebsten",
+     "gern",
+     "mehr"
+    ],
+    "answer": 0,
+    "why": "lieber = أكتر."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Markt ___ mir besser als der Supermarkt.",
+    "options": [
+     "gefällt",
+     "gefallen",
+     "gefallt",
+     "gefalle"
+    ],
+    "answer": 0,
+    "why": "der Markt مفرد → gefällt."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich ziehe den Markt ___ Supermarkt vor.",
+    "options": [
+     "dem",
+     "den",
+     "der",
+     "des"
+    ],
+    "answer": 0,
+    "why": "vorziehen + Dativ: dem Supermarkt."
+   },
+   {
+    "type": "fill",
+    "q": "Ich ___ lieber Tee.",
+    "answers": [
+     "hätte"
+    ],
+    "why": "hätte lieber = كنت أفضل."
+   },
+   {
+    "type": "fill",
+    "q": "Das ___ mir besser als im Restaurant.",
+    "answers": [
+     "schmeckt"
+    ],
+    "why": "schmecken + Dativ."
+   },
+   {
+    "type": "fill",
+    "q": "Ich probiere lieber, bevor ich ___.",
+    "answers": [
+     "kaufe"
+    ],
+    "why": "kaufen: ich kaufe."
+   },
+   {
+    "type": "order",
+    "words": [
+     "lieber",
+     "Markt",
+     "Ich",
+     "auf",
+     "ein",
+     "dem",
+     "kaufe"
+    ],
+    "answer": "Ich kaufe lieber auf dem Markt ein",
+    "hint": "بفضل أتسوق من السوق."
+   },
+   {
+    "type": "order",
+    "words": [
+     "gebe",
+     "Trinkgeld",
+     "lieber",
+     "etwas",
+     "mehr",
+     "Ich"
+    ],
+    "answer": "Ich gebe lieber etwas mehr Trinkgeld",
+    "hint": "بفضل أدي بقشيش أكتر شوية."
+   },
+   {
+    "type": "tf",
+    "q": "am liebsten drückt die stärkste Vorliebe aus.",
+    "answer": true,
+    "why": "gern ثم lieber ثم am liebsten."
+   },
+   {
+    "type": "tf",
+    "q": "gefallen steht mit dem Akkusativ.",
+    "answer": false,
+    "why": "gefallen + Dativ."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بفضل السوق على السوبرماركت.",
+    "answers": [
+     "Ich ziehe den Markt dem Supermarkt vor"
+    ],
+    "why": "vorziehen + Akkusativ + Dativ."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Rechnung möchte ich bitte getrennt.",
+    "answers": [
+     "عايز الحساب منفصل لو سمحت",
+     "أريد الفاتورة منفصلة من فضلك."
+    ],
+    "why": "getrennt = منفصل."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Speisekarte = ?",
+    "options": [
+     "قائمة الطعام",
+     "الحساب",
+     "البقشيش",
+     "المقبلات"
+    ],
+    "answer": 0,
+    "why": "die Speisekarte = قائمة الطعام."
+   },
+   {
+    "type": "mcq",
+    "q": "die Auswahl = ?",
+    "options": [
+     "الاختيار",
+     "الكيس",
+     "الكاشير",
+     "السوق"
+    ],
+    "answer": 0,
+    "why": "die Auswahl = الاختيار."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Ich esse ___ Pasta.",
+    "options": [
+     "am liebsten",
+     "lieber",
+     "gern",
+     "mehr"
+    ],
+    "answer": 0,
+    "why": "am liebsten = أكتر حاجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "lieber",
+     "vorher",
+     "Ich",
+     "reserviert",
+     "habe"
+    ],
+    "answer": "Ich habe lieber vorher reserviert",
+    "hint": "فضلت أحجز قبلها."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mir",
+     "Café",
+     "Das",
+     "der",
+     "gefällt",
+     "Atmosphäre",
+     "wegen"
+    ],
+    "answer": "Das Café gefällt mir wegen der Atmosphäre",
+    "hint": "الكافيه عاجبني بسبب الجو."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u20-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 20,
+  "unit_title": "Essen und Kochen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 20: In der Küche: Passiv in Prozessen · Ernährung und Gesundheit: Mengenwörter · Ausgehen und Einkaufen: Vorlieben",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 20 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 20. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (In der Küche: Passiv in Prozessen / Ernährung und Gesundheit: Mengenwörter / Ausgehen und Einkaufen: Vorlieben). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "gefallen",
+    "ipa": "/ɡəˈfaln̩/",
+    "ar": "يعجب",
+    "pron": "جِفالن",
+    "pos": "Verb",
+    "ex": "Das Café gefällt mir wegen der Atmosphäre.",
+    "ex_ar": "الكافيه عاجبني بسبب الجو.",
+    "rel": "der Gefallen",
+    "use": "gefallen + Dativ. Partizip: gefallen."
+   },
+   {
+    "w": "das Salz",
+    "ipa": "/das zalts/",
+    "ar": "الملح",
+    "pron": "داس زالتس",
+    "pos": "Nomen",
+    "ex": "Zu viel Salz ist ungesund.",
+    "ex_ar": "ملح كتير مش صحي.",
+    "rel": "salzig",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "die Auswahl",
+    "ipa": "/diː ˈaʊ̯svaːl/",
+    "ar": "الاختيار / التنوع",
+    "pron": "دي أوسڤال",
+    "pos": "Nomen",
+    "ex": "Die Auswahl auf dem Markt ist größer.",
+    "ex_ar": "التنوع في السوق أكبر.",
+    "rel": "auswählen",
+    "use": "الجمع: die Auswahlen."
+   },
+   {
+    "w": "der Teig",
+    "ipa": "/deːɐ̯ taɪ̯k/",
+    "ar": "العجين",
+    "pron": "دير تايك",
+    "pos": "Nomen",
+    "ex": "Der Teig muss zehn Minuten ruhen.",
+    "ex_ar": "العجين لازم يرتاح عشر دقايق.",
+    "rel": "backen",
+    "use": "الجمع: die Teige."
+   },
+   {
+    "w": "das Gewürz",
+    "ipa": "/das ɡəˈvʏʁts/",
+    "ar": "البهار",
+    "pron": "داس جِڤورتس",
+    "pos": "Nomen",
+    "ex": "Die Gewürze werden erst am Ende hinzugefügt.",
+    "ex_ar": "البهارات بتتضاف في الآخر بس.",
+    "rel": "würzen",
+    "use": "الجمع: die Gewürze."
+   },
+   {
+    "w": "braten",
+    "ipa": "/ˈbʁaːtn̩/",
+    "ar": "يقلي",
+    "pron": "براتن",
+    "pos": "Verb",
+    "ex": "Das Fleisch wird in der Pfanne gebraten.",
+    "ex_ar": "اللحمة بتتقلي في الطاسة.",
+    "rel": "die Pfanne",
+    "use": "Partizip: gebraten."
+   },
+   {
+    "w": "probieren",
+    "ipa": "/pʁoˈbiːʁən/",
+    "ar": "يجرب",
+    "pron": "پروبيرِن",
+    "pos": "Verb",
+    "ex": "Ich probiere lieber, bevor ich kaufe.",
+    "ex_ar": "بفضل أجرب قبل ما أشتري.",
+    "rel": "der Geschmack",
+    "use": "Partizip: probiert."
+   },
+   {
+    "w": "die Speisekarte",
+    "ipa": "/diː ˈʃpaɪ̯zəkaʁtə/",
+    "ar": "قائمة الطعام",
+    "pron": "دي شپايزِكارتِه",
+    "pos": "Nomen",
+    "ex": "Die Speisekarte gefällt mir sehr.",
+    "ex_ar": "قائمة الطعام عاجباني جدًا.",
+    "rel": "die Karte",
+    "use": "الجمع: die Speisekarten."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in Prozessbeschreibungen",
+   "ar": "(1) في الوصفة بنحكي إيه بيحصل من غير فاعل: Zuerst wird das Gemüse gewaschen. (2) الترتيب: ظرف + werden + فاعل + Partizip II. (3) werden بيتكرر مع كل خطوة: Dann wird geschnitten, danach wird gebraten. (4) مع الأفعال الشرطية: Der Teig muss zehn Minuten ruhen / Das Fleisch muss gut gewürzt werden. (5) بديل شائع: man + الفعل: Man wäscht das Gemüse zuerst. (6) زمن الماضي في الوصفة: wurde + Partizip II (Es wurde alles vorbereitet). (7) الفاعل في المجهول بيتحوّل لفاعل الجملة وبياخد Nominativ.",
+   "examples": [
+    [
+     "Zuerst wird das Gemüse gewaschen.",
+     "الأول الخضار بيتغسل."
+    ],
+    [
+     "Danach wird es klein geschnitten.",
+     "بعدين بيتقطع صغير."
+    ],
+    [
+     "Das Fleisch wird in der Pfanne gebraten.",
+     "اللحمة بتتقلي في الطاسة."
+    ],
+    [
+     "Der Teig muss zehn Minuten ruhen.",
+     "العجين لازم يرتاح عشر دقايق."
+    ],
+    [
+     "Zum Schluss wird alles gewürzt und serviert.",
+     "في الآخر كل حاجة بتتبل وتتقدم."
+    ],
+    [
+     "Die Teller werden auf den Tisch gestellt.",
+     "الأطباق بتتحط على الترابيزة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie kochst du die Nudeln?",
+    "ar": "بتسلق المكرونة إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zuerst wird Wasser gekocht, dann werden die Nudeln zehn Minuten gekocht.",
+    "ar": "الأول المية بتتسلق، بعدين المكرونة بتتسلق عشر دقايق."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Soße?",
+    "ar": "والصوص؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Zutaten werden klein geschnitten und langsam gerührt.",
+    "ar": "المكونات بتتقطع صغير وبتتقلب بهدوء."
+   },
+   {
+    "spk": "A",
+    "text": "Wann wird gewürzt?",
+    "ar": "بيتبل إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zum Schluss, sonst wird es zu salzig.",
+    "ar": "في الآخر، وإلا هيبقى مالح أوي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"gefallen\" auf Arabisch?",
+    "options": [
+     "يعجب",
+     "يطلب",
+     "يتبل",
+     "يقطع"
+    ],
+    "answer": 0,
+    "why": "gefallen = يعجب"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Salz\" auf Arabisch?",
+    "options": [
+     "الملح",
+     "المعلقة",
+     "السوق",
+     "يخلط"
+    ],
+    "answer": 0,
+    "why": "das Salz = الملح"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Auswahl\" auf Arabisch?",
+    "options": [
+     "الاختيار / التنوع",
+     "الطلب",
+     "الطاسة",
+     "الفاكهة"
+    ],
+    "answer": 0,
+    "why": "die Auswahl = الاختيار / التنوع"
+   },
+   {
+    "type": "fill",
+    "q": "___ muss zehn Minuten ruhen.",
+    "answers": [
+     "Der Teig"
+    ],
+    "why": "الكلمة المناسبة هنا: der Teig (العجين)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "ich",
+     "bevor",
+     "Ich",
+     "lieber",
+     "probiere",
+     "kaufe"
+    ],
+    "answer": "Ich probiere lieber, bevor ich kaufe",
+    "hint": "يجرب"
+   },
+   {
+    "type": "mcq",
+    "q": "Zu ___ Zucker ist nicht gesund.",
+    "options": [
+     "viel",
+     "viele",
+     "vieler",
+     "vielen"
+    ],
+    "answer": 0,
+    "why": "غير معدود → viel."
+   },
+   {
+    "type": "mcq",
+    "q": "Zuerst ___ das Gemüse gewaschen.",
+    "options": [
+     "wird",
+     "werden",
+     "ist",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "Passiv مفرد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Die",
+     "gefällt",
+     "Speisekarte",
+     "sehr",
+     "mir"
+    ],
+    "answer": "Die Speisekarte gefällt mir sehr",
+    "hint": "قائمة الطعام"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الكافيه عاجبني بسبب الجو.",
+    "answers": [
+     "Das Café gefällt mir wegen der Atmosphäre."
+    ],
+    "why": "الكافيه عاجبني بسبب الجو. = Das Café gefällt mir wegen der Atmosphäre."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ملح كتير مش صحي.",
+    "answers": [
+     "Zu viel Salz ist ungesund."
+    ],
+    "why": "ملح كتير مش صحي. = Zu viel Salz ist ungesund."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Auswahl auf dem Markt ist größer.",
+    "answers": [
+     "التنوع في السوق أكبر."
+    ],
+    "why": "Die Auswahl auf dem Markt ist größer. = التنوع في السوق أكبر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Teig muss zehn Minuten ruhen.",
+    "answers": [
+     "العجين لازم يرتاح عشر دقايق."
+    ],
+    "why": "Der Teig muss zehn Minuten ruhen. = العجين لازم يرتاح عشر دقايق."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Gewürz\"?",
+    "options": [
+     "يخلط",
+     "البهار",
+     "الحساب",
+     "يطلب"
+    ],
+    "answer": 1,
+    "why": "das Gewürz = البهار"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"braten\"?",
+    "options": [
+     "صحي",
+     "يقلي",
+     "العصير",
+     "يتسوق"
+    ],
+    "answer": 1,
+    "why": "braten = يقلي"
+   },
+   {
+    "type": "order",
+    "words": [
+     "kaufe",
+     "lieber",
+     "ich",
+     "Ich",
+     "probiere",
+     "bevor"
+    ],
+    "answer": "Ich probiere lieber, bevor ich kaufe",
+    "hint": "يجرب"
+   },
+   {
+    "type": "order",
+    "words": [
+     "mir",
+     "sehr",
+     "Die",
+     "gefällt",
+     "Speisekarte"
+    ],
+    "answer": "Die Speisekarte gefällt mir sehr",
+    "hint": "قائمة الطعام"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
