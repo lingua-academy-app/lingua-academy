@@ -31,10 +31,12 @@ const PLAN = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/de-plan.json'), '
 const MODELS = (process.env.GEN_MODELS || 'gemini-3.1-flash-lite,gemini-3.5-flash-lite,gemini-3.8-flash-lite').split(',');
 const REV = 2026120812; // content revision stamp: newer than anything seeded, so the live DB re-imports these lessons
 
+const VOCN_OF = { A1: "17-18", A2: "17-20", B1: "18-20", B2: "18-22" };
+const SPEC_OF = (level) => SPEC.replace("${VOCN}", VOCN_OF[level] || "16-18");
 const SPEC = `Return ONE JSON object (no markdown fences) with exactly these fields:
 {"id","lang":"de","level","unit":int,"unit_title","order":int,"title","goal",
 "explain_ar": Egyptian Arabic explanation of the lesson, 90-140 words, natural Egyptian dialect, quoting the German examples inline,
-"vocab":[12-16 items {"w": German word or phrase, "ipa": IPA in slashes, "ar": Egyptian Arabic meaning, "pron": pronunciation written in Arabic letters, "pos": German part of speech (Nomen, Verb, Adjektiv, Adverb, Präposition, Phrase ...), "ex": natural German example sentence, "ex_ar": its Arabic translation, "rel": related words (synonym / opposite / word family) with a short Arabic gloss, "use": one Arabic sentence on when and how to use the word, including a usage trap if there is one}],
+"vocab":[\${VOCN} items {"w": German word or phrase, "ipa": IPA in slashes, "ar": Egyptian Arabic meaning, "pron": pronunciation written in Arabic letters, "pos": German part of speech (Nomen, Verb, Adjektiv, Adverb, Präposition, Phrase ...), "ex": natural German example sentence, "ex_ar": its Arabic translation, "rel": related words (synonym / opposite / word family) with a short Arabic gloss, "use": one Arabic sentence on when and how to use the word, including a usage trap if there is one}],
 "grammar":{"title","ar": Arabic explanation 60-120 words,"examples":[5-6 pairs ["German sentence","Arabic translation"]],"mistakes":[2-3 triples ["wrong German","correct German","Arabic why"]]},
 "dialogue":[6-8 lines {"spk":"A" or "B","text": German,"ar": Arabic}],
 "exercises":[12-14 items, mixed: {"type":"mcq","q","options":[4 distinct strings],"answer":index,"why":Arabic}, {"type":"tf","q","answer":true|false,"why":Arabic}, {"type":"fill","q":"German sentence with ___","answers":[accepted strings],"why":Arabic}, {"type":"order","words":[shuffled words],"answer":"correct German sentence","hint":Arabic}, {"type":"translate","dir":"ar2t"|"t2ar","prompt","answers":[accepted strings],"why":Arabic}],
@@ -69,10 +71,12 @@ async function gem(system, user, tries = 8) {
   throw last;
 }
 
-function extra(l) {
+const MINW = { A1: 17, A2: 17, B1: 18, B2: 18 };
+function extra(l, level) {
   const e = [];
   const v = l.vocab || [];
-  if (v.length < 12) e.push('vocab<12');
+  const min = MINW[level] || 16;
+  if (v.length < min) e.push('vocab<' + min + ' (' + v.length + ')');
   for (const w of v) if (!w.ipa || !w.rel || !w.use) { e.push('vocab missing ipa/rel/use: ' + w.w); break; }
   if (!(l.grammar && Array.isArray(l.grammar.mistakes) && l.grammar.mistakes.length >= 2)) e.push('grammar.mistakes');
   if (!(l.exercises && l.exercises.length >= 12)) e.push('exercises<12');
@@ -84,18 +88,18 @@ async function one(level, unit, ord, unitTitle, topic) {
   const want = { id: `de-${level.toLowerCase()}-u${unit}-l${ord}`, lang: 'de', level, unit, order: ord };
   const f = path.join(DIR, want.id + '.json');
   if (fs.existsSync(f)) return 'cached ' + want.id;
-  const sys = `You are an expert CEFR ${level} German curriculum writer for Egyptian Arabic-speaking adults. ${SPEC}`;
+  const SPEC = SPEC_OF(level); const sys = `You are an expert CEFR ${level} German curriculum writer for Egyptian Arabic-speaking adults. ${SPEC}`;
   const user = `Write lesson ${want.id}: lang "de", level "${level}", unit ${unit} titled "${unitTitle}", order ${ord}, topic "${topic}". Use exactly these id, lang, level, unit, unit_title, order values.`;
   let lesson, errs = ['not generated'];
   for (let a = 0; a < 4 && errs.length; a++) {
     lesson = await gem(sys, user + (a ? ` The previous attempt had these problems, fix them: ${errs.join('; ')}` : ''));
-    errs = [...validate(lesson, want), ...extra(lesson)];
+    errs = [...validate(lesson, want), ...extra(lesson, level)];
   }
   if (errs.length) return 'FAILED ' + want.id + ': ' + errs.join('; ');
   const rsys = `You are a strict native German teacher and an Egyptian Arabic editor reviewing a CEFR ${level} German lesson for Arabic speakers. Check every German sentence for correctness, naturalness, article/case endings, verb position, and CEFR level fit; check every Arabic translation; check that each mcq has exactly one correct option and the answer index points to it; check fill answers and order permutations. Fix every problem. Return the full corrected lesson as ONE JSON object in the same format, plus a top-level field "review_changes": array of short strings (empty array if none). ${SPEC}`;
   let rev, changes = [];
   try { rev = await gem(rsys, JSON.stringify(lesson)); changes = rev.review_changes || []; delete rev.review_changes; } catch (e) { rev = null; }
-  const e2 = rev ? [...validate(rev, want), ...extra(rev)] : ['no reviewer output'];
+  const e2 = rev ? [...validate(rev, want), ...extra(rev, level)] : ['no reviewer output'];
   const final = rev && !e2.length ? rev : lesson;
   final.reviewed = { by: rev && !e2.length ? 'gemini-second-pass' : 'gemini-first-pass-only', changes: rev && !e2.length ? changes : ['reviewer failed: ' + e2.join('; ')], at: new Date().toISOString().slice(0, 10), humanReviewed: false };
   for (const q of [...(final.exercises || []), ...(final.quiz || [])].filter(x => x.type === 'mcq')) {
