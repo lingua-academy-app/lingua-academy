@@ -28,7 +28,7 @@ const KEY = fs.readFileSync(process.env.GEMINI_KEY_FILE || '/home/sandbox/.vault
 const DIR = process.env.GEN_DIR || '/tmp/gen-de';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PLAN = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/de-plan.json'), 'utf8'));
-const MODELS = (process.env.GEN_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash-lite').split(',');
+const MODELS = (process.env.GEN_MODELS || 'gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite').split(',');
 const REV = 2026120812; // content revision stamp: newer than anything seeded, so the live DB re-imports these lessons
 
 const VOCN_OF = { A1: "17-18", A2: "17-20", B1: "18-20", B2: "18-22" };
