@@ -7,278 +7,515 @@
   "unit_title": "Beruf und Wirtschaft",
   "order": 1,
   "title": "Besprechungen, E-Mails und Verhandlungen",
-  "goal": "إتقان لغة الاجتماعات الرسمية وكتابة الإيميلات المهنية وإدارة المفاوضات في بيئة العمل الألمانية.",
-  "explain_ar": "أهلاً بيك يا صديقي في مستوى B2 المهني. عشان تنجح في شغل آلمانى، لازم تعرف إزاي تدير اجتماعات (Meetings) وتكتب إيميلات رسمية بطريقة احترافية. مثلاً لما تحب تبدأ اجتماع، بتقول 'Ich schlage vor, wir kommen zum Punkt' (بقترح ندخل في صوضوع على طول). وفي الإيميلات، بنستخدم صيغ مهذبة زي 'Bezug nehmend auf Ihre E-Mail' (إشارةً إلى إيميلكم). كمان في المفاوضات (Verhandlungen)، استخدام الكونجونتيف الثاني زي 'Wir wären bereit, einen Rabatt zu gewähren' بيخليك تبدو محترف ودبلوماسي جداً.",
+  "goal": "Besprechungen und Verhandlungen sprachlich sicher führen: Vorschläge machen, Bedenken äußern, Ergebnisse festhalten.",
+  "explain_ar": "الدرس ده عن الاجتماعات والمراسلات والتفاوض في بيئة العمل. هتتعلم إزاي تقترح بأدب باستخدام Konjunktiv II: Ich würde vorschlagen, dass wir ...، وإزاي تعترض من غير ما تخاصم: Da habe ich Bedenken، وإزاي تتفق وتثبّت النتيجة: Wir haben uns darauf geeinigt, dass ... . وكمان اللغة الرسمية في الإيميلات: Sehr geehrte Damen und Herren، Mit freundlichen Grüßen، bezugnehmend auf Ihre Mail. والكلمات المهمة: die Tagesordnung (جدول الأعمال)، der Beschluss (القرار)، die Vereinbarung (الاتفاق)، der Kompromiss (الحل الوسط)، verhandeln (يتفاوض)، das Angebot (العرض)، die Forderung (المطلب)، nachgeben (يتنازل)، sich einigen auf (يتفق على)، die Rücksprache (التشاور)، die Rückmeldung (الرد/التعليق)، verbindlich (ملزم)، die Vollmacht (التفويض)، der Einwand (الاعتراض)، berücksichtigen (يراعي)، zusichern (يؤكد/يضمن).",
   "vocab": [
    {
     "w": "die Besprechung",
-    "ar": "اجتماع / مقابلة عمل",
-    "pron": "دي بيشبروشونج",
+    "ipa": "/diː bəˈʃpʁɛçʊŋ/",
+    "ar": "الاجتماع",
+    "pron": "دي بشپريشونج",
     "pos": "Nomen",
-    "ex": "Wir haben heute Nachmittag eine wichtige Besprechung.",
-    "ex_ar": "عندنا اجتماع مهم النهاردة بعد الظهر."
+    "ex": "Die Besprechung wurde auf Donnerstag verschoben.",
+    "ex_ar": "الاجتماع اتأجل للخميس.",
+    "rel": "die Sitzung (الجلسة) · besprechen (يناقش)",
+    "use": "اجتماع عمل منظم. الفرق عن die Sitzung: Besprechung أشمل وأقل رسمية شوية."
+   },
+   {
+    "w": "die Tagesordnung",
+    "ipa": "/diː ˈtaːɡəsˌʔɔʁdnʊŋ/",
+    "ar": "جدول الأعمال",
+    "pron": "دي تاجسأوردونج",
+    "pos": "Nomen",
+    "ex": "Der Punkt steht nicht auf der Tagesordnung.",
+    "ex_ar": "النقطة دي مش في جدول الأعمال.",
+    "rel": "die Ordnung (الترتيب) · der Punkt (النقطة)",
+    "use": "التعبير الثابت: auf der Tagesordnung stehen = يكون في جدول الأعمال."
+   },
+   {
+    "w": "der Beschluss",
+    "ipa": "/deːɐ̯ bəˈʃlʊs/",
+    "ar": "القرار",
+    "pron": "دير بشلوس",
+    "pos": "Nomen",
+    "ex": "Der Beschluss wurde einstimmig gefasst.",
+    "ex_ar": "القرار اتاخد بالإجماع.",
+    "rel": "beschließen (يقرر) · die Entscheidung (القرار)",
+    "use": "einen Beschluss fassen = يتخذ قرار (تعبير ثابت). الجمع die Beschlüsse."
+   },
+   {
+    "w": "die Vereinbarung",
+    "ipa": "/diː fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/",
+    "ar": "الاتفاق",
+    "pron": "دي فيرأينبارونج",
+    "pos": "Nomen",
+    "ex": "Wir haben eine mündliche Vereinbarung getroffen.",
+    "ex_ar": "عملنا اتفاق شفهي.",
+    "rel": "vereinbaren (يتفق) · der Vertrag (العقد)",
+    "use": "eine Vereinbarung treffen = يتوصل لاتفاق. أقل رسمية من العقد."
+   },
+   {
+    "w": "der Kompromiss",
+    "ipa": "/deːɐ̯ kɔmˈpʁoːmɪs/",
+    "ar": "الحل الوسط",
+    "pron": "دير كومپروميس",
+    "pos": "Nomen",
+    "ex": "Am Ende fanden wir einen Kompromiss.",
+    "ex_ar": "في الآخر لقينا حل وسط.",
+    "rel": "nachgeben (يتنازل) · die Einigung (الاتفاق)",
+    "use": "الجمع die Kompromisse. einen Kompromiss finden = يلاقي حل وسط."
+   },
+   {
+    "w": "verhandeln",
+    "ipa": "/fɛɐ̯ˈhandl̩n/",
+    "ar": "يتفاوض",
+    "pron": "فيرهاندلن",
+    "pos": "Verb",
+    "ex": "Wir verhandeln seit drei Wochen über den Preis.",
+    "ex_ar": "إحنا بنتفاوض على السعر من تلات أسابيع.",
+    "rel": "die Verhandlung (المفاوضة) · feilschen (يفاصل)",
+    "use": "verhandeln über + Akkusativ أو mit + Dativ للشخص. الماضي: hat verhandelt."
    },
    {
     "w": "die Verhandlung",
-    "ar": "مفاوضة / تفاوض",
+    "ipa": "/diː fɛɐ̯ˈhandlʊŋ/",
+    "ar": "المفاوضة / الجلسة القضائية",
     "pron": "دي فيرهاندلونج",
     "pos": "Nomen",
-    "ex": "Die Verhandlungen mit dem neuen Partner waren erfolgreich.",
-    "ex_ar": "المفاوضات مع الشريك الجديد كانت ناجحة."
+    "ex": "Die Verhandlungen waren zäh.",
+    "ex_ar": "المفاوضات كانت صعبة.",
+    "use": "الجمع die Verhandlungen. وكمان معناها جلسة محكمة.",
+    "rel": "verhandeln (يتفاوض) · das Gespräch (المحادثة)"
    },
    {
-    "w": "der Rabatt",
-    "ar": "خصم / تخفيض",
-    "pron": "دير راباط",
+    "w": "das Angebot",
+    "ipa": "/das ˈanɡəboːt/",
+    "ar": "العرض",
+    "pron": "داس آنجبوت",
     "pos": "Nomen",
-    "ex": "Können Sie uns einen Rabatt von fünf Prozent gewähren?",
-    "ex_ar": "ممكن تمنحونا خصم خمسة في المية؟"
+    "ex": "Ihr Angebot liegt über unserem Budget.",
+    "ex_ar": "عرضكم أعلى من ميزانيتنا.",
+    "rel": "anbieten (يعرض) · die Nachfrage (الطلب)",
+    "use": "الجمع die Angebote. ein Angebot machen = يقدّم عرض."
    },
    {
-    "w": "vorschlagen",
-    "ar": "يقترح",
-    "pron": "فورشلاجن",
-    "pos": "Verb",
-    "ex": "Ich schlage vor, dass wir das Projekt nächste Woche besprechen.",
-    "ex_ar": "أنا بقترح نناقش المشروع الأسبوع الجاي."
+    "w": "die Forderung",
+    "ipa": "/diː ˈfɔʁdəʁʊŋ/",
+    "ar": "المطلب",
+    "pron": "دي فورديرونج",
+    "pos": "Nomen",
+    "ex": "Diese Forderung können wir nicht erfüllen.",
+    "ex_ar": "المطلب ده مش نقدر نلبّيه.",
+    "rel": "fordern (يطالب) · die Bedingung (الشرط)",
+    "use": "الجمع die Forderungen. eine Forderung erfüllen = يلبي مطلب."
    },
    {
-    "w": "vereinbaren",
-    "ar": "يتفق على / يعقد اتفاق",
-    "pron": "فيريْنبارين",
+    "w": "nachgeben",
+    "ipa": "/ˈnaːxɡeːbn̩/",
+    "ar": "يتنازل",
+    "pron": "ناخجيبن",
     "pos": "Verb",
-    "ex": "Wir haben einen neuen Termin für das Meeting vereinbart.",
-    "ex_ar": "اتفقنا على معاد جديد للميتينج."
+    "ex": "In diesem Punkt sind wir nicht nachgegeben.",
+    "ex_ar": "في النقطة دي إحنا ماتنازلناش.",
+    "rel": "der Kompromiss (الحل الوسط) · nachlassen (يخفف)",
+    "use": "فعل منفصل: gibt nach، hat nachgegeben. غير منتظم."
+   },
+   {
+    "w": "sich einigen auf",
+    "ipa": "/zɪç ˈaɪ̯nɪɡn̩ aʊ̯f/",
+    "ar": "يتفق على",
+    "pron": "زيش أينيجن أوف",
+    "pos": "Verb",
+    "ex": "Wir haben uns auf einen Termin geeinigt.",
+    "ex_ar": "اتفقنا على ميعاد.",
+    "rel": "die Einigung (الاتفاق) · sich verständigen (يتفاهم)",
+    "use": "sich einigen auf + Akkusativ، أو mit + Dativ للشخص."
+   },
+   {
+    "w": "die Rücksprache",
+    "ipa": "/diː ˈʁʏkʃpʁaːxə/",
+    "ar": "التشاور",
+    "pron": "دي روكشپراخِه",
+    "pos": "Nomen",
+    "ex": "Ich halte Rücksprache mit der Geschäftsführung.",
+    "ex_ar": "هتشاور مع الإدارة.",
+    "rel": "sich absprechen (يتشاور) · die Absprache (التنسيق)",
+    "use": "Rücksprache halten mit + Dativ = يتشاور مع. شائعة جدًا في الشغل."
+   },
+   {
+    "w": "der Entwurf",
+    "ipa": "/deːɐ̯ ɛntˈvʊʁf/",
+    "ar": "المسودة",
+    "pron": "دير إنتڤورف",
+    "pos": "Nomen",
+    "ex": "Der Entwurf des Vertrags liegt bei.",
+    "ex_ar": "مسودة العقد مرفقة.",
+    "rel": "entwerfen (يصوغ) · die Skizze (الرسم المبدئي)",
+    "use": "الجمع die Entwürfe. im Entwurf = في المسودة."
+   },
+   {
+    "w": "die Rückmeldung",
+    "ipa": "/diː ˈʁʏkmɛldʊŋ/",
+    "ar": "الرد / الملاحظات",
+    "pron": "دي روكميلدونج",
+    "pos": "Nomen",
+    "ex": "Bitte geben Sie uns bis Freitag eine Rückmeldung.",
+    "ex_ar": "ابعتولنا رد قبل الجمعة لو سمحتوا.",
+    "rel": "sich melden (يتواصل) · die Antwort (الرد)",
+    "use": "الجمع die Rückmeldungen. في الشغل أشهر من Antwort لما تكون ملاحظات."
    },
    {
     "w": "verbindlich",
-    "ar": "ملزم / رسمي",
-    "pron": "فربيندليش",
+    "ipa": "/fɛɐ̯ˈbɪntlɪç/",
+    "ar": "ملزم",
+    "pron": "فيربينتليش",
     "pos": "Adjektiv",
-    "ex": "Dieses Angebot ist zwei Wochen lang verbindlich.",
-    "ex_ar": "العرض ده ملزم لمدة أسبوعين."
-   },
-   {
-    "w": "bezugnehmend auf",
-    "ar": "إشارةً إلى / استناداً إلى",
-    "pron": "بتسوجنيميند أوف",
-    "pos": "Präpositionalphrase",
-    "ex": "Bezug nehmend auf Ihr Schreiben vom Montag...",
-    "ex_ar": "إشارةً إلى خطابكم بتاريخ الاتنين..."
+    "ex": "Das Angebot ist bis Montag verbindlich.",
+    "ex_ar": "العرض ملزم لحد الاتنين.",
+    "rel": "binden (يربط) · unverbindlich (غير ملزم)",
+    "use": "عكسها unverbindlich. في التجارة بتفرق كتير."
    },
    {
     "w": "die Frist",
-    "ar": "مهلة / موعد نهائي",
+    "ipa": "/diː fʁɪst/",
+    "ar": "المدة النهائية",
     "pron": "دي فريست",
     "pos": "Nomen",
-    "ex": "Die Frist für die Abgabe läuft morgen ab.",
-    "ex_ar": "الموعد النهائي لتسليم الشغل بينتهي بكره."
+    "ex": "Die Frist für die Zahlung läuft am Freitag ab.",
+    "ex_ar": "مدة الدفع بتخلص الجمعة.",
+    "rel": "befristet (محدد المدة) · der Termin (الميعاد)",
+    "use": "eine Frist einhalten = يلتزم بالمدة؛ eine Frist verlängern = يمددها."
+   },
+   {
+    "w": "die Vollmacht",
+    "ipa": "/diː ˈfɔlmaxt/",
+    "ar": "التفويض",
+    "pron": "دي فولماخت",
+    "pos": "Nomen",
+    "ex": "Ohne Vollmacht darf ich nicht unterschreiben.",
+    "ex_ar": "من غير تفويض مش مسموحلي أوقّع.",
+    "rel": "bevollmächtigen (يفوّض) · die Befugnis (الصلاحية)",
+    "use": "الجمع die Vollmachten. في العقود والبنوك."
+   },
+   {
+    "w": "der Einwand",
+    "ipa": "/deːɐ̯ ˈaɪ̯nvant/",
+    "ar": "الاعتراض",
+    "pron": "دير أينڤانت",
+    "pos": "Nomen",
+    "ex": "Gegen den Vorschlag gab es einen Einwand.",
+    "ex_ar": "كان فيه اعتراض على الاقتراح.",
+    "rel": "einwenden (يعترض) · der Widerspruch (المعارضة)",
+    "use": "الجمع die Einwände. einen Einwand haben = عنده اعتراض."
+   },
+   {
+    "w": "berücksichtigen",
+    "ipa": "/bəˈʁʏkzɪçtɪɡn̩/",
+    "ar": "يراعي",
+    "pron": "بروكزيشتيجن",
+    "pos": "Verb",
+    "ex": "Wir werden Ihre Bedenken berücksichtigen.",
+    "ex_ar": "هنراعي تحفظاتكم.",
+    "rel": "die Rücksicht (المراعاة) · beachten (يلاحظ)",
+    "use": "غير منفصل. الماضي: hat berücksichtigt. بتستخدم في المراسلات الرسمية."
+   },
+   {
+    "w": "zusichern",
+    "ipa": "/ˈt͡suːzɪçɐn/",
+    "ar": "يؤكد / يضمن",
+    "pron": "تسوزيشرن",
+    "pos": "Verb",
+    "ex": "Wir können Ihnen den Termin zusichern.",
+    "ex_ar": "نقدر نأكدلك الميعاد.",
+    "rel": "die Zusage (الموافقة) · garantieren (يضمن)",
+    "use": "فعل منفصل: sichert zu، hat zugesichert. + Dativ للشخص + Akkusativ للحاجة."
    }
   ],
   "grammar": {
-   "title": "Konjunktiv II in der Höflichkeit & Verhandlungen",
-   "ar": "استخدام صيغة الشك والافتراض (Konjunktiv II) في لغة العمل عشان تطلب حاجات بلطف وتقدم عروض دبلوماسية من غير ما تكون فظ.",
+   "title": "Verhandeln und Ergebnisse festhalten",
+   "ar": "في اجتماعات الشغل بنستخدم أسلوب مؤدب ومحايد. (1) الاقتراح: Ich würde vorschlagen, dass wir ... / Wir könnten uns darauf einigen, dass ... — استخدام Konjunktiv II (würde, könnte) بيخفف الكلام. (2) الاعتراض المؤدب: Da habe ich Bedenken. / Das sehe ich anders. / Ein Einwand: ... (3) الموافقة المشروطة: Einverstanden, vorausgesetzt, dass ... (4) تثبيت النتيجة: Wir haben uns darauf geeinigt, dass ... / Halten wir fest: ... (5) في المراسلات الرسمية: Sehr geehrte Damen und Herren، bezugnehmend auf Ihre E-Mail، Mit freundlichen Grüßen. وخد بالك إن الاسمية (Nominalstil) شائعة في الشغل: nach Rücksprache mit der Abteilung = بعد التشاور مع القسم.",
    "examples": [
     [
-     "Könnten Sie uns bitte die Unterlagen schicken?",
-     "هل يمكنك من فضلك إرسال المستندات لنا؟"
+     "Ich würde vorschlagen, dass wir die Frist verlängern.",
+     "أنا هقترح إننا نمدد المدة."
     ],
     [
-     "Wir würden einen Rabatt von 10% bevorzugen.",
-     "نحن نفضل الحصول على خصم بنسبة 10٪."
+     "Da habe ich ehrlich gesagt Bedenken.",
+     "هنا بصراحة عندي تحفظات."
     ],
     [
-     "Es wäre besser, das Projekt zu verschieben.",
-     "سيكون من الأفضل تأجيل المشروع."
+     "Wir haben uns darauf geeinigt, dass die Zahlung in zwei Raten erfolgt.",
+     "اتفقنا إن الدفع يبقى على قسطين."
+    ],
+    [
+     "Halten wir fest: Der Preis bleibt bis Jahresende stabil.",
+     "نثبّت: السعر ثابت لآخر السنة."
+    ],
+    [
+     "Nach Rücksprache mit der Geschäftsführung können wir Ihnen den Termin zusichern.",
+     "بعد التشاور مع الإدارة نقدر نأكدلك الميعاد."
+    ],
+    [
+     "Bezugnehmend auf Ihre E-Mail vom Montag sende ich Ihnen den Entwurf.",
+     "بالإشارة لإيميلكم يوم الاتنين، أبعث لكم المسودة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich schlage vor, dass wir verlängern die Frist.",
+     "Ich schlage vor, dass wir die Frist verlängern.",
+     "بعد dass الفعل في الآخر."
+    ],
+    [
+     "Wir haben uns geeinigt auf einen Termin.",
+     "Wir haben uns auf einen Termin geeinigt.",
+     "في الألماني الرسمي الجزء الثاني من الفعل المنفصل بيروح الآخر."
+    ],
+    [
+     "Ich würde vorschlagen zu verlängern die Frist.",
+     "Ich würde vorschlagen, die Frist zu verlängern.",
+     "zu + مصدر في الآخر: die Frist zu verlängern."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Guten Morgen Herr Müller, vielen Dank für Ihre E-Mail bezüglich des neuen Angebots.",
-    "ar": "صباح الخير سيد مولر، شكراً جزيلاً على إيميلك بخصوص العرض الجديد."
+    "text": "Guten Tag, vielen Dank, dass Sie Zeit gefunden haben.",
+    "ar": "نهارك سعيد، شكرًا إنك لقيت وقت."
    },
    {
     "spk": "B",
-    "text": "Guten Morgen. Ich schlage vor, wir gehen direkt zu den Konditionen über.",
-    "ar": "صباح الخير. أنا بقترح ندخل في الشروط على طول."
+    "text": "Gern. Bezugnehmend auf Ihr Angebot: Der Preis liegt über unserem Budget.",
+    "ar": "بكل سرور. بالإشارة لعرضكم: السعر أعلى من ميزانيتنا."
    },
    {
     "spk": "A",
-    "text": "Sehr gerne. Wir finden Ihre Preise etwas hoch. Könnten Sie uns preislich entgegenkommen?",
-    "ar": "بكل سرور. إحنا شايفين أسعاركم عالية شوية. هل ممكن تقدموا لنا تسهيلات في السعر؟"
+    "text": "Das verstehe ich. Ich würde vorschlagen, dass wir über die Lieferzeit sprechen.",
+    "ar": "أنا فاهم ده. هقترح إننا نتكلم عن مدة التسليم."
    },
    {
     "spk": "B",
-    "text": "Wir wären bereit, Ihnen einen Rabatt von acht Prozent zu gewähren, wenn die Abnahmemenge steigt.",
-    "ar": "إحنا هنكون مستعدين نديكم خصم 8% لو كمية الشراء زادت."
+    "text": "Da habe ich Bedenken, ehrlich gesagt. Aber ein Kompromiss wäre möglich.",
+    "ar": "هنا عندي تحفظات بصراحة. بس ممكن نلاقي حل وسط."
    },
    {
     "spk": "A",
-    "text": "Das klingt fair. Wann könnten wir den Vertrag verbindlich unterschreiben?",
-    "ar": "ده كلام عادل. امتى نقدر نمضي العقد بشكل رسمي؟"
+    "text": "Was schwebt Ihnen vor?",
+    "ar": "إيه اللي في دماغك؟"
    },
    {
     "spk": "B",
-    "text": "Ich schlage vor, wir treffen uns kommenden Dienstag im Büro, um alles zu besprechen.",
-    "ar": "بقترح نتقابل التلاث الجاي في المكتب عشان نناقش كل حاجة."
+    "text": "Wir könnten uns auf zwei Raten einigen, wenn Sie den Preis um fünf Prozent senken.",
+    "ar": "ممكن نتفق على قسطين لو خفضتوا السعر خمسة في المية."
    },
    {
     "spk": "A",
-    "text": "Ausgezeichnet, ich trage es direkt in meinen Kalender ein.",
-    "ar": "ممتاز، هسجل ده في أجندتي حالا."
+    "text": "Einverstanden, vorausgesetzt, dass die erste Rate bis Freitag eingeht.",
+    "ar": "موافق، بشرط إن القسط الأول يوصل قبل الجمعة."
+   },
+   {
+    "spk": "B",
+    "text": "Gut. Halten wir fest: zwei Raten, fünf Prozent Rabatt, verbindlich bis Monatsende.",
+    "ar": "كويس. نثبّت: قسطين، خصم خمسة في المية، ملزم لآخر الشهر."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Welche Phrase benutzt man für ein professionelles E-Mail?",
+    "q": "Ich ___ vorschlagen, dass wir die Frist verlängern.",
     "options": [
-     "Bezug nehmend auf Ihre E-Mail...",
-     "Tschüss und bis bald",
-     "Ruf mich einfach an",
-     "Was willst du von mir?"
+     "würde",
+     "werde",
+     "wurde",
+     "wäre"
     ],
     "answer": 0,
-    "why": "عبارة 'Bezug nehmend auf...' هي الصيغة المهنية المعتمدة في بداية الإيميلات الرسمية للإشارة لمراسلة سابقة."
+    "why": "Konjunktiv II (würde) بيخفف الاقتراح ويبقى مؤدب."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben uns ___ einen Termin geeinigt.",
+    "options": [
+     "auf",
+     "über",
+     "für",
+     "an"
+    ],
+    "answer": 0,
+    "why": "sich einigen auf + Akkusativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Gegen den Vorschlag gab es einen ___.",
+    "options": [
+     "Einwand",
+     "Angebot",
+     "Entwurf",
+     "Beschluss"
+    ],
+    "answer": 0,
+    "why": "der Einwand = الاعتراض."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Angebot ist bis Montag ___.",
+    "options": [
+     "verbindlich",
+     "unverbindlich",
+     "verbunden",
+     "bindend"
+    ],
+    "answer": 0,
+    "why": "verbindlich = ملزم."
    },
    {
     "type": "tf",
-    "q": "Man benutzt den Konjunktiv II im Geschäftsleben, um höflich und diplomatisch zu wirken.",
+    "q": "„Rücksprache halten“ bedeutet, sich mit jemandem abzustimmen.",
     "answer": true,
-    "why": "صحيح، الكونجونتيف الثاني بيستخدم للطلبات المهذبة والمفاوضات بأسلوب راقي ومرن."
+    "why": "Rücksprache halten mit = يتشاور مع."
    },
    {
     "type": "fill",
-    "q": "Ich ___ vor, dass wir das Meeting auf morgen verschieben.",
+    "q": "Der Punkt steht nicht auf der ___.",
     "answers": [
-     "schlage"
+     "Tagesordnung"
     ],
-    "why": "الفعل المناسب مع 'vor' في سياق الاقتراحات هو 'schlage' (Ich schlage vor)."
+    "why": "auf der Tagesordnung stehen = يكون في جدول الأعمال."
+   },
+   {
+    "type": "fill",
+    "q": "Wir werden Ihre Bedenken ___.",
+    "answers": [
+     "berücksichtigen"
+    ],
+    "why": "berücksichtigen = يراعي."
+   },
+   {
+    "type": "fill",
+    "q": "Ohne ___ darf ich nicht unterschreiben.",
+    "answers": [
+     "Vollmacht"
+    ],
+    "why": "die Vollmacht = التفويض."
+   },
+   {
+    "type": "fill",
+    "q": "Bitte geben Sie uns bis Freitag eine ___.",
+    "answers": [
+     "Rückmeldung"
+    ],
+    "why": "die Rückmeldung = الرد/الملاحظات."
    },
    {
     "type": "order",
     "words": [
-     "Sie",
+     "vorschlagen",
+     "Ich",
+     "würde",
+     "dass",
+     "wir",
+     "verlängern",
+     "die",
+     "Frist"
+    ],
+    "answer": "Ich würde vorschlagen dass wir die Frist verlängern",
+    "hint": "هقترح إننا نمدد المدة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "geeinigt",
+     "Wir",
+     "haben",
      "uns",
-     "Könnten",
-     "Rabatt",
-     "gewähren",
+     "auf",
+     "Kompromiss",
      "einen"
     ],
-    "answer": "Könnten Sie uns einen Rabatt gewähren",
-    "hint": "رتب الكلمات لتكون سؤالاً مهذباً لطلب خصم."
+    "answer": "Wir haben uns auf einen Kompromiss geeinigt",
+    "hint": "اتفقنا على حل وسط."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "نحن نتفق على موعد جديد للإجتماع.",
+    "prompt": "هنا عندي تحفظات بصراحة.",
     "answers": [
-     "Wir vereinbaren einen neuen Termin für die Besprechung.",
-     "Wir vereinbaren einen neuen Termin für das Meeting."
+     "Da habe ich ehrlich gesagt Bedenken",
+     "Da habe ich ehrlich gesagt Bedenken.",
+     "Ehrlich gesagt habe ich da Bedenken."
     ],
-    "why": "الفعل 'vereinbaren' يعني يتفق على، و'die Besprechung' أو 'das Meeting' يعني اجتماع."
+    "why": "Bedenken haben = عنده تحفظات."
    },
    {
-    "type": "mcq",
-    "q": "Was bedeutet das Wort 'verbindlich'?",
-    "options": [
-     "غالي الثمن",
-     "مؤجل لوقت لاحق",
-     "ملزم أو رسمي ونهائي",
-     "اختياري وغير رسمي"
-    ],
-    "answer": 2,
-    "why": "كلمة verbindlich تعني أن العرض أو القرار ملزم ورسمي."
-   },
-   {
-    "type": "tf",
-    "q": "Die Frist bedeutet das Datum, an dem eine Aufgabe spätestens erledigt sein muss.",
-    "answer": true,
-    "why": "صحيح، Die Frist تعني الموعد النهائي أو المهلة المحددة لتسليم العمل."
-   },
-   {
-    "type": "fill",
-    "q": "Wir wären ___, Ihnen preislich entgegenzukommen.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Frist für die Zahlung läuft am Freitag ab.",
     "answers": [
-     "bereit"
+     "مدة الدفع بتخلص الجمعة.",
+     "مدة الدفع بتنتهي يوم الجمعة."
     ],
-    "why": "التعبير 'bereit sein' يعني الاستعداد لتقديم تنازلات أو مساعدة."
-   },
-   {
-    "type": "order",
-    "words": [
-     "schlage",
-     "Ich",
-     "vor,",
-     "wir",
-     "zum",
-     "Punkt",
-     "kommen"
-    ],
-    "answer": "Ich schlage vor, wir zum Punkt kommen",
-    "hint": "رتب الجملة التي تعني: 'أقترح أن ندخل في الموضوع مباشرة'."
+    "why": "ablaufen = ينتهي/يخلص (للوقت)."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Welche Antwort passt am besten auf ein geschäftliches Angebot im Konjunktiv II?",
+    "q": "der Kompromiss = ?",
     "options": [
-     "Das ist mir egal.",
-     "Gib mir Rabatt sofort!",
-     "Wir würden Ihr Angebot gerne annehmen.",
-     "Ich will das nicht kaufen."
+     "الحل الوسط",
+     "الاعتراض",
+     "التفويض",
+     "المسودة"
     ],
-    "answer": 2,
-    "why": "الخيار الثاني مستخدم فيه الكونجونتيف الثاني بطريقة مهنية ومهذبة لقبول عرض."
+    "answer": 0,
+    "why": "der Kompromiss = الحل الوسط."
+   },
+   {
+    "type": "mcq",
+    "q": "einen Beschluss ___ = einen Beschluss treffen.",
+    "options": [
+     "fassen",
+     "machen",
+     "geben",
+     "nehmen"
+    ],
+    "answer": 0,
+    "why": "التعبير الثابت: einen Beschluss fassen."
    },
    {
     "type": "order",
     "words": [
-     "Bezug",
-     "Ihre",
+     "ab",
+     "Die",
+     "läuft",
+     "Frist",
+     "Freitag",
+     "am"
+    ],
+    "answer": "Die Frist läuft am Freitag ab",
+    "hint": "المدة بتخلص الجمعة."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir verhandeln ___ den Preis.",
+    "options": [
+     "über",
      "auf",
-     "E-Mail",
-     "nehmend"
+     "für",
+     "an"
     ],
-    "answer": "Bezug nehmend auf Ihre E-Mail",
-    "hint": "رتب بداية الإيميل الرسمي الشهيرة."
-   },
-   {
-    "type": "mcq",
-    "q": "Was ist ein Synonym für 'die Besprechung'?",
-    "options": [
-     "Der Urlaub",
-     "Die Party",
-     "Das Meeting",
-     "Die Pause"
-    ],
-    "answer": 2,
-    "why": "كلمة Das Meeting هي المرادف الإنجليزي الشائع المستخدَم في الشركات الألمانية بجانب Die Besprechung."
-   },
-   {
-    "type": "mcq",
-    "q": "Welches Wort bedeutet 'خصم' باللغة الألمانية؟",
-    "options": [
-     "Das Angebot",
-     "Die Frist",
-     "Der Rabatt",
-     "Die Verhandlung"
-    ],
-    "answer": 2,
-    "why": "Der Rabatt تعني خصم أو تخفيض تجاري."
+    "answer": 0,
+    "why": "verhandeln über + Akkusativ."
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [
-    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
-   ],
-   "at": "2026-11-30",
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u1-l2",
@@ -288,265 +525,1364 @@
   "unit_title": "Beruf und Wirtschaft",
   "order": 2,
   "title": "Meinungen äußern und überzeugen",
-  "goal": "Express opinions, argue persuasively, and use advanced connectors in professional discussions.",
-  "explain_ar": "في الدرس ده هنتعلم إزاي نعبر عن رأينا بثقة ونقنع اللي قدامنا في الشغل بأسلوب احترافي. هندرس كلمات زي Überzeugung (قناعة) وArgument (حجة)، وإزاي نستخدم روابط متقدمة زي meiner Ansicht nach وeinerseits... andererseits عشان كلامنا يكون مرتب ومقنع. مثلاً لما تقول: Ich bin fest davon überzeugt, dass... (أنا مؤمن تماماً بأن...) ده بيدي وزن لكلامك. كمان هنشوف إزاي ترد على آراء زمايلك باحترام وتقول: Ich teile Ihre Meinung, aber... (أنا متفق مع حضرتك، بس...).",
+  "goal": "Eine Meinung begründet vertreten, Argumente abwägen und andere überzeugen, ohne unhöflich zu werden.",
+  "explain_ar": "الدرس ده عن إبداع رأي مدعوم بحجة وإقناع الآخرين في بيئة العمل. هتتعلم صيغ الرأي: Meiner Ansicht nach ... / Ich bin der Überzeugung, dass ... / Aus meiner Sicht ...، وإزاي تبني حجة: Ein wichtiges Argument dafür ist, dass ... / Das spricht für ... / Dagegen spricht ...، وإزاي ترد على اعتراض: Das mag sein, dennoch ... / Ich verstehe Ihren Einwand, allerdings ... . وكلمات مهمة: das Argument (الحجة)، die Begründung (التبرير)، begründen (يبرر)، überzeugen (يقنع)، überreden (يقنع حد يعمل حاجة)، der Standpunkt (وجهة النظر)، die Ansicht (الرأي)، die Perspektive (المنظور)، einleuchten (يكون مقنع/واضح)، sprechen für/gegen (يتكلم لصالح/ضد)، der Vorteil (الميزة)، der Nachteil (العيب)، die Tatsache (الحقيقة الواقعة)، der Zweifel (الشك)، zweifeln an (يشك في)، überzeugend (مقنع)، nachvollziehbar (مفهوم/منطقي)، der Beweis (الدليل)، beweisen (يثبت).",
   "vocab": [
    {
-    "w": "die Überzeugung",
-    "ar": "قناعة / إيمان برأي",
-    "pron": "دي أوبرتسويشونج",
+    "w": "das Argument",
+    "ipa": "/das aʁɡuˈmɛnt/",
+    "ar": "الحجة",
+    "pron": "داس أرجومينت",
     "pos": "Nomen",
-    "ex": "Es ist meine feste Überzeugung, dass wir das Projekt schaffen.",
-    "ex_ar": "دي قناعتي الراسخة إننا هنقدر نخلص المشروع."
+    "ex": "Das ist ein starkes Argument für den Vorschlag.",
+    "ex_ar": "دي حجة قوية لصالح الاقتراح.",
+    "rel": "argumentieren (يحتج) · die Begründung (التبرير)",
+    "use": "الجمع die Argumente. ein Argument anführen = يقدّم حجة."
    },
    {
-    "w": "das Argument",
-    "ar": "حجة / دليل",
-    "pron": "داس آرغومينت",
+    "w": "die Begründung",
+    "ipa": "/diː bəˈɡʁʏndʊŋ/",
+    "ar": "التبرير",
+    "pron": "دي بجروندونج",
     "pos": "Nomen",
-    "ex": "Dein Argument klingt sehr überzeugend.",
-    "ex_ar": "حجتك شكلها مقنع جداً."
+    "ex": "Ohne Begründung kann ich dem nicht zustimmen.",
+    "ex_ar": "من غير تبرير مش أقدر أوافق على ده.",
+    "rel": "begründen (يبرر) · der Grund (السبب)",
+    "use": "الجمع die Begründungen. في الشغل الرسمي مطلوبة دايمًا."
+   },
+   {
+    "w": "begründen",
+    "ipa": "/bəˈɡʁʏndn̩/",
+    "ar": "يبرر",
+    "pron": "بجروندن",
+    "pos": "Verb",
+    "ex": "Können Sie Ihre Entscheidung begründen?",
+    "ex_ar": "تقدر تبرر قرارك؟",
+    "rel": "die Begründung (التبرير) · erklären (يشرح)",
+    "use": "غير منفصل. الماضي: hat begründet."
    },
    {
     "w": "überzeugen",
+    "ipa": "/yːbɐˈt͡sɔɪ̯ɡn̩/",
     "ar": "يقنع",
-    "pron": "أوبرتسويشين",
+    "pron": "إيبرتسوكن",
     "pos": "Verb",
-    "ex": "Wir müssen den Kunden von unserer Qualität überzeugen.",
-    "ex_ar": "لازم نقنع العميل بجودتنا."
+    "ex": "Ihr Konzept hat mich überzeugt.",
+    "ex_ar": "فكرتكم أقنعتني.",
+    "rel": "überzeugend (مقنع) · überreden (يقنع بفعل)",
+    "use": "überzeugen = تقنع العقل؛ überreden = تقنع حد يعمل حاجة."
+   },
+   {
+    "w": "überreden",
+    "ipa": "/yːbɐˈʁeːdn̩/",
+    "ar": "يقنع حد بعمل حاجة",
+    "pron": "إيبرريدن",
+    "pos": "Verb",
+    "ex": "Er hat mich überredet, mitzukommen.",
+    "ex_ar": "أقنعني إني أروح معاه.",
+    "rel": "überzeugen (يقنع) · zwingen (يجبر)",
+    "use": "überreden + Akkusativ + zu + مصدر. فيه إلحاح."
+   },
+   {
+    "w": "der Standpunkt",
+    "ipa": "/deːɐ̯ ˈʃtantpʊŋkt/",
+    "ar": "وجهة النظر",
+    "pron": "دير شتانت‌پونكت",
+    "pos": "Nomen",
+    "ex": "Von diesem Standpunkt aus haben Sie recht.",
+    "ex_ar": "من وجهة النظر دي معاك حق.",
+    "rel": "die Ansicht (الرأي) · die Position (الموقف)",
+    "use": "الجمع die Standpunkte. einen Standpunkt vertreten = يدافع عن وجهة نظر."
    },
    {
     "w": "die Ansicht",
-    "ar": "رأى / وجهة نظر",
-    "pron": "دي أنزيشت",
+    "ipa": "/diː ˈanzɪçt/",
+    "ar": "الرأي",
+    "pron": "دي آنزيشت",
     "pos": "Nomen",
-    "ex": "Meiner Ansicht nach sollten wir die Strategie ändern.",
-    "ex_ar": "من وجهת نظري، المفروض نغير الاستراتيجية."
+    "ex": "Meiner Ansicht nach ist das zu riskant.",
+    "ex_ar": "في رأيي ده فيه مخاطرة كبيرة.",
+    "rel": "die Meinung (الرأي) · der Standpunkt (وجهة النظر)",
+    "use": "meiner Ansicht nach = في رأيي، وبعدها الفعل قبل الفاعل."
    },
    {
-    "w": "widersprechen",
-    "ar": "يعارض / يخالف الرأي",
-    "pron": "فيدرشبريهين",
+    "w": "die Perspektive",
+    "ipa": "/diː pɛʁspɛkˈtiːvə/",
+    "ar": "المنظور",
+    "pron": "دي بيرسپيكتيڤه",
+    "pos": "Nomen",
+    "ex": "Aus der Perspektive der Kunden sieht es anders aus.",
+    "ex_ar": "من منظور العملاء الموضوع شكله مختلف.",
+    "rel": "der Blickwinkel (زاوية النظر) · die Sicht (الرؤية)",
+    "use": "aus der Perspektive von + Dativ = من منظور."
+   },
+   {
+    "w": "einleuchten",
+    "ipa": "/ˈaɪ̯nlɔɪ̯çtn̩/",
+    "ar": "يكون مقنع/مفهوم",
+    "pron": "أينلويشتن",
     "pos": "Verb",
-    "ex": "Hier muss ich dir leider widersprechen.",
-    "ex_ar": "للأسف هنا لازم أعارضك في الرأي."
+    "ex": "Dieses Argument leuchtet mir ein.",
+    "ex_ar": "الحجة دي مقنعة ليّ.",
+    "rel": "einleuchtend (مقنع) · überzeugen (يقنع)",
+    "use": "فعل منفصل: leuchtet ein، hat eingeleuchtet. + Dativ للشخص."
    },
    {
-    "w": "hingegen",
-    "ar": "على الجانب الآخر / بالمقابل",
-    "pron": "هينجن",
-    "pos": "Adverb",
-    "ex": "Herr Müller findet die Idee gut, Frau Klein hingegen ist skeptisch.",
-    "ex_ar": "مستر ميلر شايف الفكرة حلوة، مدام كلاين بالمقابل متشككة."
+    "w": "sprechen für",
+    "ipa": "/ˈʃpʁɛçn̩ fyːɐ̯/",
+    "ar": "يتكلم لصالح",
+    "pron": "شپريشن فور",
+    "pos": "Phrase",
+    "ex": "Vieles spricht für diesen Plan.",
+    "ex_ar": "حاجات كتير بتتكلم لصالح الخطة دي.",
+    "rel": "der Vorteil (الميزة) · sprechen gegen (ضد)",
+    "use": "في الحجج: etwas spricht für/gegen etwas."
    },
    {
-    "w": "einerseits ... andererseits",
-    "ar": "من ناحية... ومن ناحية أخرى",
-    "pron": "آينرزايتس ... أندرزايتس",
-    "pos": "Konjunktion",
-    "ex": "Einerseits sparen wir Zeit, andererseits steigen die Kosten.",
-    "ex_ar": "من ناحية بنوفر وقت، ومن ناحية تانية التكاليف بتزيد."
+    "w": "sprechen gegen",
+    "ipa": "/ˈʃpʁɛçn̩ ˈɡeːɡn̩/",
+    "ar": "يتكلم ضد",
+    "pron": "شپريشن جيجن",
+    "pos": "Phrase",
+    "ex": "Der Preis spricht gegen das Angebot.",
+    "ex_ar": "السعر بيتكلم ضد العرض.",
+    "rel": "der Nachteil (العيب) · sprechen für (لصالح)",
+    "use": "عكس sprechen für."
    },
    {
-    "w": "schließlich",
-    "ar": "أخيراً / في الواقع / بالتأكيد",
-    "pron": "شليسليش",
-    "pos": "Adverb",
-    "ex": "Wir dürfen nicht vergessen, dass wir schließlich ein Team sind.",
-    "ex_ar": "ما ينفعش ننسى إنا في الآخر فريق واحد."
+    "w": "der Vorteil",
+    "ipa": "/deːɐ̯ ˈfoːɐ̯taɪ̯l/",
+    "ar": "الميزة",
+    "pron": "دير فورتايل",
+    "pos": "Nomen",
+    "ex": "Der größte Vorteil ist die Flexibilität.",
+    "ex_ar": "أكبر ميزة هي المرونة.",
+    "rel": "vorteilhaft (مفيد) · der Nachteil (العيب)",
+    "use": "الجمع die Vorteile. Vorteile und Nachteile abwägen = يوازن بين الميزات والعيوب."
+   },
+   {
+    "w": "der Nachteil",
+    "ipa": "/deːɐ̯ ˈnaːxtaɪ̯l/",
+    "ar": "العيب",
+    "pron": "دير ناختايل",
+    "pos": "Nomen",
+    "ex": "Ein Nachteil ist der hohe Preis.",
+    "ex_ar": "من العيوب السعر العالي.",
+    "rel": "nachteilig (ضار) · der Vorteil (الميزة)",
+    "use": "الجمع die Nachteile."
+   },
+   {
+    "w": "die Tatsache",
+    "ipa": "/diː ˈtaːtzaxə/",
+    "ar": "الحقيقة الواقعة",
+    "pron": "دي تاتساخِه",
+    "pos": "Nomen",
+    "ex": "Tatsache ist, dass wir zu wenig Zeit haben.",
+    "ex_ar": "الحقيقة إن عندنا وقت قليل.",
+    "rel": "tatsächlich (فعلاً) · die Wahrheit (الحقيقة)",
+    "use": "Tatsache ist, dass ... تعبير قوي في النقاش."
+   },
+   {
+    "w": "der Zweifel",
+    "ipa": "/deːɐ̯ ˈt͡svaɪ̯fl̩/",
+    "ar": "الشك",
+    "pron": "دير تسڤايفل",
+    "pos": "Nomen",
+    "ex": "Ich habe Zweifel an dieser Zahl.",
+    "ex_ar": "عندي شك في الرقم ده.",
+    "rel": "zweifeln (يشك) · die Unsicherheit (عدم التأكد)",
+    "use": "Zweifel an + Dativ. ohne Zweifel = بدون شك."
+   },
+   {
+    "w": "zweifeln an",
+    "ipa": "/ˈt͡svaɪ̯fl̩n an/",
+    "ar": "يشك في",
+    "pron": "تسڤايفلن آن",
+    "pos": "Verb",
+    "ex": "Ich zweifle nicht an Ihren Zahlen.",
+    "ex_ar": "أنا مش بشك في أرقامكم.",
+    "rel": "der Zweifel (الشك) · bezweifeln (يشك في)",
+    "use": "zweifeln an + Dativ. في الرسمي bezweifeln + Akkusativ."
+   },
+   {
+    "w": "überzeugend",
+    "ipa": "/yːbɐˈt͡sɔɪ̯ɡn̩t/",
+    "ar": "مقنع",
+    "pron": "إيبرتسوكنت",
+    "pos": "Adjektiv",
+    "ex": "Ihre Präsentation war sehr überzeugend.",
+    "ex_ar": "عرضكم كان مقنع جدًا.",
+    "rel": "überzeugen (يقنع) · glaubwürdig (موثوق)",
+    "use": "بتوصف الشخص أو الكلام أو العرض."
+   },
+   {
+    "w": "nachvollziehbar",
+    "ipa": "/ˈnaːxfɔlˌt͡siːbaːɐ̯/",
+    "ar": "مفهوم / منطقي",
+    "pron": "ناخفولتسيبار",
+    "pos": "Adjektiv",
+    "ex": "Ihre Entscheidung ist für mich nicht nachvollziehbar.",
+    "ex_ar": "قراركم مش مفهوم بالنسبة لي.",
+    "rel": "nachvollziehen (يفهم/يستوعب) · verständlich (مفهوم)",
+    "use": "في النقاش الرسمي: مش فاهم منطق القرار."
+   },
+   {
+    "w": "der Beweis",
+    "ipa": "/deːɐ̯ bəˈvaɪ̯s/",
+    "ar": "الدليل",
+    "pron": "دير بڤايس",
+    "pos": "Nomen",
+    "ex": "Haben Sie einen Beweis für diese Aussage?",
+    "ex_ar": "عندك دليل على الكلام ده؟",
+    "rel": "beweisen (يثبت) · der Nachweis (الإثبات)",
+    "use": "الجمع die Beweise."
+   },
+   {
+    "w": "beweisen",
+    "ipa": "/bəˈvaɪ̯zn̩/",
+    "ar": "يثبت",
+    "pron": "بڤايزن",
+    "pos": "Verb",
+    "ex": "Die Zahlen beweisen den Erfolg des Projekts.",
+    "ex_ar": "الأرقام بتثبت نجاح المشروع.",
+    "rel": "der Beweis (الدليل) · zeigen (يوضّح)",
+    "use": "غير منتظم: bewies، hat bewiesen."
    }
   ],
   "grammar": {
-   "title": "Meinungen und Argumente verknüpfen (Advanced Connectors & Opinion Structures)",
-   "ar": "عشان تعبر عن رأيك بوضوح في B2، لازم تستخدم تراكيب أدق من مجرد 'Ich denke'. هندرس جمل الدعم والربط زي 'einerseits... andererseits' للتوازن، و'Es steht fest, dass...' لتأكيد الحقائق، بالإضافة لضمائر الوصل المتقدمة.",
+   "title": "Meinung, Begründung, Gegenargument",
+   "ar": "في النقاش الرسمي بنمشي على تلات خطوات: الرأي، الحجة، والرد على الاعتراض. (1) الرأي: Meiner Ansicht nach ... / Aus meiner Sicht ... / Ich bin der Überzeugung, dass ... — بعد meiner Ansicht nach الفعل بييجي قبل الفاعل. (2) الحجة: Ein wichtiges Argument dafür ist, dass ... / Das spricht für ... / Tatsache ist, dass ... (3) الاعتراض المؤدب: Das mag sein, dennoch ... / Ich verstehe Ihren Einwand, allerdings ... / Ihre Entscheidung ist für mich nicht nachvollziehbar. (4) الموافقة الجزئية: Da stimme ich Ihnen zu, allerdings ... وخد بالك من الروابط: zwar ... aber (صحيح إن ... لكن)، zumal (خصوصًا إن)، dennoch (ومع ذلك).",
    "examples": [
     [
-     "Meiner Ansicht nach ist diese Investition riskant.",
-     "من وجهة نظري، الاستثمار ده محفوف بالمخاطر."
+     "Meiner Ansicht nach ist die Frist zu knapp.",
+     "في رأيي المدة قصيرة أوي."
     ],
     [
-     "Einerseits haben wir viele Vorteile, andererseits gibt es Risiken.",
-     "من ناحية عندنا مميزات كتير، ومن ناحية تانية فيه مخاطر."
+     "Ein wichtiges Argument dafür ist, dass wir Zeit sparen.",
+     "حجة مهمة لصالح ده إننا بنوفر وقت."
     ],
     [
-     "Ich bin der Meinung, dass wir flexibler sein müssen.",
-     "أنا برأيي إننا لازم نكون أكثر مرونة."
+     "Das mag sein, dennoch bleibe ich bei meiner Meinung.",
+     "ممكن يكون ده صح، ومع ذلك أنا متمسك برأيي."
     ],
     [
-     "Es lässt sich nicht leugnen, dass die Digitalisierung wichtig ist.",
-     "لا يمكن إنكار أن التحول الرقمي مهم."
+     "Ich verstehe Ihren Einwand, allerdings fehlt mir ein Beweis.",
+     "أنا فاهم اعتراضكم، لكن ناقصني دليل."
+    ],
+    [
+     "Ihre Begründung leuchtet mir ein.",
+     "تبريركم مقنع ليّ."
+    ],
+    [
+     "Der Preis spricht gegen das Angebot, die Qualität spricht dafür.",
+     "السعر بيتكلم ضد العرض، والجودة بتتكلم لصالحه."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Meiner Ansicht nach das ist zu riskant.",
+     "Meiner Ansicht nach ist das zu riskant.",
+     "بعد meiner Ansicht nach الفعل قبل الفاعل."
+    ],
+    [
+     "Ich bin überzeugt, dass das ist richtig.",
+     "Ich bin überzeugt, dass das richtig ist.",
+     "بعد dass الفعل في الآخر."
+    ],
+    [
+     "Das Argument leuchtet mich ein.",
+     "Das Argument leuchtet mir ein.",
+     "einleuchten + Dativ، مش Akkusativ."
     ]
    ]
   },
   "dialogue": [
    {
     "spk": "A",
-    "text": "Ich bin fest davon überzeugt, dass wir die Marketingstrategie ändern müssen.",
-    "ar": "أنا مؤمن تماماً إننا لازم نغير استراتيجية التسويق."
+    "text": "Meiner Ansicht nach sollten wir das Projekt verschieben.",
+    "ar": "في رأيي لازم نأجل المشروع."
    },
    {
     "spk": "B",
-    "text": "Da muss ich dir widersprechen. Meiner Ansicht nach läuft die aktuelle Kampagne sehr gut.",
-    "ar": "هنا لازم أعارضك. من وجهة نظري الحملة الحالية ماشية كويس جداً."
+    "text": "Das sehe ich anders. Welche Argumente sprechen dafür?",
+    "ar": "أنا شايف غير كده. إيه الحجج اللي بتتكلم لصالح ده؟"
    },
    {
     "spk": "A",
-    "text": "Einerseits stimmt das, aber andererseits sinken die Verkaufszahlen bei jungen Zielgruppen.",
-    "ar": "من ناحية ده حقيقي، بس من ناحية تانية أرقام المبيعات مع الفئات العمرية الصغيرة بتنزل."
+    "text": "Tatsache ist, dass uns zwei Mitarbeiter fehlen.",
+    "ar": "الحقيقة إن ناقصنا موظفين."
    },
    {
     "spk": "B",
-    "text": "Das ist ein gutes Argument. Hast du konkrete Vorschläge?",
-    "ar": "دي حجة كفاية وقوية. عندك اقتراحات ملموسة؟"
+    "text": "Das mag sein, dennoch haben wir dem Kunden einen Termin zugesagt.",
+    "ar": "ممكن، ومع ذلك إحنا وعدنا العميل بميعاد."
    },
    {
     "spk": "A",
-    "text": "Ja, wir sollten mehr Budget für Social Media einplanen.",
-    "ar": "أيوه، المفروض نخصص ميزانية أكبر للسوشيال ميديا."
+    "text": "Ich verstehe Ihren Standpunkt, allerdings ist die Qualität wichtiger als der Termin.",
+    "ar": "أنا فاهم وجهة نظرك، لكن الجودة أهم من الميعاد."
    },
    {
     "spk": "B",
-    "text": "Einverstanden, das klingt überzeugend.",
-    "ar": "موافق، ده بجد شكله مقنع."
+    "text": "Ihre Begründung leuchtet mir teilweise ein.",
+    "ar": "تبريرك مقنع ليّ جزئيًا."
+   },
+   {
+    "spk": "A",
+    "text": "Dann schlage ich vor, dass wir eine Zwischenlösung prüfen.",
+    "ar": "يبقى أقترح إننا ندرس حل وسط."
+   },
+   {
+    "spk": "B",
+    "text": "Einverstanden. Das ist ein überzeugender Kompromiss.",
+    "ar": "موافق. ده حل وسط مقنع."
    }
   ],
   "exercises": [
    {
     "type": "mcq",
-    "q": "Wähle die passende Ergänzung: '___ Ansicht nach sollten wir sofort handeln.'",
+    "q": "___ Ansicht nach ist das zu riskant.",
     "options": [
-     "Mein",
+     "Meiner",
      "Meine",
-     "Meinen",
-     "Meiner"
+     "Meinem",
+     "Mein"
     ],
-    "answer": 3,
-    "why": "التعبير الثابت هو Meiner Ansicht nach (من وجهة نظري)."
+    "answer": 0,
+    "why": "meiner Ansicht nach (Dativ) = في رأيي."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Argument leuchtet ___ ein.",
+    "options": [
+     "mir",
+     "mich",
+     "ich",
+     "meiner"
+    ],
+    "answer": 0,
+    "why": "einleuchten + Dativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Preis spricht ___ das Angebot.",
+    "options": [
+     "gegen",
+     "für",
+     "auf",
+     "über"
+    ],
+    "answer": 0,
+    "why": "sprechen gegen = يتكلم ضد."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe Zweifel ___ diesen Zahlen.",
+    "options": [
+     "an",
+     "über",
+     "auf",
+     "von"
+    ],
+    "answer": 0,
+    "why": "Zweifel an + Dativ."
    },
    {
     "type": "tf",
-    "q": "Das Wort 'widersprechen' bedeutet auf Arabisch 'يوافق'.",
+    "q": "„überreden“ und „überzeugen“ bedeuten genau dasselbe.",
     "answer": false,
-    "why": "كلمة widersprechen تعني يعارض أو يخالف الرأي، وليست يوافق."
+    "why": "überzeugen = يقنع العقل؛ überreden = يقنع حد بعمل حاجة، فيه إلحاح."
    },
    {
     "type": "fill",
-    "q": "___ sparen wir Geld, andererseits riskieren wir die Qualität.",
+    "q": "Können Sie Ihre Entscheidung ___?",
     "answers": [
-     "Einerseits"
+     "begründen"
     ],
-    "why": "التعبير المزدوج هو Einerseits ... andererseits."
+    "why": "begründen = يبرر."
+   },
+   {
+    "type": "fill",
+    "q": "Ihre Präsentation war sehr ___.",
+    "answers": [
+     "überzeugend"
+    ],
+    "why": "überzeugend = مقنع."
+   },
+   {
+    "type": "fill",
+    "q": "Haben Sie einen ___ für diese Aussage?",
+    "answers": [
+     "Beweis"
+    ],
+    "why": "der Beweis = الدليل."
+   },
+   {
+    "type": "fill",
+    "q": "Die Zahlen ___ den Erfolg des Projekts.",
+    "answers": [
+     "beweisen"
+    ],
+    "why": "beweisen = يثبت."
    },
    {
     "type": "order",
     "words": [
-     "bin",
-     "fest",
-     "davon",
-     "überzeugt",
-     "ich",
      "dass",
-     "wir",
-     "gewinnen"
+     "Ich",
+     "überzeugt",
+     "bin",
+     "richtig",
+     "das",
+     "ist"
     ],
-    "answer": "ich bin fest davon überzeugt dass wir gewinnen",
-    "hint": "رتب الكلمات لتكون جملة تعبر عن القناعة التامة بالفوز."
+    "answer": "Ich bin überzeugt dass das richtig ist",
+    "hint": "أنا متأكد إن ده صح."
+   },
+   {
+    "type": "order",
+    "words": [
+     "für",
+     "Vieles",
+     "diesen",
+     "spricht",
+     "Plan"
+    ],
+    "answer": "Vieles spricht für diesen Plan",
+    "hint": "حاجات كتير بتتكلم لصالح الخطة دي."
    },
    {
     "type": "translate",
     "dir": "ar2t",
-    "prompt": "ترجم: من وجهة نظري، هذا الاقتراح غير مقنع.",
+    "prompt": "تبريرك مقنع ليّ.",
     "answers": [
-     "Meiner Ansicht nach ist dieser Vorschlag nicht überzeugend.",
-     "Meiner Ansicht nach ist dieser Vorschlag unüberzeugend."
+     "Ihre Begründung leuchtet mir ein",
+     "Ihre Begründung leuchtet mir ein.",
+     "Deine Begründung leuchtet mir ein."
     ],
-    "why": "استخدام Meiner Ansicht nach مع صفة überzeugend النفي بـ nicht."
+    "why": "einleuchten + Dativ."
    },
    {
-    "type": "mcq",
-    "q": "Welches Verb passt: 'Wir müssen den Kunden von unserem Produkt ___.'",
-    "options": [
-     "überzeugen",
-     "verstecken",
-     "widersprechen",
-     "verdeutlichen"
-    ],
-    "answer": 0,
-    "why": "الفعلüberzeugen يأتي مع حرف الجر von ويعني يقنع."
-   },
-   {
-    "type": "tf",
-    "q": "Nach der Konjunktion 'dass' steht das Verb im Nebensatz am Ende.",
-    "answer": true,
-    "why": "قاعدة صحيحة 100%: dass بتروح بالفعل لآخر الجمله الفرعية."
-   },
-   {
-    "type": "fill",
-    "q": "Hier muss ich dir leider ___.",
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das mag sein, dennoch bleibe ich bei meiner Meinung.",
     "answers": [
-     "widersprechen"
+     "ممكن يكون ده صح، ومع ذلك أنا متمسك برأيي.",
+     "ممكن ده صح، ومع ذلك متمسك برأيي."
     ],
-    "why": "التعبير الشائع لرفض رأي شخص باحترام: Hier muss ich dir leider widersprechen."
+    "why": "dennoch = ومع ذلك، bei seiner Meinung bleiben = يتمسك برأيه."
    }
   ],
   "quiz": [
    {
     "type": "mcq",
-    "q": "Ergänze das Modalwort: '___ ist diese Entscheidung sehr wichtig für das Unternehmen.'",
+    "q": "nachvollziehbar = ?",
     "options": [
-     "Mein Ansicht nach",
-     "Meiner Ansicht nach",
-     "Meines Ansicht nach",
-     "Meinen Ansicht nach"
+     "مقنع",
+     "مفهوم/منطقي",
+     "غامض",
+     "مرفوض"
     ],
     "answer": 1,
-    "why": "التعبير الصحيح هو Meiner Ansicht nach."
+    "why": "nachvollziehbar = مفهوم/منطقي."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich bin der ___, dass wir warten sollten.",
+    "options": [
+     "Ansicht",
+     "Beweis",
+     "Zweifel",
+     "Vorteil"
+    ],
+    "answer": 0,
+    "why": "der Ansicht sein, dass = من رأي إن."
    },
    {
     "type": "order",
     "words": [
-     "Argument",
-     "dein",
-     "sehr",
-     "klingt",
-     "überzeugend"
+     "Nachteil",
+     "Ein",
+     "der",
+     "Preis",
+     "hohe",
+     "ist"
     ],
-    "answer": "dein Argument klingt sehr überzeugend",
-    "hint": "رتب الكلمات للجملة: حجتك تبدو مقنعة جداً."
+    "answer": "Ein Nachteil ist der hohe Preis",
+    "hint": "من العيوب السعر العالي."
    },
    {
     "type": "mcq",
-    "q": "Welches Wort drückt Gegensätze aus?",
+    "q": "die Tatsache = ?",
     "options": [
-     "hingegen",
-     "deshalb",
-     "außerdem",
-     "zudem"
-    ],
-    "answer": 0,
-    "why": "كلمة hingegen تستخدم للتعبير عن التناقض أو المقابلة بين أمرين."
-   },
-   {
-    "type": "mcq",
-    "q": "Was bedeutet 'die Überzeugung'?",
-    "options": [
-     "القرار",
-     "القناعة",
-     "الخسارة",
-     "الشك"
+     "الحجة",
+     "الحقيقة الواقعة",
+     "الميزة",
+     "الدليل"
     ],
     "answer": 1,
-    "why": "die Überzeugung تعني القناعة أو الإيمان الراسخ بفكرة."
+    "why": "die Tatsache = الحقيقة الواقعة."
    }
   ],
   "reviewed": {
-   "by": "gemini-second-pass",
-   "changes": [
-    "reviewer output invalid, kept original: order: words must be a shuffled permutation of the answer; order: words must be a shuffled permutation of the answer"
-   ],
-   "at": "2026-11-30",
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u1-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 1,
+  "unit_title": "Beruf und Wirtschaft",
+  "order": 3,
+  "title": "Projekte und Deadlines",
+  "goal": "Über Projekte, Termine und Verzögerungen sprechen: Zuständigkeiten, Fortschritt, Puffer und termingerechter Abschluss.",
+  "explain_ar": "الدرس ده عن إدارة المشاريع والمواعيد النهائية. هتتعلم تتكلم عن المسؤوليات: Ich bin zuständig für ...، وعن التقدم: Das Projekt liegt im Zeitplan / ist im Verzug، وعن التأجيل: Die Lieferung verzögert sich um zwei Wochen، وعن الإنهاء في الميعاد: termingerecht abschließen. وكلمات مهمة: die Deadline (الموعد النهائي)، der Meilenstein (المرحلة المهمة)، der Zeitplan (الجدول الزمني)، die Ressource (المورد)، die Zuständigkeit (المسؤولية)، zuständig sein für (مسؤول عن)، delegieren (يفوّض/يكلّف)، priorisieren (يرتب الأولويات)، der Fortschritt (التقدم)، die Verzögerung (التأجيل)، sich verzögern (يتأجل)، einhalten (يلتزم بـ)، der Puffer (هامش احتياطي)، die Kapazität (الطاقة الاستيعابية)، das Budget (الميزانية)، die Abstimmung (التنسيق)، der Zwischenstand (الوضع المؤقت)، termingerecht (في الميعاد)، abschließen (ينهي).",
+  "vocab": [
+   {
+    "w": "die Deadline",
+    "ipa": "/diː ˈdɛtlaɪ̯n/",
+    "ar": "الموعد النهائي",
+    "pron": "دي ديدلاين",
+    "pos": "Nomen",
+    "ex": "Die Deadline ist der dreißigste November.",
+    "ex_ar": "الموعد النهائي تلاتين نوفمبر.",
+    "rel": "die Frist (المدة) · der Termin (الميعاد)",
+    "use": "كلمة إنجليزية مستخدمة في الشغل الألماني. الجمع die Deadlines."
+   },
+   {
+    "w": "der Meilenstein",
+    "ipa": "/deːɐ̯ ˈmaɪ̯lənʃtaɪ̯n/",
+    "ar": "المرحلة المهمة",
+    "pron": "دير مايلنشتاين",
+    "pos": "Nomen",
+    "ex": "Der erste Meilenstein ist erreicht.",
+    "ex_ar": "المرحلة الأولى اتحققت.",
+    "rel": "der Schritt (الخطوة) · das Ziel (الهدف)",
+    "use": "الجمع die Meilensteine. نقطة مهمة في المشروع."
+   },
+   {
+    "w": "der Zeitplan",
+    "ipa": "/deːɐ̯ ˈt͡saɪ̯tplaːn/",
+    "ar": "الجدول الزمني",
+    "pron": "دير تسايتپلان",
+    "pos": "Nomen",
+    "ex": "Wir liegen im Zeitplan.",
+    "ex_ar": "إحنا ماشيين في الجدول الزمني.",
+    "rel": "planen (يخطط) · der Ablauf (سير العمل)",
+    "use": "im Zeitplan liegen = ماشي في الميعاد؛ aus dem Zeitplan geraten = يخرج عن الجدول."
+   },
+   {
+    "w": "die Ressource",
+    "ipa": "/diː ʁeˈsʊʁsə/",
+    "ar": "المورد",
+    "pron": "دي ريسورسه",
+    "pos": "Nomen",
+    "ex": "Uns fehlen die nötigen Ressourcen.",
+    "ex_ar": "ناقصتنا الموارد اللازمة.",
+    "rel": "das Mittel (الوسيلة) · die Kapazität (الطاقة)",
+    "use": "الجمع die Ressourcen. في الشغل: وقت وفلوس وناس."
+   },
+   {
+    "w": "die Zuständigkeit",
+    "ipa": "/diː ˈt͡suːʃtɛndɪçkaɪ̯t/",
+    "ar": "المسؤولية / الاختصاص",
+    "pron": "دي تسوشتنديشكايت",
+    "pos": "Nomen",
+    "ex": "Die Zuständigkeit liegt bei der Abteilung.",
+    "ex_ar": "المسؤولية على القسم.",
+    "rel": "zuständig (مسؤول) · die Verantwortung (المسؤولية)",
+    "use": "الجمع die Zuständigkeiten. في الرسمي بتحدد مين مسؤول عن إيه."
+   },
+   {
+    "w": "zuständig sein für",
+    "ipa": "/ˈt͡suːʃtɛndɪç zaɪ̯n fyːɐ̯/",
+    "ar": "يكون مسؤول عن",
+    "pron": "تسوشتنديش زاين فور",
+    "pos": "Phrase",
+    "ex": "Wer ist für die Freigabe zuständig?",
+    "ex_ar": "مين المسؤول عن الموافقة؟",
+    "rel": "die Zuständigkeit (المسؤولية) · verantwortlich (مسؤول)",
+    "use": "zuständig sein für + Akkusativ. سؤال شائع جدًا في الشغل."
+   },
+   {
+    "w": "delegieren",
+    "ipa": "/deleˈɡiːʁən/",
+    "ar": "يفوّض / يكلّف",
+    "pron": "ديليجيرن",
+    "pos": "Verb",
+    "ex": "Sie delegiert zu wenig an ihr Team.",
+    "ex_ar": "هي بتفوّض شغل قليل لفريقها.",
+    "rel": "die Delegation (التفويض) · übertragen (ينقل مسؤولية)",
+    "use": "delegieren + Akkusativ + an + Akkusativ (للشخص)."
+   },
+   {
+    "w": "priorisieren",
+    "ipa": "/pʁioʁiˈziːʁən/",
+    "ar": "يرتب الأولويات",
+    "pron": "بريوريزيرن",
+    "pos": "Verb",
+    "ex": "Wir müssen die Aufgaben klarer priorisieren.",
+    "ex_ar": "لازم نرتب المهام بوضوح أكتر.",
+    "rel": "die Priorität (الأولوية) · ordnen (يرتب)",
+    "use": "الماضي: hat priorisiert. شائعة في الشغل الحديث."
+   },
+   {
+    "w": "der Fortschritt",
+    "ipa": "/deːɐ̯ ˈfɔʁtʃʁɪt/",
+    "ar": "التقدم",
+    "pron": "دير فورتشريت",
+    "pos": "Nomen",
+    "ex": "Der Fortschritt ist bisher zufriedenstellend.",
+    "ex_ar": "التقدم لحد دلوقتي مُرضي.",
+    "rel": "fortschreiten (يتقدم) · die Entwicklung (التطور)",
+    "use": "غالبًا بدون جمع. Fortschritte machen = يحرز تقدم."
+   },
+   {
+    "w": "die Verzögerung",
+    "ipa": "/diː fɛɐ̯ˈt͡søːɡəʁʊŋ/",
+    "ar": "التأجيل",
+    "pron": "دي فيرتسوجيرونج",
+    "pos": "Nomen",
+    "ex": "Es gibt eine Verzögerung von zwei Wochen.",
+    "ex_ar": "فيه تأجيل أسبوعين.",
+    "rel": "sich verzögern (يتأجل) · die Verspätung (التأخير)",
+    "use": "الجمع die Verzögerungen. في الشغل بتستخدم للمشاريع."
+   },
+   {
+    "w": "sich verzögern",
+    "ipa": "/zɪç fɛɐ̯ˈt͡søːɡɐn/",
+    "ar": "يتأجل",
+    "pron": "زيش فيرتسوجيرن",
+    "pos": "Verb",
+    "ex": "Die Lieferung verzögert sich um eine Woche.",
+    "ex_ar": "التسليم بيتأجل أسبوع.",
+    "rel": "die Verzögerung (التأجيل) · dauern (يستغرق)",
+    "use": "sich verzögern um + Akkusativ = يتأجل بمقدار."
+   },
+   {
+    "w": "einhalten",
+    "ipa": "/ˈaɪ̯nhaltn̩/",
+    "ar": "يلتزم بـ / يحافظ على",
+    "pron": "أينهالتن",
+    "pos": "Verb",
+    "ex": "Wir müssen die Deadline unbedingt einhalten.",
+    "ex_ar": "لازم نلتزم بالموعد النهائي مهما كان.",
+    "rel": "die Einhaltung (الالتزام) · verletzen (يخالف)",
+    "use": "فعل منفصل: hält ein، hat eingehalten. + Akkusativ (الموعد/القاعدة)."
+   },
+   {
+    "w": "der Puffer",
+    "ipa": "/deːɐ̯ ˈpʊfɐ/",
+    "ar": "هامش احتياطي",
+    "pron": "دير بوفير",
+    "pos": "Nomen",
+    "ex": "Wir brauchen einen Puffer von drei Tagen.",
+    "ex_ar": "محتاجين هامش تلات أيام.",
+    "rel": "der Spielraum (المجال) · die Reserve (الاحتياطي)",
+    "use": "الجمع die Puffer. في التخطيط: وقت أو فلوس احتياطية."
+   },
+   {
+    "w": "die Kapazität",
+    "ipa": "/diː kapat͡siˈtɛːt/",
+    "ar": "الطاقة الاستيعابية",
+    "pron": "دي كاپاتسي تيت",
+    "pos": "Nomen",
+    "ex": "Unsere Kapazitäten sind ausgeschöpft.",
+    "ex_ar": "طاقتنا الاستيعابية اتستهلكت كلها.",
+    "rel": "die Ressource (المورد) · die Auslastung (نسبة التحميل)",
+    "use": "الجمع die Kapazitäten. في الشغل = قدرة الفريق على الشغل."
+   },
+   {
+    "w": "das Budget",
+    "ipa": "/das byˈd͡ʒeː/",
+    "ar": "الميزانية",
+    "pron": "داس بودجي",
+    "pos": "Nomen",
+    "ex": "Das Budget ist fast aufgebraucht.",
+    "ex_ar": "الميزانية تقريبًا خلصت.",
+    "rel": "die Kosten (التكاليف) · finanzieren (يموّل)",
+    "use": "الجمع die Budgets. im Budget bleiben = يفضل في حدود الميزانية."
+   },
+   {
+    "w": "die Abstimmung",
+    "ipa": "/diː ˈapʃtɪmʊŋ/",
+    "ar": "التنسيق / التصويت",
+    "pron": "دي آپشتيمونج",
+    "pos": "Nomen",
+    "ex": "Die Abstimmung mit dem Team dauert zu lange.",
+    "ex_ar": "التنسيق مع الفريق بياخد وقت طويل.",
+    "rel": "sich abstimmen (يتنسّق) · die Absprache (التفاهم)",
+    "use": "الجمع die Abstimmungen. في الشغل = التنسيق؛ في السياسة = التصويت."
+   },
+   {
+    "w": "der Zwischenstand",
+    "ipa": "/deːɐ̯ ˈt͡svɪʃn̩ʃtant/",
+    "ar": "الوضع المؤقت / تقرير مرحلي",
+    "pron": "دير تسڤيشنشتانت",
+    "pos": "Nomen",
+    "ex": "Bitte schicken Sie mir einen Zwischenstand.",
+    "ex_ar": "ابعتلي تقرير مرحلي لو سمحت.",
+    "rel": "der Stand (الوضع) · der Bericht (التقرير)",
+    "use": "الجمع die Zwischenstände. تقرير عن الوضع الحالي في وسط المشروع."
+   },
+   {
+    "w": "termingerecht",
+    "ipa": "/tɛʁˈmiːnɡəʁɛçt/",
+    "ar": "في الميعاد",
+    "pron": "تيرمينجريشت",
+    "pos": "Adjektiv",
+    "ex": "Das Projekt wurde termingerecht abgeschlossen.",
+    "ex_ar": "المشروع خلص في الميعاد.",
+    "rel": "der Termin (الميعاد) · pünktlich (في الموعد)",
+    "use": "بتوصف التسليم أو الإنهاء اللي حصل في الميعاد."
+   },
+   {
+    "w": "abschließen",
+    "ipa": "/ˈapʃliːsn̩/",
+    "ar": "ينهي / يقفل",
+    "pron": "آپشليسن",
+    "pos": "Verb",
+    "ex": "Wir schließen das Projekt Ende des Monats ab.",
+    "ex_ar": "هنقفل المشروع آخر الشهر.",
+    "rel": "der Abschluss (الإنهاء) · beenden (ينهي)",
+    "use": "فعل منفصل: schließt ab، hat abgeschlossen. + Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Projektsprache: Zuständigkeit, Fortschritt, Verzögerung",
+   "ar": "لغة المشاريع فيها تراكيب ثابتة مهمة: (1) المسؤولية: zuständig sein für + Akkusativ / die Zuständigkeit liegt bei + Dativ. (2) الحالة: Wir liegen im Zeitplan / im Verzug / im Budget. (3) التأجيل: sich verzögern um + Akkusativ: Die Lieferung verzögert sich um zwei Wochen. (4) الالتزام: eine Frist/Deadline einhalten (فعل منفصل) — عكسها eine Frist verletzen. (5) التقدم: Fortschritte machen، einen Zwischenstand melden. (6) النهاية: termingerecht abschließen. وخد بالك إن الفعل المنفصل في الجملة التابعة بيرجع يتصل: ..., dass wir die Deadline einhalten müssen.",
+   "examples": [
+    [
+     "Wer ist für die Freigabe zuständig?",
+     "مين المسؤول عن الموافقة؟"
+    ],
+    [
+     "Wir liegen im Zeitplan, aber das Budget ist fast aufgebraucht.",
+     "إحنا ماشيين في الجدول، بس الميزانية تقريبًا خلصت."
+    ],
+    [
+     "Die Lieferung verzögert sich um zwei Wochen.",
+     "التسليم بيتأجل أسبوعين."
+    ],
+    [
+     "Wir müssen die Deadline unbedingt einhalten.",
+     "لازم نلتزم بالموعد النهائي مهما كان."
+    ],
+    [
+     "Bitte schicken Sie mir bis Freitag einen Zwischenstand.",
+     "ابعتلي تقرير مرحلي قبل الجمعة لو سمحت."
+    ],
+    [
+     "Das Projekt wurde termingerecht abgeschlossen.",
+     "المشروع خلص في الميعاد."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich bin zuständig über das Budget.",
+     "Ich bin für das Budget zuständig.",
+     "zuständig sein für + Akkusativ."
+    ],
+    [
+     "Die Lieferung verzögert um zwei Wochen.",
+     "Die Lieferung verzögert sich um zwei Wochen.",
+     "sich verzögern انعكاسي: verzögert sich."
+    ],
+    [
+     "Wir müssen einhalten die Deadline.",
+     "Wir müssen die Deadline einhalten.",
+     "الفعل المنفصل مع müssen بيرجع متصل في الآخر: einhalten."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie ist der aktuelle Stand beim Projekt?",
+    "ar": "إيه الوضع الحالي في المشروع؟"
+   },
+   {
+    "spk": "B",
+    "text": "Wir liegen im Zeitplan, aber die Ressourcen sind knapp.",
+    "ar": "إحنا ماشيين في الجدول، بس الموارد قليلة."
+   },
+   {
+    "spk": "A",
+    "text": "Wer ist für die Tests zuständig?",
+    "ar": "مين المسؤول عن الاختبارات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das ist Frau Weber. Sie delegiert einen Teil an ihr Team.",
+    "ar": "ده مسؤولية مدام ڤيبر. هي بتفوّض جزء لفريقها."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Lieferung? Ich habe gehört, sie verzögert sich.",
+    "ar": "والتسليم؟ سمعت إنه بيتأجل."
+   },
+   {
+    "spk": "B",
+    "text": "Leider um zwei Wochen. Wir haben keinen Puffer mehr im Zeitplan.",
+    "ar": "للأسف أسبوعين. مابقاش عندنا هامش في الجدول."
+   },
+   {
+    "spk": "A",
+    "text": "Dann priorisieren wir die wichtigsten Meilensteine und halten die Deadline ein.",
+    "ar": "يبقى نرتب أهم المراحل ونلتزم بالموعد النهائي."
+   },
+   {
+    "spk": "B",
+    "text": "Einverstanden. Ich schicke Ihnen morgen einen Zwischenstand.",
+    "ar": "موافق. هبعتلك بكرة تقرير مرحلي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Wer ist ___ die Freigabe zuständig?",
+    "options": [
+     "für",
+     "über",
+     "auf",
+     "von"
+    ],
+    "answer": 0,
+    "why": "zuständig sein für + Akkusativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Lieferung verzögert ___ um zwei Wochen.",
+    "options": [
+     "sich",
+     "ihn",
+     "es",
+     "sich nicht"
+    ],
+    "answer": 0,
+    "why": "sich verzögern انعكاسي."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir müssen die Deadline ___.",
+    "options": [
+     "einhalten",
+     "halten ein",
+     "eingehalten",
+     "einhält"
+    ],
+    "answer": 0,
+    "why": "مع müssen الفعل المنفصل بيرجع متصل في الآخر."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Projekt wurde ___ abgeschlossen.",
+    "options": [
+     "termingerecht",
+     "termingerechten",
+     "Termin gerecht",
+     "termingerechter"
+    ],
+    "answer": 0,
+    "why": "termingerecht = في الميعاد، ظرف."
+   },
+   {
+    "type": "tf",
+    "q": "„im Verzug sein“ bedeutet, dass etwas später fertig wird als geplant.",
+    "answer": true,
+    "why": "im Verzug = متأخر عن الجدول."
+   },
+   {
+    "type": "fill",
+    "q": "Unsere ___ sind ausgeschöpft.",
+    "answers": [
+     "Kapazitäten",
+     "Ressourcen"
+    ],
+    "why": "die Kapazitäten = الطاقة الاستيعابية."
+   },
+   {
+    "type": "fill",
+    "q": "Bitte schicken Sie mir einen ___.",
+    "answers": [
+     "Zwischenstand"
+    ],
+    "why": "der Zwischenstand = تقرير مرحلي."
+   },
+   {
+    "type": "fill",
+    "q": "Das ___ ist fast aufgebraucht.",
+    "answers": [
+     "Budget"
+    ],
+    "why": "das Budget = الميزانية."
+   },
+   {
+    "type": "fill",
+    "q": "Wir brauchen einen ___ von drei Tagen.",
+    "answers": [
+     "Puffer"
+    ],
+    "why": "der Puffer = هامش احتياطي."
+   },
+   {
+    "type": "order",
+    "words": [
+     "im",
+     "Wir",
+     "Zeitplan",
+     "liegen"
+    ],
+    "answer": "Wir liegen im Zeitplan",
+    "hint": "إحنا ماشيين في الجدول الزمني."
+   },
+   {
+    "type": "order",
+    "words": [
+     "erreicht",
+     "Der",
+     "Meilenstein",
+     "erste",
+     "ist"
+    ],
+    "answer": "Der erste Meilenstein ist erreicht",
+    "hint": "المرحلة الأولى اتحققت."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "التسليم بيتأجل أسبوعين.",
+    "answers": [
+     "Die Lieferung verzögert sich um zwei Wochen",
+     "Die Lieferung verzögert sich um zwei Wochen."
+    ],
+    "why": "sich verzögern um + Akkusativ."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Zuständigkeit liegt bei der Abteilung.",
+    "answers": [
+     "المسؤولية على القسم.",
+     "المسؤولية على القسم"
+    ],
+    "why": "die Zuständigkeit liegt bei + Dativ = المسؤولية على."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Puffer = ?",
+    "options": [
+     "هامش احتياطي",
+     "الميزانية",
+     "التقدم",
+     "المورد"
+    ],
+    "answer": 0,
+    "why": "der Puffer = هامش احتياطي."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir müssen die Aufgaben klarer ___.",
+    "options": [
+     "priorisieren",
+     "priorisiert",
+     "Priorität",
+     "priorisierend"
+    ],
+    "answer": 0,
+    "why": "مع müssen بييجي المصدر في الآخر."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Die",
+     "verzögert",
+     "Lieferung"
+    ],
+    "answer": "Die Lieferung verzögert sich",
+    "hint": "التسليم بيتأجل."
+   },
+   {
+    "type": "mcq",
+    "q": "der Fortschritt = ?",
+    "options": [
+     "التأجيل",
+     "التقدم",
+     "الجدول",
+     "الميزانية"
+    ],
+    "answer": 1,
+    "why": "der Fortschritt = التقدم."
+   }
+  ],
+  "reviewed": {
+   "by": "authored-by-agent",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u1-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 1,
+  "unit_title": "Beruf und Wirtschaft",
+  "order": 4,
+  "title": "Wiederholungstest Unit 1: Besprechungen, E-Mails und Verhandlungen · Meinungen äußern und überzeugen · Projekte und Deadlines",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 1 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 1. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Besprechungen, E-Mails und Verhandlungen / Meinungen äußern und überzeugen / Projekte und Deadlines). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "verbindlich",
+    "ipa": "/fɛɐ̯ˈbɪntlɪç/",
+    "ar": "ملزم",
+    "pron": "فيربينتليش",
+    "pos": "Adjektiv",
+    "ex": "Das Angebot ist bis Montag verbindlich.",
+    "ex_ar": "العرض ملزم لحد الاتنين.",
+    "rel": "binden (يربط) · unverbindlich (غير ملزم)",
+    "use": "عكسها unverbindlich. في التجارة بتفرق كتير."
+   },
+   {
+    "w": "die Ressource",
+    "ipa": "/diː ʁeˈsʊʁsə/",
+    "ar": "المورد",
+    "pron": "دي ريسورسه",
+    "pos": "Nomen",
+    "ex": "Uns fehlen die nötigen Ressourcen.",
+    "ex_ar": "ناقصتنا الموارد اللازمة.",
+    "rel": "das Mittel (الوسيلة) · die Kapazität (الطاقة)",
+    "use": "الجمع die Ressourcen. في الشغل: وقت وفلوس وناس."
+   },
+   {
+    "w": "verhandeln",
+    "ipa": "/fɛɐ̯ˈhandl̩n/",
+    "ar": "يتفاوض",
+    "pron": "فيرهاندلن",
+    "pos": "Verb",
+    "ex": "Wir verhandeln seit drei Wochen über den Preis.",
+    "ex_ar": "إحنا بنتفاوض على السعر من تلات أسابيع.",
+    "rel": "die Verhandlung (المفاوضة) · feilschen (يفاصل)",
+    "use": "verhandeln über + Akkusativ أو mit + Dativ للشخص. الماضي: hat verhandelt."
+   },
+   {
+    "w": "zuständig sein für",
+    "ipa": "/ˈt͡suːʃtɛndɪç zaɪ̯n fyːɐ̯/",
+    "ar": "يكون مسؤول عن",
+    "pron": "تسوشتنديش زاين فور",
+    "pos": "Phrase",
+    "ex": "Wer ist für die Freigabe zuständig?",
+    "ex_ar": "مين المسؤول عن الموافقة؟",
+    "rel": "die Zuständigkeit (المسؤولية) · verantwortlich (مسؤول)",
+    "use": "zuständig sein für + Akkusativ. سؤال شائع جدًا في الشغل."
+   },
+   {
+    "w": "sich verzögern",
+    "ipa": "/zɪç fɛɐ̯ˈt͡søːɡɐn/",
+    "ar": "يتأجل",
+    "pron": "زيش فيرتسوجيرن",
+    "pos": "Verb",
+    "ex": "Die Lieferung verzögert sich um eine Woche.",
+    "ex_ar": "التسليم بيتأجل أسبوع.",
+    "rel": "die Verzögerung (التأجيل) · dauern (يستغرق)",
+    "use": "sich verzögern um + Akkusativ = يتأجل بمقدار."
+   },
+   {
+    "w": "das Angebot",
+    "ipa": "/das ˈanɡəboːt/",
+    "ar": "العرض",
+    "pron": "داس آنجبوت",
+    "pos": "Nomen",
+    "ex": "Ihr Angebot liegt über unserem Budget.",
+    "ex_ar": "عرضكم أعلى من ميزانيتنا.",
+    "rel": "anbieten (يعرض) · die Nachfrage (الطلب)",
+    "use": "الجمع die Angebote. ein Angebot machen = يقدّم عرض."
+   },
+   {
+    "w": "der Entwurf",
+    "ipa": "/deːɐ̯ ɛntˈvʊʁf/",
+    "ar": "المسودة",
+    "pron": "دير إنتڤورف",
+    "pos": "Nomen",
+    "ex": "Der Entwurf des Vertrags liegt bei.",
+    "ex_ar": "مسودة العقد مرفقة.",
+    "rel": "entwerfen (يصوغ) · die Skizze (الرسم المبدئي)",
+    "use": "الجمع die Entwürfe. im Entwurf = في المسودة."
+   },
+   {
+    "w": "überzeugen",
+    "ipa": "/yːbɐˈt͡sɔɪ̯ɡn̩/",
+    "ar": "يقنع",
+    "pron": "إيبرتسوكن",
+    "pos": "Verb",
+    "ex": "Ihr Konzept hat mich überzeugt.",
+    "ex_ar": "فكرتكم أقنعتني.",
+    "rel": "überzeugend (مقنع) · überreden (يقنع بفعل)",
+    "use": "überzeugen = تقنع العقل؛ überreden = تقنع حد يعمل حاجة."
+   }
+  ],
+  "grammar": {
+   "title": "Verhandeln und Ergebnisse festhalten",
+   "ar": "في اجتماعات الشغل بنستخدم أسلوب مؤدب ومحايد. (1) الاقتراح: Ich würde vorschlagen, dass wir ... / Wir könnten uns darauf einigen, dass ... — استخدام Konjunktiv II (würde, könnte) بيخفف الكلام. (2) الاعتراض المؤدب: Da habe ich Bedenken. / Das sehe ich anders. / Ein Einwand: ... (3) الموافقة المشروطة: Einverstanden, vorausgesetzt, dass ... (4) تثبيت النتيجة: Wir haben uns darauf geeinigt, dass ... / Halten wir fest: ... (5) في المراسلات الرسمية: Sehr geehrte Damen und Herren، bezugnehmend auf Ihre E-Mail، Mit freundlichen Grüßen. وخد بالك إن الاسمية (Nominalstil) شائعة في الشغل: nach Rücksprache mit der Abteilung = بعد التشاور مع القسم.",
+   "examples": [
+    [
+     "Ich würde vorschlagen, dass wir die Frist verlängern.",
+     "أنا هقترح إننا نمدد المدة."
+    ],
+    [
+     "Da habe ich ehrlich gesagt Bedenken.",
+     "هنا بصراحة عندي تحفظات."
+    ],
+    [
+     "Wir haben uns darauf geeinigt, dass die Zahlung in zwei Raten erfolgt.",
+     "اتفقنا إن الدفع يبقى على قسطين."
+    ],
+    [
+     "Halten wir fest: Der Preis bleibt bis Jahresende stabil.",
+     "نثبّت: السعر ثابت لآخر السنة."
+    ],
+    [
+     "Nach Rücksprache mit der Geschäftsführung können wir Ihnen den Termin zusichern.",
+     "بعد التشاور مع الإدارة نقدر نأكدلك الميعاد."
+    ],
+    [
+     "Bezugnehmend auf Ihre E-Mail vom Montag sende ich Ihnen den Entwurf.",
+     "بالإشارة لإيميلكم يوم الاتنين، أبعث لكم المسودة."
+    ]
+   ],
+   "mistakes": [
+    [
+     "Ich schlage vor, dass wir verlängern die Frist.",
+     "Ich schlage vor, dass wir die Frist verlängern.",
+     "بعد dass الفعل في الآخر."
+    ],
+    [
+     "Wir haben uns geeinigt auf einen Termin.",
+     "Wir haben uns auf einen Termin geeinigt.",
+     "في الألماني الرسمي الجزء الثاني من الفعل المنفصل بيروح الآخر."
+    ],
+    [
+     "Ich würde vorschlagen zu verlängern die Frist.",
+     "Ich würde vorschlagen, die Frist zu verlängern.",
+     "zu + مصدر في الآخر: die Frist zu verlängern."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Guten Tag, vielen Dank, dass Sie Zeit gefunden haben.",
+    "ar": "نهارك سعيد، شكرًا إنك لقيت وقت."
+   },
+   {
+    "spk": "B",
+    "text": "Gern. Bezugnehmend auf Ihr Angebot: Der Preis liegt über unserem Budget.",
+    "ar": "بكل سرور. بالإشارة لعرضكم: السعر أعلى من ميزانيتنا."
+   },
+   {
+    "spk": "A",
+    "text": "Das verstehe ich. Ich würde vorschlagen, dass wir über die Lieferzeit sprechen.",
+    "ar": "أنا فاهم ده. هقترح إننا نتكلم عن مدة التسليم."
+   },
+   {
+    "spk": "B",
+    "text": "Da habe ich Bedenken, ehrlich gesagt. Aber ein Kompromiss wäre möglich.",
+    "ar": "هنا عندي تحفظات بصراحة. بس ممكن نلاقي حل وسط."
+   },
+   {
+    "spk": "A",
+    "text": "Was schwebt Ihnen vor?",
+    "ar": "إيه اللي في دماغك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Wir könnten uns auf zwei Raten einigen, wenn Sie den Preis um fünf Prozent senken.",
+    "ar": "ممكن نتفق على قسطين لو خفضتوا السعر خمسة في المية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"verbindlich\" auf Arabisch?",
+    "options": [
+     "الرأي",
+     "الاجتماع",
+     "ملزم",
+     "يشك في"
+    ],
+    "answer": 2,
+    "why": "verbindlich = ملزم"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Ressource\" auf Arabisch?",
+    "options": [
+     "الاتفاق",
+     "التفويض",
+     "مفهوم / منطقي",
+     "المورد"
+    ],
+    "answer": 3,
+    "why": "die Ressource = المورد"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"verhandeln\" auf Arabisch?",
+    "options": [
+     "يثبت",
+     "الحجة",
+     "يتكلم لصالح",
+     "يتفاوض"
+    ],
+    "answer": 3,
+    "why": "verhandeln = يتفاوض"
+   },
+   {
+    "type": "fill",
+    "q": "Wer ist für die Freigabe ___?",
+    "answers": [
+     "zuständig"
+    ],
+    "why": "الكلمة المناسبة هنا: zuständig sein für (يكون مسؤول عن)"
+   },
+   {
+    "type": "fill",
+    "q": "Ihr ___ liegt über unserem Budget.",
+    "answers": [
+     "Angebot"
+    ],
+    "why": "الكلمة المناسبة هنا: das Angebot (العرض)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Entwurf",
+     "Der",
+     "des",
+     "bei",
+     "liegt",
+     "Vertrags"
+    ],
+    "answer": "Der Entwurf des Vertrags liegt bei",
+    "hint": "المسودة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ihr",
+     "überzeugt",
+     "mich",
+     "Konzept",
+     "hat"
+    ],
+    "answer": "Ihr Konzept hat mich überzeugt",
+    "hint": "يقنع"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "العرض ملزم لحد الاتنين.",
+    "answers": [
+     "Das Angebot ist bis Montag verbindlich."
+    ],
+    "why": "العرض ملزم لحد الاتنين. = Das Angebot ist bis Montag verbindlich."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "ناقصتنا الموارد اللازمة.",
+    "answers": [
+     "Uns fehlen die nötigen Ressourcen."
+    ],
+    "why": "ناقصتنا الموارد اللازمة. = Uns fehlen die nötigen Ressourcen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wir verhandeln seit drei Wochen über den Preis.",
+    "answers": [
+     "إحنا بنتفاوض على السعر من تلات أسابيع."
+    ],
+    "why": "Wir verhandeln seit drei Wochen über den Preis. = إحنا بنتفاوض على السعر من تلات أسابيع."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wer ist für die Freigabe zuständig?",
+    "answers": [
+     "مين المسؤول عن الموافقة؟"
+    ],
+    "why": "Wer ist für die Freigabe zuständig? = مين المسؤول عن الموافقة؟"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"sich verzögern\"?",
+    "options": [
+     "يتأجل",
+     "يشك في",
+     "المسؤولية / الاختصاص",
+     "الحقيقة الواقعة"
+    ],
+    "answer": 0,
+    "why": "sich verzögern = يتأجل"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Angebot\"?",
+    "options": [
+     "العرض",
+     "التبرير",
+     "يكون مقنع/مفهوم",
+     "العيب"
+    ],
+    "answer": 0,
+    "why": "das Angebot = العرض"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Der",
+     "Entwurf",
+     "liegt",
+     "des",
+     "bei",
+     "Vertrags"
+    ],
+    "answer": "Der Entwurf des Vertrags liegt bei",
+    "hint": "المسودة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "mich",
+     "hat",
+     "Ihr",
+     "Konzept",
+     "überzeugt"
+    ],
+    "answer": "Ihr Konzept hat mich überzeugt",
+    "hint": "يقنع"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u2-l1",
@@ -814,7 +2150,8 @@
    ],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u2-l2",
@@ -1079,7 +2416,8 @@
    "changes": [],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u3-l1",
@@ -1348,7 +2686,8 @@
    ],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u3-l2",
@@ -1633,7 +2972,8 @@
    "changes": [],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u4-l1",
@@ -1921,7 +3261,8 @@
    ],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  },
  {
   "id": "de-b2-u4-l2",
@@ -2191,6 +3532,7 @@
    ],
    "at": "2026-11-30",
    "humanReviewed": false
-  }
+  },
+  "rev": 2026120812
  }
 ]
