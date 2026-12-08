@@ -7453,5 +7453,1840 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u5-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 5,
+  "unit_title": "Wissenschaft und Forschung",
+  "order": 1,
+  "title": "Forschung und Entdeckung: Passiv mit Berichten",
+  "goal": "Wissenschaftliche Ergebnisse berichten: das Passiv in Berichten, mit Modalverben und in unpersönlichen Formen verwenden.",
+  "explain_ar": "الدرس ده عن لغة التقارير العلمية. في البحث بنحط النتيجة في المقدمة مش الشخص: Das Ergebnis wurde bestätigt — مش Der Forscher bestätigte das Ergebnis. هتتعلم: (1) المبني للمجهول في الماضي: wurde + Partizip II. (2) مع الأفعال المساعدة: muss überprüft werden، kann nachgewiesen werden. (3) الصيغة غير الشخصية: Es wurde festgestellt, dass ... (4) الفرق بين von (الفاعل شخص) وdurch (الوسيلة). وكلمات: die Forschung (البحث)، die Entdeckung (الاكتشاف)، die Studie (الدراسة)، die Erkenntnis (الاستنتاج)، nachweisen (يثبت)، der Zusammenhang (الارتباط).",
+  "vocab": [
+   {
+    "w": "die Forschung",
+    "ipa": "/diː ˈfɔʁʃʊŋ/",
+    "ar": "البحث العلمي",
+    "pron": "دي فورشونج",
+    "pos": "Nomen",
+    "ex": "Die Forschung zu diesem Thema steckt noch in den Anfängen.",
+    "ex_ar": "البحث في الموضوع ده لسه في بدايته.",
+    "rel": "forschen · der Forscher",
+    "use": "بدون جمع في المعنى العام. Forschung und Entwicklung = بحث وتطوير."
+   },
+   {
+    "w": "forschen",
+    "ipa": "/ˈfɔʁʃn̩/",
+    "ar": "يبحث (علميًا)",
+    "pron": "فورشن",
+    "pos": "Verb",
+    "ex": "Das Team forscht seit Jahren an neuen Materialien.",
+    "ex_ar": "الفريق بيبحث من سنين في مواد جديدة.",
+    "rel": "die Forschung",
+    "use": "forschen an + Dativ / nach + Dativ."
+   },
+   {
+    "w": "die Entdeckung",
+    "ipa": "/diː ɛntˈdɛkʊŋ/",
+    "ar": "الاكتشاف",
+    "pron": "دي إنتديكونج",
+    "pos": "Nomen",
+    "ex": "Die Entdeckung veränderte die Medizin.",
+    "ex_ar": "الاكتشاف غيّر الطب.",
+    "rel": "entdecken",
+    "use": "الجمع: die Entdeckungen."
+   },
+   {
+    "w": "entdecken",
+    "ipa": "/ɛntˈdɛkn̩/",
+    "ar": "يكتشف",
+    "pron": "إنتديكن",
+    "pos": "Verb",
+    "ex": "Forscher haben eine neue Art entdeckt.",
+    "ex_ar": "باحثين اكتشفوا نوع جديد.",
+    "rel": "die Entdeckung",
+    "use": "بيتقال عن حاجات موجودة أصلًا واتلقت، مش عن اختراع."
+   },
+   {
+    "w": "die Studie",
+    "ipa": "/diː ˈʃtuːdi̯ə/",
+    "ar": "الدراسة",
+    "pron": "دي شتوديِه",
+    "pos": "Nomen",
+    "ex": "Eine aktuelle Studie zeigt einen klaren Zusammenhang.",
+    "ex_ar": "دراسة حديثة بتوري ارتباط واضح.",
+    "rel": "die Untersuchung",
+    "use": "الجمع: die Studien. eine Studie durchführen."
+   },
+   {
+    "w": "die Untersuchung",
+    "ipa": "/diː ʊntɐˈzuːxʊŋ/",
+    "ar": "الفحص / الدراسة",
+    "pron": "دي أونتِرزوخونج",
+    "pos": "Nomen",
+    "ex": "Die Untersuchung dauerte sechs Monate.",
+    "ex_ar": "الدراسة خدت ست شهور.",
+    "rel": "untersuchen",
+    "use": "الجمع: die Untersuchungen. وكمان بمعنى فحص طبي."
+   },
+   {
+    "w": "untersuchen",
+    "ipa": "/ʊntɐˈzuːxn̩/",
+    "ar": "يفحص / يدرس",
+    "pron": "أونتِرزوخن",
+    "pos": "Verb",
+    "ex": "Die Wissenschaftler untersuchten tausend Proben.",
+    "ex_ar": "العلماء فحصوا ألف عينة.",
+    "rel": "die Untersuchung",
+    "use": "غير منفصل. Partizip: untersucht."
+   },
+   {
+    "w": "das Ergebnis",
+    "ipa": "/das ɛɐ̯ˈɡeːpnɪs/",
+    "ar": "النتيجة",
+    "pron": "داس إيرجيبنس",
+    "pos": "Nomen",
+    "ex": "Die Ergebnisse wurden in einer Zeitschrift veröffentlicht.",
+    "ex_ar": "النتايج اتنشرت في مجلة.",
+    "rel": "ergeben",
+    "use": "الجمع: die Ergebnisse."
+   },
+   {
+    "w": "die Erkenntnis",
+    "ipa": "/diː ɛɐ̯ˈkɛntnɪs/",
+    "ar": "الاستنتاج / المعرفة",
+    "pron": "دي إيركينتنيس",
+    "pos": "Nomen",
+    "ex": "Die wichtigste Erkenntnis ist, dass der Zusammenhang schwach ist.",
+    "ex_ar": "أهم استنتاج إن الارتباط ضعيف.",
+    "rel": "erkennen",
+    "use": "الجمع: die Erkenntnisse. شائعة في التقارير العلمية."
+   },
+   {
+    "w": "nachweisen",
+    "ipa": "/ˈnaːxvaɪ̯zn̩/",
+    "ar": "يثبت",
+    "pron": "ناخڤايزن",
+    "pos": "Verb",
+    "ex": "Der Effekt konnte statistisch nachgewiesen werden.",
+    "ex_ar": "الأثر قدر يتثبت إحصائيًا.",
+    "rel": "der Nachweis",
+    "use": "فعل منفصل: weist ... nach. Partizip: nachgewiesen."
+   },
+   {
+    "w": "der Nachweis",
+    "ipa": "/deːɐ̯ ˈnaːxvaɪ̯s/",
+    "ar": "الدليل / الإثبات",
+    "pron": "دير ناخڤايس",
+    "pos": "Nomen",
+    "ex": "Für diese These fehlt noch der Nachweis.",
+    "ex_ar": "الفرضية دي لسه محتاجة دليل.",
+    "rel": "nachweisen",
+    "use": "الجمع: die Nachweise. den Nachweis erbringen = يقدم الدليل."
+   },
+   {
+    "w": "feststellen",
+    "ipa": "/ˈfɛstʃtɛlən/",
+    "ar": "يثبت / يقرر",
+    "pron": "فيستشتيلن",
+    "pos": "Verb",
+    "ex": "Es wurde festgestellt, dass die Werte steigen.",
+    "ex_ar": "اتثبت إن القيم بتزيد.",
+    "rel": "die Feststellung",
+    "use": "شائع في الصيغة غير الشخصية: Es wurde festgestellt, dass ..."
+   },
+   {
+    "w": "die Hypothese",
+    "ipa": "/diː hypoˈteːzə/",
+    "ar": "الفرضية العلمية",
+    "pron": "دي هيپوتيزِه",
+    "pos": "Nomen",
+    "ex": "Die Hypothese wurde durch Daten bestätigt.",
+    "ex_ar": "الفرضية اتأكدت بالبيانات.",
+    "rel": "die These",
+    "use": "الجمع: die Hypothesen. eine Hypothese aufstellen."
+   },
+   {
+    "w": "überprüfen",
+    "ipa": "/yːbɐˈpʁyːfn̩/",
+    "ar": "يتحقق من",
+    "pron": "أوبِرپروفن",
+    "pos": "Verb",
+    "ex": "Die Ergebnisse müssen unabhängig überprüft werden.",
+    "ex_ar": "النتايج لازم تتحقق بشكل مستقل.",
+    "rel": "die Prüfung",
+    "use": "غير منفصل. Partizip: überprüft."
+   },
+   {
+    "w": "das Experiment",
+    "ipa": "/das ɛkspeʁiˈmɛnt/",
+    "ar": "التجربة",
+    "pron": "داس إكسپيريمينت",
+    "pos": "Nomen",
+    "ex": "Das Experiment wurde dreimal wiederholt.",
+    "ex_ar": "التجربة اتعادت تلات مرات.",
+    "rel": "das Versuch",
+    "use": "الجمع: die Experimente. ein Experiment durchführen."
+   },
+   {
+    "w": "die Veröffentlichung",
+    "ipa": "/diː fɛɐ̯ˈʔɛntlɪçʊŋ/",
+    "ar": "النشر / المنشور",
+    "pron": "دي فِيرإنتليشونج",
+    "pos": "Nomen",
+    "ex": "Die Veröffentlichung sorgte für Diskussionen.",
+    "ex_ar": "المنشور عمل جدل.",
+    "rel": "veröffentlichen",
+    "use": "الجمع: die Veröffentlichungen."
+   },
+   {
+    "w": "veröffentlichen",
+    "ipa": "/fɛɐ̯ˈʔɛntlɪçn̩/",
+    "ar": "ينشر",
+    "pron": "فِيرإنتليشن",
+    "pos": "Verb",
+    "ex": "Die Studie wurde letzte Woche veröffentlicht.",
+    "ex_ar": "الدراسة اتنشرت الأسبوع اللي فات.",
+    "rel": "die Veröffentlichung",
+    "use": "Partizip: veröffentlicht."
+   },
+   {
+    "w": "die Quelle",
+    "ipa": "/diː ˈkvɛlə/",
+    "ar": "المصدر",
+    "pron": "دي كڤيلِه",
+    "pos": "Nomen",
+    "ex": "Alle Quellen wurden im Bericht genannt.",
+    "ex_ar": "كل المصادر اتذكرت في التقرير.",
+    "rel": "belegen",
+    "use": "الجمع: die Quellen. eine Quelle angeben."
+   },
+   {
+    "w": "der Zusammenhang",
+    "ipa": "/deːɐ̯ tsuˈzamənhaŋ/",
+    "ar": "الارتباط / العلاقة",
+    "pron": "دير تسوزامنهانج",
+    "pos": "Nomen",
+    "ex": "Zwischen Schlaf und Konzentration besteht ein Zusammenhang.",
+    "ex_ar": "بين النوم والتركيز فيه ارتباط.",
+    "rel": "zusammenhängen",
+    "use": "الجمع: die Zusammenhänge. ein Zusammenhang zwischen + Dativ und + Dativ."
+   },
+   {
+    "w": "die These",
+    "ipa": "/diː ˈteːzə/",
+    "ar": "الفرضية / الرأي المدعوم",
+    "pron": "دي تيزِه",
+    "pos": "Nomen",
+    "ex": "Diese These ist umstritten.",
+    "ex_ar": "الفرضية دي عليها خلاف.",
+    "rel": "die Hypothese",
+    "use": "الجمع: die Thesen. eine These vertreten."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in wissenschaftlichen Berichten",
+   "ar": "(1) في التقارير العلمية الفاعل مش مهم، فبنستخدم Passiv: Das Ergebnis wurde bestätigt. (2) الماضي: wurde/wurden + Partizip II. (3) مع الأفعال المساعدة: Die Daten müssen überprüft werden — الفعل المساعد في المركز التاني وwerden في الآخر في صيغة المصدر. (4) الصيغة غير الشخصية: Es wurde festgestellt, dass ... / Es wird vermutet, dass ... (5) von + شخص (von einem Team)، وdurch + وسيلة أو سبب (durch die Analyse). (6) لو عايز تذكر الفاعل: Die Studie wurde von Forschern der Universität durchgeführt. (7) الفرق عن الأسلوب العادي: Der Forscher untersuchte die Proben (فاعل مهم) مقابل Die Proben wurden untersucht (النتيجة مهمة).",
+   "examples": [
+    [
+     "Die Proben wurden im Labor untersucht.",
+     "العينات افحصت في المعمل."
+    ],
+    [
+     "Die Ergebnisse müssen unabhängig überprüft werden.",
+     "النتايج لازم تتحقق بشكل مستقل."
+    ],
+    [
+     "Es wurde festgestellt, dass die Werte steigen.",
+     "اتثبت إن القيم بتزيد."
+    ],
+    [
+     "Die Studie wurde letzte Woche veröffentlicht.",
+     "الدراسة اتنشرت الأسبوع اللي فات."
+    ],
+    [
+     "Der Effekt konnte statistisch nachgewiesen werden.",
+     "الأثر قدر يتثبت إحصائيًا."
+    ],
+    [
+     "Die Daten wurden von einem internationalen Team gesammelt.",
+     "البيانات اتجمعت من فريق دولي."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie wurde die neue Studie durchgeführt?",
+    "ar": "الدراسة الجديدة اتعملت إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Tausend Proben wurden über zwei Jahre untersucht.",
+    "ar": "ألف عينة افحصت على مدى سنتين."
+   },
+   {
+    "spk": "A",
+    "text": "Und was wurde festgestellt?",
+    "ar": "واتثبت إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es wurde festgestellt, dass ein klarer Zusammenhang besteht.",
+    "ar": "اتثبت إن فيه ارتباط واضح."
+   },
+   {
+    "spk": "A",
+    "text": "Wurde das Ergebnis unabhängig überprüft?",
+    "ar": "النتيجة اتحققت منها بشكل مستقل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sie muss aber noch von einem zweiten Team bestätigt werden.",
+    "ar": "أيوه، بس لازم تتأكد من فريق تاني."
+   },
+   {
+    "spk": "A",
+    "text": "Wann wird die Veröffentlichung erscheinen?",
+    "ar": "المنشور هينشر إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie wurde bereits eingereicht, die Quellen werden gerade geprüft.",
+    "ar": "اتقدم خلاص، والمصادر بتتراجع دلوقتي."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Proben ___ im Labor untersucht.",
+    "options": [
+     "wurden",
+     "wurde",
+     "werden sein",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "جمع + ماضي مبني للمجهول: wurden + Partizip II."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Ergebnisse müssen überprüft ___.",
+    "options": [
+     "werden",
+     "wurden",
+     "sein",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "مع Modalverb: ... müssen überprüft werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Es ___ festgestellt, dass die Werte steigen.",
+    "options": [
+     "wurde",
+     "wird sein",
+     "hat",
+     "ist"
+    ],
+    "answer": 0,
+    "why": "الصيغة غير الشخصية في الماضي: Es wurde festgestellt."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Daten wurden ___ einem internationalen Team gesammelt.",
+    "options": [
+     "von",
+     "durch",
+     "bei",
+     "mit"
+    ],
+    "answer": 0,
+    "why": "von + الفاعل الشخص."
+   },
+   {
+    "type": "fill",
+    "q": "Der Effekt konnte statistisch ___ werden.",
+    "answers": [
+     "nachgewiesen"
+    ],
+    "why": "nachweisen، Partizip: nachgewiesen."
+   },
+   {
+    "type": "fill",
+    "q": "Die Studie wurde letzte Woche ___.",
+    "answers": [
+     "veröffentlicht"
+    ],
+    "why": "veröffentlichen، Partizip: veröffentlicht."
+   },
+   {
+    "type": "fill",
+    "q": "Für diese These fehlt noch der ___.",
+    "answers": [
+     "Nachweis"
+    ],
+    "why": "der Nachweis = الدليل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "untersucht",
+     "wurden",
+     "Proben",
+     "Die",
+     "Labor",
+     "im"
+    ],
+    "answer": "Die Proben wurden im Labor untersucht",
+    "hint": "العينات افحصت في المعمل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Zusammenhang",
+     "ein",
+     "besteht",
+     "klarer",
+     "Es"
+    ],
+    "answer": "Es besteht ein klarer Zusammenhang",
+    "hint": "فيه ارتباط واضح."
+   },
+   {
+    "type": "tf",
+    "q": "Im Passiv steht die Handlung im Vordergrund, nicht die Person.",
+    "answer": true,
+    "why": "ده سبب استخدامه في التقارير."
+   },
+   {
+    "type": "tf",
+    "q": "„durch“ nennt normalerweise die handelnde Person.",
+    "answer": false,
+    "why": "durch للوسيلة أو السبب، والفاعل الشخصي بـ von."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "النتايج لازم تتحقق بشكل مستقل.",
+    "answers": [
+     "Die Ergebnisse müssen unabhängig überprüft werden",
+     "Die Ergebnisse müssen unabhängig überprüft werden."
+    ],
+    "why": "Modalverb + Partizip II + werden."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Studie wurde letzte Woche veröffentlicht.",
+    "answers": [
+     "الدراسة اتنشرت الأسبوع اللي فات",
+     "الدراسة اتنشرت الأسبوع اللي فات."
+    ],
+    "why": "wurde + Partizip II في الماضي."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Erkenntnis = ?",
+    "options": [
+     "الاكتشاف",
+     "الاستنتاج",
+     "التجربة",
+     "المصدر"
+    ],
+    "answer": 1,
+    "why": "die Erkenntnis = الاستنتاج/المعرفة."
+   },
+   {
+    "type": "mcq",
+    "q": "überprüfen = ?",
+    "options": [
+     "ينشر",
+     "يفحص",
+     "يثبت",
+     "يتحقق من"
+    ],
+    "answer": 3,
+    "why": "überprüfen = يتحقق من."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Die Daten ___ von einem Team gesammelt.“",
+    "options": [
+     "wurden",
+     "wurde",
+     "hat",
+     "ist"
+    ],
+    "answer": 0,
+    "why": "جمع + ماضي مجهول: wurden."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wurde",
+     "Hypothese",
+     "Die",
+     "bestätigt"
+    ],
+    "answer": "Die Hypothese wurde bestätigt",
+    "hint": "الفرضية اتأكدت."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wichtigste",
+     "Die",
+     "ist",
+     "Erkenntnis",
+     "neu"
+    ],
+    "answer": "Die wichtigste Erkenntnis ist neu",
+    "hint": "أهم استنتاج جديد."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u5-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 5,
+  "unit_title": "Wissenschaft und Forschung",
+  "order": 2,
+  "title": "Innovation und Geräte: negative Inversion",
+  "goal": "Über Technik und Erfindungen sprechen und Sätze mit negierenden Adverbien korrekt bilden.",
+  "explain_ar": "الدرس ده عن التكنولوجيا والاختراعات، وعن قاعدة مهمة: لو الجملة بدأت بأداة نفي أو تحديد زي Kaum، Selten، Nie، Nur، Erst — الفعل بييجي فورًا بعدها والفاعل بعده (Inversion). مثال: Nie zuvor war Technik so billig. / Kaum hatte er das Gerät gekauft, war es kaputt. / Erst nach dem Test funktionierte es. وخد بالك: Kaum ... als بمعنى «بالكاد ... إلا». وكلمات: die Innovation (الابتكار)، das Gerät (الجهاز)، der Fortschritt (التقدم)، die Erfindung (الاختراع)، der Prototyp (النموذج الأولي)، der Akku (البطارية)، kabellos (بدون سلك)، der Vorteil (الميزة)، der Nachteil (العيب).",
+  "vocab": [
+   {
+    "w": "die Innovation",
+    "ipa": "/diː ɪnovaˈtsi̯oːn/",
+    "ar": "الابتكار",
+    "pron": "دي إنوڤاتسيون",
+    "pos": "Nomen",
+    "ex": "Diese Innovation spart viel Energie.",
+    "ex_ar": "الابتكار ده بيوفر طاقة كتير.",
+    "rel": "innovativ",
+    "use": "الجمع: die Innovationen."
+   },
+   {
+    "w": "innovativ",
+    "ipa": "/ɪnovaˈtiːf/",
+    "ar": "مبتكر",
+    "pron": "إنوڤاتيڤ",
+    "pos": "Adjektiv",
+    "ex": "Das Unternehmen gilt als besonders innovativ.",
+    "ex_ar": "الشركة بتتعبر مبتكرة جدًا.",
+    "rel": "die Innovation",
+    "use": "als innovativ gelten = يُعتبر مبتكرًا."
+   },
+   {
+    "w": "das Gerät",
+    "ipa": "/das ɡəˈʁɛːt/",
+    "ar": "الجهاز",
+    "pron": "داس جِريت",
+    "pos": "Nomen",
+    "ex": "Das Gerät wiegt nur dreihundert Gramm.",
+    "ex_ar": "الجهاز وزنه تلاتمية جرام بس.",
+    "rel": "die Technik · die Maschine",
+    "use": "الجمع: die Geräte. بيشمل الأجهزة الصغيرة والكبيرة."
+   },
+   {
+    "w": "der Fortschritt",
+    "ipa": "/deːɐ̯ ˈfɔʁtʃʁɪt/",
+    "ar": "التقدم",
+    "pron": "دير فورتشريت",
+    "pos": "Nomen",
+    "ex": "Der technische Fortschritt verändert unseren Alltag.",
+    "ex_ar": "التقدم التقني بيغير حياتنا اليومية.",
+    "rel": "fortschrittlich",
+    "use": "غالبًا بدون جمع. Fortschritte machen = يحرز تقدم."
+   },
+   {
+    "w": "die Technik",
+    "ipa": "/diː ˈtɛçnɪk/",
+    "ar": "التقنية",
+    "pron": "دي تيشنيك",
+    "pos": "Nomen",
+    "ex": "Die Technik in diesem Gerät ist beeindruckend.",
+    "ex_ar": "التقنية في الجهاز ده مبهرة.",
+    "rel": "die Technologie",
+    "use": "die Technik = التقنية/طريقة العمل؛ die Technologie = التكنولوجيا كمجال."
+   },
+   {
+    "w": "entwickeln",
+    "ipa": "/ɛntˈvɪkl̩n/",
+    "ar": "يطور",
+    "pron": "إنتڤيكلن",
+    "pos": "Verb",
+    "ex": "Das Team entwickelte einen neuen Prototyp.",
+    "ex_ar": "الفريق طوّر نموذج أولي جديد.",
+    "rel": "die Entwicklung",
+    "use": "etwas entwickeln (بمفعول) أو sich entwickeln (يتطور)."
+   },
+   {
+    "w": "der Prototyp",
+    "ipa": "/deːɐ̯ ˈpʁotoˌtyːp/",
+    "ar": "النموذج الأولي",
+    "pron": "دير پروتوتوپ",
+    "pos": "Nomen",
+    "ex": "Der erste Prototyp funktionierte nur wenige Minuten.",
+    "ex_ar": "أول نموذج اشتغل كام دقيقة بس.",
+    "rel": "das Modell",
+    "use": "الجمع: die Prototypen."
+   },
+   {
+    "w": "die Erfindung",
+    "ipa": "/diː ɛɐ̯ˈfɪndʊŋ/",
+    "ar": "الاختراع",
+    "pron": "دي إيرفيندونج",
+    "pos": "Nomen",
+    "ex": "Die Erfindung wurde patentiert.",
+    "ex_ar": "الاختراع اتسجل براءة اختراع.",
+    "rel": "erfinden",
+    "use": "الجمع: die Erfindungen. فرق عن die Entdeckung: الاختراع جديد، الاكتشاف موجود."
+   },
+   {
+    "w": "erfinden",
+    "ipa": "/ɛɐ̯ˈfɪndn̩/",
+    "ar": "يخترع",
+    "pron": "إيرفيندن",
+    "pos": "Verb",
+    "ex": "Wer hat das Telefon erfunden?",
+    "ex_ar": "مين اخترع التليفون؟",
+    "rel": "die Erfindung",
+    "use": "Partizip: erfunden. غير منفصل."
+   },
+   {
+    "w": "selten",
+    "ipa": "/ˈzɛltn̩/",
+    "ar": "نادرًا",
+    "pron": "زيلتن",
+    "pos": "Adverb",
+    "ex": "Selten war ein Gerät so schnell ausverkauft.",
+    "ex_ar": "نادرًا ما كان جهاز بيخلص بسرعة كده.",
+    "rel": "oft · kaum",
+    "use": "لو جت في أول الجملة: الفعل بعدها فورًا (Inversion)."
+   },
+   {
+    "w": "nie zuvor",
+    "ipa": "/niː tsuˈfoːɐ̯/",
+    "ar": "لم يحدث قبل كده",
+    "pron": "ني تسوفور",
+    "pos": "Adverb",
+    "ex": "Nie zuvor war Technik so günstig.",
+    "ex_ar": "عمرها ما كانت التكنولوجيا رخيصة كده.",
+    "rel": "noch nie",
+    "use": "في الأول: Nie zuvor habe ich ... + الفعل بعدها."
+   },
+   {
+    "w": "erst",
+    "ipa": "/eːɐ̯st/",
+    "ar": "لأول مرة / فقط بعد",
+    "pron": "إيرست",
+    "pos": "Adverb",
+    "ex": "Erst nach dem Test funktionierte das Gerät zuverlässig.",
+    "ex_ar": "بعد الاختبار بس الجهاز اشتغل بثبات.",
+    "rel": "erst dann",
+    "use": "في الأول بتيجي Inversion: Erst nach dem Test funktionierte es."
+   },
+   {
+    "w": "die Funktion",
+    "ipa": "/diː fʊŋkˈtsi̯oːn/",
+    "ar": "الوظيفة",
+    "pron": "دي فونكتسيون",
+    "pos": "Nomen",
+    "ex": "Das Gerät hat eine überraschende Funktion.",
+    "ex_ar": "الجهاز فيه وظيفة مفاجئة.",
+    "rel": "funktionieren",
+    "use": "الجمع: die Funktionen."
+   },
+   {
+    "w": "funktionieren",
+    "ipa": "/fʊŋktsi̯oˈniːʁən/",
+    "ar": "يعمل",
+    "pron": "فونكتسيونيرن",
+    "pos": "Verb",
+    "ex": "Der Akku funktioniert auch nach Jahren noch gut.",
+    "ex_ar": "البطارية لسه شغالة كويس بعد سنين.",
+    "rel": "die Funktion",
+    "use": "بيتقال عن الأجهزة والخطط: Das Konzept funktioniert."
+   },
+   {
+    "w": "die Technologie",
+    "ipa": "/diː tɛçnoloˈɡiː/",
+    "ar": "التكنولوجيا",
+    "pron": "دي تيشنولوجي",
+    "pos": "Nomen",
+    "ex": "Die neue Technologie verbraucht weniger Strom.",
+    "ex_ar": "التكنولوجيا الجديدة بتستهلك كهربا أقل.",
+    "rel": "die Technik",
+    "use": "الجمع: die Technologien. مجال أو تقنية معينة."
+   },
+   {
+    "w": "der Akku",
+    "ipa": "/deːɐ̯ ˈaku/",
+    "ar": "البطارية (القابلة للشحن)",
+    "pron": "دير أكو",
+    "pos": "Nomen",
+    "ex": "Der Akku hält zwei Tage.",
+    "ex_ar": "البطارية بتعيش يومين.",
+    "rel": "die Batterie",
+    "use": "الجمع: die Akkus. للبطارية القابلة للشحن، وdie Batterie للعادية."
+   },
+   {
+    "w": "kabellos",
+    "ipa": "/ˈkaːbl̩loːs/",
+    "ar": "بدون سلك",
+    "pron": "كابللوس",
+    "pos": "Adjektiv",
+    "ex": "Das Gerät lässt sich kabellos aufladen.",
+    "ex_ar": "الجهاز بيتشحن بدون سلك.",
+    "rel": "das Kabel",
+    "use": "kabellos laden = يشحن لاسلكيًا."
+   },
+   {
+    "w": "bedienen",
+    "ipa": "/bəˈdiːnən/",
+    "ar": "يشغّل / يتحكم في",
+    "pron": "بِدينِن",
+    "pos": "Verb",
+    "ex": "Das Gerät lässt sich mit einer Hand bedienen.",
+    "ex_ar": "الجهاز ينفع يتشغل بإيد واحدة.",
+    "rel": "die Bedienung",
+    "use": "غير منفصل. Partizip: bedient."
+   },
+   {
+    "w": "der Vorteil",
+    "ipa": "/deːɐ̯ ˈfɔʁtaɪ̯l/",
+    "ar": "الميزة",
+    "pron": "دير فورتايل",
+    "pos": "Nomen",
+    "ex": "Der größte Vorteil ist der niedrige Preis.",
+    "ex_ar": "أكبر ميزة هي السعر القليل.",
+    "rel": "der Nachteil",
+    "use": "الجمع: die Vorteile. Vorteile bieten = يقدم مزايا."
+   },
+   {
+    "w": "der Nachteil",
+    "ipa": "/deːɐ̯ ˈnaːxtaɪ̯l/",
+    "ar": "العيب",
+    "pron": "دير ناختايل",
+    "pos": "Nomen",
+    "ex": "Ein Nachteil ist die kurze Akkulaufzeit.",
+    "ex_ar": "عيب من العيوب هو عمر البطارية القصير.",
+    "rel": "der Vorteil",
+    "use": "الجمع: die Nachteile."
+   }
+  ],
+  "grammar": {
+   "title": "Negative Inversion: Kaum, Selten, Nie, Erst",
+   "ar": "لو الجملة بدأت بأداة نفي أو تحديد، الفعل المصرّف بييجي فورًا بعدها، والفاعل بعده — وده اسمه Inversion. أمثلة: Nie zuvor war Technik so günstig. (مش: Nie zuvor Technik war ...) / Selten war ein Gerät so schnell ausverkauft. / Erst nach dem Test funktionierte es. / Nur wenige Kunden kauften das Gerät. وأهم تركيب: kaum ... als — Kaum hatte er es gekauft, war es kaputt (بالكاد اشتراه إلا وباظ). وخد بالك إن الأداة بتحتل المركز الأول، فالفعل التاني، والفاعل التالت. لو الأداة في وسط الجملة الترتيب عادي: Er hatte es kaum gekauft, da war es kaputt.",
+   "examples": [
+    [
+     "Nie zuvor war Technik so günstig.",
+     "عمرها ما كانت التكنولوجيا رخيصة كده."
+    ],
+    [
+     "Selten war ein Gerät so schnell ausverkauft.",
+     "نادرًا ما كان جهاز بيخلص بسرعة كده."
+    ],
+    [
+     "Erst nach dem Test funktionierte es zuverlässig.",
+     "بعد الاختبار بس اشتغل بثبات."
+    ],
+    [
+     "Kaum hatte er es gekauft, war es kaputt.",
+     "بالكاد اشتراه إلا وباظ."
+    ],
+    [
+     "Nur wenige Kunden kauften das neue Modell.",
+     "عملاء قليلين بس اشتروا الموديل الجديد."
+    ],
+    [
+     "Der größte Vorteil ist der niedrige Preis.",
+     "أكبر ميزة هي السعر القليل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Hast du den neuen Prototyp gesehen?",
+    "ar": "شفت النموذج الأولي الجديد؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Nie zuvor war ein Gerät so klein.",
+    "ar": "أيوه. عمرها ما كان جهاز صغير كده."
+   },
+   {
+    "spk": "A",
+    "text": "Selten hat mich eine Innovation so überzeugt.",
+    "ar": "نادرًا ما ابتكار عجبني كده."
+   },
+   {
+    "spk": "B",
+    "text": "Aber der Akku ist ein Nachteil, oder?",
+    "ar": "بس البطارية عيب، صح؟"
+   },
+   {
+    "spk": "A",
+    "text": "Erst nach zwei Stunden war er leer, das ist okay.",
+    "ar": "بعد ساعتين بس فضيت، ده تمام."
+   },
+   {
+    "spk": "B",
+    "text": "Und lässt es sich kabellos laden?",
+    "ar": "وبيتشحن بدون سلك؟"
+   },
+   {
+    "spk": "A",
+    "text": "Ja, kaum legt man es auf die Station, beginnt das Laden.",
+    "ar": "أيوه، أول ما تحطه على الاستيشن يبدأ الشحن."
+   },
+   {
+    "spk": "B",
+    "text": "Nur der Preis könnte ein Problem werden.",
+    "ar": "السعر بس اللي ممكن يبقى مشكلة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Nie zuvor ___ Technik so günstig.",
+    "options": [
+     "war",
+     "war Technik",
+     "Technik war",
+     "ist gewesen"
+    ],
+    "answer": 0,
+    "why": "Inversion: الأداة أول، الفعل تاني، الفاعل تالت."
+   },
+   {
+    "type": "mcq",
+    "q": "Selten ___ ein Gerät so schnell ausverkauft.",
+    "options": [
+     "war",
+     "wurde es",
+     "es war",
+     "war es gewesen"
+    ],
+    "answer": 0,
+    "why": "الفعل بعد selten فورًا."
+   },
+   {
+    "type": "mcq",
+    "q": "Erst nach dem Test ___ das Gerät zuverlässig.",
+    "options": [
+     "funktionierte",
+     "funktionierte es",
+     "es funktionierte",
+     "hat funktioniert es"
+    ],
+    "answer": 0,
+    "why": "erst في الأول → الفعل تاني والفاعل بعده."
+   },
+   {
+    "type": "mcq",
+    "q": "Kaum ___ er es gekauft, war es kaputt.",
+    "options": [
+     "hatte",
+     "hat",
+     "hatte er",
+     "er hatte"
+    ],
+    "answer": 0,
+    "why": "kaum في الأول → الفعل المساعد تاني."
+   },
+   {
+    "type": "fill",
+    "q": "Der größte ___ ist der niedrige Preis.",
+    "answers": [
+     "Vorteil"
+    ],
+    "why": "der Vorteil = الميزة."
+   },
+   {
+    "type": "fill",
+    "q": "Das Gerät lässt sich kabellos ___.",
+    "answers": [
+     "aufladen",
+     "laden"
+    ],
+    "why": "kabellos aufladen = يشحن بدون سلك."
+   },
+   {
+    "type": "fill",
+    "q": "Wer hat das Telefon ___?",
+    "answers": [
+     "erfunden"
+    ],
+    "why": "erfinden، Partizip: erfunden."
+   },
+   {
+    "type": "order",
+    "words": [
+     "war",
+     "Gerät",
+     "Selten",
+     "so",
+     "ein",
+     "klein"
+    ],
+    "answer": "Selten war ein Gerät so klein",
+    "hint": "نادرًا ما كان جهاز صغير كده."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "Technik",
+     "Die",
+     "beeindruckend",
+     "neue"
+    ],
+    "answer": "Die neue Technik ist beeindruckend",
+    "hint": "التقنية الجديدة مبهرة."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „kaum“ am Satzanfang steht das konjugierte Verb direkt hinter „kaum“.",
+    "answer": true,
+    "why": "kaum في الأول بتيجي Inversion."
+   },
+   {
+    "type": "tf",
+    "q": "„erfinden“ und „entdecken“ bedeuten genau dasselbe.",
+    "answer": false,
+    "why": "erfinden = يخترع حاجة جديدة، entdecken = يلاقي حاجة موجودة."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "عمرها ما كانت التكنولوجيا رخيصة كده.",
+    "answers": [
+     "Nie zuvor war Technik so günstig",
+     "Nie zuvor war die Technik so günstig."
+    ],
+    "why": "Nie zuvor + الفعل + الفاعل."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ein Nachteil ist die kurze Akkulaufzeit.",
+    "answers": [
+     "عيب من العيوب هو عمر البطارية القصير",
+     "من العيوب عمر البطارية القصير."
+    ],
+    "why": "der Nachteil = العيب، die Akkulaufzeit = عمر البطارية."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "das Gerät = ?",
+    "options": [
+     "الجهاز",
+     "الاختراع",
+     "البطارية",
+     "التقدم"
+    ],
+    "answer": 0,
+    "why": "das Gerät = الجهاز."
+   },
+   {
+    "type": "mcq",
+    "q": "kabellos = ?",
+    "options": [
+     "موثوق",
+     "بدون سلك",
+     "سريع",
+     "رخيص"
+    ],
+    "answer": 1,
+    "why": "kabellos = بدون سلك."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ hatte er das Gerät gekauft, war es kaputt.“",
+    "options": [
+     "Kaum",
+     "Selten",
+     "Erst",
+     "Nur"
+    ],
+    "answer": 0,
+    "why": "kaum ... , ... = بالكاد ... إلا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "war",
+     "Gerät",
+     "Das",
+     "klein",
+     "sehr"
+    ],
+    "answer": "Das Gerät war sehr klein",
+    "hint": "الجهاز كان صغير جدًا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Vorteile",
+     "bietet",
+     "Das",
+     "viele",
+     "Gerät"
+    ],
+    "answer": "Das Gerät bietet viele Vorteile",
+    "hint": "الجهاز بيقدم مزايا كتير."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u5-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 5,
+  "unit_title": "Wissenschaft und Forschung",
+  "order": 3,
+  "title": "Geld und Wissenschaft: Konditionalsätze mit Inversion",
+  "goal": "Über Finanzierung von Forschung sprechen und Bedingungssätze ohne „wenn“ bilden.",
+  "explain_ar": "الدرس ده عن فلوس البحث العلمي، وكمان قاعدة الشرط بدون wenn. في الألماني تقدر تشيل wenn وتحط الفعل في الأول: Hätte ich mehr Zeit, würde ich weiterforschen. / Wäre die Förderung höher, könnten wir das Projekt starten. / Sollte das Geld nicht reichen, beantragen wir einen Zuschuss. الشكل ده شائع في الأسلوب الرسمي والأكاديمي. وكلمات: die Finanzierung (التمويل)، die Förderung (الدعم)، das Stipendium (المنحة)، der Zuschuss (إعانة مالية)، die Kosten (التكاليف)، der Gewinn (الربح)، die Investition (الاستثمار)، sparen (يوفّر)، sich lohnen (يستحق)، abhängen von (يعتمد على)، knapp (شحيح).",
+  "vocab": [
+   {
+    "w": "die Finanzierung",
+    "ipa": "/diː finanˈtsiːʁʊŋ/",
+    "ar": "التمويل",
+    "pron": "دي فينانتسيرونج",
+    "pos": "Nomen",
+    "ex": "Die Finanzierung des Projekts ist noch nicht gesichert.",
+    "ex_ar": "تمويل المشروع لسه مش مضمون.",
+    "rel": "finanzieren",
+    "use": "الجمع: die Finanzierungen."
+   },
+   {
+    "w": "finanzieren",
+    "ipa": "/finanˈtsiːʁən/",
+    "ar": "يموّل",
+    "pron": "فينانتسيرن",
+    "pos": "Verb",
+    "ex": "Die Studie wird von der Universität finanziert.",
+    "ex_ar": "الدراسة بتمولها الجامعة.",
+    "rel": "die Finanzierung",
+    "use": "Partizip: finanziert."
+   },
+   {
+    "w": "das Budget",
+    "ipa": "/das byˈdʒeː/",
+    "ar": "الميزانية",
+    "pron": "داس بودجيه",
+    "pos": "Nomen",
+    "ex": "Das Budget für Forschung ist begrenzt.",
+    "ex_ar": "ميزانية البحث محدودة.",
+    "rel": "der Etat",
+    "use": "الجمع: die Budgets. im Budget bleiben = يفضل في حدود الميزانية."
+   },
+   {
+    "w": "die Förderung",
+    "ipa": "/diː ˈfœʁdəʁʊŋ/",
+    "ar": "الدعم",
+    "pron": "دي فوردِرونج",
+    "pos": "Nomen",
+    "ex": "Ohne öffentliche Förderung wäre das nicht möglich.",
+    "ex_ar": "من غير الدعم الحكومي ده مكنش ممكن.",
+    "rel": "fördern",
+    "use": "غالبًا بدون جمع. Förderung erhalten = يحصل على دعم."
+   },
+   {
+    "w": "fördern",
+    "ipa": "/ˈfœʁdɐn/",
+    "ar": "يدعم",
+    "pron": "فوردِرن",
+    "pos": "Verb",
+    "ex": "Der Staat fördert junge Forscher.",
+    "ex_ar": "الدولة بتدعم الباحثين الشباب.",
+    "rel": "die Förderung",
+    "use": "بيتقال عن الدعم المالي والمعنوي."
+   },
+   {
+    "w": "das Stipendium",
+    "ipa": "/das ʃtiˈpɛndi̯ʊm/",
+    "ar": "المنحة الدراسية",
+    "pron": "داس شتيپينديوم",
+    "pos": "Nomen",
+    "ex": "Sie hat ein Stipendium für ein Jahr bekommen.",
+    "ex_ar": "هي خدت منحة لمدة سنة.",
+    "rel": "die Förderung",
+    "use": "الجمع: die Stipendien."
+   },
+   {
+    "w": "der Zuschuss",
+    "ipa": "/deːɐ̯ ˈtsuːʃʊs/",
+    "ar": "إعانة مالية",
+    "pron": "دير تسوشوس",
+    "pos": "Nomen",
+    "ex": "Die Stadt gibt einen Zuschuss zu den Kosten.",
+    "ex_ar": "المدينة بتدي إعانة للتكاليف.",
+    "rel": "die Beihilfe",
+    "use": "الجمع: die Zuschüsse. einen Zuschuss beantragen."
+   },
+   {
+    "w": "die Kosten",
+    "ipa": "/diː ˈkɔstn̩/",
+    "ar": "التكاليف",
+    "pron": "دي كوستن",
+    "pos": "Nomen",
+    "ex": "Die Kosten sind im letzten Jahr stark gestiegen.",
+    "ex_ar": "التكاليف زادت كتير السنة اللي فاتت.",
+    "rel": "kosten",
+    "use": "دايمًا جمع. auf Kosten von = على حساب."
+   },
+   {
+    "w": "der Gewinn",
+    "ipa": "/deːɐ̯ ɡəˈvɪn/",
+    "ar": "الربح",
+    "pron": "دير جِڤين",
+    "pos": "Nomen",
+    "ex": "Der Gewinn wurde in neue Geräte investiert.",
+    "ex_ar": "الربح اتعمل بيه استثمار في أجهزة جديدة.",
+    "rel": "gewinnen",
+    "use": "الجمع: die Gewinne. عكس der Verlust."
+   },
+   {
+    "w": "die Investition",
+    "ipa": "/diː ɪnvɛstiˈtsi̯oːn/",
+    "ar": "الاستثمار",
+    "pron": "دي إنڤيستيتسيون",
+    "pos": "Nomen",
+    "ex": "Die Investition in Forschung lohnt sich langfristig.",
+    "ex_ar": "الاستثمار في البحث بيستحق على المدى الطويل.",
+    "rel": "investieren",
+    "use": "الجمع: die Investitionen."
+   },
+   {
+    "w": "investieren",
+    "ipa": "/ɪnvɛsˈtiːʁən/",
+    "ar": "يستثمر",
+    "pron": "إنڤيستيرن",
+    "pos": "Verb",
+    "ex": "Das Land investiert mehr in erneuerbare Energien.",
+    "ex_ar": "البلد بيستثمر أكتر في الطاقة المتجددة.",
+    "rel": "die Investition",
+    "use": "investieren in + Akkusativ."
+   },
+   {
+    "w": "die Wirtschaft",
+    "ipa": "/diː ˈvɪʁtʃaft/",
+    "ar": "الاقتصاد",
+    "pron": "دي ڤيرتشافـت",
+    "pos": "Nomen",
+    "ex": "Die Wirtschaft profitiert von der Forschung.",
+    "ex_ar": "الاقتصاد بيستفيد من البحث.",
+    "rel": "wirtschaftlich",
+    "use": "غالبًا بدون جمع بمعنى الاقتصاد الكلي."
+   },
+   {
+    "w": "der Haushalt",
+    "ipa": "/deːɐ̯ ˈhaʊ̯shalt/",
+    "ar": "الميزانية / الأسرة المعيشية",
+    "pron": "دير هاوسهالت",
+    "pos": "Nomen",
+    "ex": "Der Haushalt für Bildung wurde erhöht.",
+    "ex_ar": "ميزانية التعليم اتزودت.",
+    "rel": "das Budget",
+    "use": "الجمع: die Haushalte. معناها كمان «أسرة معيشية»."
+   },
+   {
+    "w": "sparen",
+    "ipa": "/ˈʃpaːʁən/",
+    "ar": "يوفّر",
+    "pron": "شپارن",
+    "pos": "Verb",
+    "ex": "Wenn wir sparen, reicht das Geld für das Projekt.",
+    "ex_ar": "لو وفرنا الفلوس هتكفي المشروع.",
+    "rel": "die Ersparnis",
+    "use": "sparen an + Dativ = يوفر في حاجة."
+   },
+   {
+    "w": "rechnen mit",
+    "ipa": "/ˈʁɛçnən mɪt/",
+    "ar": "يحسب حساب / يتوقع",
+    "pron": "ريشنِن ميت",
+    "pos": "Verb",
+    "ex": "Wir rechnen mit höheren Kosten.",
+    "ex_ar": "إحنا بنحسب حساب تكاليف أعلى.",
+    "rel": "erwarten",
+    "use": "rechnen mit + Dativ."
+   },
+   {
+    "w": "sich lohnen",
+    "ipa": "/zɪç ˈloːnən/",
+    "ar": "يستحق / يستفيد منه",
+    "pron": "زيش لونِن",
+    "pos": "Verb",
+    "ex": "Die Investition lohnt sich erst nach Jahren.",
+    "ex_ar": "الاستثمار بيستحق بعد سنين بس.",
+    "rel": "sinnvoll sein",
+    "use": "Es lohnt sich, ... zu + مصدر."
+   },
+   {
+    "w": "abhängen von",
+    "ipa": "/ˈaphɛŋən fɔn/",
+    "ar": "يعتمد على",
+    "pron": "أپهينجن فون",
+    "pos": "Verb",
+    "ex": "Das hängt von der Förderung ab.",
+    "ex_ar": "ده بيعتمد على الدعم.",
+    "rel": "die Abhängigkeit",
+    "use": "فعل منفصل: hängt ... ab + von + Dativ."
+   },
+   {
+    "w": "der Mangel",
+    "ipa": "/deːɐ̯ ˈmaŋl̩/",
+    "ar": "النقص",
+    "pron": "دير مانجل",
+    "pos": "Nomen",
+    "ex": "Es gibt einen Mangel an qualifizierten Forschern.",
+    "ex_ar": "فيه نقص في الباحثين المؤهلين.",
+    "rel": "fehlen",
+    "use": "الجمع: die Mängel. Mangel an + Dativ."
+   },
+   {
+    "w": "knapp",
+    "ipa": "/knap/",
+    "ar": "شحيح / قليل",
+    "pron": "كناپ",
+    "pos": "Adjektiv",
+    "ex": "Das Geld ist knapp, deshalb müssen wir Prioritäten setzen.",
+    "ex_ar": "الفلوس شحيحة، عشان كده لازم نحدد أولويات.",
+    "rel": "begrenzt",
+    "use": "knappe Mittel = موارد شحيحة."
+   },
+   {
+    "w": "die Ausgabe",
+    "ipa": "/diː ˈaʊ̯sɡaːbə/",
+    "ar": "المصروف",
+    "pron": "دي أوسجابِه",
+    "pos": "Nomen",
+    "ex": "Die Ausgaben für Forschung sind gestiegen.",
+    "ex_ar": "مصروفات البحث زادت.",
+    "rel": "ausgeben",
+    "use": "غالبًا جمع: die Ausgaben. عكس die Einnahmen."
+   }
+  ],
+  "grammar": {
+   "title": "Konditionalsätze ohne „wenn“",
+   "ar": "(1) في الأسلوب الرسمي بنقدر نشيل wenn ونحط الفعل في أول الجملة: Wenn ich mehr Zeit hätte → Hätte ich mehr Zeit, würde ich weiterforschen. / Wenn die Förderung höher wäre → Wäre die Förderung höher, könnten wir starten. (2) الفعل اللي بيبدأ الجملة هو الفعل المساعد (hätte/wäre/würde/könnte)، والفاعل بعده. (3) مع sollten بمعنى «لو حصل إن»: Sollte das Geld nicht reichen, beantragen wir einen Zuschuss. (4) الشرط في الماضي: Hätte ich das gewusst, hätte ich anders entschieden. (5) النتيجة ممكن تبدأ بـ dann: Wäre es möglich, dann würden wir sofort anfangen. (6) الأسلوب ده بيستخدم في المقالات والمراسلات الرسمية أكتر من الكلام اليومي.",
+   "examples": [
+    [
+     "Hätte ich mehr Zeit, würde ich weiterforschen.",
+     "لو كان عندي وقت أكتر كنت كمّلت بحث."
+    ],
+    [
+     "Wäre die Förderung höher, könnten wir das Projekt starten.",
+     "لو الدعم أعلى كنا قدرنا نبدأ المشروع."
+    ],
+    [
+     "Sollte das Geld nicht reichen, beantragen wir einen Zuschuss.",
+     "لو الفلوس مش كفاية، هنقدم على إعانة."
+    ],
+    [
+     "Hätte ich das gewusst, hätte ich anders entschieden.",
+     "لو كنت عرفت ده كنت قررت غير كده."
+    ],
+    [
+     "Ohne Förderung wäre die Studie nicht möglich gewesen.",
+     "من غير الدعم الدراسة مكنتش ممكنة."
+    ],
+    [
+     "Das hängt von der Finanzierung ab.",
+     "ده بيعتمد على التمويل."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wird das Projekt weitergeführt?",
+    "ar": "المشروع هيكمل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das hängt von der Finanzierung ab.",
+    "ar": "ده بيعتمد على التمويل."
+   },
+   {
+    "spk": "A",
+    "text": "Wäre die Förderung höher, hätten wir keine Probleme.",
+    "ar": "لو الدعم أعلى مكانش عندنا مشاكل."
+   },
+   {
+    "spk": "B",
+    "text": "Hätten wir früher angefangen, wäre das Budget jetzt größer.",
+    "ar": "لو بدأنا بدري كانت الميزانية أكبر دلوقتي."
+   },
+   {
+    "spk": "A",
+    "text": "Sollte das Geld nicht reichen, was dann?",
+    "ar": "لو الفلوس مش كفاية، نعمل إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Dann beantragen wir einen Zuschuss bei der Stadt.",
+    "ar": "ساعتها هنقدم على إعانة من المدينة."
+   },
+   {
+    "spk": "A",
+    "text": "Lohnt sich die Investition überhaupt?",
+    "ar": "الاستثمار يستحق أصلاً؟"
+   },
+   {
+    "spk": "B",
+    "text": "Langfristig ja, kurzfristig sind die Kosten knapp.",
+    "ar": "على المدى الطويل أيوه، على المدى القصير التكاليف شحيحة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ ich mehr Zeit, würde ich weiterforschen.",
+    "options": [
+     "Hätte",
+     "Habe",
+     "Hat",
+     "Hätte ich gehabt"
+    ],
+    "answer": 0,
+    "why": "شرط بدون wenn: Hätte ich ... + الفعل تاني."
+   },
+   {
+    "type": "mcq",
+    "q": "___ die Förderung höher, könnten wir starten.",
+    "options": [
+     "Wäre",
+     "War",
+     "Ist",
+     "Würde"
+    ],
+    "answer": 0,
+    "why": "sein في الشرط = wäre، وفي الأول بتيجي Inversion."
+   },
+   {
+    "type": "mcq",
+    "q": "___ das Geld nicht reichen, beantragen wir einen Zuschuss.",
+    "options": [
+     "Sollte",
+     "Soll",
+     "Sollte es sein",
+     "Würde"
+    ],
+    "answer": 0,
+    "why": "sollte بمعنى «لو حصل إن»."
+   },
+   {
+    "type": "mcq",
+    "q": "Das hängt ___ der Finanzierung ab.",
+    "options": [
+     "von",
+     "auf",
+     "mit",
+     "für"
+    ],
+    "answer": 0,
+    "why": "abhängen von + Dativ."
+   },
+   {
+    "type": "fill",
+    "q": "Die Investition ___ sich erst nach Jahren.",
+    "answers": [
+     "lohnt"
+    ],
+    "why": "sich lohnen = يستحق."
+   },
+   {
+    "type": "fill",
+    "q": "Es gibt einen ___ an qualifizierten Forschern.",
+    "answers": [
+     "Mangel"
+    ],
+    "why": "der Mangel an + Dativ."
+   },
+   {
+    "type": "fill",
+    "q": "Die Studie wird von der Universität ___.",
+    "answers": [
+     "finanziert"
+    ],
+    "why": "finanzieren، Partizip: finanziert."
+   },
+   {
+    "type": "order",
+    "words": [
+     "das",
+     "nicht",
+     "Geld",
+     "reichen",
+     "Sollte"
+    ],
+    "answer": "Sollte das Geld nicht reichen",
+    "hint": "لو الفلوس مش كفاية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Kosten",
+     "Die",
+     "gestiegen",
+     "sind",
+     "stark"
+    ],
+    "answer": "Die Kosten sind stark gestiegen",
+    "hint": "التكاليف زادت كتير."
+   },
+   {
+    "type": "tf",
+    "q": "Konditionalsätze ohne „wenn“ beginnen mit dem konjugierten Verb.",
+    "answer": true,
+    "why": "Hätte ich ... / Wäre es ... — الفعل أول."
+   },
+   {
+    "type": "tf",
+    "q": "„der Zuschuss“ ist eine finanzielle Unterstützung.",
+    "answer": true,
+    "why": "der Zuschuss = إعانة مالية."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لو الدعم أعلى كنا قدرنا نبدأ المشروع.",
+    "answers": [
+     "Wäre die Förderung höher, könnten wir das Projekt starten",
+     "Wäre die Förderung höher, könnten wir das Projekt starten."
+    ],
+    "why": "wäre + könnten في الشرط غير الواقعي."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das hängt von der Finanzierung ab.",
+    "answers": [
+     "ده بيعتمد على التمويل",
+     "ده بيعتمد على التمويل."
+    ],
+    "why": "abhängen von = يعتمد على."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Förderung = ?",
+    "options": [
+     "الدعم",
+     "الميزانية",
+     "الربح",
+     "النقص"
+    ],
+    "answer": 0,
+    "why": "die Förderung = الدعم."
+   },
+   {
+    "type": "mcq",
+    "q": "knapp = ?",
+    "options": [
+     "غالي",
+     "شحيح",
+     "مضمون",
+     "مستدام"
+    ],
+    "answer": 1,
+    "why": "knapp = شحيح/قليل."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ ich das gewusst, hätte ich anders entschieden.“",
+    "options": [
+     "Hätte",
+     "Habe",
+     "Hat",
+     "Würde"
+    ],
+    "answer": 0,
+    "why": "شرط ماضي بدون wenn: Hätte ich ..."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Stipendium",
+     "ein",
+     "Sie",
+     "bekommen",
+     "hat"
+    ],
+    "answer": "Sie hat ein Stipendium bekommen",
+    "hint": "هي خدت منحة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "in",
+     "investiert",
+     "Land",
+     "Das",
+     "Forschung"
+    ],
+    "answer": "Das Land investiert in Forschung",
+    "hint": "البلد بيستثمر في البحث."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u5-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 5,
+  "unit_title": "Wissenschaft und Forschung",
+  "order": 4,
+  "title": "Wiederholungstest Unit 5: Forschung und Entdeckung: Passiv mit Berichten · Innovation und Geräte: negative Inversion · Geld und Wissenschaft: Konditionalsätze mit Inversion",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 5 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 5. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Forschung und Entdeckung: Passiv mit Berichten / Innovation und Geräte: negative Inversion / Geld und Wissenschaft: Konditionalsätze mit Inversion). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "funktionieren",
+    "ipa": "/fʊŋktsi̯oˈniːʁən/",
+    "ar": "يعمل",
+    "pron": "فونكتسيونيرن",
+    "pos": "Verb",
+    "ex": "Der Akku funktioniert auch nach Jahren noch gut.",
+    "ex_ar": "البطارية لسه شغالة كويس بعد سنين.",
+    "rel": "die Funktion",
+    "use": "بيتقال عن الأجهزة والخطط: Das Konzept funktioniert."
+   },
+   {
+    "w": "feststellen",
+    "ipa": "/ˈfɛstʃtɛlən/",
+    "ar": "يثبت / يقرر",
+    "pron": "فيستشتيلن",
+    "pos": "Verb",
+    "ex": "Es wurde festgestellt, dass die Werte steigen.",
+    "ex_ar": "اتثبت إن القيم بتزيد.",
+    "rel": "die Feststellung",
+    "use": "شائع في الصيغة غير الشخصية: Es wurde festgestellt, dass ..."
+   },
+   {
+    "w": "der Gewinn",
+    "ipa": "/deːɐ̯ ɡəˈvɪn/",
+    "ar": "الربح",
+    "pron": "دير جِڤين",
+    "pos": "Nomen",
+    "ex": "Der Gewinn wurde in neue Geräte investiert.",
+    "ex_ar": "الربح اتعمل بيه استثمار في أجهزة جديدة.",
+    "rel": "gewinnen",
+    "use": "الجمع: die Gewinne. عكس der Verlust."
+   },
+   {
+    "w": "die Kosten",
+    "ipa": "/diː ˈkɔstn̩/",
+    "ar": "التكاليف",
+    "pron": "دي كوستن",
+    "pos": "Nomen",
+    "ex": "Die Kosten sind im letzten Jahr stark gestiegen.",
+    "ex_ar": "التكاليف زادت كتير السنة اللي فاتت.",
+    "rel": "kosten",
+    "use": "دايمًا جمع. auf Kosten von = على حساب."
+   },
+   {
+    "w": "forschen",
+    "ipa": "/ˈfɔʁʃn̩/",
+    "ar": "يبحث (علميًا)",
+    "pron": "فورشن",
+    "pos": "Verb",
+    "ex": "Das Team forscht seit Jahren an neuen Materialien.",
+    "ex_ar": "الفريق بيبحث من سنين في مواد جديدة.",
+    "rel": "die Forschung",
+    "use": "forschen an + Dativ / nach + Dativ."
+   },
+   {
+    "w": "die Funktion",
+    "ipa": "/diː fʊŋkˈtsi̯oːn/",
+    "ar": "الوظيفة",
+    "pron": "دي فونكتسيون",
+    "pos": "Nomen",
+    "ex": "Das Gerät hat eine überraschende Funktion.",
+    "ex_ar": "الجهاز فيه وظيفة مفاجئة.",
+    "rel": "funktionieren",
+    "use": "الجمع: die Funktionen."
+   },
+   {
+    "w": "die Veröffentlichung",
+    "ipa": "/diː fɛɐ̯ˈʔɛntlɪçʊŋ/",
+    "ar": "النشر / المنشور",
+    "pron": "دي فِيرإنتليشونج",
+    "pos": "Nomen",
+    "ex": "Die Veröffentlichung sorgte für Diskussionen.",
+    "ex_ar": "المنشور عمل جدل.",
+    "rel": "veröffentlichen",
+    "use": "الجمع: die Veröffentlichungen."
+   },
+   {
+    "w": "innovativ",
+    "ipa": "/ɪnovaˈtiːf/",
+    "ar": "مبتكر",
+    "pron": "إنوڤاتيڤ",
+    "pos": "Adjektiv",
+    "ex": "Das Unternehmen gilt als besonders innovativ.",
+    "ex_ar": "الشركة بتتعبر مبتكرة جدًا.",
+    "rel": "die Innovation",
+    "use": "als innovativ gelten = يُعتبر مبتكرًا."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv in wissenschaftlichen Berichten",
+   "ar": "(1) في التقارير العلمية الفاعل مش مهم، فبنستخدم Passiv: Das Ergebnis wurde bestätigt. (2) الماضي: wurde/wurden + Partizip II. (3) مع الأفعال المساعدة: Die Daten müssen überprüft werden — الفعل المساعد في المركز التاني وwerden في الآخر في صيغة المصدر. (4) الصيغة غير الشخصية: Es wurde festgestellt, dass ... / Es wird vermutet, dass ... (5) von + شخص (von einem Team)، وdurch + وسيلة أو سبب (durch die Analyse). (6) لو عايز تذكر الفاعل: Die Studie wurde von Forschern der Universität durchgeführt. (7) الفرق عن الأسلوب العادي: Der Forscher untersuchte die Proben (فاعل مهم) مقابل Die Proben wurden untersucht (النتيجة مهمة).",
+   "examples": [
+    [
+     "Die Proben wurden im Labor untersucht.",
+     "العينات افحصت في المعمل."
+    ],
+    [
+     "Die Ergebnisse müssen unabhängig überprüft werden.",
+     "النتايج لازم تتحقق بشكل مستقل."
+    ],
+    [
+     "Es wurde festgestellt, dass die Werte steigen.",
+     "اتثبت إن القيم بتزيد."
+    ],
+    [
+     "Die Studie wurde letzte Woche veröffentlicht.",
+     "الدراسة اتنشرت الأسبوع اللي فات."
+    ],
+    [
+     "Der Effekt konnte statistisch nachgewiesen werden.",
+     "الأثر قدر يتثبت إحصائيًا."
+    ],
+    [
+     "Die Daten wurden von einem internationalen Team gesammelt.",
+     "البيانات اتجمعت من فريق دولي."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie wurde die neue Studie durchgeführt?",
+    "ar": "الدراسة الجديدة اتعملت إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Tausend Proben wurden über zwei Jahre untersucht.",
+    "ar": "ألف عينة افحصت على مدى سنتين."
+   },
+   {
+    "spk": "A",
+    "text": "Und was wurde festgestellt?",
+    "ar": "واتثبت إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es wurde festgestellt, dass ein klarer Zusammenhang besteht.",
+    "ar": "اتثبت إن فيه ارتباط واضح."
+   },
+   {
+    "spk": "A",
+    "text": "Wurde das Ergebnis unabhängig überprüft?",
+    "ar": "النتيجة اتحققت منها بشكل مستقل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sie muss aber noch von einem zweiten Team bestätigt werden.",
+    "ar": "أيوه، بس لازم تتأكد من فريق تاني."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"funktionieren\" auf Arabisch?",
+    "options": [
+     "يعمل",
+     "العيب",
+     "المنحة الدراسية",
+     "يفحص / يدرس"
+    ],
+    "answer": 0,
+    "why": "funktionieren = يعمل"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"feststellen\" auf Arabisch?",
+    "options": [
+     "نادرًا",
+     "بدون سلك",
+     "يثبت / يقرر",
+     "الفحص / الدراسة"
+    ],
+    "answer": 2,
+    "why": "feststellen = يثبت / يقرر"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Gewinn\" auf Arabisch?",
+    "options": [
+     "يستحق / يستفيد منه",
+     "المصدر",
+     "الربح",
+     "التقدم"
+    ],
+    "answer": 2,
+    "why": "der Gewinn = الربح"
+   },
+   {
+    "type": "fill",
+    "q": "___ sind im letzten Jahr stark gestiegen.",
+    "answers": [
+     "Die Kosten"
+    ],
+    "why": "الكلمة المناسبة هنا: die Kosten (التكاليف)"
+   },
+   {
+    "type": "fill",
+    "q": "Das Gerät hat eine überraschende ___.",
+    "answers": [
+     "Funktion"
+    ],
+    "why": "الكلمة المناسبة هنا: die Funktion (الوظيفة)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Diskussionen",
+     "für",
+     "sorgte",
+     "Die",
+     "Veröffentlichung"
+    ],
+    "answer": "Die Veröffentlichung sorgte für Diskussionen",
+    "hint": "النشر / المنشور"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Unternehmen",
+     "innovativ",
+     "besonders",
+     "als",
+     "Das",
+     "gilt"
+    ],
+    "answer": "Das Unternehmen gilt als besonders innovativ",
+    "hint": "مبتكر"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "البطارية لسه شغالة كويس بعد سنين.",
+    "answers": [
+     "Der Akku funktioniert auch nach Jahren noch gut."
+    ],
+    "why": "البطارية لسه شغالة كويس بعد سنين. = Der Akku funktioniert auch nach Jahren noch gut."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اتثبت إن القيم بتزيد.",
+    "answers": [
+     "Es wurde festgestellt, dass die Werte steigen."
+    ],
+    "why": "اتثبت إن القيم بتزيد. = Es wurde festgestellt, dass die Werte steigen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Gewinn wurde in neue Geräte investiert.",
+    "answers": [
+     "الربح اتعمل بيه استثمار في أجهزة جديدة."
+    ],
+    "why": "Der Gewinn wurde in neue Geräte investiert. = الربح اتعمل بيه استثمار في أجهزة جديدة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Kosten sind im letzten Jahr stark gestiegen.",
+    "answers": [
+     "التكاليف زادت كتير السنة اللي فاتت."
+    ],
+    "why": "Die Kosten sind im letzten Jahr stark gestiegen. = التكاليف زادت كتير السنة اللي فاتت."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"forschen\"?",
+    "options": [
+     "التكنولوجيا",
+     "يطور",
+     "يثبت",
+     "يبحث (علميًا)"
+    ],
+    "answer": 3,
+    "why": "forschen = يبحث (علميًا)"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Funktion\"?",
+    "options": [
+     "الوظيفة",
+     "الفرضية العلمية",
+     "يخترع",
+     "يدعم"
+    ],
+    "answer": 0,
+    "why": "die Funktion = الوظيفة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Veröffentlichung",
+     "sorgte",
+     "für",
+     "Diskussionen",
+     "Die"
+    ],
+    "answer": "Die Veröffentlichung sorgte für Diskussionen",
+    "hint": "النشر / المنشور"
+   },
+   {
+    "type": "order",
+    "words": [
+     "gilt",
+     "innovativ",
+     "Das",
+     "als",
+     "Unternehmen",
+     "besonders"
+    ],
+    "answer": "Das Unternehmen gilt als besonders innovativ",
+    "hint": "مبتكر"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
