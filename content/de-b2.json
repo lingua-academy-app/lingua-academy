@@ -12980,5 +12980,1853 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u8-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 8,
+  "unit_title": "Städte und Verkehr",
+  "order": 1,
+  "title": "Straßen und öffentliche Verkehrsmittel: Passiv mit Modalverben",
+  "goal": "Über Verkehrsregeln und Baustellen sprechen und das Passiv mit Modalverben korrekt bilden.",
+  "explain_ar": "الدرس ده عن الشوارع والمواصلات، وعن المبني للمجهول مع المودال. الشكل: Modalverb + ... + Partizip II + werden في الآخر: Die Straße muss gesperrt werden. / Das Ticket kann am Automaten gekauft werden. / Der Bus darf hier nicht halten (بدون مفعول). وفي الجملة التابعة: ..., weil die Straße gesperrt werden muss — werden في الآخر خالص. وكلمات: die Kreuzung (التقاطع)، die Ampel (إشارة المرور)، die Haltestelle (الموقف)، der Fahrplan (الجدول)، die Linie (الخط)، umsteigen (يغير خط)، die Verspätung (التأخير)، der Stau (الزحمة)، die Baustelle (ورشة البناء)، die Umleitung (التحويلة)، gesperrt (مغلق).",
+  "vocab": [
+   {
+    "w": "die Straße",
+    "ipa": "/diː ˈʃtʁaːsə/",
+    "ar": "الشارع",
+    "pron": "دي شتراسِه",
+    "pos": "Nomen",
+    "ex": "Die Straße muss wegen der Bauarbeiten gesperrt werden.",
+    "ex_ar": "الشارع لازم يتقفل بسبب أعمال البناء.",
+    "rel": "der Bürgersteig",
+    "use": "الجمع: die Straßen. auf der Straße = في الشارع."
+   },
+   {
+    "w": "die Kreuzung",
+    "ipa": "/diː ˈkʁɔɪ̯tsʊŋ/",
+    "ar": "التقاطع",
+    "pron": "دي كرويتسونج",
+    "pos": "Nomen",
+    "ex": "An der Kreuzung darf nicht geparkt werden.",
+    "ex_ar": "عند التقاطع ممنوع الوقوف.",
+    "rel": "die Ampel",
+    "use": "الجمع: die Kreuzungen."
+   },
+   {
+    "w": "die Ampel",
+    "ipa": "/diː ˈampl̩/",
+    "ar": "إشارة المرور",
+    "pron": "دي أمپل",
+    "pos": "Nomen",
+    "ex": "Die Ampel wurde auf Grün geschaltet.",
+    "ex_ar": "الإشارة اتحولت أخضر.",
+    "rel": "die Kreuzung",
+    "use": "الجمع: die Ampeln. bei Rot/Grün = عند الأحمر/الأخضر."
+   },
+   {
+    "w": "der Bürgersteig",
+    "ipa": "/deːɐ̯ ˈbʏʁɡɐʃtaɪ̯k/",
+    "ar": "الرصيف",
+    "pron": "دير بورجِرشتايك",
+    "pos": "Nomen",
+    "ex": "Der Bürgersteig muss repariert werden.",
+    "ex_ar": "الرصيف لازم يتصلح.",
+    "rel": "der Gehweg",
+    "use": "الجمع: die Bürgersteige."
+   },
+   {
+    "w": "die Haltestelle",
+    "ipa": "/diː ˈhaltəʃtɛlə/",
+    "ar": "الموقف",
+    "pron": "دي هالتِشتيلِه",
+    "pos": "Nomen",
+    "ex": "Die Haltestelle wird verlegt.",
+    "ex_ar": "الموقف هيتنقل.",
+    "rel": "der Bahnhof",
+    "use": "الجمع: die Haltestellen. an der Haltestelle = عند الموقف."
+   },
+   {
+    "w": "der Fahrplan",
+    "ipa": "/deːɐ̯ ˈfaːɐ̯plaːn/",
+    "ar": "الجدول الزمني",
+    "pron": "دير فارپلان",
+    "pos": "Nomen",
+    "ex": "Der Fahrplan ändert sich ab Montag.",
+    "ex_ar": "الجدول بيتغير من الاثنين.",
+    "rel": "der Zeitplan",
+    "use": "الجمع: die Fahrpläne."
+   },
+   {
+    "w": "die Linie",
+    "ipa": "/diː ˈliːni̯ə/",
+    "ar": "الخط (المواصلات)",
+    "pron": "دي لينيِه",
+    "pos": "Nomen",
+    "ex": "Die Linie 4 fährt heute nicht.",
+    "ex_ar": "الخط 4 مش شغال النهاردة.",
+    "rel": "der Bus",
+    "use": "الجمع: die Linien. في المواصلات = خط."
+   },
+   {
+    "w": "der Fahrgast",
+    "ipa": "/deːɐ̯ ˈfaːɐ̯ɡast/",
+    "ar": "الراكب",
+    "pron": "دير فارجاست",
+    "pos": "Nomen",
+    "ex": "Die Fahrgäste müssen einen gültigen Fahrschein haben.",
+    "ex_ar": "الركاب لازم يكون معاهم تذكرة سارية.",
+    "rel": "der Passagier",
+    "use": "الجمع: die Fahrgäste."
+   },
+   {
+    "w": "das Ticket",
+    "ipa": "/das ˈtɪkət/",
+    "ar": "التذكرة",
+    "pron": "داس تيكِت",
+    "pos": "Nomen",
+    "ex": "Das Ticket kann am Automaten gekauft werden.",
+    "ex_ar": "التذكرة تنفع تتشترى من الماكينة.",
+    "rel": "der Fahrschein",
+    "use": "الجمع: die Tickets. der Fahrschein أكتر رسمية."
+   },
+   {
+    "w": "entwerten",
+    "ipa": "/ɛntˈveːɐ̯tn̩/",
+    "ar": "يخرم التذكرة",
+    "pron": "إنتڤيرتن",
+    "pos": "Verb",
+    "ex": "Das Ticket muss vor der Fahrt entwertet werden.",
+    "ex_ar": "التذكرة لازم تتخرم قبل الرحلة.",
+    "rel": "das Ticket",
+    "use": "Partizip: entwertet. شائعة في المواصلات العامة."
+   },
+   {
+    "w": "der Anschluss",
+    "ipa": "/deːɐ̯ ˈanʃlʊs/",
+    "ar": "الربط / التحويلة",
+    "pron": "دير أنشلوس",
+    "pos": "Nomen",
+    "ex": "Der Anschluss zum Zug kann nicht gehalten werden.",
+    "ex_ar": "الربط بالقطر مش هينفع يتلحق.",
+    "rel": "umsteigen",
+    "use": "الجمع: die Anschlüsse. den Anschluss verpassen = يفوّت الربط."
+   },
+   {
+    "w": "umsteigen",
+    "ipa": "/ˈʊmʃtaɪ̯ɡn̩/",
+    "ar": "يغيّر خط/وسيلة",
+    "pron": "أومشتيجن",
+    "pos": "Verb",
+    "ex": "Sie müssen in der Innenstadt umsteigen.",
+    "ex_ar": "لازم تغيروا في وسط البلد.",
+    "rel": "der Anschluss",
+    "use": "فعل منفصل. Partizip: umgestiegen (sein)."
+   },
+   {
+    "w": "die Verspätung",
+    "ipa": "/diː fɛɐ̯ˈʃpɛːtʊŋ/",
+    "ar": "التأخير",
+    "pron": "دي فِيرشپيتونج",
+    "pos": "Nomen",
+    "ex": "Wegen der Verspätung wurde der Anschluss verpasst.",
+    "ex_ar": "بسبب التأخير الربط اتفوّت.",
+    "rel": "sich verspäten",
+    "use": "الجمع: die Verspätungen. Verspätung haben = عنده تأخير."
+   },
+   {
+    "w": "der Stau",
+    "ipa": "/deːɐ̯ ʃtaʊ̯/",
+    "ar": "الزحمة المرورية",
+    "pron": "دير شتاو",
+    "pos": "Nomen",
+    "ex": "Im Stau steht man oft stundenlang.",
+    "ex_ar": "في الزحمة الواحد بيقف ساعات.",
+    "rel": "der Verkehr",
+    "use": "الجمع: die Staus. im Stau stehen = واقف في الزحمة."
+   },
+   {
+    "w": "die Baustelle",
+    "ipa": "/diː ˈbaʊ̯ʃtɛlə/",
+    "ar": "ورشة البناء",
+    "pron": "دي باوشتيلِه",
+    "pos": "Nomen",
+    "ex": "Wegen der Baustelle wird der Verkehr umgeleitet.",
+    "ex_ar": "بسبب الورشة المرور بيتحول.",
+    "rel": "die Umleitung",
+    "use": "الجمع: die Baustellen."
+   },
+   {
+    "w": "gesperrt",
+    "ipa": "/ɡəˈʃpɛʁt/",
+    "ar": "مغلق",
+    "pron": "جِشپيرت",
+    "pos": "Adjektiv",
+    "ex": "Die Brücke ist bis Dezember gesperrt.",
+    "ex_ar": "الكوبري مقفول لحد ديسمبر.",
+    "rel": "sperren",
+    "use": "Partizip II من sperren كصفة: gesperrte Straße."
+   },
+   {
+    "w": "die Umleitung",
+    "ipa": "/diː ˈʊmˌlaɪ̯tʊŋ/",
+    "ar": "التحويلة",
+    "pron": "دي أوملايتونج",
+    "pos": "Nomen",
+    "ex": "Die Umleitung ist ausgeschildert.",
+    "ex_ar": "التحويلة معمولها لوحات.",
+    "rel": "umleiten",
+    "use": "الجمع: die Umleitungen."
+   },
+   {
+    "w": "die Geschwindigkeit",
+    "ipa": "/diː ɡəˈʃvɪndɪçkaɪ̯t/",
+    "ar": "السرعة",
+    "pron": "دي جِشڤينديشكايت",
+    "pos": "Nomen",
+    "ex": "Die Geschwindigkeit muss hier reduziert werden.",
+    "ex_ar": "السرعة لازم تقل هنا.",
+    "rel": "schnell",
+    "use": "الجمع: die Geschwindigkeiten."
+   },
+   {
+    "w": "der Verkehr",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈkeːɐ̯/",
+    "ar": "المرور",
+    "pron": "دير فِيركير",
+    "pos": "Nomen",
+    "ex": "Der Verkehr wird in den Abendstunden dichter.",
+    "ex_ar": "المرور بيزيد في ساعات المسا.",
+    "rel": "der Stau",
+    "use": "غالبًا بدون جمع."
+   },
+   {
+    "w": "rechtzeitig",
+    "ipa": "/ˈʁɛçttsaɪ̯tɪç/",
+    "ar": "في الوقت المناسب",
+    "pron": "ريشتتسايتيش",
+    "pos": "Adverb",
+    "ex": "Bitte seien Sie rechtzeitig an der Haltestelle.",
+    "ex_ar": "برجاء تكونوا في الموقف في الوقت.",
+    "rel": "pünktlich",
+    "use": "rechtzeitig = قبل الوقت؛ pünktlich = بالظبط في الوقت."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv mit Modalverben",
+   "ar": "(1) الشكل: Modalverb في المركز التاني + ... + Partizip II + werden في الآخر: Die Straße muss gesperrt werden. / Das Ticket kann am Automaten gekauft werden. (2) الفعل المساعد werden بيفضل مصدر، والـ Partizip II بتاع الفعل الأساسي قبليه. (3) لو الفعل لازم مفعول (halten, parken) بيفضل زي ما هو: Der Bus darf hier nicht halten. (4) في الجملة التابعة: ..., weil die Straße gesperrt werden muss — werden وmusst في الآخر، وترتيبهم: Partizip II + werden + Modalverb. (5) الماضي: Die Straße musste gesperrt werden. (6) الأسلوب ده شائع في لوحات الطرق والإعلانات الرسمية، لأن المهم هو الإجراء مش الشخص.",
+   "examples": [
+    [
+     "Die Straße muss wegen der Bauarbeiten gesperrt werden.",
+     "الشارع لازم يتقفل بسبب أعمال البناء."
+    ],
+    [
+     "Das Ticket kann am Automaten gekauft werden.",
+     "التذكرة تنفع تتشترى من الماكينة."
+    ],
+    [
+     "An der Kreuzung darf nicht geparkt werden.",
+     "عند التقاطع ممنوع الوقوف."
+    ],
+    [
+     "Die Haltestelle wird verlegt, bitte die Umleitung beachten.",
+     "الموقف هيتنقل، برجاء مراعاة التحويلة."
+    ],
+    [
+     "Die Geschwindigkeit muss hier reduziert werden.",
+     "السرعة لازم تقل هنا."
+    ],
+    [
+     "Der Verkehr wird wegen der Baustelle umgeleitet.",
+     "المرور بيتحول بسبب الورشة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Warum fährt die Linie 4 heute nicht?",
+    "ar": "الخط 4 مش شغال النهاردة ليه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Straße muss wegen der Baustelle gesperrt werden.",
+    "ar": "الشارع لازم يتقفل بسبب الورشة."
+   },
+   {
+    "spk": "A",
+    "text": "Wie komme ich dann in die Innenstadt?",
+    "ar": "أوصل وسط البلد إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Umleitung ist ausgeschildert, du musst einmal umsteigen.",
+    "ar": "التحويلة معمولها لوحات، لازم تغير خط مرة."
+   },
+   {
+    "spk": "A",
+    "text": "Und wo kann das Ticket gekauft werden?",
+    "ar": "والتذكرة تتشترى منين؟"
+   },
+   {
+    "spk": "B",
+    "text": "Am Automaten an der Haltestelle, es muss vor der Fahrt entwertet werden.",
+    "ar": "من الماكينة عند الموقف، ولازم تتخرم قبل الرحلة."
+   },
+   {
+    "spk": "A",
+    "text": "Gibt es Verspätungen?",
+    "ar": "فيه تأخير؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, wegen des Staus kann der Anschluss nicht gehalten werden.",
+    "ar": "أيوه، بسبب الزحمة الربط مش هينفع يتلحق."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Straße muss gesperrt ___.",
+    "options": [
+     "werden",
+     "wurde",
+     "sein",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "Modalverb + Partizip II + werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Ticket kann am Automaten ___ werden.",
+    "options": [
+     "gekauft",
+     "kaufen",
+     "gekaufen",
+     "kauft"
+    ],
+    "answer": 0,
+    "why": "Partizip II: gekauft."
+   },
+   {
+    "type": "mcq",
+    "q": "An der Kreuzung darf nicht ___.",
+    "options": [
+     "geparkt werden",
+     "parken werden",
+     "geparkt",
+     "parken"
+    ],
+    "answer": 0,
+    "why": "الفعل لازم مفعول: darf nicht geparkt werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Welcher Satz ist korrekt?",
+    "options": [
+     "Die Geschwindigkeit muss hier reduziert werden.",
+     "Die Geschwindigkeit muss hier werden reduziert.",
+     "Die Geschwindigkeit muss reduzieren werden.",
+     "Die Geschwindigkeit muss hier reduziert wird."
+    ],
+    "answer": 0,
+    "why": "Partizip II + werden في الآخر."
+   },
+   {
+    "type": "fill",
+    "q": "Wegen der Baustelle wird der Verkehr ___.",
+    "answers": [
+     "umgeleitet"
+    ],
+    "why": "umleiten، Partizip: umgeleitet."
+   },
+   {
+    "type": "fill",
+    "q": "Das Ticket muss vor der Fahrt ___ werden.",
+    "answers": [
+     "entwertet"
+    ],
+    "why": "entwerten، Partizip: entwertet."
+   },
+   {
+    "type": "fill",
+    "q": "Sie müssen in der Innenstadt ___.",
+    "answers": [
+     "umsteigen"
+    ],
+    "why": "umsteigen = يغير خط."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Haltestelle",
+     "Die",
+     "verlegt",
+     "wird"
+    ],
+    "answer": "Die Haltestelle wird verlegt",
+    "hint": "الموقف هيتنقل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "gesperrt",
+     "Brücke",
+     "Die",
+     "ist",
+     "Dezember",
+     "bis"
+    ],
+    "answer": "Die Brücke ist bis Dezember gesperrt",
+    "hint": "الكوبري مقفول لحد ديسمبر."
+   },
+   {
+    "type": "tf",
+    "q": "Im Passiv mit Modalverb steht „werden“ im Infinitiv am Satzende.",
+    "answer": true,
+    "why": "مثال: muss gesperrt werden."
+   },
+   {
+    "type": "tf",
+    "q": "„rechtzeitig“ und „pünktlich“ bedeuten genau dasselbe.",
+    "answer": false,
+    "why": "rechtzeitig = قبل الوقت، pünktlich = في الوقت بالظبط."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الشارع لازم يتقفل بسبب أعمال البناء.",
+    "answers": [
+     "Die Straße muss wegen der Bauarbeiten gesperrt werden",
+     "Die Straße muss wegen der Bauarbeiten gesperrt werden."
+    ],
+    "why": "Modalverb + Partizip II + werden."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Wegen der Verspätung wurde der Anschluss verpasst.",
+    "answers": [
+     "بسبب التأخير الربط اتفوّت",
+     "بسبب التأخير اتفوّت الربط."
+    ],
+    "why": "verpassen = يفوّت."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Haltestelle = ?",
+    "options": [
+     "التقاطع",
+     "الموقف",
+     "الرصيف",
+     "التحويلة"
+    ],
+    "answer": 1,
+    "why": "die Haltestelle = الموقف."
+   },
+   {
+    "type": "mcq",
+    "q": "umsteigen = ?",
+    "options": [
+     "يخرم",
+     "يغيّر خط",
+     "يفوّت",
+     "يتأخر"
+    ],
+    "answer": 1,
+    "why": "umsteigen = يغير وسيلة/خط."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Die Ampel ___ repariert werden.“",
+    "options": [
+     "muss",
+     "muss sein",
+     "müssen",
+     "musste sein"
+    ],
+    "answer": 0,
+    "why": "Modalverb مفرد + ... + werden."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Stau",
+     "Im",
+     "man",
+     "steht",
+     "lange"
+    ],
+    "answer": "Im Stau steht man lange",
+    "hint": "في الزحمة الواحد بيقف كتير."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Fahrplan",
+     "Der",
+     "sich",
+     "ändert",
+     "Montag",
+     "ab"
+    ],
+    "answer": "Der Fahrplan ändert sich ab Montag",
+    "hint": "الجدول بيتغير من الاثنين."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u8-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 8,
+  "unit_title": "Städte und Verkehr",
+  "order": 2,
+  "title": "Fahrpläne und Dienste: es sei denn, sofern, solange",
+  "goal": "Bedingungen und Zeitverhältnisse in Fahrplänen und Diensten präzise ausdrücken.",
+  "explain_ar": "الدرس ده عن أدوات الشرط والزمن: es sei denn (إلا إذا)، sofern (بشرط أن)، solange (طالما)، sobald (بمجرد ما)، bevor (قبل ما)، nachdem (بعد ما)، bis (لحد ما)، seitdem (من ساعة ما). كلها بتعمل جملة تابعة والفعل في الآخر. وخد بالك من nachdem: بيحتاج زمن قبلها — Nachdem der Zug abgefahren war, kam die Durchsage. وكلمات: die Verbindung (الربط)، der Ausfall (العطل)، ausfallen (يتوقف)، die Wartung (الصيانة)، pünktlich (في الوقت)، der Ersatz (البديل)، gültig (ساري).",
+  "vocab": [
+   {
+    "w": "es sei denn",
+    "ipa": "/ɛs zaɪ̯ dɛn/",
+    "ar": "إلا إذا",
+    "pron": "إس زاي دين",
+    "pos": "Konjunktion",
+    "ex": "Der Bus fährt, es sei denn, es schneit stark.",
+    "ex_ar": "الاتوبيس بيشتغل، إلا لو التلج جامد.",
+    "rel": "außer wenn",
+    "use": "بتدي استثناء، والفعل في آخر الجملة التانية."
+   },
+   {
+    "w": "sofern",
+    "ipa": "/zoˈfɛʁn/",
+    "ar": "بشرط أن",
+    "pron": "زوفيرن",
+    "pos": "Konjunktion",
+    "ex": "Sofern das Wetter gut ist, fahren wir mit dem Rad.",
+    "ex_ar": "بشرط الجو يبقى حلو، هنروح بالعجلة.",
+    "rel": "falls · wenn",
+    "use": "رسمية، والفعل في الآخر."
+   },
+   {
+    "w": "solange",
+    "ipa": "/zoˈlaŋə/",
+    "ar": "طالما",
+    "pron": "زولانجِه",
+    "pos": "Konjunktion",
+    "ex": "Solange die Baustelle dauert, fährt kein Bus.",
+    "ex_ar": "طالما الورشة شغالة، مفيش اتوبيس.",
+    "rel": "während",
+    "use": "بتحدد مدة الشرط، والفعل في الآخر."
+   },
+   {
+    "w": "bevor",
+    "ipa": "/bəˈfoːɐ̯/",
+    "ar": "قبل ما",
+    "pron": "بِفور",
+    "pos": "Konjunktion",
+    "ex": "Bevor du einsteigst, musst du das Ticket entwerten.",
+    "ex_ar": "قبل ما تركب، لازم تخرم التذكرة.",
+    "rel": "nachdem",
+    "use": "الفعل في الآخر. لو الفاعل واحد ممكن + zu: bevor du einsteigst."
+   },
+   {
+    "w": "nachdem",
+    "ipa": "/ˈnaːxdeːm/",
+    "ar": "بعد ما",
+    "pron": "ناخديم",
+    "pos": "Konjunktion",
+    "ex": "Nachdem der Zug abgefahren war, kam die Durchsage.",
+    "ex_ar": "بعد ما القطر مشي، جه الإعلان.",
+    "rel": "bevor",
+    "use": "بيحتاج زمن سابق: Plusquamperfekt أو Perfekt."
+   },
+   {
+    "w": "bis",
+    "ipa": "/bɪs/",
+    "ar": "لحد ما",
+    "pron": "بيس",
+    "pos": "Konjunktion",
+    "ex": "Warte hier, bis der Bus kommt.",
+    "ex_ar": "استنى هنا لحد ما الاتوبيس يجي.",
+    "rel": "solange",
+    "use": "فعل في الآخر. وكمان حرف جر: bis Montag."
+   },
+   {
+    "w": "seitdem",
+    "ipa": "/zaɪ̯tˈdeːm/",
+    "ar": "من ساعة ما",
+    "pron": "زايتديم",
+    "pos": "Konjunktion",
+    "ex": "Seitdem die Linie verlegt wurde, ist es ruhiger.",
+    "ex_ar": "من ساعة ما الخط اتنقل، بقى أهدى.",
+    "rel": "seit",
+    "use": "فعل في الآخر. الفعل في الجملة الرئيسية غالبًا في الزمن الحاضر."
+   },
+   {
+    "w": "sobald",
+    "ipa": "/zoˈbalt/",
+    "ar": "بمجرد ما",
+    "pron": "زوبالت",
+    "pos": "Konjunktion",
+    "ex": "Sobald der Fahrplan online ist, informieren wir Sie.",
+    "ex_ar": "بمجرد ما الجدول يبقى أونلاين، هنبلغكم.",
+    "rel": "wenn",
+    "use": "بتدل على حدث مستقبلي قريب."
+   },
+   {
+    "w": "die Verbindung",
+    "ipa": "/diː fɛɐ̯ˈbɪndʊŋ/",
+    "ar": "الربط / الاتصال",
+    "pron": "دي فِيربيندونج",
+    "pos": "Nomen",
+    "ex": "Die Verbindung zum Flughafen ist schlecht.",
+    "ex_ar": "الربط بالمطار وحش.",
+    "rel": "der Anschluss",
+    "use": "الجمع: die Verbindungen."
+   },
+   {
+    "w": "der Ausfall",
+    "ipa": "/deːɐ̯ ˈaʊ̯sfal/",
+    "ar": "العطل / التوقف",
+    "pron": "دير أوسفال",
+    "pos": "Nomen",
+    "ex": "Wegen des Ausfalls fahren Ersatzbusse.",
+    "ex_ar": "بسبب العطل فيه اتوبيسات بديلة.",
+    "rel": "ausfallen",
+    "use": "الجمع: die Ausfälle."
+   },
+   {
+    "w": "ausfallen",
+    "ipa": "/ˈaʊ̯sfalən/",
+    "ar": "يتوقف / يتلغي",
+    "pron": "أوسفالن",
+    "pos": "Verb",
+    "ex": "Zwei Züge fallen heute aus.",
+    "ex_ar": "قطرين ملغيين النهاردة.",
+    "rel": "der Ausfall",
+    "use": "فعل منفصل. Partizip: ausgefallen (sein)."
+   },
+   {
+    "w": "die Wartung",
+    "ipa": "/diː ˈvaʁtʊŋ/",
+    "ar": "الصيانة",
+    "pron": "دي ڤارتونج",
+    "pos": "Nomen",
+    "ex": "Wegen der Wartung fährt die Linie später.",
+    "ex_ar": "بسبب الصيانة الخط بيشتغل متأخر.",
+    "rel": "warten",
+    "use": "الجمع: die Wartungen."
+   },
+   {
+    "w": "die Frequenz",
+    "ipa": "/diː fʁeˈkvɛnts/",
+    "ar": "معدل التكرار",
+    "pron": "دي فريكڤينتس",
+    "pos": "Nomen",
+    "ex": "Die Frequenz der Busse wurde erhöht.",
+    "ex_ar": "معدل تكرار الاتوبيسات اتزود.",
+    "rel": "häufig",
+    "use": "الجمع: die Frequenzen."
+   },
+   {
+    "w": "pünktlich",
+    "ipa": "/ˈpʏŋktlɪç/",
+    "ar": "في الوقت بالظبط",
+    "pron": "پونكتليش",
+    "pos": "Adjektiv",
+    "ex": "Der Zug kam pünktlich an.",
+    "ex_ar": "القطر وصل في الوقت بالظبط.",
+    "rel": "rechtzeitig",
+    "use": "عكس verspätet."
+   },
+   {
+    "w": "der Ersatz",
+    "ipa": "/deːɐ̯ ɛɐ̯ˈzats/",
+    "ar": "البديل",
+    "pron": "دير إيرزاتس",
+    "pos": "Nomen",
+    "ex": "Es fahren Ersatzbusse.",
+    "ex_ar": "فيه اتوبيسات بديلة.",
+    "rel": "ersetzen",
+    "use": "غالبًا بدون جمع. Ersatz für + Akkusativ."
+   },
+   {
+    "w": "ersetzen",
+    "ipa": "/ɛɐ̯ˈzɛtsn̩/",
+    "ar": "يستبدل",
+    "pron": "إيرزيتسن",
+    "pos": "Verb",
+    "ex": "Die alte Linie wurde durch eine neue ersetzt.",
+    "ex_ar": "الخط القديم اتبدل بواحد جديد.",
+    "rel": "der Ersatz",
+    "use": "ersetzen durch + Akkusativ."
+   },
+   {
+    "w": "der Schalter",
+    "ipa": "/deːɐ̯ ˈʃaltɐ/",
+    "ar": "الشباك",
+    "pron": "دير شالتِر",
+    "pos": "Nomen",
+    "ex": "Tickets gibt es am Schalter und am Automaten.",
+    "ex_ar": "التذاكر موجودة في الشباك وفي الماكينة.",
+    "rel": "der Automat",
+    "use": "الجمع: die Schalter."
+   },
+   {
+    "w": "die Fahrkarte",
+    "ipa": "/diː ˈfaːɐ̯kaʁtə/",
+    "ar": "تذكرة السفر",
+    "pron": "دي فاركارتِه",
+    "pos": "Nomen",
+    "ex": "Die Fahrkarte ist eine Woche gültig.",
+    "ex_ar": "التذكرة سارية أسبوع.",
+    "rel": "das Ticket",
+    "use": "الجمع: die Fahrkarten. أكتر رسمية من Ticket."
+   },
+   {
+    "w": "gültig",
+    "ipa": "/ˈɡʏltɪç/",
+    "ar": "ساري",
+    "pron": "جولتيش",
+    "pos": "Adjektiv",
+    "ex": "Der Fahrschein ist nur bis morgen gültig.",
+    "ex_ar": "التذكرة سارية لبكرة بس.",
+    "rel": "die Gültigkeit",
+    "use": "عكس ungültig."
+   },
+   {
+    "w": "warten",
+    "ipa": "/ˈvaʁtn̩/",
+    "ar": "ينتظر",
+    "pron": "ڤارتن",
+    "pos": "Verb",
+    "ex": "Wir haben zwanzig Minuten auf den Bus gewartet.",
+    "ex_ar": "استنينا الاتوبيس عشرين دقيقة.",
+    "rel": "die Wartezeit",
+    "use": "warten auf + Akkusativ."
+   }
+  ],
+  "grammar": {
+   "title": "Nebensätze mit Bedingung und Zeit",
+   "ar": "(1) كل الأدوات دي (sofern، solange، sobald، bevor، nachdem، bis، seitdem، es sei denn) بتعمل جملة تابعة والفعل المصرّف في الآخر. (2) es sei denn بتيجي بعد الجملة الرئيسية وبتدي استثناء: Ich komme, es sei denn, ich muss arbeiten. (3) nachdem + زمن سابق: Nachdem er angekommen war, rief er an — بعد ما وصل، اتصل. (4) sobald للمستقبل: Sobald ich ankomme, schreibe ich dir. (5) solange بتحدد المدة، وsofern الشرط الرسمي. (6) bevor وnachdem متعاكسين في الترتيب الزمني، وbis بتحدد نهاية المدة.",
+   "examples": [
+    [
+     "Der Bus fährt, es sei denn, es schneit stark.",
+     "الاتوبيس بيشتغل، إلا لو التلج جامد."
+    ],
+    [
+     "Sofern das Wetter gut ist, fahren wir mit dem Rad.",
+     "بشرط الجو يبقى حلو، هنروح بالعجلة."
+    ],
+    [
+     "Solange die Baustelle dauert, fährt kein Bus.",
+     "طالما الورشة شغالة، مفيش اتوبيس."
+    ],
+    [
+     "Sobald der Fahrplan online ist, informieren wir Sie.",
+     "بمجرد ما الجدول يبقى أونلاين، هنبلغكم."
+    ],
+    [
+     "Nachdem der Zug abgefahren war, kam die Durchsage.",
+     "بعد ما القطر مشي، جه الإعلان."
+    ],
+    [
+     "Die Fahrkarte ist eine Woche gültig.",
+     "التذكرة سارية أسبوع."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Fährt der Bus morgen nach Assuan?",
+    "ar": "الاتوبيس بيمشي أسوان بكرة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sofern die Straße offen ist.",
+    "ar": "أيوه، بشرط الشارع يبقى مفتوح."
+   },
+   {
+    "spk": "A",
+    "text": "Und wenn es regnet?",
+    "ar": "ولو نزل مطر؟"
+   },
+   {
+    "spk": "B",
+    "text": "Dann fährt er trotzdem, es sei denn, die Straße wird gesperrt.",
+    "ar": "هيمشي برضه، إلا لو الشارع اتقفل."
+   },
+   {
+    "spk": "A",
+    "text": "Wie lange dauert die Fahrt?",
+    "ar": "الرحلة بتاخد قد إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Solange es keinen Stau gibt, etwa vier Stunden.",
+    "ar": "طالما مفيش زحمة، حوالي أربع ساعات."
+   },
+   {
+    "spk": "A",
+    "text": "Wann muss ich am Schalter sein?",
+    "ar": "أكون في الشباك إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sobald du das Ticket hast, geh direkt zur Haltestelle.",
+    "ar": "بمجرد ما يبقى معاك التذكرة، روح على طول الموقف."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Der Bus fährt, es ___ denn, es schneit stark.",
+    "options": [
+     "sei",
+     "ist",
+     "wäre",
+     "war"
+    ],
+    "answer": 0,
+    "why": "es sei denn تعبير ثابت."
+   },
+   {
+    "type": "mcq",
+    "q": "___ das Wetter gut ist, fahren wir mit dem Rad.",
+    "options": [
+     "Sofern",
+     "Solange",
+     "Sobald",
+     "Bis"
+    ],
+    "answer": 0,
+    "why": "sofern = بشرط أن."
+   },
+   {
+    "type": "mcq",
+    "q": "___ die Baustelle dauert, fährt kein Bus.",
+    "options": [
+     "Solange",
+     "Sofern",
+     "Bevor",
+     "Nachdem"
+    ],
+    "answer": 0,
+    "why": "solange = طالما (مدة)."
+   },
+   {
+    "type": "mcq",
+    "q": "___ der Zug abgefahren war, kam die Durchsage.",
+    "options": [
+     "Nachdem",
+     "Bevor",
+     "Bis",
+     "Seitdem"
+    ],
+    "answer": 0,
+    "why": "nachdem + Plusquamperfekt."
+   },
+   {
+    "type": "fill",
+    "q": "Zwei Züge ___ heute aus.",
+    "answers": [
+     "fallen"
+    ],
+    "why": "ausfallen فعل منفصل: fallen ... aus."
+   },
+   {
+    "type": "fill",
+    "q": "Die alte Linie wurde durch eine neue ___.",
+    "answers": [
+     "ersetzt"
+    ],
+    "why": "ersetzen، Partizip: ersetzt."
+   },
+   {
+    "type": "fill",
+    "q": "Der Fahrschein ist nur bis morgen ___.",
+    "answers": [
+     "gültig"
+    ],
+    "why": "gültig = ساري."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "Fahrplan",
+     "Sobald",
+     "online",
+     "der"
+    ],
+    "answer": "Sobald der Fahrplan online ist",
+    "hint": "بمجرد ما الجدول يبقى أونلاين."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Wartung",
+     "der",
+     "Wegen",
+     "später",
+     "fährt",
+     "die",
+     "Linie"
+    ],
+    "answer": "Wegen der Wartung fährt die Linie später",
+    "hint": "بسبب الصيانة الخط بيشتغل متأخر."
+   },
+   {
+    "type": "tf",
+    "q": "Nach „nachdem“ steht normalerweise eine Vorzeitigkeit (Plusquamperfekt oder Perfekt).",
+    "answer": true,
+    "why": "nachdem بيحتاج زمن سابق."
+   },
+   {
+    "type": "tf",
+    "q": "„es sei denn“ leitet eine Ausnahme ein.",
+    "answer": true,
+    "why": "إلا إذا = استثناء."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "طالما الورشة شغالة، مفيش اتوبيس.",
+    "answers": [
+     "Solange die Baustelle dauert, fährt kein Bus",
+     "Solange die Baustelle dauert, fährt kein Bus."
+    ],
+    "why": "solange + الفعل في الآخر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Es fahren Ersatzbusse.",
+    "answers": [
+     "فيه اتوبيسات بديلة",
+     "في اتوبيسات بديلة."
+    ],
+    "why": "der Ersatz = البديل."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Ausfall = ?",
+    "options": [
+     "الصيانة",
+     "العطل",
+     "البديل",
+     "الشباك"
+    ],
+    "answer": 1,
+    "why": "der Ausfall = العطل/التوقف."
+   },
+   {
+    "type": "mcq",
+    "q": "pünktlich = ?",
+    "options": [
+     "متأخر",
+     "في الوقت بالظبط",
+     "قبل الوقت",
+     "ساري"
+    ],
+    "answer": 1,
+    "why": "pünktlich = في الوقت بالظبط."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „___ du einsteigst, musst du das Ticket entwerten.“",
+    "options": [
+     "Bevor",
+     "Nachdem",
+     "Bis",
+     "Seitdem"
+    ],
+    "answer": 0,
+    "why": "bevor = قبل ما."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Verbindung",
+     "Die",
+     "schlecht",
+     "Flughafen",
+     "zum",
+     "ist"
+    ],
+    "answer": "Die Verbindung zum Flughafen ist schlecht",
+    "hint": "الربط بالمطار وحش."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wartet",
+     "Haltestelle",
+     "Er",
+     "der",
+     "an"
+    ],
+    "answer": "Er wartet an der Haltestelle",
+    "hint": "هو مستني عند الموقف."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u8-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 8,
+  "unit_title": "Städte und Verkehr",
+  "order": 3,
+  "title": "Wohnen und Nachbarschaft: Grad mit Komparativen",
+  "goal": "Über Wohnen und Nachbarschaft sprechen und Vergleiche mit Gradangaben präzise abstufen.",
+  "explain_ar": "الدرس ده عن السكن والجيران، وعن تدرج المقارنة. بنستخدم كلمات قبل الكومباراتيف عشان نحدد الدرجة: viel teurer (أغلى بكتير)، etwas ruhiger (أهدى شوية)، deutlich besser (أحسن بشكل واضح)، wesentlich günstiger (أرخص بشكل جوهري)، erheblich höher (أعلى بشكل ملحوظ)، geringfügig niedriger (أقل بشكل طفيف)، kaum größer (بالكاد أكبر)، noch teurer (أغلى كمان). وكلمات: die Nachbarschaft (الجيرة)، der Vermieter (المؤجر)، der Mieter (المستأجر)، die Nebenkosten (المصاريف الإضافية)، die Hausordnung (نظام البناية)، der Lärm (الضوضاء)، sich beschweren (يشتكي)، renovieren (يجدد).",
+  "vocab": [
+   {
+    "w": "die Nachbarschaft",
+    "ipa": "/diː ˈnaːxbaːɐ̯ʃaft/",
+    "ar": "الجيرة / الحي",
+    "pron": "دي ناخبارشافت",
+    "pos": "Nomen",
+    "ex": "Die Nachbarschaft ist ruhig und freundlich.",
+    "ex_ar": "الجيرة هادية وودودة.",
+    "rel": "der Nachbar",
+    "use": "غالبًا بدون جمع."
+   },
+   {
+    "w": "der Nachbar",
+    "ipa": "/deːɐ̯ ˈnaːxbaːɐ̯/",
+    "ar": "الجار",
+    "pron": "دير ناخبار",
+    "pos": "Nomen",
+    "ex": "Mein Nachbar beschwert sich oft über Lärm.",
+    "ex_ar": "جاري بيشتكي كتير من الضوضاء.",
+    "rel": "die Nachbarschaft",
+    "use": "الجمع: die Nachbarn (n-Deklination: den Nachbarn)."
+   },
+   {
+    "w": "die Miete",
+    "ipa": "/diː ˈmiːtə/",
+    "ar": "الإيجار",
+    "pron": "دي ميتِه",
+    "pos": "Nomen",
+    "ex": "Die Miete ist deutlich höher als letztes Jahr.",
+    "ex_ar": "الإيجار أعلى بشكل واضح من السنة اللي فاتت.",
+    "rel": "mieten · der Mieter",
+    "use": "الجمع: die Mieten. die Miete zahlen = يدفع الإيجار."
+   },
+   {
+    "w": "die Wohnung",
+    "ipa": "/diː ˈvoːnʊŋ/",
+    "ar": "الشقة",
+    "pron": "دي ڤونونج",
+    "pos": "Nomen",
+    "ex": "Die Wohnung ist etwas kleiner, aber günstiger.",
+    "ex_ar": "الشقة أصغر شوية، بس أرخص.",
+    "rel": "wohnen",
+    "use": "الجمع: die Wohnungen."
+   },
+   {
+    "w": "der Balkon",
+    "ipa": "/deːɐ̯ balˈkoːn/",
+    "ar": "البلكونة",
+    "pron": "دير بالكون",
+    "pos": "Nomen",
+    "ex": "Der Balkon ist kaum größer als ein Tisch.",
+    "ex_ar": "البلكونة بالكاد أكبر من ترابيزة.",
+    "rel": "die Terrasse",
+    "use": "الجمع: die Balkone."
+   },
+   {
+    "w": "die Nebenkosten",
+    "ipa": "/diː ˈneːbn̩kɔstn̩/",
+    "ar": "المصاريف الإضافية",
+    "pron": "دي نيبِنكوستن",
+    "pos": "Nomen",
+    "ex": "Die Nebenkosten sind erheblich gestiegen.",
+    "ex_ar": "المصاريف الإضافية زادت بشكل ملحوظ.",
+    "rel": "die Miete",
+    "use": "دايمًا جمع في هذا المعنى."
+   },
+   {
+    "w": "der Vermieter",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈmiːtɐ/",
+    "ar": "المؤجر / صاحب العقار",
+    "pron": "دير فِيرميتِر",
+    "pos": "Nomen",
+    "ex": "Der Vermieter hat die Miete erhöht.",
+    "ex_ar": "المؤجر زوّد الإيجار.",
+    "rel": "der Mieter",
+    "use": "الجمع: die Vermieter."
+   },
+   {
+    "w": "der Mieter",
+    "ipa": "/deːɐ̯ ˈmiːtɐ/",
+    "ar": "المستأجر",
+    "pron": "دير ميتِر",
+    "pos": "Nomen",
+    "ex": "Die Mieter fordern eine Renovierung.",
+    "ex_ar": "المستأجرين بيطالبوا بتجديد.",
+    "rel": "der Vermieter",
+    "use": "الجمع: die Mieter."
+   },
+   {
+    "w": "die Hausordnung",
+    "ipa": "/diː ˈhaʊ̯sʔɔʁdnʊŋ/",
+    "ar": "نظام البناية",
+    "pron": "دي هاوسأوردنونج",
+    "pos": "Nomen",
+    "ex": "Laut Hausordnung ist Lärm nach 22 Uhr verboten.",
+    "ex_ar": "حسب نظام البناية الضوضاء بعد 10 بالليل ممنوعة.",
+    "rel": "die Regel",
+    "use": "الجمع: die Hausordnungen."
+   },
+   {
+    "w": "der Lärm",
+    "ipa": "/deːɐ̯ lɛʁm/",
+    "ar": "الضوضاء",
+    "pron": "دير ليرم",
+    "pos": "Nomen",
+    "ex": "Der Lärm aus der Wohnung darüber ist unerträglich.",
+    "ex_ar": "الضوضاء من الشقة اللي فوق مش بتتحمل.",
+    "rel": "laut",
+    "use": "بدون جمع. Lärm machen = يعمل دوشة."
+   },
+   {
+    "w": "rücksichtsvoll",
+    "ipa": "/ˈʁʏkzɪçtsfɔl/",
+    "ar": "مراعي للغير",
+    "pron": "روكزيتسفول",
+    "pos": "Adjektiv",
+    "ex": "Die Nachbarn sind sehr rücksichtsvoll.",
+    "ex_ar": "الجيران بيراعوا غيرهم جدًا.",
+    "rel": "die Rücksicht",
+    "use": "Rücksicht nehmen auf + Akkusativ."
+   },
+   {
+    "w": "sich beschweren",
+    "ipa": "/zɪç bəˈʃveːʁən/",
+    "ar": "يشتكي",
+    "pron": "زيش بِشڤيرِن",
+    "pos": "Verb",
+    "ex": "Er hat sich beim Vermieter beschwert.",
+    "ex_ar": "هو اشتكى عند المؤجر.",
+    "rel": "die Beschwerde",
+    "use": "sich beschweren bei + Dativ über + Akkusativ."
+   },
+   {
+    "w": "die Beschwerde",
+    "ipa": "/diː bəˈʃveːɐ̯də/",
+    "ar": "الشكوى",
+    "pron": "دي بِشڤيردِه",
+    "pos": "Nomen",
+    "ex": "Die Beschwerde wurde schriftlich eingereicht.",
+    "ex_ar": "الشكوى اتقدمت مكتوبة.",
+    "rel": "sich beschweren",
+    "use": "الجمع: die Beschwerden."
+   },
+   {
+    "w": "deutlich",
+    "ipa": "/ˈdɔɪ̯tlɪç/",
+    "ar": "بشكل واضح",
+    "pron": "دويْتليش",
+    "pos": "Adverb",
+    "ex": "Die Mieten sind deutlich gestiegen.",
+    "ex_ar": "الإيجارات زادت بشكل واضح.",
+    "rel": "klar",
+    "use": "deutlich + Komparativ = بفرق واضح."
+   },
+   {
+    "w": "wesentlich",
+    "ipa": "/ˈveːzntlɪç/",
+    "ar": "بشكل جوهري",
+    "pron": "ڤيزنتليش",
+    "pos": "Adverb",
+    "ex": "Die Wohnung ist wesentlich günstiger.",
+    "ex_ar": "الشقة أرخص بشكل جوهري.",
+    "rel": "erheblich",
+    "use": "wesentlich + Komparativ = بفرق كبير."
+   },
+   {
+    "w": "erheblich",
+    "ipa": "/ɛɐ̯ˈheːplɪç/",
+    "ar": "بشكل ملحوظ / كبير",
+    "pron": "إيرهيبليش",
+    "pos": "Adverb",
+    "ex": "Die Nebenkosten sind erheblich höher.",
+    "ex_ar": "المصاريف الإضافية أعلى بشكل ملحوظ.",
+    "rel": "wesentlich",
+    "use": "رسمية، شائعة في التقارير."
+   },
+   {
+    "w": "geringfügig",
+    "ipa": "/ɡəˈʁɪŋfyːɡɪç/",
+    "ar": "بشكل طفيف",
+    "pron": "جِرينجفيجيش",
+    "pos": "Adverb",
+    "ex": "Die Miete ist nur geringfügig gestiegen.",
+    "ex_ar": "الإيجار زاد بشكل طفيف بس.",
+    "rel": "kaum",
+    "use": "geringfügig + Komparativ = بفرق صغير."
+   },
+   {
+    "w": "umso",
+    "ipa": "/ʊmˈzoː/",
+    "ar": "كل ما / بالأكثر",
+    "pron": "أومزو",
+    "pos": "Adverb",
+    "ex": "Umso wichtiger ist die Hausordnung.",
+    "ex_ar": "وبالتالي نظام البناية يبقى أهم.",
+    "rel": "desto",
+    "use": "umso + Komparativ = desto + Komparativ."
+   },
+   {
+    "w": "die Hausverwaltung",
+    "ipa": "/diː ˈhaʊ̯sfɛɐ̯valtʊŋ/",
+    "ar": "إدارة العقار",
+    "pron": "دي هاوسفِيرڤالتونج",
+    "pos": "Nomen",
+    "ex": "Die Hausverwaltung kümmert sich um die Reparaturen.",
+    "ex_ar": "إدارة العقار بتهتم بالتصليحات.",
+    "rel": "der Vermieter",
+    "use": "الجمع: die Hausverwaltungen."
+   },
+   {
+    "w": "renovieren",
+    "ipa": "/ʁenoˈviːʁən/",
+    "ar": "يجدد",
+    "pron": "رينوڤيرن",
+    "pos": "Verb",
+    "ex": "Die Wohnung wurde letztes Jahr renoviert.",
+    "ex_ar": "الشقة اتجددت السنة اللي فاتت.",
+    "rel": "die Renovierung",
+    "use": "Partizip: renoviert."
+   }
+  ],
+  "grammar": {
+   "title": "Gradangaben bei Komparativen",
+   "ar": "(1) عشان تحدد «قد إيه» الفرق، بتحط كلمة قبل الكومباراتيف: viel/weit (بكتير)، etwas (شوية)، deutlich (بوضوح)، wesentlich/erheblich (بشكل كبير)، geringfügig (بشكل طفيف)، kaum (بالكاد)، noch (كمان)، umso (بالأكثر). أمثلة: deutlich höher، etwas ruhiger، kaum größer، noch teurer. (2) الترتيب: كلمة الدرجة + الكومباراتيف + als: Die Miete ist deutlich höher als letztes Jahr. (3) noch بتيجي كمان قبل الكومباراتيف للتأكيد: Das ist noch teurer. (4) umso بتيجي في جواب je: Je älter das Haus, umso höher die Nebenkosten. (5) التفضيل: am + -sten: am teuersten، am ruhigsten. (6) خد بالك: viel/weit بيدلوا على فرق كبير، etwas على فرق صغير.",
+   "examples": [
+    [
+     "Die Miete ist deutlich höher als letztes Jahr.",
+     "الإيجار أعلى بشكل واضح من السنة اللي فاتت."
+    ],
+    [
+     "Die Wohnung ist etwas kleiner, aber günstiger.",
+     "الشقة أصغر شوية، بس أرخص."
+    ],
+    [
+     "Der Balkon ist kaum größer als ein Tisch.",
+     "البلكونة بالكاد أكبر من ترابيزة."
+    ],
+    [
+     "Die Nebenkosten sind erheblich gestiegen.",
+     "المصاريف الإضافية زادت بشكل ملحوظ."
+    ],
+    [
+     "Je älter das Haus, umso höher die Nebenkosten.",
+     "كل ما البيت يقدم، كل ما المصاريف تزيد."
+    ],
+    [
+     "Die Wohnung wurde letztes Jahr renoviert.",
+     "الشقة اتجددت السنة اللي فاتت."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie ist die neue Wohnung?",
+    "ar": "الشقة الجديدة إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie ist etwas kleiner, aber wesentlich günstiger.",
+    "ar": "أصغر شوية، بس أرخص بشكل جوهري."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Nebenkosten?",
+    "ar": "والمصاريف الإضافية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die sind erheblich höher als in der alten Wohnung.",
+    "ar": "أعلى بشكل ملحوظ من الشقة القديمة."
+   },
+   {
+    "spk": "A",
+    "text": "Wie sind die Nachbarn?",
+    "ar": "الجيران إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sehr rücksichtsvoll, es gibt kaum Lärm.",
+    "ar": "بيراعوا جدًا، الضوضاء بالكاد موجودة."
+   },
+   {
+    "spk": "A",
+    "text": "Gibt es eine Hausordnung?",
+    "ar": "فيه نظام للبناية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, und je länger ich hier wohne, umso besser verstehe ich sie.",
+    "ar": "أيوه، وكل ما أسكن هنا أكتر، كل ما أفهمه أحسن."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Miete ist ___ höher als letztes Jahr.",
+    "options": [
+     "deutlich",
+     "deutliche",
+     "vieler",
+     "am deutlichsten"
+    ],
+    "answer": 0,
+    "why": "deutlich + Komparativ."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Wohnung ist ___ kleiner, aber günstiger.",
+    "options": [
+     "etwas",
+     "viel",
+     "kaum",
+     "noch"
+    ],
+    "answer": 0,
+    "why": "etwas + Komparativ = شوية."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Balkon ist ___ größer als ein Tisch.",
+    "options": [
+     "kaum",
+     "deutlich",
+     "wesentlich",
+     "erheblich"
+    ],
+    "answer": 0,
+    "why": "kaum + Komparativ = بالكاد."
+   },
+   {
+    "type": "mcq",
+    "q": "Je älter das Haus, ___ höher die Nebenkosten.",
+    "options": [
+     "umso",
+     "so",
+     "als",
+     "wie"
+    ],
+    "answer": 0,
+    "why": "je ... umso ..."
+   },
+   {
+    "type": "fill",
+    "q": "Die Nebenkosten sind erheblich ___.",
+    "answers": [
+     "gestiegen"
+    ],
+    "why": "steigen، Partizip: gestiegen."
+   },
+   {
+    "type": "fill",
+    "q": "Er hat sich beim Vermieter ___.",
+    "answers": [
+     "beschwert"
+    ],
+    "why": "sich beschweren، Partizip: beschwert."
+   },
+   {
+    "type": "fill",
+    "q": "Die Wohnung wurde letztes Jahr ___.",
+    "answers": [
+     "renoviert"
+    ],
+    "why": "renovieren، Partizip: renoviert."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "Nachbarschaft",
+     "Die",
+     "ruhig",
+     "freundlich",
+     "und"
+    ],
+    "answer": "Die Nachbarschaft ist ruhig und freundlich",
+    "hint": "الجيرة هادية وودودة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "hat",
+     "Miete",
+     "Der",
+     "erhöht",
+     "Vermieter",
+     "die"
+    ],
+    "answer": "Der Vermieter hat die Miete erhöht",
+    "hint": "المؤجر زوّد الإيجار."
+   },
+   {
+    "type": "tf",
+    "q": "„deutlich“ verstärkt einen Komparativ.",
+    "answer": true,
+    "why": "deutlich höher = أعلى بشكل واضح."
+   },
+   {
+    "type": "tf",
+    "q": "„geringfügig“ bedeutet einen großen Unterschied.",
+    "answer": false,
+    "why": "geringfügig = طفيف، فرق صغير."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الإيجار أعلى بشكل واضح من السنة اللي فاتت.",
+    "answers": [
+     "Die Miete ist deutlich höher als letztes Jahr",
+     "Die Miete ist deutlich höher als letztes Jahr."
+    ],
+    "why": "deutlich + Komparativ + als."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Laut Hausordnung ist Lärm nach 22 Uhr verboten.",
+    "answers": [
+     "حسب نظام البناية الضوضاء بعد 10 بالليل ممنوعة",
+     "حسب نظام البناية الضوضاء بعد الساعة 10 ممنوعة."
+    ],
+    "why": "laut + Dativ = حسب."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Nebenkosten = ?",
+    "options": [
+     "الإيجار",
+     "المصاريف الإضافية",
+     "الشكوى",
+     "الضوضاء"
+    ],
+    "answer": 1,
+    "why": "die Nebenkosten = المصاريف الإضافية."
+   },
+   {
+    "type": "mcq",
+    "q": "rücksichtsvoll = ?",
+    "options": [
+     "مزعج",
+     "مراعي للغير",
+     "غالي",
+     "واضح"
+    ],
+    "answer": 1,
+    "why": "rücksichtsvoll = مراعي للغير."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: „Die Wohnung ist ___ teurer geworden.“",
+    "options": [
+     "wesentlich",
+     "wesentliche",
+     "am wesentlichsten",
+     "kaum"
+    ],
+    "answer": 0,
+    "why": "wesentlich + Komparativ."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Lärm",
+     "Der",
+     "unerträglich",
+     "ist"
+    ],
+    "answer": "Der Lärm ist unerträglich",
+    "hint": "الضوضاء مش بتتحمل."
+   },
+   {
+    "type": "order",
+    "words": [
+     "sich",
+     "Mieter",
+     "Die",
+     "beschweren",
+     "oft"
+    ],
+    "answer": "Die Mieter beschweren sich oft",
+    "hint": "المستأجرين بيشتكوا كتير."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u8-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 8,
+  "unit_title": "Städte und Verkehr",
+  "order": 4,
+  "title": "Wiederholungstest Unit 8: Straßen und öffentliche Verkehrsmittel: Passiv mit Modalverben · Fahrpläne und Dienste: es sei denn, sofern, solange · Wohnen und Nachbarschaft: Grad mit Komparativen",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 8 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 8. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Straßen und öffentliche Verkehrsmittel: Passiv mit Modalverben / Fahrpläne und Dienste: es sei denn, sofern, solange / Wohnen und Nachbarschaft: Grad mit Komparativen). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "renovieren",
+    "ipa": "/ʁenoˈviːʁən/",
+    "ar": "يجدد",
+    "pron": "رينوڤيرن",
+    "pos": "Verb",
+    "ex": "Die Wohnung wurde letztes Jahr renoviert.",
+    "ex_ar": "الشقة اتجددت السنة اللي فاتت.",
+    "rel": "die Renovierung",
+    "use": "Partizip: renoviert."
+   },
+   {
+    "w": "die Verspätung",
+    "ipa": "/diː fɛɐ̯ˈʃpɛːtʊŋ/",
+    "ar": "التأخير",
+    "pron": "دي فِيرشپيتونج",
+    "pos": "Nomen",
+    "ex": "Wegen der Verspätung wurde der Anschluss verpasst.",
+    "ex_ar": "بسبب التأخير الربط اتفوّت.",
+    "rel": "sich verspäten",
+    "use": "الجمع: die Verspätungen. Verspätung haben = عنده تأخير."
+   },
+   {
+    "w": "sobald",
+    "ipa": "/zoˈbalt/",
+    "ar": "بمجرد ما",
+    "pron": "زوبالت",
+    "pos": "Konjunktion",
+    "ex": "Sobald der Fahrplan online ist, informieren wir Sie.",
+    "ex_ar": "بمجرد ما الجدول يبقى أونلاين، هنبلغكم.",
+    "rel": "wenn",
+    "use": "بتدل على حدث مستقبلي قريب."
+   },
+   {
+    "w": "deutlich",
+    "ipa": "/ˈdɔɪ̯tlɪç/",
+    "ar": "بشكل واضح",
+    "pron": "دويْتليش",
+    "pos": "Adverb",
+    "ex": "Die Mieten sind deutlich gestiegen.",
+    "ex_ar": "الإيجارات زادت بشكل واضح.",
+    "rel": "klar",
+    "use": "deutlich + Komparativ = بفرق واضح."
+   },
+   {
+    "w": "der Lärm",
+    "ipa": "/deːɐ̯ lɛʁm/",
+    "ar": "الضوضاء",
+    "pron": "دير ليرم",
+    "pos": "Nomen",
+    "ex": "Der Lärm aus der Wohnung darüber ist unerträglich.",
+    "ex_ar": "الضوضاء من الشقة اللي فوق مش بتتحمل.",
+    "rel": "laut",
+    "use": "بدون جمع. Lärm machen = يعمل دوشة."
+   },
+   {
+    "w": "pünktlich",
+    "ipa": "/ˈpʏŋktlɪç/",
+    "ar": "في الوقت بالظبط",
+    "pron": "پونكتليش",
+    "pos": "Adjektiv",
+    "ex": "Der Zug kam pünktlich an.",
+    "ex_ar": "القطر وصل في الوقت بالظبط.",
+    "rel": "rechtzeitig",
+    "use": "عكس verspätet."
+   },
+   {
+    "w": "solange",
+    "ipa": "/zoˈlaŋə/",
+    "ar": "طالما",
+    "pron": "زولانجِه",
+    "pos": "Konjunktion",
+    "ex": "Solange die Baustelle dauert, fährt kein Bus.",
+    "ex_ar": "طالما الورشة شغالة، مفيش اتوبيس.",
+    "rel": "während",
+    "use": "بتحدد مدة الشرط، والفعل في الآخر."
+   },
+   {
+    "w": "der Mieter",
+    "ipa": "/deːɐ̯ ˈmiːtɐ/",
+    "ar": "المستأجر",
+    "pron": "دير ميتِر",
+    "pos": "Nomen",
+    "ex": "Die Mieter fordern eine Renovierung.",
+    "ex_ar": "المستأجرين بيطالبوا بتجديد.",
+    "rel": "der Vermieter",
+    "use": "الجمع: die Mieter."
+   }
+  ],
+  "grammar": {
+   "title": "Passiv mit Modalverben",
+   "ar": "(1) الشكل: Modalverb في المركز التاني + ... + Partizip II + werden في الآخر: Die Straße muss gesperrt werden. / Das Ticket kann am Automaten gekauft werden. (2) الفعل المساعد werden بيفضل مصدر، والـ Partizip II بتاع الفعل الأساسي قبليه. (3) لو الفعل لازم مفعول (halten, parken) بيفضل زي ما هو: Der Bus darf hier nicht halten. (4) في الجملة التابعة: ..., weil die Straße gesperrt werden muss — werden وmusst في الآخر، وترتيبهم: Partizip II + werden + Modalverb. (5) الماضي: Die Straße musste gesperrt werden. (6) الأسلوب ده شائع في لوحات الطرق والإعلانات الرسمية، لأن المهم هو الإجراء مش الشخص.",
+   "examples": [
+    [
+     "Die Straße muss wegen der Bauarbeiten gesperrt werden.",
+     "الشارع لازم يتقفل بسبب أعمال البناء."
+    ],
+    [
+     "Das Ticket kann am Automaten gekauft werden.",
+     "التذكرة تنفع تتشترى من الماكينة."
+    ],
+    [
+     "An der Kreuzung darf nicht geparkt werden.",
+     "عند التقاطع ممنوع الوقوف."
+    ],
+    [
+     "Die Haltestelle wird verlegt, bitte die Umleitung beachten.",
+     "الموقف هيتنقل، برجاء مراعاة التحويلة."
+    ],
+    [
+     "Die Geschwindigkeit muss hier reduziert werden.",
+     "السرعة لازم تقل هنا."
+    ],
+    [
+     "Der Verkehr wird wegen der Baustelle umgeleitet.",
+     "المرور بيتحول بسبب الورشة."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Warum fährt die Linie 4 heute nicht?",
+    "ar": "الخط 4 مش شغال النهاردة ليه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Straße muss wegen der Baustelle gesperrt werden.",
+    "ar": "الشارع لازم يتقفل بسبب الورشة."
+   },
+   {
+    "spk": "A",
+    "text": "Wie komme ich dann in die Innenstadt?",
+    "ar": "أوصل وسط البلد إزاي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Umleitung ist ausgeschildert, du musst einmal umsteigen.",
+    "ar": "التحويلة معمولها لوحات، لازم تغير خط مرة."
+   },
+   {
+    "spk": "A",
+    "text": "Und wo kann das Ticket gekauft werden?",
+    "ar": "والتذكرة تتشترى منين؟"
+   },
+   {
+    "spk": "B",
+    "text": "Am Automaten an der Haltestelle, es muss vor der Fahrt entwertet werden.",
+    "ar": "من الماكينة عند الموقف، ولازم تتخرم قبل الرحلة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"renovieren\" auf Arabisch?",
+    "options": [
+     "بعد ما",
+     "ورشة البناء",
+     "في الوقت المناسب",
+     "يجدد"
+    ],
+    "answer": 3,
+    "why": "renovieren = يجدد"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Verspätung\" auf Arabisch?",
+    "options": [
+     "الجار",
+     "يخرم التذكرة",
+     "لحد ما",
+     "التأخير"
+    ],
+    "answer": 3,
+    "why": "die Verspätung = التأخير"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"sobald\" auf Arabisch?",
+    "options": [
+     "البلكونة",
+     "الزحمة المرورية",
+     "المرور",
+     "بمجرد ما"
+    ],
+    "answer": 3,
+    "why": "sobald = بمجرد ما"
+   },
+   {
+    "type": "fill",
+    "q": "Die Mieten sind ___ gestiegen.",
+    "answers": [
+     "deutlich"
+    ],
+    "why": "الكلمة المناسبة هنا: deutlich (بشكل واضح)"
+   },
+   {
+    "type": "fill",
+    "q": "___ aus der Wohnung darüber ist unerträglich.",
+    "answers": [
+     "Der Lärm"
+    ],
+    "why": "الكلمة المناسبة هنا: der Lärm (الضوضاء)"
+   },
+   {
+    "type": "fill",
+    "q": "Der Zug kam ___ an.",
+    "answers": [
+     "pünktlich"
+    ],
+    "why": "الكلمة المناسبة هنا: pünktlich (في الوقت بالظبط)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "fährt",
+     "Baustelle",
+     "Solange",
+     "kein",
+     "die",
+     "dauert",
+     "Bus"
+    ],
+    "answer": "Solange die Baustelle dauert, fährt kein Bus",
+    "hint": "طالما"
+   },
+   {
+    "type": "order",
+    "words": [
+     "fordern",
+     "Renovierung",
+     "Die",
+     "eine",
+     "Mieter"
+    ],
+    "answer": "Die Mieter fordern eine Renovierung",
+    "hint": "المستأجر"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "الشقة اتجددت السنة اللي فاتت.",
+    "answers": [
+     "Die Wohnung wurde letztes Jahr renoviert."
+    ],
+    "why": "الشقة اتجددت السنة اللي فاتت. = Die Wohnung wurde letztes Jahr renoviert."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بسبب التأخير الربط اتفوّت.",
+    "answers": [
+     "Wegen der Verspätung wurde der Anschluss verpasst."
+    ],
+    "why": "بسبب التأخير الربط اتفوّت. = Wegen der Verspätung wurde der Anschluss verpasst."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Sobald der Fahrplan online ist, informieren wir Sie.",
+    "answers": [
+     "بمجرد ما الجدول يبقى أونلاين، هنبلغكم."
+    ],
+    "why": "Sobald der Fahrplan online ist, informieren wir Sie. = بمجرد ما الجدول يبقى أونلاين، هنبلغكم."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Mieten sind deutlich gestiegen.",
+    "answers": [
+     "الإيجارات زادت بشكل واضح."
+    ],
+    "why": "Die Mieten sind deutlich gestiegen. = الإيجارات زادت بشكل واضح."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Lärm\"?",
+    "options": [
+     "الموقف",
+     "إلا إذا",
+     "الضوضاء",
+     "يغيّر خط/وسيلة"
+    ],
+    "answer": 2,
+    "why": "der Lärm = الضوضاء"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"pünktlich\"?",
+    "options": [
+     "إلا إذا",
+     "كل ما / بالأكثر",
+     "الربط / التحويلة",
+     "في الوقت بالظبط"
+    ],
+    "answer": 3,
+    "why": "pünktlich = في الوقت بالظبط"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Bus",
+     "fährt",
+     "Solange",
+     "die",
+     "dauert",
+     "kein",
+     "Baustelle"
+    ],
+    "answer": "Solange die Baustelle dauert, fährt kein Bus",
+    "hint": "طالما"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Renovierung",
+     "eine",
+     "fordern",
+     "Mieter",
+     "Die"
+    ],
+    "answer": "Die Mieter fordern eine Renovierung",
+    "hint": "المستأجر"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
