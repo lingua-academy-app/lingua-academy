@@ -48305,5 +48305,1870 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 27,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Geografie und Erbe",
+  "id": "de-b2-u27-l1",
+  "order": 1,
+  "title": "Landschaften und Meere: Artikel bei Ortsnamen",
+  "goal": "تعرف أنهي أسماء بلاد وأنهار وبحار بتاخد أداة تعريف وأنهي لأ.",
+  "explain_ar": "أغلب أسماء البلاد من غير أداة (Deutschland, Ägypten)، لكن فيه بلاد لازم أداة: die Schweiz، der Iran، die Türkei. والأنهار والبحار والجبال دايمًا بأداة: der Nil، die Donau، das Mittelmeer، die Alpen.",
+  "vocab": [
+   {
+    "w": "die Landschaft",
+    "ipa": "/diː ˈlantʃaft/",
+    "ar": "المنظر الطبيعي",
+    "pron": "دي لانتشافت",
+    "pos": "Nomen",
+    "ex": "Die Landschaft am Nil ist einzigartig.",
+    "ex_ar": "المنظر عند النيل فريد.",
+    "rel": "die Landschaften",
+    "use": "الجمع: die Landschaften."
+   },
+   {
+    "w": "das Meer",
+    "ipa": "/das meːɐ̯/",
+    "ar": "البحر",
+    "pron": "داس مير",
+    "pos": "Nomen",
+    "ex": "Das Mittelmeer trennt Europa von Afrika.",
+    "ex_ar": "البحر المتوسط بيفصل أوروبا عن أفريقيا.",
+    "rel": "die Meere",
+    "use": "الجمع: die Meere."
+   },
+   {
+    "w": "der See",
+    "ipa": "/deːɐ̯ zeː/",
+    "ar": "البحيرة",
+    "pron": "دير زي",
+    "pos": "Nomen",
+    "ex": "Der Bodensee liegt zwischen drei Ländern.",
+    "ex_ar": "بحيرة بودن بين تلات بلاد.",
+    "rel": "die Seen",
+    "use": "الجمع: die Seen."
+   },
+   {
+    "w": "der Fluss",
+    "ipa": "/deːɐ̯ flʊs/",
+    "ar": "النهر",
+    "pron": "دير فلوس",
+    "pos": "Nomen",
+    "ex": "Der Nil ist der längste Fluss Afrikas.",
+    "ex_ar": "النيل أطول نهر في أفريقيا.",
+    "rel": "die Flüsse",
+    "use": "الجمع: die Flüsse."
+   },
+   {
+    "w": "der Berg",
+    "ipa": "/deːɐ̯ bɛʁk/",
+    "ar": "الجبل",
+    "pron": "دير بيرج",
+    "pos": "Nomen",
+    "ex": "Die Alpen sind ein hohes Gebirge.",
+    "ex_ar": "الألب جبال عالية.",
+    "rel": "die Berge",
+    "use": "الجمع: die Berge."
+   },
+   {
+    "w": "das Tal",
+    "ipa": "/das taːl/",
+    "ar": "الوادي",
+    "pron": "داس تال",
+    "pos": "Nomen",
+    "ex": "Das Tal liegt im Süden der Türkei.",
+    "ex_ar": "الوادي في جنوب تركيا.",
+    "rel": "die Täler",
+    "use": "الجمع: die Täler."
+   },
+   {
+    "w": "die Küste",
+    "ipa": "/diː ˈkʏstə/",
+    "ar": "الساحل",
+    "pron": "دي كيسته",
+    "pos": "Nomen",
+    "ex": "Die Küste der Türkei ist sehr beliebt.",
+    "ex_ar": "ساحل تركيا مشهور أوي.",
+    "rel": "die Küsten",
+    "use": "الجمع: die Küsten."
+   },
+   {
+    "w": "die Insel",
+    "ipa": "/diː ˈɪnzl̩/",
+    "ar": "الجزيرة",
+    "pron": "دي إنزل",
+    "pos": "Nomen",
+    "ex": "Sizilien ist die größte Insel im Mittelmeer.",
+    "ex_ar": "صقلية أكبر جزيرة في المتوسط.",
+    "rel": "die Inseln",
+    "use": "الجمع: die Inseln."
+   },
+   {
+    "w": "der Wald",
+    "ipa": "/deːɐ̯ valt/",
+    "ar": "الغابة",
+    "pron": "دير ڤالت",
+    "pos": "Nomen",
+    "ex": "Im Schwarzwald gibt es dichte Wälder.",
+    "ex_ar": "في الغابة السودا فيه غابات كثيفة.",
+    "rel": "die Wälder",
+    "use": "الجمع: die Wälder."
+   },
+   {
+    "w": "die Wüste",
+    "ipa": "/diː ˈvyːstə/",
+    "ar": "الصحراء",
+    "pron": "دي ڤيسته",
+    "pos": "Nomen",
+    "ex": "Die Sahara ist die größte Wüste der Welt.",
+    "ex_ar": "الصحرا الكبرى أكبر صحراء في العالم.",
+    "rel": "die Wüsten",
+    "use": "الجمع: die Wüsten."
+   },
+   {
+    "w": "die Ebene",
+    "ipa": "/diː ˈeːbənə/",
+    "ar": "السهل",
+    "pron": "دي إيبينه",
+    "pos": "Nomen",
+    "ex": "Die Ebene erstreckt sich bis zum Meer.",
+    "ex_ar": "السهل بيمتد لحد البحر.",
+    "rel": "die Ebenen",
+    "use": "الجمع: die Ebenen."
+   },
+   {
+    "w": "der Wasserfall",
+    "ipa": "/deːɐ̯ ˈvasɐfal/",
+    "ar": "الشلال",
+    "pron": "دير ڤاسرفال",
+    "pos": "Nomen",
+    "ex": "Die Niagarafälle liegen zwischen zwei Ländern.",
+    "ex_ar": "شلالات نياجرا بين بلدين.",
+    "rel": "die Wasserfälle",
+    "use": "الجمع: die Wasserfälle."
+   },
+   {
+    "w": "die Bucht",
+    "ipa": "/diː bʊxt/",
+    "ar": "الخليج الصغير",
+    "pron": "دي بوخت",
+    "pos": "Nomen",
+    "ex": "Die Bucht ist bei Touristen beliebt.",
+    "ex_ar": "الخليج ده محبوب عند السياح.",
+    "rel": "die Buchten",
+    "use": "الجمع: die Buchten."
+   },
+   {
+    "w": "der Gipfel",
+    "ipa": "/deːɐ̯ ˈɡɪpfl̩/",
+    "ar": "القمة",
+    "pron": "دير جيبفل",
+    "pos": "Nomen",
+    "ex": "Der Gipfel ist fast neuntausend Meter hoch.",
+    "ex_ar": "القمة تقريبًا تسعة آلاف متر.",
+    "rel": "die Gipfel",
+    "use": "الجمع: die Gipfel."
+   },
+   {
+    "w": "die Quelle",
+    "ipa": "/diː ˈkvɛlə/",
+    "ar": "المنبع",
+    "pron": "دي كڤيله",
+    "pos": "Nomen",
+    "ex": "Der Nil hat mehrere Quellen.",
+    "ex_ar": "النيل له أكتر من منبع.",
+    "rel": "die Quellen",
+    "use": "الجمع: die Quellen."
+   },
+   {
+    "w": "der Strand",
+    "ipa": "/deːɐ̯ ʃtʁant/",
+    "ar": "الشاطئ",
+    "pron": "دير شترانت",
+    "pos": "Nomen",
+    "ex": "Am Strand der Ostsee ist es windig.",
+    "ex_ar": "على شاطئ بحر البلطيق فيه هوا.",
+    "rel": "die Strände",
+    "use": "الجمع: die Strände."
+   },
+   {
+    "w": "das Ufer",
+    "ipa": "/das ˈuːfɐ/",
+    "ar": "الضفة",
+    "pron": "داس أوفر",
+    "pos": "Nomen",
+    "ex": "Am Ufer der Donau liegen viele Städte.",
+    "ex_ar": "على ضفة الدانوب مدن كتير.",
+    "rel": "die Ufer",
+    "use": "الجمع: die Ufer."
+   },
+   {
+    "w": "der Kanal",
+    "ipa": "/deːɐ̯ kaˈnaːl/",
+    "ar": "القناة",
+    "pron": "دير كانال",
+    "pos": "Nomen",
+    "ex": "Der Suezkanal verbindet zwei Meere.",
+    "ex_ar": "قناة السويس بتربط بحرين.",
+    "rel": "die Kanäle",
+    "use": "الجمع: die Kanäle."
+   },
+   {
+    "w": "die Halbinsel",
+    "ipa": "/diː ˈhalpʔɪnzl̩/",
+    "ar": "شبه الجزيرة",
+    "pron": "دي هالبإنزل",
+    "pos": "Nomen",
+    "ex": "Die Halbinsel Sinai liegt in Ägypten.",
+    "ex_ar": "شبه جزيرة سينا في مصر.",
+    "rel": "die Halbinseln",
+    "use": "الجمع: die Halbinseln."
+   },
+   {
+    "w": "die Steppe",
+    "ipa": "/diː ˈʃtɛpə/",
+    "ar": "السهوب",
+    "pron": "دي شتيبه",
+    "pos": "Nomen",
+    "ex": "In der Steppe wachsen kaum Bäume.",
+    "ex_ar": "في السهوب صعب تنمو شجر.",
+    "rel": "die Steppen",
+    "use": "الجمع: die Steppen."
+   }
+  ],
+  "grammar": {
+   "title": "Artikel bei Ortsnamen",
+   "ar": "(1) أغلب البلاد والمدن من غير أداة: Deutschland، Ägypten، Kairo، Berlin ← في + Dativ: in Deutschland، in Kairo. (2) بلاد بأداة: die Schweiz، die Türkei، der Iran، der Irak، die Niederlande (جمع)، die USA (جمع). معاها: in der Schweiz، im Iran، in den Niederlanden. (3) الأنهار والبحار والجبال دايمًا بأداة: der Nil، die Donau، das Mittelmeer، die Alpen. (4) الظروف: am Nil، an der Donau، im Mittelmeer، in den Alpen. (5) من بلد بأداة: aus dem Iran، aus der Türkei. (6) القارات من غير أداة: Europa، Afrika، Asien.",
+   "examples": [
+    [
+     "Ich lebe in der Schweiz.",
+     "أنا عايش في سويسرا."
+    ],
+    [
+     "Der Nil fließt durch Ägypten.",
+     "النيل بيعدي بمصر."
+    ],
+    [
+     "Wir waren im Iran und in der Türkei.",
+     "كنا في إيران وتركيا."
+    ],
+    [
+     "Die Alpen liegen in Mitteleuropa.",
+     "الألب في وسط أوروبا."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wo warst du letzten Sommer?",
+    "ar": "كنت فين الصيف اللي فات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich war in der Türkei, direkt an der Küste.",
+    "ar": "كنت في تركيا، على الساحل بالظبط."
+   },
+   {
+    "spk": "A",
+    "text": "Und danach?",
+    "ar": "وبعدها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Danach bin ich in die Schweiz gefahren.",
+    "ar": "بعدها سافرت سويسرا."
+   },
+   {
+    "spk": "A",
+    "text": "Warst du auch in den Alpen?",
+    "ar": "وكنت في الألب كمان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich habe sogar einen Gipfel bestiegen.",
+    "ar": "أيوه، وطلعت قمة كمان."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich lebe seit zwei Jahren in ___ Schweiz.",
+    "options": [
+     "der",
+     "die",
+     "das",
+     "—"
+    ],
+    "answer": 0,
+    "why": "die Schweiz ← in der Schweiz."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Nil fließt durch ___.",
+    "options": [
+     "Ägypten",
+     "dem Ägypten",
+     "das Ägypten",
+     "der Ägypten"
+    ],
+    "answer": 0,
+    "why": "اسم بلد من غير أداة."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir waren im ___ und in der Türkei.",
+    "options": [
+     "Iran",
+     "Irak",
+     "Iranland",
+     "—"
+    ],
+    "answer": 0,
+    "why": "der Iran ← im Iran."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Alpen liegen in ___.",
+    "options": [
+     "Mitteleuropa",
+     "dem Mitteleuropa",
+     "der Mitteleuropa",
+     "die Mitteleuropa"
+    ],
+    "answer": 0,
+    "why": "منطقة من غير أداة."
+   },
+   {
+    "type": "mcq",
+    "q": "Er kommt aus ___ Türkei.",
+    "options": [
+     "der",
+     "die",
+     "dem",
+     "—"
+    ],
+    "answer": 0,
+    "why": "aus + Dativ: aus der Türkei."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Mittelmeer liegt zwischen Europa und ___.",
+    "options": [
+     "Afrika",
+     "dem Afrika",
+     "das Afrika",
+     "der Afrika"
+    ],
+    "answer": 0,
+    "why": "قارة من غير أداة."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Donau fließt durch ___ Städte.",
+    "options": [
+     "viele",
+     "viel",
+     "vieler",
+     "vielen"
+    ],
+    "answer": 0,
+    "why": "durch + Akkusativ جمع ← viele."
+   },
+   {
+    "type": "mcq",
+    "q": "Am ___ Nil gibt es viele Tempel.",
+    "options": [
+     "Nil",
+     "Nils",
+     "Nile",
+     "Nilu"
+    ],
+    "answer": 0,
+    "why": "an + Dativ مذكر: am Nil."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir fahren in ___ USA.",
+    "options": [
+     "die",
+     "der",
+     "den",
+     "—"
+    ],
+    "answer": 0,
+    "why": "die USA جمع، اتجاه ← in die USA."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie wohnt in ___ Niederlanden.",
+    "options": [
+     "den",
+     "der",
+     "die",
+     "das"
+    ],
+    "answer": 0,
+    "why": "die Niederlande جمع ← in den Niederlanden."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Suezkanal verbindet zwei ___.",
+    "options": [
+     "Meere",
+     "Meer",
+     "Meeren",
+     "Meeres"
+    ],
+    "answer": 0,
+    "why": "zwei + جمع."
+   },
+   {
+    "type": "mcq",
+    "q": "Auf ___ Insel Sizilien ist es warm.",
+    "options": [
+     "der",
+     "die",
+     "dem",
+     "den"
+    ],
+    "answer": 0,
+    "why": "auf + Dativ مؤنث ← der."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich komme aus ___ Irak.",
+    "options": [
+     "dem",
+     "der",
+     "die",
+     "den"
+    ],
+    "answer": 0,
+    "why": "der Irak ← aus dem Irak."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Küste = ?",
+    "options": [
+     "الساحل",
+     "البحيرة",
+     "الوادي",
+     "الجزيرة"
+    ],
+    "answer": 0,
+    "why": "die Küste = الساحل."
+   },
+   {
+    "type": "mcq",
+    "q": "der Gipfel = ?",
+    "options": [
+     "القمة",
+     "المنبع",
+     "الوادي",
+     "الشلال"
+    ],
+    "answer": 0,
+    "why": "der Gipfel = القمة."
+   },
+   {
+    "type": "mcq",
+    "q": "das Ufer = ?",
+    "options": [
+     "الضفة",
+     "الشاطئ",
+     "الخليج",
+     "القناة"
+    ],
+    "answer": 0,
+    "why": "das Ufer = الضفة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Halbinsel = ?",
+    "options": [
+     "شبه الجزيرة",
+     "الجزيرة",
+     "الساحل",
+     "الخليج"
+    ],
+    "answer": 0,
+    "why": "die Halbinsel = شبه الجزيرة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Steppe = ?",
+    "options": [
+     "السهوب",
+     "الصحراء",
+     "السهل",
+     "الغابة"
+    ],
+    "answer": 0,
+    "why": "die Steppe = السهوب."
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 27,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Geografie und Erbe",
+  "id": "de-b2-u27-l2",
+  "order": 2,
+  "title": "Städte und Sehenswürdigkeiten: Mengenwörter",
+  "goal": "تستخدم كلمات الكمية بدقة مع الأسماء المعدودة وغير المعدودة في وصف المدن.",
+  "explain_ar": "viele / wenige مع الجمع المعدود، viel / wenig مع غير المعدود. وبنشوف mehrere، einige، ein paar، zahlreiche، die meisten، ein Drittel + Genitiv، وكمان die Hälfte.",
+  "vocab": [
+   {
+    "w": "die Sehenswürdigkeit",
+    "ipa": "/diː ˈzeːənsvʏʁdɪçkaɪt/",
+    "ar": "مكان سياحي",
+    "pron": "دي زيينسڤيرديشكايت",
+    "pos": "Nomen",
+    "ex": "Die Stadt hat viele Sehenswürdigkeiten.",
+    "ex_ar": "المدينة فيها أماكن سياحية كتير.",
+    "rel": "die Sehenswürdigkeiten",
+    "use": "الجمع: die Sehenswürdigkeiten."
+   },
+   {
+    "w": "das Denkmal",
+    "ipa": "/das ˈdɛŋkmaːl/",
+    "ar": "النصب التذكاري",
+    "pron": "داس دينكمال",
+    "pos": "Nomen",
+    "ex": "Einige Denkmäler wurden restauriert.",
+    "ex_ar": "بعض النصب التذكارية اترممت.",
+    "rel": "die Denkmäler",
+    "use": "الجمع: die Denkmäler."
+   },
+   {
+    "w": "die Altstadt",
+    "ipa": "/diː ˈaltʃtat/",
+    "ar": "البلد القديم",
+    "pron": "دي ألتشتات",
+    "pos": "Nomen",
+    "ex": "Die meisten Touristen besuchen die Altstadt.",
+    "ex_ar": "أغلب السياح بيزوروا البلد القديم.",
+    "rel": "die Altstädte",
+    "use": "الجمع: die Altstädte."
+   },
+   {
+    "w": "der Dom",
+    "ipa": "/deːɐ̯ doːm/",
+    "ar": "الكاتدرائية",
+    "pron": "دير دوم",
+    "pos": "Nomen",
+    "ex": "Der Dom zieht jedes Jahr viele Besucher an.",
+    "ex_ar": "الكاتدرائية بتجذب زوار كتير كل سنة.",
+    "rel": "die Dome",
+    "use": "الجمع: die Dome."
+   },
+   {
+    "w": "die Burg",
+    "ipa": "/diː bʊʁk/",
+    "ar": "القلعة",
+    "pron": "دي بورج",
+    "pos": "Nomen",
+    "ex": "Auf dem Hügel stehen mehrere Burgen.",
+    "ex_ar": "على التل فيه أكتر من قلعة.",
+    "rel": "die Burgen",
+    "use": "الجمع: die Burgen."
+   },
+   {
+    "w": "der Turm",
+    "ipa": "/deːɐ̯ tʊʁm/",
+    "ar": "البرج",
+    "pron": "دير تورم",
+    "pos": "Nomen",
+    "ex": "Ein paar Türme sind noch erhalten.",
+    "ex_ar": "شوية أبراج لسه موجودة.",
+    "rel": "die Türme",
+    "use": "الجمع: die Türme."
+   },
+   {
+    "w": "die Brücke",
+    "ipa": "/diː ˈbʁʏkə/",
+    "ar": "الكوبري",
+    "pron": "دي بريكه",
+    "pos": "Nomen",
+    "ex": "Zahlreiche Brücken verbinden die Stadtteile.",
+    "ex_ar": "كوبري كتير بتربط أحياء المدينة.",
+    "rel": "die Brücken",
+    "use": "الجمع: die Brücken."
+   },
+   {
+    "w": "der Platz",
+    "ipa": "/deːɐ̯ plat͡s/",
+    "ar": "الميدان",
+    "pron": "دير بلاتس",
+    "pos": "Nomen",
+    "ex": "Auf dem Platz versammelten sich viele Menschen.",
+    "ex_ar": "في الميدان اتجمع ناس كتير.",
+    "rel": "die Plätze",
+    "use": "الجمع: die Plätze."
+   },
+   {
+    "w": "das Museum",
+    "ipa": "/das muˈzeːʊm/",
+    "ar": "المتحف",
+    "pron": "داس موزيوم",
+    "pos": "Nomen",
+    "ex": "Nur wenige Museen sind montags offen.",
+    "ex_ar": "متاحف قليلة بس بتفتح الاتنين.",
+    "rel": "die Museen",
+    "use": "الجمع: die Museen."
+   },
+   {
+    "w": "die Mauer",
+    "ipa": "/diː ˈmaʊ̯ɐ/",
+    "ar": "السور",
+    "pron": "دي ماور",
+    "pos": "Nomen",
+    "ex": "Ein Teil der Mauer ist noch zu sehen.",
+    "ex_ar": "جزء من السور لسه ظاهر.",
+    "rel": "die Mauern",
+    "use": "الجمع: die Mauern."
+   },
+   {
+    "w": "das Tor",
+    "ipa": "/das toːɐ̯/",
+    "ar": "البوابة",
+    "pron": "داس تور",
+    "pos": "Nomen",
+    "ex": "Das Tor stammt aus dem Mittelalter.",
+    "ex_ar": "البوابة دي من العصور الوسطى.",
+    "rel": "die Tore",
+    "use": "الجمع: die Tore."
+   },
+   {
+    "w": "der Park",
+    "ipa": "/deːɐ̯ paʁk/",
+    "ar": "الحديقة العامة",
+    "pron": "دير بارك",
+    "pos": "Nomen",
+    "ex": "Im Park gibt es viel Grün.",
+    "ex_ar": "في الحديقة فيه مساحات خضرا كتير.",
+    "rel": "die Parks",
+    "use": "الجمع: die Parks."
+   },
+   {
+    "w": "die Aussicht",
+    "ipa": "/diː ˈaʊ̯szɪçt/",
+    "ar": "المنظر",
+    "pron": "دي أوسزيشت",
+    "pos": "Nomen",
+    "ex": "Von hier hat man eine schöne Aussicht.",
+    "ex_ar": "من هنا المنظر حلو.",
+    "rel": "die Aussichten",
+    "use": "الجمع: die Aussichten."
+   },
+   {
+    "w": "der Rundgang",
+    "ipa": "/deːɐ̯ ˈʁʊntɡaŋ/",
+    "ar": "الجولة",
+    "pron": "دير روندجانج",
+    "pos": "Nomen",
+    "ex": "Der Rundgang dauert etwa zwei Stunden.",
+    "ex_ar": "الجولة بتاخد ساعتين تقريبًا.",
+    "rel": "die Rundgänge",
+    "use": "الجمع: die Rundgänge."
+   },
+   {
+    "w": "der Reiseführer",
+    "ipa": "/deːɐ̯ ˈʁaɪ̯zəfyːʁɐ/",
+    "ar": "المرشد السياحي",
+    "pron": "دير رايزهفيرر",
+    "pos": "Nomen",
+    "ex": "Der Reiseführer kennt viele Geschichten.",
+    "ex_ar": "المرشد عارف حكايات كتير.",
+    "rel": "die Reiseführer",
+    "use": "الجمع: die Reiseführer."
+   },
+   {
+    "w": "die Besichtigung",
+    "ipa": "/diː bəˈzɪçtɪɡʊŋ/",
+    "ar": "الزيارة والمعاينة",
+    "pron": "دي بيزيشتيجونج",
+    "pos": "Nomen",
+    "ex": "Die Besichtigung des Doms lohnt sich.",
+    "ex_ar": "زيارة الكاتدرائية تستاهل.",
+    "rel": "besichtigen",
+    "use": "فعل: besichtigen."
+   },
+   {
+    "w": "der Eintritt",
+    "ipa": "/deːɐ̯ ˈaɪ̯ntʁɪt/",
+    "ar": "الدخول/التذكرة",
+    "pron": "دير آينتريت",
+    "pos": "Nomen",
+    "ex": "Der Eintritt kostet nur wenige Euro.",
+    "ex_ar": "الدخول بيكلف يورو قليلة.",
+    "rel": "die Eintritte",
+    "use": "الجمع: die Eintritte."
+   },
+   {
+    "w": "die Führung",
+    "ipa": "/diː ˈfyːʁʊŋ/",
+    "ar": "الجولة المرشدة",
+    "pron": "دي فيرونج",
+    "pos": "Nomen",
+    "ex": "Es gibt täglich mehrere Führungen.",
+    "ex_ar": "فيه أكتر من جولة مرشدة يوميًا.",
+    "rel": "die Führungen",
+    "use": "الجمع: die Führungen."
+   },
+   {
+    "w": "das Viertel",
+    "ipa": "/das ˈfɪʁtl̩/",
+    "ar": "الحي",
+    "pron": "داس فيرتل",
+    "pos": "Nomen",
+    "ex": "Einige Viertel sind sehr lebendig.",
+    "ex_ar": "بعض الأحياء حيوية أوي.",
+    "rel": "die Viertel",
+    "use": "الجمع: die Viertel."
+   },
+   {
+    "w": "der Brunnen",
+    "ipa": "/deːɐ̯ ˈbʁʊnən/",
+    "ar": "النافورة",
+    "pron": "دير برونن",
+    "pos": "Nomen",
+    "ex": "Auf dem Platz steht ein alter Brunnen.",
+    "ex_ar": "في الميدان فيه نافورة قديمة.",
+    "rel": "die Brunnen",
+    "use": "الجمع: die Brunnen."
+   }
+  ],
+  "grammar": {
+   "title": "Mengenwörter",
+   "ar": "(1) مع الجمع المعدود: viele / wenige / einige / mehrere / zahlreiche / ein paar + جمع: viele Museen، einige Denkmäler، ein paar Türme. (2) مع غير المعدود: viel / wenig: viel Grün، wenig Zeit. (3) die meisten + جمع: die meisten Touristen. (4) الكسور: ein Drittel der Stadt، die Hälfte der Besucher، zwei Drittel der Fläche. (5) ein paar = شوية (من غير نهاية إعراب)، paar لوحدها = زوج. (6) mehrere = أكتر من واحد من غير تحديد. (7) في الحالة: mit vielen Besuchern، trotz weniger Museen.",
+   "examples": [
+    [
+     "Die Stadt hat viele Sehenswürdigkeiten.",
+     "المدينة فيها أماكن سياحية كتير."
+    ],
+    [
+     "Nur wenige Museen sind montags offen.",
+     "متاحف قليلة بس بتفتح الاتنين."
+    ],
+    [
+     "Die meisten Touristen besuchen die Altstadt.",
+     "أغلب السياح بيزوروا البلد القديم."
+    ],
+    [
+     "Ein Drittel der Besucher kommt aus dem Ausland.",
+     "تلث الزوار من برا البلد."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was sollten wir in der Stadt sehen?",
+    "ar": "نشوف إيه في المدينة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es gibt mehrere Burgen und einige Museen.",
+    "ar": "فيه أكتر من قلعة وشوية متاحف."
+   },
+   {
+    "spk": "A",
+    "text": "Und wie viele Touristen kommen hierher?",
+    "ar": "وكم سايح بييجي هنا؟"
+   },
+   {
+    "spk": "B",
+    "text": "Zahlreiche, vor allem am Wochenende.",
+    "ar": "كتير، خصوصًا في الويك إند."
+   },
+   {
+    "spk": "A",
+    "text": "Kostet der Eintritt viel?",
+    "ar": "الدخول بيكلف كتير؟"
+   },
+   {
+    "spk": "B",
+    "text": "Nein, nur wenige Euro, und die meisten Führungen sind gratis.",
+    "ar": "لأ، يورو قليلة بس، وأغلب الجولات المرشدة مجانية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Stadt hat ___ Sehenswürdigkeiten.",
+    "options": [
+     "viele",
+     "viel",
+     "vieler",
+     "vieles"
+    ],
+    "answer": 0,
+    "why": "جمع معدود ← viele."
+   },
+   {
+    "type": "mcq",
+    "q": "Im Park gibt es ___ Grün.",
+    "options": [
+     "viel",
+     "viele",
+     "vieler",
+     "vielen"
+    ],
+    "answer": 0,
+    "why": "غير معدود ← viel."
+   },
+   {
+    "type": "mcq",
+    "q": "Nur ___ Museen sind montags offen.",
+    "options": [
+     "wenige",
+     "wenig",
+     "weniger",
+     "weniges"
+    ],
+    "answer": 0,
+    "why": "جمع ← wenige."
+   },
+   {
+    "type": "mcq",
+    "q": "___ Touristen besuchen die Altstadt.",
+    "options": [
+     "Die meisten",
+     "Die meiste",
+     "Meistens",
+     "Viele meisten"
+    ],
+    "answer": 0,
+    "why": "die meisten + جمع."
+   },
+   {
+    "type": "mcq",
+    "q": "Ein Drittel ___ Besucher kommt aus dem Ausland.",
+    "options": [
+     "der",
+     "die",
+     "den",
+     "des"
+    ],
+    "answer": 0,
+    "why": "ein Drittel + Genitiv جمع ← der."
+   },
+   {
+    "type": "mcq",
+    "q": "Es gibt täglich ___ Führungen.",
+    "options": [
+     "mehrere",
+     "mehrer",
+     "mehreren",
+     "mehr"
+    ],
+    "answer": 0,
+    "why": "mehrere + جمع."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich brauche nur ___ Minuten.",
+    "options": [
+     "ein paar",
+     "einige",
+     "mehrere",
+     "viele"
+    ],
+    "answer": 0,
+    "why": "ein paar = شوية."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir haben ___ Zeit, also beeilen wir uns.",
+    "options": [
+     "wenig",
+     "wenige",
+     "weniger",
+     "wenigen"
+    ],
+    "answer": 0,
+    "why": "غير معدود ← wenig."
+   },
+   {
+    "type": "mcq",
+    "q": "Auf dem Hügel stehen ___ Burgen.",
+    "options": [
+     "zahlreiche",
+     "zahlreich",
+     "zahlreicher",
+     "zahlreiches"
+    ],
+    "answer": 0,
+    "why": "zahlreiche + جمع."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Hälfte ___ Stadt wurde zerstört.",
+    "options": [
+     "der",
+     "die",
+     "den",
+     "des"
+    ],
+    "answer": 0,
+    "why": "die Hälfte + Genitiv مؤنث ← der."
+   },
+   {
+    "type": "mcq",
+    "q": "Mit ___ Besuchern hatten wir nicht gerechnet.",
+    "options": [
+     "vielen",
+     "viel",
+     "viele",
+     "vieler"
+    ],
+    "answer": 0,
+    "why": "mit + Dativ جمع ← vielen."
+   },
+   {
+    "type": "mcq",
+    "q": "Es waren nur ___ Leute da.",
+    "options": [
+     "ein paar",
+     "einige",
+     "mehrere",
+     "zahlreiche"
+    ],
+    "answer": 0,
+    "why": "ein paar."
+   },
+   {
+    "type": "mcq",
+    "q": "___ der Denkmäler sind restauriert.",
+    "options": [
+     "Einige",
+     "Einig",
+     "Einiger",
+     "Einiges"
+    ],
+    "answer": 0,
+    "why": "einige + جمع."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Sehenswürdigkeit = ?",
+    "options": [
+     "مكان سياحي",
+     "النصب التذكاري",
+     "القلعة",
+     "الميدان"
+    ],
+    "answer": 0,
+    "why": "die Sehenswürdigkeit = مكان سياحي."
+   },
+   {
+    "type": "mcq",
+    "q": "die Aussicht = ?",
+    "options": [
+     "المنظر",
+     "الجولة",
+     "الدخول",
+     "الحي"
+    ],
+    "answer": 0,
+    "why": "die Aussicht = المنظر."
+   },
+   {
+    "type": "mcq",
+    "q": "der Eintritt = ?",
+    "options": [
+     "الدخول",
+     "الجولة المرشدة",
+     "البرج",
+     "السور"
+    ],
+    "answer": 0,
+    "why": "der Eintritt = الدخول."
+   },
+   {
+    "type": "mcq",
+    "q": "das Viertel = ?",
+    "options": [
+     "الحي",
+     "الميدان",
+     "السور",
+     "النافورة"
+    ],
+    "answer": 0,
+    "why": "das Viertel = الحي."
+   },
+   {
+    "type": "mcq",
+    "q": "der Brunnen = ?",
+    "options": [
+     "النافورة",
+     "البوابة",
+     "البرج",
+     "الكوبري"
+    ],
+    "answer": 0,
+    "why": "der Brunnen = النافورة."
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "level": "B2",
+  "unit": 27,
+  "rev": 2026120812,
+  "reviewed": true,
+  "unit_title": "Geografie und Erbe",
+  "id": "de-b2-u27-l3",
+  "order": 3,
+  "title": "Erbe und Kultur: Futur mit Verlauf und Vollendung",
+  "goal": "تتكلم عن المستقبل البعيد: حاجة هتكون شغالة، وحاجة هتكون خلصت.",
+  "explain_ar": "Futur I (wird + Infinitiv) للمستقبل العادي، وFutur II (wird + Partizip + haben/sein) لحاجة هتكون خلصت قبل وقت معين: In zwanzig Jahren wird man vieles restauriert haben. وبنشوف كمان wird … stehen / bleiben للتوقع المستمر.",
+  "vocab": [
+   {
+    "w": "das Erbe",
+    "ipa": "/das ˈɛʁbə/",
+    "ar": "التراث",
+    "pron": "داس إيربه",
+    "pos": "Nomen",
+    "ex": "Dieses Erbe wird man bewahren müssen.",
+    "ex_ar": "التراث ده هيبقى لازم يتحفظ.",
+    "rel": "erben",
+    "use": "فعل: erben."
+   },
+   {
+    "w": "das Kulturerbe",
+    "ipa": "/das kʊlˈtuːɐ̯ʔɛʁbə/",
+    "ar": "التراث الثقافي",
+    "pron": "داس كولتورإيربه",
+    "pos": "Nomen",
+    "ex": "Das Kulturerbe wird in Zukunft stärker geschützt werden.",
+    "ex_ar": "التراث الثقافي هيبقى محمي أكتر في المستقبل.",
+    "rel": "—",
+    "use": "تعبير مركب."
+   },
+   {
+    "w": "die Kultur",
+    "ipa": "/diː kʊlˈtuːɐ̯/",
+    "ar": "الثقافة",
+    "pron": "دي كولتور",
+    "pos": "Nomen",
+    "ex": "Die Kultur der Region wird sich verändern.",
+    "ex_ar": "ثقافة المنطقة هتتغير.",
+    "rel": "die Kulturen",
+    "use": "الجمع: die Kulturen."
+   },
+   {
+    "w": "die Tradition",
+    "ipa": "/diː tʁadiˈt͡si̯oːn/",
+    "ar": "التقليد",
+    "pron": "دي تراديتسيون",
+    "pos": "Nomen",
+    "ex": "Diese Tradition wird wohl erhalten bleiben.",
+    "ex_ar": "التقليد ده غالبًا هيفضل موجود.",
+    "rel": "die Traditionen",
+    "use": "الجمع: die Traditionen."
+   },
+   {
+    "w": "die Zivilisation",
+    "ipa": "/diː t͡sivilizaˈt͡si̯oːn/",
+    "ar": "الحضارة",
+    "pron": "دي تسيڤيليزاتسيون",
+    "pos": "Nomen",
+    "ex": "Die Zivilisation wird man bald erforscht haben.",
+    "ex_ar": "الحضارة دي هيكونوا درسوها قريب.",
+    "rel": "die Zivilisationen",
+    "use": "الجمع: die Zivilisationen."
+   },
+   {
+    "w": "die Epoche",
+    "ipa": "/diː eˈpɔxə/",
+    "ar": "العصر",
+    "pron": "دي إيبوخه",
+    "pos": "Nomen",
+    "ex": "Diese Epoche wird nie ganz verschwinden.",
+    "ex_ar": "العصر ده مش هيختفي خالص.",
+    "rel": "die Epochen",
+    "use": "الجمع: die Epochen."
+   },
+   {
+    "w": "das Jahrhundert",
+    "ipa": "/das jaːɐ̯ˈhʊndɐt/",
+    "ar": "القرن",
+    "pron": "داس يارهوندرت",
+    "pos": "Nomen",
+    "ex": "In einem Jahrhundert wird viel verloren gehen.",
+    "ex_ar": "في قرن كتير هيضيع.",
+    "rel": "die Jahrhunderte",
+    "use": "الجمع: die Jahrhunderte."
+   },
+   {
+    "w": "die Ausgrabung",
+    "ipa": "/diː ˈaʊ̯sɡʁaːbʊŋ/",
+    "ar": "الحفرية/التنقيب",
+    "pron": "دي أوسجرابونج",
+    "pos": "Nomen",
+    "ex": "Bis 2030 wird man die Ausgrabung abgeschlossen haben.",
+    "ex_ar": "لحد 2030 هيكونوا خلصوا التنقيب.",
+    "rel": "ausgraben",
+    "use": "فعل: ausgraben."
+   },
+   {
+    "w": "die Ruine",
+    "ipa": "/diː ʁuˈiːnə/",
+    "ar": "الأطلال",
+    "pron": "دي رويينه",
+    "pos": "Nomen",
+    "ex": "Die Ruine wird man bald restauriert haben.",
+    "ex_ar": "الأطلال هيكونوا رموها قريب.",
+    "rel": "die Ruinen",
+    "use": "الجمع: die Ruinen."
+   },
+   {
+    "w": "die Restaurierung",
+    "ipa": "/diː ʁɛstaʊ̯ˈʁiːʁʊŋ/",
+    "ar": "الترميم",
+    "pron": "دي ريستاوريرونج",
+    "pos": "Nomen",
+    "ex": "Die Restaurierung wird Jahre dauern.",
+    "ex_ar": "الترميم هيفضل سنين.",
+    "rel": "restaurieren",
+    "use": "فعل: restaurieren."
+   },
+   {
+    "w": "der Erhalt",
+    "ipa": "/deːɐ̯ ɛɐ̯ˈhalt/",
+    "ar": "الحفاظ",
+    "pron": "دير إيرهالت",
+    "pos": "Nomen",
+    "ex": "Der Erhalt wird viel Geld kosten.",
+    "ex_ar": "الحفاظ هيكلف فلوس كتير.",
+    "rel": "erhalten",
+    "use": "فعل: erhalten."
+   },
+   {
+    "w": "die Bewahrung",
+    "ipa": "/diː bəˈvaːʁʊŋ/",
+    "ar": "صون الحفاظ",
+    "pron": "دي بيڤارونج",
+    "pos": "Nomen",
+    "ex": "Die Bewahrung wird Aufgabe der nächsten Generation sein.",
+    "ex_ar": "الصون هيبقى مهمة الجيل الجاي.",
+    "rel": "bewahren",
+    "use": "فعل: bewahren."
+   },
+   {
+    "w": "die Nachwelt",
+    "ipa": "/diː ˈnaːxvɛlt/",
+    "ar": "الأجيال القادمة",
+    "pron": "دي ناخڤيلت",
+    "pos": "Nomen",
+    "ex": "Was bleibt, wird die Nachwelt beurteilen.",
+    "ex_ar": "اللي هيفضل، الأجيال الجاية هتحكم عليه.",
+    "rel": "—",
+    "use": "من غير جمع."
+   },
+   {
+    "w": "die Identität",
+    "ipa": "/diː idɛntiˈtɛːt/",
+    "ar": "الهوية",
+    "pron": "دي إيدينتيتيت",
+    "pos": "Nomen",
+    "ex": "Die Identität der Stadt wird sich wandeln.",
+    "ex_ar": "هوية المدينة هتتغير.",
+    "rel": "die Identitäten",
+    "use": "الجمع: die Identitäten."
+   },
+   {
+    "w": "die Herkunft",
+    "ipa": "/diː ˈheːɐ̯kʊnft/",
+    "ar": "الأصل/المنشأ",
+    "pron": "دي هيركونفت",
+    "pos": "Nomen",
+    "ex": "Man wird die Herkunft der Funde bestimmt haben.",
+    "ex_ar": "هيكونوا حددوا أصل الاكتشافات.",
+    "rel": "—",
+    "use": "من غير جمع."
+   },
+   {
+    "w": "das Brauchtum",
+    "ipa": "/das ˈbʁaʊ̯xtuːm/",
+    "ar": "العادات",
+    "pron": "داس براوختوم",
+    "pos": "Nomen",
+    "ex": "Das Brauchtum wird in Dörfern länger bleiben.",
+    "ex_ar": "العادات هتفضل في القرى مدة أطول.",
+    "rel": "—",
+    "use": "من غير جمع شائع."
+   },
+   {
+    "w": "das Zeugnis",
+    "ipa": "/das ˈt͡sɔɪ̯knɪs/",
+    "ar": "الشاهد/الدليل",
+    "pron": "داس تسويكنيس",
+    "pos": "Nomen",
+    "ex": "Diese Bauten sind Zeugnisse einer Epoche.",
+    "ex_ar": "المباني دي شواهد على عصر.",
+    "rel": "die Zeugnisse",
+    "use": "الجمع: die Zeugnisse."
+   },
+   {
+    "w": "die Überlieferung",
+    "ipa": "/diː yːbɐˈliːfəʁʊŋ/",
+    "ar": "الرواية المتوارثة",
+    "pron": "دي إيبيرليفرونج",
+    "pos": "Nomen",
+    "ex": "Die Überlieferung wird mündlich weitergegeben.",
+    "ex_ar": "الرواية المتوارثة بتتنقل شفوي.",
+    "rel": "überliefern",
+    "use": "فعل: überliefern."
+   },
+   {
+    "w": "der Ursprung",
+    "ipa": "/deːɐ̯ ˈuːɐ̯ʃpʁʊŋ/",
+    "ar": "المنشأ",
+    "pron": "دير أورشprung",
+    "pos": "Nomen",
+    "ex": "Der Ursprung wird wohl im Orient liegen.",
+    "ex_ar": "المنشأ غالبًا في الشرق.",
+    "rel": "die Ursprünge",
+    "use": "الجمع: die Ursprünge."
+   },
+   {
+    "w": "die Vielfalt",
+    "ipa": "/diː ˈfiːlfalt/",
+    "ar": "التنوع",
+    "pron": "دي فيلفالت",
+    "pos": "Nomen",
+    "ex": "Die kulturelle Vielfalt wird erhalten bleiben.",
+    "ex_ar": "التنوع الثقافي هيفضل موجود.",
+    "rel": "vielfältig",
+    "use": "صفة: vielfältig."
+   }
+  ],
+  "grammar": {
+   "title": "Futur I und Futur II",
+   "ar": "(1) Futur I: werden + Infinitiv: Die Restaurierung wird Jahre dauern. (2) Futur II: werden + Partizip II + haben/sein = حاجة هتكون خلصت: Bis 2030 wird man die Ausgrabung abgeschlossen haben. (3) مع sein: In zehn Jahren wird das Gebäude verfallen sein. (4) التوقع المستمر: Die Tradition wird erhalten bleiben (هنا bleiben مش هيبقى Partizip). (5) in + Zeit = بعد كده: In zwanzig Jahren … (6) في الكلام بنستخدم المضارع + ظرف زمن أكتر: Morgen restaurieren wir das Tor. (7) Futur II بيدي معنى التأكيد على إن الحاجة هتخلص قبل وقت معين.",
+   "examples": [
+    [
+     "Die Restaurierung wird Jahre dauern.",
+     "الترميم هيفضل سنين."
+    ],
+    [
+     "Bis 2030 wird man die Ausgrabung abgeschlossen haben.",
+     "لحد 2030 هيكونوا خلصوا التنقيب."
+    ],
+    [
+     "In zehn Jahren wird das Gebäude verfallen sein.",
+     "في عشر سنين المبنى هيبقى متهالك."
+    ],
+    [
+     "Die Tradition wird erhalten bleiben.",
+     "التقليد هيفضل موجود."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was wird mit den Ruinen passieren?",
+    "ar": "هيحصل إيه في الأطلال؟"
+   },
+   {
+    "spk": "B",
+    "text": "Bis 2030 wird man sie restauriert haben.",
+    "ar": "لحد 2030 هيكونوا رموها."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Ausgrabungen?",
+    "ar": "والتنقيبات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die werden noch viele Jahre dauern.",
+    "ar": "دي هتفضل سنين كتير."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du, die Tradition bleibt?",
+    "ar": "تفتكر التقليد هيفضل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, sie wird in den Dörfern erhalten bleiben.",
+    "ar": "أيوه، هيفضل موجود في القرى."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die Restaurierung ___ Jahre dauern.",
+    "options": [
+     "wird",
+     "werden",
+     "wurde",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "Futur I مع مفرد ← wird."
+   },
+   {
+    "type": "mcq",
+    "q": "Bis 2030 ___ man die Ausgrabung abgeschlossen haben.",
+    "options": [
+     "wird",
+     "werden",
+     "wurde",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "Futur II: wird … haben."
+   },
+   {
+    "type": "mcq",
+    "q": "In zehn Jahren ___ das Gebäude verfallen sein.",
+    "options": [
+     "wird",
+     "werden",
+     "ist",
+     "war"
+    ],
+    "answer": 0,
+    "why": "Futur II مع sein: wird … sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Tradition wird erhalten ___.",
+    "options": [
+     "bleiben",
+     "geblieben",
+     "bleibt",
+     "blieb"
+    ],
+    "answer": 0,
+    "why": "bleiben كفعل مستمر."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Ausgrabungen ___ noch viele Jahre dauern.",
+    "options": [
+     "werden",
+     "wird",
+     "wurde",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "جمع ← werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Man ___ die Funde bis dahin bestimmt haben.",
+    "options": [
+     "wird",
+     "werden",
+     "wurde",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "wird … haben."
+   },
+   {
+    "type": "mcq",
+    "q": "Die kulturelle Vielfalt wird wohl erhalten ___.",
+    "options": [
+     "bleiben",
+     "geblieben",
+     "bleibt",
+     "blieb"
+    ],
+    "answer": 0,
+    "why": "bleiben."
+   },
+   {
+    "type": "mcq",
+    "q": "Bis 2040 ___ viele Dörfer verschwunden sein.",
+    "options": [
+     "werden",
+     "wird",
+     "wurde",
+     "sind"
+    ],
+    "answer": 0,
+    "why": "جمع ← werden … sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Erbe ___ in Zukunft stärker geschützt werden.",
+    "options": [
+     "wird",
+     "werden",
+     "wurde",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "Futur I في المبني للمجهول: wird … geschützt werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir ___ das Tor morgen restaurieren.",
+    "options": [
+     "werden",
+     "wird",
+     "wurde",
+     "worden"
+    ],
+    "answer": 0,
+    "why": "wir ← werden."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Identität der Stadt wird sich ___.",
+    "options": [
+     "wandeln",
+     "gewandelt",
+     "wandelt",
+     "wandelte"
+    ],
+    "answer": 0,
+    "why": "Futur I + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "In einem Jahrhundert ___ viel verloren gegangen sein.",
+    "options": [
+     "wird",
+     "werden",
+     "wurde",
+     "ist"
+    ],
+    "answer": 0,
+    "why": "wird … sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Überlieferung wird mündlich weitergegeben ___.",
+    "options": [
+     "werden",
+     "worden",
+     "wird",
+     "wurde"
+    ],
+    "answer": 0,
+    "why": "Futur I في المبني للمجهول: wird … weitergegeben werden."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "das Erbe = ?",
+    "options": [
+     "التراث",
+     "الثقافة",
+     "العصر",
+     "الهوية"
+    ],
+    "answer": 0,
+    "why": "das Erbe = التراث."
+   },
+   {
+    "type": "mcq",
+    "q": "die Ausgrabung = ?",
+    "options": [
+     "التنقيب",
+     "الترميم",
+     "الأطلال",
+     "الحفاظ"
+    ],
+    "answer": 0,
+    "why": "die Ausgrabung = التنقيب."
+   },
+   {
+    "type": "mcq",
+    "q": "die Nachwelt = ?",
+    "options": [
+     "الأجيال القادمة",
+     "الهوية",
+     "المنشأ",
+     "التنوع"
+    ],
+    "answer": 0,
+    "why": "die Nachwelt = الأجيال القادمة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Überlieferung = ?",
+    "options": [
+     "الرواية المتوارثة",
+     "الشاهد",
+     "العادات",
+     "التقليد"
+    ],
+    "answer": 0,
+    "why": "die Überlieferung = الرواية المتوارثة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Vielfalt = ?",
+    "options": [
+     "التنوع",
+     "الحضارة",
+     "الهوية",
+     "الأصل"
+    ],
+    "answer": 0,
+    "why": "die Vielfalt = التنوع."
+   }
+  ]
+ },
+ {
+  "id": "de-b2-u27-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 27,
+  "unit_title": "Geografie und Erbe",
+  "order": 4,
+  "title": "Wiederholungstest Unit 27: Landschaften und Meere: Artikel bei Ortsnamen · Städte und Sehenswürdigkeiten: Mengenwörter · Erbe und Kultur: Futur mit Verlauf und Vollendung",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 27 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 27. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Landschaften und Meere: Artikel bei Ortsnamen / Städte und Sehenswürdigkeiten: Mengenwörter / Erbe und Kultur: Futur mit Verlauf und Vollendung). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "die Besichtigung",
+    "ipa": "/diː bəˈzɪçtɪɡʊŋ/",
+    "ar": "الزيارة والمعاينة",
+    "pron": "دي بيزيشتيجونج",
+    "pos": "Nomen",
+    "ex": "Die Besichtigung des Doms lohnt sich.",
+    "ex_ar": "زيارة الكاتدرائية تستاهل.",
+    "rel": "besichtigen",
+    "use": "فعل: besichtigen."
+   },
+   {
+    "w": "die Mauer",
+    "ipa": "/diː ˈmaʊ̯ɐ/",
+    "ar": "السور",
+    "pron": "دي ماور",
+    "pos": "Nomen",
+    "ex": "Ein Teil der Mauer ist noch zu sehen.",
+    "ex_ar": "جزء من السور لسه ظاهر.",
+    "rel": "die Mauern",
+    "use": "الجمع: die Mauern."
+   },
+   {
+    "w": "der Gipfel",
+    "ipa": "/deːɐ̯ ˈɡɪpfl̩/",
+    "ar": "القمة",
+    "pron": "دير جيبفل",
+    "pos": "Nomen",
+    "ex": "Der Gipfel ist fast neuntausend Meter hoch.",
+    "ex_ar": "القمة تقريبًا تسعة آلاف متر.",
+    "rel": "die Gipfel",
+    "use": "الجمع: die Gipfel."
+   },
+   {
+    "w": "der Ursprung",
+    "ipa": "/deːɐ̯ ˈuːɐ̯ʃpʁʊŋ/",
+    "ar": "المنشأ",
+    "pron": "دير أورشprung",
+    "pos": "Nomen",
+    "ex": "Der Ursprung wird wohl im Orient liegen.",
+    "ex_ar": "المنشأ غالبًا في الشرق.",
+    "rel": "die Ursprünge",
+    "use": "الجمع: die Ursprünge."
+   },
+   {
+    "w": "der Fluss",
+    "ipa": "/deːɐ̯ flʊs/",
+    "ar": "النهر",
+    "pron": "دير فلوس",
+    "pos": "Nomen",
+    "ex": "Der Nil ist der längste Fluss Afrikas.",
+    "ex_ar": "النيل أطول نهر في أفريقيا.",
+    "rel": "die Flüsse",
+    "use": "الجمع: die Flüsse."
+   },
+   {
+    "w": "die Vielfalt",
+    "ipa": "/diː ˈfiːlfalt/",
+    "ar": "التنوع",
+    "pron": "دي فيلفالت",
+    "pos": "Nomen",
+    "ex": "Die kulturelle Vielfalt wird erhalten bleiben.",
+    "ex_ar": "التنوع الثقافي هيفضل موجود.",
+    "rel": "vielfältig",
+    "use": "صفة: vielfältig."
+   },
+   {
+    "w": "der Eintritt",
+    "ipa": "/deːɐ̯ ˈaɪ̯ntʁɪt/",
+    "ar": "الدخول/التذكرة",
+    "pron": "دير آينتريت",
+    "pos": "Nomen",
+    "ex": "Der Eintritt kostet nur wenige Euro.",
+    "ex_ar": "الدخول بيكلف يورو قليلة.",
+    "rel": "die Eintritte",
+    "use": "الجمع: die Eintritte."
+   },
+   {
+    "w": "die Nachwelt",
+    "ipa": "/diː ˈnaːxvɛlt/",
+    "ar": "الأجيال القادمة",
+    "pron": "دي ناخڤيلت",
+    "pos": "Nomen",
+    "ex": "Was bleibt, wird die Nachwelt beurteilen.",
+    "ex_ar": "اللي هيفضل، الأجيال الجاية هتحكم عليه.",
+    "rel": "—",
+    "use": "من غير جمع."
+   }
+  ],
+  "grammar": {
+   "title": "Artikel bei Ortsnamen",
+   "ar": "(1) أغلب البلاد والمدن من غير أداة: Deutschland، Ägypten، Kairo، Berlin ← في + Dativ: in Deutschland، in Kairo. (2) بلاد بأداة: die Schweiz، die Türkei، der Iran، der Irak، die Niederlande (جمع)، die USA (جمع). معاها: in der Schweiz، im Iran، in den Niederlanden. (3) الأنهار والبحار والجبال دايمًا بأداة: der Nil، die Donau، das Mittelmeer، die Alpen. (4) الظروف: am Nil، an der Donau، im Mittelmeer، in den Alpen. (5) من بلد بأداة: aus dem Iran، aus der Türkei. (6) القارات من غير أداة: Europa، Afrika، Asien.",
+   "examples": [
+    [
+     "Ich lebe in der Schweiz.",
+     "أنا عايش في سويسرا."
+    ],
+    [
+     "Der Nil fließt durch Ägypten.",
+     "النيل بيعدي بمصر."
+    ],
+    [
+     "Wir waren im Iran und in der Türkei.",
+     "كنا في إيران وتركيا."
+    ],
+    [
+     "Die Alpen liegen in Mitteleuropa.",
+     "الألب في وسط أوروبا."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wo warst du letzten Sommer?",
+    "ar": "كنت فين الصيف اللي فات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich war in der Türkei, direkt an der Küste.",
+    "ar": "كنت في تركيا، على الساحل بالظبط."
+   },
+   {
+    "spk": "A",
+    "text": "Und danach?",
+    "ar": "وبعدها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Danach bin ich in die Schweiz gefahren.",
+    "ar": "بعدها سافرت سويسرا."
+   },
+   {
+    "spk": "A",
+    "text": "Warst du auch in den Alpen?",
+    "ar": "وكنت في الألب كمان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, ich habe sogar einen Gipfel bestiegen.",
+    "ar": "أيوه، وطلعت قمة كمان."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Besichtigung\" auf Arabisch?",
+    "options": [
+     "التراث",
+     "الزيارة والمعاينة",
+     "الميدان",
+     "الثقافة"
+    ],
+    "answer": 1,
+    "why": "die Besichtigung = الزيارة والمعاينة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Mauer\" auf Arabisch?",
+    "options": [
+     "التقليد",
+     "السور",
+     "القلعة",
+     "الحضارة"
+    ],
+    "answer": 1,
+    "why": "die Mauer = السور"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Gipfel\" auf Arabisch?",
+    "options": [
+     "الكوبري",
+     "صون الحفاظ",
+     "القمة",
+     "القرن"
+    ],
+    "answer": 2,
+    "why": "der Gipfel = القمة"
+   },
+   {
+    "type": "fill",
+    "q": "___ wird wohl im Orient liegen.",
+    "answers": [
+     "Der Ursprung"
+    ],
+    "why": "الكلمة المناسبة هنا: der Ursprung (المنشأ)"
+   },
+   {
+    "type": "fill",
+    "q": "Der Nil ist der längste ___ Afrikas.",
+    "answers": [
+     "Fluss"
+    ],
+    "why": "الكلمة المناسبة هنا: der Fluss (النهر)"
+   },
+   {
+    "type": "fill",
+    "q": "Die kulturelle ___ wird erhalten bleiben.",
+    "answers": [
+     "Vielfalt"
+    ],
+    "why": "الكلمة المناسبة هنا: die Vielfalt (التنوع)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "wenige",
+     "Der",
+     "Eintritt",
+     "Euro",
+     "kostet",
+     "nur"
+    ],
+    "answer": "Der Eintritt kostet nur wenige Euro",
+    "hint": "الدخول/التذكرة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "Nachwelt",
+     "wird",
+     "beurteilen",
+     "bleibt",
+     "Was"
+    ],
+    "answer": "Was bleibt, wird die Nachwelt beurteilen",
+    "hint": "الأجيال القادمة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "زيارة الكاتدرائية تستاهل.",
+    "answers": [
+     "Die Besichtigung des Doms lohnt sich."
+    ],
+    "why": "زيارة الكاتدرائية تستاهل. = Die Besichtigung des Doms lohnt sich."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "جزء من السور لسه ظاهر.",
+    "answers": [
+     "Ein Teil der Mauer ist noch zu sehen."
+    ],
+    "why": "جزء من السور لسه ظاهر. = Ein Teil der Mauer ist noch zu sehen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Gipfel ist fast neuntausend Meter hoch.",
+    "answers": [
+     "القمة تقريبًا تسعة آلاف متر."
+    ],
+    "why": "Der Gipfel ist fast neuntausend Meter hoch. = القمة تقريبًا تسعة آلاف متر."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Ursprung wird wohl im Orient liegen.",
+    "answers": [
+     "المنشأ غالبًا في الشرق."
+    ],
+    "why": "Der Ursprung wird wohl im Orient liegen. = المنشأ غالبًا في الشرق."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Fluss\"?",
+    "options": [
+     "البلد القديم",
+     "السهل",
+     "الحفرية/التنقيب",
+     "النهر"
+    ],
+    "answer": 3,
+    "why": "der Fluss = النهر"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Vielfalt\"?",
+    "options": [
+     "الكاتدرائية",
+     "الضفة",
+     "التنوع",
+     "المتحف"
+    ],
+    "answer": 2,
+    "why": "die Vielfalt = التنوع"
+   },
+   {
+    "type": "order",
+    "words": [
+     "kostet",
+     "Eintritt",
+     "wenige",
+     "Euro",
+     "Der",
+     "nur"
+    ],
+    "answer": "Der Eintritt kostet nur wenige Euro",
+    "hint": "الدخول/التذكرة"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Was",
+     "bleibt",
+     "wird",
+     "beurteilen",
+     "die",
+     "Nachwelt"
+    ],
+    "answer": "Was bleibt, wird die Nachwelt beurteilen",
+    "hint": "الأجيال القادمة"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
