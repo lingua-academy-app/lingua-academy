@@ -29669,5 +29669,1868 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u17-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 17,
+  "unit_title": "Reisen und Tourismus",
+  "order": 1,
+  "title": "Eine Reise planen: Futur mit Verlauf und Vollendung",
+  "goal": "Eine Reise planen und dabei Futur I für Verlauf und Futur II für Vollendung benutzen.",
+  "explain_ar": "الدرس ده عن تخطيط السفر، وعن زمن المستقبل بشكليه: (1) Futur I = werde + Infinitiv، وبيوصف حاجة هتحصل أو هتكون شغالة: Ich werde nächste Woche fliegen / Um acht werde ich gerade ankommen (هكون بوصل بالظبط). (2) Futur II = werde + Partizip II + haben/sein، وبيوصف حاجة هتكون خلصت قبل وقت معين: Bis Freitag werde ich alles gebucht haben (لحد الجمعة هكون حجزت كل حاجة). (3) مع bis بنستخدم Futur II كتير: Bis wir ankommen, wird das Taxi gewartet haben. (4) خد بالك: Futur II مش للمستقبل البعيد أوي، أكتر للتأكيد إن حاجة هتخلص. وكلمات: die Reise (الرحلة)، buchen (يحجز)، die Buchung (الحجز)، der Flug (الطيرانة)، der Zug (القطار)، das Ticket (التذكرة)، die Unterkunft (الإقامة)، die Ferienwohnung (شقة مصيف)، das Gepäck (الأمتعة)، der Koffer (الشنطة)، die Versicherung (التأمين)، der Aufenthalt (الإقامة/البقاء)، die Ankunft (الوصول)، die Abfahrt (المغادرة)، der Anschluss (الرحلة التالية/الاتصال).",
+  "vocab": [
+   {
+    "w": "die Reise",
+    "ipa": "/diː ˈʁaɪ̯zə/",
+    "ar": "الرحلة",
+    "pron": "دي رايزِه",
+    "pos": "Nomen",
+    "ex": "Die Reise werde ich im März antreten.",
+    "ex_ar": "الرحلة هبدأها في مارس.",
+    "rel": "reisen",
+    "use": "الجمع: die Reisen. eine Reise buchen."
+   },
+   {
+    "w": "buchen",
+    "ipa": "/ˈbuːxn̩/",
+    "ar": "يحجز",
+    "pron": "بوخن",
+    "pos": "Verb",
+    "ex": "Bis Freitag werde ich alles gebucht haben.",
+    "ex_ar": "لحد الجمعة هكون حجزت كل حاجة.",
+    "rel": "die Buchung",
+    "use": "Partizip: gebucht."
+   },
+   {
+    "w": "die Buchung",
+    "ipa": "/diː ˈbuːxʊŋ/",
+    "ar": "الحجز",
+    "pron": "دي بوخونج",
+    "pos": "Nomen",
+    "ex": "Die Buchung wird gerade bestätigt.",
+    "ex_ar": "الحجز بيتأكد دلوقتي.",
+    "rel": "buchen",
+    "use": "الجمع: die Buchungen."
+   },
+   {
+    "w": "der Flug",
+    "ipa": "/deːɐ̯ fluːk/",
+    "ar": "الطيرانة / الرحلة الجوية",
+    "pron": "دير فلوج",
+    "pos": "Nomen",
+    "ex": "Der Flug wird um sechs starten.",
+    "ex_ar": "الطيرانة هتقلع الساعة ستة.",
+    "rel": "fliegen",
+    "use": "الجمع: die Flüge."
+   },
+   {
+    "w": "der Zug",
+    "ipa": "/deːɐ̯ tsuːk/",
+    "ar": "القطار",
+    "pron": "دير تسوج",
+    "pos": "Nomen",
+    "ex": "Der Zug wird pünktlich ankommen.",
+    "ex_ar": "القطار هيوصل في ميعاده.",
+    "rel": "die Bahn",
+    "use": "الجمع: die Züge."
+   },
+   {
+    "w": "das Ticket",
+    "ipa": "/das ˈtɪkət/",
+    "ar": "التذكرة",
+    "pron": "داس تيكِت",
+    "pos": "Nomen",
+    "ex": "Das Ticket werde ich online kaufen.",
+    "ex_ar": "التذكرة هشتريها أونلاين.",
+    "rel": "die Fahrkarte",
+    "use": "الجمع: die Tickets."
+   },
+   {
+    "w": "die Unterkunft",
+    "ipa": "/diː ˈʊntɐkʊnft/",
+    "ar": "الإقامة",
+    "pron": "دي أونتركونفت",
+    "pos": "Nomen",
+    "ex": "Die Unterkunft ist schon gebucht.",
+    "ex_ar": "الإقامة اتحجزت خلاص.",
+    "rel": "das Hotel",
+    "use": "الجمع: die Unterkünfte."
+   },
+   {
+    "w": "das Hotel",
+    "ipa": "/das hoˈtɛl/",
+    "ar": "الفندق",
+    "pron": "داس هوتيل",
+    "pos": "Nomen",
+    "ex": "Das Hotel werden wir später stornieren.",
+    "ex_ar": "الفندق هنلغيه بعدين.",
+    "rel": "die Unterkunft",
+    "use": "الجمع: die Hotels."
+   },
+   {
+    "w": "die Ferienwohnung",
+    "ipa": "/diː ˈfeːʁiənvoːnʊŋ/",
+    "ar": "شقة الإجازة",
+    "pron": "دي فيريِنڤونونج",
+    "pos": "Nomen",
+    "ex": "Eine Ferienwohnung wäre günstiger gewesen.",
+    "ex_ar": "شقة إجازة كانت هتبقى أرخص.",
+    "rel": "die Wohnung",
+    "use": "الجمع: die Ferienwohnungen."
+   },
+   {
+    "w": "der Reiseführer",
+    "ipa": "/deːɐ̯ ˈʁaɪ̯zəfyːʁɐ/",
+    "ar": "المرشد السياحي / دليل السفر",
+    "pron": "دير رايزِفورِر",
+    "pos": "Nomen",
+    "ex": "Der Reiseführer wird uns alles zeigen.",
+    "ex_ar": "المرشد هيفرجنا على كل حاجة.",
+    "rel": "führen",
+    "use": "الجمع: die Reiseführer."
+   },
+   {
+    "w": "das Gepäck",
+    "ipa": "/das ɡəˈpɛk/",
+    "ar": "الأمتعة",
+    "pron": "داس جِپيك",
+    "pos": "Nomen",
+    "ex": "Das Gepäck wird am Abend ankommen.",
+    "ex_ar": "الأمتعة هتوصل بالليل.",
+    "rel": "der Koffer",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Koffer",
+    "ipa": "/deːɐ̯ ˈkɔfɐ/",
+    "ar": "الشنطة",
+    "pron": "دير كوفِر",
+    "pos": "Nomen",
+    "ex": "Der Koffer ist zu schwer für das Handgepäck.",
+    "ex_ar": "الشنطة تقيلة أوي على الأمتعة اليدوية.",
+    "rel": "das Gepäck",
+    "use": "الجمع: die Koffer."
+   },
+   {
+    "w": "die Versicherung",
+    "ipa": "/diː fɛɐ̯ˈzɪçəʁʊŋ/",
+    "ar": "التأمين",
+    "pron": "دي فيرزيشرونج",
+    "pos": "Nomen",
+    "ex": "Bis zur Reise werde ich die Versicherung abgeschlossen haben.",
+    "ex_ar": "لحد الرحلة هكون خلصت التأمين.",
+    "rel": "versichern",
+    "use": "الجمع: die Versicherungen."
+   },
+   {
+    "w": "der Aufenthalt",
+    "ipa": "/deːɐ̯ ˈaʊ̯fʔɛnthalt/",
+    "ar": "الإقامة / البقاء",
+    "pron": "دير أوفإنتهالت",
+    "pos": "Nomen",
+    "ex": "Der Aufenthalt wird nur drei Tage dauern.",
+    "ex_ar": "الإقامة هتكون تلات أيام بس.",
+    "rel": "sich aufhalten",
+    "use": "الجمع: die Aufenthalte."
+   },
+   {
+    "w": "die Ankunft",
+    "ipa": "/diː ˈankʊnft/",
+    "ar": "الوصول",
+    "pron": "دي أنكونفت",
+    "pos": "Nomen",
+    "ex": "Bei der Ankunft werde ich dich anrufen.",
+    "ex_ar": "وقت الوصول هكلمك.",
+    "rel": "ankommen",
+    "use": "بدون جمع عادة."
+   },
+   {
+    "w": "ankommen",
+    "ipa": "/ˈankɔmən/",
+    "ar": "يوصل",
+    "pron": "أنكومن",
+    "pos": "Verb",
+    "ex": "Um acht werde ich gerade ankommen.",
+    "ex_ar": "الساعة تمانية هكون بوصل بالظبط.",
+    "rel": "die Ankunft",
+    "use": "فعل منفصل. Partizip: angekommen (sein)."
+   },
+   {
+    "w": "die Abfahrt",
+    "ipa": "/diː ˈapfaːɐ̯t/",
+    "ar": "المغادرة",
+    "pron": "دي أبفارت",
+    "pos": "Nomen",
+    "ex": "Die Abfahrt wird um fünf Uhr sein.",
+    "ex_ar": "المغادرة هتكون الساعة خمسة.",
+    "rel": "abfahren",
+    "use": "الجمع: die Abfahrten."
+   },
+   {
+    "w": "abfahren",
+    "ipa": "/ˈapfaːʁən/",
+    "ar": "يغادر (بالمركبة)",
+    "pron": "أبفارِن",
+    "pos": "Verb",
+    "ex": "Der Zug wird in zehn Minuten abfahren.",
+    "ex_ar": "القطار هيغادر في عشر دقايق.",
+    "rel": "die Abfahrt",
+    "use": "فعل منفصل. Partizip: abgefahren (sein)."
+   },
+   {
+    "w": "der Anschluss",
+    "ipa": "/deːɐ̯ ˈanʃlʊs/",
+    "ar": "الرحلة التالية / الاتصال",
+    "pron": "دير أنشلوس",
+    "pos": "Nomen",
+    "ex": "Den Anschluss werde ich knapp erreichen.",
+    "ex_ar": "الرحلة التالية هجيبها بالعافية.",
+    "rel": "anschließen",
+    "use": "الجمع: die Anschlüsse. den Anschluss verpassen."
+   },
+   {
+    "w": "stornieren",
+    "ipa": "/ʃtɔʁˈniːʁən/",
+    "ar": "يلغي الحجز",
+    "pron": "شتورنيرِن",
+    "pos": "Verb",
+    "ex": "Bis morgen werde ich das Hotel storniert haben.",
+    "ex_ar": "لبكرة هكون لغيت الفندق.",
+    "rel": "die Stornierung",
+    "use": "Partizip: storniert."
+   }
+  ],
+  "grammar": {
+   "title": "Futur I und Futur II",
+   "ar": "(1) Futur I = werden + Infinitiv: Ich werde fliegen. وبيستخدم كمان للاحتمال: Er wird wohl noch schlafen. (2) مع gerade/um ... بنوضح إن حاجة هتكون شغالة في لحظة معينة: Um acht werde ich gerade ankommen. (3) Futur II = werden + Partizip II + haben/sein: Bis Freitag werde ich alles gebucht haben / Bis dahin wird er angekommen sein. (4) Futur II بيوصف إن الحاجة هتخلص قبل نقطة معينة في المستقبل، وبييجي كتير مع bis. (5) الأفعال اللي بتاخد sein في Futur II: الأفعال الحركية والتغير (angekommen sein). (6) الترتيب: werden في المركز التاني وPartizip + haben/sein في الآخر.",
+   "examples": [
+    [
+     "Um acht werde ich gerade ankommen.",
+     "الساعة تمانية هكون بوصل بالظبط."
+    ],
+    [
+     "Bis Freitag werde ich alles gebucht haben.",
+     "لحد الجمعة هكون حجزت كل حاجة."
+    ],
+    [
+     "Der Zug wird in zehn Minuten abfahren.",
+     "القطار هيغادر في عشر دقايق."
+    ],
+    [
+     "Bis dahin wird er angekommen sein.",
+     "لحد وقتها هيكون وصل."
+    ],
+    [
+     "Bis zur Reise werde ich die Versicherung abgeschlossen haben.",
+     "لحد الرحلة هكون خلصت التأمين."
+    ],
+    [
+     "Der Aufenthalt wird nur drei Tage dauern.",
+     "الإقامة هتكون تلات أيام بس."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wann fährst du los?",
+    "ar": "هتسافر إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Um fünf Uhr morgens. Um acht werde ich gerade ankommen.",
+    "ar": "الساعة خمسة الصبح. الساعة تمانية هكون بوصل بالظبط."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Unterkunft?",
+    "ar": "والإقامة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Bis Freitag werde ich alles gebucht haben.",
+    "ar": "لحد الجمعة هكون حجزت كل حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du den Anschluss geprüft?",
+    "ar": "شوفت الرحلة التالية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, den werde ich knapp erreichen.",
+    "ar": "أيوه، هجيبها بالعافية."
+   },
+   {
+    "spk": "A",
+    "text": "Und das Gepäck?",
+    "ar": "والأمتعة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Bis zum Abend wird es im Hotel angekommen sein.",
+    "ar": "لحد بالليل هتكون وصلت الفندق."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Um acht ___ ich gerade ankommen.",
+    "options": [
+     "werde",
+     "wird",
+     "bin",
+     "habe"
+    ],
+    "answer": 0,
+    "why": "Futur I مع ich: werde."
+   },
+   {
+    "type": "mcq",
+    "q": "Bis Freitag werde ich alles gebucht ___.",
+    "options": [
+     "haben",
+     "sein",
+     "werden",
+     "hat"
+    ],
+    "answer": 0,
+    "why": "Futur II: Partizip II + haben."
+   },
+   {
+    "type": "mcq",
+    "q": "Bis dahin wird er angekommen ___.",
+    "options": [
+     "sein",
+     "haben",
+     "werden",
+     "ist"
+    ],
+    "answer": 0,
+    "why": "ankommen فعل حركة → sein."
+   },
+   {
+    "type": "mcq",
+    "q": "Der Zug wird in zehn Minuten ___.",
+    "options": [
+     "abfahren",
+     "abgefahren",
+     "fährt ab",
+     "abfuhr"
+    ],
+    "answer": 0,
+    "why": "Futur I: werden + Infinitiv."
+   },
+   {
+    "type": "fill",
+    "q": "Bis zur Reise ___ ich die Versicherung abgeschlossen haben.",
+    "answers": [
+     "werde"
+    ],
+    "why": "Futur II مع ich: werde."
+   },
+   {
+    "type": "fill",
+    "q": "Den ___ werde ich knapp erreichen.",
+    "answers": [
+     "Anschluss"
+    ],
+    "why": "der Anschluss = الرحلة التالية."
+   },
+   {
+    "type": "fill",
+    "q": "Bis morgen werde ich das Hotel ___ haben.",
+    "answers": [
+     "storniert"
+    ],
+    "why": "stornieren، Partizip: storniert."
+   },
+   {
+    "type": "order",
+    "words": [
+     "alles",
+     "werde",
+     "Freitag",
+     "gebucht",
+     "Bis",
+     "ich",
+     "haben"
+    ],
+    "answer": "Bis Freitag werde ich alles gebucht haben",
+    "hint": "لحد الجمعة هكون حجزت كل حاجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "drei",
+     "wird",
+     "Aufenthalt",
+     "Der",
+     "Tage",
+     "dauern",
+     "nur"
+    ],
+    "answer": "Der Aufenthalt wird nur drei Tage dauern",
+    "hint": "الإقامة هتكون تلات أيام بس."
+   },
+   {
+    "type": "tf",
+    "q": "Futur II drückt aus, dass etwas vor einem Zeitpunkt abgeschlossen sein wird.",
+    "answer": true,
+    "why": "دي وظيفة Futur II."
+   },
+   {
+    "type": "tf",
+    "q": "Im Futur II steht immer „haben“, nie „sein“.",
+    "answer": false,
+    "why": "أفعال الحركة بتاخد sein."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "لحد الجمعة هكون حجزت كل حاجة.",
+    "answers": [
+     "Bis Freitag werde ich alles gebucht haben"
+    ],
+    "why": "Futur II مع bis."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Flug wird um sechs starten.",
+    "answers": [
+     "الطيرانة هتقلع الساعة ستة",
+     "الرحلة الجوية ستنطلق في السادسة."
+    ],
+    "why": "Futur I."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Unterkunft = ?",
+    "options": [
+     "الإقامة",
+     "التذكرة",
+     "الأمتعة",
+     "التأمين"
+    ],
+    "answer": 0,
+    "why": "die Unterkunft = الإقامة."
+   },
+   {
+    "type": "mcq",
+    "q": "die Abfahrt = ?",
+    "options": [
+     "المغادرة",
+     "الوصول",
+     "الحجز",
+     "الرحلة"
+    ],
+    "answer": 0,
+    "why": "die Abfahrt = المغادرة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Der Zug wird pünktlich ___.",
+    "options": [
+     "ankommen",
+     "angekommen",
+     "kommt an",
+     "ankam"
+    ],
+    "answer": 0,
+    "why": "Futur I: Infinitiv."
+   },
+   {
+    "type": "order",
+    "words": [
+     "gebucht",
+     "Unterkunft",
+     "Die",
+     "ist",
+     "schon"
+    ],
+    "answer": "Die Unterkunft ist schon gebucht",
+    "hint": "الإقامة اتحجزت خلاص."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zeigen",
+     "Reiseführer",
+     "Der",
+     "uns",
+     "alles",
+     "wird"
+    ],
+    "answer": "Der Reiseführer wird uns alles zeigen",
+    "hint": "المرشد هيفرجنا على كل حاجة."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u17-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 17,
+  "unit_title": "Reisen und Tourismus",
+  "order": 2,
+  "title": "Sehenswürdigkeiten und Landschaften: nicht einschränkende Relativsätze",
+  "goal": "Über Sehenswürdigkeiten und Landschaften sprechen und nicht einschränkende Relativsätze richtig setzen.",
+  "explain_ar": "الدرس ده عن الأماكن السياحية والطبيعة، وعن جمل الوصل غير المحددة (nicht einschränkende Relativsätze): بندي معلومة إضافية بين فاصلتين، مش بنحدد بيها الاسم. مثال: Der Dom, der im Zentrum steht, ist sehr alt (الكاتدرائية، اللي في المركز، قديمة جدًا). (1) الفاصلتين إجباريين، ولو شيلنا الجملة المعنى الأساسي بيفضل مفهوم. (2) الضمير بيتطابق مع الاسم اللي قبله في الجنس والعدد: der Dom, der ... / die Altstadt, die ... / das Tal, das ... (3) الفعل في الجملة الوصلية في الآخر. (4) مع المكان بنستخدم wo: Die Insel, wo wir waren, ist klein. (5) مع الجملة كلها بنستخدم was: Er kam zu spät, was mich ärgerte. وكلمات: die Sehenswürdigkeit (المعلم السياحي)، die Landschaft (المنظر الطبيعي)، der Berg (الجبل)، der See (البحيرة)، die Küste (الساحل)، der Strand (الشاطئ)، der Wald (الغابة)، das Tal (الوادي)، die Insel (الجزيرة)، der Wasserfall (الشلال)، die Altstadt (البلدة القديمة)، der Dom (الكاتدرائية)، die Burg (القلعة)، der Ausblick (المنظر)، malerisch (خلاب)، der Gipfel (القمة)، die Umgebung (المحيط/الجوار).",
+  "vocab": [
+   {
+    "w": "die Sehenswürdigkeit",
+    "ipa": "/diː ˈzeːənsvʏʁdɪçkaɪ̯t/",
+    "ar": "المعلم السياحي",
+    "pron": "دي زيهِنسڤورديشكايت",
+    "pos": "Nomen",
+    "ex": "Der Dom, der hier steht, ist die bekannteste Sehenswürdigkeit.",
+    "ex_ar": "الكاتدرائية، اللي واقفة هنا، هي أشهر معلم سياحي.",
+    "rel": "sehen",
+    "use": "الجمع: die Sehenswürdigkeiten."
+   },
+   {
+    "w": "die Landschaft",
+    "ipa": "/diː ˈlantʃaft/",
+    "ar": "المنظر الطبيعي",
+    "pron": "دي لانتشافت",
+    "pos": "Nomen",
+    "ex": "Die Landschaft, die wir gesehen haben, war traumhaft.",
+    "ex_ar": "المنظر الطبيعي اللي شفناه كان خيالي.",
+    "rel": "landschaftlich",
+    "use": "الجمع: die Landschaften."
+   },
+   {
+    "w": "der Berg",
+    "ipa": "/deːɐ̯ bɛʁk/",
+    "ar": "الجبل",
+    "pron": "دير بيرج",
+    "pos": "Nomen",
+    "ex": "Der Berg, den wir bestiegen, war steil.",
+    "ex_ar": "الجبل اللي طلعناه كان شديد الانحدار.",
+    "rel": "das Gebirge",
+    "use": "الجمع: die Berge."
+   },
+   {
+    "w": "der See",
+    "ipa": "/deːɐ̯ zeː/",
+    "ar": "البحيرة",
+    "pron": "دير زيه",
+    "pos": "Nomen",
+    "ex": "Der See, an dem wir zelteten, ist sehr tief.",
+    "ex_ar": "البحيرة اللي خيّمنا عندها عميقة جدًا.",
+    "rel": "der Fluss",
+    "use": "الجمع: die Seen. (die See = البحر)"
+   },
+   {
+    "w": "die Küste",
+    "ipa": "/diː ˈkʏstə/",
+    "ar": "الساحل",
+    "pron": "دي كوستِه",
+    "pos": "Nomen",
+    "ex": "Die Küste, die im Norden liegt, ist felsig.",
+    "ex_ar": "الساحل اللي في الشمال صخري.",
+    "rel": "der Strand",
+    "use": "الجمع: die Küsten."
+   },
+   {
+    "w": "der Strand",
+    "ipa": "/deːɐ̯ ʃtʁant/",
+    "ar": "الشاطئ",
+    "pron": "دير شترانت",
+    "pos": "Nomen",
+    "ex": "Der Strand, der direkt am Hotel liegt, ist ruhig.",
+    "ex_ar": "الشاطئ اللي جنب الفندق على طول هادي.",
+    "rel": "die Küste",
+    "use": "الجمع: die Strände."
+   },
+   {
+    "w": "der Wald",
+    "ipa": "/deːɐ̯ valt/",
+    "ar": "الغابة",
+    "pron": "دير ڤالت",
+    "pos": "Nomen",
+    "ex": "Der Wald, durch den der Weg führt, ist uralt.",
+    "ex_ar": "الغابة اللي الطريق بيعدي فيها قديمة جدًا.",
+    "rel": "der Baum",
+    "use": "الجمع: die Wälder."
+   },
+   {
+    "w": "das Tal",
+    "ipa": "/das taːl/",
+    "ar": "الوادي",
+    "pron": "داس تال",
+    "pos": "Nomen",
+    "ex": "Das Tal, in dem das Dorf liegt, ist eng.",
+    "ex_ar": "الوادي اللي القرية فيه ضيق.",
+    "rel": "der Berg",
+    "use": "الجمع: die Täler."
+   },
+   {
+    "w": "die Insel",
+    "ipa": "/diː ˈɪnzl̩/",
+    "ar": "الجزيرة",
+    "pron": "دي إنزل",
+    "pos": "Nomen",
+    "ex": "Die Insel, wo wir waren, ist winzig.",
+    "ex_ar": "الجزيرة اللي كنا فيها صغيرة جدًا.",
+    "rel": "die Küste",
+    "use": "الجمع: die Inseln."
+   },
+   {
+    "w": "der Wasserfall",
+    "ipa": "/deːɐ̯ ˈvasɐfal/",
+    "ar": "الشلال",
+    "pron": "دير ڤاسِرفال",
+    "pos": "Nomen",
+    "ex": "Der Wasserfall, den man schon von Weitem hört, ist beeindruckend.",
+    "ex_ar": "الشلال اللي بتسمعه من بعيد مبهر.",
+    "rel": "das Wasser",
+    "use": "الجمع: die Wasserfälle."
+   },
+   {
+    "w": "die Altstadt",
+    "ipa": "/diː ˈaltʃtat/",
+    "ar": "البلدة القديمة",
+    "pron": "دي ألتشتات",
+    "pos": "Nomen",
+    "ex": "Die Altstadt, die gut erhalten ist, lohnt einen Besuch.",
+    "ex_ar": "البلدة القديمة اللي محافظ عليها تستاهل زيارة.",
+    "rel": "die Stadt",
+    "use": "الجمع: die Altstädte."
+   },
+   {
+    "w": "der Dom",
+    "ipa": "/deːɐ̯ doːm/",
+    "ar": "الكاتدرائية",
+    "pron": "دير دوم",
+    "pos": "Nomen",
+    "ex": "Der Dom, der im Zentrum steht, ist sehr alt.",
+    "ex_ar": "الكاتدرائية اللي في المركز قديمة جدًا.",
+    "rel": "die Kirche",
+    "use": "الجمع: die Dome."
+   },
+   {
+    "w": "die Burg",
+    "ipa": "/diː bʊʁk/",
+    "ar": "القلعة",
+    "pron": "دي بورج",
+    "pos": "Nomen",
+    "ex": "Die Burg, die auf dem Hügel steht, ist eine Ruine.",
+    "ex_ar": "القلعة اللي على التل أطلال.",
+    "rel": "das Schloss",
+    "use": "الجمع: die Burgen."
+   },
+   {
+    "w": "der Ausblick",
+    "ipa": "/deːɐ̯ ˈaʊ̯sblɪk/",
+    "ar": "المنظر (من مكان)",
+    "pron": "دير أوسبليك",
+    "pos": "Nomen",
+    "ex": "Der Ausblick, den man vom Gipfel hat, ist grandios.",
+    "ex_ar": "المنظر اللي بيبان من القمة رائع.",
+    "rel": "die Aussicht",
+    "use": "الجمع: die Ausblicke."
+   },
+   {
+    "w": "malerisch",
+    "ipa": "/ˈmaːləʁɪʃ/",
+    "ar": "خلاب",
+    "pron": "مالِريش",
+    "pos": "Adjektiv",
+    "ex": "Das Dorf, das am See liegt, ist malerisch.",
+    "ex_ar": "القرية اللي على البحيرة خلابة.",
+    "rel": "das Gemälde",
+    "use": "malerische Landschaft = منظر خلاب."
+   },
+   {
+    "w": "der Gipfel",
+    "ipa": "/deːɐ̯ ˈɡɪpfl̩/",
+    "ar": "القمة",
+    "pron": "دير جيپفل",
+    "pos": "Nomen",
+    "ex": "Der Gipfel, den wir erreichten, war schneebedeckt.",
+    "ex_ar": "القمة اللي وصلناها كانت مغطاة بالتلج.",
+    "rel": "der Berg",
+    "use": "الجمع: die Gipfel."
+   },
+   {
+    "w": "die Umgebung",
+    "ipa": "/diː ʊmˈɡeːbʊŋ/",
+    "ar": "المحيط / الجوار",
+    "pron": "دي أومجيبونج",
+    "pos": "Nomen",
+    "ex": "Die Umgebung, die sehr grün ist, lädt zum Wandern ein.",
+    "ex_ar": "المحيط اللي مليان خضرة بيشجع على المشي.",
+    "rel": "umgeben",
+    "use": "الجمع: die Umgebungen."
+   },
+   {
+    "w": "die Quelle",
+    "ipa": "/diː ˈkvɛlə/",
+    "ar": "النبع",
+    "pron": "دي كڤيلِه",
+    "pos": "Nomen",
+    "ex": "Die Quelle, aus der das Wasser kommt, liegt im Wald.",
+    "ex_ar": "النبع اللي المية بتطلع منه في الغابة.",
+    "rel": "der Brunnen",
+    "use": "الجمع: die Quellen."
+   },
+   {
+    "w": "die Aussicht",
+    "ipa": "/diː ˈaʊ̯szɪçt/",
+    "ar": "الإطلالة",
+    "pron": "دي أوسزيشت",
+    "pos": "Nomen",
+    "ex": "Die Aussicht, die das Hotel bietet, ist einmalig.",
+    "ex_ar": "الإطلالة اللي الفندق بيقدمها فريدة.",
+    "rel": "der Ausblick",
+    "use": "الجمع: die Aussichten."
+   },
+   {
+    "w": "die Wanderung",
+    "ipa": "/diː ˈvandəʁʊŋ/",
+    "ar": "المشي الطويل / الرحلة على القدم",
+    "pron": "دي ڤاندِرونج",
+    "pos": "Nomen",
+    "ex": "Die Wanderung, die drei Stunden dauerte, war anstrengend.",
+    "ex_ar": "المشية اللي خدت تلات ساعات كانت متعبة.",
+    "rel": "wandern",
+    "use": "الجمع: die Wanderungen."
+   }
+  ],
+  "grammar": {
+   "title": "Nicht einschränkende Relativsätze",
+   "ar": "(1) جملة الوصل غير المحددة بتدي معلومة إضافية بين فاصلتين: Der Dom, der im Zentrum steht, ist sehr alt. (2) لو شيلناها الجملة الأساسية تفضل مفهومة، عكس جملة الوصل المحددة اللي بتحدد أي واحد بالظبط. (3) الضمير النسبي بيتطابق مع الاسم اللي قبله: der Dom, der / die Burg, die / das Tal, das / die Berge, die. (4) الفعل في آخر الجملة الوصلية. (5) مع المكان: wo (Die Insel, wo wir waren) أو في + ضمير (der See, an dem wir zelteten). (6) مع الجملة كلها: was (Er kam zu spät, was mich ärgerte). (7) الفاصلتين مش اختياريين في الكتابة.",
+   "examples": [
+    [
+     "Der Dom, der im Zentrum steht, ist sehr alt.",
+     "الكاتدرائية اللي في المركز قديمة جدًا."
+    ],
+    [
+     "Die Burg, die auf dem Hügel steht, ist eine Ruine.",
+     "القلعة اللي على التل أطلال."
+    ],
+    [
+     "Das Tal, in dem das Dorf liegt, ist eng.",
+     "الوادي اللي القرية فيه ضيق."
+    ],
+    [
+     "Die Insel, wo wir waren, ist winzig.",
+     "الجزيرة اللي كنا فيها صغيرة جدًا."
+    ],
+    [
+     "Der See, an dem wir zelteten, ist sehr tief.",
+     "البحيرة اللي خيّمنا عندها عميقة جدًا."
+    ],
+    [
+     "Er kam zu spät, was mich ärgerte.",
+     "جات متأخر، وده ضايقني."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was hast du dir angesehen?",
+    "ar": "شوفت إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Den Dom, der im Zentrum steht. Er ist wirklich alt.",
+    "ar": "الكاتدرائية اللي في المركز. هي فعلًا قديمة."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Landschaft?",
+    "ar": "والمنظر الطبيعي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das Tal, in dem das Dorf liegt, ist malerisch.",
+    "ar": "الوادي اللي القرية فيه خلاب."
+   },
+   {
+    "spk": "A",
+    "text": "Warst du auch am See?",
+    "ar": "روحت البحيرة كمان؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, der See, an dem wir zelteten, ist sehr tief.",
+    "ar": "أيوه، البحيرة اللي خيّمنا عندها عميقة جدًا."
+   },
+   {
+    "spk": "A",
+    "text": "Und der Weg dorthin?",
+    "ar": "والطريق هناك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die Wanderung, die drei Stunden dauerte, war anstrengend, was ich unterschätzt hatte.",
+    "ar": "المشية اللي خدت تلات ساعات كانت متعبة، وده اللي كنت قللت من تقديره."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Der Dom, ___ im Zentrum steht, ist sehr alt.",
+    "options": [
+     "der",
+     "die",
+     "das",
+     "den"
+    ],
+    "answer": 0,
+    "why": "der Dom مذكر فاعل → der."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Burg, ___ auf dem Hügel steht, ist eine Ruine.",
+    "options": [
+     "die",
+     "der",
+     "das",
+     "den"
+    ],
+    "answer": 0,
+    "why": "die Burg مؤنث → die."
+   },
+   {
+    "type": "mcq",
+    "q": "Das Tal, in ___ das Dorf liegt, ist eng.",
+    "options": [
+     "dem",
+     "den",
+     "der",
+     "das"
+    ],
+    "answer": 0,
+    "why": "in + Dativ، das Tal → dem."
+   },
+   {
+    "type": "mcq",
+    "q": "Die Insel, ___ wir waren, ist winzig.",
+    "options": [
+     "wo",
+     "was",
+     "wer",
+     "das"
+    ],
+    "answer": 0,
+    "why": "للمكان: wo."
+   },
+   {
+    "type": "fill",
+    "q": "Der See, an ___ wir zelteten, ist sehr tief.",
+    "answers": [
+     "dem"
+    ],
+    "why": "an + Dativ، der See → dem."
+   },
+   {
+    "type": "fill",
+    "q": "Der Wasserfall, ___ man schon von Weitem hört, ist beeindruckend.",
+    "answers": [
+     "den"
+    ],
+    "why": "مفعول به → den."
+   },
+   {
+    "type": "fill",
+    "q": "Die ___ , die gut erhalten ist, lohnt einen Besuch.",
+    "answers": [
+     "Altstadt"
+    ],
+    "why": "die Altstadt = البلدة القديمة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "alt",
+     "steht,",
+     "sehr",
+     "Dom,",
+     "Der",
+     "im",
+     "der",
+     "ist",
+     "Zentrum"
+    ],
+    "answer": "Der Dom, der im Zentrum steht, ist sehr alt",
+    "hint": "الكاتدرائية اللي في المركز قديمة جدًا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "malerisch",
+     "am",
+     "Das",
+     "See",
+     "liegt,",
+     "Dorf,",
+     "das",
+     "ist"
+    ],
+    "answer": "Das Dorf, das am See liegt, ist malerisch",
+    "hint": "القرية اللي على البحيرة خلابة."
+   },
+   {
+    "type": "tf",
+    "q": "Nicht einschränkende Relativsätze stehen zwischen Kommas.",
+    "answer": true,
+    "why": "الفاصلتين إجباريين."
+   },
+   {
+    "type": "tf",
+    "q": "Wenn man den Relativsatz weglässt, verliert der Hauptsatz seine Grundbedeutung.",
+    "answer": false,
+    "why": "دي معلومة إضافية."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "القلعة اللي على التل أطلال.",
+    "answers": [
+     "Die Burg, die auf dem Hügel steht, ist eine Ruine"
+    ],
+    "why": "جملة وصل غير محددة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Aussicht, die das Hotel bietet, ist einmalig.",
+    "answers": [
+     "الإطلالة اللي الفندق بيقدمها فريدة",
+     "الإطلالة التي يوفرها الفندق فريدة."
+    ],
+    "why": "einmalig = فريد."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Sehenswürdigkeit = ?",
+    "options": [
+     "المعلم السياحي",
+     "المنظر الطبيعي",
+     "القلعة",
+     "الوادي"
+    ],
+    "answer": 0,
+    "why": "die Sehenswürdigkeit = المعلم السياحي."
+   },
+   {
+    "type": "mcq",
+    "q": "der Gipfel = ?",
+    "options": [
+     "القمة",
+     "الشلال",
+     "الشاطئ",
+     "النبع"
+    ],
+    "answer": 0,
+    "why": "der Gipfel = القمة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Die Insel, ___ wir waren, ist winzig.",
+    "options": [
+     "wo",
+     "was",
+     "der",
+     "den"
+    ],
+    "answer": 0,
+    "why": "للمكان: wo."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ist",
+     "Wald",
+     "uralt",
+     "Der",
+     "durch",
+     "der",
+     "Weg",
+     "führt,",
+     "den"
+    ],
+    "answer": "Der Wald, durch den der Weg führt, ist uralt",
+    "hint": "الغابة اللي الطريق بيعدي فيها قديمة جدًا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "einmalig",
+     "ist",
+     "bietet,",
+     "Aussicht,",
+     "die",
+     "Hotel",
+     "Die",
+     "das"
+    ],
+    "answer": "Die Aussicht, die das Hotel bietet, ist einmalig",
+    "hint": "الإطلالة اللي الفندق بيقدمها فريدة."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u17-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 17,
+  "unit_title": "Reisen und Tourismus",
+  "order": 3,
+  "title": "Kultur und Gastfreundschaft: Partizipialkonstruktionen",
+  "goal": "Über Kultur und Gastfreundschaft sprechen und Partizipialkonstruktionen als Adjektive benutzen.",
+  "explain_ar": "الدرس ده عن الثقافة والكرم، وعن تراكيب الاسم الفعلي (Partizipialkonstruktionen): بنستخدم Partizip I أو II كصفة قبل الاسم. (1) Partizip I = Infinitiv + d: die wartenden Gäste (الضيوف اللي بيستنوا) — معناها نشاط جاري. (2) Partizip II = die gut erhaltene Altstadt (البلدة القديمة المحافظ عليها) — معناها نتيجة/حالة. (3) ممكن نوسعها بشبه جملة: die von Touristen viel besuchte Stadt. (4) الإعراب بيبقى على الصفة: der gut erhaltene Dom / die gut erhaltene Burg / das gut erhaltene Haus. (5) الفرق المهم: Partizip I = نشاط، Partizip II = نتيجة. وكلمات: die Gastfreundschaft (الكرم/حسن الضيافة)، der Gast (الضيف)، gastfreundlich (مضياف)، die Tradition (التقليد)، der Brauch (العرف)، das Fest (المهرجان)، feiern (يحتفل)، die Kultur (الثقافة)، die Spezialität (الأكلة المميزة)، das Gericht (الطبق)، der Empfang (الاستقبال)، empfangen (يستقبل)، die Begrüßung (الترحيب)، begrüßen (يرحب)، die Einladung (الدعوة)، einladen (يدعو)، das Geschenk (الهدية).",
+  "vocab": [
+   {
+    "w": "die Gastfreundschaft",
+    "ipa": "/diː ˈɡastfʁɔɪ̯ntʃaft/",
+    "ar": "الكرم / حسن الضيافة",
+    "pron": "دي جاستفروينتشافت",
+    "pos": "Nomen",
+    "ex": "Die in dieser Region gelebte Gastfreundschaft ist beeindruckend.",
+    "ex_ar": "الكرم اللي بيتعاش في المنطقة دي مبهر.",
+    "rel": "gastfreundlich",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Gast",
+    "ipa": "/deːɐ̯ ɡast/",
+    "ar": "الضيف",
+    "pron": "دير جاست",
+    "pos": "Nomen",
+    "ex": "Die wartenden Gäste wurden freundlich begrüßt.",
+    "ex_ar": "الضيوف اللي كانوا بيستنوا اترحب بيهم بود.",
+    "rel": "die Gästin",
+    "use": "الجمع: die Gäste."
+   },
+   {
+    "w": "gastfreundlich",
+    "ipa": "/ˈɡastfʁɔɪ̯ntlɪç/",
+    "ar": "مضياف",
+    "pron": "جاستفروينتليش",
+    "pos": "Adjektiv",
+    "ex": "Die Familie, die uns aufnahm, war sehr gastfreundlich.",
+    "ex_ar": "العيلة اللي استضافتنا كانت مضيافة جدًا.",
+    "rel": "die Gastfreundschaft",
+    "use": "gastfreundliche Menschen."
+   },
+   {
+    "w": "die Tradition",
+    "ipa": "/diː tʁadiˈtsi̯oːn/",
+    "ar": "التقليد",
+    "pron": "دي تراديتسيون",
+    "pos": "Nomen",
+    "ex": "Die seit Jahrhunderten gepflegte Tradition lebt weiter.",
+    "ex_ar": "التقليد اللي بيتحافظ عليه من قرون لسه عايش.",
+    "rel": "traditionell",
+    "use": "الجمع: die Traditionen."
+   },
+   {
+    "w": "der Brauch",
+    "ipa": "/deːɐ̯ bʁaʊ̯x/",
+    "ar": "العرف",
+    "pron": "دير براوخ",
+    "pos": "Nomen",
+    "ex": "Ein oft wiederholter Brauch ist das gemeinsame Essen.",
+    "ex_ar": "من الأعراف المتكررة الأكل المشترك.",
+    "rel": "die Sitte",
+    "use": "الجمع: die Bräuche."
+   },
+   {
+    "w": "das Fest",
+    "ipa": "/das fɛst/",
+    "ar": "المهرجان / الحفلة",
+    "pron": "داس فيست",
+    "pos": "Nomen",
+    "ex": "Das jährlich gefeierte Fest zieht viele Gäste an.",
+    "ex_ar": "المهرجان اللي بيتحتفل بيه سنويًا بيجذب ضيوف كتير.",
+    "rel": "feiern",
+    "use": "الجمع: die Feste."
+   },
+   {
+    "w": "feiern",
+    "ipa": "/ˈfaɪ̯ɐn/",
+    "ar": "يحتفل",
+    "pron": "فايرن",
+    "pos": "Verb",
+    "ex": "Wir wurden wie alte Freunde gefeiert.",
+    "ex_ar": "اتحتفل بنا كأننا أصحاب قدام.",
+    "rel": "das Fest",
+    "use": "Partizip: gefeiert."
+   },
+   {
+    "w": "die Kultur",
+    "ipa": "/diː kʊlˈtuːɐ̯/",
+    "ar": "الثقافة",
+    "pron": "دي كولتور",
+    "pos": "Nomen",
+    "ex": "Die von Touristen geschätzte Kultur ist vielfältig.",
+    "ex_ar": "الثقافة اللي السياح بيقدروها متنوعة.",
+    "rel": "kulturell",
+    "use": "الجمع: die Kulturen."
+   },
+   {
+    "w": "kulturell",
+    "ipa": "/kʊltuˈʁɛl/",
+    "ar": "ثقافي",
+    "pron": "كولتوريل",
+    "pos": "Adjektiv",
+    "ex": "Das kulturell geprägte Dorf ist sehenswert.",
+    "ex_ar": "القرية المتأثرة بالثقافة تستاهل الزيارة.",
+    "rel": "die Kultur",
+    "use": "kulturelles Erbe = التراث الثقافي."
+   },
+   {
+    "w": "die Spezialität",
+    "ipa": "/diː ʃpetsi̯aliˈtɛːt/",
+    "ar": "الأكلة المميزة",
+    "pron": "دي شپيتسياليتيت",
+    "pos": "Nomen",
+    "ex": "Die hier angebotene Spezialität schmeckt hervorragend.",
+    "ex_ar": "الأكلة المميزة اللي بتتقدم هنا طعمها ممتاز.",
+    "rel": "speziell",
+    "use": "الجمع: die Spezialitäten."
+   },
+   {
+    "w": "das Gericht",
+    "ipa": "/das ɡəˈʁɪçt/",
+    "ar": "الطبق",
+    "pron": "داس جِريشت",
+    "pos": "Nomen",
+    "ex": "Das frisch zubereitete Gericht duftet stark.",
+    "ex_ar": "الطبق اللي اتجهز طازج ريحته قوية.",
+    "rel": "kochen",
+    "use": "الجمع: die Gerichte."
+   },
+   {
+    "w": "der Empfang",
+    "ipa": "/deːɐ̯ ɛmpˈfaŋ/",
+    "ar": "الاستقبال",
+    "pron": "دير إمپفانج",
+    "pos": "Nomen",
+    "ex": "Der herzliche Empfang hat uns überrascht.",
+    "ex_ar": "الاستقبال الحار فاجئنا.",
+    "rel": "empfangen",
+    "use": "الجمع: die Empfänge."
+   },
+   {
+    "w": "empfangen",
+    "ipa": "/ɛmpˈfaŋən/",
+    "ar": "يستقبل",
+    "pron": "إمپفانجن",
+    "pos": "Verb",
+    "ex": "Wir wurden von der ganzen Familie empfangen.",
+    "ex_ar": "العيلة كلها استقبلتنا.",
+    "rel": "der Empfang",
+    "use": "Partizip: empfangen."
+   },
+   {
+    "w": "die Begrüßung",
+    "ipa": "/diː bəˈɡʁyːsʊŋ/",
+    "ar": "الترحيب",
+    "pron": "دي بِجروسونج",
+    "pos": "Nomen",
+    "ex": "Die freundliche Begrüßung machte sofort einen guten Eindruck.",
+    "ex_ar": "الترحيب الودود عمل انطباع حلو على طول.",
+    "rel": "begrüßen",
+    "use": "الجمع: die Begrüßungen."
+   },
+   {
+    "w": "begrüßen",
+    "ipa": "/bəˈɡʁyːsn̩/",
+    "ar": "يرحب",
+    "pron": "بِجروسن",
+    "pos": "Verb",
+    "ex": "Die ankommenden Gäste wurden herzlich begrüßt.",
+    "ex_ar": "الضيوف الواصلين اترحب بيهم بحرارة.",
+    "rel": "die Begrüßung",
+    "use": "Partizip: begrüßt."
+   },
+   {
+    "w": "die Einladung",
+    "ipa": "/diː ˈaɪ̯nlaːdʊŋ/",
+    "ar": "الدعوة",
+    "pron": "دي أينلادونج",
+    "pos": "Nomen",
+    "ex": "Die freundlich formulierte Einladung kam per Post.",
+    "ex_ar": "الدعوة المكتوبة بلطف وصلت بالبريد.",
+    "rel": "einladen",
+    "use": "الجمع: die Einladungen."
+   },
+   {
+    "w": "einladen",
+    "ipa": "/ˈaɪ̯nlaːdn̩/",
+    "ar": "يدعو",
+    "pron": "أينلادن",
+    "pos": "Verb",
+    "ex": "Wir wurden zum Abendessen eingeladen.",
+    "ex_ar": "اتعزمنا على العشا.",
+    "rel": "die Einladung",
+    "use": "فعل منفصل. Partizip: eingeladen."
+   },
+   {
+    "w": "das Geschenk",
+    "ipa": "/das ɡəˈʃɛŋk/",
+    "ar": "الهدية",
+    "pron": "داس جِشينك",
+    "pos": "Nomen",
+    "ex": "Das selbst gemachte Geschenk hat uns besonders gefreut.",
+    "ex_ar": "الهدية اللي اتعملت بإيدهم فرحتنا بشكل خاص.",
+    "rel": "schenken",
+    "use": "الجمع: die Geschenke."
+   },
+   {
+    "w": "die Sitte",
+    "ipa": "/diː ˈzɪtə/",
+    "ar": "العادة",
+    "pron": "دي زيتِه",
+    "pos": "Nomen",
+    "ex": "Die dort gepflegte Sitte ist uns fremd.",
+    "ex_ar": "العادة اللي بيتحافظوا عليها هناك غريبة علينا.",
+    "rel": "der Brauch",
+    "use": "الجمع: die Sitten."
+   },
+   {
+    "w": "die Aufnahme",
+    "ipa": "/diː ˈaʊ̯fnaːmə/",
+    "ar": "الاستضافة / الاستقبال",
+    "pron": "دي أوفنامِه",
+    "pos": "Nomen",
+    "ex": "Die herzliche Aufnahme hat den Aufenthalt geprägt.",
+    "ex_ar": "الاستضافة الحارة أثرت في الإقامة.",
+    "rel": "aufnehmen",
+    "use": "الجمع: die Aufnahmen."
+   }
+  ],
+  "grammar": {
+   "title": "Partizipialkonstruktionen als Adjektive",
+   "ar": "(1) Partizip I = Infinitiv + d، معناها نشاط جاري: die wartenden Gäste (الضيوف اللي بيستنوا) / ein lächelndes Kind. (2) Partizip II كصفة معناها نتيجة أو حالة: die gut erhaltene Altstadt / das frisch zubereitete Gericht. (3) ممكن نوسعها بشبه جملة: die von Touristen viel besuchte Stadt / die seit Jahrhunderten gepflegte Tradition. (4) الإعراب على الصفة: der gut erhaltene Dom، die gut erhaltene Burg، das gut erhaltene Haus. (5) الصفة المركبة بتتحط قبل الاسم، ومفيش جملة وصل. (6) الفرق: Partizip I = نشاط، Partizip II = نتيجة/حالة.",
+   "examples": [
+    [
+     "Die wartenden Gäste wurden freundlich begrüßt.",
+     "الضيوف اللي كانوا بيستنوا اترحب بيهم بود."
+    ],
+    [
+     "Die gut erhaltene Altstadt lohnt einen Besuch.",
+     "البلدة القديمة المحافظ عليها تستاهل زيارة."
+    ],
+    [
+     "Das frisch zubereitete Gericht duftet stark.",
+     "الطبق اللي اتجهز طازج ريحته قوية."
+    ],
+    [
+     "Die von Touristen viel besuchte Stadt ist teuer geworden.",
+     "المدينة اللي السياح بيزوروها كتير بقت غالية."
+    ],
+    [
+     "Die seit Jahrhunderten gepflegte Tradition lebt weiter.",
+     "التقليد اللي بيتحافظ عليه من قرون لسه عايش."
+    ],
+    [
+     "Wir wurden zum Abendessen eingeladen.",
+     "اتعزمنا على العشا."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wie war es bei der Gastfamilie?",
+    "ar": "كان إيه الحال عند العيلة المضيفة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Die wartenden Gäste wurden herzlich begrüßt.",
+    "ar": "الضيوف اللي كانوا بيستنوا اترحب بيهم بحرارة."
+   },
+   {
+    "spk": "A",
+    "text": "Und das Essen?",
+    "ar": "والأكل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Das frisch zubereitete Gericht war eine Spezialität der Region.",
+    "ar": "الطبق اللي اتجهز طازج كان أكلة مميزة في المنطقة."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du etwas über die Kultur gelernt?",
+    "ar": "اتعلمت حاجة عن الثقافة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, die seit Jahrhunderten gepflegte Tradition lebt dort weiter.",
+    "ar": "أيوه، التقليد اللي بيتحافظ عليه من قرون لسه عايش هناك."
+   },
+   {
+    "spk": "A",
+    "text": "Würdest du wieder hinfahren?",
+    "ar": "هتروح تاني؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sofort. Die dort gelebte Gastfreundschaft ist beeindruckend.",
+    "ar": "على طول. الكرم اللي بيتعاش هناك مبهر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Die ___ Gäste wurden freundlich begrüßt.",
+    "options": [
+     "wartenden",
+     "gewarteten",
+     "wartende",
+     "wartet"
+    ],
+    "answer": 0,
+    "why": "Partizip I كصفة: wartenden (جمع)."
+   },
+   {
+    "type": "mcq",
+    "q": "Die gut ___ Altstadt lohnt einen Besuch.",
+    "options": [
+     "erhaltene",
+     "erhaltende",
+     "erhalten",
+     "erhält"
+    ],
+    "answer": 0,
+    "why": "Partizip II كصفة: erhaltene."
+   },
+   {
+    "type": "mcq",
+    "q": "Das frisch ___ Gericht duftet stark.",
+    "options": [
+     "zubereitete",
+     "zubereitende",
+     "zubereitet",
+     "zubereiten"
+    ],
+    "answer": 0,
+    "why": "Partizip II: zubereitete."
+   },
+   {
+    "type": "mcq",
+    "q": "Wir wurden zum Abendessen ___.",
+    "options": [
+     "eingeladen",
+     "einladend",
+     "einladen",
+     "eingeladet"
+    ],
+    "answer": 0,
+    "why": "Partizip II: eingeladen."
+   },
+   {
+    "type": "fill",
+    "q": "Die seit Jahrhunderten ___ Tradition lebt weiter.",
+    "answers": [
+     "gepflegte"
+    ],
+    "why": "Partizip II كصفة: gepflegte."
+   },
+   {
+    "type": "fill",
+    "q": "Das selbst ___ Geschenk hat uns gefreut.",
+    "answers": [
+     "gemachte"
+    ],
+    "why": "Partizip II: gemachte."
+   },
+   {
+    "type": "fill",
+    "q": "Der herzliche ___ hat uns überrascht.",
+    "answers": [
+     "Empfang"
+    ],
+    "why": "der Empfang = الاستقبال."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wurden",
+     "Gäste",
+     "Die",
+     "begrüßt",
+     "freundlich",
+     "wartenden"
+    ],
+    "answer": "Die wartenden Gäste wurden freundlich begrüßt",
+    "hint": "الضيوف اللي كانوا بيستنوا اترحب بيهم بود."
+   },
+   {
+    "type": "order",
+    "words": [
+     "weiter",
+     "Tradition",
+     "Die",
+     "lebt",
+     "gepflegte"
+    ],
+    "answer": "Die gepflegte Tradition lebt weiter",
+    "hint": "التقليد اللي بيتحافظ عليه لسه عايش."
+   },
+   {
+    "type": "tf",
+    "q": "Partizip I als Adjektiv drückt eine laufende Handlung aus.",
+    "answer": true,
+    "why": "Partizip I = نشاط جاري."
+   },
+   {
+    "type": "tf",
+    "q": "Partizip II als Adjektiv drückt immer eine laufende Handlung aus.",
+    "answer": false,
+    "why": "Partizip II = نتيجة/حالة."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "البلدة القديمة المحافظ عليها تستاهل زيارة.",
+    "answers": [
+     "Die gut erhaltene Altstadt lohnt einen Besuch"
+    ],
+    "why": "Partizip II كصفة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die herzliche Aufnahme hat den Aufenthalt geprägt.",
+    "answers": [
+     "الاستضافة الحارة أثرت في الإقامة",
+     "الاستقبال الحار طبع الإقامة."
+    ],
+    "why": "prägen = يؤثر/يطبع."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Gastfreundschaft = ?",
+    "options": [
+     "الكرم",
+     "الهدية",
+     "الترحيب",
+     "الطبق"
+    ],
+    "answer": 0,
+    "why": "die Gastfreundschaft = الكرم."
+   },
+   {
+    "type": "mcq",
+    "q": "die Spezialität = ?",
+    "options": [
+     "الأكلة المميزة",
+     "الدعوة",
+     "العادة",
+     "الثقافة"
+    ],
+    "answer": 0,
+    "why": "die Spezialität = الأكلة المميزة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Das ___ Gericht schmeckt gut.",
+    "options": [
+     "zubereitete",
+     "zubereitende",
+     "zubereiten",
+     "zubereitetes"
+    ],
+    "answer": 0,
+    "why": "Partizip II + e للنصب المحايد."
+   },
+   {
+    "type": "order",
+    "words": [
+     "wurden",
+     "Familie",
+     "Wir",
+     "empfangen",
+     "ganzen",
+     "von",
+     "der"
+    ],
+    "answer": "Wir wurden von der ganzen Familie empfangen",
+    "hint": "العيلة كلها استقبلتنا."
+   },
+   {
+    "type": "order",
+    "words": [
+     "beeindruckend",
+     "Gastfreundschaft",
+     "Die",
+     "ist",
+     "gelebte",
+     "dort"
+    ],
+    "answer": "Die dort gelebte Gastfreundschaft ist beeindruckend",
+    "hint": "الكرم اللي بيتعاش هناك مبهر."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u17-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 17,
+  "unit_title": "Reisen und Tourismus",
+  "order": 4,
+  "title": "Wiederholungstest Unit 17: Eine Reise planen: Futur mit Verlauf und Vollendung · Sehenswürdigkeiten und Landschaften: nicht einschränkende Relativsätze · Kultur und Gastfreundschaft: Partizipialkonstruktionen",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 17 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 17. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Eine Reise planen: Futur mit Verlauf und Vollendung / Sehenswürdigkeiten und Landschaften: nicht einschränkende Relativsätze / Kultur und Gastfreundschaft: Partizipialkonstruktionen). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "die Landschaft",
+    "ipa": "/diː ˈlantʃaft/",
+    "ar": "المنظر الطبيعي",
+    "pron": "دي لانتشافت",
+    "pos": "Nomen",
+    "ex": "Die Landschaft, die wir gesehen haben, war traumhaft.",
+    "ex_ar": "المنظر الطبيعي اللي شفناه كان خيالي.",
+    "rel": "landschaftlich",
+    "use": "الجمع: die Landschaften."
+   },
+   {
+    "w": "die Sitte",
+    "ipa": "/diː ˈzɪtə/",
+    "ar": "العادة",
+    "pron": "دي زيتِه",
+    "pos": "Nomen",
+    "ex": "Die dort gepflegte Sitte ist uns fremd.",
+    "ex_ar": "العادة اللي بيتحافظوا عليها هناك غريبة علينا.",
+    "rel": "der Brauch",
+    "use": "الجمع: die Sitten."
+   },
+   {
+    "w": "das Gepäck",
+    "ipa": "/das ɡəˈpɛk/",
+    "ar": "الأمتعة",
+    "pron": "داس جِپيك",
+    "pos": "Nomen",
+    "ex": "Das Gepäck wird am Abend ankommen.",
+    "ex_ar": "الأمتعة هتوصل بالليل.",
+    "rel": "der Koffer",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Empfang",
+    "ipa": "/deːɐ̯ ɛmpˈfaŋ/",
+    "ar": "الاستقبال",
+    "pron": "دير إمپفانج",
+    "pos": "Nomen",
+    "ex": "Der herzliche Empfang hat uns überrascht.",
+    "ex_ar": "الاستقبال الحار فاجئنا.",
+    "rel": "empfangen",
+    "use": "الجمع: die Empfänge."
+   },
+   {
+    "w": "das Gericht",
+    "ipa": "/das ɡəˈʁɪçt/",
+    "ar": "الطبق",
+    "pron": "داس جِريشت",
+    "pos": "Nomen",
+    "ex": "Das frisch zubereitete Gericht duftet stark.",
+    "ex_ar": "الطبق اللي اتجهز طازج ريحته قوية.",
+    "rel": "kochen",
+    "use": "الجمع: die Gerichte."
+   },
+   {
+    "w": "malerisch",
+    "ipa": "/ˈmaːləʁɪʃ/",
+    "ar": "خلاب",
+    "pron": "مالِريش",
+    "pos": "Adjektiv",
+    "ex": "Das Dorf, das am See liegt, ist malerisch.",
+    "ex_ar": "القرية اللي على البحيرة خلابة.",
+    "rel": "das Gemälde",
+    "use": "malerische Landschaft = منظر خلاب."
+   },
+   {
+    "w": "der Wasserfall",
+    "ipa": "/deːɐ̯ ˈvasɐfal/",
+    "ar": "الشلال",
+    "pron": "دير ڤاسِرفال",
+    "pos": "Nomen",
+    "ex": "Der Wasserfall, den man schon von Weitem hört, ist beeindruckend.",
+    "ex_ar": "الشلال اللي بتسمعه من بعيد مبهر.",
+    "rel": "das Wasser",
+    "use": "الجمع: die Wasserfälle."
+   },
+   {
+    "w": "die Abfahrt",
+    "ipa": "/diː ˈapfaːɐ̯t/",
+    "ar": "المغادرة",
+    "pron": "دي أبفارت",
+    "pos": "Nomen",
+    "ex": "Die Abfahrt wird um fünf Uhr sein.",
+    "ex_ar": "المغادرة هتكون الساعة خمسة.",
+    "rel": "abfahren",
+    "use": "الجمع: die Abfahrten."
+   }
+  ],
+  "grammar": {
+   "title": "Futur I und Futur II",
+   "ar": "(1) Futur I = werden + Infinitiv: Ich werde fliegen. وبيستخدم كمان للاحتمال: Er wird wohl noch schlafen. (2) مع gerade/um ... بنوضح إن حاجة هتكون شغالة في لحظة معينة: Um acht werde ich gerade ankommen. (3) Futur II = werden + Partizip II + haben/sein: Bis Freitag werde ich alles gebucht haben / Bis dahin wird er angekommen sein. (4) Futur II بيوصف إن الحاجة هتخلص قبل نقطة معينة في المستقبل، وبييجي كتير مع bis. (5) الأفعال اللي بتاخد sein في Futur II: الأفعال الحركية والتغير (angekommen sein). (6) الترتيب: werden في المركز التاني وPartizip + haben/sein في الآخر.",
+   "examples": [
+    [
+     "Um acht werde ich gerade ankommen.",
+     "الساعة تمانية هكون بوصل بالظبط."
+    ],
+    [
+     "Bis Freitag werde ich alles gebucht haben.",
+     "لحد الجمعة هكون حجزت كل حاجة."
+    ],
+    [
+     "Der Zug wird in zehn Minuten abfahren.",
+     "القطار هيغادر في عشر دقايق."
+    ],
+    [
+     "Bis dahin wird er angekommen sein.",
+     "لحد وقتها هيكون وصل."
+    ],
+    [
+     "Bis zur Reise werde ich die Versicherung abgeschlossen haben.",
+     "لحد الرحلة هكون خلصت التأمين."
+    ],
+    [
+     "Der Aufenthalt wird nur drei Tage dauern.",
+     "الإقامة هتكون تلات أيام بس."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wann fährst du los?",
+    "ar": "هتسافر إمتى؟"
+   },
+   {
+    "spk": "B",
+    "text": "Um fünf Uhr morgens. Um acht werde ich gerade ankommen.",
+    "ar": "الساعة خمسة الصبح. الساعة تمانية هكون بوصل بالظبط."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Unterkunft?",
+    "ar": "والإقامة؟"
+   },
+   {
+    "spk": "B",
+    "text": "Bis Freitag werde ich alles gebucht haben.",
+    "ar": "لحد الجمعة هكون حجزت كل حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "Hast du den Anschluss geprüft?",
+    "ar": "شوفت الرحلة التالية؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja, den werde ich knapp erreichen.",
+    "ar": "أيوه، هجيبها بالعافية."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Landschaft\" auf Arabisch?",
+    "options": [
+     "الترحيب",
+     "الساحل",
+     "الأكلة المميزة",
+     "المنظر الطبيعي"
+    ],
+    "answer": 3,
+    "why": "die Landschaft = المنظر الطبيعي"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Sitte\" auf Arabisch?",
+    "options": [
+     "الترحيب",
+     "التذكرة",
+     "العادة",
+     "يوصل"
+    ],
+    "answer": 2,
+    "why": "die Sitte = العادة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Gepäck\" auf Arabisch?",
+    "options": [
+     "النبع",
+     "شقة الإجازة",
+     "الأمتعة",
+     "الجزيرة"
+    ],
+    "answer": 2,
+    "why": "das Gepäck = الأمتعة"
+   },
+   {
+    "type": "fill",
+    "q": "Der herzliche ___ hat uns überrascht.",
+    "answers": [
+     "Empfang"
+    ],
+    "why": "الكلمة المناسبة هنا: der Empfang (الاستقبال)"
+   },
+   {
+    "type": "fill",
+    "q": "Das frisch zubereitete ___ duftet stark.",
+    "answers": [
+     "Gericht"
+    ],
+    "why": "الكلمة المناسبة هنا: das Gericht (الطبق)"
+   },
+   {
+    "type": "mcq",
+    "q": "Um acht ___ ich gerade ankommen.",
+    "options": [
+     "werde",
+     "wird",
+     "bin",
+     "habe"
+    ],
+    "answer": 0,
+    "why": "Futur I مع ich: werde."
+   },
+   {
+    "type": "fill",
+    "q": "Das Dorf, das am See liegt, ist ___.",
+    "answers": [
+     "malerisch"
+    ],
+    "why": "الكلمة المناسبة هنا: malerisch (خلاب)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "fünf",
+     "wird",
+     "um",
+     "sein",
+     "Die",
+     "Uhr",
+     "Abfahrt"
+    ],
+    "answer": "Die Abfahrt wird um fünf Uhr sein",
+    "hint": "المغادرة"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "المنظر الطبيعي اللي شفناه كان خيالي.",
+    "answers": [
+     "Die Landschaft, die wir gesehen haben, war traumhaft."
+    ],
+    "why": "المنظر الطبيعي اللي شفناه كان خيالي. = Die Landschaft, die wir gesehen haben, war traumhaft."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "العادة اللي بيتحافظوا عليها هناك غريبة علينا.",
+    "answers": [
+     "Die dort gepflegte Sitte ist uns fremd."
+    ],
+    "why": "العادة اللي بيتحافظوا عليها هناك غريبة علينا. = Die dort gepflegte Sitte ist uns fremd."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Das Gepäck wird am Abend ankommen.",
+    "answers": [
+     "الأمتعة هتوصل بالليل."
+    ],
+    "why": "Das Gepäck wird am Abend ankommen. = الأمتعة هتوصل بالليل."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der herzliche Empfang hat uns überrascht.",
+    "answers": [
+     "الاستقبال الحار فاجئنا."
+    ],
+    "why": "Der herzliche Empfang hat uns überrascht. = الاستقبال الحار فاجئنا."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"das Gericht\"?",
+    "options": [
+     "يحتفل",
+     "الطبق",
+     "الهدية",
+     "الطيرانة / الرحلة الجوية"
+    ],
+    "answer": 1,
+    "why": "das Gericht = الطبق"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"malerisch\"?",
+    "options": [
+     "المهرجان / الحفلة",
+     "يوصل",
+     "الاستضافة / الاستقبال",
+     "خلاب"
+    ],
+    "answer": 3,
+    "why": "malerisch = خلاب"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Abfahrt",
+     "wird",
+     "Die",
+     "sein",
+     "um",
+     "fünf",
+     "Uhr"
+    ],
+    "answer": "Die Abfahrt wird um fünf Uhr sein",
+    "hint": "المغادرة"
+   },
+   {
+    "type": "mcq",
+    "q": "der Gipfel = ?",
+    "options": [
+     "القمة",
+     "الشلال",
+     "النبع",
+     "الوادي"
+    ],
+    "answer": 0,
+    "why": "der Gipfel = القمة."
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
