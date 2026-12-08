@@ -33390,5 +33390,1869 @@
    "humanReviewed": false
   },
   "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u19-l1",
+  "lang": "de",
+  "level": "B2",
+  "unit": 19,
+  "unit_title": "Familie und Beziehungen",
+  "order": 1,
+  "title": "Familienbande: Verben des Berichtens",
+  "goal": "Über Familie sprechen und Äußerungen mit den Verben des Berichtens wiedergeben.",
+  "explain_ar": "الدرس ده عن العيلة والعلاقات، وبيراجع أفعال النقل في سياق عائلي: behaupten (يدّعي)، betonen (يشدد)، zugeben (يعترف)، bestreiten (ينكر)، erwähnen (يذكر عابرًا)، erklären (يوضح)، meinen (يرى)، berichten (يذكر)، hinweisen auf (يشير لـ). كلهم بياخدوا dass-Satz أو Konjunktiv I: Meine Mutter betonte, sie habe nichts davon gewusst. وخد بالك من الفرق: behaupten مش دليل، zugeben اعتراف، bestreiten نفي. وكلمات: die Familie (العيلة)، die Verwandtschaft (الأقارب)، der Verwandte (القريب)، die Eltern (الوالدين)، die Ehe (الزواج)، heiraten (يتجوز)، die Hochzeit (الفرح)، die Geschwister (الأخوات والأخوات)، die Großeltern (الجدود)، der Onkel (العم/الخال)، die Tante (العمة/الخالة)، die Erziehung (التربية)، erziehen (يربي)، der Streit (الخلاف)، sich streiten (يتخانق)، das Verhältnis (العلاقة)، die Nähe (القرب)، die Geduld (الصبر)، der Rat (النصيحة)، raten (ينصح).",
+  "vocab": [
+   {
+    "w": "die Familie",
+    "ipa": "/diː faˈmiːli̯ə/",
+    "ar": "العيلة",
+    "pron": "دي فاميليِه",
+    "pos": "Nomen",
+    "ex": "Meine Mutter betonte, die Familie sei ihr wichtig.",
+    "ex_ar": "أمي شددت إن العيلة مهمة عندها.",
+    "rel": "die Verwandtschaft",
+    "use": "الجمع: die Familien."
+   },
+   {
+    "w": "die Verwandtschaft",
+    "ipa": "/diː fɛɐ̯ˈvantʃaft/",
+    "ar": "الأقارب",
+    "pron": "دي فيرانتشافت",
+    "pos": "Nomen",
+    "ex": "Er erklärte, die ganze Verwandtschaft komme zum Fest.",
+    "ex_ar": "أوضح إن كل الأقارب جايين للمهرجان.",
+    "rel": "der Verwandte",
+    "use": "بدون جمع عادة."
+   },
+   {
+    "w": "der Verwandte",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈvantə/",
+    "ar": "القريب",
+    "pron": "دير فيرانتِه",
+    "pos": "Nomen",
+    "ex": "Ein Verwandter behauptete, er habe davon nichts gehört.",
+    "ex_ar": "قريب ادّعى إنه ما سمعش حاجة عن ده.",
+    "rel": "die Verwandtschaft",
+    "use": "يُصرَّف كصفة: ein Verwandter, die Verwandte."
+   },
+   {
+    "w": "die Eltern",
+    "ipa": "/diː ˈɛltɐn/",
+    "ar": "الوالدين",
+    "pron": "دي إلتِرن",
+    "pos": "Nomen",
+    "ex": "Meine Eltern meinten, ich solle öfter anrufen.",
+    "ex_ar": "أهلي رأيهم إني أتصل أكتر.",
+    "rel": "das Kind",
+    "use": "جمع دايماً."
+   },
+   {
+    "w": "die Ehe",
+    "ipa": "/diː ˈeːə/",
+    "ar": "الزواج",
+    "pron": "دي إيه",
+    "pos": "Nomen",
+    "ex": "Sie bestritten, dass die Ehe in Gefahr sei.",
+    "ex_ar": "نكروا إن الزواج في خطر.",
+    "rel": "heiraten",
+    "use": "الجمع: die Ehen."
+   },
+   {
+    "w": "heiraten",
+    "ipa": "/ˈhaɪ̯ʁaːtn̩/",
+    "ar": "يتجوز",
+    "pron": "هايراتن",
+    "pos": "Verb",
+    "ex": "Sie gaben zu, dass sie heimlich geheiratet hatten.",
+    "ex_ar": "اعترفوا إنهم اتجوزوا في السر.",
+    "rel": "die Hochzeit",
+    "use": "Partizip: geheiratet."
+   },
+   {
+    "w": "die Hochzeit",
+    "ipa": "/diː ˈhɔxtsaɪ̯t/",
+    "ar": "الفرح",
+    "pron": "دي هوختسايت",
+    "pos": "Nomen",
+    "ex": "Die Hochzeit fand im Sommer statt.",
+    "ex_ar": "الفرح كان في الصيف.",
+    "rel": "heiraten",
+    "use": "الجمع: die Hochzeiten."
+   },
+   {
+    "w": "die Geschwister",
+    "ipa": "/diː ɡəˈʃvɪstɐ/",
+    "ar": "الأشقاء",
+    "pron": "دي جِشڤيستِر",
+    "pos": "Nomen",
+    "ex": "Er erwähnte, seine Geschwister seien alle älter.",
+    "ex_ar": "ذكر إن أشقاءه كلهم أكبر منه.",
+    "rel": "der Bruder",
+    "use": "جمع دايماً."
+   },
+   {
+    "w": "die Großeltern",
+    "ipa": "/diː ˈɡʁoːsʔɛltɐn/",
+    "ar": "الجدود",
+    "pron": "دي جروسإلتِرن",
+    "pos": "Nomen",
+    "ex": "Meine Großeltern betonten, Geduld sei das Wichtigste.",
+    "ex_ar": "جدودي شددوا إن الصبر أهم حاجة.",
+    "rel": "die Eltern",
+    "use": "جمع دايماً."
+   },
+   {
+    "w": "der Onkel",
+    "ipa": "/deːɐ̯ ˈɔŋkl̩/",
+    "ar": "العم / الخال",
+    "pron": "دير أونكل",
+    "pos": "Nomen",
+    "ex": "Mein Onkel berichtete, die Feier sei gut gelaufen.",
+    "ex_ar": "عمي ذكر إن الحفلة مشيت كويس.",
+    "rel": "die Tante",
+    "use": "الجمع: die Onkel."
+   },
+   {
+    "w": "die Tante",
+    "ipa": "/diː ˈtantə/",
+    "ar": "العمة / الخالة",
+    "pron": "دي تانتِه",
+    "pos": "Nomen",
+    "ex": "Meine Tante meinte, ich solle Geduld haben.",
+    "ex_ar": "خالتي رأيها إني أصبر.",
+    "rel": "der Onkel",
+    "use": "الجمع: die Tanten."
+   },
+   {
+    "w": "die Erziehung",
+    "ipa": "/diː ɛɐ̯ˈtsiːʊŋ/",
+    "ar": "التربية",
+    "pron": "دي إرتسيونج",
+    "pos": "Nomen",
+    "ex": "Sie erklärten, die Erziehung sei nicht leicht.",
+    "ex_ar": "أوضحوا إن التربية مش سهلة.",
+    "rel": "erziehen",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "erziehen",
+    "ipa": "/ɛɐ̯ˈtsiːən/",
+    "ar": "يربي",
+    "pron": "إرتسيِن",
+    "pos": "Verb",
+    "ex": "Meine Eltern haben mich streng erzogen.",
+    "ex_ar": "أهلي ربوني بصرامة.",
+    "rel": "die Erziehung",
+    "use": "Partizip: erzogen."
+   },
+   {
+    "w": "der Streit",
+    "ipa": "/deːɐ̯ ʃtʁaɪ̯t/",
+    "ar": "الخلاف",
+    "pron": "دير شترايت",
+    "pos": "Nomen",
+    "ex": "Der Streit entstand wegen einer Kleinigkeit.",
+    "ex_ar": "الخلاف حصل بسبب حاجة صغيرة.",
+    "rel": "sich streiten",
+    "use": "الجمع: die Streitigkeiten."
+   },
+   {
+    "w": "sich streiten",
+    "ipa": "/zɪç ˈʃtʁaɪ̯tn̩/",
+    "ar": "يتخانق",
+    "pron": "زيش شترايتن",
+    "pos": "Verb",
+    "ex": "Sie behaupteten, sie hätten sich nie gestritten.",
+    "ex_ar": "ادّعوا إنهم عمرهم ما اتخانقوا.",
+    "rel": "der Streit",
+    "use": "Partizip: gestritten."
+   },
+   {
+    "w": "das Verhältnis",
+    "ipa": "/das fɛɐ̯ˈhɛltnɪs/",
+    "ar": "العلاقة",
+    "pron": "داس فيرهيلتنيس",
+    "pos": "Nomen",
+    "ex": "Sie betonte, das Verhältnis sei entspannt.",
+    "ex_ar": "شددت إن العلاقة هادية.",
+    "rel": "die Beziehung",
+    "use": "الجمع: die Verhältnisse."
+   },
+   {
+    "w": "die Nähe",
+    "ipa": "/diː ˈnɛːə/",
+    "ar": "القرب",
+    "pron": "دي نيهِ",
+    "pos": "Nomen",
+    "ex": "Er wies darauf hin, dass Nähe Zeit brauche.",
+    "ex_ar": "أشار إن القرب محتاج وقت.",
+    "rel": "nah",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "die Geduld",
+    "ipa": "/diː ɡəˈdʊlt/",
+    "ar": "الصبر",
+    "pron": "دي جِدولت",
+    "pos": "Nomen",
+    "ex": "Geduld lässt sich lernen, meinte sie.",
+    "ex_ar": "الصبر ممكن يتعلم، كده قالت.",
+    "rel": "geduldig",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Rat",
+    "ipa": "/deːɐ̯ ʁaːt/",
+    "ar": "النصيحة",
+    "pron": "دير رات",
+    "pos": "Nomen",
+    "ex": "Ein guter Rat ist oft mehr wert als Geld.",
+    "ex_ar": "النصيحة الحلوة أغلى من الفلوس كتير.",
+    "rel": "raten",
+    "use": "الجمع: die Ratschläge."
+   },
+   {
+    "w": "raten",
+    "ipa": "/ˈʁaːtn̩/",
+    "ar": "ينصح",
+    "pron": "راتن",
+    "pos": "Verb",
+    "ex": "Meine Großmutter riet mir, öfter zu Hause anzurufen.",
+    "ex_ar": "جدتي نصحتني أتصل بالبيت أكتر.",
+    "rel": "der Rat",
+    "use": "raten + Dativ + zu + Dativ. Partizip: geraten."
+   }
+  ],
+  "grammar": {
+   "title": "Verben des Berichtens in der Familie",
+   "ar": "(1) الأفعال: behaupten (يدّعي)، betonen (يشدد)، zugeben (يعترف)، bestreiten (ينكر)، erwähnen (يذكر)، erklären (يوضح)، meinen (يرى)، berichten (يذكر)، hinweisen auf (يشير لـ). (2) كلهم بياخدوا dass-Satz أو Konjunktiv I بدون dass: Meine Mutter betonte, sie habe nichts gewusst. (3) الفرق المهم: behaupten مش دليل، zugeben اعتراف، bestreiten نفي. (4) بعضهم بياخد حرف جر: hinweisen auf + Akkusativ. (5) الفعل في الجملة التابعة في الآخر. (6) الضمير بيتغير حسب اللي بيتكلم: Er sagte, er habe ... / Er sagte, ich hätte ...",
+   "examples": [
+    [
+     "Meine Mutter betonte, sie habe nichts davon gewusst.",
+     "أمي شددت إنها مكانتش تعرف حاجة عن ده."
+    ],
+    [
+     "Er erklärte, die ganze Verwandtschaft komme zum Fest.",
+     "أوضح إن كل الأقارب جايين للمهرجان."
+    ],
+    [
+     "Sie behaupteten, sie hätten sich nie gestritten.",
+     "ادّعوا إنهم عمرهم ما اتخانقوا."
+    ],
+    [
+     "Er wies darauf hin, dass Nähe Zeit brauche.",
+     "أشار إن القرب محتاج وقت."
+    ],
+    [
+     "Meine Großeltern betonten, Geduld sei das Wichtigste.",
+     "جدودي شددوا إن الصبر أهم حاجة."
+    ],
+    [
+     "Ein Verwandter behauptete, er habe davon nichts gehört.",
+     "قريب ادّعى إنه ما سمعش حاجة عن ده."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was hat deine Mutter gesagt?",
+    "ar": "أمك قالت إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie betonte, die Familie sei ihr wichtiger als alles andere.",
+    "ar": "شددت إن العيلة أهم عندها من أي حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "Und dein Onkel?",
+    "ar": "وعمك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er behauptete, der Streit sei längst vergessen.",
+    "ar": "ادّعى إن الخلاف اتمسي من زمان."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du das?",
+    "ar": "مصدق ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kaum. Meine Tante gab zu, dass es noch Spannungen gibt.",
+    "ar": "بالعافية. خالتي اعترفت إن لسه في توتر."
+   },
+   {
+    "spk": "A",
+    "text": "Und was rät dir deine Großmutter?",
+    "ar": "وجدتك بتنصحك بإيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie riet mir, öfter anzurufen. Geduld sei das Wichtigste.",
+    "ar": "نصحتني أتصل أكتر. الصبر أهم حاجة."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Meine Mutter betonte, sie ___ nichts davon gewusst.",
+    "options": [
+     "habe",
+     "hat",
+     "hätte",
+     "haben"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I من haben = habe."
+   },
+   {
+    "type": "mcq",
+    "q": "Er erklärte, die ganze Verwandtschaft ___ zum Fest.",
+    "options": [
+     "komme",
+     "kommt",
+     "kam",
+     "käme"
+    ],
+    "answer": 0,
+    "why": "Konjunktiv I: komme."
+   },
+   {
+    "type": "mcq",
+    "q": "Sie behaupteten, sie ___ sich nie gestritten.",
+    "options": [
+     "hätten",
+     "haben",
+     "habe",
+     "hatten"
+    ],
+    "answer": 0,
+    "why": "wir/sie haben → hätten."
+   },
+   {
+    "type": "mcq",
+    "q": "Er wies darauf ___, dass Nähe Zeit brauche.",
+    "options": [
+     "hin",
+     "auf",
+     "an",
+     "aus"
+    ],
+    "answer": 0,
+    "why": "hinweisen: wies ... hin."
+   },
+   {
+    "type": "fill",
+    "q": "Meine Großeltern betonten, Geduld ___ das Wichtigste.",
+    "answers": [
+     "sei"
+    ],
+    "why": "Konjunktiv I من sein = sei."
+   },
+   {
+    "type": "fill",
+    "q": "Meine Tante gab ___, dass es noch Spannungen gibt.",
+    "answers": [
+     "zu"
+    ],
+    "why": "zugeben فعل منفصل: gab zu."
+   },
+   {
+    "type": "fill",
+    "q": "Meine Großmutter ___ mir, öfter anzurufen.",
+    "answers": [
+     "riet"
+    ],
+    "why": "raten، الماضي: riet."
+   },
+   {
+    "type": "order",
+    "words": [
+     "nichts",
+     "habe,",
+     "sie",
+     "Mutter",
+     "davon",
+     "Meine",
+     "betonte,",
+     "gewusst"
+    ],
+    "answer": "Meine Mutter betonte, sie habe nichts davon gewusst",
+    "hint": "أمي شددت إنها مكانتش تعرف حاجة عن ده."
+   },
+   {
+    "type": "order",
+    "words": [
+     "längst",
+     "Streit",
+     "Der",
+     "sei",
+     "vergessen"
+    ],
+    "answer": "Der Streit sei längst vergessen",
+    "hint": "الخلاف اتمسي من زمان."
+   },
+   {
+    "type": "tf",
+    "q": "Nach Verben des Berichtens kann man den Konjunktiv I ohne dass verwenden.",
+    "answer": true,
+    "why": "كلام غير مباشر."
+   },
+   {
+    "type": "tf",
+    "q": "„bestreiten“ bedeutet, etwas zuzugeben.",
+    "answer": false,
+    "why": "bestreiten = ينكر، عكس zugeben."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "أمي شددت إن العيلة مهمة عندها.",
+    "answers": [
+     "Meine Mutter betonte, die Familie sei ihr wichtig"
+    ],
+    "why": "Konjunktiv I مع betonen."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Ein guter Rat ist oft mehr wert als Geld.",
+    "answers": [
+     "النصيحة الحلوة أغلى من الفلوس كتير",
+     "نصيحة جيدة تساوي أكثر من المال غالبًا."
+    ],
+    "why": "mehr wert sein = يساوي أكتر."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Geschwister = ?",
+    "options": [
+     "الأشقاء",
+     "الجدود",
+     "الأقارب",
+     "الوالدين"
+    ],
+    "answer": 0,
+    "why": "die Geschwister = الأشقاء."
+   },
+   {
+    "type": "mcq",
+    "q": "der Rat = ?",
+    "options": [
+     "النصيحة",
+     "الخلاف",
+     "الصبر",
+     "العلاقة"
+    ],
+    "answer": 0,
+    "why": "der Rat = النصيحة."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Sie gab ___, dass sie sich gestritten hatten.",
+    "options": [
+     "zu",
+     "an",
+     "auf",
+     "hin"
+    ],
+    "answer": 0,
+    "why": "zugeben = يعترف."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Verhältnis",
+     "das",
+     "entspannt",
+     "sei",
+     "betonte,",
+     "Sie"
+    ],
+    "answer": "Sie betonte, das Verhältnis sei entspannt",
+    "hint": "شددت إن العلاقة هادية."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Zeit",
+     "Nähe",
+     "brauche",
+     "dass",
+     "Er",
+     "wies",
+     "darauf",
+     "hin,"
+    ],
+    "answer": "Er wies darauf hin, dass Nähe Zeit brauche",
+    "hint": "أشار إن القرب محتاج وقت."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u19-l2",
+  "lang": "de",
+  "level": "B2",
+  "unit": 19,
+  "unit_title": "Familie und Beziehungen",
+  "order": 2,
+  "title": "Zuhause und Haushalt: Infinitiv oder Nebensatz",
+  "goal": "Über Haushalt und Wohnen sprechen und zwischen zu-Infinitiv und dass-Satz wählen.",
+  "explain_ar": "الدرس ده عن البيت والأعمال المنزلية، وبيراجع الاختيار بين zu + Infinitiv وdass-Satz. (1) أفعال بتيجي مع zu + Infinitiv: versuchen, vorhaben, planen, vergessen, anfangen, aufhören, es ist wichtig/schwierig: Ich versuche, die Wäsche heute zu waschen. (2) أفعال بتيجي مع dass-Satz: sagen, finden, glauben, hoffen, meinen: Ich finde, dass der Haushalt fair geteilt werden sollte. (3) لو الفاعل مختلف لازم dass-Satz: Ich möchte, dass du den Müll rausbringst (مش Ich möchte dich den Müll rausbringen). (4) um ... zu = عشان: Ich räume auf, um schneller fertig zu sein. وكلمات: der Haushalt (البيت/شؤون المنزل)، die Hausarbeit (الأعمال المنزلية)، putzen (ينضف)، wischen (يمسح)، der Staub (التراب)، staubsaugen (يشفط)، abwaschen (يغسل الأطباق)، die Wäsche (الغسيل)، waschen (يغسل)، bügeln (يكوي)، aufräumen (يرتب)، die Ordnung (الترتيب)، der Schrank (الدولاب)، der Kühlschrank (التلاجة)، der Herd (البوتاجاز)، die Spülmaschine (غسالة الأطباق)، der Boden (الأرضية)، die Miete (الإيجار)، der Vermieter (صاحب البيت)، reparieren (يصلح).",
+  "vocab": [
+   {
+    "w": "der Haushalt",
+    "ipa": "/deːɐ̯ ˈhaʊ̯shalt/",
+    "ar": "شؤون المنزل",
+    "pron": "دير هاوسهالت",
+    "pos": "Nomen",
+    "ex": "Ich versuche, den Haushalt gerecht zu teilen.",
+    "ex_ar": "بحاول أقسّم شغل البيت بالعدل.",
+    "rel": "die Hausarbeit",
+    "use": "الجمع: die Haushalte."
+   },
+   {
+    "w": "die Hausarbeit",
+    "ipa": "/diː ˈhaʊ̯sʔaʁbaɪ̯t/",
+    "ar": "الأعمال المنزلية",
+    "pron": "دي هاوسأربايت",
+    "pos": "Nomen",
+    "ex": "Es ist wichtig, die Hausarbeit nicht aufzuschieben.",
+    "ex_ar": "مهم إننا ما نأجلش الأعمال المنزلية.",
+    "rel": "der Haushalt",
+    "use": "الجمع: die Hausarbeiten."
+   },
+   {
+    "w": "putzen",
+    "ipa": "/ˈpʊtsn̩/",
+    "ar": "ينضف",
+    "pron": "پوتسن",
+    "pos": "Verb",
+    "ex": "Ich habe vor, das Bad heute zu putzen.",
+    "ex_ar": "ناوي أنضف الحمام النهارده.",
+    "rel": "sauber",
+    "use": "Partizip: geputzt."
+   },
+   {
+    "w": "wischen",
+    "ipa": "/ˈvɪʃn̩/",
+    "ar": "يمسح",
+    "pron": "ڤيشن",
+    "pos": "Verb",
+    "ex": "Er vergisst immer, den Boden zu wischen.",
+    "ex_ar": "دايمًا بينسى يمسح الأرضية.",
+    "rel": "der Wischer",
+    "use": "Partizip: gewischt."
+   },
+   {
+    "w": "der Staub",
+    "ipa": "/deːɐ̯ ʃtaʊ̯p/",
+    "ar": "التراب",
+    "pron": "دير شتاوب",
+    "pos": "Nomen",
+    "ex": "Der Staub sammelt sich überall.",
+    "ex_ar": "التراب بيتجمع في كل حتة.",
+    "rel": "staubig",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "staubsaugen",
+    "ipa": "/ˈʃtaʊ̯pzaʊ̯ɡn̩/",
+    "ar": "يشفط بالمكنسة",
+    "pron": "شتاوبزاوجن",
+    "pos": "Verb",
+    "ex": "Ich fange an, jeden Samstag zu staubsaugen.",
+    "ex_ar": "بدأت أشفط كل سبت.",
+    "rel": "der Staubsauger",
+    "use": "Partizip: gestaubsaugt."
+   },
+   {
+    "w": "abwaschen",
+    "ipa": "/ˈapvaʃn̩/",
+    "ar": "يغسل الأطباق",
+    "pron": "أپڤاشن",
+    "pos": "Verb",
+    "ex": "Es ist lästig, jeden Abend abzuwaschen.",
+    "ex_ar": "مزعج إننا نغسل كل ليلة.",
+    "rel": "die Spülmaschine",
+    "use": "فعل منفصل. Partizip: abgewaschen."
+   },
+   {
+    "w": "die Wäsche",
+    "ipa": "/diː ˈvɛʃə/",
+    "ar": "الغسيل",
+    "pron": "دي ڤيشِه",
+    "pos": "Nomen",
+    "ex": "Die Wäsche muss noch gemacht werden.",
+    "ex_ar": "الغسيل لسه لازم يتعمل.",
+    "rel": "waschen",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "waschen",
+    "ipa": "/ˈvaʃn̩/",
+    "ar": "يغسل",
+    "pron": "ڤاشن",
+    "pos": "Verb",
+    "ex": "Ich versuche, die Wäsche heute zu waschen.",
+    "ex_ar": "بحاول أغسل الغسيل النهارده.",
+    "rel": "die Wäsche",
+    "use": "Partizip: gewaschen."
+   },
+   {
+    "w": "bügeln",
+    "ipa": "/ˈbyːɡl̩n/",
+    "ar": "يكوي",
+    "pron": "بوگلن",
+    "pos": "Verb",
+    "ex": "Ich hasse es, Hemden zu bügeln.",
+    "ex_ar": "بكره كوي القمصان.",
+    "rel": "das Bügeleisen",
+    "use": "Partizip: gebügelt."
+   },
+   {
+    "w": "aufräumen",
+    "ipa": "/ˈaʊ̯fʁɔɪ̯mən/",
+    "ar": "يرتب",
+    "pron": "أوفرَويـمن",
+    "pos": "Verb",
+    "ex": "Ich räume auf, um schneller fertig zu sein.",
+    "ex_ar": "برتب عشان أخلص أسرع.",
+    "rel": "die Ordnung",
+    "use": "فعل منفصل. Partizip: aufgeräumt."
+   },
+   {
+    "w": "die Ordnung",
+    "ipa": "/diː ˈɔʁdnʊŋ/",
+    "ar": "الترتيب",
+    "pron": "دي أوردونج",
+    "pos": "Nomen",
+    "ex": "Ich finde, dass Ordnung beim Putzen hilft.",
+    "ex_ar": "بشوف إن الترتيب بيساعد في التنضيف.",
+    "rel": "ordentlich",
+    "use": "بدون جمع."
+   },
+   {
+    "w": "der Schrank",
+    "ipa": "/deːɐ̯ ʃʁaŋk/",
+    "ar": "الدولاب",
+    "pron": "دير شرانك",
+    "pos": "Nomen",
+    "ex": "Der Schrank müsste dringend ausgeräumt werden.",
+    "ex_ar": "الدولاب لازم يتفضى بشكل عاجل.",
+    "rel": "die Kommode",
+    "use": "الجمع: die Schränke."
+   },
+   {
+    "w": "der Kühlschrank",
+    "ipa": "/deːɐ̯ ˈkyːlʃʁaŋk/",
+    "ar": "التلاجة",
+    "pron": "دير كولشرانك",
+    "pos": "Nomen",
+    "ex": "Es wäre gut, den Kühlschrank einmal pro Woche zu putzen.",
+    "ex_ar": "كان حلو ننضف التلاجة مرة في الأسبوع.",
+    "rel": "kühl",
+    "use": "الجمع: die Kühlschränke."
+   },
+   {
+    "w": "der Herd",
+    "ipa": "/deːɐ̯ heːɐ̯t/",
+    "ar": "البوتاجاز",
+    "pron": "دير هيرد",
+    "pos": "Nomen",
+    "ex": "Der Herd muss nach dem Kochen geputzt werden.",
+    "ex_ar": "البوتاجاز لازم يتنضف بعد الطبخ.",
+    "rel": "der Ofen",
+    "use": "الجمع: die Herde."
+   },
+   {
+    "w": "die Spülmaschine",
+    "ipa": "/diː ˈʃpyːlmaʃiːnə/",
+    "ar": "غسالة الأطباق",
+    "pron": "دي شپولماشينِه",
+    "pos": "Nomen",
+    "ex": "Ich hoffe, dass die Spülmaschine bald repariert wird.",
+    "ex_ar": "بتمنى غسالة الأطباق تتصلح قريب.",
+    "rel": "abwaschen",
+    "use": "الجمع: die Spülmaschinen."
+   },
+   {
+    "w": "der Boden",
+    "ipa": "/deːɐ̯ ˈboːdn̩/",
+    "ar": "الأرضية",
+    "pron": "دير بودن",
+    "pos": "Nomen",
+    "ex": "Der Boden lässt sich leicht wischen.",
+    "ex_ar": "الأرضية ممكن تتمسح بسهولة.",
+    "rel": "der Fußboden",
+    "use": "الجمع: die Böden."
+   },
+   {
+    "w": "die Miete",
+    "ipa": "/diː ˈmiːtə/",
+    "ar": "الإيجار",
+    "pron": "دي ميتِه",
+    "pos": "Nomen",
+    "ex": "Die Miete ist dieses Jahr gestiegen.",
+    "ex_ar": "الإيجار زاد السنة دي.",
+    "rel": "mieten",
+    "use": "الجمع: die Mieten."
+   },
+   {
+    "w": "der Vermieter",
+    "ipa": "/deːɐ̯ fɛɐ̯ˈmiːtɐ/",
+    "ar": "صاحب البيت",
+    "pron": "دير فيرميتِر",
+    "pos": "Nomen",
+    "ex": "Ich hoffe, dass der Vermieter die Heizung repariert.",
+    "ex_ar": "بتمنى صاحب البيت يصلح التدفئة.",
+    "rel": "mieten",
+    "use": "الجمع: die Vermieter."
+   },
+   {
+    "w": "reparieren",
+    "ipa": "/ʁepaˈʁiːʁən/",
+    "ar": "يصلح",
+    "pron": "ريباريـرن",
+    "pos": "Verb",
+    "ex": "Er versucht, den Herd selbst zu reparieren.",
+    "ex_ar": "بيحاول يصلح البوتاجاز بنفسه.",
+    "rel": "die Reparatur",
+    "use": "Partizip: repariert."
+   }
+  ],
+  "grammar": {
+   "title": "Infinitivsatz mit zu oder dass-Satz im Haushalt",
+   "ar": "(1) zu + Infinitiv بعد: versuchen, vorhaben, planen, vergessen, anfangen, aufhören, es ist wichtig/lästig/schwierig: Ich versuche, die Wäsche heute zu waschen. (2) dass-Satz بعد: sagen, finden, glauben, hoffen, meinen: Ich finde, dass der Haushalt fair geteilt werden sollte. (3) لو الفاعل مختلف لازم dass-Satz: Ich möchte, dass du den Müll rausbringst. (4) um ... zu = عشان: Ich räume auf, um schneller fertig zu sein. (5) الأفعال المنفصلة: zu بين الشقين — aufzuräumen, abzuwaschen. (6) الفعل في الجملة التابعة في الآخر.",
+   "examples": [
+    [
+     "Ich versuche, die Wäsche heute zu waschen.",
+     "بحاول أغسل الغسيل النهارده."
+    ],
+    [
+     "Ich finde, dass der Haushalt fair geteilt werden sollte.",
+     "بشوف إن شغل البيت لازم يتقسم بالعدل."
+    ],
+    [
+     "Ich habe vor, das Bad heute zu putzen.",
+     "ناوي أنضف الحمام النهارده."
+    ],
+    [
+     "Ich hoffe, dass die Spülmaschine bald repariert wird.",
+     "بتمنى غسالة الأطباق تتصلح قريب."
+    ],
+    [
+     "Ich räume auf, um schneller fertig zu sein.",
+     "برتب عشان أخلص أسرع."
+    ],
+    [
+     "Er vergisst immer, den Boden zu wischen.",
+     "دايمًا بينسى يمسح الأرضية."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Wer macht bei euch den Haushalt?",
+    "ar": "مين بيعمل شغل البيت عندكم؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich versuche, alles gerecht zu teilen.",
+    "ar": "بحاول أقسّم كل حاجة بالعدل."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Wäsche?",
+    "ar": "والغسيل؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich habe vor, sie heute zu waschen.",
+    "ar": "ناوي أغسلها النهارده."
+   },
+   {
+    "spk": "A",
+    "text": "Was nervt dich am meisten?",
+    "ar": "إيه أكتر حاجة بتضايقك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es ist lästig, jeden Abend abzuwaschen.",
+    "ar": "مزعج إني أغسل الأطباق كل ليلة."
+   },
+   {
+    "spk": "A",
+    "text": "Und die Reparaturen?",
+    "ar": "والتصليحات؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ich hoffe, dass der Vermieter den Herd repariert. Ich finde, dass er das übernehmen sollte.",
+    "ar": "بتمنى صاحب البيت يصلح البوتاجاز. بشوف إنه المفروض ياخد الموضوع ده."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Ich versuche, die Wäsche heute ___.",
+    "options": [
+     "zu waschen",
+     "waschen",
+     "dass ich wasche",
+     "gewaschen"
+    ],
+    "answer": 0,
+    "why": "versuchen + zu + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich finde, ___ der Haushalt fair geteilt werden sollte.",
+    "options": [
+     "dass",
+     "zu",
+     "um",
+     "ob"
+    ],
+    "answer": 0,
+    "why": "finden + dass-Satz."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich habe vor, das Bad heute ___.",
+    "options": [
+     "zu putzen",
+     "putzen",
+     "geputzt",
+     "dass ich putze"
+    ],
+    "answer": 0,
+    "why": "vorhaben + zu + Infinitiv."
+   },
+   {
+    "type": "mcq",
+    "q": "Ich räume auf, ___ schneller fertig zu sein.",
+    "options": [
+     "um",
+     "ohne",
+     "dass",
+     "damit"
+    ],
+    "answer": 0,
+    "why": "um ... zu = عشان."
+   },
+   {
+    "type": "fill",
+    "q": "Er vergisst immer, den Boden zu ___.",
+    "answers": [
+     "wischen"
+    ],
+    "why": "vergessen + zu + Infinitiv."
+   },
+   {
+    "type": "fill",
+    "q": "Ich hoffe, ___ die Spülmaschine bald repariert wird.",
+    "answers": [
+     "dass"
+    ],
+    "why": "hoffen + dass."
+   },
+   {
+    "type": "fill",
+    "q": "Ich fange an, jeden Samstag zu ___.",
+    "answers": [
+     "staubsaugen"
+    ],
+    "why": "anfangen + zu + Infinitiv."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zu",
+     "Wäsche",
+     "heute",
+     "versuche,",
+     "Ich",
+     "die",
+     "waschen"
+    ],
+    "answer": "Ich versuche, die Wäsche heute zu waschen",
+    "hint": "بحاول أغسل الغسيل النهارده."
+   },
+   {
+    "type": "order",
+    "words": [
+     "repariert",
+     "Herd",
+     "Der",
+     "werden",
+     "muss"
+    ],
+    "answer": "Der Herd muss repariert werden",
+    "hint": "البوتاجاز لازم يتصلح."
+   },
+   {
+    "type": "tf",
+    "q": "Bei „versuchen“ steht das zweite Verb mit „zu“ im Infinitiv.",
+    "answer": true,
+    "why": "versuchen + zu."
+   },
+   {
+    "type": "tf",
+    "q": "Wenn die Subjekte verschieden sind, kann man immer einen zu-Infinitiv verwenden.",
+    "answer": false,
+    "why": "لازم dass-Satz."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بتمنى غسالة الأطباق تتصلح قريب.",
+    "answers": [
+     "Ich hoffe, dass die Spülmaschine bald repariert wird"
+    ],
+    "why": "hoffen + dass."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Die Miete ist dieses Jahr gestiegen.",
+    "answers": [
+     "الإيجار زاد السنة دي",
+     "ارتفع الإيجار هذا العام."
+    ],
+    "why": "steigen = يزيد."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "die Wäsche = ?",
+    "options": [
+     "الغسيل",
+     "الأرضية",
+     "الدولاب",
+     "الإيجار"
+    ],
+    "answer": 0,
+    "why": "die Wäsche = الغسيل."
+   },
+   {
+    "type": "mcq",
+    "q": "der Vermieter = ?",
+    "options": [
+     "صاحب البيت",
+     "المستأجر",
+     "البوتاجاز",
+     "التراب"
+    ],
+    "answer": 0,
+    "why": "der Vermieter = صاحب البيت."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Ich habe vor, das Bad zu ___.",
+    "options": [
+     "putzen",
+     "geputzt",
+     "putzt",
+     "Putz"
+    ],
+    "answer": 0,
+    "why": "vorhaben + zu + Infinitiv."
+   },
+   {
+    "type": "order",
+    "words": [
+     "abzuwaschen",
+     "lästig,",
+     "Es",
+     "jeden",
+     "ist",
+     "Abend"
+    ],
+    "answer": "Es ist lästig, jeden Abend abzuwaschen",
+    "hint": "مزعج إني أغسل الأطباق كل ليلة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ordnung",
+     "dass",
+     "Ich",
+     "finde,",
+     "hilft",
+     "beim",
+     "Putzen"
+    ],
+    "answer": "Ich finde, dass Ordnung beim Putzen hilft",
+    "hint": "بشوف إن الترتيب بيساعد في التنضيف."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u19-l3",
+  "lang": "de",
+  "level": "B2",
+  "unit": 19,
+  "unit_title": "Familie und Beziehungen",
+  "order": 3,
+  "title": "Lebensereignisse: Spaltsätze",
+  "goal": "Über Lebensereignisse sprechen und Spaltsätze zur Hervorhebung benutzen.",
+  "explain_ar": "الدرس ده عن أحداث الحياة الكبيرة، وبيراجع جمل التقسيم (Spaltsätze) اللي بنبرز بيها عنصر: (1) Es ist + العنصر + , + das/was + باقي الجملة: Es war die Geburt meiner Tochter, die alles verändert hat. (2) لو العنصر جمع: Es sind die kleinen Momente, die zählen. (3) لو بنبرز المفعول أو فكرة: Was mich geprägt hat, war der Umzug. (4) الفعل في الجملة التانية بيتطابق مع العنصر المبروز، والجملة التانية جملة تابعة فالفعل في الآخر. وكلمات: die Geburt (الميلاد)، geboren werden (يتولد)، die Einschulung (أول يوم مدرسة)، der Abschluss (التخرج/الإنهاء)، abschließen (ينهي)، der Umzug (الانتقال)، umziehen (ينتقل)، die Verlobung (الخطوبة)، sich verloben (يتخطب)، die Scheidung (الطلاق)، sich scheiden lassen (يتطلق)، das Alter (السن)، erwachsen (بالغ)، der Ruhestand (التقاعد)، die Rente (المعاش)، der Meilenstein (محطة مهمة)، die Erinnerung (الذكرى)، sich erinnern (يتذكر)، das Ereignis (الحدث)، der Abschied (الوداع).",
+  "vocab": [
+   {
+    "w": "die Geburt",
+    "ipa": "/diː ɡəˈbuːɐ̯t/",
+    "ar": "الميلاد",
+    "pron": "دي جِبورت",
+    "pos": "Nomen",
+    "ex": "Es war die Geburt meiner Tochter, die alles verändert hat.",
+    "ex_ar": "كان ميلاد بنتي هو اللي غيّر كل حاجة.",
+    "rel": "geboren werden",
+    "use": "الجمع: die Geburten."
+   },
+   {
+    "w": "geboren werden",
+    "ipa": "/ɡəˈboːʁən ˈveːɐ̯dn̩/",
+    "ar": "يتولد",
+    "pron": "جِبورِن ڤيردن",
+    "pos": "Phrase",
+    "ex": "Ich wurde in Kairo geboren.",
+    "ex_ar": "اتولدت في القاهرة.",
+    "rel": "die Geburt",
+    "use": "Passiv: wurde geboren."
+   },
+   {
+    "w": "die Einschulung",
+    "ipa": "/diː ˈaɪ̯nʃuːlʊŋ/",
+    "ar": "أول يوم مدرسة",
+    "pron": "دي أينشولونج",
+    "pos": "Nomen",
+    "ex": "Die Einschulung war ein großes Ereignis.",
+    "ex_ar": "أول يوم مدرسة كان حدث كبير.",
+    "rel": "die Schule",
+    "use": "الجمع: die Einschulungen."
+   },
+   {
+    "w": "der Abschluss",
+    "ipa": "/deːɐ̯ ˈapʃlʊs/",
+    "ar": "التخرج / الإنهاء",
+    "pron": "دير أپشلوس",
+    "pos": "Nomen",
+    "ex": "Es war der Abschluss, der uns zusammengebracht hat.",
+    "ex_ar": "كان التخرج هو اللي جمعنا.",
+    "rel": "abschließen",
+    "use": "الجمع: die Abschlüsse."
+   },
+   {
+    "w": "abschließen",
+    "ipa": "/ˈapʃliːsn̩/",
+    "ar": "ينهي",
+    "pron": "أپشليسن",
+    "pos": "Verb",
+    "ex": "Ich habe vor, das Studium dieses Jahr abzuschließen.",
+    "ex_ar": "ناوي أخلص الدراسة السنة دي.",
+    "rel": "der Abschluss",
+    "use": "فعل منفصل. Partizip: abgeschlossen."
+   },
+   {
+    "w": "der Umzug",
+    "ipa": "/deːɐ̯ ˈʊmt͡suːk/",
+    "ar": "الانتقال",
+    "pron": "دير أومتسوج",
+    "pos": "Nomen",
+    "ex": "Was mich geprägt hat, war der Umzug in eine andere Stadt.",
+    "ex_ar": "اللي أثر فيّ كان الانتقال لمدينة تانية.",
+    "rel": "umziehen",
+    "use": "الجمع: die Umzüge."
+   },
+   {
+    "w": "umziehen",
+    "ipa": "/ˈʊmt͡siːən/",
+    "ar": "ينتقل",
+    "pron": "أومتسيِن",
+    "pos": "Verb",
+    "ex": "Wir sind letztes Jahr umgezogen.",
+    "ex_ar": "انتقلنا السنة اللي فاتت.",
+    "rel": "der Umzug",
+    "use": "فعل منفصل. Partizip: umgezogen (sein)."
+   },
+   {
+    "w": "die Verlobung",
+    "ipa": "/diː fɛɐ̯ˈloːbʊŋ/",
+    "ar": "الخطوبة",
+    "pron": "دي فيرلوبونج",
+    "pos": "Nomen",
+    "ex": "Die Verlobung wurde im kleinen Kreis gefeiert.",
+    "ex_ar": "الخطوبة اتحتفل بيها في دايرة صغيرة.",
+    "rel": "sich verloben",
+    "use": "الجمع: die Verlobungen."
+   },
+   {
+    "w": "sich verloben",
+    "ipa": "/zɪç fɛɐ̯ˈloːbn̩/",
+    "ar": "يتخطب",
+    "pron": "زيش فيرلوبن",
+    "pos": "Verb",
+    "ex": "Sie haben sich im Sommer verlobt.",
+    "ex_ar": "اتخطبوا في الصيف.",
+    "rel": "die Verlobung",
+    "use": "Partizip: verlobt."
+   },
+   {
+    "w": "die Scheidung",
+    "ipa": "/diː ˈʃaɪ̯dʊŋ/",
+    "ar": "الطلاق",
+    "pron": "دي شايدونج",
+    "pos": "Nomen",
+    "ex": "Die Scheidung war ein Wendepunkt für die ganze Familie.",
+    "ex_ar": "الطلاق كان نقطة تحول للعيلة كلها.",
+    "rel": "sich scheiden lassen",
+    "use": "الجمع: die Scheidungen."
+   },
+   {
+    "w": "sich scheiden lassen",
+    "ipa": "/zɪç ˈʃaɪ̯dn̩ ˈlasn̩/",
+    "ar": "يتطلق",
+    "pron": "زيش شايدن لاسن",
+    "pos": "Phrase",
+    "ex": "Sie haben sich vor zwei Jahren scheiden lassen.",
+    "ex_ar": "اتطلقوا من سنتين.",
+    "rel": "die Scheidung",
+    "use": "lassen + sich scheiden."
+   },
+   {
+    "w": "das Alter",
+    "ipa": "/das ˈaltɐ/",
+    "ar": "السن",
+    "pron": "داس ألتِر",
+    "pos": "Nomen",
+    "ex": "Im Alter von dreißig zog er ins Ausland.",
+    "ex_ar": "في سن التلاتين سافر برة.",
+    "rel": "alt",
+    "use": "بدون جمع في هذا المعنى."
+   },
+   {
+    "w": "erwachsen",
+    "ipa": "/ɛɐ̯ˈvaksn̩/",
+    "ar": "بالغ",
+    "pron": "إرڤاكسن",
+    "pos": "Adjektiv",
+    "ex": "Mit achtzehn ist man offiziell erwachsen.",
+    "ex_ar": "في التمنتاشر الواحد بيبقى بالغ رسميًا.",
+    "rel": "der Erwachsene",
+    "use": "erwachsen werden."
+   },
+   {
+    "w": "der Ruhestand",
+    "ipa": "/deːɐ̯ ˈʁuːəʃtant/",
+    "ar": "التقاعد",
+    "pron": "دير روهِشتانت",
+    "pos": "Nomen",
+    "ex": "Es war der Ruhestand, der ihm neue Zeit schenkte.",
+    "ex_ar": "كان التقاعد هو اللي إداله وقت جديد.",
+    "rel": "die Rente",
+    "use": "in den Ruhestand gehen."
+   },
+   {
+    "w": "die Rente",
+    "ipa": "/diː ˈʁɛntə/",
+    "ar": "المعاش",
+    "pron": "دي رينتِه",
+    "pos": "Nomen",
+    "ex": "Mit sechzig geht sie in Rente.",
+    "ex_ar": "في الستين هتخرج على المعاش.",
+    "rel": "der Ruhestand",
+    "use": "in Rente gehen."
+   },
+   {
+    "w": "der Meilenstein",
+    "ipa": "/deːɐ̯ ˈmaɪ̯lənʃtaɪ̯n/",
+    "ar": "محطة مهمة",
+    "pron": "دير مايلِنشتاين",
+    "pos": "Nomen",
+    "ex": "Der erste Job war ein Meilenstein.",
+    "ex_ar": "أول شغل كان محطة مهمة.",
+    "rel": "der Schritt",
+    "use": "الجمع: die Meilensteine."
+   },
+   {
+    "w": "die Erinnerung",
+    "ipa": "/diː ɛɐ̯ˈʔɪnəʁʊŋ/",
+    "ar": "الذكرى",
+    "pron": "دي إرينِرونج",
+    "pos": "Nomen",
+    "ex": "Es sind die Erinnerungen, die bleiben.",
+    "ex_ar": "الذكريات هي اللي بتفضل.",
+    "rel": "sich erinnern",
+    "use": "الجمع: die Erinnerungen."
+   },
+   {
+    "w": "sich erinnern",
+    "ipa": "/zɪç ɛɐ̯ˈʔɪnɐn/",
+    "ar": "يتذكر",
+    "pron": "زيش إرينِرن",
+    "pos": "Verb",
+    "ex": "Ich erinnere mich gern an die Einschulung.",
+    "ex_ar": "بحب أتذكر أول يوم مدرسة.",
+    "rel": "die Erinnerung",
+    "use": "sich erinnern an + Akkusativ."
+   },
+   {
+    "w": "das Ereignis",
+    "ipa": "/das ɛɐ̯ˈʔaɪ̯ɡnɪs/",
+    "ar": "الحدث",
+    "pron": "داس إرأيجنيس",
+    "pos": "Nomen",
+    "ex": "Es war ein Ereignis, das die Familie zusammenhielt.",
+    "ex_ar": "كان حدث خلّى العيلة متماسكة.",
+    "rel": "sich ereignen",
+    "use": "الجمع: die Ereignisse."
+   },
+   {
+    "w": "der Abschied",
+    "ipa": "/deːɐ̯ ˈapʃiːt/",
+    "ar": "الوداع",
+    "pron": "دير أپشيت",
+    "pos": "Nomen",
+    "ex": "Was am schwersten war, war der Abschied.",
+    "ex_ar": "أصعب حاجة كانت الوداع.",
+    "rel": "sich verabschieden",
+    "use": "الجمع: die Abschiede."
+   }
+  ],
+  "grammar": {
+   "title": "Spaltsätze bei Lebensereignissen",
+   "ar": "(1) Es ist/war + العنصر + , + das/was: Es war die Geburt meiner Tochter, die alles verändert hat. (2) العنصر جمع → Es sind/waren: Es sind die kleinen Momente, die zählen. (3) لو بنبرز المفعول أو الجملة: Was mich geprägt hat, war der Umzug. (4) الجملة التانية جملة تابعة والفعل في الآخر. (5) الضمير بيتطابق مع العنصر المبروز: Es war der Umzug, der ... / Es war die Geburt, die ... (6) الفرق عن الجملة العادية: بتركز على عنصر واحد بس، والباقي بيبقى خلفية.",
+   "examples": [
+    [
+     "Es war die Geburt meiner Tochter, die alles verändert hat.",
+     "كان ميلاد بنتي هو اللي غيّر كل حاجة."
+    ],
+    [
+     "Was mich geprägt hat, war der Umzug in eine andere Stadt.",
+     "اللي أثر فيّ كان الانتقال لمدينة تانية."
+    ],
+    [
+     "Es sind die kleinen Momente, die zählen.",
+     "المومنتات الصغيرة هي اللي بتفرق."
+    ],
+    [
+     "Es war der Abschluss, der uns zusammengebracht hat.",
+     "كان التخرج هو اللي جمعنا."
+    ],
+    [
+     "Was am schwersten war, war der Abschied.",
+     "أصعب حاجة كانت الوداع."
+    ],
+    [
+     "Es war der Ruhestand, der ihm neue Zeit schenkte.",
+     "كان التقاعد هو اللي إداله وقت جديد."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was war das wichtigste Ereignis in deinem Leben?",
+    "ar": "أهم حدث في حياتك كان إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es war die Geburt meiner Tochter, die alles verändert hat.",
+    "ar": "كان ميلاد بنتي هو اللي غيّر كل حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "Und davor?",
+    "ar": "وقبلها؟"
+   },
+   {
+    "spk": "B",
+    "text": "Was mich geprägt hat, war der Umzug in eine andere Stadt.",
+    "ar": "اللي أثر فيّ كان الانتقال لمدينة تانية."
+   },
+   {
+    "spk": "A",
+    "text": "War der Abschied schwer?",
+    "ar": "الوداع كان صعب؟"
+   },
+   {
+    "spk": "B",
+    "text": "Ja. Was am schwersten war, war der Abschied von der Familie.",
+    "ar": "أيوه. أصعب حاجة كانت الوداع من العيلة."
+   },
+   {
+    "spk": "A",
+    "text": "Und was zählt heute?",
+    "ar": "وإيه اللي بيفرق دلوقتي؟"
+   },
+   {
+    "spk": "B",
+    "text": "Es sind die Erinnerungen, die bleiben.",
+    "ar": "الذكريات هي اللي بتفضل."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "___ war die Geburt meiner Tochter, die alles verändert hat.",
+    "options": [
+     "Es",
+     "Das",
+     "Was",
+     "Wer"
+    ],
+    "answer": 0,
+    "why": "Spaltsatz: Es war ... , die ..."
+   },
+   {
+    "type": "mcq",
+    "q": "Es ___ die kleinen Momente, die zählen.",
+    "options": [
+     "sind",
+     "ist",
+     "war",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "العنصر جمع → sind."
+   },
+   {
+    "type": "mcq",
+    "q": "___ mich geprägt hat, war der Umzug.",
+    "options": [
+     "Was",
+     "Es",
+     "Das",
+     "Wer"
+    ],
+    "answer": 0,
+    "why": "بنبدأ بـ Was لإبراز المفعول."
+   },
+   {
+    "type": "mcq",
+    "q": "Es war der Abschluss, ___ uns zusammengebracht hat.",
+    "options": [
+     "der",
+     "die",
+     "das",
+     "den"
+    ],
+    "answer": 0,
+    "why": "der Abschluss مذكر → der."
+   },
+   {
+    "type": "fill",
+    "q": "Es war die Geburt, ___ alles verändert hat.",
+    "answers": [
+     "die"
+    ],
+    "why": "die Geburt مؤنث → die."
+   },
+   {
+    "type": "fill",
+    "q": "Es ___ die Erinnerungen, die bleiben.",
+    "answers": [
+     "sind"
+    ],
+    "why": "جمع → sind."
+   },
+   {
+    "type": "fill",
+    "q": "Mit achtzehn ist man offiziell ___.",
+    "answers": [
+     "erwachsen"
+    ],
+    "why": "erwachsen = بالغ."
+   },
+   {
+    "type": "order",
+    "words": [
+     "die",
+     "war",
+     "Es",
+     "die",
+     "alles",
+     "Geburt,",
+     "verändert",
+     "hat"
+    ],
+    "answer": "Es war die Geburt, die alles verändert hat",
+    "hint": "كان الميلاد هو اللي غيّر كل حاجة."
+   },
+   {
+    "type": "order",
+    "words": [
+     "zusammengebracht",
+     "Abschluss,",
+     "Es",
+     "uns",
+     "der",
+     "hat",
+     "war",
+     "der"
+    ],
+    "answer": "Es war der Abschluss, der uns zusammengebracht hat",
+    "hint": "كان التخرج هو اللي جمعنا."
+   },
+   {
+    "type": "tf",
+    "q": "Im Spaltsatz steht das Verb im zweiten Teilsatz am Ende.",
+    "answer": true,
+    "why": "التاني جملة تابعة."
+   },
+   {
+    "type": "tf",
+    "q": "„Es ist die Momente, die zählen“ ist korrekt.",
+    "answer": false,
+    "why": "لازم Es sind مع الجمع."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اللي أثر فيّ كان الانتقال لمدينة تانية.",
+    "answers": [
+     "Was mich geprägt hat, war der Umzug in eine andere Stadt"
+    ],
+    "why": "Was ... , war ..."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der erste Job war ein Meilenstein.",
+    "answers": [
+     "أول شغل كان محطة مهمة",
+     "أول وظيفة كانت إنجازًا مهمًا."
+    ],
+    "why": "der Meilenstein = محطة مهمة."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "der Umzug = ?",
+    "options": [
+     "الانتقال",
+     "الميلاد",
+     "التقاعد",
+     "الوداع"
+    ],
+    "answer": 0,
+    "why": "der Umzug = الانتقال."
+   },
+   {
+    "type": "mcq",
+    "q": "die Erinnerung = ?",
+    "options": [
+     "الذكرى",
+     "الحدث",
+     "الخطوبة",
+     "السن"
+    ],
+    "answer": 0,
+    "why": "die Erinnerung = الذكرى."
+   },
+   {
+    "type": "mcq",
+    "q": "Ergänze: Es ___ die kleinen Momente, die zählen.",
+    "options": [
+     "sind",
+     "ist",
+     "hat",
+     "wird"
+    ],
+    "answer": 0,
+    "why": "الجمع → sind."
+   },
+   {
+    "type": "order",
+    "words": [
+     "Ereignis",
+     "Einschulung",
+     "Die",
+     "großes",
+     "ein",
+     "war"
+    ],
+    "answer": "Die Einschulung war ein großes Ereignis",
+    "hint": "أول يوم مدرسة كان حدث كبير."
+   },
+   {
+    "type": "order",
+    "words": [
+     "bleiben",
+     "Erinnerungen",
+     "Es",
+     "die",
+     "sind",
+     "die"
+    ],
+    "answer": "Es sind die Erinnerungen, die bleiben",
+    "hint": "الذكريات هي اللي بتفضل."
+   }
+  ],
+  "reviewed": true,
+  "rev": 2026120812
+ },
+ {
+  "id": "de-b2-u19-test",
+  "lang": "de",
+  "level": "B2",
+  "unit": 19,
+  "unit_title": "Familie und Beziehungen",
+  "order": 4,
+  "title": "Wiederholungstest Unit 19: Familienbande: Verben des Berichtens · Zuhause und Haushalt: Infinitiv oder Nebensatz · Lebensereignisse: Spaltsätze",
+  "goal": "Beweisen, dass die Wörter und die Grammatik aus Unit 19 sitzen.",
+  "explain_ar": "ده اختبار مراجعة الوحدة 19. مفيش كلمات جديدة هنا: كل حاجة اتدرست في الدروس التلاتة اللي فاتت (Familienbande: Verben des Berichtens / Zuhause und Haushalt: Infinitiv oder Nebensatz / Lebensereignisse: Spaltsätze). راجع القواعد بسرعة قبل ما تبدأ، ولازم تجيب 70% على الأقل عشان الدرس يتحسب لك مكتمل، ولو غلطت في حاجة هترجع لك تاني في المراجعة.",
+  "vocab": [
+   {
+    "w": "staubsaugen",
+    "ipa": "/ˈʃtaʊ̯pzaʊ̯ɡn̩/",
+    "ar": "يشفط بالمكنسة",
+    "pron": "شتاوبزاوجن",
+    "pos": "Verb",
+    "ex": "Ich fange an, jeden Samstag zu staubsaugen.",
+    "ex_ar": "بدأت أشفط كل سبت.",
+    "rel": "der Staubsauger",
+    "use": "Partizip: gestaubsaugt."
+   },
+   {
+    "w": "sich verloben",
+    "ipa": "/zɪç fɛɐ̯ˈloːbn̩/",
+    "ar": "يتخطب",
+    "pron": "زيش فيرلوبن",
+    "pos": "Verb",
+    "ex": "Sie haben sich im Sommer verlobt.",
+    "ex_ar": "اتخطبوا في الصيف.",
+    "rel": "die Verlobung",
+    "use": "Partizip: verlobt."
+   },
+   {
+    "w": "der Streit",
+    "ipa": "/deːɐ̯ ʃtʁaɪ̯t/",
+    "ar": "الخلاف",
+    "pron": "دير شترايت",
+    "pos": "Nomen",
+    "ex": "Der Streit entstand wegen einer Kleinigkeit.",
+    "ex_ar": "الخلاف حصل بسبب حاجة صغيرة.",
+    "rel": "sich streiten",
+    "use": "الجمع: die Streitigkeiten."
+   },
+   {
+    "w": "die Rente",
+    "ipa": "/diː ˈʁɛntə/",
+    "ar": "المعاش",
+    "pron": "دي رينتِه",
+    "pos": "Nomen",
+    "ex": "Mit sechzig geht sie in Rente.",
+    "ex_ar": "في الستين هتخرج على المعاش.",
+    "rel": "der Ruhestand",
+    "use": "in Rente gehen."
+   },
+   {
+    "w": "die Verlobung",
+    "ipa": "/diː fɛɐ̯ˈloːbʊŋ/",
+    "ar": "الخطوبة",
+    "pron": "دي فيرلوبونج",
+    "pos": "Nomen",
+    "ex": "Die Verlobung wurde im kleinen Kreis gefeiert.",
+    "ex_ar": "الخطوبة اتحتفل بيها في دايرة صغيرة.",
+    "rel": "sich verloben",
+    "use": "الجمع: die Verlobungen."
+   },
+   {
+    "w": "putzen",
+    "ipa": "/ˈpʊtsn̩/",
+    "ar": "ينضف",
+    "pron": "پوتسن",
+    "pos": "Verb",
+    "ex": "Ich habe vor, das Bad heute zu putzen.",
+    "ex_ar": "ناوي أنضف الحمام النهارده.",
+    "rel": "sauber",
+    "use": "Partizip: geputzt."
+   },
+   {
+    "w": "die Hausarbeit",
+    "ipa": "/diː ˈhaʊ̯sʔaʁbaɪ̯t/",
+    "ar": "الأعمال المنزلية",
+    "pron": "دي هاوسأربايت",
+    "pos": "Nomen",
+    "ex": "Es ist wichtig, die Hausarbeit nicht aufzuschieben.",
+    "ex_ar": "مهم إننا ما نأجلش الأعمال المنزلية.",
+    "rel": "der Haushalt",
+    "use": "الجمع: die Hausarbeiten."
+   },
+   {
+    "w": "der Abschied",
+    "ipa": "/deːɐ̯ ˈapʃiːt/",
+    "ar": "الوداع",
+    "pron": "دير أپشيت",
+    "pos": "Nomen",
+    "ex": "Was am schwersten war, war der Abschied.",
+    "ex_ar": "أصعب حاجة كانت الوداع.",
+    "rel": "sich verabschieden",
+    "use": "الجمع: die Abschiede."
+   }
+  ],
+  "grammar": {
+   "title": "Verben des Berichtens in der Familie",
+   "ar": "(1) الأفعال: behaupten (يدّعي)، betonen (يشدد)، zugeben (يعترف)، bestreiten (ينكر)، erwähnen (يذكر)، erklären (يوضح)، meinen (يرى)، berichten (يذكر)، hinweisen auf (يشير لـ). (2) كلهم بياخدوا dass-Satz أو Konjunktiv I بدون dass: Meine Mutter betonte, sie habe nichts gewusst. (3) الفرق المهم: behaupten مش دليل، zugeben اعتراف، bestreiten نفي. (4) بعضهم بياخد حرف جر: hinweisen auf + Akkusativ. (5) الفعل في الجملة التابعة في الآخر. (6) الضمير بيتغير حسب اللي بيتكلم: Er sagte, er habe ... / Er sagte, ich hätte ...",
+   "examples": [
+    [
+     "Meine Mutter betonte, sie habe nichts davon gewusst.",
+     "أمي شددت إنها مكانتش تعرف حاجة عن ده."
+    ],
+    [
+     "Er erklärte, die ganze Verwandtschaft komme zum Fest.",
+     "أوضح إن كل الأقارب جايين للمهرجان."
+    ],
+    [
+     "Sie behaupteten, sie hätten sich nie gestritten.",
+     "ادّعوا إنهم عمرهم ما اتخانقوا."
+    ],
+    [
+     "Er wies darauf hin, dass Nähe Zeit brauche.",
+     "أشار إن القرب محتاج وقت."
+    ],
+    [
+     "Meine Großeltern betonten, Geduld sei das Wichtigste.",
+     "جدودي شددوا إن الصبر أهم حاجة."
+    ],
+    [
+     "Ein Verwandter behauptete, er habe davon nichts gehört.",
+     "قريب ادّعى إنه ما سمعش حاجة عن ده."
+    ]
+   ]
+  },
+  "dialogue": [
+   {
+    "spk": "A",
+    "text": "Was hat deine Mutter gesagt?",
+    "ar": "أمك قالت إيه؟"
+   },
+   {
+    "spk": "B",
+    "text": "Sie betonte, die Familie sei ihr wichtiger als alles andere.",
+    "ar": "شددت إن العيلة أهم عندها من أي حاجة."
+   },
+   {
+    "spk": "A",
+    "text": "Und dein Onkel?",
+    "ar": "وعمك؟"
+   },
+   {
+    "spk": "B",
+    "text": "Er behauptete, der Streit sei längst vergessen.",
+    "ar": "ادّعى إن الخلاف اتمسي من زمان."
+   },
+   {
+    "spk": "A",
+    "text": "Glaubst du das?",
+    "ar": "مصدق ده؟"
+   },
+   {
+    "spk": "B",
+    "text": "Kaum. Meine Tante gab zu, dass es noch Spannungen gibt.",
+    "ar": "بالعافية. خالتي اعترفت إن لسه في توتر."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"staubsaugen\" auf Arabisch?",
+    "options": [
+     "يشفط بالمكنسة",
+     "الزواج",
+     "الصبر",
+     "يربي"
+    ],
+    "answer": 0,
+    "why": "staubsaugen = يشفط بالمكنسة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"sich verloben\" auf Arabisch?",
+    "options": [
+     "صاحب البيت",
+     "يتجوز",
+     "يتخطب",
+     "الفرح"
+    ],
+    "answer": 2,
+    "why": "sich verloben = يتخطب"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"der Streit\" auf Arabisch?",
+    "options": [
+     "الخلاف",
+     "شؤون المنزل",
+     "الأشقاء",
+     "التراب"
+    ],
+    "answer": 0,
+    "why": "der Streit = الخلاف"
+   },
+   {
+    "type": "fill",
+    "q": "Mit sechzig geht sie in ___.",
+    "answers": [
+     "Rente"
+    ],
+    "why": "الكلمة المناسبة هنا: die Rente (المعاش)"
+   },
+   {
+    "type": "fill",
+    "q": "___ wurde im kleinen Kreis gefeiert.",
+    "answers": [
+     "Die Verlobung"
+    ],
+    "why": "الكلمة المناسبة هنا: die Verlobung (الخطوبة)"
+   },
+   {
+    "type": "fill",
+    "q": "Ich habe vor, das Bad heute zu ___.",
+    "answers": [
+     "putzen"
+    ],
+    "why": "الكلمة المناسبة هنا: putzen (ينضف)"
+   },
+   {
+    "type": "order",
+    "words": [
+     "nicht",
+     "wichtig",
+     "die",
+     "Es",
+     "aufzuschieben",
+     "ist",
+     "Hausarbeit"
+    ],
+    "answer": "Es ist wichtig, die Hausarbeit nicht aufzuschieben",
+    "hint": "الأعمال المنزلية"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Was",
+     "war",
+     "war",
+     "der",
+     "am",
+     "schwersten",
+     "Abschied"
+    ],
+    "answer": "Was am schwersten war, war der Abschied",
+    "hint": "الوداع"
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "بدأت أشفط كل سبت.",
+    "answers": [
+     "Ich fange an, jeden Samstag zu staubsaugen."
+    ],
+    "why": "بدأت أشفط كل سبت. = Ich fange an, jeden Samstag zu staubsaugen."
+   },
+   {
+    "type": "translate",
+    "dir": "ar2t",
+    "prompt": "اتخطبوا في الصيف.",
+    "answers": [
+     "Sie haben sich im Sommer verlobt."
+    ],
+    "why": "اتخطبوا في الصيف. = Sie haben sich im Sommer verlobt."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Der Streit entstand wegen einer Kleinigkeit.",
+    "answers": [
+     "الخلاف حصل بسبب حاجة صغيرة."
+    ],
+    "why": "Der Streit entstand wegen einer Kleinigkeit. = الخلاف حصل بسبب حاجة صغيرة."
+   },
+   {
+    "type": "translate",
+    "dir": "t2ar",
+    "prompt": "Mit sechzig geht sie in Rente.",
+    "answers": [
+     "في الستين هتخرج على المعاش."
+    ],
+    "why": "Mit sechzig geht sie in Rente. = في الستين هتخرج على المعاش."
+   }
+  ],
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"die Verlobung\"?",
+    "options": [
+     "التقاعد",
+     "ينهي",
+     "يتذكر",
+     "الخطوبة"
+    ],
+    "answer": 3,
+    "why": "die Verlobung = الخطوبة"
+   },
+   {
+    "type": "mcq",
+    "q": "Was bedeutet \"putzen\"?",
+    "options": [
+     "ينضف",
+     "الحدث",
+     "العلاقة",
+     "ينتقل"
+    ],
+    "answer": 0,
+    "why": "putzen = ينضف"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Hausarbeit",
+     "ist",
+     "wichtig",
+     "nicht",
+     "aufzuschieben",
+     "Es",
+     "die"
+    ],
+    "answer": "Es ist wichtig, die Hausarbeit nicht aufzuschieben",
+    "hint": "الأعمال المنزلية"
+   },
+   {
+    "type": "order",
+    "words": [
+     "Was",
+     "Abschied",
+     "war",
+     "war",
+     "am",
+     "der",
+     "schwersten"
+    ],
+    "answer": "Was am schwersten war, war der Abschied",
+    "hint": "الوداع"
+   }
+  ],
+  "reviewed": {
+   "by": "built-from-validated-unit-lessons",
+   "changes": [],
+   "at": "2026-12-08",
+   "humanReviewed": false
+  },
+  "rev": 2026120812
  }
 ]
